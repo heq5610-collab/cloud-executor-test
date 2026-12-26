@@ -1,0 +1,22 @@
+{
+  "version": "Pack64 V2.0.3-R9",
+  "scope": "synthetic device-browser test only; no private data",
+  "parent_audit_commit": "60a2b51f97af09cec9aa557c1c33a0af11c1100f",
+  "repository_visibility": "public",
+  "source_commit": "12b82da761222ef035eaf80b3b9bf52dbc6daf92",
+  "source_path": "pack64-browser-probe/browser-probe.html",
+  "source_blob": "69c05aa4b4fa387d98689247a421db54277ba0ff",
+  "deployment": "NOT_REQUESTED_OR_PERFORMED",
+  "ios_actual_auth": "NOT_RUN",
+  "native_library_ingress": "BLOCKED_NO_SUPPORTED_DIRECT_IMPORT",
+  "native_mp4": {
+    "commit": "0b79bd65bce982994d7f43b60ed3bd907e660593",
+    "path": "pack64-v203-r7/restored-synthetic.mp4",
+    "bytes": 30911,
+    "sha256": "1a61792f57b8497a5bf5ffcd36040c49603409c2d47fcaf1b996c64b17929f89",
+    "prior_frames": 48
+  },
+  "run_policy": "no new workflow or runner; no paid service; no public exposure of private files or keys",
+  "library_search": "no matching title returned; absence not definitive",
+  "next_device_gate": "configure an explicitly approved stable HTTPS origin; Safari non-private normal mode: initialize synthetic ticket, pin public ticket remotely, close Safari and reopen, return public proof, destroy, verify absence. Do not use real keys."
+}
