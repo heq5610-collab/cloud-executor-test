@@ -117,9 +117,23 @@ async function phone(){
  const pick=()=>DocumentPicker.open(["public.data"])
  if(await call({op:"probe"})!=="ba7816bf8f01cfea414140de5dae2223b00361a396177a9cb410ff61f20015ad")throw Error("NO_WEBCRYPTO")
  let a=new Alert();a.title="Pack64 V2 · 本地处理"
- for(let name of ["本机加密","本机还原","发往已验证的接收端","解密返回结果"])a.addAction(name)
+ for(let name of ["本机加密","本机还原","发往已验证的接收端","解密返回结果","一键自检（不选文件）"])a.addAction(name)
  a.addCancelAction("取消")
  let mode=await a.presentSheet();if(mode<0)return
+ if(mode===4){
+   const pair=await call({op:"key"})
+   const data="QUJD".repeat(8192)
+   const {packs,secret}=await call({op:"pack",type:"mp4",size:4096,split:true,data,pub:pair.pub,pin:pair.pin})
+   const result=await call({op:"open",packs:packs.filter(p=>p.slot!==1),priv:pair.priv})
+   const reply=await call({op:"reply",type:result.type,secret:result.secret,data:result.data})
+   const back=await call({op:"receive",reply,secret})
+   if(back.data!==data||result.fixed.join(",")!=="2,6")throw Error("INVALID")
+   const testKey=key(secret.id)
+   Keychain.set(testKey,secret.digest)
+   try{if(Keychain.get(testKey)!==secret.digest)throw Error("NO_KEY")}finally{Keychain.remove(testKey)}
+   await alert("自检通过","本机合成数据往返一致，已恢复第 2、6 卷，钥匙串可读写。未联网。")
+   return
+ }
  if(mode===0||mode===2){
    let pub="",pin=""
    if(mode===2){
