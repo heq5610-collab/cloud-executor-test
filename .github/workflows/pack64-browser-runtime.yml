@@ -22,3 +22,5 @@ jobs:
           fi
       - name: Actual browser profile close and reopen test
         run: /tmp/pack64-browser-venv/bin/python pack64-browser-probe/runtime-test.py
+
+# Attempt 2: locator assertion under unchanged restrictive CSP.
