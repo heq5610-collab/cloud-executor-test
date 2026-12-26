@@ -1,0 +1,51 @@
+name: Pack64 offline fixture audit
+on:
+  push:
+    branches: [verify/pack64-ios-20261226]
+    paths: [.github/workflows/pack64-ios.yml]
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+          sparse-checkout: ios
+      - run: |
+          python3 - <<'PY'
+          import json, hashlib, base64, copy, zipfile, io
+          sha=lambda b:hashlib.sha256(b).hexdigest()
+          expected={'mp4':'d26f69af44b33b3922e3cbe04f2e307573a635f235c4a153c465bfb0a48ea84d','zip':'993bb68ebb8152affba974bc8bea26273f91675c7cab219246b15493b2f7ea5c'}
+          j=json.load(open('ios/synthetic.json'))
+          assert j['fileCount']==len(j['files'])==2 and j['chunkBytes']==1024
+          def extract(f):
+              assert len(f['parts'])==f['count']==23
+              b=bytearray()
+              for i,p in enumerate(f['parts'],1):
+                  d=base64.b64decode(p['base64'],validate=True)
+                  assert p['index']==i and len(d)==p['bytes']==min(1024,f['bytes']-len(b)) and sha(d)==p['sha256']
+                  b.extend(d)
+              assert len(b)==f['bytes'] and sha(b)==f['sha256']==expected[f['type']]
+              return b
+          out={}
+          for f in j['files']:
+              b=extract(f)
+              out[f['type']]=b
+              for mode in range(4):
+                  c=copy.deepcopy(f)
+                  p=c['parts']
+                  if mode==0:p.pop()
+                  if mode==1:p.reverse()
+                  if mode==2:p[1]['base64']='AAAA'+p[1]['base64'][4:]
+                  if mode==3:c['sha256']='0'*64
+                  try:extract(c)
+                  except AssertionError:continue
+                  raise RuntimeError('negative test failed')
+              print('PASS',f['type'],len(b),sha(b),'23 parts, 4 rejects')
+          z=zipfile.ZipFile(io.BytesIO(out['zip']))
+          assert len(z.namelist())==1 and z.testzip() is None and z.read(z.namelist()[0])==out['mp4']
+          print('PASS CRC and MP4 equality')
+          PY
