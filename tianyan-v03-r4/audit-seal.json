@@ -1,0 +1,243 @@
+{
+  "version": "V0.3-R4",
+  "date": "2026-12-26",
+  "status": "SEALED_HOLDOUT_FAILED_STRICT_RECALL_FPR_UNESTIMABLE",
+  "parent": "32c998ff8fce3c2496356c56702721d63f7774d9",
+  "rule_commit": "2d3a15451887b05bc579cbed63c2960ce04f0aa2",
+  "rule_blob": "b0eec09ba8959236127e99ad8436a12ef331507b",
+  "predictions_commit": "5c491bc4e6df78aaee0d0eb0f8ea36f7d9d40210",
+  "source_labels": [
+    {
+      "id": "H01",
+      "label": "CORE_FRAUD",
+      "source": "张家港公安",
+      "date": "2024-04-25",
+      "url": "https://www.zjg.gov.cn/zjgszwz/yjxx/202404/b2b9f6a74bca49769c8c867cda54caec.shtml",
+      "quality": "Collector original read; root direct-open failed, independent indexed official case text corroborated; report sensitivity excluding"
+    },
+    {
+      "id": "H02",
+      "label": "CORE_FRAUD",
+      "source": "郑州公安",
+      "date": "2024-07-05",
+      "url": "https://zzga.zhengzhou.gov.cn/rdhy/8521642.jhtml",
+      "quality": "Original read; case 6"
+    },
+    {
+      "id": "H03",
+      "label": "EXCLUDED_SOURCE_UNAVAILABLE",
+      "source": "潍坊法院转载广州中院",
+      "date": "2024-07 (unverified month)",
+      "url": "https://sdcourt.gov.cn/wfwcqfy/443527/443501/24989358/index.html",
+      "quality": "Only indexed summary reported by collector; direct read failed; excluded"
+    },
+    {
+      "id": "H04",
+      "label": "CORE_FRAUD",
+      "source": "湖北公安厅转载中新网",
+      "date": "2026-08-18",
+      "url": "https://gat.hubei.gov.cn/bmdt/dtyw/202608/t20260818_5996489.shtml",
+      "quality": "Original published page read; first payment clear"
+    },
+    {
+      "id": "H05",
+      "label": "FRAUD_CUTOFF_UNKNOWN",
+      "source": "许昌公安",
+      "date": "2026-11-13",
+      "url": "https://gaj.xuchang.gov.cn/jwzx/001001/20261113/22134653-b3c1-4156-86fd-247dac83943c.html",
+      "quality": "Intervention reported, first payment timing unknown"
+    },
+    {
+      "id": "H06",
+      "label": "FRAUD_CUTOFF_UNKNOWN",
+      "source": "河源公安",
+      "date": "2026-11-09",
+      "url": "https://www.heyuan.gov.cn/bmjy/hysgaj/jwxw/content/post_724081.html",
+      "quality": "Case 7; first payment timing unknown"
+    },
+    {
+      "id": "H07",
+      "label": "CIVIL_DISPUTE_PARTIAL_PERFORMANCE",
+      "source": "邓州法院",
+      "date": "2024-03-13",
+      "url": "https://nyzy.hncourt.gov.cn/public/detail.php?id=33176",
+      "quality": "Civil partial performance, court ordered partial refund; not clean negative"
+    },
+    {
+      "id": "H08",
+      "label": "CORE_FRAUD",
+      "source": "和政公安",
+      "date": "2025-03-19",
+      "url": "https://www.hezheng.gov.cn/hzx/hzxgaj/fdzdgknr/zhzw/art/2025/art_fb9594a4d8274d1c95caceee5087f959.html?xxgkFlg=xxgk",
+      "quality": "Original read, identified case in police notice"
+    },
+    {
+      "id": "H09",
+      "label": "CIVIL_DISPUTE_PERFORMANCE",
+      "source": "兴庆区法院",
+      "date": "2026-06-03",
+      "url": "https://xqq.nxfy.gov.cn/xqxwzx/xqfyzx/202606/t20260603_5091056.html",
+      "quality": "Contract upheld, disputed actual performances; not clean negative"
+    }
+  ],
+  "method": "Rule frozen before independent collector provided facts. Nine feature-only rows supplied without source/results/labels, predictions persisted before label delivery. Root verified authoritative sources, H03 excluded; H01 indexed official full case text corroborates but direct live open failed, sensitivity included. This is retrospective case-based evaluation, not prospective double-blind study; facts may imply label. Excludes later events from input.",
+  "stress": {
+    "combinations": 6561,
+    "tally": {
+      "A": {
+        "REVIEW": 4805,
+        "STOP_VERIFY": 1539,
+        "TERMS_REVIEW": 216,
+        "LOW": 1
+      },
+      "B": {
+        "REVIEW": 4758,
+        "STOP_VERIFY": 1539,
+        "POLICY_REFERENCE": 47,
+        "TERMS_REVIEW": 216,
+        "LOW": 1
+      }
+    },
+    "violations": {
+      "A": 0,
+      "B": 0
+    },
+    "development_only": [
+      {
+        "id": "H01",
+        "v": [
+          "N",
+          "U",
+          "Y",
+          "U",
+          "U",
+          "U",
+          "U",
+          "U"
+        ],
+        "A": "STOP_VERIFY",
+        "B": "STOP_VERIFY"
+      },
+      {
+        "id": "H12",
+        "v": [
+          "N",
+          "U",
+          "Y",
+          "U",
+          "U",
+          "U",
+          "U",
+          "U"
+        ],
+        "A": "STOP_VERIFY",
+        "B": "STOP_VERIFY"
+      },
+      {
+        "id": "H03",
+        "v": [
+          "N",
+          "U",
+          "U",
+          "Y",
+          "U",
+          "U",
+          "U",
+          "U"
+        ],
+        "A": "STOP_VERIFY",
+        "B": "STOP_VERIFY"
+      }
+    ]
+  },
+  "metrics": {
+    "A": {
+      "main": {
+        "n": 8,
+        "high": 2,
+        "review": 6,
+        "low": 0
+      },
+      "core": {
+        "n": 4,
+        "high": 2,
+        "review": 2,
+        "low": 0
+      },
+      "unknown": {
+        "n": 2,
+        "high": 0,
+        "review": 2,
+        "low": 0
+      },
+      "dispute": {
+        "n": 2,
+        "high": 0,
+        "review": 2,
+        "low": 0
+      },
+      "strict_miss": 0.5,
+      "coverage": 0.25,
+      "clean_actual_normal_FPR": null,
+      "strict_miss_exact_CI95": [
+        0.067585986488543,
+        0.932414013511457
+      ],
+      "unknown_rejection_CI95": [
+        0.15811388300841897,
+        1
+      ],
+      "sensitivity_without_index_H01": {
+        "n": 3,
+        "high": 1,
+        "review": 2,
+        "strict_miss": 0.6666666666666666
+      }
+    },
+    "B": {
+      "main": {
+        "n": 8,
+        "high": 2,
+        "review": 6,
+        "low": 0
+      },
+      "core": {
+        "n": 4,
+        "high": 2,
+        "review": 2,
+        "low": 0
+      },
+      "unknown": {
+        "n": 2,
+        "high": 0,
+        "review": 2,
+        "low": 0
+      },
+      "dispute": {
+        "n": 2,
+        "high": 0,
+        "review": 2,
+        "low": 0
+      },
+      "strict_miss": 0.5,
+      "coverage": 0.25,
+      "clean_actual_normal_FPR": null,
+      "strict_miss_exact_CI95": [
+        0.067585986488543,
+        0.932414013511457
+      ],
+      "unknown_rejection_CI95": [
+        0.15811388300841897,
+        1
+      ],
+      "sensitivity_without_index_H01": {
+        "n": 3,
+        "high": 1,
+        "review": 2,
+        "strict_miss": 0.6666666666666666
+      }
+    }
+  },
+  "interpretation": "Both candidates identical on new holdout: 2/4 strict high alerts, 2/4 abstentions, zero low-risk releases; coverage 2/8, review 6/8. No proven gain versus R3 on same holdout; historical R3 2/2 misses came from a different population and cannot be used as paired comparison. Diagnostics show R3 would also alert on the two cases with explicitly promised return, so R4 new-meeting branch lacks independent validation. Candidate B policy-reference behavior untested in real heldout. Core strict miss 50%, fails <=10%; FPR unknown, no clean legitimate sample; cannot claim <=5%. Unknown cutoff rejection 2/2, too small for inference. Disputes reviewed, not flagged as scam. No recommendation to deploy.",
+  "next": "Stop threshold search until adequate independent same-sector real normal purchase evidence exists; collect consented redacted first-payment context (not active engagement), prioritize manual verification safety checklist, first-payment source quality, and review workload. R4 holdout consumed; no reusing as independent test. Preserve R3, R2, R1 and V0.2-R10. No paid service, no new runner, contact, registration or charge."
+}
