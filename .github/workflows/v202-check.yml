@@ -1,0 +1,88 @@
+name: V202 Scriptable interface simulation
+on:
+  push:
+    branches: [verify/pack64-v2-20261226]
+    paths: [.github/workflows/v202-check.yml]
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: |
+          node --input-type=module <<'NODE'
+          import fs from 'node:fs'
+          import assert from 'node:assert/strict'
+          const code=fs.readFileSync('v2/Pack64V202.js','utf8')
+          const engine=Function(code.split('// SCRIPTABLE ENTRY')[0]+';return Function(source+";return engine")()')()
+          const run=new (async()=>{}).constructor(code)
+          const map=new Map(), keys={set:(a,b)=>map.set(a,b),remove:a=>map.delete(a),get:a=>map.get(a),contains:a=>map.has(a)}
+          globalThis.window={crypto:globalThis.crypto,isSecureContext:true};let mode=4, notices=[],saved=[],queue=[],pin='',out=[]
+          Object.assign(globalThis,{Script:{complete(){}},Keychain:keys,FileManager:{local:()=>({temporaryDirectory:()=>"/tmp",joinPath:(d,f)=>d+"/"+f,writeString(){},fileExists:()=>true,remove(){},fileSize:()=>1,readString:p=>p})},
+           WebView:class{loadFile(){} loadHTML(){} evaluateJavaScript(src){return new Promise(completion=>Function('completion',src)(completion))}},
+           Alert:class{addAction(){} addCancelAction(){} addTextField(){} textFieldValue(){return pin} presentSheet(){return mode} presentAlert(){notices.push(this.title);return 0}},
+           DocumentPicker:{open:()=>[queue.shift()],exportString:s=>out.push(JSON.parse(s)),exportData:d=>{saved.push(d);return ['saved']}},
+           Data:{fromFile:p=>({toRawString:()=>p,toBase64String:()=>Buffer.from(p).toString('base64')}),fromBase64String:d=>d}})
+          await run();assert.equal(notices.pop(),'自检通过');assert.equal(map.size,1)
+          console.log('PASS offline probe and selftest in simulated Scriptable')
+          mode=0;queue=['test.mp4'];await run();assert.equal(out.length,1)
+          mode=1;queue=[JSON.stringify(out.pop())];await run();assert.equal(Buffer.from(saved.pop(),'base64').toString(),'test.mp4')
+          const pair=await engine({op:'key'});pin=pair.pin
+          mode=2;queue=[JSON.stringify({pub:pair.pub}),'test.zip'];await run()
+          let obj=await engine({op:'open',packs:out,priv:pair.priv})
+          let reply=JSON.stringify(await engine({op:'reply',...obj}))
+          mode=3;queue=[reply,reply];await run();assert.equal(Buffer.from(saved.pop(),'base64').toString(),'test.zip')
+          await run();assert.equal(saved.length,0);assert.equal(notices.pop(),'V2.0.2 · 12 文件选择')
+          console.log('PASS local save, cloud envelope, return save, replay after key removal rejected')
+          const normal=globalThis.WebView
+          globalThis.WebView=class extends normal{loadFile(){throw Error('not available')}}
+          mode=4;await run();assert.equal(notices.pop(),'自检通过')
+          window.isSecureContext=false;await run();assert.match(notices.pop(),/H-CTX/)
+          window.isSecureContext=true;window.crypto=null;await run();assert.match(notices.pop(),/H-API/)
+          window.crypto=globalThis.crypto
+          globalThis.WebView=class extends normal{evaluateJavaScript(src){return src.includes('engine(')?JSON.stringify({x:'bad'}):super.evaluateJavaScript(src)}}
+          await run();assert.match(notices.pop(),/F-HASH/)
+          console.log('PASS fallback, CTX, API, HASH')
+          NODE
+  webkit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 6
+    container: mcr.microsoft.com/playwright:v1.55.0-noble
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+          sparse-checkout: v2
+      - run: |
+          npm install --ignore-scripts --no-fund --no-audit playwright@1.55.0
+          node <<'NODE'
+          const fs=require('fs'),assert=require('assert/strict')
+          const code=fs.readFileSync('v2/Pack64V202.js','utf8')
+          const source=Function(code.split('// SCRIPTABLE ENTRY')[0]+';return source')()
+          const html=JSON.parse(code.match(/const html=(".*")/)[1])
+          fs.writeFileSync('/tmp/pk202.html',html)
+          ;(async()=>{
+            const browser=await require('playwright').webkit.launch()
+            try{
+              const page=await browser.newPage()
+              await page.route('https://**/*',route=>route.abort())
+              await page.goto('file:///tmp/pk202.html')
+              console.log('WEBKIT',browser.version(),await page.evaluate(()=>[isSecureContext,typeof crypto.subtle]))
+              const result=await page.evaluate('(async()=>{'+source+'\n'+
+               'const pair=await engine({op:"key"}),data="QUJD".repeat(8192);'+
+               'const {packs,secret}=await engine({op:"pack",type:"mp4",size:4096,split:true,data,pub:pair.pub,pin:pair.pin});'+
+               'const result=await engine({op:"open",packs:packs.filter(p=>p.slot!==1),priv:pair.priv});'+
+               'const reply=await engine({op:"reply",type:result.type,secret:result.secret,data:result.data});'+
+               'const back=await engine({op:"receive",reply,secret});return [back.data===data,result.fixed]})()')
+              assert.deepEqual(result,[true,[2,6]])
+              console.log('PASS WebKit file roundtrip',result)
+            }finally{await browser.close()}
+          })().catch(e=>{console.error(e.message.slice(0,160));process.exit(1)})
+          NODE
