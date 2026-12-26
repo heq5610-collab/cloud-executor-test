@@ -1,0 +1,440 @@
+{
+  "version": "Tianyan Anti-Fraud V0.2-R5",
+  "date": "2026-12-26",
+  "status": "SEALED_DEVELOPMENT_STABILITY_AUDIT_NO_PROMOTION",
+  "run_id": 51942403421,
+  "run_attempt": 1,
+  "job_id": 160595704474,
+  "workflow_head": "de11e4db22c1127d0b767d284d03e379b4540fb6",
+  "result_commit": "fa70dc1536038ae4b592ae3cf97d8b1ce9f96834",
+  "result_path": "tianyan-v02-r5/stability-result.json",
+  "result_git_blob": "6cf27996e977d3a562bf4b38a08f5d4698493165",
+  "source_sha256_reported": "cec194ca0185a973d9c339d7d83c43d80fb65b2efdcd5f5a7a12c80c85cae3e2",
+  "r3_split_manifest_reported": "54a081962654ed1ba6a7b5693a76ea340431401f8c90d99cae4ccbbf866a9cd4",
+  "independent_receipt_audit": {
+    "method": "read branch and immutable result commit via GitHub connector; compare exact content; inspect executed script; recalculate aggregate arithmetic, conservation, paired confusion, frozen threshold and tune metrics, tier and summary metrics without rerunning training",
+    "checks": 331,
+    "failed": [],
+    "limitations": "No raw data, score vectors or row manifests independently rehashed in this conversation; freeze SHA and split hashes are runner-reported; unsigned commit is not cryptographic signature; repeated evaluation groups may overlap across seeds."
+  },
+  "protocol": {
+    "scope": "repeated grouped development resampling only, not independent blind; evaluation groups may overlap across seeds",
+    "locked_r3_test_count": 2340,
+    "locked_r3_test_scored": false,
+    "development_rows": 13409,
+    "seeds": [
+      11,
+      29,
+      47
+    ],
+    "split": "65/15/20 deterministic group hash on development data",
+    "caps": [
+      0.01,
+      0.02,
+      0.05,
+      0.1
+    ],
+    "candidates": [
+      "B_word",
+      "E_hybrid",
+      "M_mean"
+    ],
+    "target": "exploratory screening miss <=10% with normal flag rate <=5%; high-risk+review, not confirmed fraud",
+    "software": {
+      "scikit_learn": "1.5.2",
+      "numpy": "1.26.4"
+    }
+  },
+  "summary": {
+    "B_word": {
+      "0.01": {
+        "miss_rates": [
+          0.31858407079646023,
+          0.22916666666666663,
+          0.2232142857142857
+        ],
+        "fprs": [
+          0.00798782807151008,
+          0.011549925484351714,
+          0.017857142857142856
+        ],
+        "mean_miss": 0.25698834105913754,
+        "max_miss": 0.31858407079646023,
+        "mean_fpr": 0.01246496547100155,
+        "max_fpr": 0.017857142857142856,
+        "all_target_met": false
+      },
+      "0.02": {
+        "miss_rates": [
+          0.22123893805309736,
+          0.1875,
+          0.1696428571428571
+        ],
+        "fprs": [
+          0.01901863826550019,
+          0.019001490312965722,
+          0.026379870129870128
+        ],
+        "mean_miss": 0.1927939317319848,
+        "max_miss": 0.22123893805309736,
+        "mean_fpr": 0.021466666236112014,
+        "max_fpr": 0.026379870129870128,
+        "all_target_met": false
+      },
+      "0.05": {
+        "miss_rates": [
+          0.1415929203539823,
+          0.11111111111111116,
+          0.0892857142857143
+        ],
+        "fprs": [
+          0.03195131228604032,
+          0.042846497764530554,
+          0.0633116883116883
+        ],
+        "mean_miss": 0.11399658191693592,
+        "max_miss": 0.1415929203539823,
+        "mean_fpr": 0.04603649945408639,
+        "max_fpr": 0.0633116883116883,
+        "all_target_met": false
+      },
+      "0.1": {
+        "miss_rates": [
+          0.08849557522123896,
+          0.09027777777777779,
+          0.0535714285714286
+        ],
+        "fprs": [
+          0.08634461772537086,
+          0.07377049180327869,
+          0.0945616883116883
+        ],
+        "mean_miss": 0.07744826052348179,
+        "max_miss": 0.09027777777777779,
+        "mean_fpr": 0.08489226594677929,
+        "max_fpr": 0.0945616883116883,
+        "all_target_met": false
+      },
+      "tiers_1_5": {
+        "mean_review_rate": 0.038428467984409374,
+        "mean_miss": 0.1139965819169359,
+        "worst_miss": 0.1415929203539823,
+        "mean_normal_flag_rate": 0.04603649945408639,
+        "max_normal_flag_rate": 0.0633116883116883,
+        "target_pass_seeds": 0
+      },
+      "tiers_1_10": {
+        "mean_review_rate": 0.0771598616974654,
+        "mean_miss": 0.07744826052348176,
+        "worst_miss": 0.09027777777777778,
+        "mean_normal_flag_rate": 0.08489226594677929,
+        "max_normal_flag_rate": 0.0945616883116883,
+        "target_pass_seeds": 0
+      }
+    },
+    "E_hybrid": {
+      "0.01": {
+        "miss_rates": [
+          0.3008849557522124,
+          0.3402777777777778,
+          0.2589285714285714
+        ],
+        "fprs": [
+          0.008748573602130088,
+          0.009687034277198211,
+          0.010551948051948052
+        ],
+        "mean_miss": 0.3000304349861872,
+        "max_miss": 0.3402777777777778,
+        "mean_fpr": 0.009662518643758783,
+        "max_fpr": 0.010551948051948052,
+        "all_target_met": false
+      },
+      "0.02": {
+        "miss_rates": [
+          0.17699115044247793,
+          0.2777777777777778,
+          0.1964285714285714
+        ],
+        "fprs": [
+          0.018257892734880182,
+          0.014903129657228018,
+          0.019886363636363636
+        ],
+        "mean_miss": 0.2170658332162757,
+        "max_miss": 0.2777777777777778,
+        "mean_fpr": 0.017682462009490613,
+        "max_fpr": 0.019886363636363636,
+        "all_target_met": false
+      },
+      "0.05": {
+        "miss_rates": [
+          0.10619469026548678,
+          0.13888888888888884,
+          0.1517857142857143
+        ],
+        "fprs": [
+          0.0399391403575504,
+          0.03353204172876304,
+          0.03814935064935065
+        ],
+        "mean_miss": 0.13228976448002996,
+        "max_miss": 0.1517857142857143,
+        "mean_fpr": 0.03720684424522136,
+        "max_fpr": 0.0399391403575504,
+        "all_target_met": false
+      },
+      "0.1": {
+        "miss_rates": [
+          0.053097345132743334,
+          0.04861111111111116,
+          0.0357142857142857
+        ],
+        "fprs": [
+          0.08596424496006086,
+          0.0853204172876304,
+          0.09253246753246754
+        ],
+        "mean_miss": 0.0458075806527134,
+        "max_miss": 0.053097345132743334,
+        "mean_fpr": 0.08793904326005293,
+        "max_fpr": 0.09253246753246754,
+        "all_target_met": false
+      },
+      "tiers_1_5": {
+        "mean_review_rate": 0.03395661711678596,
+        "mean_miss": 0.13228976448002996,
+        "worst_miss": 0.15178571428571427,
+        "mean_normal_flag_rate": 0.03720684424522136,
+        "max_normal_flag_rate": 0.0399391403575504,
+        "target_pass_seeds": 0
+      },
+      "tiers_1_10": {
+        "mean_review_rate": 0.08633328598839742,
+        "mean_miss": 0.0458075806527134,
+        "worst_miss": 0.05309734513274336,
+        "mean_normal_flag_rate": 0.08793904326005293,
+        "max_normal_flag_rate": 0.09253246753246754,
+        "target_pass_seeds": 0
+      }
+    },
+    "M_mean": {
+      "0.01": {
+        "miss_rates": [
+          0.3008849557522124,
+          0.23611111111111116,
+          0.2053571428571429
+        ],
+        "fprs": [
+          0.005325218714340053,
+          0.010059612518628911,
+          0.009334415584415584
+        ],
+        "mean_miss": 0.24745106990682217,
+        "max_miss": 0.3008849557522124,
+        "mean_fpr": 0.008239748939128183,
+        "max_fpr": 0.010059612518628911,
+        "all_target_met": false
+      },
+      "0.02": {
+        "miss_rates": [
+          0.19469026548672563,
+          0.19444444444444442,
+          0.1339285714285714
+        ],
+        "fprs": [
+          0.017116774438950173,
+          0.01676602086438152,
+          0.02556818181818182
+        ],
+        "mean_miss": 0.1743544271199138,
+        "max_miss": 0.19469026548672563,
+        "mean_fpr": 0.019816992373837838,
+        "max_fpr": 0.02556818181818182,
+        "all_target_met": false
+      },
+      "0.05": {
+        "miss_rates": [
+          0.08849557522123896,
+          0.06944444444444442,
+          0.0625
+        ],
+        "fprs": [
+          0.04488398630658045,
+          0.044709388971684055,
+          0.05762987012987013
+        ],
+        "mean_miss": 0.0734800065552278,
+        "max_miss": 0.08849557522123896,
+        "mean_fpr": 0.04907441513604488,
+        "max_fpr": 0.05762987012987013,
+        "all_target_met": false
+      },
+      "0.1": {
+        "miss_rates": [
+          0.06194690265486724,
+          0.02777777777777779,
+          0.0357142857142857
+        ],
+        "fprs": [
+          0.06276150627615062,
+          0.0823397913561848,
+          0.08238636363636363
+        ],
+        "mean_miss": 0.041812988715643574,
+        "max_miss": 0.06194690265486724,
+        "mean_fpr": 0.07582922042289969,
+        "max_fpr": 0.08238636363636363,
+        "all_target_met": false
+      },
+      "tiers_1_5": {
+        "mean_review_rate": 0.04682002706638142,
+        "mean_miss": 0.0734800065552278,
+        "worst_miss": 0.08849557522123894,
+        "mean_normal_flag_rate": 0.04907441513604488,
+        "max_normal_flag_rate": 0.05762987012987013,
+        "target_pass_seeds": 2
+      },
+      "tiers_1_10": {
+        "mean_review_rate": 0.07379186440260836,
+        "mean_miss": 0.041812988715643574,
+        "worst_miss": 0.061946902654867256,
+        "mean_normal_flag_rate": 0.07582922042289969,
+        "max_normal_flag_rate": 0.08238636363636363,
+        "target_pass_seeds": 0
+      }
+    }
+  },
+  "seed_results": [
+    {
+      "seed": 11,
+      "classes": {
+        "0": 2629,
+        "1": 113
+      },
+      "M": {
+        "high": 93,
+        "review": 128,
+        "pass": 2521,
+        "fraud_high": 79,
+        "fraud_review": 24,
+        "fraud_pass": 10,
+        "normal_high": 14,
+        "normal_review": 104,
+        "normal_pass": 2511,
+        "review_rate": 0.046681254558716266,
+        "miss_rate": 0.08849557522123894,
+        "normal_flag_rate": 0.04488398630658045,
+        "high_precision": 0.8494623655913979,
+        "target_met": true
+      },
+      "paired": {
+        "0.02": {
+          "both_catch": 84,
+          "B_only": 4,
+          "E_only": 9,
+          "both_miss": 16
+        },
+        "0.05": {
+          "both_catch": 90,
+          "B_only": 7,
+          "E_only": 11,
+          "both_miss": 5
+        }
+      }
+    },
+    {
+      "seed": 29,
+      "classes": {
+        "0": 2684,
+        "1": 144
+      },
+      "M": {
+        "high": 137,
+        "review": 117,
+        "pass": 2574,
+        "fraud_high": 110,
+        "fraud_review": 24,
+        "fraud_pass": 10,
+        "normal_high": 27,
+        "normal_review": 93,
+        "normal_pass": 2564,
+        "review_rate": 0.04137199434229137,
+        "miss_rate": 0.06944444444444445,
+        "normal_flag_rate": 0.044709388971684055,
+        "high_precision": 0.8029197080291971,
+        "target_met": true
+      },
+      "paired": {
+        "0.02": {
+          "both_catch": 97,
+          "B_only": 20,
+          "E_only": 7,
+          "both_miss": 20
+        },
+        "0.05": {
+          "both_catch": 115,
+          "B_only": 13,
+          "E_only": 9,
+          "both_miss": 7
+        }
+      }
+    },
+    {
+      "seed": 47,
+      "classes": {
+        "0": 2464,
+        "1": 112
+      },
+      "M": {
+        "high": 112,
+        "review": 135,
+        "pass": 2329,
+        "fraud_high": 89,
+        "fraud_review": 16,
+        "fraud_pass": 7,
+        "normal_high": 23,
+        "normal_review": 119,
+        "normal_pass": 2322,
+        "review_rate": 0.05240683229813665,
+        "miss_rate": 0.0625,
+        "normal_flag_rate": 0.05762987012987013,
+        "high_precision": 0.7946428571428571,
+        "target_met": false
+      },
+      "paired": {
+        "0.02": {
+          "both_catch": 83,
+          "B_only": 10,
+          "E_only": 7,
+          "both_miss": 12
+        },
+        "0.05": {
+          "both_catch": 93,
+          "B_only": 9,
+          "E_only": 2,
+          "both_miss": 8
+        }
+      }
+    }
+  ],
+  "decision": {
+    "best_exploratory": "M_mean tiers_1_5",
+    "target": "miss <= 0.10 and normal flag rate <= 0.05 on each evaluation split",
+    "passed_seeds": 2,
+    "failed_seed": 47,
+    "failed_seed_fpr": 0.05762987012987013,
+    "all_candidates_all_seeds_pass": false,
+    "promote": false,
+    "mother_version_changed": false,
+    "locked_test_reopened": false,
+    "cases": "Two driver recruitment cases remain unverified and excluded.",
+    "historical_11": "unreconciled without historical IDs",
+    "redaction": "regex masking only; no full anonymization claim",
+    "no_new_collection": true,
+    "no_active_contact": true,
+    "no_restart": true,
+    "public_repo_aggregate_only": true
+  },
+  "next_research": "If authorized, freeze a more conservative threshold-selection protocol on development data only; no further use of revealed R3 test as an independent blind test. Seek prospective independent evaluation only with separate authorization."
+}
