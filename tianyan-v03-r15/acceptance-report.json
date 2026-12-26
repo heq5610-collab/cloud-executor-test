@@ -1,0 +1,188 @@
+{
+  "version": "天眼·反诈 V0.3-R15",
+  "date": "2026-12-27",
+  "status": "PARTIAL_PASS_OFFLINE_PROTOTYPE_STRUCTURAL_AND_MOCK_UI",
+  "parent": "0ea1c7b91ce4cf550f302769c186997df5fcdca7",
+  "prior": [
+    {
+      "version": "R10",
+      "blob": "df57c37432c9fe547a38a636f528e3614d1fc766",
+      "sha256": "431b27b2a8b60b7c7b5eec628cf807895e67c49b3db7249e5f47e0ecef9cf093"
+    },
+    {
+      "version": "R11",
+      "blob": "93506584dcbc3f0e2c24ff2ed77ff09c7ce77158",
+      "sha256": "a7457f2b6baaab1e4654df8f8b7d15346b485bc9825e08e8aadd165315829867"
+    },
+    {
+      "version": "R12",
+      "blob": "fb4707b850118b5d2324405135d7e550392d66b5",
+      "sha256": "79d0444720da635c3fa8927b6d16823268514e5b238e4be99b0545a0b3f56e29"
+    },
+    {
+      "version": "R13",
+      "blob": "9744617ff70bbdfafdc79ad9f07c0474bb9b2ee9",
+      "sha256": "f4f1441a5a5cdd40b798af789d47e294ceb825ac6f107c154833abde5fde709b"
+    },
+    {
+      "version": "R14",
+      "blob": "667cb8e2f36ba5be3952776ad880c05cc182ba55",
+      "sha256": "ac29726e9c7e99b4d2cf15b9218282d34903cd693b868fd32d180788ab4ed1a2"
+    }
+  ],
+  "parent_seal_sha256": "7a41e87c10c15af852f977c886ba3ca3b2bee2ae6a0c29157158c3338f4776d6",
+  "parent_gate_sha256": "1b776df22d2bf5eb16024b562c3fb90ed96b0c1c66dec2b905d16f34e0e9c057",
+  "prototype": {
+    "commit": "3939cdd57bb97613036ea6ea16e87d97e3ed1273",
+    "path": "tianyan-v03-r15/tianyan-r15-offline.html",
+    "blob": "f997082427c5889ebceb84ca89a73d531116ea6f",
+    "sha256": "806e3120854c7108cf1a429438e40411defc4afed699ffd203968792b3513504",
+    "exact_readback": true,
+    "bytes": 21307
+  },
+  "review_corrections": [
+    "strict calendar/timezone/ordering/cutoff validation",
+    "manual-only scope and no independent authenticity claim",
+    "USCC checksums; contract, operator and prepayment payee distinguished; no settlement inference",
+    "one-time authorization scoped by human-confirmed identity, amount, service, consent, validity and non-revocation; renewal and technical authorization excluded",
+    "unknown official query or incomplete evidence remains review; user reported STOP conservatively advises pause",
+    "no network, persistent storage, raw file export or automated data collection"
+  ],
+  "checks": {
+    "structural_and_mock": [
+      {
+        "name": "strict invalid calendar",
+        "pass": true
+      },
+      {
+        "name": "unknown timezone",
+        "pass": true
+      },
+      {
+        "name": "invalid timezone offset",
+        "pass": true
+      },
+      {
+        "name": "no timezone",
+        "pass": true
+      },
+      {
+        "name": "valid UTC equivalent",
+        "pass": true
+      },
+      {
+        "name": "null fails closed",
+        "pass": true
+      },
+      {
+        "name": "missing id / role",
+        "pass": true
+      },
+      {
+        "name": "declared warning pause not fraud",
+        "pass": true
+      },
+      {
+        "name": "USCC valid checksum",
+        "pass": true
+      },
+      {
+        "name": "bad USCC rejected",
+        "pass": true
+      },
+      {
+        "name": "structural manual-only path not independently verified",
+        "pass": true
+      },
+      {
+        "name": "same-second excluded",
+        "pass": true
+      },
+      {
+        "name": "publication after observation",
+        "pass": true
+      },
+      {
+        "name": "future cutoff",
+        "pass": true
+      },
+      {
+        "name": "unexplained mismatch pauses",
+        "pass": true
+      },
+      {
+        "name": "renewal not first payment authorization",
+        "pass": true
+      },
+      {
+        "name": "absence lookup not no-hit",
+        "pass": true
+      },
+      {
+        "name": "alias not mapped",
+        "pass": true
+      },
+      {
+        "name": "missing digest",
+        "pass": true
+      },
+      {
+        "name": "HTML script matches core",
+        "pass": true
+      },
+      {
+        "name": "HTML syntax",
+        "pass": true
+      },
+      {
+        "name": "no external scripts/resources",
+        "pass": true
+      },
+      {
+        "name": "CSP disables connect and form",
+        "pass": true
+      },
+      {
+        "name": "no persistent storage or network API",
+        "pass": true
+      },
+      {
+        "name": "mock UI initial unknown",
+        "pass": true
+      },
+      {
+        "name": "mock UI assess missing",
+        "pass": true
+      },
+      {
+        "name": "mock UI input invalidates old result",
+        "pass": true
+      },
+      {
+        "name": "mock UI reset",
+        "pass": true
+      },
+      {
+        "name": "mock UI current time not confirmation",
+        "pass": true
+      }
+    ],
+    "passed": 29,
+    "total": 29,
+    "real_browser_rendered": false,
+    "real_ios_verified": false,
+    "webcrypto_execution_on_actual_local_file": false,
+    "actual_transaction_evidence_received": 0,
+    "blind_model_tests": 0,
+    "parameter_searches": 0
+  },
+  "limitations": [
+    "Local file hashing uses browser Web Crypto; actual browser/device file-hashing not tested in current executor failure",
+    "No OCR or live automated official data retrieval; user manually reads and supplies evidence. File digest is not evidence authenticity, and localHash/review flags are app-level declarations, not cryptographic proof of origin.",
+    "Positive path exercised only with synthetic structural fields; not real transactions or verified evidence.",
+    "No independent risk classification; scoped result only on user-reviewed fields; never asserts safe to pay.",
+    "Third-party authority is reviewed manually, not automatically established; personal data should be redacted by user first. Copies only generic conclusion."
+  ],
+  "constraints": "Existing GitHub independent branch; no paid services, no target interaction, no registration, payment, model test or mother-version change",
+  "resume": "Download HTML from repo and open in compatible browser; real device acceptance and actual user-authorized pre-existing anonymized case evidence required before operational release."
+}
