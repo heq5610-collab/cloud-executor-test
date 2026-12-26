@@ -1,0 +1,16 @@
+name: PK2 single synthetic ZIP session
+on:
+  push:
+    branches: [verify/phone-session-20261226-a]
+    paths: [.github/workflows/phone-once.yml]
+permissions:
+  contents: write
+jobs:
+  receive:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 64
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          ulimit -c 0
+          /usr/bin/python3 -I v2/receiver.py
