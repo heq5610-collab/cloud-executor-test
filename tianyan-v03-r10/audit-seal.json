@@ -1,0 +1,59 @@
+{
+  "version": "天眼·反诈 V0.3-R10",
+  "date": "2026-12-26",
+  "status": "PARTIAL_PASS_PROTOCOL_AND_TEMPORAL_AUDIT; NO_TRANSACTION_LEVEL_VALIDATION",
+  "parent": {
+    "commit": "6d7e513b7802f2941af5e5542120c8f21d587f94",
+    "registry_blob": "ca9dff6b154b23d6da2dbeddde283fef20d8d420",
+    "seal_blob": "c0ed093a7f363b72aa0ab74b0e4c4a36362c7c3e",
+    "registry_sha256_from_R9": "0b69b974013da9a1d672ba69f9773c3e344136c8f5895ee9604fa31b7e685fe9"
+  },
+  "registry": {
+    "path": "tianyan-v03-r10/prepayment-evidence-policy.json",
+    "commit": "75b66adb44b54ab2c80cfcbc6bf63fe54e7d886a",
+    "git_blob": "df57c37432c9fe547a38a636f528e3614d1fc766",
+    "bytes": 40511,
+    "sha256": "431b27b2a8b60b7c7b5eec628cf807895e67c49b3db7249e5f47e0ecef9cf093"
+  },
+  "counts": {
+    "historical_metadata": 81,
+    "channels": 8,
+    "live_public_query_interfaces_read": 2,
+    "target_queries": 0,
+    "target_transactions": 0,
+    "eligible_T0": 0,
+    "gold_normal": 0,
+    "case_tests": 0,
+    "parameter_searches": 0
+  },
+  "logic_audit": {
+    "type": "Exhaustive state-space consistency check of four-state deterministic rule only; not sample/model testing, no rates or accuracy.",
+    "combinations": 256,
+    "output_count": {
+      "PAUSE": 175,
+      "REVIEW_REJECT": 80,
+      "NO_SPECIFIC_ALERT": 1
+    },
+    "violations": 0,
+    "unknown_cannot_green": true,
+    "stop_precedence": true,
+    "invalid_state_rejected": true,
+    "malformed_structural_inputs": 8,
+    "malformed_all_rejected": true
+  },
+  "checks": {
+    "parent_sha256": true,
+    "registry_sha256": true,
+    "exact_readback": true,
+    "all_history_once": true,
+    "no_historical_eligible_T0": true,
+    "eight_channels_documented": true,
+    "no_target_queries": true,
+    "logic_states_checked": true,
+    "tests_zero": true
+  },
+  "registry_push_runs_observed": 0,
+  "limits": "Official guidelines and two public query interfaces checked; no target query, no private data, no target verdict. R9 81 metadata entries audited for known eligibility but no historical raw evidence reacquisition. All excluded from strict T0 evaluation, no gold; logic enumeration proves only rule consistency, not prediction quality. No live automation or production model change.",
+  "constraints": "No paid service, suspicious-site contact or direct visit, registration, payment, report, identity request, test order, or new third-party submissions. Only independent branch.",
+  "resume": "Freeze policy draft. With explicit user-provided, existing authorized redacted prepayment evidence (operator, payee display, terms and optionally authority lookup timestamp), perform actual transaction-specific passive evidence assessment; no mandatory contact, no payment; if missing, return unknown."
+}
