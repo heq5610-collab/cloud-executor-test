@@ -1,0 +1,1192 @@
+{
+  "version": "Tianyan Anti-Fraud V0.2-R8",
+  "date": "2026-12-26",
+  "status": "SEALED_DEVELOPMENT_ARCHITECTURE_AUDIT_NO_PROMOTION",
+  "run_id": 51949214504,
+  "run_attempt": 1,
+  "job_id": 160617104251,
+  "workflow_head": "3284695018b4b23d1301667fa112abc78cefdd22",
+  "result_commit": "e5b4071f25639fc17e8cf0e768081562f714218f",
+  "result_path": "tianyan-v02-r8/architecture-result.json",
+  "result_git_blob": "3b9c1d875d6b9655e7c3e5da66b7f58368ea7c51",
+  "script_git_blob": "7dadb2b229f52485149721eff73ee8f7851bb819",
+  "source_sha256_reported": "cec194ca0185a973d9c339d7d83c43d80fb65b2efdcd5f5a7a12c80c85cae3e2",
+  "r3_split_manifest_reported": "54a081962654ed1ba6a7b5693a76ea340431401f8c90d99cae4ccbbf866a9cd4",
+  "prior_r7_seal": "2d7a180551dde5ff1f9f9cd5983abb9de6240b7c",
+  "independent_receipt_audit": {
+    "checks": 2483,
+    "failed": [],
+    "method": "direct branch and immutable commit comparison, code/protocol review, recompute counts, confusion rates, tier, Wilson, thresholds and calibration consistency, summary, paired and intersection counts; R7 matched partitions, probability-quality receipts, thresholds and score digest identical",
+    "matched_R7_partitions": 4,
+    "limitations": [
+      "Raw dataset, row manifests, score vectors and freeze hashes not independently rehashed in this conversation; no model retraining. Brier/log loss/AP individual values runner reported and range/mean checked.",
+      "Six overlapping retrospective development splits, four already disclosed; not prospective or independent external blind.",
+      "Wilson calibration heuristic does not guarantee evaluation FPR, especially with grouped data.",
+      "Union overlap is descriptive, not a deployable validated decision rule. Model errors on repeated records may be counted more than once.",
+      "No private or individual data published. No unknown-risk external assessment."
+    ]
+  },
+  "protocol": {
+    "scope": "six retrospective grouped development resamplings: four matched R7 and two new partitions of same corpus; not external blind, groups may overlap across seeds",
+    "locked_r3_test_count": 2340,
+    "locked_r3_test_scored": false,
+    "development_rows": 13409,
+    "seeds": [
+      47,
+      101,
+      421,
+      587,
+      701,
+      907
+    ],
+    "matched_calibration": "same R7 group split, selection and calibration partition; feature fitting/training on fit, calibration and stack on selection, thresholds on calibration, evaluation labels opened after freeze",
+    "candidates": [
+      "A_R7C_reference",
+      "B_complement_NB",
+      "C_linear_SVM",
+      "D_SVD_tree",
+      "E_equal_architecture_fusion",
+      "F_regularized_architecture_stack"
+    ],
+    "policies": [
+      "empirical_5",
+      "wilson_5"
+    ],
+    "primary_policy": "wilson_5; conservative calibration heuristic, not deployment guarantee",
+    "target": "every evaluation split miss <= .10 and combined normal high+review <= .05",
+    "paired": "reference versus each candidate at matched policy, plus aggregate intersection among four individual architectures; no per-record text or identifiers",
+    "software": {
+      "scikit_learn": "1.5.2",
+      "numpy": "1.26.4"
+    }
+  },
+  "summary": {
+    "A_R7C_reference": {
+      "quality_mean": {
+        "brier": 0.015258452934685378,
+        "log_loss": 0.056873225617684715,
+        "average_precision": 0.8428838579324113
+      },
+      "policies": {
+        "empirical_5": {
+          "mean_miss": 0.0925941270741823,
+          "worst_miss": 0.139344262295082,
+          "mean_fpr": 0.05157378391629219,
+          "worst_fpr": 0.0616357171078625,
+          "mean_review_rate": 0.044204502590866994,
+          "mean_alert_rate": 0.09083474065946695,
+          "target_pass_seeds": 1,
+          "calibration_feasible_seeds": 6,
+          "all_target_met": false
+        },
+        "wilson_5": {
+          "mean_miss": 0.11022866631264416,
+          "worst_miss": 0.14018691588785048,
+          "mean_fpr": 0.03929868826888729,
+          "worst_fpr": 0.04991883116883117,
+          "mean_review_rate": 0.03166534225169582,
+          "mean_alert_rate": 0.07829558032029578,
+          "target_pass_seeds": 2,
+          "calibration_feasible_seeds": 6,
+          "all_target_met": false
+        }
+      }
+    },
+    "B_complement_NB": {
+      "quality_mean": {
+        "brier": 0.03237843481266412,
+        "log_loss": 0.12326810262884473,
+        "average_precision": 0.4724442755776835
+      },
+      "policies": {
+        "empirical_5": {
+          "mean_miss": 0.4628079337271733,
+          "worst_miss": 0.5135135135135135,
+          "mean_fpr": 0.046100574672264714,
+          "worst_fpr": 0.06335017489312086,
+          "mean_review_rate": 0.04535742614882423,
+          "mean_alert_rate": 0.06848444933796462,
+          "target_pass_seeds": 0,
+          "calibration_feasible_seeds": 6,
+          "all_target_met": false
+        },
+        "wilson_5": {
+          "mean_miss": 0.5139665014965905,
+          "worst_miss": 0.6147540983606558,
+          "mean_fpr": 0.040873634644142974,
+          "worst_fpr": 0.054411193159735714,
+          "mean_review_rate": 0.0379709445712512,
+          "mean_alert_rate": 0.06109796776039159,
+          "target_pass_seeds": 0,
+          "calibration_feasible_seeds": 6,
+          "all_target_met": false
+        }
+      }
+    },
+    "C_linear_SVM": {
+      "quality_mean": {
+        "brier": 0.013433671646421294,
+        "log_loss": 0.05280469983740011,
+        "average_precision": 0.8661095019583392
+      },
+      "policies": {
+        "empirical_5": {
+          "mean_miss": 0.08477853841651457,
+          "worst_miss": 0.12380952380952381,
+          "mean_fpr": 0.055340425718026165,
+          "worst_fpr": 0.07822994863690241,
+          "mean_review_rate": 0.05040139360967746,
+          "mean_alert_rate": 0.09470763425333735,
+          "target_pass_seeds": 1,
+          "calibration_feasible_seeds": 6,
+          "all_target_met": false
+        },
+        "wilson_5": {
+          "mean_miss": 0.09831623334996109,
+          "worst_miss": 0.139344262295082,
+          "mean_fpr": 0.04340440635086034,
+          "worst_fpr": 0.052759740259740256,
+          "mean_review_rate": 0.03840569228847305,
+          "mean_alert_rate": 0.08271193293213296,
+          "target_pass_seeds": 2,
+          "calibration_feasible_seeds": 6,
+          "all_target_met": false
+        }
+      }
+    },
+    "D_SVD_tree": {
+      "quality_mean": {
+        "brier": 0.020883019441914143,
+        "log_loss": 0.07536934717804362,
+        "average_precision": 0.7568132552187322
+      },
+      "policies": {
+        "empirical_5": {
+          "mean_miss": 0.20139364775266402,
+          "worst_miss": 0.2622950819672131,
+          "mean_fpr": 0.03962898289891442,
+          "worst_fpr": 0.052285050348567,
+          "mean_review_rate": 0.03667563461294173,
+          "mean_alert_rate": 0.07438422284538747,
+          "target_pass_seeds": 0,
+          "calibration_feasible_seeds": 6,
+          "all_target_met": false
+        },
+        "wilson_5": {
+          "mean_miss": 0.20741556586570362,
+          "worst_miss": 0.2622950819672131,
+          "mean_fpr": 0.037638138709744605,
+          "worst_fpr": 0.052285050348567,
+          "mean_review_rate": 0.034512867633611215,
+          "mean_alert_rate": 0.07222145586605697,
+          "target_pass_seeds": 0,
+          "calibration_feasible_seeds": 6,
+          "all_target_met": false
+        }
+      }
+    },
+    "E_equal_architecture_fusion": {
+      "quality_mean": {
+        "brier": 0.015922849482571465,
+        "log_loss": 0.06236875958791414,
+        "average_precision": 0.8487101027213271
+      },
+      "policies": {
+        "empirical_5": {
+          "mean_miss": 0.12625234928249815,
+          "worst_miss": 0.2213114754098361,
+          "mean_fpr": 0.03755210648774042,
+          "worst_fpr": 0.05658198614318707,
+          "mean_review_rate": 0.02959309026358553,
+          "mean_alert_rate": 0.07589006955330345,
+          "target_pass_seeds": 1,
+          "calibration_feasible_seeds": 6,
+          "all_target_met": false
+        },
+        "wilson_5": {
+          "mean_miss": 0.15265842825867057,
+          "worst_miss": 0.2213114754098361,
+          "mean_fpr": 0.02842906278449302,
+          "worst_fpr": 0.03308964986533282,
+          "mean_review_rate": 0.019638648616076854,
+          "mean_alert_rate": 0.06593562790579478,
+          "target_pass_seeds": 0,
+          "calibration_feasible_seeds": 6,
+          "all_target_met": false
+        }
+      }
+    },
+    "F_regularized_architecture_stack": {
+      "quality_mean": {
+        "brier": 0.01439196603096019,
+        "log_loss": 0.054416640620937935,
+        "average_precision": 0.8588946535266256
+      },
+      "policies": {
+        "empirical_5": {
+          "mean_miss": 0.09349201469088904,
+          "worst_miss": 0.1428571428571429,
+          "mean_fpr": 0.04793420502662916,
+          "worst_fpr": 0.05491900434610826,
+          "mean_review_rate": 0.042252925859888,
+          "mean_alert_rate": 0.08729973862615635,
+          "target_pass_seeds": 2,
+          "calibration_feasible_seeds": 6,
+          "all_target_met": false
+        },
+        "wilson_5": {
+          "mean_miss": 0.13561675891675115,
+          "worst_miss": 0.2213114754098361,
+          "mean_fpr": 0.03276133862485025,
+          "worst_fpr": 0.04667207792207792,
+          "mean_review_rate": 0.025779869772193115,
+          "mean_alert_rate": 0.07082668253846146,
+          "target_pass_seeds": 1,
+          "calibration_feasible_seeds": 6,
+          "all_target_met": false
+        }
+      }
+    }
+  },
+  "eval_details": [
+    {
+      "seed": 47,
+      "eval": 2576,
+      "classes": {
+        "0": 2464,
+        "1": 112
+      },
+      "candidates": {
+        "A_R7C_reference": {
+          "empirical_5": {
+            "miss": 0.0803571428571429,
+            "fpr": 0.04991883116883117,
+            "review": 0.04231366459627329,
+            "alert": 0.08773291925465838,
+            "fp": 123,
+            "fn": 9,
+            "passed": true
+          },
+          "wilson_5": {
+            "miss": 0.0803571428571429,
+            "fpr": 0.04991883116883117,
+            "review": 0.04231366459627329,
+            "alert": 0.08773291925465838,
+            "fp": 123,
+            "fn": 9,
+            "passed": true
+          }
+        },
+        "B_complement_NB": {
+          "empirical_5": {
+            "miss": 0.4553571428571429,
+            "fpr": 0.04667207792207792,
+            "review": 0.040372670807453416,
+            "alert": 0.06832298136645963,
+            "fp": 115,
+            "fn": 51,
+            "passed": false
+          },
+          "wilson_5": {
+            "miss": 0.4553571428571429,
+            "fpr": 0.04667207792207792,
+            "review": 0.040372670807453416,
+            "alert": 0.06832298136645963,
+            "fp": 115,
+            "fn": 51,
+            "passed": false
+          }
+        },
+        "C_linear_SVM": {
+          "empirical_5": {
+            "miss": 0.0714285714285714,
+            "fpr": 0.052759740259740256,
+            "review": 0.04231366459627329,
+            "alert": 0.09083850931677019,
+            "fp": 130,
+            "fn": 8,
+            "passed": false
+          },
+          "wilson_5": {
+            "miss": 0.0714285714285714,
+            "fpr": 0.052759740259740256,
+            "review": 0.04231366459627329,
+            "alert": 0.09083850931677019,
+            "fp": 130,
+            "fn": 8,
+            "passed": false
+          }
+        },
+        "D_SVD_tree": {
+          "empirical_5": {
+            "miss": 0.2053571428571429,
+            "fpr": 0.04748376623376623,
+            "review": 0.032220496894409936,
+            "alert": 0.07996894409937888,
+            "fp": 117,
+            "fn": 23,
+            "passed": false
+          },
+          "wilson_5": {
+            "miss": 0.2321428571428571,
+            "fpr": 0.03977272727272727,
+            "review": 0.023680124223602484,
+            "alert": 0.07142857142857142,
+            "fp": 98,
+            "fn": 26,
+            "passed": false
+          }
+        },
+        "E_equal_architecture_fusion": {
+          "empirical_5": {
+            "miss": 0.125,
+            "fpr": 0.03206168831168831,
+            "review": 0.011645962732919254,
+            "alert": 0.0687111801242236,
+            "fp": 79,
+            "fn": 14,
+            "passed": false
+          },
+          "wilson_5": {
+            "miss": 0.125,
+            "fpr": 0.03206168831168831,
+            "review": 0.011645962732919254,
+            "alert": 0.0687111801242236,
+            "fp": 79,
+            "fn": 14,
+            "passed": false
+          }
+        },
+        "F_regularized_architecture_stack": {
+          "empirical_5": {
+            "miss": 0.0803571428571429,
+            "fpr": 0.048295454545454544,
+            "review": 0.031055900621118012,
+            "alert": 0.08618012422360248,
+            "fp": 119,
+            "fn": 9,
+            "passed": true
+          },
+          "wilson_5": {
+            "miss": 0.0892857142857143,
+            "fpr": 0.04667207792207792,
+            "review": 0.029114906832298136,
+            "alert": 0.08423913043478261,
+            "fp": 115,
+            "fn": 10,
+            "passed": true
+          }
+        }
+      }
+    },
+    {
+      "seed": 101,
+      "eval": 2704,
+      "classes": {
+        "0": 2582,
+        "1": 122
+      },
+      "candidates": {
+        "A_R7C_reference": {
+          "empirical_5": {
+            "miss": 0.139344262295082,
+            "fpr": 0.04376452362509682,
+            "review": 0.029955621301775148,
+            "alert": 0.08062130177514792,
+            "fp": 113,
+            "fn": 17,
+            "passed": false
+          },
+          "wilson_5": {
+            "miss": 0.139344262295082,
+            "fpr": 0.04376452362509682,
+            "review": 0.029955621301775148,
+            "alert": 0.08062130177514792,
+            "fp": 113,
+            "fn": 17,
+            "passed": false
+          }
+        },
+        "B_complement_NB": {
+          "empirical_5": {
+            "miss": 0.4508196721311475,
+            "fpr": 0.048799380325329204,
+            "review": 0.06878698224852071,
+            "alert": 0.07137573964497042,
+            "fp": 126,
+            "fn": 55,
+            "passed": false
+          },
+          "wilson_5": {
+            "miss": 0.6147540983606558,
+            "fpr": 0.03292021688613478,
+            "review": 0.046227810650887574,
+            "alert": 0.04881656804733728,
+            "fp": 85,
+            "fn": 75,
+            "passed": false
+          }
+        },
+        "C_linear_SVM": {
+          "empirical_5": {
+            "miss": 0.10655737704918034,
+            "fpr": 0.06506584043377227,
+            "review": 0.059911242603550297,
+            "alert": 0.10244082840236686,
+            "fp": 168,
+            "fn": 13,
+            "passed": false
+          },
+          "wilson_5": {
+            "miss": 0.139344262295082,
+            "fpr": 0.05151045701006971,
+            "review": 0.045488165680473376,
+            "alert": 0.08801775147928995,
+            "fp": 133,
+            "fn": 17,
+            "passed": false
+          }
+        },
+        "D_SVD_tree": {
+          "empirical_5": {
+            "miss": 0.2622950819672131,
+            "fpr": 0.052285050348567,
+            "review": 0.05140532544378698,
+            "alert": 0.08321005917159763,
+            "fp": 135,
+            "fn": 32,
+            "passed": false
+          },
+          "wilson_5": {
+            "miss": 0.2622950819672131,
+            "fpr": 0.052285050348567,
+            "review": 0.05140532544378698,
+            "alert": 0.08321005917159763,
+            "fp": 135,
+            "fn": 32,
+            "passed": false
+          }
+        },
+        "E_equal_architecture_fusion": {
+          "empirical_5": {
+            "miss": 0.2213114754098361,
+            "fpr": 0.022075910147172733,
+            "review": 0.016272189349112426,
+            "alert": 0.05621301775147929,
+            "fp": 57,
+            "fn": 27,
+            "passed": false
+          },
+          "wilson_5": {
+            "miss": 0.2213114754098361,
+            "fpr": 0.022075910147172733,
+            "review": 0.016272189349112426,
+            "alert": 0.05621301775147929,
+            "fp": 57,
+            "fn": 27,
+            "passed": false
+          }
+        },
+        "F_regularized_architecture_stack": {
+          "empirical_5": {
+            "miss": 0.1311475409836066,
+            "fpr": 0.04453911696359411,
+            "review": 0.04400887573964497,
+            "alert": 0.08173076923076923,
+            "fp": 115,
+            "fn": 16,
+            "passed": false
+          },
+          "wilson_5": {
+            "miss": 0.2213114754098361,
+            "fpr": 0.022075910147172733,
+            "review": 0.01849112426035503,
+            "alert": 0.05621301775147929,
+            "fp": 57,
+            "fn": 27,
+            "passed": false
+          }
+        }
+      }
+    },
+    {
+      "seed": 421,
+      "eval": 2679,
+      "classes": {
+        "0": 2531,
+        "1": 148
+      },
+      "candidates": {
+        "A_R7C_reference": {
+          "empirical_5": {
+            "miss": 0.08108108108108103,
+            "fpr": 0.0616357171078625,
+            "review": 0.05524449421425905,
+            "alert": 0.10899589399029488,
+            "fp": 156,
+            "fn": 12,
+            "passed": false
+          },
+          "wilson_5": {
+            "miss": 0.1283783783783784,
+            "fpr": 0.03476886606084552,
+            "review": 0.02724897349757372,
+            "alert": 0.08100037327360955,
+            "fp": 88,
+            "fn": 19,
+            "passed": false
+          }
+        },
+        "B_complement_NB": {
+          "empirical_5": {
+            "miss": 0.5135135135135135,
+            "fpr": 0.030422757803239827,
+            "review": 0.022396416573348264,
+            "alert": 0.055617767823814855,
+            "fp": 77,
+            "fn": 76,
+            "passed": false
+          },
+          "wilson_5": {
+            "miss": 0.5135135135135135,
+            "fpr": 0.030422757803239827,
+            "review": 0.022396416573348264,
+            "alert": 0.055617767823814855,
+            "fp": 77,
+            "fn": 76,
+            "passed": false
+          }
+        },
+        "C_linear_SVM": {
+          "empirical_5": {
+            "miss": 0.09459459459459463,
+            "fpr": 0.07822994863690241,
+            "review": 0.0757745427398283,
+            "alert": 0.12392683837252706,
+            "fp": 198,
+            "fn": 14,
+            "passed": false
+          },
+          "wilson_5": {
+            "miss": 0.11486486486486491,
+            "fpr": 0.043461082576056895,
+            "review": 0.04180664427025009,
+            "alert": 0.08995893990294886,
+            "fp": 110,
+            "fn": 17,
+            "passed": false
+          }
+        },
+        "D_SVD_tree": {
+          "empirical_5": {
+            "miss": 0.2432432432432432,
+            "fpr": 0.022915843540102725,
+            "review": 0.017170586039567004,
+            "alert": 0.06345651362448675,
+            "fp": 58,
+            "fn": 36,
+            "passed": false
+          },
+          "wilson_5": {
+            "miss": 0.2432432432432432,
+            "fpr": 0.022915843540102725,
+            "review": 0.017170586039567004,
+            "alert": 0.06345651362448675,
+            "fp": 58,
+            "fn": 36,
+            "passed": false
+          }
+        },
+        "E_equal_architecture_fusion": {
+          "empirical_5": {
+            "miss": 0.08108108108108103,
+            "fpr": 0.04543658632951403,
+            "review": 0.03732736095558044,
+            "alert": 0.0936916759985069,
+            "fp": 115,
+            "fn": 12,
+            "passed": true
+          },
+          "wilson_5": {
+            "miss": 0.15540540540540537,
+            "fpr": 0.027261951797708416,
+            "review": 0.01605076521089959,
+            "alert": 0.07241508025382605,
+            "fp": 69,
+            "fn": 23,
+            "passed": false
+          }
+        },
+        "F_regularized_architecture_stack": {
+          "empirical_5": {
+            "miss": 0.10135135135135132,
+            "fpr": 0.05491900434610826,
+            "review": 0.04740574841358716,
+            "alert": 0.1015304217991788,
+            "fp": 139,
+            "fn": 15,
+            "passed": false
+          },
+          "wilson_5": {
+            "miss": 0.1283783783783784,
+            "fpr": 0.03832477281706835,
+            "review": 0.030235162374020158,
+            "alert": 0.0843598357596118,
+            "fp": 97,
+            "fn": 19,
+            "passed": false
+          }
+        }
+      }
+    },
+    {
+      "seed": 587,
+      "eval": 2705,
+      "classes": {
+        "0": 2598,
+        "1": 107
+      },
+      "candidates": {
+        "A_R7C_reference": {
+          "empirical_5": {
+            "miss": 0.10280373831775702,
+            "fpr": 0.05157813702848345,
+            "review": 0.05619223659889094,
+            "alert": 0.08502772643253234,
+            "fp": 134,
+            "fn": 11,
+            "passed": false
+          },
+          "wilson_5": {
+            "miss": 0.14018691588785048,
+            "fpr": 0.026558891454965358,
+            "review": 0.030683918669131238,
+            "alert": 0.059519408502772646,
+            "fp": 69,
+            "fn": 15,
+            "passed": false
+          }
+        },
+        "B_complement_NB": {
+          "empirical_5": {
+            "miss": 0.4112149532710281,
+            "fpr": 0.046189376443418015,
+            "review": 0.03031423290203327,
+            "alert": 0.06765249537892791,
+            "fp": 120,
+            "fn": 44,
+            "passed": false
+          },
+          "wilson_5": {
+            "miss": 0.44859813084112155,
+            "fpr": 0.03964588144726713,
+            "review": 0.02255083179297597,
+            "alert": 0.05988909426987061,
+            "fp": 103,
+            "fn": 48,
+            "passed": false
+          }
+        },
+        "C_linear_SVM": {
+          "empirical_5": {
+            "miss": 0.08411214953271029,
+            "fpr": 0.03579676674364896,
+            "review": 0.039186691312384475,
+            "alert": 0.07060998151571164,
+            "fp": 93,
+            "fn": 9,
+            "passed": true
+          },
+          "wilson_5": {
+            "miss": 0.08411214953271029,
+            "fpr": 0.03579676674364896,
+            "review": 0.039186691312384475,
+            "alert": 0.07060998151571164,
+            "fp": 93,
+            "fn": 9,
+            "passed": true
+          }
+        },
+        "D_SVD_tree": {
+          "empirical_5": {
+            "miss": 0.16822429906542058,
+            "fpr": 0.045804464973056194,
+            "review": 0.04990757855822551,
+            "alert": 0.07689463955637708,
+            "fp": 119,
+            "fn": 18,
+            "passed": false
+          },
+          "wilson_5": {
+            "miss": 0.17757009345794394,
+            "fpr": 0.04157043879907621,
+            "review": 0.04547134935304991,
+            "alert": 0.07245841035120149,
+            "fp": 108,
+            "fn": 19,
+            "passed": false
+          }
+        },
+        "E_equal_architecture_fusion": {
+          "empirical_5": {
+            "miss": 0.08411214953271029,
+            "fpr": 0.05658198614318707,
+            "review": 0.06247689463955638,
+            "alert": 0.09057301293900184,
+            "fp": 147,
+            "fn": 9,
+            "passed": false
+          },
+          "wilson_5": {
+            "miss": 0.16822429906542058,
+            "fpr": 0.02771362586605081,
+            "review": 0.031423290203327174,
+            "alert": 0.059519408502772646,
+            "fp": 72,
+            "fn": 18,
+            "passed": false
+          }
+        },
+        "F_regularized_architecture_stack": {
+          "empirical_5": {
+            "miss": 0.08411214953271029,
+            "fpr": 0.049653579676674366,
+            "review": 0.05730129390018484,
+            "alert": 0.08391866913123845,
+            "fp": 129,
+            "fn": 9,
+            "passed": true
+          },
+          "wilson_5": {
+            "miss": 0.11214953271028039,
+            "fpr": 0.03233256351039261,
+            "review": 0.03955637707948244,
+            "alert": 0.06617375231053604,
+            "fp": 84,
+            "fn": 12,
+            "passed": false
+          }
+        }
+      }
+    },
+    {
+      "seed": 701,
+      "eval": 2715,
+      "classes": {
+        "0": 2573,
+        "1": 142
+      },
+      "candidates": {
+        "A_R7C_reference": {
+          "empirical_5": {
+            "miss": 0.028169014084507005,
+            "fpr": 0.05829770695685969,
+            "review": 0.05156537753222836,
+            "alert": 0.10607734806629834,
+            "fp": 150,
+            "fn": 4,
+            "passed": false
+          },
+          "wilson_5": {
+            "miss": 0.04929577464788737,
+            "fpr": 0.03653322969296541,
+            "review": 0.02983425414364641,
+            "alert": 0.0843462246777164,
+            "fp": 94,
+            "fn": 7,
+            "passed": true
+          }
+        },
+        "B_complement_NB": {
+          "empirical_5": {
+            "miss": 0.45070422535211263,
+            "fpr": 0.06335017489312086,
+            "review": 0.07440147329650092,
+            "alert": 0.08876611418047882,
+            "fp": 163,
+            "fn": 64,
+            "passed": false
+          },
+          "wilson_5": {
+            "miss": 0.556338028169014,
+            "fpr": 0.054411193159735714,
+            "review": 0.060405156537753225,
+            "alert": 0.07476979742173112,
+            "fp": 140,
+            "fn": 79,
+            "passed": false
+          }
+        },
+        "C_linear_SVM": {
+          "empirical_5": {
+            "miss": 0.028169014084507005,
+            "fpr": 0.05363389040031092,
+            "review": 0.05082872928176796,
+            "alert": 0.10165745856353592,
+            "fp": 138,
+            "fn": 4,
+            "passed": false
+          },
+          "wilson_5": {
+            "miss": 0.05633802816901412,
+            "fpr": 0.033035367275553826,
+            "review": 0.02983425414364641,
+            "alert": 0.08066298342541436,
+            "fp": 85,
+            "fn": 8,
+            "passed": true
+          }
+        },
+        "D_SVD_tree": {
+          "empirical_5": {
+            "miss": 0.11971830985915488,
+            "fpr": 0.04119704624951419,
+            "review": 0.043462246777163906,
+            "alert": 0.08508287292817679,
+            "fp": 106,
+            "fn": 17,
+            "passed": false
+          },
+          "wilson_5": {
+            "miss": 0.11971830985915488,
+            "fpr": 0.04119704624951419,
+            "review": 0.043462246777163906,
+            "alert": 0.08508287292817679,
+            "fp": 106,
+            "fn": 17,
+            "passed": false
+          }
+        },
+        "E_equal_architecture_fusion": {
+          "empirical_5": {
+            "miss": 0.11267605633802813,
+            "fpr": 0.028371550719005052,
+            "review": 0.022099447513812154,
+            "alert": 0.07329650092081032,
+            "fp": 73,
+            "fn": 16,
+            "passed": false
+          },
+          "wilson_5": {
+            "miss": 0.11267605633802813,
+            "fpr": 0.028371550719005052,
+            "review": 0.022099447513812154,
+            "alert": 0.07329650092081032,
+            "fp": 73,
+            "fn": 16,
+            "passed": false
+          }
+        },
+        "F_regularized_architecture_stack": {
+          "empirical_5": {
+            "miss": 0.021126760563380254,
+            "fpr": 0.05479984453944812,
+            "review": 0.053775322283609574,
+            "alert": 0.10313075506445672,
+            "fp": 141,
+            "fn": 3,
+            "passed": false
+          },
+          "wilson_5": {
+            "miss": 0.11971830985915488,
+            "fpr": 0.021764477263894286,
+            "review": 0.01731123388581952,
+            "alert": 0.06666666666666667,
+            "fp": 56,
+            "fn": 17,
+            "passed": false
+          }
+        }
+      }
+    },
+    {
+      "seed": 907,
+      "eval": 2704,
+      "classes": {
+        "0": 2599,
+        "1": 105
+      },
+      "candidates": {
+        "A_R7C_reference": {
+          "empirical_5": {
+            "miss": 0.12380952380952381,
+            "fpr": 0.04424778761061947,
+            "review": 0.029955621301775148,
+            "alert": 0.07655325443786982,
+            "fp": 115,
+            "fn": 13,
+            "passed": false
+          },
+          "wilson_5": {
+            "miss": 0.12380952380952381,
+            "fpr": 0.04424778761061947,
+            "review": 0.029955621301775148,
+            "alert": 0.07655325443786982,
+            "fp": 115,
+            "fn": 13,
+            "passed": false
+          }
+        },
+        "B_complement_NB": {
+          "empirical_5": {
+            "miss": 0.49523809523809526,
+            "fpr": 0.04116968064640246,
+            "review": 0.03587278106508876,
+            "alert": 0.05917159763313609,
+            "fp": 107,
+            "fn": 52,
+            "passed": false
+          },
+          "wilson_5": {
+            "miss": 0.49523809523809526,
+            "fpr": 0.04116968064640246,
+            "review": 0.03587278106508876,
+            "alert": 0.05917159763313609,
+            "fp": 107,
+            "fn": 52,
+            "passed": false
+          }
+        },
+        "C_linear_SVM": {
+          "empirical_5": {
+            "miss": 0.12380952380952381,
+            "fpr": 0.046556367833782225,
+            "review": 0.03439349112426036,
+            "alert": 0.07877218934911243,
+            "fp": 121,
+            "fn": 13,
+            "passed": false
+          },
+          "wilson_5": {
+            "miss": 0.12380952380952381,
+            "fpr": 0.04386302424009234,
+            "review": 0.031804733727810654,
+            "alert": 0.07618343195266272,
+            "fp": 114,
+            "fn": 13,
+            "passed": false
+          }
+        },
+        "D_SVD_tree": {
+          "empirical_5": {
+            "miss": 0.20952380952380956,
+            "fpr": 0.028087726048480186,
+            "review": 0.025887573964497042,
+            "alert": 0.057692307692307696,
+            "fp": 73,
+            "fn": 22,
+            "passed": false
+          },
+          "wilson_5": {
+            "miss": 0.20952380952380956,
+            "fpr": 0.028087726048480186,
+            "review": 0.025887573964497042,
+            "alert": 0.057692307692307696,
+            "fp": 73,
+            "fn": 22,
+            "passed": false
+          }
+        },
+        "E_equal_architecture_fusion": {
+          "empirical_5": {
+            "miss": 0.1333333333333333,
+            "fpr": 0.04078491727587533,
+            "review": 0.027736686390532544,
+            "alert": 0.07285502958579881,
+            "fp": 106,
+            "fn": 14,
+            "passed": false
+          },
+          "wilson_5": {
+            "miss": 0.1333333333333333,
+            "fpr": 0.03308964986533282,
+            "review": 0.020340236686390532,
+            "alert": 0.0654585798816568,
+            "fp": 86,
+            "fn": 14,
+            "passed": false
+          }
+        },
+        "F_regularized_architecture_stack": {
+          "empirical_5": {
+            "miss": 0.1428571428571429,
+            "fpr": 0.035398230088495575,
+            "review": 0.019970414201183433,
+            "alert": 0.0673076923076923,
+            "fp": 92,
+            "fn": 15,
+            "passed": false
+          },
+          "wilson_5": {
+            "miss": 0.1428571428571429,
+            "fpr": 0.035398230088495575,
+            "review": 0.019970414201183433,
+            "alert": 0.0673076923076923,
+            "fp": 92,
+            "fn": 15,
+            "passed": false
+          }
+        }
+      }
+    }
+  ],
+  "paired_counts_evaluation_instances_not_unique": {
+    "empirical_5": {
+      "B_complement_NB": {
+        "both_catch": 389,
+        "reference_only": 281,
+        "candidate_only": 5,
+        "both_miss": 61,
+        "normal_both_flag": 152,
+        "normal_reference_only": 639,
+        "normal_candidate_only": 556
+      },
+      "C_linear_SVM": {
+        "both_catch": 660,
+        "reference_only": 10,
+        "candidate_only": 15,
+        "both_miss": 51,
+        "normal_both_flag": 617,
+        "normal_reference_only": 174,
+        "normal_candidate_only": 231
+      },
+      "D_SVD_tree": {
+        "both_catch": 572,
+        "reference_only": 98,
+        "candidate_only": 16,
+        "both_miss": 50,
+        "normal_both_flag": 370,
+        "normal_reference_only": 421,
+        "normal_candidate_only": 238
+      },
+      "E_equal_architecture_fusion": {
+        "both_catch": 637,
+        "reference_only": 33,
+        "candidate_only": 7,
+        "both_miss": 59,
+        "normal_both_flag": 452,
+        "normal_reference_only": 339,
+        "normal_candidate_only": 125
+      },
+      "F_regularized_architecture_stack": {
+        "both_catch": 662,
+        "reference_only": 8,
+        "candidate_only": 7,
+        "both_miss": 59,
+        "normal_both_flag": 661,
+        "normal_reference_only": 130,
+        "normal_candidate_only": 74
+      }
+    },
+    "wilson_5": {
+      "B_complement_NB": {
+        "both_catch": 349,
+        "reference_only": 307,
+        "candidate_only": 6,
+        "both_miss": 74,
+        "normal_both_flag": 118,
+        "normal_reference_only": 484,
+        "normal_candidate_only": 509
+      },
+      "C_linear_SVM": {
+        "both_catch": 649,
+        "reference_only": 7,
+        "candidate_only": 15,
+        "both_miss": 65,
+        "normal_both_flag": 475,
+        "normal_reference_only": 127,
+        "normal_candidate_only": 190
+      },
+      "D_SVD_tree": {
+        "both_catch": 562,
+        "reference_only": 94,
+        "candidate_only": 22,
+        "both_miss": 58,
+        "normal_both_flag": 297,
+        "normal_reference_only": 305,
+        "normal_candidate_only": 281
+      },
+      "E_equal_architecture_fusion": {
+        "both_catch": 622,
+        "reference_only": 34,
+        "candidate_only": 2,
+        "both_miss": 78,
+        "normal_both_flag": 357,
+        "normal_reference_only": 245,
+        "normal_candidate_only": 79
+      },
+      "F_regularized_architecture_stack": {
+        "both_catch": 631,
+        "reference_only": 25,
+        "candidate_only": 5,
+        "both_miss": 75,
+        "normal_both_flag": 445,
+        "normal_reference_only": 157,
+        "normal_candidate_only": 56
+      }
+    }
+  },
+  "intersection_counts_evaluation_instances_not_unique": {
+    "empirical_5": {
+      "fraud": [
+        35,
+        29,
+        72,
+        246,
+        354
+      ],
+      "normal": [
+        13571,
+        1022,
+        400,
+        283,
+        71
+      ],
+      "rescued": 31
+    },
+    "wilson_5": {
+      "fraud": [
+        44,
+        29,
+        83,
+        256,
+        324
+      ],
+      "normal": [
+        13814,
+        938,
+        308,
+        230,
+        57
+      ],
+      "rescued": 36
+    }
+  },
+  "decision": {
+    "all_candidates_all_seeds_pass": false,
+    "primary_best_recall": "C_linear_SVM",
+    "primary_C_target_pass_seeds": 2,
+    "primary_C_average_miss": 0.09831623334996109,
+    "primary_C_average_fpr": 0.04340440635086034,
+    "union_primary_misses": 44,
+    "union_primary_normal_flags": 1533,
+    "union_primary_fraud_total": 736,
+    "union_primary_normal_total": 15347,
+    "retain_for_research": [
+      "A_R7C_reference",
+      "C_linear_SVM",
+      "D_SVD_tree complementary signal only",
+      "F_regularized_architecture_stack empirical policy exploratory"
+    ],
+    "promote": false,
+    "mother_version_changed": false,
+    "locked_test_reopened": false,
+    "no_new_collection": true,
+    "no_active_contact": true,
+    "no_restart": true,
+    "prior_two_driver_cases": "unverified and excluded",
+    "historical_11": "unreconciled without historical IDs",
+    "redaction": "regex masking only; no full anonymization claim",
+    "public_repo_aggregate_only": true
+  }
+}
