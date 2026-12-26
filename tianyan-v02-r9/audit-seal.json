@@ -1,0 +1,2500 @@
+{
+  "version": "Tianyan Anti-Fraud V0.2-R9",
+  "date": "2026-12-26",
+  "status": "SEALED_DEVELOPMENT_COLLABORATION_AUDIT_WITH_CROSS_RUN_DIGEST_EXCEPTION_NO_PROMOTION",
+  "run_id": 51951761259,
+  "run_attempt": 1,
+  "job_id": 160625024691,
+  "workflow_head": "a0f53b6e14dcc2f9f148e27e5d7e7b1de79cac97",
+  "result_commit": "773eba1884823024777aa54a7c7b41931ed0fc54",
+  "result_path": "tianyan-v02-r9/collaboration-result.json",
+  "result_git_blob": "90ee067498ba791790a8a30379226ec8a3953cd6",
+  "script_git_blob": "68f8f37f17100fdf1e1aa732ef4ee63d00df762e",
+  "source_sha256_reported": "cec194ca0185a973d9c339d7d83c43d80fb65b2efdcd5f5a7a12c80c85cae3e2",
+  "r3_split_manifest_reported": "54a081962654ed1ba6a7b5693a76ea340431401f8c90d99cae4ccbbf866a9cd4",
+  "prior_r8_seal": "0e553e05e436503f7dffed3b72720f37438f69d7",
+  "independent_receipt_audit": {
+    "checks": 3745,
+    "passed": 3739,
+    "exceptions": [
+      "seed 47B_SVM R8 quality/hash",
+      "seed 101A_reference R8 quality/hash",
+      "seed 101B_SVM R8 quality/hash",
+      "seed 587A_reference R8 quality/hash",
+      "seed 907A_reference R8 quality/hash",
+      "seed 907B_SVM R8 quality/hash"
+    ],
+    "method": "immutable result and branch compare; code/protocol inspection; confusion, tiers, review rate, Wilson, freeze records, summaries, paired and routing counts; prior R8 matched partitions and effective thresholds, metrics",
+    "matched_R8_partitions": 4,
+    "matched_prediction_digests": 2,
+    "cross_run_digest_comparison": [
+      {
+        "seed": 47,
+        "model": "A_reference",
+        "hash_equal": true,
+        "quality_delta": {
+          "calibration_quality": {
+            "brier": 0,
+            "log_loss": 0,
+            "average_precision": 0
+          },
+          "evaluation_quality": {
+            "brier": 0,
+            "log_loss": 0,
+            "average_precision": 0
+          }
+        }
+      },
+      {
+        "seed": 47,
+        "model": "B_SVM",
+        "hash_equal": false,
+        "quality_delta": {
+          "calibration_quality": {
+            "brier": -3.469446951953614e-18,
+            "log_loss": -6.938893903907228e-18,
+            "average_precision": 0
+          },
+          "evaluation_quality": {
+            "brier": -1.734723475976807e-18,
+            "log_loss": 6.938893903907228e-18,
+            "average_precision": 0
+          }
+        }
+      },
+      {
+        "seed": 101,
+        "model": "A_reference",
+        "hash_equal": false,
+        "quality_delta": {
+          "calibration_quality": {
+            "brier": 0,
+            "log_loss": -6.938893903907228e-18,
+            "average_precision": 0
+          },
+          "evaluation_quality": {
+            "brier": 3.469446951953614e-18,
+            "log_loss": 0,
+            "average_precision": 0
+          }
+        }
+      },
+      {
+        "seed": 101,
+        "model": "B_SVM",
+        "hash_equal": false,
+        "quality_delta": {
+          "calibration_quality": {
+            "brier": 0,
+            "log_loss": 0,
+            "average_precision": 0
+          },
+          "evaluation_quality": {
+            "brier": 0,
+            "log_loss": 0,
+            "average_precision": 0
+          }
+        }
+      },
+      {
+        "seed": 587,
+        "model": "A_reference",
+        "hash_equal": false,
+        "quality_delta": {
+          "calibration_quality": {
+            "brier": 0,
+            "log_loss": 0,
+            "average_precision": 0
+          },
+          "evaluation_quality": {
+            "brier": 3.469446951953614e-18,
+            "log_loss": 0,
+            "average_precision": 0
+          }
+        }
+      },
+      {
+        "seed": 587,
+        "model": "B_SVM",
+        "hash_equal": true,
+        "quality_delta": {
+          "calibration_quality": {
+            "brier": 0,
+            "log_loss": 0,
+            "average_precision": 0
+          },
+          "evaluation_quality": {
+            "brier": 0,
+            "log_loss": 0,
+            "average_precision": 0
+          }
+        }
+      },
+      {
+        "seed": 907,
+        "model": "A_reference",
+        "hash_equal": false,
+        "quality_delta": {
+          "calibration_quality": {
+            "brier": 0,
+            "log_loss": 0,
+            "average_precision": 0
+          },
+          "evaluation_quality": {
+            "brier": 0,
+            "log_loss": 0,
+            "average_precision": 0
+          }
+        }
+      },
+      {
+        "seed": 907,
+        "model": "B_SVM",
+        "hash_equal": false,
+        "quality_delta": {
+          "calibration_quality": {
+            "brier": 3.469446951953614e-18,
+            "log_loss": 1.3877787807814457e-17,
+            "average_precision": 0
+          },
+          "evaluation_quality": {
+            "brier": -3.469446951953614e-18,
+            "log_loss": -6.938893903907228e-18,
+            "average_precision": 0
+          }
+        }
+      }
+    ],
+    "exception_interpretation": "6 of 8 R8-vs-R9 prediction digests differ despite identical threshold and classification metrics within 1e-12 and score-quality differences <=1.39e-17. Consistent with floating-point variation but cause unverified; byte-for-byte reproduction not accepted. Within-run frozen digests match receipt.",
+    "limitations": [
+      "No independent raw source, row manifests, score vectors, or freeze hash recalculation; no training rerun. Brier/log loss/AP per-split values are runner-reported; ranges/means and cross-run numeric differences checked.",
+      "Same development corpus; overlapping/reused evaluations; not external independent blind.",
+      "4% manual review cap was nonbinding on all 36 calibration comparisons; no policy changed, evaluation review may exceed 4%; this does not establish effectiveness of resource constraint.",
+      "High risk and review flags are predictions, not verified fraud or actual completed manual review. No external unknown-risk validation."
+    ]
+  },
+  "protocol": {
+    "scope": "six retrospective development resamplings: four matched R8 and two new partitions of the same corpus; not independent external blind, groups can overlap across seeds",
+    "locked_r3_test_count": 2340,
+    "locked_r3_test_scored": false,
+    "development_rows": 13409,
+    "seeds": [
+      47,
+      101,
+      587,
+      907,
+      1031,
+      1229
+    ],
+    "matched_calibration": "R8 group split and selection/calibration partition; same fit, selection, calibration, evaluation per candidate; model fit on fit; calibrators and stack on selection; policy thresholds frozen on calibration before evaluation labels are read",
+    "candidates": [
+      "A_reference",
+      "B_SVM",
+      "C_equal_mean",
+      "D_regularized_dual_stack",
+      "E_consensus_high_max_review",
+      "F_consensus_high_blended_review"
+    ],
+    "policies": [
+      "empirical_5",
+      "wilson_5",
+      "wilson_5_review_4"
+    ],
+    "primary_policy": "wilson_5",
+    "target": "every evaluation split miss <= .10 and combined normal high+review <= .05; special resource policy additionally review <= .04 of all records",
+    "review": "high-risk threshold calibrated at normal high <=1%; review is flagged not high. E/F high-risk uses both models via minimum score; low threshold uses max or a fixed blend; all flags count toward FPR. Review cap <=4% applied on calibration, actual evaluation may exceed; not an operational guarantee.",
+    "paired": "under each policy compare shared/disagreeing decisions from the two baselines and number of common baseline misses rescued by each candidate; no row-level outputs.",
+    "software": {
+      "scikit_learn": "1.5.2",
+      "numpy": "1.26.4"
+    }
+  },
+  "summary": {
+    "A_reference": {
+      "quality_mean": {
+        "brier": 0.015402869562448842,
+        "log_loss": 0.05656403077066538,
+        "average_precision": 0.838684886771078
+      },
+      "policies": {
+        "empirical_5": {
+          "mean_miss": 0.0995040574498101,
+          "worst_miss": 0.139344262295082,
+          "mean_fpr": 0.04650688268882464,
+          "worst_fpr": 0.05157813702848345,
+          "mean_review_rate": 0.04058063947352678,
+          "worst_review_rate": 0.05619223659889094,
+          "mean_alert_rate": 0.08536156980369251,
+          "target_pass_seeds": 2,
+          "review_target_pass_seeds": 0,
+          "calibration_feasible_seeds": 6,
+          "all_target_met": false
+        },
+        "wilson_5": {
+          "mean_miss": 0.11971308166848159,
+          "worst_miss": 0.14018691588785048,
+          "mean_fpr": 0.0377921441232344,
+          "worst_fpr": 0.04991883116883117,
+          "mean_review_rate": 0.031247205637817382,
+          "worst_review_rate": 0.04231366459627329,
+          "mean_alert_rate": 0.0760281359679831,
+          "target_pass_seeds": 1,
+          "review_target_pass_seeds": 0,
+          "calibration_feasible_seeds": 6,
+          "all_target_met": false
+        },
+        "wilson_5_review_4": {
+          "mean_miss": 0.11971308166848159,
+          "worst_miss": 0.14018691588785048,
+          "mean_fpr": 0.0377921441232344,
+          "worst_fpr": 0.04991883116883117,
+          "mean_review_rate": 0.031247205637817382,
+          "worst_review_rate": 0.04231366459627329,
+          "mean_alert_rate": 0.0760281359679831,
+          "target_pass_seeds": 1,
+          "review_target_pass_seeds": 0,
+          "calibration_feasible_seeds": 6,
+          "all_target_met": false
+        }
+      }
+    },
+    "B_SVM": {
+      "quality_mean": {
+        "brier": 0.013559746971374497,
+        "log_loss": 0.05250266552221496,
+        "average_precision": 0.8623513955166944
+      },
+      "policies": {
+        "empirical_5": {
+          "mean_miss": 0.0803609477226858,
+          "worst_miss": 0.12380952380952381,
+          "mean_fpr": 0.05223646505829018,
+          "worst_fpr": 0.06506584043377227,
+          "mean_review_rate": 0.04635660478662027,
+          "worst_review_rate": 0.06192307692307692,
+          "mean_alert_rate": 0.09168465938860966,
+          "target_pass_seeds": 1,
+          "review_target_pass_seeds": 1,
+          "calibration_feasible_seeds": 6,
+          "all_target_met": false
+        },
+        "wilson_5": {
+          "mean_miss": 0.10161037483356189,
+          "worst_miss": 0.139344262295082,
+          "mean_fpr": 0.03911523998906068,
+          "worst_fpr": 0.052759740259740256,
+          "mean_review_rate": 0.03283072463990138,
+          "worst_review_rate": 0.045488165680473376,
+          "mean_alert_rate": 0.07815877924189076,
+          "target_pass_seeds": 2,
+          "review_target_pass_seeds": 2,
+          "calibration_feasible_seeds": 6,
+          "all_target_met": false
+        },
+        "wilson_5_review_4": {
+          "mean_miss": 0.10161037483356189,
+          "worst_miss": 0.139344262295082,
+          "mean_fpr": 0.03911523998906068,
+          "worst_fpr": 0.052759740259740256,
+          "mean_review_rate": 0.03283072463990138,
+          "worst_review_rate": 0.045488165680473376,
+          "mean_alert_rate": 0.07815877924189076,
+          "target_pass_seeds": 2,
+          "review_target_pass_seeds": 2,
+          "calibration_feasible_seeds": 6,
+          "all_target_met": false
+        }
+      }
+    },
+    "C_equal_mean": {
+      "quality_mean": {
+        "brier": 0.014097542301982338,
+        "log_loss": 0.05312299616031004,
+        "average_precision": 0.8574346385551496
+      },
+      "policies": {
+        "empirical_5": {
+          "mean_miss": 0.0889857941501178,
+          "worst_miss": 0.139344262295082,
+          "mean_fpr": 0.04639536863136925,
+          "worst_fpr": 0.05155829165063486,
+          "mean_review_rate": 0.038878217828460036,
+          "worst_review_rate": 0.05064695009242144,
+          "mean_alert_rate": 0.0857220944989628,
+          "target_pass_seeds": 4,
+          "review_target_pass_seeds": 2,
+          "calibration_feasible_seeds": 6,
+          "all_target_met": false
+        },
+        "wilson_5": {
+          "mean_miss": 0.1045793262670144,
+          "worst_miss": 0.139344262295082,
+          "mean_fpr": 0.03863741175890407,
+          "worst_fpr": 0.048799380325329204,
+          "mean_review_rate": 0.030759720387992868,
+          "worst_review_rate": 0.039186691312384475,
+          "mean_alert_rate": 0.07760359705849566,
+          "target_pass_seeds": 2,
+          "review_target_pass_seeds": 2,
+          "calibration_feasible_seeds": 6,
+          "all_target_met": false
+        },
+        "wilson_5_review_4": {
+          "mean_miss": 0.1045793262670144,
+          "worst_miss": 0.139344262295082,
+          "mean_fpr": 0.03863741175890407,
+          "worst_fpr": 0.048799380325329204,
+          "mean_review_rate": 0.030759720387992868,
+          "worst_review_rate": 0.039186691312384475,
+          "mean_alert_rate": 0.07760359705849566,
+          "target_pass_seeds": 2,
+          "review_target_pass_seeds": 2,
+          "calibration_feasible_seeds": 6,
+          "all_target_met": false
+        }
+      }
+    },
+    "D_regularized_dual_stack": {
+      "quality_mean": {
+        "brier": 0.014465130625239603,
+        "log_loss": 0.05527196413348621,
+        "average_precision": 0.8578167718422948
+      },
+      "policies": {
+        "empirical_5": {
+          "mean_miss": 0.09076772561429225,
+          "worst_miss": 0.139344262295082,
+          "mean_fpr": 0.044751820346086706,
+          "worst_fpr": 0.04924971142747211,
+          "mean_review_rate": 0.03712506494174345,
+          "worst_review_rate": 0.04842883548983364,
+          "mean_alert_rate": 0.08408934269800085,
+          "target_pass_seeds": 4,
+          "review_target_pass_seeds": 2,
+          "calibration_feasible_seeds": 6,
+          "all_target_met": false
+        },
+        "wilson_5": {
+          "mean_miss": 0.10724599293368108,
+          "worst_miss": 0.15200000000000002,
+          "mean_fpr": 0.038540216840125,
+          "worst_fpr": 0.04748376623376623,
+          "mean_review_rate": 0.03041463480834304,
+          "worst_review_rate": 0.03844731977818854,
+          "mean_alert_rate": 0.07737891256460043,
+          "target_pass_seeds": 2,
+          "review_target_pass_seeds": 2,
+          "calibration_feasible_seeds": 6,
+          "all_target_met": false
+        },
+        "wilson_5_review_4": {
+          "mean_miss": 0.10724599293368108,
+          "worst_miss": 0.15200000000000002,
+          "mean_fpr": 0.038540216840125,
+          "worst_fpr": 0.04748376623376623,
+          "mean_review_rate": 0.03041463480834304,
+          "worst_review_rate": 0.03844731977818854,
+          "mean_alert_rate": 0.07737891256460043,
+          "target_pass_seeds": 2,
+          "review_target_pass_seeds": 2,
+          "calibration_feasible_seeds": 6,
+          "all_target_met": false
+        }
+      }
+    },
+    "E_consensus_high_max_review": {
+      "quality_mean": {
+        "brier": 0.01438779252710367,
+        "log_loss": 0.05535389169886201,
+        "average_precision": 0.8549075155115594
+      },
+      "policies": {
+        "empirical_5": {
+          "mean_miss": 0.08997272052652062,
+          "worst_miss": 0.1311475409836066,
+          "mean_fpr": 0.04672713248585375,
+          "worst_fpr": 0.0588474025974026,
+          "mean_review_rate": 0.03947639338276652,
+          "worst_review_rate": 0.05545286506469501,
+          "mean_alert_rate": 0.08597457971444315,
+          "target_pass_seeds": 3,
+          "review_target_pass_seeds": 2,
+          "calibration_feasible_seeds": 6,
+          "all_target_met": false
+        },
+        "wilson_5": {
+          "mean_miss": 0.10479641137357598,
+          "worst_miss": 0.1428571428571429,
+          "mean_fpr": 0.038670262989847076,
+          "worst_fpr": 0.04918667699457785,
+          "mean_review_rate": 0.031136001347240053,
+          "worst_review_rate": 0.04177449168207024,
+          "mean_alert_rate": 0.07763418767891668,
+          "target_pass_seeds": 2,
+          "review_target_pass_seeds": 2,
+          "calibration_feasible_seeds": 6,
+          "all_target_met": false
+        },
+        "wilson_5_review_4": {
+          "mean_miss": 0.10479641137357598,
+          "worst_miss": 0.1428571428571429,
+          "mean_fpr": 0.038670262989847076,
+          "worst_fpr": 0.04918667699457785,
+          "mean_review_rate": 0.031136001347240053,
+          "worst_review_rate": 0.04177449168207024,
+          "mean_alert_rate": 0.07763418767891668,
+          "target_pass_seeds": 2,
+          "review_target_pass_seeds": 2,
+          "calibration_feasible_seeds": 6,
+          "all_target_met": false
+        }
+      }
+    },
+    "F_consensus_high_blended_review": {
+      "quality_mean": {
+        "brier": 0.014146725923310665,
+        "log_loss": 0.05391049231249503,
+        "average_precision": 0.8563762809102399
+      },
+      "policies": {
+        "empirical_5": {
+          "mean_miss": 0.0887941490979492,
+          "worst_miss": 0.1311475409836066,
+          "mean_fpr": 0.04593657683890612,
+          "worst_fpr": 0.056006493506493504,
+          "mean_review_rate": 0.03878089543978696,
+          "worst_review_rate": 0.05508317929759704,
+          "mean_alert_rate": 0.0852790817714636,
+          "target_pass_seeds": 3,
+          "review_target_pass_seeds": 1,
+          "calibration_feasible_seeds": 6,
+          "all_target_met": false
+        },
+        "wilson_5": {
+          "mean_miss": 0.10295514153230613,
+          "worst_miss": 0.1311475409836066,
+          "mean_fpr": 0.03915710278460527,
+          "worst_fpr": 0.048799380325329204,
+          "mean_review_rate": 0.03166630087391457,
+          "worst_review_rate": 0.04251386321626617,
+          "mean_alert_rate": 0.0781644872055912,
+          "target_pass_seeds": 2,
+          "review_target_pass_seeds": 2,
+          "calibration_feasible_seeds": 6,
+          "all_target_met": false
+        },
+        "wilson_5_review_4": {
+          "mean_miss": 0.10295514153230613,
+          "worst_miss": 0.1311475409836066,
+          "mean_fpr": 0.03915710278460527,
+          "worst_fpr": 0.048799380325329204,
+          "mean_review_rate": 0.03166630087391457,
+          "worst_review_rate": 0.04251386321626617,
+          "mean_alert_rate": 0.0781644872055912,
+          "target_pass_seeds": 2,
+          "review_target_pass_seeds": 2,
+          "calibration_feasible_seeds": 6,
+          "all_target_met": false
+        }
+      }
+    }
+  },
+  "eval_details": [
+    {
+      "seed": 47,
+      "eval": 2576,
+      "classes": {
+        "0": 2464,
+        "1": 112
+      },
+      "candidates": {
+        "A_reference": {
+          "empirical_5": {
+            "miss": 0.0803571428571429,
+            "fpr": 0.04991883116883117,
+            "review": 0.04231366459627329,
+            "alert": 0.08773291925465838,
+            "fp": 123,
+            "fn": 9,
+            "passed": true,
+            "review_passed": false,
+            "high": 117,
+            "review_count": 109,
+            "low": 2350
+          },
+          "wilson_5": {
+            "miss": 0.0803571428571429,
+            "fpr": 0.04991883116883117,
+            "review": 0.04231366459627329,
+            "alert": 0.08773291925465838,
+            "fp": 123,
+            "fn": 9,
+            "passed": true,
+            "review_passed": false,
+            "high": 117,
+            "review_count": 109,
+            "low": 2350
+          },
+          "wilson_5_review_4": {
+            "miss": 0.0803571428571429,
+            "fpr": 0.04991883116883117,
+            "review": 0.04231366459627329,
+            "alert": 0.08773291925465838,
+            "fp": 123,
+            "fn": 9,
+            "passed": true,
+            "review_passed": false,
+            "high": 117,
+            "review_count": 109,
+            "low": 2350
+          }
+        },
+        "B_SVM": {
+          "empirical_5": {
+            "miss": 0.0714285714285714,
+            "fpr": 0.052759740259740256,
+            "review": 0.04231366459627329,
+            "alert": 0.09083850931677019,
+            "fp": 130,
+            "fn": 8,
+            "passed": false,
+            "review_passed": false,
+            "high": 125,
+            "review_count": 109,
+            "low": 2342
+          },
+          "wilson_5": {
+            "miss": 0.0714285714285714,
+            "fpr": 0.052759740259740256,
+            "review": 0.04231366459627329,
+            "alert": 0.09083850931677019,
+            "fp": 130,
+            "fn": 8,
+            "passed": false,
+            "review_passed": false,
+            "high": 125,
+            "review_count": 109,
+            "low": 2342
+          },
+          "wilson_5_review_4": {
+            "miss": 0.0714285714285714,
+            "fpr": 0.052759740259740256,
+            "review": 0.04231366459627329,
+            "alert": 0.09083850931677019,
+            "fp": 130,
+            "fn": 8,
+            "passed": false,
+            "review_passed": false,
+            "high": 125,
+            "review_count": 109,
+            "low": 2342
+          }
+        },
+        "C_equal_mean": {
+          "empirical_5": {
+            "miss": 0.0803571428571429,
+            "fpr": 0.049107142857142856,
+            "review": 0.03765527950310559,
+            "alert": 0.08695652173913043,
+            "fp": 121,
+            "fn": 9,
+            "passed": true,
+            "review_passed": true,
+            "high": 127,
+            "review_count": 97,
+            "low": 2352
+          },
+          "wilson_5": {
+            "miss": 0.0803571428571429,
+            "fpr": 0.04383116883116883,
+            "review": 0.03260869565217391,
+            "alert": 0.08190993788819875,
+            "fp": 108,
+            "fn": 9,
+            "passed": true,
+            "review_passed": true,
+            "high": 127,
+            "review_count": 84,
+            "low": 2365
+          },
+          "wilson_5_review_4": {
+            "miss": 0.0803571428571429,
+            "fpr": 0.04383116883116883,
+            "review": 0.03260869565217391,
+            "alert": 0.08190993788819875,
+            "fp": 108,
+            "fn": 9,
+            "passed": true,
+            "review_passed": true,
+            "high": 127,
+            "review_count": 84,
+            "low": 2365
+          }
+        },
+        "D_regularized_dual_stack": {
+          "empirical_5": {
+            "miss": 0.0803571428571429,
+            "fpr": 0.04748376623376623,
+            "review": 0.03610248447204969,
+            "alert": 0.08540372670807453,
+            "fp": 117,
+            "fn": 9,
+            "passed": true,
+            "review_passed": true,
+            "high": 127,
+            "review_count": 93,
+            "low": 2356
+          },
+          "wilson_5": {
+            "miss": 0.0803571428571429,
+            "fpr": 0.04748376623376623,
+            "review": 0.03610248447204969,
+            "alert": 0.08540372670807453,
+            "fp": 117,
+            "fn": 9,
+            "passed": true,
+            "review_passed": true,
+            "high": 127,
+            "review_count": 93,
+            "low": 2356
+          },
+          "wilson_5_review_4": {
+            "miss": 0.0803571428571429,
+            "fpr": 0.04748376623376623,
+            "review": 0.03610248447204969,
+            "alert": 0.08540372670807453,
+            "fp": 117,
+            "fn": 9,
+            "passed": true,
+            "review_passed": true,
+            "high": 127,
+            "review_count": 93,
+            "low": 2356
+          }
+        },
+        "E_consensus_high_max_review": {
+          "empirical_5": {
+            "miss": 0.0625,
+            "fpr": 0.0588474025974026,
+            "review": 0.04580745341614907,
+            "alert": 0.09704968944099379,
+            "fp": 145,
+            "fn": 7,
+            "passed": false,
+            "review_passed": false,
+            "high": 132,
+            "review_count": 118,
+            "low": 2326
+          },
+          "wilson_5": {
+            "miss": 0.0803571428571429,
+            "fpr": 0.044237012987012984,
+            "review": 0.031055900621118012,
+            "alert": 0.08229813664596274,
+            "fp": 109,
+            "fn": 9,
+            "passed": true,
+            "review_passed": true,
+            "high": 132,
+            "review_count": 80,
+            "low": 2364
+          },
+          "wilson_5_review_4": {
+            "miss": 0.0803571428571429,
+            "fpr": 0.044237012987012984,
+            "review": 0.031055900621118012,
+            "alert": 0.08229813664596274,
+            "fp": 109,
+            "fn": 9,
+            "passed": true,
+            "review_passed": true,
+            "high": 132,
+            "review_count": 80,
+            "low": 2364
+          }
+        },
+        "F_consensus_high_blended_review": {
+          "empirical_5": {
+            "miss": 0.0714285714285714,
+            "fpr": 0.056006493506493504,
+            "review": 0.042701863354037264,
+            "alert": 0.09394409937888198,
+            "fp": 138,
+            "fn": 8,
+            "passed": false,
+            "review_passed": false,
+            "high": 132,
+            "review_count": 110,
+            "low": 2334
+          },
+          "wilson_5": {
+            "miss": 0.0803571428571429,
+            "fpr": 0.04301948051948052,
+            "review": 0.029891304347826088,
+            "alert": 0.0811335403726708,
+            "fp": 106,
+            "fn": 9,
+            "passed": true,
+            "review_passed": true,
+            "high": 132,
+            "review_count": 77,
+            "low": 2367
+          },
+          "wilson_5_review_4": {
+            "miss": 0.0803571428571429,
+            "fpr": 0.04301948051948052,
+            "review": 0.029891304347826088,
+            "alert": 0.0811335403726708,
+            "fp": 106,
+            "fn": 9,
+            "passed": true,
+            "review_passed": true,
+            "high": 132,
+            "review_count": 77,
+            "low": 2367
+          }
+        }
+      }
+    },
+    {
+      "seed": 101,
+      "eval": 2704,
+      "classes": {
+        "0": 2582,
+        "1": 122
+      },
+      "candidates": {
+        "A_reference": {
+          "empirical_5": {
+            "miss": 0.139344262295082,
+            "fpr": 0.04376452362509682,
+            "review": 0.029955621301775148,
+            "alert": 0.08062130177514792,
+            "fp": 113,
+            "fn": 17,
+            "passed": false,
+            "review_passed": false,
+            "high": 137,
+            "review_count": 81,
+            "low": 2486
+          },
+          "wilson_5": {
+            "miss": 0.139344262295082,
+            "fpr": 0.04376452362509682,
+            "review": 0.029955621301775148,
+            "alert": 0.08062130177514792,
+            "fp": 113,
+            "fn": 17,
+            "passed": false,
+            "review_passed": false,
+            "high": 137,
+            "review_count": 81,
+            "low": 2486
+          },
+          "wilson_5_review_4": {
+            "miss": 0.139344262295082,
+            "fpr": 0.04376452362509682,
+            "review": 0.029955621301775148,
+            "alert": 0.08062130177514792,
+            "fp": 113,
+            "fn": 17,
+            "passed": false,
+            "review_passed": false,
+            "high": 137,
+            "review_count": 81,
+            "low": 2486
+          }
+        },
+        "B_SVM": {
+          "empirical_5": {
+            "miss": 0.10655737704918034,
+            "fpr": 0.06506584043377227,
+            "review": 0.059911242603550297,
+            "alert": 0.10244082840236686,
+            "fp": 168,
+            "fn": 13,
+            "passed": false,
+            "review_passed": false,
+            "high": 115,
+            "review_count": 162,
+            "low": 2427
+          },
+          "wilson_5": {
+            "miss": 0.139344262295082,
+            "fpr": 0.05151045701006971,
+            "review": 0.045488165680473376,
+            "alert": 0.08801775147928995,
+            "fp": 133,
+            "fn": 17,
+            "passed": false,
+            "review_passed": false,
+            "high": 115,
+            "review_count": 123,
+            "low": 2466
+          },
+          "wilson_5_review_4": {
+            "miss": 0.139344262295082,
+            "fpr": 0.05151045701006971,
+            "review": 0.045488165680473376,
+            "alert": 0.08801775147928995,
+            "fp": 133,
+            "fn": 17,
+            "passed": false,
+            "review_passed": false,
+            "high": 115,
+            "review_count": 123,
+            "low": 2466
+          }
+        },
+        "C_equal_mean": {
+          "empirical_5": {
+            "miss": 0.139344262295082,
+            "fpr": 0.048799380325329204,
+            "review": 0.03809171597633136,
+            "alert": 0.08542899408284024,
+            "fp": 126,
+            "fn": 17,
+            "passed": false,
+            "review_passed": false,
+            "high": 128,
+            "review_count": 103,
+            "low": 2473
+          },
+          "wilson_5": {
+            "miss": 0.139344262295082,
+            "fpr": 0.048799380325329204,
+            "review": 0.03809171597633136,
+            "alert": 0.08542899408284024,
+            "fp": 126,
+            "fn": 17,
+            "passed": false,
+            "review_passed": false,
+            "high": 128,
+            "review_count": 103,
+            "low": 2473
+          },
+          "wilson_5_review_4": {
+            "miss": 0.139344262295082,
+            "fpr": 0.048799380325329204,
+            "review": 0.03809171597633136,
+            "alert": 0.08542899408284024,
+            "fp": 126,
+            "fn": 17,
+            "passed": false,
+            "review_passed": false,
+            "high": 128,
+            "review_count": 103,
+            "low": 2473
+          }
+        },
+        "D_regularized_dual_stack": {
+          "empirical_5": {
+            "miss": 0.139344262295082,
+            "fpr": 0.04686289697908598,
+            "review": 0.03661242603550296,
+            "alert": 0.08357988165680473,
+            "fp": 121,
+            "fn": 17,
+            "passed": false,
+            "review_passed": false,
+            "high": 127,
+            "review_count": 99,
+            "low": 2478
+          },
+          "wilson_5": {
+            "miss": 0.139344262295082,
+            "fpr": 0.04686289697908598,
+            "review": 0.03661242603550296,
+            "alert": 0.08357988165680473,
+            "fp": 121,
+            "fn": 17,
+            "passed": false,
+            "review_passed": false,
+            "high": 127,
+            "review_count": 99,
+            "low": 2478
+          },
+          "wilson_5_review_4": {
+            "miss": 0.139344262295082,
+            "fpr": 0.04686289697908598,
+            "review": 0.03661242603550296,
+            "alert": 0.08357988165680473,
+            "fp": 121,
+            "fn": 17,
+            "passed": false,
+            "review_passed": false,
+            "high": 127,
+            "review_count": 99,
+            "low": 2478
+          }
+        },
+        "E_consensus_high_max_review": {
+          "empirical_5": {
+            "miss": 0.1311475409836066,
+            "fpr": 0.04918667699457785,
+            "review": 0.04031065088757396,
+            "alert": 0.08616863905325443,
+            "fp": 127,
+            "fn": 16,
+            "passed": false,
+            "review_passed": false,
+            "high": 124,
+            "review_count": 109,
+            "low": 2471
+          },
+          "wilson_5": {
+            "miss": 0.1311475409836066,
+            "fpr": 0.04918667699457785,
+            "review": 0.04031065088757396,
+            "alert": 0.08616863905325443,
+            "fp": 127,
+            "fn": 16,
+            "passed": false,
+            "review_passed": false,
+            "high": 124,
+            "review_count": 109,
+            "low": 2471
+          },
+          "wilson_5_review_4": {
+            "miss": 0.1311475409836066,
+            "fpr": 0.04918667699457785,
+            "review": 0.04031065088757396,
+            "alert": 0.08616863905325443,
+            "fp": 127,
+            "fn": 16,
+            "passed": false,
+            "review_passed": false,
+            "high": 124,
+            "review_count": 109,
+            "low": 2471
+          }
+        },
+        "F_consensus_high_blended_review": {
+          "empirical_5": {
+            "miss": 0.1311475409836066,
+            "fpr": 0.048799380325329204,
+            "review": 0.03994082840236687,
+            "alert": 0.08579881656804733,
+            "fp": 126,
+            "fn": 16,
+            "passed": false,
+            "review_passed": false,
+            "high": 124,
+            "review_count": 108,
+            "low": 2472
+          },
+          "wilson_5": {
+            "miss": 0.1311475409836066,
+            "fpr": 0.048799380325329204,
+            "review": 0.03994082840236687,
+            "alert": 0.08579881656804733,
+            "fp": 126,
+            "fn": 16,
+            "passed": false,
+            "review_passed": false,
+            "high": 124,
+            "review_count": 108,
+            "low": 2472
+          },
+          "wilson_5_review_4": {
+            "miss": 0.1311475409836066,
+            "fpr": 0.048799380325329204,
+            "review": 0.03994082840236687,
+            "alert": 0.08579881656804733,
+            "fp": 126,
+            "fn": 16,
+            "passed": false,
+            "review_passed": false,
+            "high": 124,
+            "review_count": 108,
+            "low": 2472
+          }
+        }
+      }
+    },
+    {
+      "seed": 587,
+      "eval": 2705,
+      "classes": {
+        "0": 2598,
+        "1": 107
+      },
+      "candidates": {
+        "A_reference": {
+          "empirical_5": {
+            "miss": 0.10280373831775702,
+            "fpr": 0.05157813702848345,
+            "review": 0.05619223659889094,
+            "alert": 0.08502772643253234,
+            "fp": 134,
+            "fn": 11,
+            "passed": false,
+            "review_passed": false,
+            "high": 78,
+            "review_count": 152,
+            "low": 2475
+          },
+          "wilson_5": {
+            "miss": 0.14018691588785048,
+            "fpr": 0.026558891454965358,
+            "review": 0.030683918669131238,
+            "alert": 0.059519408502772646,
+            "fp": 69,
+            "fn": 15,
+            "passed": false,
+            "review_passed": false,
+            "high": 78,
+            "review_count": 83,
+            "low": 2544
+          },
+          "wilson_5_review_4": {
+            "miss": 0.14018691588785048,
+            "fpr": 0.026558891454965358,
+            "review": 0.030683918669131238,
+            "alert": 0.059519408502772646,
+            "fp": 69,
+            "fn": 15,
+            "passed": false,
+            "review_passed": false,
+            "high": 78,
+            "review_count": 83,
+            "low": 2544
+          }
+        },
+        "B_SVM": {
+          "empirical_5": {
+            "miss": 0.08411214953271029,
+            "fpr": 0.03579676674364896,
+            "review": 0.039186691312384475,
+            "alert": 0.07060998151571164,
+            "fp": 93,
+            "fn": 9,
+            "passed": true,
+            "review_passed": true,
+            "high": 85,
+            "review_count": 106,
+            "low": 2514
+          },
+          "wilson_5": {
+            "miss": 0.08411214953271029,
+            "fpr": 0.03579676674364896,
+            "review": 0.039186691312384475,
+            "alert": 0.07060998151571164,
+            "fp": 93,
+            "fn": 9,
+            "passed": true,
+            "review_passed": true,
+            "high": 85,
+            "review_count": 106,
+            "low": 2514
+          },
+          "wilson_5_review_4": {
+            "miss": 0.08411214953271029,
+            "fpr": 0.03579676674364896,
+            "review": 0.039186691312384475,
+            "alert": 0.07060998151571164,
+            "fp": 93,
+            "fn": 9,
+            "passed": true,
+            "review_passed": true,
+            "high": 85,
+            "review_count": 106,
+            "low": 2514
+          }
+        },
+        "C_equal_mean": {
+          "empirical_5": {
+            "miss": 0.07476635514018692,
+            "fpr": 0.04657428791377983,
+            "review": 0.05064695009242144,
+            "alert": 0.08133086876155268,
+            "fp": 121,
+            "fn": 8,
+            "passed": true,
+            "review_passed": false,
+            "high": 83,
+            "review_count": 137,
+            "low": 2485
+          },
+          "wilson_5": {
+            "miss": 0.10280373831775702,
+            "fpr": 0.03579676674364896,
+            "review": 0.039186691312384475,
+            "alert": 0.06987060998151572,
+            "fp": 93,
+            "fn": 11,
+            "passed": false,
+            "review_passed": false,
+            "high": 83,
+            "review_count": 106,
+            "low": 2516
+          },
+          "wilson_5_review_4": {
+            "miss": 0.10280373831775702,
+            "fpr": 0.03579676674364896,
+            "review": 0.039186691312384475,
+            "alert": 0.06987060998151572,
+            "fp": 93,
+            "fn": 11,
+            "passed": false,
+            "review_passed": false,
+            "high": 83,
+            "review_count": 106,
+            "low": 2516
+          }
+        },
+        "D_regularized_dual_stack": {
+          "empirical_5": {
+            "miss": 0.09345794392523366,
+            "fpr": 0.04503464203233257,
+            "review": 0.04842883548983364,
+            "alert": 0.07911275415896488,
+            "fp": 117,
+            "fn": 10,
+            "passed": true,
+            "review_passed": false,
+            "high": 83,
+            "review_count": 131,
+            "low": 2491
+          },
+          "wilson_5": {
+            "miss": 0.10280373831775702,
+            "fpr": 0.03502694380292533,
+            "review": 0.03844731977818854,
+            "alert": 0.06913123844731978,
+            "fp": 91,
+            "fn": 11,
+            "passed": false,
+            "review_passed": false,
+            "high": 83,
+            "review_count": 104,
+            "low": 2518
+          },
+          "wilson_5_review_4": {
+            "miss": 0.10280373831775702,
+            "fpr": 0.03502694380292533,
+            "review": 0.03844731977818854,
+            "alert": 0.06913123844731978,
+            "fp": 91,
+            "fn": 11,
+            "passed": false,
+            "review_passed": false,
+            "high": 83,
+            "review_count": 104,
+            "low": 2518
+          }
+        },
+        "E_consensus_high_max_review": {
+          "empirical_5": {
+            "miss": 0.07476635514018692,
+            "fpr": 0.04888375673595073,
+            "review": 0.05545286506469501,
+            "alert": 0.08354898336414047,
+            "fp": 127,
+            "fn": 8,
+            "passed": true,
+            "review_passed": false,
+            "high": 76,
+            "review_count": 150,
+            "low": 2479
+          },
+          "wilson_5": {
+            "miss": 0.10280373831775702,
+            "fpr": 0.03579676674364896,
+            "review": 0.04177449168207024,
+            "alert": 0.06987060998151572,
+            "fp": 93,
+            "fn": 11,
+            "passed": false,
+            "review_passed": false,
+            "high": 76,
+            "review_count": 113,
+            "low": 2516
+          },
+          "wilson_5_review_4": {
+            "miss": 0.10280373831775702,
+            "fpr": 0.03579676674364896,
+            "review": 0.04177449168207024,
+            "alert": 0.06987060998151572,
+            "fp": 93,
+            "fn": 11,
+            "passed": false,
+            "review_passed": false,
+            "high": 76,
+            "review_count": 113,
+            "low": 2516
+          }
+        },
+        "F_consensus_high_blended_review": {
+          "empirical_5": {
+            "miss": 0.07476635514018692,
+            "fpr": 0.04849884526558892,
+            "review": 0.05508317929759704,
+            "alert": 0.08317929759704251,
+            "fp": 126,
+            "fn": 8,
+            "passed": true,
+            "review_passed": false,
+            "high": 76,
+            "review_count": 149,
+            "low": 2480
+          },
+          "wilson_5": {
+            "miss": 0.10280373831775702,
+            "fpr": 0.0365665896843726,
+            "review": 0.04251386321626617,
+            "alert": 0.07060998151571164,
+            "fp": 95,
+            "fn": 11,
+            "passed": false,
+            "review_passed": false,
+            "high": 76,
+            "review_count": 115,
+            "low": 2514
+          },
+          "wilson_5_review_4": {
+            "miss": 0.10280373831775702,
+            "fpr": 0.0365665896843726,
+            "review": 0.04251386321626617,
+            "alert": 0.07060998151571164,
+            "fp": 95,
+            "fn": 11,
+            "passed": false,
+            "review_passed": false,
+            "high": 76,
+            "review_count": 115,
+            "low": 2514
+          }
+        }
+      }
+    },
+    {
+      "seed": 907,
+      "eval": 2704,
+      "classes": {
+        "0": 2599,
+        "1": 105
+      },
+      "candidates": {
+        "A_reference": {
+          "empirical_5": {
+            "miss": 0.12380952380952381,
+            "fpr": 0.04424778761061947,
+            "review": 0.029955621301775148,
+            "alert": 0.07655325443786982,
+            "fp": 115,
+            "fn": 13,
+            "passed": false,
+            "review_passed": false,
+            "high": 126,
+            "review_count": 81,
+            "low": 2497
+          },
+          "wilson_5": {
+            "miss": 0.12380952380952381,
+            "fpr": 0.04424778761061947,
+            "review": 0.029955621301775148,
+            "alert": 0.07655325443786982,
+            "fp": 115,
+            "fn": 13,
+            "passed": false,
+            "review_passed": false,
+            "high": 126,
+            "review_count": 81,
+            "low": 2497
+          },
+          "wilson_5_review_4": {
+            "miss": 0.12380952380952381,
+            "fpr": 0.04424778761061947,
+            "review": 0.029955621301775148,
+            "alert": 0.07655325443786982,
+            "fp": 115,
+            "fn": 13,
+            "passed": false,
+            "review_passed": false,
+            "high": 126,
+            "review_count": 81,
+            "low": 2497
+          }
+        },
+        "B_SVM": {
+          "empirical_5": {
+            "miss": 0.12380952380952381,
+            "fpr": 0.046556367833782225,
+            "review": 0.03439349112426036,
+            "alert": 0.07877218934911243,
+            "fp": 121,
+            "fn": 13,
+            "passed": false,
+            "review_passed": false,
+            "high": 120,
+            "review_count": 93,
+            "low": 2491
+          },
+          "wilson_5": {
+            "miss": 0.12380952380952381,
+            "fpr": 0.04386302424009234,
+            "review": 0.031804733727810654,
+            "alert": 0.07618343195266272,
+            "fp": 114,
+            "fn": 13,
+            "passed": false,
+            "review_passed": false,
+            "high": 120,
+            "review_count": 86,
+            "low": 2498
+          },
+          "wilson_5_review_4": {
+            "miss": 0.12380952380952381,
+            "fpr": 0.04386302424009234,
+            "review": 0.031804733727810654,
+            "alert": 0.07618343195266272,
+            "fp": 114,
+            "fn": 13,
+            "passed": false,
+            "review_passed": false,
+            "high": 120,
+            "review_count": 86,
+            "low": 2498
+          }
+        },
+        "C_equal_mean": {
+          "empirical_5": {
+            "miss": 0.11428571428571432,
+            "fpr": 0.05155829165063486,
+            "review": 0.034023668639053255,
+            "alert": 0.08394970414201183,
+            "fp": 134,
+            "fn": 12,
+            "passed": false,
+            "review_passed": false,
+            "high": 135,
+            "review_count": 92,
+            "low": 2477
+          },
+          "wilson_5": {
+            "miss": 0.12380952380952381,
+            "fpr": 0.039245863793766836,
+            "review": 0.021819526627218935,
+            "alert": 0.07174556213017752,
+            "fp": 102,
+            "fn": 13,
+            "passed": false,
+            "review_passed": false,
+            "high": 135,
+            "review_count": 59,
+            "low": 2510
+          },
+          "wilson_5_review_4": {
+            "miss": 0.12380952380952381,
+            "fpr": 0.039245863793766836,
+            "review": 0.021819526627218935,
+            "alert": 0.07174556213017752,
+            "fp": 102,
+            "fn": 13,
+            "passed": false,
+            "review_passed": false,
+            "high": 135,
+            "review_count": 59,
+            "low": 2510
+          }
+        },
+        "D_regularized_dual_stack": {
+          "empirical_5": {
+            "miss": 0.11428571428571432,
+            "fpr": 0.04924971142747211,
+            "review": 0.03069526627218935,
+            "alert": 0.08173076923076923,
+            "fp": 128,
+            "fn": 12,
+            "passed": false,
+            "review_passed": false,
+            "high": 138,
+            "review_count": 83,
+            "low": 2483
+          },
+          "wilson_5": {
+            "miss": 0.12380952380952381,
+            "fpr": 0.03693728357060408,
+            "review": 0.01849112426035503,
+            "alert": 0.0695266272189349,
+            "fp": 96,
+            "fn": 13,
+            "passed": false,
+            "review_passed": false,
+            "high": 138,
+            "review_count": 50,
+            "low": 2516
+          },
+          "wilson_5_review_4": {
+            "miss": 0.12380952380952381,
+            "fpr": 0.03693728357060408,
+            "review": 0.01849112426035503,
+            "alert": 0.0695266272189349,
+            "fp": 96,
+            "fn": 13,
+            "passed": false,
+            "review_passed": false,
+            "high": 138,
+            "review_count": 50,
+            "low": 2516
+          }
+        },
+        "E_consensus_high_max_review": {
+          "empirical_5": {
+            "miss": 0.12380952380952381,
+            "fpr": 0.04232397075798384,
+            "review": 0.029955621301775148,
+            "alert": 0.07470414201183433,
+            "fp": 110,
+            "fn": 13,
+            "passed": false,
+            "review_passed": false,
+            "high": 121,
+            "review_count": 81,
+            "low": 2502
+          },
+          "wilson_5": {
+            "miss": 0.1428571428571429,
+            "fpr": 0.03501346671796845,
+            "review": 0.022189349112426034,
+            "alert": 0.0669378698224852,
+            "fp": 91,
+            "fn": 15,
+            "passed": false,
+            "review_passed": false,
+            "high": 121,
+            "review_count": 60,
+            "low": 2523
+          },
+          "wilson_5_review_4": {
+            "miss": 0.1428571428571429,
+            "fpr": 0.03501346671796845,
+            "review": 0.022189349112426034,
+            "alert": 0.0669378698224852,
+            "fp": 91,
+            "fn": 15,
+            "passed": false,
+            "review_passed": false,
+            "high": 121,
+            "review_count": 60,
+            "low": 2523
+          }
+        },
+        "F_consensus_high_blended_review": {
+          "empirical_5": {
+            "miss": 0.12380952380952381,
+            "fpr": 0.040400153905348214,
+            "review": 0.028106508875739646,
+            "alert": 0.07285502958579881,
+            "fp": 105,
+            "fn": 13,
+            "passed": false,
+            "review_passed": false,
+            "high": 121,
+            "review_count": 76,
+            "low": 2507
+          },
+          "wilson_5": {
+            "miss": 0.12380952380952381,
+            "fpr": 0.040400153905348214,
+            "review": 0.028106508875739646,
+            "alert": 0.07285502958579881,
+            "fp": 105,
+            "fn": 13,
+            "passed": false,
+            "review_passed": false,
+            "high": 121,
+            "review_count": 76,
+            "low": 2507
+          },
+          "wilson_5_review_4": {
+            "miss": 0.12380952380952381,
+            "fpr": 0.040400153905348214,
+            "review": 0.028106508875739646,
+            "alert": 0.07285502958579881,
+            "fp": 105,
+            "fn": 13,
+            "passed": false,
+            "review_passed": false,
+            "high": 121,
+            "review_count": 76,
+            "low": 2507
+          }
+        }
+      }
+    },
+    {
+      "seed": 1031,
+      "eval": 2600,
+      "classes": {
+        "0": 2475,
+        "1": 125
+      },
+      "candidates": {
+        "A_reference": {
+          "empirical_5": {
+            "miss": 0.11199999999999999,
+            "fpr": 0.041616161616161614,
+            "review": 0.037307692307692306,
+            "alert": 0.0823076923076923,
+            "fp": 103,
+            "fn": 14,
+            "passed": false,
+            "review_passed": false,
+            "high": 117,
+            "review_count": 97,
+            "low": 2386
+          },
+          "wilson_5": {
+            "miss": 0.11199999999999999,
+            "fpr": 0.041616161616161614,
+            "review": 0.037307692307692306,
+            "alert": 0.0823076923076923,
+            "fp": 103,
+            "fn": 14,
+            "passed": false,
+            "review_passed": false,
+            "high": 117,
+            "review_count": 97,
+            "low": 2386
+          },
+          "wilson_5_review_4": {
+            "miss": 0.11199999999999999,
+            "fpr": 0.041616161616161614,
+            "review": 0.037307692307692306,
+            "alert": 0.0823076923076923,
+            "fp": 103,
+            "fn": 14,
+            "passed": false,
+            "review_passed": false,
+            "high": 117,
+            "review_count": 97,
+            "low": 2386
+          }
+        },
+        "B_SVM": {
+          "empirical_5": {
+            "miss": 0.06399999999999995,
+            "fpr": 0.06181818181818182,
+            "review": 0.06192307692307692,
+            "alert": 0.10384615384615385,
+            "fp": 153,
+            "fn": 8,
+            "passed": false,
+            "review_passed": false,
+            "high": 109,
+            "review_count": 161,
+            "low": 2330
+          },
+          "wilson_5": {
+            "miss": 0.12,
+            "fpr": 0.025050505050505052,
+            "review": 0.02423076923076923,
+            "alert": 0.06615384615384616,
+            "fp": 62,
+            "fn": 15,
+            "passed": false,
+            "review_passed": false,
+            "high": 109,
+            "review_count": 63,
+            "low": 2428
+          },
+          "wilson_5_review_4": {
+            "miss": 0.12,
+            "fpr": 0.025050505050505052,
+            "review": 0.02423076923076923,
+            "alert": 0.06615384615384616,
+            "fp": 62,
+            "fn": 15,
+            "passed": false,
+            "review_passed": false,
+            "high": 109,
+            "review_count": 63,
+            "low": 2428
+          }
+        },
+        "C_equal_mean": {
+          "empirical_5": {
+            "miss": 0.07999999999999996,
+            "fpr": 0.04727272727272727,
+            "review": 0.04346153846153846,
+            "alert": 0.08923076923076922,
+            "fp": 117,
+            "fn": 10,
+            "passed": true,
+            "review_passed": false,
+            "high": 119,
+            "review_count": 113,
+            "low": 2368
+          },
+          "wilson_5": {
+            "miss": 0.136,
+            "fpr": 0.02909090909090909,
+            "review": 0.02346153846153846,
+            "alert": 0.06923076923076923,
+            "fp": 72,
+            "fn": 17,
+            "passed": false,
+            "review_passed": false,
+            "high": 119,
+            "review_count": 61,
+            "low": 2420
+          },
+          "wilson_5_review_4": {
+            "miss": 0.136,
+            "fpr": 0.02909090909090909,
+            "review": 0.02346153846153846,
+            "alert": 0.06923076923076923,
+            "fp": 72,
+            "fn": 17,
+            "passed": false,
+            "review_passed": false,
+            "high": 119,
+            "review_count": 61,
+            "low": 2420
+          }
+        },
+        "D_regularized_dual_stack": {
+          "empirical_5": {
+            "miss": 0.07199999999999995,
+            "fpr": 0.04404040404040404,
+            "review": 0.04115384615384615,
+            "alert": 0.08653846153846154,
+            "fp": 109,
+            "fn": 9,
+            "passed": true,
+            "review_passed": false,
+            "high": 118,
+            "review_count": 107,
+            "low": 2375
+          },
+          "wilson_5": {
+            "miss": 0.15200000000000002,
+            "fpr": 0.02909090909090909,
+            "review": 0.023076923076923078,
+            "alert": 0.06846153846153846,
+            "fp": 72,
+            "fn": 19,
+            "passed": false,
+            "review_passed": false,
+            "high": 118,
+            "review_count": 60,
+            "low": 2422
+          },
+          "wilson_5_review_4": {
+            "miss": 0.15200000000000002,
+            "fpr": 0.02909090909090909,
+            "review": 0.023076923076923078,
+            "alert": 0.06846153846153846,
+            "fp": 72,
+            "fn": 19,
+            "passed": false,
+            "review_passed": false,
+            "high": 118,
+            "review_count": 60,
+            "low": 2422
+          }
+        },
+        "E_consensus_high_max_review": {
+          "empirical_5": {
+            "miss": 0.09599999999999997,
+            "fpr": 0.04606060606060606,
+            "review": 0.039615384615384615,
+            "alert": 0.08730769230769231,
+            "fp": 114,
+            "fn": 12,
+            "passed": true,
+            "review_passed": true,
+            "high": 124,
+            "review_count": 103,
+            "low": 2373
+          },
+          "wilson_5": {
+            "miss": 0.12,
+            "fpr": 0.03272727272727273,
+            "review": 0.02576923076923077,
+            "alert": 0.07346153846153847,
+            "fp": 81,
+            "fn": 15,
+            "passed": false,
+            "review_passed": false,
+            "high": 124,
+            "review_count": 67,
+            "low": 2409
+          },
+          "wilson_5_review_4": {
+            "miss": 0.12,
+            "fpr": 0.03272727272727273,
+            "review": 0.02576923076923077,
+            "alert": 0.07346153846153847,
+            "fp": 81,
+            "fn": 15,
+            "passed": false,
+            "review_passed": false,
+            "high": 124,
+            "review_count": 67,
+            "low": 2409
+          }
+        },
+        "F_consensus_high_blended_review": {
+          "empirical_5": {
+            "miss": 0.07999999999999996,
+            "fpr": 0.046464646464646465,
+            "review": 0.040769230769230766,
+            "alert": 0.08846153846153847,
+            "fp": 115,
+            "fn": 10,
+            "passed": true,
+            "review_passed": false,
+            "high": 124,
+            "review_count": 106,
+            "low": 2370
+          },
+          "wilson_5": {
+            "miss": 0.128,
+            "fpr": 0.030707070707070707,
+            "review": 0.02346153846153846,
+            "alert": 0.07115384615384615,
+            "fp": 76,
+            "fn": 16,
+            "passed": false,
+            "review_passed": false,
+            "high": 124,
+            "review_count": 61,
+            "low": 2415
+          },
+          "wilson_5_review_4": {
+            "miss": 0.128,
+            "fpr": 0.030707070707070707,
+            "review": 0.02346153846153846,
+            "alert": 0.07115384615384615,
+            "fp": 76,
+            "fn": 16,
+            "passed": false,
+            "review_passed": false,
+            "high": 124,
+            "review_count": 61,
+            "low": 2415
+          }
+        }
+      }
+    },
+    {
+      "seed": 1229,
+      "eval": 2722,
+      "classes": {
+        "0": 2567,
+        "1": 155
+      },
+      "candidates": {
+        "A_reference": {
+          "empirical_5": {
+            "miss": 0.03870967741935483,
+            "fpr": 0.04791585508375536,
+            "review": 0.04775900073475386,
+            "alert": 0.09992652461425422,
+            "fp": 123,
+            "fn": 6,
+            "passed": true,
+            "review_passed": false,
+            "high": 142,
+            "review_count": 130,
+            "low": 2450
+          },
+          "wilson_5": {
+            "miss": 0.1225806451612903,
+            "fpr": 0.020646669263731984,
+            "review": 0.017266715650257163,
+            "alert": 0.06943423952975752,
+            "fp": 53,
+            "fn": 19,
+            "passed": false,
+            "review_passed": false,
+            "high": 142,
+            "review_count": 47,
+            "low": 2533
+          },
+          "wilson_5_review_4": {
+            "miss": 0.1225806451612903,
+            "fpr": 0.020646669263731984,
+            "review": 0.017266715650257163,
+            "alert": 0.06943423952975752,
+            "fp": 53,
+            "fn": 19,
+            "passed": false,
+            "review_passed": false,
+            "high": 142,
+            "review_count": 47,
+            "low": 2533
+          }
+        },
+        "B_SVM": {
+          "empirical_5": {
+            "miss": 0.032258064516129004,
+            "fpr": 0.051421893260615505,
+            "review": 0.04041146216017634,
+            "alert": 0.10360029390154299,
+            "fp": 132,
+            "fn": 5,
+            "passed": false,
+            "review_passed": false,
+            "high": 172,
+            "review_count": 110,
+            "low": 2440
+          },
+          "wilson_5": {
+            "miss": 0.07096774193548383,
+            "fpr": 0.025710946630307752,
+            "review": 0.013960323291697281,
+            "alert": 0.07714915503306392,
+            "fp": 66,
+            "fn": 11,
+            "passed": true,
+            "review_passed": true,
+            "high": 172,
+            "review_count": 38,
+            "low": 2512
+          },
+          "wilson_5_review_4": {
+            "miss": 0.07096774193548383,
+            "fpr": 0.025710946630307752,
+            "review": 0.013960323291697281,
+            "alert": 0.07714915503306392,
+            "fp": 66,
+            "fn": 11,
+            "passed": true,
+            "review_passed": true,
+            "high": 172,
+            "review_count": 38,
+            "low": 2512
+          }
+        },
+        "C_equal_mean": {
+          "empirical_5": {
+            "miss": 0.04516129032258065,
+            "fpr": 0.03506038176860148,
+            "review": 0.029390154298310066,
+            "alert": 0.08743570903747244,
+            "fp": 90,
+            "fn": 7,
+            "passed": true,
+            "review_passed": true,
+            "high": 158,
+            "review_count": 80,
+            "low": 2484
+          },
+          "wilson_5": {
+            "miss": 0.04516129032258065,
+            "fpr": 0.03506038176860148,
+            "review": 0.029390154298310066,
+            "alert": 0.08743570903747244,
+            "fp": 90,
+            "fn": 7,
+            "passed": true,
+            "review_passed": true,
+            "high": 158,
+            "review_count": 80,
+            "low": 2484
+          },
+          "wilson_5_review_4": {
+            "miss": 0.04516129032258065,
+            "fpr": 0.03506038176860148,
+            "review": 0.029390154298310066,
+            "alert": 0.08743570903747244,
+            "fp": 90,
+            "fn": 7,
+            "passed": true,
+            "review_passed": true,
+            "high": 158,
+            "review_count": 80,
+            "low": 2484
+          }
+        },
+        "D_regularized_dual_stack": {
+          "empirical_5": {
+            "miss": 0.04516129032258065,
+            "fpr": 0.03583950136345929,
+            "review": 0.029757531227038943,
+            "alert": 0.0881704628949302,
+            "fp": 92,
+            "fn": 7,
+            "passed": true,
+            "review_passed": true,
+            "high": 159,
+            "review_count": 81,
+            "low": 2482
+          },
+          "wilson_5": {
+            "miss": 0.04516129032258065,
+            "fpr": 0.03583950136345929,
+            "review": 0.029757531227038943,
+            "alert": 0.0881704628949302,
+            "fp": 92,
+            "fn": 7,
+            "passed": true,
+            "review_passed": true,
+            "high": 159,
+            "review_count": 81,
+            "low": 2482
+          },
+          "wilson_5_review_4": {
+            "miss": 0.04516129032258065,
+            "fpr": 0.03583950136345929,
+            "review": 0.029757531227038943,
+            "alert": 0.0881704628949302,
+            "fp": 92,
+            "fn": 7,
+            "passed": true,
+            "review_passed": true,
+            "high": 159,
+            "review_count": 81,
+            "low": 2482
+          }
+        },
+        "E_consensus_high_max_review": {
+          "empirical_5": {
+            "miss": 0.05161290322580647,
+            "fpr": 0.03506038176860148,
+            "review": 0.025716385011021307,
+            "alert": 0.08706833210874357,
+            "fp": 90,
+            "fn": 8,
+            "passed": true,
+            "review_passed": true,
+            "high": 167,
+            "review_count": 70,
+            "low": 2485
+          },
+          "wilson_5": {
+            "miss": 0.05161290322580647,
+            "fpr": 0.03506038176860148,
+            "review": 0.025716385011021307,
+            "alert": 0.08706833210874357,
+            "fp": 90,
+            "fn": 8,
+            "passed": true,
+            "review_passed": true,
+            "high": 167,
+            "review_count": 70,
+            "low": 2485
+          },
+          "wilson_5_review_4": {
+            "miss": 0.05161290322580647,
+            "fpr": 0.03506038176860148,
+            "review": 0.025716385011021307,
+            "alert": 0.08706833210874357,
+            "fp": 90,
+            "fn": 8,
+            "passed": true,
+            "review_passed": true,
+            "high": 167,
+            "review_count": 70,
+            "low": 2485
+          }
+        },
+        "F_consensus_high_blended_review": {
+          "empirical_5": {
+            "miss": 0.05161290322580647,
+            "fpr": 0.03544994156603039,
+            "review": 0.026083761939750184,
+            "alert": 0.08743570903747244,
+            "fp": 91,
+            "fn": 8,
+            "passed": true,
+            "review_passed": true,
+            "high": 167,
+            "review_count": 71,
+            "low": 2484
+          },
+          "wilson_5": {
+            "miss": 0.05161290322580647,
+            "fpr": 0.03544994156603039,
+            "review": 0.026083761939750184,
+            "alert": 0.08743570903747244,
+            "fp": 91,
+            "fn": 8,
+            "passed": true,
+            "review_passed": true,
+            "high": 167,
+            "review_count": 71,
+            "low": 2484
+          },
+          "wilson_5_review_4": {
+            "miss": 0.05161290322580647,
+            "fpr": 0.03544994156603039,
+            "review": 0.026083761939750184,
+            "alert": 0.08743570903747244,
+            "fp": 91,
+            "fn": 8,
+            "passed": true,
+            "review_passed": true,
+            "high": 167,
+            "review_count": 71,
+            "low": 2484
+          }
+        }
+      }
+    }
+  ],
+  "paired_counts_evaluation_instances_not_unique": {
+    "empirical_5": {
+      "baseline_pair": {
+        "both_catch": 650,
+        "reference_only": 6,
+        "svm_only": 20,
+        "both_miss": 50,
+        "normal_both_flag": 558,
+        "normal_reference_only": 153,
+        "normal_svm_only": 239,
+        "normal_both_pass": 14335
+      },
+      "candidate_routing": {
+        "A_reference": {
+          "common_miss_rescued": 0,
+          "reference_only_retained": 6,
+          "svm_only_retained": 0,
+          "both_catch_retained": 650,
+          "normal_both_pass_flagged": 0,
+          "normal_reference_only_flagged": 153,
+          "normal_svm_only_flagged": 0,
+          "normal_both_flag_retained": 558,
+          "fraud_disagreement_high": 1,
+          "normal_disagreement_high": 1,
+          "fraud_disagreement_review": 5,
+          "normal_disagreement_review": 152,
+          "fraud_disagreement_pass": 20,
+          "normal_disagreement_pass": 239
+        },
+        "B_SVM": {
+          "common_miss_rescued": 0,
+          "reference_only_retained": 0,
+          "svm_only_retained": 20,
+          "both_catch_retained": 650,
+          "normal_both_pass_flagged": 0,
+          "normal_reference_only_flagged": 0,
+          "normal_svm_only_flagged": 239,
+          "normal_both_flag_retained": 558,
+          "fraud_disagreement_high": 0,
+          "normal_disagreement_high": 3,
+          "fraud_disagreement_review": 20,
+          "normal_disagreement_review": 236,
+          "fraud_disagreement_pass": 6,
+          "normal_disagreement_pass": 153
+        },
+        "C_equal_mean": {
+          "common_miss_rescued": 0,
+          "reference_only_retained": 3,
+          "svm_only_retained": 10,
+          "both_catch_retained": 650,
+          "normal_both_pass_flagged": 5,
+          "normal_reference_only_flagged": 83,
+          "normal_svm_only_flagged": 74,
+          "normal_both_flag_retained": 547,
+          "fraud_disagreement_high": 0,
+          "normal_disagreement_high": 2,
+          "fraud_disagreement_review": 13,
+          "normal_disagreement_review": 155,
+          "fraud_disagreement_pass": 13,
+          "normal_disagreement_pass": 235
+        },
+        "D_regularized_dual_stack": {
+          "common_miss_rescued": 0,
+          "reference_only_retained": 2,
+          "svm_only_retained": 10,
+          "both_catch_retained": 650,
+          "normal_both_pass_flagged": 4,
+          "normal_reference_only_flagged": 65,
+          "normal_svm_only_flagged": 67,
+          "normal_both_flag_retained": 548,
+          "fraud_disagreement_high": 0,
+          "normal_disagreement_high": 0,
+          "fraud_disagreement_review": 12,
+          "normal_disagreement_review": 132,
+          "fraud_disagreement_pass": 14,
+          "normal_disagreement_pass": 260
+        },
+        "E_consensus_high_max_review": {
+          "common_miss_rescued": 0,
+          "reference_only_retained": 4,
+          "svm_only_retained": 9,
+          "both_catch_retained": 649,
+          "normal_both_pass_flagged": 0,
+          "normal_reference_only_flagged": 103,
+          "normal_svm_only_flagged": 75,
+          "normal_both_flag_retained": 535,
+          "fraud_disagreement_high": 0,
+          "normal_disagreement_high": 0,
+          "fraud_disagreement_review": 13,
+          "normal_disagreement_review": 178,
+          "fraud_disagreement_pass": 13,
+          "normal_disagreement_pass": 214
+        },
+        "F_consensus_high_blended_review": {
+          "common_miss_rescued": 0,
+          "reference_only_retained": 4,
+          "svm_only_retained": 10,
+          "both_catch_retained": 649,
+          "normal_both_pass_flagged": 0,
+          "normal_reference_only_flagged": 95,
+          "normal_svm_only_flagged": 69,
+          "normal_both_flag_retained": 537,
+          "fraud_disagreement_high": 0,
+          "normal_disagreement_high": 0,
+          "fraud_disagreement_review": 14,
+          "normal_disagreement_review": 164,
+          "fraud_disagreement_pass": 12,
+          "normal_disagreement_pass": 228
+        }
+      }
+    },
+    "wilson_5": {
+      "baseline_pair": {
+        "both_catch": 631,
+        "reference_only": 8,
+        "svm_only": 22,
+        "both_miss": 65,
+        "normal_both_flag": 438,
+        "normal_reference_only": 138,
+        "normal_svm_only": 160,
+        "normal_both_pass": 14549
+      },
+      "candidate_routing": {
+        "A_reference": {
+          "common_miss_rescued": 0,
+          "reference_only_retained": 8,
+          "svm_only_retained": 0,
+          "both_catch_retained": 631,
+          "normal_both_pass_flagged": 0,
+          "normal_reference_only_flagged": 138,
+          "normal_svm_only_flagged": 0,
+          "normal_both_flag_retained": 438,
+          "fraud_disagreement_high": 1,
+          "normal_disagreement_high": 2,
+          "fraud_disagreement_review": 7,
+          "normal_disagreement_review": 136,
+          "fraud_disagreement_pass": 22,
+          "normal_disagreement_pass": 160
+        },
+        "B_SVM": {
+          "common_miss_rescued": 0,
+          "reference_only_retained": 0,
+          "svm_only_retained": 22,
+          "both_catch_retained": 631,
+          "normal_both_pass_flagged": 0,
+          "normal_reference_only_flagged": 0,
+          "normal_svm_only_flagged": 160,
+          "normal_both_flag_retained": 438,
+          "fraud_disagreement_high": 8,
+          "normal_disagreement_high": 5,
+          "fraud_disagreement_review": 14,
+          "normal_disagreement_review": 155,
+          "fraud_disagreement_pass": 8,
+          "normal_disagreement_pass": 138
+        },
+        "C_equal_mean": {
+          "common_miss_rescued": 2,
+          "reference_only_retained": 3,
+          "svm_only_retained": 17,
+          "both_catch_retained": 630,
+          "normal_both_pass_flagged": 19,
+          "normal_reference_only_flagged": 67,
+          "normal_svm_only_flagged": 73,
+          "normal_both_flag_retained": 432,
+          "fraud_disagreement_high": 4,
+          "normal_disagreement_high": 2,
+          "fraud_disagreement_review": 16,
+          "normal_disagreement_review": 138,
+          "fraud_disagreement_pass": 10,
+          "normal_disagreement_pass": 158
+        },
+        "D_regularized_dual_stack": {
+          "common_miss_rescued": 2,
+          "reference_only_retained": 3,
+          "svm_only_retained": 17,
+          "both_catch_retained": 628,
+          "normal_both_pass_flagged": 21,
+          "normal_reference_only_flagged": 57,
+          "normal_svm_only_flagged": 78,
+          "normal_both_flag_retained": 433,
+          "fraud_disagreement_high": 4,
+          "normal_disagreement_high": 0,
+          "fraud_disagreement_review": 16,
+          "normal_disagreement_review": 135,
+          "fraud_disagreement_pass": 10,
+          "normal_disagreement_pass": 163
+        },
+        "E_consensus_high_max_review": {
+          "common_miss_rescued": 1,
+          "reference_only_retained": 5,
+          "svm_only_retained": 16,
+          "both_catch_retained": 630,
+          "normal_both_pass_flagged": 21,
+          "normal_reference_only_flagged": 83,
+          "normal_svm_only_flagged": 73,
+          "normal_both_flag_retained": 414,
+          "fraud_disagreement_high": 0,
+          "normal_disagreement_high": 0,
+          "fraud_disagreement_review": 21,
+          "normal_disagreement_review": 156,
+          "fraud_disagreement_pass": 9,
+          "normal_disagreement_pass": 142
+        },
+        "F_consensus_high_blended_review": {
+          "common_miss_rescued": 1,
+          "reference_only_retained": 4,
+          "svm_only_retained": 17,
+          "both_catch_retained": 631,
+          "normal_both_pass_flagged": 21,
+          "normal_reference_only_flagged": 77,
+          "normal_svm_only_flagged": 73,
+          "normal_both_flag_retained": 428,
+          "fraud_disagreement_high": 0,
+          "normal_disagreement_high": 0,
+          "fraud_disagreement_review": 21,
+          "normal_disagreement_review": 150,
+          "fraud_disagreement_pass": 9,
+          "normal_disagreement_pass": 148
+        }
+      }
+    },
+    "wilson_5_review_4": {
+      "baseline_pair": {
+        "both_catch": 631,
+        "reference_only": 8,
+        "svm_only": 22,
+        "both_miss": 65,
+        "normal_both_flag": 438,
+        "normal_reference_only": 138,
+        "normal_svm_only": 160,
+        "normal_both_pass": 14549
+      },
+      "candidate_routing": {
+        "A_reference": {
+          "common_miss_rescued": 0,
+          "reference_only_retained": 8,
+          "svm_only_retained": 0,
+          "both_catch_retained": 631,
+          "normal_both_pass_flagged": 0,
+          "normal_reference_only_flagged": 138,
+          "normal_svm_only_flagged": 0,
+          "normal_both_flag_retained": 438,
+          "fraud_disagreement_high": 1,
+          "normal_disagreement_high": 2,
+          "fraud_disagreement_review": 7,
+          "normal_disagreement_review": 136,
+          "fraud_disagreement_pass": 22,
+          "normal_disagreement_pass": 160
+        },
+        "B_SVM": {
+          "common_miss_rescued": 0,
+          "reference_only_retained": 0,
+          "svm_only_retained": 22,
+          "both_catch_retained": 631,
+          "normal_both_pass_flagged": 0,
+          "normal_reference_only_flagged": 0,
+          "normal_svm_only_flagged": 160,
+          "normal_both_flag_retained": 438,
+          "fraud_disagreement_high": 8,
+          "normal_disagreement_high": 5,
+          "fraud_disagreement_review": 14,
+          "normal_disagreement_review": 155,
+          "fraud_disagreement_pass": 8,
+          "normal_disagreement_pass": 138
+        },
+        "C_equal_mean": {
+          "common_miss_rescued": 2,
+          "reference_only_retained": 3,
+          "svm_only_retained": 17,
+          "both_catch_retained": 630,
+          "normal_both_pass_flagged": 19,
+          "normal_reference_only_flagged": 67,
+          "normal_svm_only_flagged": 73,
+          "normal_both_flag_retained": 432,
+          "fraud_disagreement_high": 4,
+          "normal_disagreement_high": 2,
+          "fraud_disagreement_review": 16,
+          "normal_disagreement_review": 138,
+          "fraud_disagreement_pass": 10,
+          "normal_disagreement_pass": 158
+        },
+        "D_regularized_dual_stack": {
+          "common_miss_rescued": 2,
+          "reference_only_retained": 3,
+          "svm_only_retained": 17,
+          "both_catch_retained": 628,
+          "normal_both_pass_flagged": 21,
+          "normal_reference_only_flagged": 57,
+          "normal_svm_only_flagged": 78,
+          "normal_both_flag_retained": 433,
+          "fraud_disagreement_high": 4,
+          "normal_disagreement_high": 0,
+          "fraud_disagreement_review": 16,
+          "normal_disagreement_review": 135,
+          "fraud_disagreement_pass": 10,
+          "normal_disagreement_pass": 163
+        },
+        "E_consensus_high_max_review": {
+          "common_miss_rescued": 1,
+          "reference_only_retained": 5,
+          "svm_only_retained": 16,
+          "both_catch_retained": 630,
+          "normal_both_pass_flagged": 21,
+          "normal_reference_only_flagged": 83,
+          "normal_svm_only_flagged": 73,
+          "normal_both_flag_retained": 414,
+          "fraud_disagreement_high": 0,
+          "normal_disagreement_high": 0,
+          "fraud_disagreement_review": 21,
+          "normal_disagreement_review": 156,
+          "fraud_disagreement_pass": 9,
+          "normal_disagreement_pass": 142
+        },
+        "F_consensus_high_blended_review": {
+          "common_miss_rescued": 1,
+          "reference_only_retained": 4,
+          "svm_only_retained": 17,
+          "both_catch_retained": 631,
+          "normal_both_pass_flagged": 21,
+          "normal_reference_only_flagged": 77,
+          "normal_svm_only_flagged": 73,
+          "normal_both_flag_retained": 428,
+          "fraud_disagreement_high": 0,
+          "normal_disagreement_high": 0,
+          "fraud_disagreement_review": 21,
+          "normal_disagreement_review": 150,
+          "fraud_disagreement_pass": 9,
+          "normal_disagreement_pass": 148
+        }
+      }
+    }
+  },
+  "triage_totals_primary_nonunique": {
+    "A_reference": {
+      "high": 717,
+      "review": 498,
+      "pass": 14796,
+      "fraud_high": 557,
+      "fraud_review": 82,
+      "fraud_pass": 87,
+      "normal_high": 160,
+      "normal_review": 416,
+      "normal_pass": 14709
+    },
+    "B_SVM": {
+      "high": 726,
+      "review": 525,
+      "pass": 14760,
+      "fraud_high": 574,
+      "fraud_review": 79,
+      "fraud_pass": 73,
+      "normal_high": 152,
+      "normal_review": 446,
+      "normal_pass": 14687
+    },
+    "C_equal_mean": {
+      "high": 750,
+      "review": 493,
+      "pass": 14768,
+      "fraud_high": 583,
+      "fraud_review": 69,
+      "fraud_pass": 74,
+      "normal_high": 167,
+      "normal_review": 424,
+      "normal_pass": 14694
+    },
+    "D_regularized_dual_stack": {
+      "high": 752,
+      "review": 487,
+      "pass": 14772,
+      "fraud_high": 583,
+      "fraud_review": 67,
+      "fraud_pass": 76,
+      "normal_high": 169,
+      "normal_review": 420,
+      "normal_pass": 14696
+    },
+    "E_consensus_high_max_review": {
+      "high": 744,
+      "review": 499,
+      "pass": 14768,
+      "fraud_high": 576,
+      "fraud_review": 76,
+      "fraud_pass": 74,
+      "normal_high": 168,
+      "normal_review": 423,
+      "normal_pass": 14694
+    },
+    "F_consensus_high_blended_review": {
+      "high": 744,
+      "review": 508,
+      "pass": 14759,
+      "fraud_high": 576,
+      "fraud_review": 77,
+      "fraud_pass": 73,
+      "normal_high": 168,
+      "normal_review": 431,
+      "normal_pass": 14686
+    }
+  },
+  "descriptive_baseline_union_per_seed": [
+    {
+      "seed": 47,
+      "miss": 0.0625,
+      "fpr": 0.06412337662337662,
+      "dual_target": false
+    },
+    {
+      "seed": 101,
+      "miss": 0.12295081967213115,
+      "fpr": 0.06080557707203718,
+      "dual_target": false
+    },
+    {
+      "seed": 587,
+      "miss": 0.08411214953271028,
+      "fpr": 0.03964588144726713,
+      "dual_target": true
+    },
+    {
+      "seed": 907,
+      "miss": 0.11428571428571428,
+      "fpr": 0.05348210850327049,
+      "dual_target": false
+    },
+    {
+      "seed": 1031,
+      "miss": 0.104,
+      "fpr": 0.04202020202020202,
+      "dual_target": false
+    },
+    {
+      "seed": 1229,
+      "miss": 0.05806451612903226,
+      "fpr": 0.0292169848071679,
+      "dual_target": true
+    }
+  ],
+  "decision": {
+    "all_candidates_all_seeds_pass": false,
+    "primary_best_average_recall": "B_SVM",
+    "empirical_best_stability": "D_regularized_dual_stack: 4/6 dual-target pass, 6/6 FPR pass",
+    "empirical_C_dual_target_pass": 4,
+    "review_cap_identical_to_wilson_cases": 36,
+    "keep_for_research": [
+      "B_SVM",
+      "C_equal_mean",
+      "D_regularized_dual_stack"
+    ],
+    "promote": false,
+    "mother_version_changed": false,
+    "locked_test_reopened": false,
+    "no_new_collection": true,
+    "no_active_contact": true,
+    "no_restart": true,
+    "prior_two_driver_cases": "unverified and excluded",
+    "historical_11": "unreconciled without historical IDs",
+    "redaction": "regex masking only; no full anonymization claim",
+    "public_repo_aggregate_only": true
+  }
+}
