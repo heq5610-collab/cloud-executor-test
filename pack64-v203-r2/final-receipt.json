@@ -1,0 +1,89 @@
+{
+  "version": "Pack64 V2.0.3 R2",
+  "date": "2026-12-26",
+  "historical_run": 51930041253,
+  "independent_video_decode": {
+    "phone_return_export": "PK2-4bae2a8ea483fa6f995e9b8a534f5e2d.mp4",
+    "library_size": 22685,
+    "duration": 2,
+    "fps": 24,
+    "width": 320,
+    "height": 180,
+    "frames_returned": 48,
+    "unique_native_grid_timestamps": 48,
+    "pages": [
+      12,
+      12,
+      12,
+      12
+    ],
+    "sample_images_nonempty": true,
+    "scope": "Phone-exported video decoded by independent video service. Exact binary hash and strict FFmpeg error audit not exposed; no claim of cryptographic binding to Pack64 bytes."
+  },
+  "authentication": {
+    "synthetic_test": {
+      "synthetic": true,
+      "algorithm": "AES-256-GCM",
+      "plaintext_sha256": "374708fff7719dd5979ec875d56cd2286f6d3cf7ec317a3b25632aab28ec37bb",
+      "ciphertext_and_tag_sha256": "1dd5e5ecf009043c6e1f25df18c768979ae8f1662a13bcca2559a296372e7ee0",
+      "key_exported": false,
+      "cases": [
+        {
+          "name": "AES-256-GCM public known-answer vector",
+          "pass": true
+        },
+        {
+          "name": "tampered ciphertext",
+          "pass": true
+        },
+        {
+          "name": "tampered tag",
+          "pass": true
+        },
+        {
+          "name": "tampered AAD",
+          "pass": true
+        },
+        {
+          "name": "tampered IV",
+          "pass": true
+        }
+      ]
+    },
+    "historical_reply_body_sha256": "743339031772f90a3b224d2ffa93db599b38ae27d1abe0dd76d2734f38feacba",
+    "historical_envelope_canonical_sha256": "b62563034d8453cb78bed43373596508b11a7ffc1bfd085e2249becc180c38ce",
+    "historical_reauthentication": "BLOCKED: session key not accessed; source deletes key after successful export, actual presence unknown",
+    "candidate": "Syntax compiled and GitHub exact readback; device runtime untested; client attestation, not zero-knowledge proof"
+  },
+  "checkpoint": {
+    "source": "fresh independent agent context; GitHub checkpoint and remaining only",
+    "checkpoint_blob": "0b47299d925897b6f319adcdc25c6e89529e5fb0",
+    "remaining_blob": "8e7e267531dd7fb36c6b49a649b5fe8fe35409af",
+    "initial_parts": [
+      1,
+      2
+    ],
+    "initial_bytes": 46,
+    "missing": [
+      3,
+      4
+    ],
+    "final_parts": 4,
+    "final_bytes": 81,
+    "final_sha256": "fe87ad0023607bd4f7738dc75983d79735071684b3db681bbdc927de86ba8c40",
+    "passed": true,
+    "scope": "independent agent context, not a brand-new user chat"
+  },
+  "reverse": {
+    "status": "BLOCKED",
+    "reason": "available Library create path requires authorized host-uploaded local path; plugin directory search found no direct supported GitHub-to-native-Library write; no unauthorized transfer or paid services used"
+  },
+  "safety": {
+    "no_actual_key_copied": true,
+    "no_private_media_uploaded": true,
+    "no_original_used": true,
+    "main_unchanged": true,
+    "previous_receipts_unmodified": true,
+    "new_workflows_requested": 0
+  }
+}
