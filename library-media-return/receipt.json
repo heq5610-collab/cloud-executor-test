@@ -1,0 +1,26 @@
+{
+  "scope": "synthetic public fixtures only",
+  "origin": "Fresh ChatGPT Library materialization; no original GitHub source used to fill bytes",
+  "files": [
+    {
+      "name": "restored.mp4",
+      "sha256": "d26f69af44b33b3922e3cbe04f2e307573a635f235c4a153c465bfb0a48ea84d",
+      "size": 22685
+    },
+    {
+      "name": "restored.zip",
+      "sha256": "993bb68ebb8152affba974bc8bea26273f91675c7cab219246b15493b2f7ea5c",
+      "size": 22823
+    }
+  ],
+  "checks": {
+    "library_sha256": "PASS",
+    "zip_crc": "PASS",
+    "zip_video_equals_direct_mp4": "PASS",
+    "ffmpeg_full_decode": "PASS"
+  },
+  "limits": {
+    "private_transfer": "not tested",
+    "cross_environment_key_exchange": "not tested in this route"
+  }
+}
