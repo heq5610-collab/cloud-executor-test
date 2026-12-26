@@ -1,0 +1,200 @@
+name: 1 MiB multipart resume and readback
+on:
+  push:
+    branches: ['verify/random-mib-20261226']
+    paths: ['.github/workflows/random-mib-20261226.yml']
+permissions:
+  contents: write
+jobs:
+  send:
+    if: github.repository == 'heq5610-collab/cloud-executor-test'
+    runs-on: ubuntu-latest
+    timeout-minutes: 4
+    outputs:
+      rev: ${{ steps.emit.outputs.rev }}
+      pin: ${{ steps.emit.outputs.pin }}
+    steps:
+      - id: emit
+        env:
+          GH_TOKEN: ${{ github.token }}
+          EXPECTED: ${{ github.sha }}
+        run: |
+          set -eu
+          git init -q
+          git remote add origin "https://github.com/$GITHUB_REPOSITORY.git"
+          git -c credential.helper='!gh auth git-credential' fetch --depth=1 origin "$GITHUB_REF"
+          test "$(git rev-parse FETCH_HEAD)" = "$EXPECTED"
+          git checkout -q --detach FETCH_HEAD
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          test ! -e random-mib
+          mkdir random-mib
+          python3 - <<'PY'
+          import base64, hashlib, json, os, pathlib, textwrap
+          root=pathlib.Path('random-mib')
+          sha=lambda b:hashlib.sha256(b).hexdigest()
+          raw=os.urandom(1048576)
+          blocks=[raw[i:i+16] for i in range(0,len(raw)-15,16)]
+          assert len(set(blocks))==len(blocks)
+          manifest=dict(total=len(raw),sha256=sha(raw),unique_aligned_16=len(blocks),parts=[])
+          for i,pos in enumerate(range(0,len(raw),65536),1):
+              b=raw[pos:pos+65536]
+              name=f'part-{i:02d}.b64'
+              s=base64.b64encode(b).decode()
+              (root/name).write_text('\n'.join(textwrap.wrap(s,76))+'\n')
+              manifest['parts'].append(dict(name=name,size=len(b),sha256=sha(b)))
+          assert len(set(p['sha256'] for p in manifest['parts']))==16
+          m=(json.dumps(manifest,indent=2)+'\n').encode()
+          (root/'manifest.json').write_bytes(m)
+          print('SENT',len(raw),sha(raw),sha(m))
+          with open(os.environ['GITHUB_OUTPUT'],'a') as f: print('pin='+sha(m),file=f)
+          PY
+          git add random-mib
+          git commit -qm 'Seal 16 synthetic volumes and SHA-256 manifest [skip ci]'
+          git -c credential.helper='!gh auth git-credential' push origin HEAD:"$GITHUB_REF"
+          echo "rev=$(git rev-parse HEAD)" >> "$GITHUB_OUTPUT"
+  receive:
+    needs: send
+    outputs:
+      result: ${{ steps.recover.outputs.result }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 4
+    steps:
+      - id: recover
+        env:
+          GH_TOKEN: ${{ github.token }}
+          EXPECTED: ${{ needs.send.outputs.rev }}
+          PIN: ${{ needs.send.outputs.pin }}
+        run: |
+          set -eu
+          git init -q
+          git remote add origin "https://github.com/$GITHUB_REPOSITORY.git"
+          git -c credential.helper='!gh auth git-credential' fetch --depth=1 origin "$GITHUB_REF"
+          test "$(git rev-parse FETCH_HEAD)" = "$EXPECTED"
+          git checkout -q --detach FETCH_HEAD
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          python3 - <<'PY'
+          import base64, binascii, hashlib, json, os, pathlib
+          root=pathlib.Path('random-mib')
+          sha=lambda b:hashlib.sha256(b).hexdigest()
+          m=(root/'manifest.json').read_bytes()
+          assert sha(m)==os.environ['PIN']
+          meta=json.loads(m)
+          parts=meta['parts']
+          names=[p['name'] for p in parts]
+          assert names==[f'part-{i:02d}.b64' for i in range(1,17)]
+          assert set(p.name for p in root.iterdir())==set(names+['manifest.json'])
+          import tempfile, subprocess, signal
+          with tempfile.TemporaryDirectory() as tmp:
+              cache=pathlib.Path(tmp)
+              pid=os.fork()
+              if pid==0:
+                  for k in names[:12]:
+                      (cache/k).write_bytes((root/k).read_bytes())
+                  os.kill(os.getpid(),signal.SIGKILL)
+              assert os.waitstatus_to_exitcode(os.waitpid(pid,0)[1])==-signal.SIGKILL
+              assert len(list(cache.iterdir()))==12
+              (cache/names[2]).unlink()
+              damaged=cache/names[8]
+              s=damaged.read_bytes()
+              damaged.write_bytes((b'B' if s[:1]==b'A' else b'A')+s[1:])
+              resumed=[]
+              retry=[]
+              reused=[]
+              for i,k in enumerate(names):
+                  f=cache/k
+                  if i>=12:
+                      f.write_bytes((root/k).read_bytes())
+                      resumed.append(k)
+                  elif not f.exists() or sha(base64.b64decode(f.read_bytes()))!=parts[i]['sha256']:
+                      route='repos/'+os.environ['GITHUB_REPOSITORY']+'/contents/'+str(root/k)+'?ref='+os.environ['EXPECTED']
+                      payload=subprocess.check_output(['gh','api','-H','Accept: application/vnd.github.raw+json',route])
+                      assert sha(base64.b64decode(payload))==parts[i]['sha256']
+                      f.write_bytes(payload)
+                      retry.append(k)
+                  else:
+                      reused.append(k)
+              assert retry==[names[2],names[8]] and len(reused)==10 and len(resumed)==4
+              items=[(k,(cache/k).read_bytes()) for k in names]
+              resume=dict(killed_after=12,reused=reused,first_delivery=resumed,retrieved_from_github=retry)
+              print('RESUME',resume)
+          def restore(rows,expected=meta['sha256']):
+              files=dict(rows)
+              if len(files)!=len(rows): raise ValueError('duplicate')
+              if set(names)-files.keys(): raise ValueError('missing')
+              if files.keys()-set(names): raise ValueError('extra')
+              data=[]
+              for p in parts:
+                  k=p['name']
+                  s=b''.join(files[k].split())
+                  try: b=base64.b64decode(s,validate=True)
+                  except binascii.Error: raise ValueError('format')
+                  if base64.b64encode(b)!=s: raise ValueError('format')
+                  if len(b)!=p['size']: raise ValueError('size')
+                  if sha(b)!=p['sha256']: raise ValueError('digest')
+                  data.append(b)
+              out=b''.join(data)
+              if len(out)!=meta['total'] or sha(out)!=expected: raise ValueError('whole')
+              return out
+          checks={}
+          def reject(label,rows,reason,**kwargs):
+              try: restore(rows,**kwargs)
+              except ValueError as err:
+                  assert str(err)==reason,(label,err)
+                  checks[label]=reason
+              else: raise RuntimeError(label)
+          for i,(k,s) in enumerate(items):
+              rest=items[:i]+items[i+1:]
+              reject(k+' missing',rest,'missing')
+              reject(k+' duplicate',items+[(k,s)],'duplicate')
+              reject(k+' truncated',rest+[(k,s[4:])],'size')
+              reject(k+' illegal',rest+[(k,b'!'+s[1:])],'format')
+              reject(k+' changed',rest+[(k,(b'A' if s[:1]!=b'A' else b'B')+s[1:])],'digest')
+          reject('swapped labels',[(names[0],items[1][1]),(names[1],items[0][1])]+items[2:],'digest')
+          reject('unknown',items+[('extra',b'')],'extra')
+          reject('wrong aggregate hash',items,'whole',expected='0'*64)
+          out=restore(items[::-1])
+          assert restore([(k,s.strip().replace(b'\n',b'\r\n')) for k,s in items])==out
+          assert restore(items)==out
+          (root/'restored.bin').write_bytes(out)
+          report=dict(resume=resume,source_commit=os.environ['EXPECTED'],manifest_sha256=sha(m),bytes=len(out),sha256=sha(out),verified_parts=len(parts),rejections=checks,positive=['reversed','CRLF_no_final_LF','normal'],library_tested=False)
+          (root/'receipt.json').write_text(json.dumps(report,indent=2)+'\n')
+          print('RESTORED',len(out),sha(out),'REJECTED',len(checks))
+          PY
+          git add random-mib/restored.bin random-mib/receipt.json
+          git commit -qm 'Publish verified reconstruction and fault results [skip ci]'
+          git -c credential.helper='!gh auth git-credential' push origin HEAD:"$GITHUB_REF"
+          echo "RESULT $(git rev-parse HEAD)"
+          echo "result=$(git rev-parse HEAD)" >> "$GITHUB_OUTPUT"
+  audit:
+    needs: [send, receive]
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+    timeout-minutes: 3
+    steps:
+      - name: Independent clean fetch and binary comparison
+        env:
+          GH_TOKEN: ${{ github.token }}
+          EXPECTED: ${{ needs.receive.outputs.result }}
+          PIN: ${{ needs.send.outputs.pin }}
+        run: |
+          set -eu
+          git init -q
+          git remote add origin "https://github.com/$GITHUB_REPOSITORY.git"
+          git -c credential.helper='!gh auth git-credential' fetch --depth=1 origin "$GITHUB_REF"
+          test "$(git rev-parse FETCH_HEAD)" = "$EXPECTED"
+          git checkout -q --detach FETCH_HEAD
+          cd random-mib
+          test "$(sha256sum manifest.json | cut -d' ' -f1)" = "$PIN"
+          for part in part-*.b64; do
+            base64 -d "$part" > checked
+            test "$(sha256sum checked | cut -d' ' -f1)" = "$(jq -r --arg name "$part" '.parts[] | select(.name==$name) | .sha256' manifest.json)"
+            cat checked >> merged
+          done
+          cmp merged restored.bin
+          test "$(stat -c%s restored.bin)" = 1048576
+          test "$(sha256sum restored.bin | cut -d' ' -f1)" = "$(jq -r .sha256 manifest.json)"
+          test "$(jq '.rejections|length' receipt.json)" = 83
+          echo "AUDIT_OK $(sha256sum restored.bin)"
