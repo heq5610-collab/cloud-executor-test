@@ -1,0 +1,13 @@
+{
+  "purpose": "Fresh ChatGPT conversation independent synthetic checkpoint recovery",
+  "repo": "heq5610-collab/cloud-executor-test",
+  "ref": "verify/pack64-v203-r2-51930041253",
+  "checkpoint": "pack64-v203-r2/checkpoint.json",
+  "remaining": "pack64-v203-r2/remaining.json",
+  "instructions": [
+    "Read checkpoint only in first tool call; independently calculate part hashes and report missing indices.",
+    "In a separate call read remaining; independently compute part and assembled hashes; compare against manifest.",
+    "Do not use prior agent storage, precomputed final digest, original media, or paid execution.",
+    "Report fresh-conversation result, not previously completed agent-context test."
+  ]
+}
