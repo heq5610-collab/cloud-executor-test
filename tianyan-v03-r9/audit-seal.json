@@ -1,0 +1,62 @@
+{
+  "version": "Tianyan V0.3-R9",
+  "date": "2026-12-26",
+  "status": "PARTIAL_PASS_SUBJECT_ATTRIBUTION_AUDIT; NO_PROSPECTIVE_VALIDATION",
+  "parents": {
+    "r7": {
+      "commit": "d0f15bde0fea82dbff077b83ffb2807c8775d8d3",
+      "blob": "0b644a5a39de4c5724f732ac4e74d82546fa7f26"
+    },
+    "r8": {
+      "commit": "c8bfff617efec1df4d7234a28205e3f2b1265d2b",
+      "blob": "7d7b26b5736be662a012f6ab428099b174faf8e5",
+      "seal_blob": "5e7b9a6e79da44e995a58908dec8a69325c0b7bc"
+    }
+  },
+  "registry": {
+    "path": "tianyan-v03-r9/dual-attribution-registry.json",
+    "commit": "17856c28516313d58b3ce03090c22f0048aeaa3e",
+    "git_blob": "ca9dff6b154b23d6da2dbeddde283fef20d8d420",
+    "bytes": 55432,
+    "sha256": "0b69b974013da9a1d672ba69f9773c3e344136c8f5895ee9604fa31b7e685fe9"
+  },
+  "counts": {
+    "historical_rows": 76,
+    "historical_R7": 62,
+    "historical_R8": 14,
+    "historical_bucket_counts": {
+      "FRAUD_REPORTED_PLATFORM_ATTRIBUTION_UNRESOLVED": 33,
+      "CONTEXT_EXCLUDED_OR_NON_EVENT": 25,
+      "CONSUMER_DISPUTE_NO_CRIMINAL_INFERENCE": 17,
+      "THIRD_PARTY_SUSPECTED_PLATFORM_UNKNOWN": 1
+    },
+    "new_case_refs": 5,
+    "new_source_groups": 5,
+    "new_bucket_counts": {
+      "OPERATOR_RELATED_PERSONS_AND_EXTERNAL_ORGANIZATION_CONVICTED": 1,
+      "AFFILIATE_AGENT_CONVICTED_PLATFORM_OPERATOR_UNRESOLVED": 1,
+      "EXTERNAL_GROUP_CONVICTED_PLATFORM_OPERATOR_UNRESOLVED": 1,
+      "OPERATOR_ADMINISTRATIVE_DECEPTIVE_MARKETING": 2
+    },
+    "new_exact_prior_URL_overlap": 0,
+    "working_metadata_rows": 81,
+    "gold_normal": 0,
+    "new_verified_T0": 0
+  },
+  "checks": {
+    "unique_ids": true,
+    "complete_subject_fields": true,
+    "historical_counts_equal": true,
+    "all_old_records_no_blind": true,
+    "no_new_T0_or_gold": true,
+    "new_exact_prior_url_overlap_zero": true,
+    "r7_sha256": true,
+    "r8_sha256": true,
+    "r9_sha256": true,
+    "readback_exact": true
+  },
+  "registry_push_runs_observed": 0,
+  "constraints": "Read-only public research, metadata-level historical review; no direct suspect site visit, contact, registration, payment, paid service, no model test or parameter search; independent branch only.",
+  "limitations": "33 historical fraud refs not sufficient in retained metadata for platform attribution; cannot claim event-level duplicate resolution or current status. 5 new official case refs (some indexed-only); no gold or verified T0; no rates.",
+  "resume": "Keep R7/R8 and R9 frozen. Focus on lawful passive evidence collection and transaction-specific attribution, clean normal proof, and prospective T0 eligibility; do not repeat small retrospective evaluations."
+}
