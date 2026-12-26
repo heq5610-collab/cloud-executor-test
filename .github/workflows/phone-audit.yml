@@ -1,0 +1,41 @@
+name: Phone Pack64 independent readback
+on:
+  push:
+    branches: [verify/pack64-phone-20261226]
+    paths: [.github/workflows/phone-audit.yml]
+permissions:
+  contents: read
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+          ref: 4eb0332801102b9cbde454d3c6afcabc25227a7f
+      - run: |
+          python3 - <<'PY'
+          from pathlib import Path
+          from hashlib import sha256
+          import json, zipfile
+          root=Path('phone')
+          records=json.loads((root/'verification.json').read_text())['inputs']
+          expected={"mp4":"d26f69af44b33b3922e3cbe04f2e307573a635f235c4a153c465bfb0a48ea84d","zip":"993bb68ebb8152affba974bc8bea26273f91675c7cab219246b15493b2f7ea5c"}
+          assert len(records)==3
+          for i,r in enumerate(records):
+              ext='zip' if i<2 else 'mp4'
+              assert r['output']=='restored.'+ext
+              data=(root/r['output']).read_bytes()
+              assert len(data)==r['bytes'] and len(r['parts'])==23
+              assert sha256(data).hexdigest()==r['sha256']==expected[ext]
+              for j,p in enumerate(r['parts']):
+                  b=data[j*1024:(j+1)*1024]
+                  assert p['index']==j+1 and len(b)==p['bytes'] and sha256(b).hexdigest()==p['sha256']
+              print('PASS',i+1,ext,len(data),23,sha256(data).hexdigest())
+          with zipfile.ZipFile(root/'restored.zip') as z:
+              assert len(z.infolist())==1 and z.testzip() is None
+              member=z.infolist()[0]
+              assert z.read(member)==(root/'restored.mp4').read_bytes()
+              print('PASS 69 parts, member byte equality, CRC',hex(member.CRC))
+          PY
