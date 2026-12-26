@@ -1,0 +1,86 @@
+name: Library text and local synthetic encryption test
+on:
+  push:
+    branches: ['verify/library-envelope-20261226']
+    paths: ['.github/workflows/library-envelope-20261226.yml']
+permissions:
+  contents: write
+jobs:
+  test:
+    if: github.repository == 'heq5610-collab/cloud-executor-test'
+    runs-on: ubuntu-latest
+    timeout-minutes: 4
+    steps:
+      - name: Synthetic data only
+        run: |
+          /usr/bin/python3 - <<'PY'
+          import base64, hashlib, json, os, pathlib, tempfile
+          import cryptography
+          from cryptography.hazmat.primitives.ciphers.aead import AESGCM
+          from cryptography.exceptions import InvalidTag
+          root=pathlib.Path('library-test')
+          root.mkdir()
+          sha=lambda b:hashlib.sha256(b).hexdigest()
+          enc=lambda b:base64.b64encode(b).decode('ascii')
+          dec=lambda s:base64.b64decode(s,validate=True)
+          items=["eyJwcm9iZSI6ICJjbG91ZC1leGVjdXRvci10ZXN0LTI=","MDI2MTIyNiIsICJzdW1fMV90b18xMDAiOiA1MDUwLCA=","InRleHQiOiAi5LqR56uv5paH5Lu26K+75YaZ5rWL6K8=","lSJ9"]
+          text=b''.join(map(dec,items))
+          assert len(text)==99 and sha(text)=='c38ceed9e38c44210a91d48de1e99572552909e2f61670bcb3f414cf2bfbfa74'
+          (root/'library-body.txt').write_bytes(text)
+          receipt=dict(library_text_bytes=len(text),text_sha256=sha(text),volumes=[sha(dec(x)) for x in items],raw_library_hash_verified=False)
+          public=os.urandom(8192)
+          parts=[dict(index=i,sha256=sha(public[i*1024:(i+1)*1024]),data=enc(public[i*1024:(i+1)*1024])) for i in range(8)]
+          bundle=dict(schema='public-fixture-1',size=len(public),sha256=sha(public),parts=parts)
+          file=root/'test8.json'
+          file.write_text(json.dumps(bundle,indent=2)+'\n')
+          receipt['public_fixture']=dict(binary_sha256=sha(public),file_bytes=file.stat().st_size,file_sha256=sha(file.read_bytes()),library_return='pending')
+          print('PUBLIC',sha(public),file.stat().st_size)
+          del public,parts,bundle
+          def trial():
+              key=AESGCM.generate_key(bit_length=256)
+              cipher=AESGCM(key)
+              batch=os.urandom(16)
+              prefix=os.urandom(8)
+              n=16
+              def nonce(i):return prefix+i.to_bytes(4,'big')
+              def aad(i):return b'fixture-v1'+batch+n.to_bytes(4,'big')+i.to_bytes(4,'big')
+              h=hashlib.sha256()
+              with tempfile.TemporaryDirectory() as tmp:
+                  folder=pathlib.Path(tmp)
+                  for i in range(n):
+                      b=os.urandom(65536)
+                      h.update(b)
+                      (folder/str(i)).write_text(enc(cipher.encrypt(nonce(i),b,aad(i))))
+                  del b
+                  received=[dec((folder/str(i)).read_text()) for i in range(n)]
+              bad=AESGCM(AESGCM.generate_key(bit_length=256))
+              tests=0
+              for i,c in enumerate(received):
+                  for engine,data,auth in [(cipher,bytes([c[0]^1])+c[1:],aad(i)),(cipher,c[:-1],aad(i)),(cipher,c,aad((i+1)%n)),(bad,c,aad(i))]:
+                      try:engine.decrypt(nonce(i),data,auth)
+                      except InvalidTag:tests+=1
+                      else:raise RuntimeError('invalid input accepted')
+              out=hashlib.sha256()
+              for i,c in enumerate(received): out.update(cipher.decrypt(nonce(i),c,aad(i)))
+              assert h.digest()==out.digest() and tests==64
+              return dict(algorithm='AES-256-GCM',library_version=cryptography.__version__,parts=n,bytes=n*65536,sha256=h.hexdigest(),match=True,negative_cases=tests,case_types=['changed','truncated','wrong_index_AAD','wrong_key'],key_scope='ephemeral single process synthetic only')
+          receipt['encryption']=trial()
+          (root/'receipt.json').write_text(json.dumps(receipt,indent=2)+'\n')
+          print('CHECKS_OK',sha(text),receipt['encryption']['negative_cases'])
+          PY
+      - name: Publish allowlisted test outputs
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -eu
+          git init -q
+          git remote add origin "https://github.com/$GITHUB_REPOSITORY.git"
+          git -c credential.helper='!gh auth git-credential' fetch --depth=1 origin "$GITHUB_REF"
+          test "$(git rev-parse FETCH_HEAD)" = "$GITHUB_SHA"
+          git checkout -q --detach FETCH_HEAD
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add library-test/{library-body.txt,test8.json,receipt.json}
+          git commit -qm 'Store synthetic 8-part JSON, verified Library body and encryption outcomes [skip ci]'
+          git -c credential.helper='!gh auth git-credential' push origin HEAD:"$GITHUB_REF"
+          echo "RESULT $(git rev-parse HEAD)"
