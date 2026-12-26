@@ -1,0 +1,59 @@
+{
+  "version": "V0.3-R14",
+  "status": "PARTIAL_PASS",
+  "parent": "b10bd56f6243cd2cd19b16216164b198f7fdda38",
+  "report_commit": "4659ef256279ab592df7e7d1420867605f214f5d",
+  "verification": {
+    "checks": [
+      {
+        "file": "prepayment-gate.js",
+        "blob": "cd79cb30c4d23429fcd7e46f87ff37eebfcebf69",
+        "digest": "1b776df22d2bf5eb16024b562c3fb90ed96b0c1c66dec2b905d16f34e0e9c057",
+        "exact": true
+      },
+      {
+        "file": "evidence-report.json",
+        "blob": "667cb8e2f36ba5be3952776ad880c05cc182ba55",
+        "digest": "ac29726e9c7e99b4d2cf15b9218282d34903cd693b868fd32d180788ab4ed1a2",
+        "exact": true
+      }
+    ],
+    "files": [
+      [
+        "tianyan-v03-r14/evidence-report.json",
+        "added"
+      ],
+      [
+        "tianyan-v03-r14/prepayment-gate.js",
+        "added"
+      ]
+    ],
+    "push_runs": [
+      0,
+      0
+    ],
+    "sha_vectors": [
+      "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "ba7816bf8f01cfea414140de5dae2223b00361a396177a9cb410ff61f20015ad"
+    ]
+  },
+  "acceptance": {
+    "pass": [
+      "R13 three artifact digests match",
+      "3 distinct policy groups / 5 actual publicly read membership documents (2 dating)",
+      "7 institution regulatory/operational documents read; no raw-byte digest claim",
+      "1 historical civil case index, retrospective identity and reported prepayment narrative both excluded",
+      "policy context only; no actual first payment clearance or fraud label",
+      "split alias, contract, intended payee, payment channel, technical binding, renewal, collection, settlement and receipt"
+    ],
+    "blocked": [
+      "same-event original merchant confirmation/contract/payee/authorization",
+      "individual consent and exact timestamps",
+      "live automatic data acquisition",
+      "positive transaction path validation; not performed"
+    ],
+    "no_accuracy_claim": true,
+    "no_model_test": true
+  },
+  "scope": "No new workflow, no paid services, no registration, no payment, no direct target interaction, no mother version changes; only branch additions."
+}
