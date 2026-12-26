@@ -1,0 +1,231 @@
+{
+  "version": "Tianyan V0.3-R1",
+  "date": "2026-12-26",
+  "status": "PARTIAL_SEAL_HISTORICAL_LEDGER_RECOVERED_OFFICIAL_PRIMARY_ROWS_BLOCKED",
+  "scope": "Public evidence only; no target website access, registration, payments, contact, scans, downloads from suspicious hosts, new runner or paid services. No changes to mother version or V0.2 test data.",
+  "parent": {
+    "branch": "research/tianyan-v02-r10-audit-20261226",
+    "commit": "3dbdb92979a33d2e99f8a16a78f0d7d520a63040",
+    "seal_blob": "301e8fef35920f59cf53f122e496ca478d0581f5"
+  },
+  "legacy": {
+    "recovery_method": "Prior conversation output retrieved; not original ledger file bytes. TY009–TY015 only; do not infer TY001–TY008. Six E2 historical same-origin repost matches; one E1 discrepancy; not independently reverified as original rows.",
+    "rows": [
+      {
+        "id": "TY009",
+        "historical_indicator": "gtwuudg[.]com",
+        "month_claim": "2026-01",
+        "category_claim": "虚假交友 (historical repost claim only)",
+        "legacy_grade": "E2",
+        "current_evidence": "SUSPECTED_HISTORICAL_LEAD_ONLY",
+        "police_primary_row": "UNVERIFIED_DOWNLOAD_BLOCKED",
+        "economic_agency_json_text_match": false,
+        "inducement_to_recharge": "UNKNOWN",
+        "currently_operating": "UNKNOWN"
+      },
+      {
+        "id": "TY010",
+        "historical_indicator": "mdueat[.]com",
+        "month_claim": "2026-01",
+        "category_claim": "虚假交友 (historical repost claim only)",
+        "legacy_grade": "E2",
+        "current_evidence": "SUSPECTED_HISTORICAL_LEAD_ONLY",
+        "police_primary_row": "UNVERIFIED_DOWNLOAD_BLOCKED",
+        "economic_agency_json_text_match": false,
+        "inducement_to_recharge": "UNKNOWN",
+        "currently_operating": "UNKNOWN"
+      },
+      {
+        "id": "TY011",
+        "historical_indicator": "tubyk[.]com",
+        "month_claim": "2026-01",
+        "category_claim": "虚假交友 (historical repost claim only)",
+        "legacy_grade": "E2",
+        "current_evidence": "SUSPECTED_HISTORICAL_LEAD_ONLY",
+        "police_primary_row": "UNVERIFIED_DOWNLOAD_BLOCKED",
+        "economic_agency_json_text_match": false,
+        "inducement_to_recharge": "UNKNOWN",
+        "currently_operating": "UNKNOWN"
+      },
+      {
+        "id": "TY012",
+        "historical_indicator": "aklp19[.]com",
+        "month_claim": "2026-03",
+        "category_claim": "虚假交友 (historical repost claim only)",
+        "legacy_grade": "E2",
+        "current_evidence": "SUSPECTED_HISTORICAL_LEAD_ONLY",
+        "police_primary_row": "UNVERIFIED_DOWNLOAD_BLOCKED",
+        "economic_agency_json_text_match": false,
+        "inducement_to_recharge": "UNKNOWN",
+        "currently_operating": "UNKNOWN"
+      },
+      {
+        "id": "TY013",
+        "historical_indicator": "elfdcjj[.]com",
+        "month_claim": "2026-03",
+        "category_claim": "虚假交友 (historical repost claim only)",
+        "legacy_grade": "E2",
+        "current_evidence": "SUSPECTED_HISTORICAL_LEAD_ONLY",
+        "police_primary_row": "UNVERIFIED_DOWNLOAD_BLOCKED",
+        "economic_agency_json_text_match": false,
+        "inducement_to_recharge": "UNKNOWN",
+        "currently_operating": "UNKNOWN"
+      },
+      {
+        "id": "TY014",
+        "historical_indicator": "pursuitofloves[.]com",
+        "month_claim": "2026-04",
+        "category_claim": "虚假交友 (historical repost claim only)",
+        "legacy_grade": "E2",
+        "current_evidence": "SUSPECTED_HISTORICAL_LEAD_ONLY",
+        "police_primary_row": "UNVERIFIED_DOWNLOAD_BLOCKED",
+        "economic_agency_json_text_match": false,
+        "inducement_to_recharge": "UNKNOWN",
+        "currently_operating": "UNKNOWN"
+      },
+      {
+        "id": "TY015",
+        "historical_indicator": "lifelongromance[.]online",
+        "month_claim": "2026-04",
+        "category_claim": "虚假交友 (historical repost claim only)",
+        "legacy_grade": "E1",
+        "current_evidence": "PENDING_CONFLICT",
+        "police_primary_row": "UNVERIFIED_DOWNLOAD_BLOCKED",
+        "economic_agency_json_text_match": false,
+        "inducement_to_recharge": "UNKNOWN",
+        "currently_operating": "UNKNOWN"
+      }
+    ]
+  },
+  "official_datasets": [
+    {
+      "id": 176455,
+      "url": "https://data.gov.tw/dataset/176455",
+      "publisher": "警政署",
+      "metadata_observed": "2026-12-26 15:11",
+      "previous_claimed_metadata": "2026-12-25 15:10",
+      "fields": [
+        "民国年月",
+        "网域",
+        "网站性质",
+        "法律依据",
+        "声请单位"
+      ],
+      "price": "free",
+      "csv": "https://opdadm.moi.gov.tw/api/v1/no-auth/resource/api/dataset/29E8E643-88ED-4952-B21E-BD42A3B7108C/resource/0DF5484C-F095-4E6E-BC4A-7978C45C9A88/download",
+      "result": "Catalog independently read; CSV inaccessible via search tool; no bytes/hash/rows obtained."
+    },
+    {
+      "id": 165027,
+      "url": "https://data.gov.tw/dataset/165027",
+      "publisher": "数位产业署",
+      "metadata_observed": "2026-12-21 16:22",
+      "json": "https://www-api.moda.gov.tw/OpenData/Files/16352",
+      "result": "Official JSON view reachable, 15608 rendered lines; searched each of the seven historical indicators with 0 text matches; this is a different e-commerce reporting scope, not exoneration or contradiction. Not raw byte acquisition."
+    }
+  ],
+  "cases": [
+    {
+      "id": "R1-F01",
+      "source": "晋城市政府转载公安部刑侦局",
+      "date": "2026-08-11",
+      "url": "https://www.jcgov.gov.cn/dtxx/ztzl/2021nzt/FFDYWLZPJZGJXCY_43471/aqxzs_43477/202608/t20260811_2379891.shtml",
+      "label": "AUTHORITY_REPORTED_SCAM_CASE",
+      "early": "交友承诺与充值送礼、返还承诺关联",
+      "later": "警方调查交友平台诈骗",
+      "domain": null
+    },
+    {
+      "id": "R1-F02",
+      "source": "普宁市人民检察院",
+      "date": "2025-09-11",
+      "url": "https://pnjcy.gov.cn/index.php/cms/item-view-id-2955.shtml",
+      "label": "AUTHORITY_REPORTED_SCAM_CASE",
+      "early": "陌生来源约会软件、会员费要求",
+      "later": "刷单及追加充值",
+      "domain": null
+    },
+    {
+      "id": "R1-F03",
+      "source": "泉州市公安局刊载反诈中心预警",
+      "date": "2026-04-20",
+      "url": "https://gaj.quanzhou.gov.cn/zwgk/ztzl/fzpxczl/202604/t20260420_3284914.htm",
+      "label": "AUTHORITY_REPORTED_SCAM_CASE",
+      "early": "陌生软件认证、会员充值",
+      "later": "提现障碍及追加支付",
+      "domain": null
+    },
+    {
+      "id": "R1-F04",
+      "source": "云浮市公安局",
+      "date": "2026-05-09 (case date)",
+      "url": "https://www.yunfu.gov.cn/gaj/jwxw/jsyw/content/post_2014766.html",
+      "label": "AUTHORITY_REPORTED_SCAM_CASE",
+      "early": "陌生私信兼职收益、升级会员预存费用",
+      "later": "提现失败",
+      "domain": null
+    }
+  ],
+  "controls": [
+    {
+      "id": "R1-N01",
+      "source": "Apple official support",
+      "url": "https://support.apple.com/zh-cn/118428",
+      "observable": "可查询和取消订阅",
+      "label": "LEGITIMATE_DOCUMENTED_POLICY_NOT_TRANSACTION_TEST"
+    },
+    {
+      "id": "R1-N02",
+      "source": "Netflix official support",
+      "url": "https://help.netflix.com/zh-cn/node/407",
+      "observable": "会员可取消、取消后停止新收费且有剩余服务期间说明",
+      "label": "LEGITIMATE_DOCUMENTED_POLICY_NOT_TRANSACTION_TEST"
+    },
+    {
+      "id": "R1-C01",
+      "source": "国家市场监督管理总局",
+      "url": "https://www.samr.gov.cn/zw/zfxxgk/fdzdgknr/fgs/art/2025/art_4b47c79b8d994a42bba4835997688faa.html",
+      "observable": "第18条：自动展期/续费前显著提醒、自主选择、提供取消或变更选项",
+      "label": "REGULATORY_REFERENCE_NOT_SAMPLE"
+    }
+  ],
+  "protocol": {
+    "purpose": "First-payment prevention, not attribution or enforcement. Check publicly available evidence at first payment request; never infer absent data.",
+    "tiers": [
+      "高风险：停付并人工核实（有明确支付风险组合或官方精确历史证据；不等同刑事认定）",
+      "待核实：资料不全或冲突，拒判；不继续付款",
+      "低风险：可核实正常业务信息且无已见风险；不保证安全"
+    ],
+    "candidate_features": [
+      "付款所对应服务是否明确且可独立核实",
+      "是否有不合理额外款项或收益/见面承诺与付款捆绑",
+      "付款主体、渠道和费用是否透明",
+      "是否存在阻碍取消或退款的异常条件",
+      "未知信息显式缺失而非正常"
+    ],
+    "avoid": [
+      "不以充值/会员/VIP/交友/新域名单一词定罪",
+      "不使用事后提现失败等未来信息预测首次充值",
+      "不将同源报道当独立案件",
+      "无正常或异常的真实交易验证不计算准确率"
+    ],
+    "future_evaluation": "以案件/平台/原始来源及时间分组，分离开发和留出盲测，正常会员、消费争议、诈骗、未知分别标注，报告首次付款前漏报/误报/拒判/覆盖率和置信区间；沿用10%/5%为研究目标而非已达标。禁止发布自动黑名单。"
+  },
+  "counts": {
+    "historical_leads_recovered": 7,
+    "legacy_E2": 6,
+    "legacy_E1": 1,
+    "official_police_primary_rows_verified": 0,
+    "official_economic_json_text_matches": 0,
+    "official_case_examples": 4,
+    "normal_policy_references": 2,
+    "regulatory_reference": 1,
+    "blind_tests": 0
+  },
+  "next": [
+    "Acquire authoritative CSV bytes via an authorized free read-only route; calculate SHA-256, match exact seven rows, resolve TY015, record source date and law/disposition fields.",
+    "Seek independent documented prepayment events and real legitimate membership controls; keep consumer disputes unlabelled as fraud.",
+    "Freeze train/test group splits only after sample quality checks; never claim active status from historical records."
+  ],
+  "public_repository_note": "Historical indicators are defanged, unverified retrospective research leads, not active links or accusations. No victim identifiers, payment data, contact info, suspicious URLs or raw private evidence."
+}
