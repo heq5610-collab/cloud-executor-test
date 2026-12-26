@@ -1,0 +1,24 @@
+{
+  "version": "V0.3-R4-prefreeze",
+  "parent": "32c998ff8fce3c2496356c56702721d63f7774d9",
+  "purpose": "Consumer prepayment safety triage. Alerts are pauses for verification, not guilt or public blacklisting.",
+  "development": "R3 heldout now consumed as development; no reuse as independent assessment. New collector unaware of candidate rules; code features before labels received. Public case narratives are retrospective; no post-payment evidence as input.",
+  "feature_order": [
+    "cutoff_missing",
+    "promised_monetary_return_for_payment",
+    "unverified_specific_intimate_meeting_contingent_on_payment",
+    "explicit_deceptive_or_coercive_payment_request",
+    "documented_service_operator",
+    "documented_fee_scope_and_exit",
+    "explicit_material_contract_discrepancy",
+    "actual_purchase_context_verified"
+  ],
+  "coding": "Y,N,U; missing -> U, N only explicit evidence negates the feature. Specific intimate meeting is not legitimate contractual introductions or ordinary paid communication features. Monetary returns exclude ordinary documented discounts. Deceptive/coercive payment request must be explicit at cutoff, not inferred from later loss. Actual purchase context means payment recipient/channel and contract independently documented at the point of decision, not merely company help pages. Never use outcomes, source reputation, domain history or later failed cashouts.",
+  "candidates": {
+    "A": "If cutoff_missing != N REVIEW. If any of monetary return, unverified specific intimate meeting, explicit deceptive/coercive payment request Y, STOP_VERIFY. If contract discrepancy Y, TERMS_REVIEW. If service/operator and fee/exit and actual purchase context all Y, and first three risk fields and discrepancy all N, LOW. Otherwise REVIEW.",
+    "B": "Same as A, but documented-policy-proxy with service/operator and fee/exit Y is assigned POLICY_REFERENCE (not low-risk transaction, never counted as clean negative or decisive coverage); actual cases unchanged. No conditions infer safety from unknown."
+  },
+  "r3_comparison": "Retain R3 performance at prior holdout as historical, do not compare with R4 as like-for-like unless same new inputs independently encoded under R3 schema. R4 new cases not used for tuning.",
+  "metrics": "Core real first-payment fraud strict miss = not STOP_VERIFY; report low-risk release and abstentions separately. Clean actual legitimate FPR only if verified clean transactions; proxy high-alert rate separate. Unknown cutoff review, civil disputes; coverage=(STOP_VERIFY+LOW)/n; policy references not decisive. Small denominators exact binomial intervals. Goal FNR <=10%, FPR <=5%; no deployment without real representative sample and coverage.",
+  "constraints": "No suspect host contact/registration/payment; only official public records; no new runner or fees; preserve mother."
+}
