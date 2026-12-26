@@ -1,0 +1,36 @@
+{
+  "prior": "dcc01deda4b922f764d929a160733aa81cba986d",
+  "stage": "minimal facts before supplements and labels",
+  "rows": [
+    {
+      "id": "H39",
+      "v": [
+        "U",
+        "U",
+        "U",
+        "U",
+        "U",
+        "U",
+        "U",
+        "U"
+      ],
+      "note": "考虑年度订阅，首次缴费时间及主体未明",
+      "before": "REVIEW"
+    },
+    {
+      "id": "H62",
+      "v": [
+        "U",
+        "U",
+        "U",
+        "U",
+        "U",
+        "U",
+        "U",
+        "U"
+      ],
+      "note": "考虑法律服务订阅，实际首次付款边界及渠道未明",
+      "before": "REVIEW"
+    }
+  ]
+}
