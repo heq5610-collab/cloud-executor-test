@@ -1,0 +1,54 @@
+{
+  "rule_commit": "52978f09eb43ba8113c977a90e6ba6df013104bf",
+  "rows": [
+    {
+      "id": "K28",
+      "v": [
+        "N",
+        "Y",
+        "U",
+        "U",
+        "U",
+        "U",
+        "U",
+        "U"
+      ],
+      "note": "Investment return linked to payment at documented prepayment request; adjacent rather than membership.",
+      "prediction": "STOP_VERIFY",
+      "recommended_action": "PAUSE_AND_VERIFY"
+    },
+    {
+      "id": "K74",
+      "v": [
+        "U",
+        "U",
+        "U",
+        "U",
+        "U",
+        "U",
+        "U",
+        "U"
+      ],
+      "note": "No explicit payment request; not core first-payment assessment.",
+      "prediction": "REVIEW",
+      "recommended_action": "PAUSE_AND_VERIFY"
+    },
+    {
+      "id": "K16",
+      "v": [
+        "N",
+        "U",
+        "U",
+        "U",
+        "U",
+        "U",
+        "U",
+        "U"
+      ],
+      "note": "First recorded membership fee request; any earlier payment not established; subsequent tasks excluded.",
+      "prediction": "REVIEW",
+      "recommended_action": "PAUSE_AND_VERIFY"
+    }
+  ],
+  "stage": "Label-free first-payment facts; advice is not real intervention"
+}
