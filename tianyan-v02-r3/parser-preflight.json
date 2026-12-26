@@ -1,0 +1,36 @@
+{
+  "scope": "synthetic parser unit tests only; no historical records reconstructed",
+  "checks": [
+    {
+      "case": "quoted CRLF remains one logical row",
+      "pass": true
+    },
+    {
+      "case": "quoted embedded comma and escape",
+      "pass": true
+    },
+    {
+      "case": "empty fields preserved",
+      "pass": true
+    },
+    {
+      "case": "invalid quote rejected",
+      "pass": true
+    },
+    {
+      "case": "post-quote garbage rejected",
+      "pass": true
+    },
+    {
+      "case": "BOM and no trailing newline",
+      "pass": true
+    },
+    {
+      "case": "wrong width remains visible for quarantine",
+      "pass": true
+    }
+  ],
+  "pass": true,
+  "implementation": "function parseCsv(s){if(s.charCodeAt(0)===0xfeff)s=s.slice(1);let rows=[],row=[],field=\"\",state=0,line=1,start=1;const endField=()=>{row.push(field);field=\"\";state=0};const endRow=()=>{endField();rows.push({startLine:start,endLine:line,fields:row});row=[];start=line+1};for(let i=0;i<s.length;i++){let c=s[i];if(state===1){if(c==='\"'){if(s[i+1]==='\"'){field+='\"';i++}else state=2}else{field+=c;if(c===\"\\n\")line++;else if(c===\"\\r\"&&s[i+1]!==\"\\n\")line++}continue}if(c===\"\\r\"||c===\"\\n\"){endRow();if(c===\"\\r\"&&s[i+1]===\"\\n\")i++;line++;continue}if(c===\",\"){endField();continue}if(state===2)throw Error(\"invalid character after closing quote at physical line \"+line);if(c==='\"'){if(field!==\"\")throw Error(\"unexpected quote at physical line \"+line);state=1}else field+=c}if(state===1)throw Error(\"unterminated quoted field at physical line \"+line);if(row.length||field.length||state===2){endField();rows.push({startLine:start,endLine:line,fields:row})}return rows}",
+  "limitations": "Parser preflight only; does not recover historical data, redact PII, deduplicate records, or validate historical 11 anomalies. Run actual corpus after provenance is resolved."
+}
