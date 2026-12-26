@@ -1,0 +1,695 @@
+{
+  "version": "Tianyan Anti-Fraud V0.2-R10",
+  "date": "2026-12-26",
+  "status": "TOTAL_AUDIT_SEALED_RESEARCH_CONFIG_FREEZE_WITH_OPEN_REPRODUCIBILITY_EXCEPTION_NO_PROMOTION",
+  "repository": "heq5610-collab/cloud-executor-test",
+  "method": "Direct read from 7 immutable seal commits and run API; independently SHA-256 and Git blob SHA-1 of returned exact UTF-8 bytes with standard abc and empty test vectors; recalculate confusion, conservation, tier and summary rates; no new runner.",
+  "sources": [
+    {
+      "n": 3,
+      "ref": "9d96b0d93b55ea3d09463b390fc7d6b79bd3def2",
+      "result": {
+        "path": "tianyan-v02-r3/recovery-result.json",
+        "reported_blob": "38b1a876e884885fc5584d8bbb933fd0a235433d",
+        "bytes": 4449,
+        "sha256": "fdb70ef92a9ec55d8075a2fd6caecf2da83e6340bf5db30863138d9895aa2667",
+        "git_blob": "38b1a876e884885fc5584d8bbb933fd0a235433d"
+      },
+      "seal": {
+        "path": "tianyan-v02-r3/recovery-audit-seal.json",
+        "reported_blob": "8d68d4e76cc0dd73c0948b47464f5bc73bb0a169",
+        "bytes": 2222,
+        "sha256": "f81817b2339b8bab5b8e4eb0fb0361fee218d6ca62493c6cdf11af3e997f310c",
+        "git_blob": "8d68d4e76cc0dd73c0948b47464f5bc73bb0a169"
+      }
+    },
+    {
+      "n": 4,
+      "ref": "725934b15afffb8d3708d0f77f40f995965cbf10",
+      "result": {
+        "path": "tianyan-v02-r4/candidate-result.json",
+        "reported_blob": "0e3a37d3b5405658ee24b1873fdba48d4a2db803",
+        "bytes": 31184,
+        "sha256": "c40f97b826cbbc021c93e65f31c05ca36aabf04f136ca4a94379ff2b443bda0d",
+        "git_blob": "0e3a37d3b5405658ee24b1873fdba48d4a2db803"
+      },
+      "seal": {
+        "path": "tianyan-v02-r4/audit-seal.json",
+        "reported_blob": "c4b5ef718e7fbde62919230a3d5f9edaca4dda56",
+        "bytes": 2393,
+        "sha256": "a70da501fd863378745984df39f3c58bdb87c9a9e37504506c88bb95f91a9466",
+        "git_blob": "c4b5ef718e7fbde62919230a3d5f9edaca4dda56"
+      }
+    },
+    {
+      "n": 5,
+      "ref": "1c1eb322f43ed925199d95ed2bcbb8249fdb1d42",
+      "result": {
+        "path": "tianyan-v02-r5/stability-result.json",
+        "reported_blob": "6cf27996e977d3a562bf4b38a08f5d4698493165",
+        "bytes": 78017,
+        "sha256": "fe5f35ff044a4cca2638fa693a3f8ff033be94182cdd24e5646a77095eba0058",
+        "git_blob": "6cf27996e977d3a562bf4b38a08f5d4698493165"
+      },
+      "seal": {
+        "path": "tianyan-v02-r5/audit-seal.json",
+        "reported_blob": "bcfa006016cf5f1ace73509fff1147e4e642ac3a",
+        "bytes": 12961,
+        "sha256": "0edb55428f838b94a3f3df28f58f50cf9eb1bb3e65acc84734fcf1816b7a8a3e",
+        "git_blob": "bcfa006016cf5f1ace73509fff1147e4e642ac3a"
+      }
+    },
+    {
+      "n": 6,
+      "ref": "35e7d28600dc13e5be4fd600a01928e5b31f20a7",
+      "result": {
+        "path": "tianyan-v02-r6/robustness-result.json",
+        "reported_blob": "9c4b7f976594d9b119cddd1705ec968e2f2181b5",
+        "bytes": 72203,
+        "sha256": "aca8005c6200098c481046cfe25615c60e619abfa6c964114ed4076c40eb2cfe",
+        "git_blob": "9c4b7f976594d9b119cddd1705ec968e2f2181b5"
+      },
+      "seal": {
+        "path": "tianyan-v02-r6/audit-seal.json",
+        "reported_blob": "57af0cd86e19b2cba0f3b01d006b8d7650b16350",
+        "bytes": 10729,
+        "sha256": "7c8ca65ad718495e9ed66456aef9c5a843497dc0cd47a4f8f920c84d92747d4b",
+        "git_blob": "57af0cd86e19b2cba0f3b01d006b8d7650b16350"
+      }
+    },
+    {
+      "n": 7,
+      "ref": "2d7a180551dde5ff1f9f9cd5983abb9de6240b7c",
+      "result": {
+        "path": "tianyan-v02-r7/recognition-result.json",
+        "reported_blob": "bf8cba46b311792cfe106ed58ac6ede595ad96fb",
+        "bytes": 416300,
+        "sha256": "4772c126640c0f2d140d439705fec747afb70c9ad5fcacc8c0eb0d957b7ffc8d",
+        "git_blob": "bf8cba46b311792cfe106ed58ac6ede595ad96fb"
+      },
+      "seal": {
+        "path": "tianyan-v02-r7/audit-seal.json",
+        "reported_blob": "f053c1b101307cb68627eb1e426e513f46d46d9b",
+        "bytes": 40174,
+        "sha256": "ac053f4f4281d29efca2eea91ebfe80d8bf159b1704bc20d03eee782cdfefe29",
+        "git_blob": "f053c1b101307cb68627eb1e426e513f46d46d9b"
+      }
+    },
+    {
+      "n": 8,
+      "ref": "0e553e05e436503f7dffed3b72720f37438f69d7",
+      "result": {
+        "path": "tianyan-v02-r8/architecture-result.json",
+        "reported_blob": "3b9c1d875d6b9655e7c3e5da66b7f58368ea7c51",
+        "bytes": 353034,
+        "sha256": "dac08eaeb3bd156a2cd7152ea48f290b0aed3eb495ea8ae27138cd372cca5c29",
+        "git_blob": "3b9c1d875d6b9655e7c3e5da66b7f58368ea7c51"
+      },
+      "seal": {
+        "path": "tianyan-v02-r8/audit-seal.json",
+        "reported_blob": "d0a69ae95a28430ad9fa8462e0021dbd61535055",
+        "bytes": 36179,
+        "sha256": "f62c6d9f043b99f1f1edd10feeb0d71f08a2269910c859d504a11ee59925ff58",
+        "git_blob": "d0a69ae95a28430ad9fa8462e0021dbd61535055"
+      }
+    },
+    {
+      "n": 9,
+      "ref": "fd1dfde966ac25b7e243c1733fa44f6987eccd9e",
+      "result": {
+        "path": "tianyan-v02-r9/collaboration-result.json",
+        "reported_blob": "90ee067498ba791790a8a30379226ec8a3953cd6",
+        "bytes": 507878,
+        "sha256": "9d7c63db3a0ea233af5eae4fca525169c7b7afceb1e5eaf01c02ac493c328641",
+        "git_blob": "90ee067498ba791790a8a30379226ec8a3953cd6"
+      },
+      "seal": {
+        "path": "tianyan-v02-r9/audit-seal.json",
+        "reported_blob": "3e0a47256886b1626acfcd9f6d09e7c2f64e4af4",
+        "bytes": 78840,
+        "sha256": "d1b43f49c1c975222796a520206065cb44327a84622ec0c98f762c390c68bf39",
+        "git_blob": "3e0a47256886b1626acfcd9f6d09e7c2f64e4af4"
+      }
+    }
+  ],
+  "runner_receipts": [
+    {
+      "n": 3,
+      "id": 51939992138,
+      "status": "completed",
+      "conclusion": "success",
+      "attempt": 1,
+      "head": "fead62bf668f5a2274671d506647ab0be025377a",
+      "expected_head": "fead62bf668f5a2274671d506647ab0be025377a",
+      "branch": "research/tianyan-v02-r3-recovery-20261226"
+    },
+    {
+      "n": 4,
+      "id": 51940508401,
+      "status": "completed",
+      "conclusion": "success",
+      "attempt": 1,
+      "head": "a23e1e6d051089eb25c3450ac230fb6681d934cb",
+      "expected_head": "a23e1e6d051089eb25c3450ac230fb6681d934cb",
+      "branch": "research/tianyan-v02-r4-low-miss-20261226"
+    },
+    {
+      "n": 5,
+      "id": 51942403421,
+      "status": "completed",
+      "conclusion": "success",
+      "attempt": 1,
+      "head": "de11e4db22c1127d0b767d284d03e379b4540fb6",
+      "expected_head": "de11e4db22c1127d0b767d284d03e379b4540fb6",
+      "branch": "research/tianyan-v02-r5-stability-20261226"
+    },
+    {
+      "n": 6,
+      "id": 51943826180,
+      "status": "completed",
+      "conclusion": "success",
+      "attempt": 1,
+      "head": "02a9aaf9e346adcc053a776a332c4f6f69810b94",
+      "expected_head": "02a9aaf9e346adcc053a776a332c4f6f69810b94",
+      "branch": "research/tianyan-v02-r6-robustness-20261226"
+    },
+    {
+      "n": 7,
+      "id": 51947034194,
+      "status": "completed",
+      "conclusion": "success",
+      "attempt": 1,
+      "head": "6deecf863f5310914cdc75c09bce8e122551123b",
+      "expected_head": "6deecf863f5310914cdc75c09bce8e122551123b",
+      "branch": "research/tianyan-v02-r7-recognition-20261226"
+    },
+    {
+      "n": 8,
+      "id": 51949214504,
+      "status": "completed",
+      "conclusion": "success",
+      "attempt": 1,
+      "head": "3284695018b4b23d1301667fa112abc78cefdd22",
+      "expected_head": "3284695018b4b23d1301667fa112abc78cefdd22",
+      "branch": "research/tianyan-v02-r8-architecture-20261226"
+    },
+    {
+      "n": 9,
+      "id": 51951761259,
+      "status": "completed",
+      "conclusion": "success",
+      "attempt": 1,
+      "head": "a0f53b6e14dcc2f9f148e27e5d7e7b1de79cac97",
+      "expected_head": "a0f53b6e14dcc2f9f148e27e5d7e7b1de79cac97",
+      "branch": "research/tianyan-v02-r9-collaboration-20261226"
+    }
+  ],
+  "frozen_scripts": [
+    {
+      "n": 7,
+      "ref": "2d7a180551dde5ff1f9f9cd5983abb9de6240b7c",
+      "path": "tianyan-v02-r7/recognition.py",
+      "bytes": 23005,
+      "sha256": "b0839321e40fbb6e2bb4eec7acba49574cc2c83cbd4f8c90f13372ed0d65990f",
+      "git_blob": "dfae59a968fd94c48297e4242a7bfa31ae6703d3",
+      "reported_blob": "dfae59a968fd94c48297e4242a7bfa31ae6703d3",
+      "verified": true
+    },
+    {
+      "n": 8,
+      "ref": "0e553e05e436503f7dffed3b72720f37438f69d7",
+      "path": "tianyan-v02-r8/architecture.py",
+      "bytes": 24706,
+      "sha256": "8b8b49024bf1bdf6db2d8813392d13ba9177a4a960f5393c6c7ddd7a728aa2a9",
+      "git_blob": "7dadb2b229f52485149721eff73ee8f7851bb819",
+      "reported_blob": "7dadb2b229f52485149721eff73ee8f7851bb819",
+      "verified": true
+    },
+    {
+      "n": 9,
+      "ref": "fd1dfde966ac25b7e243c1733fa44f6987eccd9e",
+      "path": "tianyan-v02-r9/collaboration.py",
+      "bytes": 26415,
+      "sha256": "70c58c926fa921cd0dd8e763b9b70248e18da158e59698147959b398e7e079d6",
+      "git_blob": "68f8f37f17100fdf1e1aa732ef4ee63d00df762e",
+      "reported_blob": "68f8f37f17100fdf1e1aa732ef4ee63d00df762e",
+      "verified": true
+    }
+  ],
+  "candidate_freeze": {
+    "commit": "877e4dec43f88096ccc745ccb981165b3b804fd8",
+    "path": "tianyan-v02-r10/candidate-freeze.json",
+    "bytes": 86456,
+    "sha256": "e1a8b1918de3f89ec948d9762d4d8a9f034ffba7649eeb39e6ccd4f69028cf28",
+    "git_blob": "052996a6a6289f04cdc372dfb37c1779b7a0932b",
+    "reported_blob": "052996a6a6289f04cdc372dfb37c1779b7a0932b"
+  },
+  "arithmetic_audit": {
+    "checks": 6328,
+    "failed": [],
+    "counts_by_version": {
+      "4": 20,
+      "5": 36,
+      "6": 16,
+      "7": 90,
+      "8": 72,
+      "9": 108
+    },
+    "total_candidate_evaluations_excluding_R3_baseline": 342,
+    "scope": "arithmetical receipt checks, not independent model fits or ordinal labels"
+  },
+  "stage_observations_noncomparable": [
+    {
+      "n": 3,
+      "scope": "historical heldout now disclosed",
+      "model": "NB",
+      "miss": 0.6666666666666667,
+      "fpr": 0.008535489667565139,
+      "all_target": false
+    },
+    {
+      "n": 4,
+      "scope": "previously observed validation",
+      "model": "LR_word at 5% tune cap",
+      "miss": 0.10377358490566035,
+      "fpr": 0.03943789664551224,
+      "all_target": false
+    },
+    {
+      "n": 5,
+      "model": "M_mean 5% cap",
+      "miss": 0.0734800065552278,
+      "fpr": 0.04907441513604488,
+      "passed": 2,
+      "total": 3,
+      "all_target": false
+    },
+    {
+      "n": 6,
+      "model": "weighted + reject",
+      "miss": 0.12704459796325185,
+      "fpr": 0.03936399692455038,
+      "passed": 0,
+      "total": 4,
+      "all_target": false
+    },
+    {
+      "n": 7,
+      "model": "C_sqrt_weight_calibrated / wilson_5",
+      "miss": 0.12916967676332972,
+      "fpr": 0.03621051565302602,
+      "passed": 1,
+      "total": 6,
+      "all_target": false
+    },
+    {
+      "n": 8,
+      "model": "C_linear_SVM / wilson_5",
+      "miss": 0.09831623334996109,
+      "fpr": 0.04340440635086034,
+      "passed": 2,
+      "total": 6,
+      "all_target": false
+    },
+    {
+      "n": 9,
+      "model": "D_regularized_dual_stack / empirical_5",
+      "miss": 0.09076772561429225,
+      "fpr": 0.044751820346086706,
+      "passed": 4,
+      "total": 6,
+      "all_target": false
+    }
+  ],
+  "overfitting_audit": {
+    "split_instances_R5_to_R9": 25,
+    "distinct_manifests": 12,
+    "reused_passes": 13,
+    "split_history": {
+      "7479006a8c86a09b871b3ae9325e1af5977983455398480d642781f47621393c": [
+        {
+          "n": 5,
+          "seed": 11
+        }
+      ],
+      "edebd3c63fa6eab1234872ea360e3874d8bbf7c9fab4bdb2177ed5b6eb18b454": [
+        {
+          "n": 5,
+          "seed": 29
+        }
+      ],
+      "1174cf8fbebc2686421bf0ceafdf77efa6205b6796fb4a7be0bb5ca87256846a": [
+        {
+          "n": 5,
+          "seed": 47
+        },
+        {
+          "n": 6,
+          "seed": 47
+        },
+        {
+          "n": 7,
+          "seed": 47
+        },
+        {
+          "n": 8,
+          "seed": 47
+        },
+        {
+          "n": 9,
+          "seed": 47
+        }
+      ],
+      "7755480f7b292cbf9c974367897a885c0f65b1101221346ca93ab17188fca038": [
+        {
+          "n": 6,
+          "seed": 101
+        },
+        {
+          "n": 7,
+          "seed": 101
+        },
+        {
+          "n": 8,
+          "seed": 101
+        },
+        {
+          "n": 9,
+          "seed": 101
+        }
+      ],
+      "e1b232c630a9dd3f031adbcf2019f21096c3c49a112551fc8c6fcd2f2e4a3ee6": [
+        {
+          "n": 6,
+          "seed": 211
+        },
+        {
+          "n": 7,
+          "seed": 211
+        }
+      ],
+      "830e19f3f2314071946f575405061e12041360388b2a01a0486d6652d2948aac": [
+        {
+          "n": 6,
+          "seed": 307
+        },
+        {
+          "n": 7,
+          "seed": 307
+        }
+      ],
+      "216a320966b267339ef59eb8330aabb07270b60f693edc6f493b75e44c6c37c7": [
+        {
+          "n": 7,
+          "seed": 421
+        },
+        {
+          "n": 8,
+          "seed": 421
+        }
+      ],
+      "61c903ee4db06340a26f0b3807a35a1b625f78d329d90da37b0c499833640959": [
+        {
+          "n": 7,
+          "seed": 587
+        },
+        {
+          "n": 8,
+          "seed": 587
+        },
+        {
+          "n": 9,
+          "seed": 587
+        }
+      ],
+      "385e26b1f0ece8fc682409582dc01fefc7da66e96c871d18b3135097c08cd81a": [
+        {
+          "n": 8,
+          "seed": 701
+        }
+      ],
+      "9816d498eb17ca281cbaaf8e9545969b8e3d2136a2b73ae79950dae0021c2f0a": [
+        {
+          "n": 8,
+          "seed": 907
+        },
+        {
+          "n": 9,
+          "seed": 907
+        }
+      ],
+      "05d108138bb4990caaada1debbb1afa35f29f0891fd1c33acd18f21daee2494d": [
+        {
+          "n": 9,
+          "seed": 1031
+        }
+      ],
+      "edf1769bec289d056e0b0364069ddd6c6333fd60c113a37cff1d21bfbe69eed1": [
+        {
+          "n": 9,
+          "seed": 1229
+        }
+      ]
+    },
+    "conclusion": "All development partitions use the same corpus, 13 repeated split instances on prior manifests, and repeated post-evaluation model selection and protocol changes. Different manifests do not imply independent datasets. No valid external estimate of generalization. Stop parameter searching on these revealed splits; no further promotion based on them.",
+    "limits": [
+      "R3 automated holdout already disclosed; permanently locked from subsequent model training and scoring",
+      "R4 validation observed in R3; R5-R9 same development set",
+      "Dedup approximate, no proof of company/template/language/temporal separation",
+      "English historical recruitment corpus; local contemporary Chinese recruitment not validated",
+      "Group-aware uncertainty and prospective independently verified labels needed before any operational claim"
+    ]
+  },
+  "cross_run_prediction_digest_audit": [
+    {
+      "seed": 47,
+      "model": "A_reference",
+      "hash_R8": "d1db50ad3eca213ed56b0a67b4b65afdb0c21d2b59499fb8ff1b813bd5a14c75",
+      "hash_R9": "d1db50ad3eca213ed56b0a67b4b65afdb0c21d2b59499fb8ff1b813bd5a14c75",
+      "hash_equal": true,
+      "classification_equal": true,
+      "quality_delta": {
+        "calibration_quality": {
+          "brier": 0,
+          "log_loss": 0,
+          "average_precision": 0
+        },
+        "evaluation_quality": {
+          "brier": 0,
+          "log_loss": 0,
+          "average_precision": 0
+        }
+      }
+    },
+    {
+      "seed": 47,
+      "model": "B_SVM",
+      "hash_R8": "c81d2b1e073c8d4232f27f9c0de5c741e4f320fff94aafd542b87cd4180c95cc",
+      "hash_R9": "c21b3174657bbb783fb273f7144178f5a11ea36e131a0da021b49f4bbaae8f14",
+      "hash_equal": false,
+      "classification_equal": true,
+      "quality_delta": {
+        "calibration_quality": {
+          "brier": -3.469446951953614e-18,
+          "log_loss": -6.938893903907228e-18,
+          "average_precision": 0
+        },
+        "evaluation_quality": {
+          "brier": -1.734723475976807e-18,
+          "log_loss": 6.938893903907228e-18,
+          "average_precision": 0
+        }
+      }
+    },
+    {
+      "seed": 101,
+      "model": "A_reference",
+      "hash_R8": "8b9b104fe5baed5ae1b3c7399c8cac927df72d0944f2643427abdb41640ae301",
+      "hash_R9": "867722470fdf56a4c1533714572be9e45e88afc9d861ea96f6e140e57bfee25d",
+      "hash_equal": false,
+      "classification_equal": true,
+      "quality_delta": {
+        "calibration_quality": {
+          "brier": 0,
+          "log_loss": -6.938893903907228e-18,
+          "average_precision": 0
+        },
+        "evaluation_quality": {
+          "brier": 3.469446951953614e-18,
+          "log_loss": 0,
+          "average_precision": 0
+        }
+      }
+    },
+    {
+      "seed": 101,
+      "model": "B_SVM",
+      "hash_R8": "ebb7775d1eb17d9c31e828c03a918750818abea996aa196caa5dd47e82f7bef7",
+      "hash_R9": "5c24132dc0a18f0af481f94cdc66f9a98681625af9f7efd298f4e083a5dc8d7b",
+      "hash_equal": false,
+      "classification_equal": true,
+      "quality_delta": {
+        "calibration_quality": {
+          "brier": 0,
+          "log_loss": 0,
+          "average_precision": 0
+        },
+        "evaluation_quality": {
+          "brier": 0,
+          "log_loss": 0,
+          "average_precision": 0
+        }
+      }
+    },
+    {
+      "seed": 587,
+      "model": "A_reference",
+      "hash_R8": "e04c4983d0f4b4265cb85f42340052114a8f6af2615cb7774eef35137d12f95c",
+      "hash_R9": "050e244b513a8504d43820e3ad924599a4e2ed7e8ce992f59c00186e92bd3854",
+      "hash_equal": false,
+      "classification_equal": true,
+      "quality_delta": {
+        "calibration_quality": {
+          "brier": 0,
+          "log_loss": 0,
+          "average_precision": 0
+        },
+        "evaluation_quality": {
+          "brier": 3.469446951953614e-18,
+          "log_loss": 0,
+          "average_precision": 0
+        }
+      }
+    },
+    {
+      "seed": 587,
+      "model": "B_SVM",
+      "hash_R8": "6ff267644cb1d81f41b2cc93f8c4e32cf36032c3dda32c2f1fdd6d0a8e26d659",
+      "hash_R9": "6ff267644cb1d81f41b2cc93f8c4e32cf36032c3dda32c2f1fdd6d0a8e26d659",
+      "hash_equal": true,
+      "classification_equal": true,
+      "quality_delta": {
+        "calibration_quality": {
+          "brier": 0,
+          "log_loss": 0,
+          "average_precision": 0
+        },
+        "evaluation_quality": {
+          "brier": 0,
+          "log_loss": 0,
+          "average_precision": 0
+        }
+      }
+    },
+    {
+      "seed": 907,
+      "model": "A_reference",
+      "hash_R8": "c5915f58bcf7515a999f61399a8b9e0162ce32fd5a75cbb1815dec1f4e2a5a7f",
+      "hash_R9": "29560d9eb5c363d6ac837a881586e8d236d6d1f82b2da08162b6c8c69493abbd",
+      "hash_equal": false,
+      "classification_equal": true,
+      "quality_delta": {
+        "calibration_quality": {
+          "brier": 0,
+          "log_loss": 0,
+          "average_precision": 0
+        },
+        "evaluation_quality": {
+          "brier": 0,
+          "log_loss": 0,
+          "average_precision": 0
+        }
+      }
+    },
+    {
+      "seed": 907,
+      "model": "B_SVM",
+      "hash_R8": "02d8c825054edb2a07f9b00de1bfdd38aa9e6eed2384bda695cfcb822a9163fd",
+      "hash_R9": "e47f80b48d9b4aabab2c1e2f983f3c24a2da27d42c76986c0bf304d259ae3a41",
+      "hash_equal": false,
+      "classification_equal": true,
+      "quality_delta": {
+        "calibration_quality": {
+          "brier": 3.469446951953614e-18,
+          "log_loss": 1.3877787807814457e-17,
+          "average_precision": 0
+        },
+        "evaluation_quality": {
+          "brier": -3.469446951953614e-18,
+          "log_loss": -6.938893903907228e-18,
+          "average_precision": 0
+        }
+      }
+    }
+  ],
+  "hash_match_count": 2,
+  "classification_count_match": 8,
+  "max_aggregate_quality_difference": 1.3877787807814457e-17,
+  "reproducibility_conclusion": "6 unequal prediction digests remain OPEN, aggregate differences <=1.39e-17, compatible with floating-point variation but exact cause unknown, score vectors absent; no bitwise reproduction claim.",
+  "common_miss_nonunique": {
+    "r7": {
+      "both_catch": 535,
+      "B_only": 44,
+      "E_only": 55,
+      "both_miss": 85,
+      "normal_both_flag": 177,
+      "normal_B_only": 247,
+      "normal_E_only": 285
+    },
+    "r8_four": {
+      "fraud": [
+        44,
+        29,
+        83,
+        256,
+        324
+      ],
+      "normal": [
+        13814,
+        938,
+        308,
+        230,
+        57
+      ]
+    },
+    "r9_pair": {
+      "both_catch": 631,
+      "reference_only": 8,
+      "svm_only": 22,
+      "both_miss": 65,
+      "normal_both_flag": 438,
+      "normal_reference_only": 138,
+      "normal_svm_only": 160,
+      "normal_both_pass": 14549
+    },
+    "r9_rescues": {
+      "A_reference": 0,
+      "B_SVM": 0,
+      "C_equal_mean": 2,
+      "D_regularized_dual_stack": 2,
+      "E_consensus_high_max_review": 1,
+      "F_consensus_high_blended_review": 1
+    }
+  },
+  "review_constraint_R9": "36/36 identical to standard Wilson policy; cannot establish binding capacity benefit; no actual human review",
+  "integrity_limits": [
+    "14 result and seal files plus 3 candidate scripts SHA-256 independently calculated, Git blob IDs all match; original 50MB source SHA-256 is prior runner receipt, not recomputed this turn.",
+    "Historical 11 anomalies cannot be reconciled absent IDs or lost original.",
+    "Regex masking not complete anonymization; no source text or case-level information released.",
+    "Pooled and cross-version counts overlap; no unique case count from these aggregates."
+  ],
+  "decision": {
+    "research_configuration_frozen": true,
+    "serialized_weights_frozen": false,
+    "all_round_targets_passed": false,
+    "external_validation": "NOT_DONE",
+    "operational_deployment": "NOT_APPROVED",
+    "mother_version_changed": false,
+    "no_training": true,
+    "no_new_data": true,
+    "no_active_contact": true,
+    "no_paid_compute_called": true,
+    "prior_two_driver_cases": "unverified, excluded and unchanged",
+    "next": "Pause iteration. Preserve existing research evidence; only separately authorized genuinely independent evaluation or targeted reproducibility investigation can support promotion."
+  }
+}
