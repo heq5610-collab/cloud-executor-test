@@ -1,0 +1,109 @@
+name: Assemble verified Library-only blocks and independently audit
+on:
+  push:
+    branches: ['verify/library-5-10-20261226']
+    paths: ['.github/workflows/library-return-audit.yml']
+permissions:
+  contents: read
+jobs:
+  merge:
+    if: github.repository == 'heq5610-collab/cloud-executor-test'
+    runs-on: ubuntu-latest
+    timeout-minutes: 6
+    permissions:
+      contents: write
+    outputs:
+      rev: ${{ steps.run.outputs.rev }}
+    steps:
+      - id: run
+        env:
+          GH_TOKEN: ${{ github.token }}
+          EXPECTED: ${{ github.sha }}
+        run: |
+          set -euo pipefail
+          git init -q
+          git remote add origin "https://github.com/$GITHUB_REPOSITORY.git"
+          git config credential.helper '!gh auth git-credential'
+          git config remote.origin.promisor true
+          git config remote.origin.partialclonefilter blob:none
+          git fetch --filter=blob:none --depth=1 origin "$GITHUB_REF"
+          test "$(git rev-parse FETCH_HEAD)" = "$EXPECTED"
+          git sparse-checkout set --no-cone '/returns/'
+          git checkout -q --detach FETCH_HEAD
+          test ! -e large
+          test ! -e scale
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          python3 - <<'PY'
+          import hashlib,json,pathlib,csv
+          r=pathlib.Path('returns')
+          pins=json.loads('{"test5m.json":{"schema":"public-scale-3","size":5242880,"count":5120,"sha256":"6fecb23cdaa4c93b752574a7c74786bfbc301343ab3ed11b5ea3b3dd53e9a2f0","lines":15362,"file_bytes":7428159,"file_sha256":"c5215476b4eb9afe2883c6d7590332e9bd8e3ac8a4f0dfe4f9fc9478c1bff68e","block_sha256":["847b0bf55d8c8c667edc7e1a910622187630afd762f842c928879a937dca66c4","dafc3b00fca63857192627e20740e3fe735863f1d038033d882551088b3b665a","60f745bb1023c0b2f890d07e935299f6a7d47577a1890e89090eeea690ce04d6","110473888e3a42c4e0c2660a874dedbf35292c9e190d5668f96317749f3b8f7b","c72e178f4e3f507fc502fa30e0384575aeb1c7035a0cf2d9be41fb73d27ac87e","2f0ff6d63ba88c102373a4d80bb18fc8bb66ec0658259ac05574ba1150a48df0","fc5c73e1d8e809823ae45333a9dec67e8e5a836d177d54c7c9f665a8fb9debd5","a5d1aa2d385bdead0b97323a648166dcf2c83bb2ffc5f8fcb4b5ed973048559e","5a3843aee87a02164ba77c2d51e476963eff4dcc722c971d5b59d4ba7a25e590","25e1569dd077c59780ce4474dd2f3146e5b66160e7301076f53c9f057954f0c0"]},"test10m.json":{"schema":"public-scale-3","size":10485760,"count":10240,"sha256":"8b9308e1f8be475bc7b8343afb698a694984bb3eef18c79b5ecd24f9206e964a","lines":30722,"file_bytes":14857521,"file_sha256":"a4ccf0ad46e16736577198a8aa499ba08a714d17ca27ee164aa4299ab62e0235","block_sha256":["847b0bf55d8c8c667edc7e1a910622187630afd762f842c928879a937dca66c4","dafc3b00fca63857192627e20740e3fe735863f1d038033d882551088b3b665a","60f745bb1023c0b2f890d07e935299f6a7d47577a1890e89090eeea690ce04d6","110473888e3a42c4e0c2660a874dedbf35292c9e190d5668f96317749f3b8f7b","c72e178f4e3f507fc502fa30e0384575aeb1c7035a0cf2d9be41fb73d27ac87e","2f0ff6d63ba88c102373a4d80bb18fc8bb66ec0658259ac05574ba1150a48df0","fc5c73e1d8e809823ae45333a9dec67e8e5a836d177d54c7c9f665a8fb9debd5","a5d1aa2d385bdead0b97323a648166dcf2c83bb2ffc5f8fcb4b5ed973048559e","5a3843aee87a02164ba77c2d51e476963eff4dcc722c971d5b59d4ba7a25e590","25e1569dd077c59780ce4474dd2f3146e5b66160e7301076f53c9f057954f0c0","3259779973231043b17f128bc2b57f86a0fceebdbb904b6df39125f61a493bf1","291e1bcf1907696bd5f0caf09d09223f6a921c4f98c5ac7cfb15b0e5211ec839","b6b3fc8275830299524128133a4b3ce15f48a85f158e963f01e8e2cad46d9a62","1e8a27a47487d79b4a4f87b496d00cabd995a7b25c3920e74bc7ddbef86445ea","2588b98c52fc27c93d610140fb0507572d456b3a47abf8349f48e3d9613ab658","b82b3507d8d9a7fe68df81754bc98c287f7bdca72cade078293fbcb4ca4e82e6","b0bc21c4b91a1a6d4fe33161451e7c3f683945471b53f9bd2687945210893160","c4d5d45aef944acec4480f5447a7bfa5436dd3f3c3ef25503dc8f6832cc52ce5","82e621f9b43ca11279ba2777e025ac2aaf5a1f22d628e5d9ea8bed4136352452","f5a613c345847eeb5b17607faba12b658a718e90b309e86c31d84668b96e7bc7"]}}')
+          progress=json.loads((r/'progress.json').read_bytes())
+          sha=lambda b:hashlib.sha256(b).hexdigest()
+          out={}
+          for k in ('5','10'):
+              p=pins['test'+k+'m.json']
+              blocks=progress[k]
+              assert len(blocks)==len(p['block_sha256'])
+              cursor=1
+              h=hashlib.sha256()
+              with (r/(k+'m.bin')).open('xb') as dest, (r/(k+'m-parts.csv')).open('x') as index:
+                  w=csv.writer(index)
+                  w.writerow(['index','sha256'])
+                  for j,rec in enumerate(blocks):
+                      assert rec['block']==j and rec['parts']==512 and rec['version']==blocks[0]['version']
+                      assert rec['aggregate']==p['sha256']
+                      for start,end in rec['pages']:
+                          assert cursor==start and end>=start
+                          cursor=end+1
+                      assert rec['nextLine']==(cursor if cursor<=p['lines'] else None)
+                      b=(r/k/(str(j)+'.bin')).read_bytes()
+                      assert len(b)==524288 and sha(b)==p['block_sha256'][j]==rec['sha256']
+                      for i in range(512): w.writerow([512*j+i,sha(b[i*1024:i*1024+1024])])
+                      h.update(b)
+                      dest.write(b)
+              assert cursor==p['lines']+1 and h.hexdigest()==p['sha256']
+              out[k]=dict(bytes=p['size'],sha256=h.hexdigest(),pages=sum(len(x['pages']) for x in blocks),lines=cursor-1,verified_parts=p['count'])
+              print('MERGE_OK',k,h.hexdigest())
+          assert (r/'5m.bin').read_bytes()==(r/'10m.bin').read_bytes()[:5*1048576]
+          (r/'merged.json').write_text(json.dumps(out,indent=2)+'\n')
+          PY
+          git add returns/5m.bin returns/10m.bin returns/5m-parts.csv returns/10m-parts.csv returns/merged.json
+          git commit -qm 'Merge only verified Library return blocks and preserve per-volume checksums [skip ci]'
+          git push origin HEAD:"$GITHUB_REF"
+          echo "rev=$(git rev-parse HEAD)" >> "$GITHUB_OUTPUT"
+          echo "RESULT $(git rev-parse HEAD)"
+  audit:
+    if: github.repository == 'heq5610-collab/cloud-executor-test'
+    runs-on: ubuntu-latest
+    timeout-minutes: 6
+    needs: merge
+    steps:
+      - id: run
+        env:
+          GH_TOKEN: ${{ github.token }}
+          EXPECTED: ${{ needs.merge.outputs.rev }}
+        run: |
+          set -euo pipefail
+          git init -q
+          git remote add origin "https://github.com/$GITHUB_REPOSITORY.git"
+          git config credential.helper '!gh auth git-credential'
+          git config remote.origin.promisor true
+          git config remote.origin.partialclonefilter blob:none
+          git fetch --filter=blob:none --depth=1 origin "$GITHUB_REF"
+          test "$(git rev-parse FETCH_HEAD)" = "$EXPECTED"
+          git sparse-checkout set --no-cone '/returns/'
+          git checkout -q --detach FETCH_HEAD
+          test ! -e large
+          test ! -e scale
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          cd returns
+          for k in 5 10; do
+            for ((i=0;i<2*k;i++)); do cat "$k/$i.bin"; done > rejoined
+            cmp rejoined "${k}m.bin"
+            test "$(stat -c%s rejoined)" = "$((1048576*k))"
+            test "$(sha256sum rejoined | cut -d' ' -f1)" = "$(jq -r --arg k "$k" '.[$k].sha256' merged.json)"
+            echo "AUDIT_OK $k $(sha256sum rejoined)"
+          done
+          cmp -n 5242880 5m.bin 10m.bin
