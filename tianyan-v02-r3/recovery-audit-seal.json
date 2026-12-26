@@ -1,0 +1,58 @@
+{
+  "project": "Tianyan V0.2-R3 fixed-version EMSCAD recovery",
+  "run_id": 51939992138,
+  "workflow_head": "fead62bf668f5a2274671d506647ab0be025377a",
+  "workflow_conclusion": "success",
+  "aggregate_receipt": {
+    "path": "tianyan-v02-r3/recovery-result.json",
+    "git_blob": "38b1a876e884885fc5584d8bbb933fd0a235433d",
+    "readback_verified": true
+  },
+  "integrity": {
+    "verified_git_blob": true,
+    "sha256": "cec194ca0185a973d9c339d7d83c43d80fb65b2efdcd5f5a7a12c80c85cae3e2",
+    "bytes": 50043721,
+    "rows": 17880,
+    "class_counts": {
+      "0": 17014,
+      "1": 866
+    },
+    "unique_ids": 17880,
+    "missing_ids": 0,
+    "duplicate_ids": 0,
+    "malformed_rows": 0,
+    "quoted_multiline_count": 0,
+    "historical_11_status": "not reproduced in selected version; original historical IDs and digest unknown"
+  },
+  "checks": {
+    "class_conservation": true,
+    "dedup_conservation": true,
+    "split_conservation": true,
+    "confusion_conservation": true,
+    "group_overlap": 0
+  },
+  "baseline": {
+    "algorithm": "multinomial token Naive Bayes baseline",
+    "holdout": {
+      "tp": 38,
+      "tn": 2207,
+      "fp": 19,
+      "fn": 76,
+      "precision": 0.6666666666666666,
+      "recall": 0.3333333333333333,
+      "miss_rate": 0.6666666666666667,
+      "fpr": 0.008535489667565139,
+      "f1": 0.4444444444444444
+    },
+    "average_precision": 0.5678947849438514,
+    "promotion": "REJECT: high miss rate; historical 40% not comparable"
+  },
+  "limitations": [
+    "Pinned mirror bytes verified, exact lost historical file identity remains unknown",
+    "Regex-based masking only; no assurance of total anonymization",
+    "Automated group holdout, not independent human labels",
+    "Raw and row-level processed data not persisted in public repository; source locator, digest, executable code and aggregate outputs persisted",
+    "No second download, no active contact, no paid compute selected, no main branch or scheduled task change"
+  ],
+  "next": "Improve candidate baseline on training/validation only; preserve original holdout as already observed, establish a new frozen external group holdout for future independent claims; do not mix unresolved local cases as positives."
+}
