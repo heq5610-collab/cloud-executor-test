@@ -1,0 +1,309 @@
+{
+  "version": "天眼·反诈 V0.3-R13",
+  "status": "PARTIAL_PASS",
+  "date": "2026-12-26",
+  "parent": {
+    "commit": "483c4fa2311b8c03998f7418be36cfd7bb5ee2d8",
+    "seal_sha256": "00257141d83ad0737b220c97efb5b3041308161fd020759f2f6de4a84552413e",
+    "report_sha256": "79d0444720da635c3fa8927b6d16823268514e5b238e4be99b0545a0b3f56e29",
+    "adapter_sha256": "7ac1896bdec61a15b318486c8c3b1159de23463bacf1e706024935dca2451124"
+  },
+  "sources": {
+    "registry": {
+      "url": "https://credit.zghr.gov.cn/creditSearch/legalCompany/-3",
+      "code_url": "https://credit.zghr.gov.cn/creditCode/list/745287330092285952",
+      "scope": "actual HTML public records, same portal two pages, not independent authority; snapshot date unknown; no full file bytes",
+      "detail_url": "https://credit.zghr.gov.cn/creditinfo/1709018751330",
+      "conflicts": [
+        {
+          "type": "LINK_TARGET_MISMATCH",
+          "action": "reject link-to-company mapping"
+        },
+        {
+          "type": "CAPITAL_UNIT_DISCREPANCY",
+          "action": "exclude capital"
+        }
+      ]
+    },
+    "tax": {
+      "url": "https://www.sz.gov.cn/attachment/1/1571/1571629/12131652.pdf#page=1",
+      "fields": {
+        "name": "财付通支付科技有限公司",
+        "code": "91440300792584584M",
+        "scope": "2025年度前海企业所得税优惠产业界定名单（2024纳税年度）"
+      }
+    },
+    "foreign_exchange": {
+      "url": "https://www.safe.gov.cn/www/illegal/listQuery?saffno=08a548ed7d024d1291d00beccb53d647",
+      "fields": {
+        "name": "财付通支付科技有限公司",
+        "code": "91440300792584584M",
+        "scope": "2021-11-22历史外汇行政记录，仅身份关联，不作为当前风险标签"
+      }
+    },
+    "icp": {
+      "url": "https://mpa.shaanxi.gov.cn/sxsypjdglj/jgxx/rcjgxx/202608/t20260825_3669704.html",
+      "fields": {
+        "name": "陕西华氏医药有限公司",
+        "icp": "陕ICP备16006961号-2",
+        "domain": "cyhsyy.com",
+        "published": "2026-08-25",
+        "scope": "药监公示附载非经营性ICP编号，非工信部实时查询"
+      },
+      "contract_url": "https://www.ccgp-shaanxi.gov.cn/uploader-gpms/upload/commoninfo/2023/8/23/1692758151205_1723.pdf#page=2",
+      "contract_fields": {
+        "name": "陕西华氏医药有限公司",
+        "code": "91610000752128023D",
+        "scope": "政府采购设备合同乙方，非会员合同，非支付凭证"
+      }
+    },
+    "platform": {
+      "url": "https://scjgj.cq.gov.cn/zz/qjq/zwgk/fdzdgknr_146781/xzxk_146787/xzspjg/202508/t20250821_14921505.html",
+      "source_kind": "official indexed table excerpt, direct raw page not available, XLSX not obtained",
+      "approval_date": "2025-08-07",
+      "published": "2025-08-21",
+      "seller": {
+        "name": "重庆市綦江区新听助听器销售有限公司",
+        "code": "91500110MADPJ9QR80"
+      },
+      "platform": {
+        "name": "重庆瑞众联科技有限公司",
+        "icp": "渝ICP备20001057号-3",
+        "platform": "巴渝康养"
+      },
+      "occurrences": 4,
+      "unique_relationships": 1
+    },
+    "court": {
+      "url": "https://ipc.court.gov.cn/zh-cn/news/view-1823.html",
+      "case": "（2019）粤73知民初207号",
+      "scope": "historical copyright dispute, judicial narrative of notarized purchases, no raw individual receipt, no current fraud finding or ordinary clean normal label; same case group, not independent normal transactions",
+      "lines": [
+        82,
+        84,
+        140,
+        152
+      ]
+    },
+    "policy": {
+      "payment_regulation": "https://xzfg.moj.gov.cn/front/law/detail?LawID=1696&Query=%E4%BB%96%E4%BB%98%E7%9A%84",
+      "terminal_notice": "https://jrj.sh.gov.cn/YWTBZCCX166/20211014/aa2336a8b68b4e8baf029e749eb1eaf9.html",
+      "icp": "https://sdca.miit.gov.cn/zwgk/fgbz/art/2026/art_fea940f81f1d423e87101adf147ab979.html"
+    }
+  },
+  "blocked_channels": [
+    {
+      "channel": "GSXT national portal",
+      "status": "direct access failed; no bypass"
+    },
+    {
+      "channel": "MIIT ICP national portal https://beian.miit.gov.cn/",
+      "status": "public query confirmed; direct access failed; no bypass"
+    },
+    {
+      "channel": "MIIT telecom permit query",
+      "status": "public screen only"
+    },
+    {
+      "channel": "Shenzhen conditional bulk data / Beijing key-required API",
+      "status": "not used"
+    },
+    {
+      "channel": "Hunan MIIT PDF",
+      "status": "actual PDF readable per independent reviewer; upstream context unverified and includes natural persons, not imported"
+    }
+  ],
+  "outputs": {
+    "registry_joins": [
+      {
+        "row": {
+          "name": "怀仁市联合创亿商贸有限公司",
+          "code": "91140624MADBCJR69H",
+          "incorporated": "2024-02-21"
+        },
+        "relationships": [
+          {
+            "other": {
+              "name": "怀仁市联合创亿商贸有限公司",
+              "code": "91140624MADBCJR69H"
+            },
+            "match": "EXACT_CODE_NAME"
+          }
+        ]
+      },
+      {
+        "row": {
+          "name": "怀仁市正鑫建筑工程有限公司",
+          "code": "91140624MADBCJJRXB",
+          "incorporated": "2024-02-21"
+        },
+        "relationships": [
+          {
+            "other": {
+              "name": "怀仁市正鑫建筑工程有限公司",
+              "code": "91140624MADBCJJRXB"
+            },
+            "match": "EXACT_CODE_NAME"
+          }
+        ]
+      },
+      {
+        "row": {
+          "name": "怀仁市普锦陶瓷有限公司",
+          "code": "91140624MADBQ1013X",
+          "incorporated": "2024-02-19"
+        },
+        "relationships": [
+          {
+            "other": {
+              "name": "怀仁市普锦陶瓷有限公司",
+              "code": "91140624MADBQ1013X"
+            },
+            "match": "EXACT_CODE_NAME"
+          }
+        ]
+      }
+    ],
+    "checksums": [
+      {
+        "code": "91140624MADBCJR69H",
+        "pass": true
+      },
+      {
+        "code": "91140624MADBCJJRXB",
+        "pass": true
+      },
+      {
+        "code": "91140624MADBQ1013X",
+        "pass": true
+      },
+      {
+        "code": "91440300792584584M",
+        "pass": true
+      },
+      {
+        "code": "91610000752128023D",
+        "pass": true
+      },
+      {
+        "code": "91500110MADPJ9QR80",
+        "pass": true
+      }
+    ],
+    "cross_agency_id_match": "EXACT_CODE_NAME",
+    "icp_candidate": "NAME_ONLY_CANDIDATE",
+    "seller_platform": {
+      "distinct_names": true,
+      "relation": "OFFICIAL_PLATFORM_ENTRY_NARRATIVE",
+      "identifier_join": "UNKNOWN",
+      "payee": "UNKNOWN",
+      "original_xlsx": false,
+      "raw_icp_validity": "UNKNOWN"
+    },
+    "court_rows": [
+      {
+        "id": "R13-J01-A",
+        "case_group": "2019粤73知民初207",
+        "event_date": "2018-09-25",
+        "payment_channel": "微信",
+        "reported_operator": "玩友公司",
+        "reported_payee": "冠准航科技",
+        "reported_contract_party": null,
+        "reported_relationship": "法院记载代收会员费",
+        "retro_only": true,
+        "raw_receipt": false,
+        "raw_contract": false,
+        "verified_USCC_roles": false,
+        "prepayment": {
+          "decision": "UNKNOWN_REVIEW",
+          "reason": "missing verified contemporaneous role evidence",
+          "byRole": {
+            "operator": null,
+            "contract": null,
+            "merchant_payee": null
+          },
+          "excluded": 0,
+          "clearance": false,
+          "fraud_label": null
+        },
+        "notary_ref": "（2018）粤广南粤第7600号"
+      },
+      {
+        "id": "R13-J01-B",
+        "case_group": "2019粤73知民初207",
+        "event_date": "2018-09-25",
+        "payment_channel": "支付宝",
+        "reported_operator": "玩友公司",
+        "reported_payee": "奥斯坦公司",
+        "reported_contract_party": null,
+        "reported_relationship": "法院记载代收会员费",
+        "retro_only": true,
+        "raw_receipt": false,
+        "raw_contract": false,
+        "verified_USCC_roles": false,
+        "prepayment": {
+          "decision": "UNKNOWN_REVIEW",
+          "reason": "missing verified contemporaneous role evidence",
+          "byRole": {
+            "operator": null,
+            "contract": null,
+            "merchant_payee": null
+          },
+          "excluded": 0,
+          "clearance": false,
+          "fraud_label": null
+        },
+        "notary_ref": "（2018）粤广南粤第7600号"
+      },
+      {
+        "id": "R13-J01-C",
+        "case_group": "2019粤73知民初207",
+        "event_date": "2019-02-22",
+        "payment_channel": "微信",
+        "reported_operator": "玩友公司",
+        "reported_payee": "祥运实业",
+        "reported_contract_party": null,
+        "reported_relationship": "法院记载代收会员费",
+        "retro_only": true,
+        "raw_receipt": false,
+        "raw_contract": false,
+        "verified_USCC_roles": false,
+        "prepayment": {
+          "decision": "UNKNOWN_REVIEW",
+          "reason": "missing verified contemporaneous role evidence",
+          "byRole": {
+            "operator": null,
+            "contract": null,
+            "merchant_payee": null
+          },
+          "excluded": 0,
+          "clearance": false,
+          "fraud_label": null
+        },
+        "notary_ref": "（2019）粤广南粤第3491号"
+      }
+    ],
+    "prior_r8_unknown": 10,
+    "prior_r8_reused_no_retest": true
+  },
+  "counts": {
+    "same_portal_code_name_matches": 3,
+    "independent_agency_code_name_matches": 1,
+    "ICP_name_candidate": 1,
+    "platform_role_relation": 1,
+    "historical_payment_events": 3,
+    "independent_case_groups": 1,
+    "complete_contemporaneous_tripartite": 0,
+    "blind_tests": 0
+  },
+  "limitations": [
+    "source excerpts not full raw bytes; no original source SHA-256 claim",
+    "No current real-time ICP, national GSXT API, payment account or merchant settlement data",
+    "No membership contract counterparty unique ID or actual payment original evidence",
+    "Third-party collection alone is not fraud; judicial findings not proof of legal authorization in all contexts",
+    "R13 adapter offline ingestion only; inputs manually extracted from actual public source fields; no automatic live network",
+    "No personal names, account data, contact details retained"
+  ],
+  "adapter_sha256": "e4a529c5fe3fc7edece20ce9d6b313d99ef6df710b76668873ae9c649392ff41",
+  "constraints": "No registration, payment, suspicious-site visits, contact, paid API, workflow or classifier test; no mother version changes"
+}
