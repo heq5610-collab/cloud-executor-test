@@ -1,0 +1,26 @@
+{
+  "test64.json": {
+    "count": 64,
+    "bytes": 65536,
+    "sha256": "09d40cb8d6f9dc1dc0bbb04d341d7c52c14ef46e05d44932b03eda9cbb0bc233",
+    "file_bytes": 98143,
+    "lines": 520,
+    "file_sha256": "5cb1279c76d20dfa21632529bf1b064c04cc96a7d6d77bb8d9b5223b54f65e5a"
+  },
+  "test256.json": {
+    "count": 256,
+    "bytes": 262144,
+    "sha256": "42883cb819dffaef45871109efea906a25c660ac6918db09fa4abe960c58bd40",
+    "file_bytes": 392253,
+    "lines": 2056,
+    "file_sha256": "865a2039b7017cd0962afa5d6c04274d3835650e16ec24db1f155651bb966f97"
+  },
+  "test1024.json": {
+    "count": 1024,
+    "bytes": 1048576,
+    "sha256": "4b8397dd16cd6a4f7da97f8f42ab43d0d6f6fa4d2d5b9c825d78ef833f97cf41",
+    "file_bytes": 1568855,
+    "lines": 8200,
+    "file_sha256": "0c5265499f5b4688107ea3cb76f979abe3e1b20274471a9a2fb5896dacaf21b1"
+  }
+}
