@@ -1,0 +1,229 @@
+{
+  "rule_commit": "2d3a15451887b05bc579cbed63c2960ce04f0aa2",
+  "feature_order": [
+    "cutoff_missing",
+    "promised_monetary_return_for_payment",
+    "unverified_specific_intimate_meeting_contingent_on_payment",
+    "explicit_deceptive_or_coercive_payment_request",
+    "documented_service_operator",
+    "documented_fee_scope_and_exit",
+    "explicit_material_contract_discrepancy",
+    "actual_purchase_context_verified"
+  ],
+  "method": "Feature-only independently collected and coded before reference labels. Predicted using frozen candidates. No outcomes, source names, suspect domains or post-payment information.",
+  "predictions": [
+    {
+      "id": "H01",
+      "v": [
+        "N",
+        "Y",
+        "U",
+        "U",
+        "U",
+        "U",
+        "U",
+        "U"
+      ],
+      "note": "付款与返利承诺明确相关",
+      "A": "STOP_VERIFY",
+      "B": "STOP_VERIFY"
+    },
+    {
+      "id": "H02",
+      "v": [
+        "N",
+        "U",
+        "U",
+        "U",
+        "U",
+        "U",
+        "U",
+        "U"
+      ],
+      "note": "首笔会员费，与特定线下见面保证的关联未明确",
+      "A": "REVIEW",
+      "B": "REVIEW"
+    },
+    {
+      "id": "H03",
+      "v": [
+        "Y",
+        "U",
+        "U",
+        "U",
+        "U",
+        "U",
+        "U",
+        "U"
+      ],
+      "note": "签约及付款顺序不清；按冻结规则拒判",
+      "A": "REVIEW",
+      "B": "REVIEW"
+    },
+    {
+      "id": "H04",
+      "v": [
+        "N",
+        "Y",
+        "Y",
+        "U",
+        "U",
+        "U",
+        "U",
+        "U"
+      ],
+      "note": "付款关联返还资金及线下见面",
+      "A": "STOP_VERIFY",
+      "B": "STOP_VERIFY"
+    },
+    {
+      "id": "H05",
+      "v": [
+        "Y",
+        "Y",
+        "Y",
+        "U",
+        "U",
+        "U",
+        "U",
+        "U"
+      ],
+      "note": "时间边界不清",
+      "A": "REVIEW",
+      "B": "REVIEW"
+    },
+    {
+      "id": "H06",
+      "v": [
+        "Y",
+        "U",
+        "U",
+        "U",
+        "U",
+        "U",
+        "U",
+        "U"
+      ],
+      "note": "初次支付边界不清",
+      "A": "REVIEW",
+      "B": "REVIEW"
+    },
+    {
+      "id": "H07",
+      "v": [
+        "N",
+        "U",
+        "N",
+        "U",
+        "U",
+        "U",
+        "U",
+        "U"
+      ],
+      "note": "婚介合同服务范围不同于保证特定亲密见面；收款主体及完整退出条款未知",
+      "A": "REVIEW",
+      "B": "REVIEW"
+    },
+    {
+      "id": "H08",
+      "v": [
+        "N",
+        "U",
+        "U",
+        "U",
+        "U",
+        "U",
+        "U",
+        "U"
+      ],
+      "note": "仅有会员付款要求，不能直接判为欺诈",
+      "A": "REVIEW",
+      "B": "REVIEW"
+    },
+    {
+      "id": "H09",
+      "v": [
+        "N",
+        "U",
+        "N",
+        "U",
+        "U",
+        "U",
+        "U",
+        "U"
+      ],
+      "note": "分期婚介服务的合同约见次数并非特定亲密见面保证，主体与退出条款不全",
+      "A": "REVIEW",
+      "B": "REVIEW"
+    }
+  ],
+  "stress": {
+    "combinations": 6561,
+    "tally": {
+      "A": {
+        "REVIEW": 4805,
+        "STOP_VERIFY": 1539,
+        "TERMS_REVIEW": 216,
+        "LOW": 1
+      },
+      "B": {
+        "REVIEW": 4758,
+        "STOP_VERIFY": 1539,
+        "POLICY_REFERENCE": 47,
+        "TERMS_REVIEW": 216,
+        "LOW": 1
+      }
+    },
+    "violations": {
+      "A": 0,
+      "B": 0
+    },
+    "development_only": [
+      {
+        "id": "H01",
+        "v": [
+          "N",
+          "U",
+          "Y",
+          "U",
+          "U",
+          "U",
+          "U",
+          "U"
+        ],
+        "A": "STOP_VERIFY",
+        "B": "STOP_VERIFY"
+      },
+      {
+        "id": "H12",
+        "v": [
+          "N",
+          "U",
+          "Y",
+          "U",
+          "U",
+          "U",
+          "U",
+          "U"
+        ],
+        "A": "STOP_VERIFY",
+        "B": "STOP_VERIFY"
+      },
+      {
+        "id": "H03",
+        "v": [
+          "N",
+          "U",
+          "U",
+          "Y",
+          "U",
+          "U",
+          "U",
+          "U"
+        ],
+        "A": "STOP_VERIFY",
+        "B": "STOP_VERIFY"
+      }
+    ]
+  }
+}
