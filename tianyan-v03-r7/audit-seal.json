@@ -1,0 +1,92 @@
+{
+  "version": "Tianyan V0.3-R7",
+  "sealed_on": "2026-12-26",
+  "acceptance": "PARTIAL_PASS_METADATA_ARCHIVE; BLOCKED_GOLD_INDIVIDUAL_TRANSACTIONS",
+  "base": "590f3ab5c347d3ffd7f0432a6326e8c54d8696ce",
+  "registry": {
+    "path": "tianyan-v03-r7/evidence-registry.json",
+    "commit": "d13a694b6dfb5a71b59163e235c0c3a94601bb57",
+    "git_blob": "0b644a5a39de4c5724f732ac4e74d82546fa7f26",
+    "sha256": "3504e8cff3784951549ec6ca764a679e3a0b88a5861b6853ef2cda7e07a44b6f",
+    "utf8_bytes": 56688,
+    "sha256_method": "JS SHA-256 validated against abc and empty known vectors; write/read byte strings agree"
+  },
+  "counts": {
+    "previous": 53,
+    "new": 9,
+    "total": 62,
+    "category": {
+      "AUTHORITY_FRAUD": 32,
+      "POLICY_PROXY": 8,
+      "REGULATORY": 1,
+      "CIVIL_DISPUTE": 9,
+      "EXCLUDED": 3,
+      "ORDINARY_REPORTED_ADJACENT": 3,
+      "EARLY_WARNING": 1,
+      "RESEARCH_PLATFORM_TRANSACTIONS": 1,
+      "RESEARCH_PLATFORM_BEHAVIOR": 2,
+      "RESEARCH_SELF_REPORTED_PAYMENT": 1,
+      "RESEARCH_SURVEY_CONTEXT": 1
+    },
+    "cutoff": {
+      "UNKNOWN": 14,
+      "NOT_TRANSACTION": 9,
+      "FIRST_RECORDED_REQUEST_NARRATIVE": 17,
+      "REPORTED_PREPAYMENT_INTERVENTION": 3,
+      "NOT_PROVEN_PREPAYMENT": 17,
+      "LATER_INTERVENTION_FIRST_PAYMENT_UNKNOWN": 1,
+      "LATER_INTERVENTION_AFTER_PAYMENT": 1
+    },
+    "historical_category": {
+      "AUTHORITY_FRAUD": 28,
+      "POLICY_PROXY": 8,
+      "REGULATORY": 1,
+      "CIVIL_DISPUTE": 9,
+      "EXCLUDED": 3,
+      "ORDINARY_REPORTED_ADJACENT": 3,
+      "EARLY_WARNING": 1
+    },
+    "historical_cutoff": {
+      "UNKNOWN": 14,
+      "NOT_TRANSACTION": 9,
+      "FIRST_RECORDED_REQUEST_NARRATIVE": 15,
+      "REPORTED_PREPAYMENT_INTERVENTION": 3,
+      "NOT_PROVEN_PREPAYMENT": 12
+    },
+    "exact_distinct_source_urls": 66,
+    "unique_ids": 62,
+    "gold_negative_transactions": 0,
+    "raw_new_individual_rows": 0,
+    "new_research_studies": 5,
+    "new_official_case_refs": 4,
+    "new_first_request_narratives": 2,
+    "new_strict_first_payment_interventions": 0
+  },
+  "checks": {
+    "exact_roundtrip": true,
+    "unique_ids": true,
+    "all_source_urls_present": true,
+    "all_time_boundaries_present": true,
+    "no_gold_or_blind_inflation": true,
+    "new_raw_rows_zero": true,
+    "historical_provenance": true
+  },
+  "registry_push_runs_observed": 0,
+  "constraints": {
+    "no_new_workflow_dispatched": true,
+    "no_model_training_or_testing": true,
+    "no_parameter_search": true,
+    "no_contact_signup_payment": true,
+    "no_suspect_site_direct_visit": true,
+    "only_new_branch_written": true,
+    "raw_transactions_not_acquired": true
+  },
+  "limitations": [
+    "Historical references recovered from exact commits, underlying historical pages not all reopened.",
+    "Study-level evidence confirms genuine paid subscription business and activity, not matched individual payment plus service proof.",
+    "One potential same-event overlap F02/R3-H13 unresolved; do not count as independent event.",
+    "Three prior reported no-payment interventions include adjacent categories; no new strict first-payment intervention.",
+    "No performance claims, no gold-negative admission."
+  ],
+  "resume": "Read registry at exact commit and verify SHA-256; prioritize authorized pre-existing deidentified evidence linking first offer to payment receipt and observed service delivery, or auditable open research aggregates with explicit limitations. Do not rerun prior small tests or tune based on consumed sources. Mother version frozen."
+}
