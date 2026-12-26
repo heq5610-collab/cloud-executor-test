@@ -1,0 +1,99 @@
+{
+  "project": "Tianyan anti-fraud research",
+  "version": "V0.2-R2/R3 recovery",
+  "date": "2026-12-26",
+  "master": "V0.1 frozen; no edit",
+  "status": "PARTIAL_RECOVERY_METADATA_ONLY",
+  "source": {
+    "name": "Employment Scam Aegean Dataset (EMSCAD)",
+    "publication": "https://www.icsd.aegean.gr/publication_files/290421648.pdf",
+    "published_class_counts": {
+      "total": 17880,
+      "legitimate": 17014,
+      "fraudulent": 866
+    },
+    "publication_period": "2012–2014",
+    "paper_notes": [
+      "class imbalance",
+      "duplicate postings and blanks",
+      "possible label errors",
+      "English-language domain"
+    ],
+    "candidate_mirror": {
+      "repo": "DATALEAD-AFRICA/Employment-Scam",
+      "path": "Employment Scam Aegean Dataset.zip",
+      "size_bytes": 18701366,
+      "git_blob_sha": "73cc738f021980db4f656afc0b12881dd00e7cd1",
+      "status": "metadata only, historical equivalence unverified; no dataset bytes downloaded"
+    }
+  },
+  "historical_report": {
+    "claimed_rows": 17880,
+    "claimed_line_split_anomalies": 11,
+    "claimed_miss_rate": 0.4,
+    "authority": "previous conversational reports only; not reproduced"
+  },
+  "recovery": {
+    "library": "relevant screenshots and reports found; no raw corpus or anomaly IDs located",
+    "pages": "no matching page returned",
+    "drive": "no matching file returned",
+    "notion": "no matching page returned",
+    "github": "no Tianyan branch located in queried test repository; no matching branch from queried backup prefix",
+    "raw_rows_independently_recovered": 0,
+    "anomaly_rows_independently_recovered": 0,
+    "raw_sha256": null,
+    "anomaly_ids": null,
+    "redaction": "not executed against missing corpus",
+    "deduplication": "not executed against missing corpus",
+    "blind_test": "blocked: no independently recovered corpus or frozen eligible labeled holdout"
+  },
+  "pending_case_registry": [
+    {
+      "id": "DRV-01",
+      "status": "UNVERIFIED",
+      "subject_identity": "not stored; exact employer not established",
+      "reported_issue_categories": [
+        "employment versus rental model",
+        "contract termination terms",
+        "net costs versus advertised amounts"
+      ],
+      "evidence": "first-person claim only; no verified fraud classification",
+      "eligible_for_supervised_evaluation": false
+    },
+    {
+      "id": "DRV-02",
+      "status": "UNVERIFIED",
+      "subject_identity": "not stored",
+      "reported_issue_categories": [
+        "upfront or ongoing costs",
+        "credit-information request",
+        "conditional conversion to employment",
+        "income uncertainty"
+      ],
+      "evidence": "first-person claim only; no verified fraud classification",
+      "eligible_for_supervised_evaluation": false
+    }
+  ],
+  "privacy": "Public repository: aggregate literature metadata and abstract case categories only; no company names, user identity, documents, contact info, raw advertisements, screenshot IDs, or private evidence.",
+  "baseline_math": {
+    "all_legitimate_accuracy": 0.9515659955257271,
+    "fraud_recall": 0,
+    "fraud_miss_rate": 1,
+    "note": "calculated from literature counts only; not an empirical model test"
+  },
+  "next_gate": [
+    "Recover exact prior raw file and provenance, or explicitly authorize a versioned re-import of the same published dataset if prior file was lost",
+    "Record raw SHA-256 and dataset revision; parse with RFC4180-compatible CSV parser (quoted multiline values are valid), reconcile field widths and unique IDs against published counts",
+    "Reproduce anomalies with IDs and precise parser failure, no synthetic replacement",
+    "Scrub PII, preserve private source linkage, dedup by exact normalized text plus near-duplicate groups; quarantine conflicting labels",
+    "Freeze group-separated development/holdout manifests and rules before independent label reveal; evaluate recall, false positives, PR-AUC, precision, rejection coverage, confusion matrix and uncertainty",
+    "Keep real unresolved cases outside labeled benchmark; assess separately on Chinese contemporary recruitment domain"
+  ],
+  "restrictions": {
+    "no_new_collection": true,
+    "no_contact": true,
+    "no_paid_services_invoked": true,
+    "no_main_or_automation_changes": true,
+    "no_master_changes": true
+  }
+}
