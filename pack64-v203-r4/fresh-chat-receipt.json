@@ -1,0 +1,101 @@
+{
+  "version": "Pack64 V2.0.3-R4",
+  "run_id": "51930041253",
+  "scope": "fresh-chat recovery of encrypted reply JSON and binary ciphertext only",
+  "source": {
+    "repo": "heq5610-collab/cloud-executor-test",
+    "ref": "f32d21f43f6dfba3839c21646e70d05616f5fd9f",
+    "checkpoint_blob": "446b34403f18911656a7fbd3a1835442326e66b6",
+    "remaining_blob": "9a67a2d602355d31f3627218e616aac141026143",
+    "ticket_blob": "ed9d21579f753d0de95a148728221310e7b57bb7"
+  },
+  "checkpoint": {
+    "known_answer_tests": "PASS",
+    "checks": [
+      {
+        "index": 1,
+        "offset": 0,
+        "bytes": 8192,
+        "sha256": "e265be67a4353ebe277e3f4ca275e3edcbba6dd02ef833865fc8c1778a0ebf12",
+        "pass": true
+      },
+      {
+        "index": 2,
+        "offset": 8192,
+        "bytes": 8192,
+        "sha256": "02a3401cfa3155a3ee0da9472287501a7a9b22406598d6b8a48d95b3755d7bb5",
+        "pass": true
+      }
+    ],
+    "missing": [
+      3,
+      4,
+      5
+    ],
+    "next_part": 3,
+    "pass": true
+  },
+  "parts": [
+    {
+      "index": 1,
+      "offset": 0,
+      "bytes": 8192,
+      "sha256": "e265be67a4353ebe277e3f4ca275e3edcbba6dd02ef833865fc8c1778a0ebf12",
+      "pass": true
+    },
+    {
+      "index": 2,
+      "offset": 8192,
+      "bytes": 8192,
+      "sha256": "02a3401cfa3155a3ee0da9472287501a7a9b22406598d6b8a48d95b3755d7bb5",
+      "pass": true
+    },
+    {
+      "index": 3,
+      "offset": 16384,
+      "bytes": 8192,
+      "sha256": "4fe1189c3c6418083f46ff8ee6106ce034bf159539fc2535cee05cdf6d496704",
+      "pass": true
+    },
+    {
+      "index": 4,
+      "offset": 24576,
+      "bytes": 8192,
+      "sha256": "a5c6fcb6b50570768bcbc1623a5e1f8106fd95a5e2f377baa73f2a5df5edabec",
+      "pass": true
+    },
+    {
+      "index": 5,
+      "offset": 32768,
+      "bytes": 7763,
+      "sha256": "7492760b2e4ac557388f8407d3397fc8a29cdb9f497fe23b3af6960c37d01dd4",
+      "pass": true
+    }
+  ],
+  "merged_utf8_json": {
+    "bytes": 40531,
+    "sha256": "b9e7049c84570f0741fa3fc56710036f7059b3a2b5fb62a4d878722e7b5a21d9",
+    "pass": true
+  },
+  "decoded_cipher_body": {
+    "bytes": 30341,
+    "sha256": "743339031772f90a3b224d2ffa93db599b38ae27d1abe0dd76d2734f38feacba",
+    "pass": true
+  },
+  "strict_base64": "PASS",
+  "ordered_contiguous_unique_parts": "PASS",
+  "json_parse": "PASS",
+  "excluded": {
+    "original_reply_read": false,
+    "original_video_read": false,
+    "prior_receipt_used": false,
+    "old_chat_cache_used": false,
+    "paid_execution_used": false
+  },
+  "not_tested": [
+    "AES-GCM authentication",
+    "plaintext decryption",
+    "video frame decoding"
+  ],
+  "status": "PASS"
+}
