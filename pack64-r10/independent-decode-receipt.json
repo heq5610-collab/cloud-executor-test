@@ -1,0 +1,21 @@
+{
+  "source_commit": "cbfc5d3d02052c0c8029e61fa115400becb74ea9",
+  "source_path": "results/synthetic-joined.mp4",
+  "source_bytes": 22685,
+  "source_sha256": "d26f69af44b33b3922e3cbe04f2e307573a635f235c4a153c465bfb0a48ea84d",
+  "actual_decoded_frames": 48,
+  "pts_unique": 48,
+  "frame_md5_manifest_sha256": "3b74db4cacd8fe1b281b3256ae66bca5fe93b735a26028dbf4726b649000c5c8",
+  "ffmpeg": "ffmpeg version 6.1.1-3ubuntu5 Copyright (c) 2000-2023 the FFmpeg developers",
+  "reencoded": false,
+  "original_replaced": false,
+  "status": "PASS",
+  "workflow_commit": "15d6a0186eb9dff8f3d11d181ffc5754fa2e327b",
+  "run_id": 51957461476,
+  "job_id": 160642926683,
+  "run_conclusion": "success",
+  "r9_ticket_commit": "2f8c48fc425b3d048d9d5bf972b96abf90d9b0c2",
+  "library_auto_write": "PENDING",
+  "library_readback_sha256": "PENDING",
+  "note": "Receipt transcribed from independently fetched GitHub Actions log; this does not claim Library import or ChatGPT video service decoding."
+}
