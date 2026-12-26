@@ -1,0 +1,338 @@
+{
+  "version": "Tianyan Anti-Fraud V0.2-R6",
+  "date": "2026-12-26",
+  "status": "SEALED_DEVELOPMENT_ROBUSTNESS_AUDIT_NO_PROMOTION",
+  "run_id": 51943826180,
+  "run_attempt": 1,
+  "job_id": 160600201044,
+  "workflow_head": "02a9aaf9e346adcc053a776a332c4f6f69810b94",
+  "result_commit": "e9fe65be9b40c7a8b68d80b929d09df34d5c73bd",
+  "result_path": "tianyan-v02-r6/robustness-result.json",
+  "result_git_blob": "9c4b7f976594d9b119cddd1705ec968e2f2181b5",
+  "script_git_blob": "3e533f7db459c6d98a6c8a29b086777110b4d8b1",
+  "source_sha256_reported": "cec194ca0185a973d9c339d7d83c43d80fb65b2efdcd5f5a7a12c80c85cae3e2",
+  "r3_split_manifest_reported": "54a081962654ed1ba6a7b5693a76ea340431401f8c90d99cae4ccbbf866a9cd4",
+  "prior_r5_seal": "1c1eb322f43ed925199d95ed2bcbb8249fdb1d42",
+  "independent_receipt_audit": {
+    "checks": 645,
+    "failed": [],
+    "method": "read branch and immutable result commit and compare exact content; inspect executed code; recompute class and tier conservation, confusion rates, Wilson upper bounds, selection weights, frozen parameter/calibration consistency, aggregate summaries and seed 47 R5 baseline",
+    "limitations": [
+      "No independent raw corpus, row manifests or score vectors rehashed or model training rerun in this conversation; hashes and overlap assertions runner-reported.",
+      "Repeated internal development splits may overlap; seed 47 previously revealed; not prospective/external blind.",
+      "Wilson calibration is a conservative heuristic; adaptive threshold selection and grouped observations do not guarantee coverage on evaluation distributions.",
+      "Baseline uses complete tune set while robust variants use part of tune set, so threshold effect is confounded by calibration sample size.",
+      "Reject proxy identifies cases for review, not verified novel fraud; reported synthetic_zero_support_unit_test is a Boolean condition check, not full end-to-end synthetic OOD evaluation.",
+      "Aggregate count differences do not establish per-record incremental rescues; no individual-level scores released."
+    ]
+  },
+  "protocol": {
+    "scope": "retrospective grouped development checks; seed 47 is a previously revealed diagnostic, other seeds are new partitions of the same development corpus, not external blind data; evaluation groups may overlap across seeds",
+    "locked_r3_test_count": 2340,
+    "locked_r3_test_scored": false,
+    "development_rows": 13409,
+    "seeds": [
+      47,
+      101,
+      211,
+      307
+    ],
+    "weights_B": [
+      0.25,
+      0.5,
+      0.75
+    ],
+    "target": "each split miss <= .10 and combined normal high+review <= .05",
+    "calibration": "split original tuning groups by independent hash, approximately half weight selection and half threshold calibration; Wilson one-sided z=1.645 upper bound <= .05 is a conservative heuristic not simultaneous coverage guarantee; high threshold empirical calibration FPR <= .01",
+    "reject": "low word-feature support (fit 0.5th percentile, at least zero) or unusually high B/E disagreement (99th percentile among selection normals); forced manual review overrides high-risk, counted in combined flag budget; known-label retrospective proxy, not true unknown/OOD validation",
+    "candidates": [
+      "baseline_mean",
+      "robust_mean",
+      "robust_weighted",
+      "robust_weighted_reject"
+    ],
+    "software": {
+      "scikit_learn": "1.5.2",
+      "numpy": "1.26.4"
+    }
+  },
+  "summary": {
+    "baseline_mean": {
+      "mean_miss": 0.10490008851268931,
+      "max_miss": 0.1311475409836066,
+      "mean_fpr": 0.04941037406008627,
+      "max_fpr": 0.05762987012987013,
+      "mean_review_rate": 0.04447179480941112,
+      "mean_forced_review_rate": 0,
+      "target_pass_seeds": 0,
+      "calibration_feasible_seeds": 4,
+      "all_target_met": false
+    },
+    "robust_mean": {
+      "mean_miss": 0.13495371501818423,
+      "max_miss": 0.16393442622950816,
+      "mean_fpr": 0.03758672773009221,
+      "max_fpr": 0.05154220779220779,
+      "mean_review_rate": 0.029193910301386773,
+      "mean_forced_review_rate": 0,
+      "target_pass_seeds": 0,
+      "calibration_feasible_seeds": 4,
+      "all_target_met": false
+    },
+    "robust_weighted": {
+      "mean_miss": 0.146493835811972,
+      "max_miss": 0.2192982456140351,
+      "mean_fpr": 0.034213969581966125,
+      "max_fpr": 0.05154220779220779,
+      "mean_review_rate": 0.02799743781378141,
+      "mean_forced_review_rate": 0,
+      "target_pass_seeds": 0,
+      "calibration_feasible_seeds": 4,
+      "all_target_met": false
+    },
+    "robust_weighted_reject": {
+      "mean_miss": 0.12704459796325185,
+      "max_miss": 0.1578947368421053,
+      "mean_fpr": 0.03936399692455038,
+      "max_fpr": 0.056006493506493504,
+      "mean_review_rate": 0.037958538925822946,
+      "mean_forced_review_rate": 0.015974741123234656,
+      "target_pass_seeds": 0,
+      "calibration_feasible_seeds": 4,
+      "all_target_met": false
+    }
+  },
+  "eval_counts": [
+    {
+      "seed": 47,
+      "eval": 2576,
+      "classes": {
+        "0": 2464,
+        "1": 112
+      },
+      "weights": 0.5,
+      "metrics": {
+        "baseline_mean": {
+          "miss": 0.0625,
+          "fpr": 0.05762987012987013,
+          "fn": 7,
+          "fp": 142,
+          "review": 135,
+          "forced": 0
+        },
+        "robust_mean": {
+          "miss": 0.0803571428571429,
+          "fpr": 0.05154220779220779,
+          "fn": 9,
+          "fp": 127,
+          "review": 118,
+          "forced": 0
+        },
+        "robust_weighted": {
+          "miss": 0.0803571428571429,
+          "fpr": 0.05154220779220779,
+          "fn": 9,
+          "fp": 127,
+          "review": 118,
+          "forced": 0
+        },
+        "robust_weighted_reject": {
+          "miss": 0.0803571428571429,
+          "fpr": 0.056006493506493504,
+          "fn": 9,
+          "fp": 138,
+          "review": 146,
+          "forced": 49
+        }
+      }
+    },
+    {
+      "seed": 101,
+      "eval": 2704,
+      "classes": {
+        "0": 2582,
+        "1": 122
+      },
+      "weights": 0.75,
+      "metrics": {
+        "baseline_mean": {
+          "miss": 0.1311475409836066,
+          "fpr": 0.05112316034082107,
+          "fn": 16,
+          "fp": 132,
+          "review": 111,
+          "forced": 0
+        },
+        "robust_mean": {
+          "miss": 0.16393442622950816,
+          "fpr": 0.039504260263361735,
+          "fn": 20,
+          "fp": 102,
+          "review": 77,
+          "forced": 0
+        },
+        "robust_weighted": {
+          "miss": 0.1311475409836066,
+          "fpr": 0.03524399690162665,
+          "fn": 16,
+          "fp": 91,
+          "review": 80,
+          "forced": 0
+        },
+        "robust_weighted_reject": {
+          "miss": 0.11475409836065575,
+          "fpr": 0.04298993028659954,
+          "fn": 14,
+          "fp": 111,
+          "review": 117,
+          "forced": 55
+        }
+      }
+    },
+    {
+      "seed": 211,
+      "eval": 2843,
+      "classes": {
+        "0": 2727,
+        "1": 116
+      },
+      "weights": 0.5,
+      "metrics": {
+        "baseline_mean": {
+          "miss": 0.12068965517241381,
+          "fpr": 0.03850385038503851,
+          "fn": 14,
+          "fp": 105,
+          "review": 85,
+          "forced": 0
+        },
+        "robust_mean": {
+          "miss": 0.15517241379310343,
+          "fpr": 0.03006967363403007,
+          "fn": 18,
+          "fp": 82,
+          "review": 59,
+          "forced": 0
+        },
+        "robust_weighted": {
+          "miss": 0.15517241379310343,
+          "fpr": 0.03006967363403007,
+          "fn": 18,
+          "fp": 82,
+          "review": 59,
+          "forced": 0
+        },
+        "robust_weighted_reject": {
+          "miss": 0.15517241379310343,
+          "fpr": 0.031536486982031535,
+          "fn": 18,
+          "fp": 86,
+          "review": 70,
+          "forced": 31
+        }
+      }
+    },
+    {
+      "seed": 307,
+      "eval": 2714,
+      "classes": {
+        "0": 2600,
+        "1": 114
+      },
+      "weights": 0.75,
+      "metrics": {
+        "baseline_mean": {
+          "miss": 0.10526315789473684,
+          "fpr": 0.05038461538461538,
+          "fn": 12,
+          "fp": 131,
+          "review": 148,
+          "forced": 0
+        },
+        "robust_mean": {
+          "miss": 0.14035087719298245,
+          "fpr": 0.02923076923076923,
+          "fn": 16,
+          "fp": 76,
+          "review": 59,
+          "forced": 0
+        },
+        "robust_weighted": {
+          "miss": 0.2192982456140351,
+          "fpr": 0.02,
+          "fn": 25,
+          "fp": 52,
+          "review": 43,
+          "forced": 0
+        },
+        "robust_weighted_reject": {
+          "miss": 0.1578947368421053,
+          "fpr": 0.026923076923076925,
+          "fn": 18,
+          "fp": 70,
+          "review": 74,
+          "forced": 37
+        }
+      }
+    }
+  ],
+  "totals_across_evaluation_instances_not_unique": {
+    "baseline_mean": {
+      "fp": 510,
+      "fn": 49,
+      "tp": 415,
+      "tn": 9863,
+      "review": 479,
+      "forced_review": 0,
+      "fraud_forced_review": 0,
+      "normal_forced_review": 0
+    },
+    "robust_mean": {
+      "fp": 387,
+      "fn": 63,
+      "tp": 401,
+      "tn": 9986,
+      "review": 313,
+      "forced_review": 0,
+      "fraud_forced_review": 0,
+      "normal_forced_review": 0
+    },
+    "robust_weighted": {
+      "fp": 352,
+      "fn": 68,
+      "tp": 396,
+      "tn": 10021,
+      "review": 300,
+      "forced_review": 0,
+      "fraud_forced_review": 0,
+      "normal_forced_review": 0
+    },
+    "robust_weighted_reject": {
+      "fp": 405,
+      "fn": 59,
+      "tp": 405,
+      "tn": 9968,
+      "review": 407,
+      "forced_review": 172,
+      "fraud_forced_review": 53,
+      "normal_forced_review": 119
+    }
+  },
+  "decision": {
+    "all_candidates_all_seeds_pass": false,
+    "all_candidates_target_pass_seeds": 0,
+    "seed47_baseline_exact_reproduced": true,
+    "seed47_best_normal_fpr": 0.05154220779220779,
+    "promote": false,
+    "mother_version_changed": false,
+    "locked_test_reopened": false,
+    "no_new_collection": true,
+    "no_active_contact": true,
+    "no_restart": true,
+    "public_repo_aggregate_only": true,
+    "prior_two_driver_cases": "unverified, excluded",
+    "historical_11": "unreconciled without historical IDs",
+    "redaction": "regex masking only; no full anonymization claim"
+  },
+  "next_research": "Do not raise or relax the promotion gate. If separately authorized, compare threshold methods on matched calibration sets using group-aware internal validation, examine recall/normal-review trade-off and model diversity, and use a genuinely independent prospective test only under separate data authorization."
+}
