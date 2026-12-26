@@ -1,0 +1,40 @@
+{
+  "scope": "synthetic fixtures only; decoded solely from three user-uploaded Pack64 JSON files",
+  "files": [
+    {
+      "json": "Pack64-1798276123180.json",
+      "json_bytes": 33328,
+      "json_sha256": "5984d13557430a27906682f23906682fe6615e3d60c17074836804b45af78a82",
+      "type": "zip",
+      "parts": 23,
+      "size": 22823,
+      "sha256": "993bb68ebb8152affba974bc8bea26273f91675c7cab219246b15493b2f7ea5c",
+      "duplicate": false
+    },
+    {
+      "json": "Pack64-1798276146710.json",
+      "json_bytes": 33328,
+      "json_sha256": "5984d13557430a27906682f23906682fe6615e3d60c17074836804b45af78a82",
+      "type": "zip",
+      "parts": 23,
+      "size": 22823,
+      "sha256": "993bb68ebb8152affba974bc8bea26273f91675c7cab219246b15493b2f7ea5c",
+      "duplicate": true
+    },
+    {
+      "json": "Pack64-1798276284865.json",
+      "json_bytes": 33144,
+      "json_sha256": "0055ebae61ee2e98aa742b19a80180f525ddc02bddf224e375f6d87eab0ce837",
+      "type": "mp4",
+      "parts": 23,
+      "size": 22685,
+      "sha256": "d26f69af44b33b3922e3cbe04f2e307573a635f235c4a153c465bfb0a48ea84d",
+      "duplicate": false
+    }
+  ],
+  "unique_payloads": 2,
+  "total_parts_checked": 69,
+  "unique_parts": 46,
+  "zip_crc": "PASS",
+  "zip_embedded_video_match": "PASS"
+}
