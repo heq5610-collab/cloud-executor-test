@@ -1,0 +1,123 @@
+name: Public fixture inter-runner key transport
+on:
+  push:
+    branches: ['verify/media-envelope-20261226']
+    paths: ['.github/workflows/media-key-exchange.yml']
+permissions:
+  contents: write
+jobs:
+  test:
+    if: github.repository == 'heq5610-collab/cloud-executor-test'
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        role: [receiver, sender]
+    timeout-minutes: 7
+    steps:
+      - name: Test native files with throwaway keys
+        env:
+          ROLE: ${{ matrix.role }}
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -eu
+          if [ "$ROLE" = sender ]; then
+            git init -q
+            git remote add origin "https://github.com/$GITHUB_REPOSITORY.git"
+            git -c credential.helper='!gh auth git-credential' fetch -q --depth=1 origin "$GITHUB_SHA"
+            git checkout -q FETCH_HEAD -- transfer/restored.mp4 transfer/restored.zip
+          fi
+          /usr/bin/python3 - <<'PY'
+          import base64,os,json,time,hashlib,subprocess,io,zipfile,pathlib,struct
+          from cryptography.hazmat.primitives.asymmetric import rsa,padding
+          from cryptography.hazmat.primitives import hashes,serialization
+          from cryptography.hazmat.primitives.ciphers.aead import AESGCM
+          from cryptography.exceptions import InvalidTag
+          E=os.environ
+          repo='repos/'+E['GITHUB_REPOSITORY']
+          branch=E['GITHUB_REF_NAME']
+          head=E['GITHUB_SHA']
+          run=E['GITHUB_RUN_ID']+'-'+E['GITHUB_RUN_ATTEMPT']
+          root='media-proof/'+run+'/'
+          sha=lambda b:hashlib.sha256(b).hexdigest()
+          machine=sha(pathlib.Path('/proc/sys/kernel/random/boot_id').read_bytes())
+          enc=lambda b:base64.b64encode(b).decode()
+          dec=lambda s:base64.b64decode(s,validate=True)
+          pins={'mp4':'d26f69af44b33b3922e3cbe04f2e307573a635f235c4a153c465bfb0a48ea84d','zip':'993bb68ebb8152affba974bc8bea26273f91675c7cab219246b15493b2f7ea5c'}
+          def api(path,body=None):
+              args=['gh','api',repo+'/'+path]
+              if body: args+=['--method','PUT','--input','-']
+              return json.loads(subprocess.check_output(args,input=json.dumps(body).encode() if body else None))
+          def put(name,obj):
+              data=enc(json.dumps(obj,sort_keys=True).encode()+b'\n')
+              res=api('contents/'+root+name,dict(branch=branch,message='Synthetic '+name+' [skip ci]',content=data))
+              print('PUBLISHED',name,res['commit']['sha'],flush=True)
+              return res['commit']['sha']
+          def waitfor(name,parent):
+              for _ in range(48):
+                  rev=api('git/ref/heads/'+branch)['object']['sha']
+                  if rev!=parent:
+                      commit=api('commits/'+rev)
+                      assert [p['sha'] for p in commit['parents']]==[parent]
+                      assert commit['author']['login']=='github-actions[bot]'
+                      assert commit['commit']['verification']['verified']
+                      assert [x['filename'] for x in commit['files']]==[root+name]
+                      payload=api('contents/'+root+name+'?ref='+rev)
+                      return json.loads(base64.b64decode(payload['content'])),rev
+                  time.sleep(5)
+              raise TimeoutError(name)
+          def inspect(files):
+              assert {k:sha(b) for k,b in files.items()}==pins
+              with zipfile.ZipFile(io.BytesIO(files['zip'])) as z:
+                  assert z.namelist()==['synthetic-joined.mp4'] and z.testzip() is None
+                  assert z.read(z.namelist()[0])==files['mp4']
+              mp=files['mp4']
+              assert mp[4:8]==b'ftyp' and b'moov' in mp and b'mdat' in mp
+              frames=struct.unpack_from('>I',mp,mp.index(b'stsz')+12)[0]
+              assert frames==48
+              return frames
+          wrap=padding.OAEP(mgf=padding.MGF1(hashes.SHA256()),algorithm=hashes.SHA256(),label=None)
+          context=lambda fp,k:('|'.join([run,head,fp,k,pins[k]])).encode()
+          print('ROLE',E['ROLE'],machine,flush=True)
+          if E['ROLE']=='receiver':
+              private=rsa.generate_private_key(public_exponent=65537,key_size=3072)
+              pub=private.public_key().public_bytes(serialization.Encoding.DER,serialization.PublicFormat.SubjectPublicKeyInfo)
+              fp=sha(pub)
+              parent=put('public.json',dict(run=run,public=enc(pub),fingerprint=fp))
+              packet,rev=waitfor('sealed.json',parent)
+              assert packet['run']==run and packet['recipient']==fp and packet['machine']!=machine
+              files={}
+              rejected=0
+              for k in pins:
+                  p=packet[k]
+                  key=private.decrypt(dec(p['wrapped']),wrap)
+                  aes=AESGCM(key)
+                  nonce=dec(p['nonce'])
+                  ct=dec(p['ciphertext'])
+                  aad=context(fp,k)
+                  files[k]=aes.decrypt(nonce,ct,aad)
+                  for a,b,c in [(aes,ct[:-1],aad),(aes,bytes([ct[0]^1])+ct[1:],aad),(aes,ct,aad+b'x'),(AESGCM(os.urandom(32)),ct,aad)]:
+                      try: a.decrypt(nonce,b,c)
+                      except InvalidTag: rejected+=1
+                      else: raise ValueError('accepted invalid input')
+              assert rejected==8
+              frames=inspect(files)
+              put('receipt.json',dict(run=run,frames=frames,digests=pins,bytes={k:len(v) for k,v in files.items()},zip_crc_and_member_match=True,negative_cases=rejected,distinct_machines=True,verified_bot_commits=True,recipient=fp,packet=rev,scope='Synthetic data only, trust GitHub and repo writers. No Library credentials, no persistent private key.'))
+              print('RECOVERY_OK',frames,rejected)
+          else:
+              public,rev=waitfor('public.json',head)
+              pub=dec(public['public'])
+              fp=sha(pub)
+              assert public['fingerprint']==fp and public['run']==run
+              pk=serialization.load_der_public_key(pub)
+              assert isinstance(pk,rsa.RSAPublicKey) and pk.key_size==3072
+              packet=dict(machine=machine,recipient=fp,run=run)
+              files={k:pathlib.Path('transfer/restored.'+k).read_bytes() for k in pins}
+              print('NATIVE_OK',inspect(files))
+              for k,b in files.items():
+                  key=AESGCM.generate_key(bit_length=256)
+                  nonce=os.urandom(12)
+                  ct=AESGCM(key).encrypt(nonce,b,context(fp,k))
+                  packet[k]=dict(nonce=enc(nonce),wrapped=enc(pk.encrypt(key,wrap)),ciphertext=enc(ct))
+              put('sealed.json',packet)
+          PY
