@@ -1,0 +1,1346 @@
+{
+  "version": "Tianyan Anti-fraud V0.3-R7",
+  "date": "2026-12-26",
+  "status": "EVIDENCE_METADATA_ARCHIVED_GOLD_DATA_BLOCKED",
+  "scope": "Passive public evidence; no classifier tests or parameter search; no signup, payment, contact, or direct suspect-site visits; no individual data copied.",
+  "parents": [
+    {
+      "v": "R1",
+      "ref": "980065f2d62d6bc793e982c7d1420ef125ee265f",
+      "path": "tianyan-v03-r1/checkpoint.json",
+      "blob": "58a033afe3d2b6b4df473ff3af893359274b0a68"
+    },
+    {
+      "v": "R2",
+      "ref": "7f301169ee3535de3cfdbfc358c2dffaab8ef26d",
+      "path": "tianyan-v03-r2/audit-seal.json",
+      "blob": "e1d5a2552b1de1f1a6a3b36a6172818a021d0f9d"
+    },
+    {
+      "v": "R3",
+      "ref": "32c998ff8fce3c2496356c56702721d63f7774d9",
+      "path": "tianyan-v03-r3/audit-seal.json",
+      "blob": "9fec8c8e858879e198568fe8bc61dcda0db4be66"
+    },
+    {
+      "v": "R4",
+      "ref": "d9f58ea4f069a66b391307f27e1854613a3d9a8f",
+      "path": "tianyan-v03-r4/audit-seal.json",
+      "blob": "d4b7fc6a8c1d27ce77af5fbd06f6120950fda600"
+    },
+    {
+      "v": "R5",
+      "ref": "68564b08bec8a5b4db088ec473ff7e11618a819e",
+      "path": "tianyan-v03-r5/audit-seal.json",
+      "blob": "e63b6e6f23d006917ae53971d332d08969c74abc"
+    },
+    {
+      "v": "R6",
+      "ref": "590f3ab5c347d3ffd7f0432a6326e8c54d8696ce",
+      "path": "tianyan-v03-r6/audit-seal.json",
+      "blob": "ae180f0d07dc9474ea408695eeeec66b2ee1f4ab"
+    }
+  ],
+  "preserved_v02_r10": "3dbdb92979a33d2e99f8a16a78f0d7d520a63040",
+  "counts": {
+    "previous": 53,
+    "new": 9,
+    "total": 62,
+    "category": {
+      "AUTHORITY_FRAUD": 32,
+      "POLICY_PROXY": 8,
+      "REGULATORY": 1,
+      "CIVIL_DISPUTE": 9,
+      "EXCLUDED": 3,
+      "ORDINARY_REPORTED_ADJACENT": 3,
+      "EARLY_WARNING": 1,
+      "RESEARCH_PLATFORM_TRANSACTIONS": 1,
+      "RESEARCH_PLATFORM_BEHAVIOR": 2,
+      "RESEARCH_SELF_REPORTED_PAYMENT": 1,
+      "RESEARCH_SURVEY_CONTEXT": 1
+    },
+    "cutoff": {
+      "UNKNOWN": 14,
+      "NOT_TRANSACTION": 9,
+      "FIRST_RECORDED_REQUEST_NARRATIVE": 17,
+      "REPORTED_PREPAYMENT_INTERVENTION": 3,
+      "NOT_PROVEN_PREPAYMENT": 17,
+      "LATER_INTERVENTION_FIRST_PAYMENT_UNKNOWN": 1,
+      "LATER_INTERVENTION_AFTER_PAYMENT": 1
+    },
+    "historical_category": {
+      "AUTHORITY_FRAUD": 28,
+      "POLICY_PROXY": 8,
+      "REGULATORY": 1,
+      "CIVIL_DISPUTE": 9,
+      "EXCLUDED": 3,
+      "ORDINARY_REPORTED_ADJACENT": 3,
+      "EARLY_WARNING": 1
+    },
+    "historical_cutoff": {
+      "UNKNOWN": 14,
+      "NOT_TRANSACTION": 9,
+      "FIRST_RECORDED_REQUEST_NARRATIVE": 15,
+      "REPORTED_PREPAYMENT_INTERVENTION": 3,
+      "NOT_PROVEN_PREPAYMENT": 12
+    },
+    "exact_distinct_source_urls": 66,
+    "unique_ids": 62,
+    "gold_negative_transactions": 0,
+    "raw_new_individual_rows": 0,
+    "new_research_studies": 5,
+    "new_official_case_refs": 4,
+    "new_first_request_narratives": 2,
+    "new_strict_first_payment_interventions": 0
+  },
+  "quality_protocol": {
+    "admission": "Gold normal requires contemporaneous prepayment offer/terms timestamp, matched payment/settlement evidence, linked membership entitlement or service-use/delivery evidence, permitted deidentified use, event-level source dedup and separate dispute assessment. No dispute in source is not proof of no dispute.",
+    "temporal": "T0 immediately before earliest independently established payment; outcome, subsequent charges, enforcement and refunds are label/verification only. If exact T0 unproven, retain as retrospective/unknown, never test as prospective.",
+    "dedup": "Namespace historical IDs; exact URL grouping; DOI/mirrors grouped as one study; linked event sources grouped; potential syndicated duplicate R7-F02/R3-H13 unresolved; no claim exhaustive event dedup. Never sum study populations across cohorts.",
+    "privacy": "Metadata, nonidentifying paraphrases, source publication dates and public authority/research URLs only. No original order numbers, names of victims, screenshots, contact or suspicious domain identifiers. Source pages can contain details not copied here.",
+    "limits": "Historical seals read, not all underlying historic pages reacquired; research studies and case reports are not transaction rows; no repeat blind tests, no performance estimates."
+  },
+  "shared_source_urls": [
+    {
+      "url": "https://www.szzg.gov.cn/2026/szzg/xyzx/202612/t20261216_5404216.htm",
+      "ids": [
+        "R5-H39",
+        "R5-H62"
+      ]
+    }
+  ],
+  "rows": [
+    {
+      "id": "R1-F01",
+      "origin": "R1",
+      "raw_label": "AUTHORITY_REPORTED_SCAM_CASE",
+      "category": "AUTHORITY_FRAUD",
+      "cutoff": "UNKNOWN",
+      "source": "晋城市政府转载公安部刑侦局",
+      "date": "2026-08-11",
+      "source_urls": [
+        "https://www.jcgov.gov.cn/dtxx/ztzl/2021nzt/FFDYWLZPJZGJXCY_43471/aqxzs_43477/202608/t20260811_2379891.shtml"
+      ],
+      "quality": "Prior sealed source reference; not independently reacquired this round",
+      "provenance": {
+        "commit": "980065f2d62d6bc793e982c7d1420ef125ee265f",
+        "blob": "58a033afe3d2b6b4df473ff3af893359274b0a68"
+      },
+      "gold_normal": false,
+      "blind_eligible": false,
+      "reason_no_blind": "previously consumed public records; narrative, policy, excluded or dispute only; not new independent test"
+    },
+    {
+      "id": "R1-F02",
+      "origin": "R1",
+      "raw_label": "AUTHORITY_REPORTED_SCAM_CASE",
+      "category": "AUTHORITY_FRAUD",
+      "cutoff": "UNKNOWN",
+      "source": "普宁市人民检察院",
+      "date": "2025-09-11",
+      "source_urls": [
+        "https://pnjcy.gov.cn/index.php/cms/item-view-id-2955.shtml"
+      ],
+      "quality": "Prior sealed source reference; not independently reacquired this round",
+      "provenance": {
+        "commit": "980065f2d62d6bc793e982c7d1420ef125ee265f",
+        "blob": "58a033afe3d2b6b4df473ff3af893359274b0a68"
+      },
+      "gold_normal": false,
+      "blind_eligible": false,
+      "reason_no_blind": "previously consumed public records; narrative, policy, excluded or dispute only; not new independent test"
+    },
+    {
+      "id": "R1-F03",
+      "origin": "R1",
+      "raw_label": "AUTHORITY_REPORTED_SCAM_CASE",
+      "category": "AUTHORITY_FRAUD",
+      "cutoff": "UNKNOWN",
+      "source": "泉州市公安局刊载反诈中心预警",
+      "date": "2026-04-20",
+      "source_urls": [
+        "https://gaj.quanzhou.gov.cn/zwgk/ztzl/fzpxczl/202604/t20260420_3284914.htm"
+      ],
+      "quality": "Prior sealed source reference; not independently reacquired this round",
+      "provenance": {
+        "commit": "980065f2d62d6bc793e982c7d1420ef125ee265f",
+        "blob": "58a033afe3d2b6b4df473ff3af893359274b0a68"
+      },
+      "gold_normal": false,
+      "blind_eligible": false,
+      "reason_no_blind": "previously consumed public records; narrative, policy, excluded or dispute only; not new independent test"
+    },
+    {
+      "id": "R1-F04",
+      "origin": "R1",
+      "raw_label": "AUTHORITY_REPORTED_SCAM_CASE",
+      "category": "AUTHORITY_FRAUD",
+      "cutoff": "UNKNOWN",
+      "source": "云浮市公安局",
+      "date": "2026-05-09 (case date)",
+      "source_urls": [
+        "https://www.yunfu.gov.cn/gaj/jwxw/jsyw/content/post_2014766.html"
+      ],
+      "quality": "Prior sealed source reference; not independently reacquired this round",
+      "provenance": {
+        "commit": "980065f2d62d6bc793e982c7d1420ef125ee265f",
+        "blob": "58a033afe3d2b6b4df473ff3af893359274b0a68"
+      },
+      "gold_normal": false,
+      "blind_eligible": false,
+      "reason_no_blind": "previously consumed public records; narrative, policy, excluded or dispute only; not new independent test"
+    },
+    {
+      "id": "R1-N01",
+      "origin": "R1",
+      "raw_label": "LEGITIMATE_DOCUMENTED_POLICY_NOT_TRANSACTION_TEST",
+      "category": "POLICY_PROXY",
+      "cutoff": "NOT_TRANSACTION",
+      "source": "Apple official support",
+      "date": null,
+      "source_urls": [
+        "https://support.apple.com/zh-cn/118428"
+      ],
+      "quality": "Prior sealed source reference; not independently reacquired this round",
+      "provenance": {
+        "commit": "980065f2d62d6bc793e982c7d1420ef125ee265f",
+        "blob": "58a033afe3d2b6b4df473ff3af893359274b0a68"
+      },
+      "gold_normal": false,
+      "blind_eligible": false,
+      "reason_no_blind": "previously consumed public records; narrative, policy, excluded or dispute only; not new independent test"
+    },
+    {
+      "id": "R1-N02",
+      "origin": "R1",
+      "raw_label": "LEGITIMATE_DOCUMENTED_POLICY_NOT_TRANSACTION_TEST",
+      "category": "POLICY_PROXY",
+      "cutoff": "NOT_TRANSACTION",
+      "source": "Netflix official support",
+      "date": null,
+      "source_urls": [
+        "https://help.netflix.com/zh-cn/node/407"
+      ],
+      "quality": "Prior sealed source reference; not independently reacquired this round",
+      "provenance": {
+        "commit": "980065f2d62d6bc793e982c7d1420ef125ee265f",
+        "blob": "58a033afe3d2b6b4df473ff3af893359274b0a68"
+      },
+      "gold_normal": false,
+      "blind_eligible": false,
+      "reason_no_blind": "previously consumed public records; narrative, policy, excluded or dispute only; not new independent test"
+    },
+    {
+      "id": "R1-C01",
+      "origin": "R1",
+      "raw_label": "REGULATORY_REFERENCE_NOT_SAMPLE",
+      "category": "REGULATORY",
+      "cutoff": "NOT_TRANSACTION",
+      "source": "国家市场监督管理总局",
+      "date": null,
+      "source_urls": [
+        "https://www.samr.gov.cn/zw/zfxxgk/fdzdgknr/fgs/art/2025/art_4b47c79b8d994a42bba4835997688faa.html"
+      ],
+      "quality": "Prior sealed source reference; not independently reacquired this round",
+      "provenance": {
+        "commit": "980065f2d62d6bc793e982c7d1420ef125ee265f",
+        "blob": "58a033afe3d2b6b4df473ff3af893359274b0a68"
+      },
+      "gold_normal": false,
+      "blind_eligible": false,
+      "reason_no_blind": "previously consumed public records; narrative, policy, excluded or dispute only; not new independent test"
+    },
+    {
+      "id": "R2-F05",
+      "origin": "R2",
+      "raw_label": "AUTHORITY_REPORTED_SCAM",
+      "category": "AUTHORITY_FRAUD",
+      "cutoff": "FIRST_RECORDED_REQUEST_NARRATIVE",
+      "source": "怀化市公安局",
+      "date": "2025-12-27",
+      "source_urls": [
+        "https://www.huaihua.gov.cn/gaj/c110045/202601/a7a6dec0301240939f8f2d6dcdc8eed6.shtml"
+      ],
+      "quality": "Prior sealed source reference; not independently reacquired this round",
+      "provenance": {
+        "commit": "7f301169ee3535de3cfdbfc358c2dffaab8ef26d",
+        "blob": "e1d5a2552b1de1f1a6a3b36a6172818a021d0f9d"
+      },
+      "gold_normal": false,
+      "blind_eligible": false,
+      "reason_no_blind": "previously consumed public records; narrative, policy, excluded or dispute only; not new independent test"
+    },
+    {
+      "id": "R2-F06",
+      "origin": "R2",
+      "raw_label": "AUTHORITY_REPORTED_SCAM",
+      "category": "AUTHORITY_FRAUD",
+      "cutoff": "FIRST_RECORDED_REQUEST_NARRATIVE",
+      "source": "湖北省公安厅/人民公安报",
+      "date": "2026-02-11",
+      "source_urls": [
+        "https://gat.hubei.gov.cn/bmdt/dtyw/202602/t20260211_5875413.shtml"
+      ],
+      "quality": "Prior sealed source reference; not independently reacquired this round",
+      "provenance": {
+        "commit": "7f301169ee3535de3cfdbfc358c2dffaab8ef26d",
+        "blob": "e1d5a2552b1de1f1a6a3b36a6172818a021d0f9d"
+      },
+      "gold_normal": false,
+      "blind_eligible": false,
+      "reason_no_blind": "previously consumed public records; narrative, policy, excluded or dispute only; not new independent test"
+    },
+    {
+      "id": "R2-F07",
+      "origin": "R2",
+      "raw_label": "AUTHORITY_IDENTIFIED_INTERCEPTED_SCAM",
+      "category": "AUTHORITY_FRAUD",
+      "cutoff": "REPORTED_PREPAYMENT_INTERVENTION",
+      "source": "南京市公安局",
+      "date": "2025-03-31",
+      "source_urls": [
+        "https://gaj.nanjing.gov.cn/aqff/202503/t20250331_5107680.html"
+      ],
+      "quality": "Prior sealed source reference; not independently reacquired this round",
+      "provenance": {
+        "commit": "7f301169ee3535de3cfdbfc358c2dffaab8ef26d",
+        "blob": "e1d5a2552b1de1f1a6a3b36a6172818a021d0f9d"
+      },
+      "gold_normal": false,
+      "blind_eligible": false,
+      "reason_no_blind": "previously consumed public records; narrative, policy, excluded or dispute only; not new independent test"
+    },
+    {
+      "id": "R2-F08",
+      "origin": "R2",
+      "raw_label": "AUTHORITY_REPORTED_SCAM",
+      "category": "AUTHORITY_FRAUD",
+      "cutoff": "FIRST_RECORDED_REQUEST_NARRATIVE",
+      "source": "广州市公安局",
+      "date": null,
+      "source_urls": [
+        "https://gaj.gz.gov.cn/gaxw/gzdt/content/post_10207771.html"
+      ],
+      "quality": "Prior sealed source reference; not independently reacquired this round",
+      "provenance": {
+        "commit": "7f301169ee3535de3cfdbfc358c2dffaab8ef26d",
+        "blob": "e1d5a2552b1de1f1a6a3b36a6172818a021d0f9d"
+      },
+      "gold_normal": false,
+      "blind_eligible": false,
+      "reason_no_blind": "previously consumed public records; narrative, policy, excluded or dispute only; not new independent test"
+    },
+    {
+      "id": "R2-F09",
+      "origin": "R2",
+      "raw_label": "AUTHORITY_REPORTED_SCAM",
+      "category": "AUTHORITY_FRAUD",
+      "cutoff": "UNKNOWN",
+      "source": "江门市公安局",
+      "date": "2025-08-11",
+      "source_urls": [
+        "https://www.jiangmen.gov.cn/bmpd/jmsgaj/zwgk/gzdt/content/post_3345757.html"
+      ],
+      "quality": "Prior sealed source reference; not independently reacquired this round",
+      "provenance": {
+        "commit": "7f301169ee3535de3cfdbfc358c2dffaab8ef26d",
+        "blob": "e1d5a2552b1de1f1a6a3b36a6172818a021d0f9d"
+      },
+      "gold_normal": false,
+      "blind_eligible": false,
+      "reason_no_blind": "previously consumed public records; narrative, policy, excluded or dispute only; not new independent test"
+    },
+    {
+      "id": "R2-F10",
+      "origin": "R2",
+      "raw_label": "AUTHORITY_REPORTED_SCAM",
+      "category": "AUTHORITY_FRAUD",
+      "cutoff": "FIRST_RECORDED_REQUEST_NARRATIVE",
+      "source": "怀化市公安局",
+      "date": "2025-07",
+      "source_urls": [
+        "https://www.huaihua.gov.cn/gaj/c110045/202507/a923c3d247b74bd0a1a398a38c09eb7f.shtml"
+      ],
+      "quality": "Prior sealed source reference; not independently reacquired this round",
+      "provenance": {
+        "commit": "7f301169ee3535de3cfdbfc358c2dffaab8ef26d",
+        "blob": "e1d5a2552b1de1f1a6a3b36a6172818a021d0f9d"
+      },
+      "gold_normal": false,
+      "blind_eligible": false,
+      "reason_no_blind": "previously consumed public records; narrative, policy, excluded or dispute only; not new independent test"
+    },
+    {
+      "id": "R2-N03",
+      "origin": "R2",
+      "raw_label": "DOCUMENTED_POLICY_ONLY",
+      "category": "POLICY_PROXY",
+      "cutoff": "NOT_TRANSACTION",
+      "source": "Tinder",
+      "date": null,
+      "source_urls": [
+        "https://www.help.tinder.com/hc/zh-cn/articles/115004487406-Tinder-%E8%AE%A2%E9%98%85",
+        "https://www.help.tinder.com/hc/zh-cn/articles/115003554466-%E5%8F%96%E6%B6%88%E4%BD%A0%E7%9A%84%E8%AE%A2%E9%98%85"
+      ],
+      "quality": "Prior sealed source reference; not independently reacquired this round",
+      "provenance": {
+        "commit": "7f301169ee3535de3cfdbfc358c2dffaab8ef26d",
+        "blob": "e1d5a2552b1de1f1a6a3b36a6172818a021d0f9d"
+      },
+      "gold_normal": false,
+      "blind_eligible": false,
+      "reason_no_blind": "previously consumed public records; narrative, policy, excluded or dispute only; not new independent test"
+    },
+    {
+      "id": "R2-N04",
+      "origin": "R2",
+      "raw_label": "DOCUMENTED_POLICY_ONLY",
+      "category": "POLICY_PROXY",
+      "cutoff": "NOT_TRANSACTION",
+      "source": "YouTube",
+      "date": null,
+      "source_urls": [
+        "https://support.google.com/youtube/answer/6308278?hl=zh-Hans"
+      ],
+      "quality": "Prior sealed source reference; not independently reacquired this round",
+      "provenance": {
+        "commit": "7f301169ee3535de3cfdbfc358c2dffaab8ef26d",
+        "blob": "e1d5a2552b1de1f1a6a3b36a6172818a021d0f9d"
+      },
+      "gold_normal": false,
+      "blind_eligible": false,
+      "reason_no_blind": "previously consumed public records; narrative, policy, excluded or dispute only; not new independent test"
+    },
+    {
+      "id": "R2-N05",
+      "origin": "R2",
+      "raw_label": "DOCUMENTED_POLICY_ONLY",
+      "category": "POLICY_PROXY",
+      "cutoff": "NOT_TRANSACTION",
+      "source": "哔哩哔哩",
+      "date": null,
+      "source_urls": [
+        "https://www.bilibili.com/opus/547222556283689165"
+      ],
+      "quality": "Prior sealed source reference; not independently reacquired this round",
+      "provenance": {
+        "commit": "7f301169ee3535de3cfdbfc358c2dffaab8ef26d",
+        "blob": "e1d5a2552b1de1f1a6a3b36a6172818a021d0f9d"
+      },
+      "gold_normal": false,
+      "blind_eligible": false,
+      "reason_no_blind": "previously consumed public records; narrative, policy, excluded or dispute only; not new independent test"
+    },
+    {
+      "id": "R2-N06",
+      "origin": "R2",
+      "raw_label": "DOCUMENTED_POLICY_ONLY",
+      "category": "POLICY_PROXY",
+      "cutoff": "NOT_TRANSACTION",
+      "source": "爱奇艺",
+      "date": null,
+      "source_urls": [
+        "https://help.iqiyi.com/q4LchN1g/questionInfo/1230.html"
+      ],
+      "quality": "Prior sealed source reference; not independently reacquired this round",
+      "provenance": {
+        "commit": "7f301169ee3535de3cfdbfc358c2dffaab8ef26d",
+        "blob": "e1d5a2552b1de1f1a6a3b36a6172818a021d0f9d"
+      },
+      "gold_normal": false,
+      "blind_eligible": false,
+      "reason_no_blind": "previously consumed public records; narrative, policy, excluded or dispute only; not new independent test"
+    },
+    {
+      "id": "R2-D01",
+      "origin": "R2",
+      "raw_label": "CIVIL_CONSUMER_DISPUTE_NOT_CRIMINAL_FRAUD_LABEL",
+      "category": "CIVIL_DISPUTE",
+      "cutoff": "NOT_PROVEN_PREPAYMENT",
+      "source": "山东法院网转载广州互联网法院案例",
+      "date": null,
+      "source_urls": [
+        "https://www.sdcourt.gov.cn/wfzy/442541/442474/41741936/index.html"
+      ],
+      "quality": "Prior sealed source reference; not independently reacquired this round",
+      "provenance": {
+        "commit": "7f301169ee3535de3cfdbfc358c2dffaab8ef26d",
+        "blob": "e1d5a2552b1de1f1a6a3b36a6172818a021d0f9d"
+      },
+      "gold_normal": false,
+      "blind_eligible": false,
+      "reason_no_blind": "previously consumed public records; narrative, policy, excluded or dispute only; not new independent test"
+    },
+    {
+      "id": "R3-H01",
+      "origin": "R3",
+      "raw_label": "FRAUD_CORE_CONFIRMED_CUTOFF",
+      "category": "AUTHORITY_FRAUD",
+      "cutoff": "FIRST_RECORDED_REQUEST_NARRATIVE",
+      "source": "福建公安",
+      "date": "2026-05-19",
+      "source_urls": [
+        "https://gat.fujian.gov.cn/ztzl/fjjffpzxrx/dxal/202605/t20260519_7149355.htm"
+      ],
+      "quality": "Prior sealed source reference; not independently reacquired this round",
+      "provenance": {
+        "commit": "32c998ff8fce3c2496356c56702721d63f7774d9",
+        "blob": "9fec8c8e858879e198568fe8bc61dcda0db4be66"
+      },
+      "gold_normal": false,
+      "blind_eligible": false,
+      "reason_no_blind": "previously consumed public records; narrative, policy, excluded or dispute only; not new independent test"
+    },
+    {
+      "id": "R3-H02",
+      "origin": "R3",
+      "raw_label": "FRAUD_FIRST_CUTOFF_UNKNOWN",
+      "category": "AUTHORITY_FRAUD",
+      "cutoff": "UNKNOWN",
+      "source": "北京政法网",
+      "date": "2025-04-17",
+      "source_urls": [
+        "https://www.bjswzfw.gov.cn/wq/qwzfw/tz/202504/t20250417_1673759.html"
+      ],
+      "quality": "Prior sealed source reference; not independently reacquired this round",
+      "provenance": {
+        "commit": "32c998ff8fce3c2496356c56702721d63f7774d9",
+        "blob": "9fec8c8e858879e198568fe8bc61dcda0db4be66"
+      },
+      "gold_normal": false,
+      "blind_eligible": false,
+      "reason_no_blind": "previously consumed public records; narrative, policy, excluded or dispute only; not new independent test"
+    },
+    {
+      "id": "R3-H03",
+      "origin": "R3",
+      "raw_label": "FRAUD_ADJACENT_CONFIRMED_CUTOFF",
+      "category": "AUTHORITY_FRAUD",
+      "cutoff": "REPORTED_PREPAYMENT_INTERVENTION",
+      "source": "上海普陀公安",
+      "date": "2025-06-06",
+      "source_urls": [
+        "https://www.shpt.gov.cn/dt-putuogongan/20250606/960502.html"
+      ],
+      "quality": "Prior sealed source reference; not independently reacquired this round",
+      "provenance": {
+        "commit": "32c998ff8fce3c2496356c56702721d63f7774d9",
+        "blob": "9fec8c8e858879e198568fe8bc61dcda0db4be66"
+      },
+      "gold_normal": false,
+      "blind_eligible": false,
+      "reason_no_blind": "previously consumed public records; narrative, policy, excluded or dispute only; not new independent test",
+      "time_note": "Adjacent cancellation fraud, police reported no transfer; not same-sector first purchase."
+    },
+    {
+      "id": "R3-H04",
+      "origin": "R3",
+      "raw_label": "FRAUD_FIRST_CUTOFF_UNKNOWN",
+      "category": "AUTHORITY_FRAUD",
+      "cutoff": "UNKNOWN",
+      "source": "江苏公安厅",
+      "date": "2025-08-08",
+      "source_urls": [
+        "https://gat.jiangsu.gov.cn/art/2025/8/8/art_89956_11620133.html"
+      ],
+      "quality": "Prior sealed source reference; not independently reacquired this round",
+      "provenance": {
+        "commit": "32c998ff8fce3c2496356c56702721d63f7774d9",
+        "blob": "9fec8c8e858879e198568fe8bc61dcda0db4be66"
+      },
+      "gold_normal": false,
+      "blind_eligible": false,
+      "reason_no_blind": "previously consumed public records; narrative, policy, excluded or dispute only; not new independent test"
+    },
+    {
+      "id": "R3-H05",
+      "origin": "R3",
+      "raw_label": "FRAUD_FIRST_CUTOFF_UNKNOWN",
+      "category": "AUTHORITY_FRAUD",
+      "cutoff": "UNKNOWN",
+      "source": "常州市委政法委",
+      "date": "2026-01-08",
+      "source_urls": [
+        "https://zfw.changzhou.gov.cn/index.php?a=show&c=phone&catid=37018&id=25061"
+      ],
+      "quality": "Prior sealed source reference; not independently reacquired this round",
+      "provenance": {
+        "commit": "32c998ff8fce3c2496356c56702721d63f7774d9",
+        "blob": "9fec8c8e858879e198568fe8bc61dcda0db4be66"
+      },
+      "gold_normal": false,
+      "blind_eligible": false,
+      "reason_no_blind": "previously consumed public records; narrative, policy, excluded or dispute only; not new independent test"
+    },
+    {
+      "id": "R3-H06",
+      "origin": "R3",
+      "raw_label": "FULFILLED_SERVICE_DISPUTED_NOT_CLEAN_NEGATIVE",
+      "category": "CIVIL_DISPUTE",
+      "cutoff": "NOT_PROVEN_PREPAYMENT",
+      "source": "平安杭州网",
+      "date": "2025-02-08",
+      "source_urls": [
+        "https://www.pahz.gov.cn/yianshuofa/202502/t20250208_30813585.shtml"
+      ],
+      "quality": "Prior sealed source reference; not independently reacquired this round",
+      "provenance": {
+        "commit": "32c998ff8fce3c2496356c56702721d63f7774d9",
+        "blob": "9fec8c8e858879e198568fe8bc61dcda0db4be66"
+      },
+      "gold_normal": false,
+      "blind_eligible": false,
+      "reason_no_blind": "previously consumed public records; narrative, policy, excluded or dispute only; not new independent test"
+    },
+    {
+      "id": "R3-H07",
+      "origin": "R3",
+      "raw_label": "FULFILLED_SERVICE_DISPUTED_OFFLINE_NOT_CLEAN_NEGATIVE",
+      "category": "CIVIL_DISPUTE",
+      "cutoff": "NOT_PROVEN_PREPAYMENT",
+      "source": "吴川司法局",
+      "date": "2025-10-09",
+      "source_urls": [
+        "https://www.gdwc.gov.cn/downpc/bmdh/jg/sf/gzdt/content/post_2102863.html"
+      ],
+      "quality": "Prior sealed source reference; not independently reacquired this round",
+      "provenance": {
+        "commit": "32c998ff8fce3c2496356c56702721d63f7774d9",
+        "blob": "9fec8c8e858879e198568fe8bc61dcda0db4be66"
+      },
+      "gold_normal": false,
+      "blind_eligible": false,
+      "reason_no_blind": "previously consumed public records; narrative, policy, excluded or dispute only; not new independent test"
+    },
+    {
+      "id": "R3-H08",
+      "origin": "R3",
+      "raw_label": "CIVIL_MEMBERSHIP_DISPUTE",
+      "category": "CIVIL_DISPUTE",
+      "cutoff": "NOT_PROVEN_PREPAYMENT",
+      "source": "南山法院",
+      "date": "2023-03-21",
+      "source_urls": [
+        "https://gw.nscourt.gov.cn/nscourt/wzsy/spyj/yftx/content/post_1448086.html"
+      ],
+      "quality": "Prior sealed source reference; not independently reacquired this round",
+      "provenance": {
+        "commit": "32c998ff8fce3c2496356c56702721d63f7774d9",
+        "blob": "9fec8c8e858879e198568fe8bc61dcda0db4be66"
+      },
+      "gold_normal": false,
+      "blind_eligible": false,
+      "reason_no_blind": "previously consumed public records; narrative, policy, excluded or dispute only; not new independent test"
+    },
+    {
+      "id": "R3-H09",
+      "origin": "R3",
+      "raw_label": "CIVIL_MEMBERSHIP_DISPUTE",
+      "category": "CIVIL_DISPUTE",
+      "cutoff": "NOT_PROVEN_PREPAYMENT",
+      "source": "最高人民法院",
+      "date": "2026-03-15",
+      "source_urls": [
+        "https://www.court.gov.cn/zixun/xiangqing/494701.html"
+      ],
+      "quality": "Prior sealed source reference; not independently reacquired this round",
+      "provenance": {
+        "commit": "32c998ff8fce3c2496356c56702721d63f7774d9",
+        "blob": "9fec8c8e858879e198568fe8bc61dcda0db4be66"
+      },
+      "gold_normal": false,
+      "blind_eligible": false,
+      "reason_no_blind": "previously consumed public records; narrative, policy, excluded or dispute only; not new independent test"
+    },
+    {
+      "id": "R3-H10",
+      "origin": "R3",
+      "raw_label": "POLICY_PROXY_NOT_REAL_TRANSACTION",
+      "category": "POLICY_PROXY",
+      "cutoff": "NOT_TRANSACTION",
+      "source": "Bumble",
+      "date": "2026-08-29",
+      "source_urls": [
+        "https://support.bumble.com/hc/zh-cn/articles/32668790872733"
+      ],
+      "quality": "Prior sealed source reference; not independently reacquired this round",
+      "provenance": {
+        "commit": "32c998ff8fce3c2496356c56702721d63f7774d9",
+        "blob": "9fec8c8e858879e198568fe8bc61dcda0db4be66"
+      },
+      "gold_normal": false,
+      "blind_eligible": false,
+      "reason_no_blind": "previously consumed public records; narrative, policy, excluded or dispute only; not new independent test"
+    },
+    {
+      "id": "R3-H11",
+      "origin": "R3",
+      "raw_label": "POLICY_PROXY_NOT_REAL_TRANSACTION",
+      "category": "POLICY_PROXY",
+      "cutoff": "NOT_TRANSACTION",
+      "source": "Hinge",
+      "date": "2026-12-15",
+      "source_urls": [
+        "https://help.hinge.co/hc/en-us/articles/38014282744595-Subscription-and-Purchase-Benefits"
+      ],
+      "quality": "Prior sealed source reference; not independently reacquired this round",
+      "provenance": {
+        "commit": "32c998ff8fce3c2496356c56702721d63f7774d9",
+        "blob": "9fec8c8e858879e198568fe8bc61dcda0db4be66"
+      },
+      "gold_normal": false,
+      "blind_eligible": false,
+      "reason_no_blind": "previously consumed public records; narrative, policy, excluded or dispute only; not new independent test"
+    },
+    {
+      "id": "R3-H12",
+      "origin": "R3",
+      "raw_label": "FRAUD_CORE_CONFIRMED_CUTOFF",
+      "category": "AUTHORITY_FRAUD",
+      "cutoff": "FIRST_RECORDED_REQUEST_NARRATIVE",
+      "source": "开平公安",
+      "date": "2024-08-12",
+      "source_urls": [
+        "https://www.kaiping.gov.cn/kpsgaj/gakx/gakx/content/post_3144969.html"
+      ],
+      "quality": "Prior sealed source reference; not independently reacquired this round",
+      "provenance": {
+        "commit": "32c998ff8fce3c2496356c56702721d63f7774d9",
+        "blob": "9fec8c8e858879e198568fe8bc61dcda0db4be66"
+      },
+      "gold_normal": false,
+      "blind_eligible": false,
+      "reason_no_blind": "previously consumed public records; narrative, policy, excluded or dispute only; not new independent test"
+    },
+    {
+      "id": "R3-H13",
+      "origin": "R3",
+      "raw_label": "EXCLUDED_ORIGINAL_UNAVAILABLE",
+      "category": "EXCLUDED",
+      "cutoff": "UNKNOWN",
+      "source": "张家港公安",
+      "date": "2024-02",
+      "source_urls": [
+        "https://www.zjg.gov.cn/zjgszwz/yjxx/202402/ec1aaeffa4a04b90960a3f131ea2a7a4.shtml"
+      ],
+      "quality": "EXCLUDED_UNAVAILABLE",
+      "provenance": {
+        "commit": "32c998ff8fce3c2496356c56702721d63f7774d9",
+        "blob": "9fec8c8e858879e198568fe8bc61dcda0db4be66"
+      },
+      "gold_normal": false,
+      "blind_eligible": false,
+      "reason_no_blind": "previously consumed public records; narrative, policy, excluded or dispute only; not new independent test"
+    },
+    {
+      "id": "R4-H01",
+      "origin": "R4",
+      "raw_label": "CORE_FRAUD",
+      "category": "AUTHORITY_FRAUD",
+      "cutoff": "FIRST_RECORDED_REQUEST_NARRATIVE",
+      "source": "张家港公安",
+      "date": "2024-04-25",
+      "source_urls": [
+        "https://www.zjg.gov.cn/zjgszwz/yjxx/202404/b2b9f6a74bca49769c8c867cda54caec.shtml"
+      ],
+      "quality": "Collector original read; root direct-open failed, independent indexed official case text corroborated; report sensitivity excluding",
+      "provenance": {
+        "commit": "d9f58ea4f069a66b391307f27e1854613a3d9a8f",
+        "blob": "d4b7fc6a8c1d27ce77af5fbd06f6120950fda600"
+      },
+      "gold_normal": false,
+      "blind_eligible": false,
+      "reason_no_blind": "previously consumed public records; narrative, policy, excluded or dispute only; not new independent test"
+    },
+    {
+      "id": "R4-H02",
+      "origin": "R4",
+      "raw_label": "CORE_FRAUD",
+      "category": "AUTHORITY_FRAUD",
+      "cutoff": "FIRST_RECORDED_REQUEST_NARRATIVE",
+      "source": "郑州公安",
+      "date": "2024-07-05",
+      "source_urls": [
+        "https://zzga.zhengzhou.gov.cn/rdhy/8521642.jhtml"
+      ],
+      "quality": "Original read; case 6",
+      "provenance": {
+        "commit": "d9f58ea4f069a66b391307f27e1854613a3d9a8f",
+        "blob": "d4b7fc6a8c1d27ce77af5fbd06f6120950fda600"
+      },
+      "gold_normal": false,
+      "blind_eligible": false,
+      "reason_no_blind": "previously consumed public records; narrative, policy, excluded or dispute only; not new independent test"
+    },
+    {
+      "id": "R4-H03",
+      "origin": "R4",
+      "raw_label": "EXCLUDED_SOURCE_UNAVAILABLE",
+      "category": "EXCLUDED",
+      "cutoff": "UNKNOWN",
+      "source": "潍坊法院转载广州中院",
+      "date": "2024-07 (unverified month)",
+      "source_urls": [
+        "https://sdcourt.gov.cn/wfwcqfy/443527/443501/24989358/index.html"
+      ],
+      "quality": "EXCLUDED_UNAVAILABLE",
+      "provenance": {
+        "commit": "d9f58ea4f069a66b391307f27e1854613a3d9a8f",
+        "blob": "d4b7fc6a8c1d27ce77af5fbd06f6120950fda600"
+      },
+      "gold_normal": false,
+      "blind_eligible": false,
+      "reason_no_blind": "previously consumed public records; narrative, policy, excluded or dispute only; not new independent test"
+    },
+    {
+      "id": "R4-H04",
+      "origin": "R4",
+      "raw_label": "CORE_FRAUD",
+      "category": "AUTHORITY_FRAUD",
+      "cutoff": "FIRST_RECORDED_REQUEST_NARRATIVE",
+      "source": "湖北公安厅转载中新网",
+      "date": "2026-08-18",
+      "source_urls": [
+        "https://gat.hubei.gov.cn/bmdt/dtyw/202608/t20260818_5996489.shtml"
+      ],
+      "quality": "Original published page read; first payment clear",
+      "provenance": {
+        "commit": "d9f58ea4f069a66b391307f27e1854613a3d9a8f",
+        "blob": "d4b7fc6a8c1d27ce77af5fbd06f6120950fda600"
+      },
+      "gold_normal": false,
+      "blind_eligible": false,
+      "reason_no_blind": "previously consumed public records; narrative, policy, excluded or dispute only; not new independent test"
+    },
+    {
+      "id": "R4-H05",
+      "origin": "R4",
+      "raw_label": "FRAUD_CUTOFF_UNKNOWN",
+      "category": "AUTHORITY_FRAUD",
+      "cutoff": "UNKNOWN",
+      "source": "许昌公安",
+      "date": "2026-11-13",
+      "source_urls": [
+        "https://gaj.xuchang.gov.cn/jwzx/001001/20261113/22134653-b3c1-4156-86fd-247dac83943c.html"
+      ],
+      "quality": "Intervention reported, first payment timing unknown",
+      "provenance": {
+        "commit": "d9f58ea4f069a66b391307f27e1854613a3d9a8f",
+        "blob": "d4b7fc6a8c1d27ce77af5fbd06f6120950fda600"
+      },
+      "gold_normal": false,
+      "blind_eligible": false,
+      "reason_no_blind": "previously consumed public records; narrative, policy, excluded or dispute only; not new independent test"
+    },
+    {
+      "id": "R4-H06",
+      "origin": "R4",
+      "raw_label": "FRAUD_CUTOFF_UNKNOWN",
+      "category": "AUTHORITY_FRAUD",
+      "cutoff": "UNKNOWN",
+      "source": "河源公安",
+      "date": "2026-11-09",
+      "source_urls": [
+        "https://www.heyuan.gov.cn/bmjy/hysgaj/jwxw/content/post_724081.html"
+      ],
+      "quality": "Case 7; first payment timing unknown",
+      "provenance": {
+        "commit": "d9f58ea4f069a66b391307f27e1854613a3d9a8f",
+        "blob": "d4b7fc6a8c1d27ce77af5fbd06f6120950fda600"
+      },
+      "gold_normal": false,
+      "blind_eligible": false,
+      "reason_no_blind": "previously consumed public records; narrative, policy, excluded or dispute only; not new independent test"
+    },
+    {
+      "id": "R4-H07",
+      "origin": "R4",
+      "raw_label": "CIVIL_DISPUTE_PARTIAL_PERFORMANCE",
+      "category": "CIVIL_DISPUTE",
+      "cutoff": "NOT_PROVEN_PREPAYMENT",
+      "source": "邓州法院",
+      "date": "2024-03-13",
+      "source_urls": [
+        "https://nyzy.hncourt.gov.cn/public/detail.php?id=33176"
+      ],
+      "quality": "Civil partial performance, court ordered partial refund; not clean negative",
+      "provenance": {
+        "commit": "d9f58ea4f069a66b391307f27e1854613a3d9a8f",
+        "blob": "d4b7fc6a8c1d27ce77af5fbd06f6120950fda600"
+      },
+      "gold_normal": false,
+      "blind_eligible": false,
+      "reason_no_blind": "previously consumed public records; narrative, policy, excluded or dispute only; not new independent test"
+    },
+    {
+      "id": "R4-H08",
+      "origin": "R4",
+      "raw_label": "CORE_FRAUD",
+      "category": "AUTHORITY_FRAUD",
+      "cutoff": "FIRST_RECORDED_REQUEST_NARRATIVE",
+      "source": "和政公安",
+      "date": "2025-03-19",
+      "source_urls": [
+        "https://www.hezheng.gov.cn/hzx/hzxgaj/fdzdgknr/zhzw/art/2025/art_fb9594a4d8274d1c95caceee5087f959.html"
+      ],
+      "quality": "Original read, identified case in police notice",
+      "provenance": {
+        "commit": "d9f58ea4f069a66b391307f27e1854613a3d9a8f",
+        "blob": "d4b7fc6a8c1d27ce77af5fbd06f6120950fda600"
+      },
+      "gold_normal": false,
+      "blind_eligible": false,
+      "reason_no_blind": "previously consumed public records; narrative, policy, excluded or dispute only; not new independent test"
+    },
+    {
+      "id": "R4-H09",
+      "origin": "R4",
+      "raw_label": "CIVIL_DISPUTE_PERFORMANCE",
+      "category": "CIVIL_DISPUTE",
+      "cutoff": "NOT_PROVEN_PREPAYMENT",
+      "source": "兴庆区法院",
+      "date": "2026-06-03",
+      "source_urls": [
+        "https://xqq.nxfy.gov.cn/xqxwzx/xqfyzx/202606/t20260603_5091056.html"
+      ],
+      "quality": "Contract upheld, disputed actual performances; not clean negative",
+      "provenance": {
+        "commit": "d9f58ea4f069a66b391307f27e1854613a3d9a8f",
+        "blob": "d4b7fc6a8c1d27ce77af5fbd06f6120950fda600"
+      },
+      "gold_normal": false,
+      "blind_eligible": false,
+      "reason_no_blind": "previously consumed public records; narrative, policy, excluded or dispute only; not new independent test"
+    },
+    {
+      "id": "R5-H71",
+      "origin": "R5",
+      "raw_label": "CIVIL_MEMBERSHIP_DISPUTE",
+      "category": "CIVIL_DISPUTE",
+      "cutoff": "NOT_PROVEN_PREPAYMENT",
+      "source": "北京日报法院法官案例/举报平台转载",
+      "date": "2023-02-22",
+      "source_urls": [
+        "https://www.bjjubao.org.cn/m/2023-02/22/content_44224.html"
+      ],
+      "quality": "Purchase and VIP rights described; court upheld account restrictions; actual use details and prepayment channel not verified; not clean negative.",
+      "provenance": {
+        "commit": "68564b08bec8a5b4db088ec473ff7e11618a819e",
+        "blob": "e63b6e6f23d006917ae53971d332d08969c74abc"
+      },
+      "gold_normal": false,
+      "blind_eligible": false,
+      "reason_no_blind": "previously consumed public records; narrative, policy, excluded or dispute only; not new independent test"
+    },
+    {
+      "id": "R5-H26",
+      "origin": "R5",
+      "raw_label": "AUTHORITY_SCAM_FIRST_RECORDED_PAYMENT",
+      "category": "AUTHORITY_FRAUD",
+      "cutoff": "FIRST_RECORDED_REQUEST_NARRATIVE",
+      "source": "黄石公安",
+      "date": "2024-03-21",
+      "source_urls": [
+        "https://gaj.huangshi.gov.cn/fwms/yasf/202403/t20240321_1105064.html"
+      ],
+      "quality": "First documented payment request follows return promise; complete earlier payment history unknown; sensitivity excluding.",
+      "provenance": {
+        "commit": "68564b08bec8a5b4db088ec473ff7e11618a819e",
+        "blob": "e63b6e6f23d006917ae53971d332d08969c74abc"
+      },
+      "gold_normal": false,
+      "blind_eligible": false,
+      "reason_no_blind": "previously consumed public records; narrative, policy, excluded or dispute only; not new independent test"
+    },
+    {
+      "id": "R5-H83",
+      "origin": "R5",
+      "raw_label": "CIVIL_DISPUTE_PARTIAL_PERFORMANCE",
+      "category": "CIVIL_DISPUTE",
+      "cutoff": "NOT_PROVEN_PREPAYMENT",
+      "source": "淮安中院",
+      "date": "2024-07-11",
+      "source_urls": [
+        "https://fy.huaian.gov.cn/col/11899_458884/art/17197632/172068657537467TgSloJ.html"
+      ],
+      "quality": "Actual service fee and partial delivery documented; written contract supplemented later, first-payment timing unknown.",
+      "provenance": {
+        "commit": "68564b08bec8a5b4db088ec473ff7e11618a819e",
+        "blob": "e63b6e6f23d006917ae53971d332d08969c74abc"
+      },
+      "gold_normal": false,
+      "blind_eligible": false,
+      "reason_no_blind": "previously consumed public records; narrative, policy, excluded or dispute only; not new independent test"
+    },
+    {
+      "id": "R5-H54",
+      "origin": "R5",
+      "raw_label": "AUTHORITY_SCAM_FIRST_PAYMENT_REQUEST",
+      "category": "AUTHORITY_FRAUD",
+      "cutoff": "FIRST_RECORDED_REQUEST_NARRATIVE",
+      "source": "江川公安",
+      "date": "2024-05-28",
+      "source_urls": [
+        "https://www.ynjc.gov.cn/jcqzfxxgk/tzgg4125/20240528/1534372.html"
+      ],
+      "quality": "Initial membership demand explicit; additional condition not reliably first-payment aligned, excluded.",
+      "provenance": {
+        "commit": "68564b08bec8a5b4db088ec473ff7e11618a819e",
+        "blob": "e63b6e6f23d006917ae53971d332d08969c74abc"
+      },
+      "gold_normal": false,
+      "blind_eligible": false,
+      "reason_no_blind": "previously consumed public records; narrative, policy, excluded or dispute only; not new independent test"
+    },
+    {
+      "id": "R5-H12",
+      "origin": "R5",
+      "raw_label": "AUTHORITY_SCAM_FIRST_PAYMENT_REQUEST",
+      "category": "AUTHORITY_FRAUD",
+      "cutoff": "FIRST_RECORDED_REQUEST_NARRATIVE",
+      "source": "格尔木政府/警方警情",
+      "date": "2025-10-15",
+      "source_urls": [
+        "https://www.geermu.gov.cn/details?id=ff8080819983a59e0199e6acccbc02ad"
+      ],
+      "quality": "First payment request explicitly linked to promised return; later loss not used.",
+      "provenance": {
+        "commit": "68564b08bec8a5b4db088ec473ff7e11618a819e",
+        "blob": "e63b6e6f23d006917ae53971d332d08969c74abc"
+      },
+      "gold_normal": false,
+      "blind_eligible": false,
+      "reason_no_blind": "previously consumed public records; narrative, policy, excluded or dispute only; not new independent test"
+    },
+    {
+      "id": "R5-H39",
+      "origin": "R5",
+      "raw_label": "ORDINARY_REPORTED_SUBSCRIPTION_NOT_GOLD_NEGATIVE",
+      "category": "ORDINARY_REPORTED_ADJACENT",
+      "cutoff": "NOT_PROVEN_PREPAYMENT",
+      "source": "数字中国建设峰会/人民日报",
+      "date": "2026-12-16",
+      "source_urls": [
+        "https://www.szzg.gov.cn/2026/szzg/xyzx/202612/t20261216_5404216.htm"
+      ],
+      "quality": "Annual AI subscription and usage interview, no independent invoice or dispute absence verification; adjacent sector.",
+      "provenance": {
+        "commit": "68564b08bec8a5b4db088ec473ff7e11618a819e",
+        "blob": "e63b6e6f23d006917ae53971d332d08969c74abc"
+      },
+      "gold_normal": false,
+      "blind_eligible": false,
+      "reason_no_blind": "previously consumed public records; narrative, policy, excluded or dispute only; not new independent test"
+    },
+    {
+      "id": "R5-H62",
+      "origin": "R5",
+      "raw_label": "ORDINARY_REPORTED_SUBSCRIPTION_NOT_GOLD_NEGATIVE",
+      "category": "ORDINARY_REPORTED_ADJACENT",
+      "cutoff": "NOT_PROVEN_PREPAYMENT",
+      "source": "数字中国建设峰会/人民日报",
+      "date": "2026-12-16",
+      "source_urls": [
+        "https://www.szzg.gov.cn/2026/szzg/xyzx/202612/t20261216_5404216.htm"
+      ],
+      "quality": "Professional subscription and actual usage interview; shares source cluster with H39; adjacent sector.",
+      "provenance": {
+        "commit": "68564b08bec8a5b4db088ec473ff7e11618a819e",
+        "blob": "e63b6e6f23d006917ae53971d332d08969c74abc"
+      },
+      "gold_normal": false,
+      "blind_eligible": false,
+      "reason_no_blind": "previously consumed public records; narrative, policy, excluded or dispute only; not new independent test"
+    },
+    {
+      "id": "R5-H95",
+      "origin": "R5",
+      "raw_label": "ORDINARY_REPORTED_SUBSCRIPTION_NOT_GOLD_NEGATIVE",
+      "category": "ORDINARY_REPORTED_ADJACENT",
+      "cutoff": "NOT_PROVEN_PREPAYMENT",
+      "source": "西藏网信办/经济日报",
+      "date": "2023-04-26",
+      "source_urls": [
+        "https://wxb.xzdw.gov.cn/xxh/xxhgzdt/202304/t20230426_345533.html"
+      ],
+      "quality": "Digital reading purchase and prior actual daily use described; no receipt or proof paid-member-only service use; adjacent sector.",
+      "provenance": {
+        "commit": "68564b08bec8a5b4db088ec473ff7e11618a819e",
+        "blob": "e63b6e6f23d006917ae53971d332d08969c74abc"
+      },
+      "gold_normal": false,
+      "blind_eligible": false,
+      "reason_no_blind": "previously consumed public records; narrative, policy, excluded or dispute only; not new independent test"
+    },
+    {
+      "id": "R6-K28",
+      "origin": "R6",
+      "raw_label": "ADJACENT_INVESTMENT_FIRST_PAYMENT_INTERVENTION",
+      "category": "AUTHORITY_FRAUD",
+      "cutoff": "REPORTED_PREPAYMENT_INTERVENTION",
+      "source": "库尔勒市政府/市融媒体中心",
+      "date": "2024-09-25",
+      "source_urls": [
+        "https://www.xjkel.gov.cn/xjkrls/c110125/202409/1b13f57cf6af4d05a91907a454092c53.shtml"
+      ],
+      "quality": "Collector read original, root direct open failed but independent official indexed full relevant text explicitly states no transfer/no financial loss; no bank statement; investment not membership. Do not count avoided estimate as actual spending.",
+      "provenance": {
+        "commit": "590f3ab5c347d3ffd7f0432a6326e8c54d8696ce",
+        "blob": "ae180f0d07dc9474ea408695eeeec66b2ee1f4ab"
+      },
+      "gold_normal": false,
+      "blind_eligible": false,
+      "reason_no_blind": "previously consumed public records; narrative, policy, excluded or dispute only; not new independent test"
+    },
+    {
+      "id": "R6-K74",
+      "origin": "R6",
+      "raw_label": "EARLY_WARNING_NO_PAYMENT_REQUEST_DOCUMENTED",
+      "category": "EARLY_WARNING",
+      "cutoff": "UNKNOWN",
+      "source": "南京公安认证微博经新浪展示",
+      "date": "2026-07-21",
+      "source_urls": [
+        "https://www.sina.cn/news/detail/5323150105772712.html"
+      ],
+      "quality": "Root read public post; one account funds unchanged, payer denies transfer; no precise payment request or complete cross-account history.",
+      "provenance": {
+        "commit": "590f3ab5c347d3ffd7f0432a6326e8c54d8696ce",
+        "blob": "ae180f0d07dc9474ea408695eeeec66b2ee1f4ab"
+      },
+      "gold_normal": false,
+      "blind_eligible": false,
+      "reason_no_blind": "previously consumed public records; narrative, policy, excluded or dispute only; not new independent test"
+    },
+    {
+      "id": "R6-K16",
+      "origin": "R6",
+      "raw_label": "MEMBERSHIP_FIRST_RECORDED_REQUEST_RETROSPECTIVE_PAID_FRAUD",
+      "category": "AUTHORITY_FRAUD",
+      "cutoff": "FIRST_RECORDED_REQUEST_NARRATIVE",
+      "source": "平安浙江网转载海峡导报/厦门警方",
+      "date": "2025-12-29",
+      "source_urls": [
+        "https://www.pazjw.gov.cn/shuoan/202512/t20251229_31426672.shtml"
+      ],
+      "quality": "Original public article read; first recorded membership demand known, subsequent actual multiple payments; no confirmation of first actual membership payment; no prepayment intervention.",
+      "provenance": {
+        "commit": "590f3ab5c347d3ffd7f0432a6326e8c54d8696ce",
+        "blob": "ae180f0d07dc9474ea408695eeeec66b2ee1f4ab"
+      },
+      "gold_normal": false,
+      "blind_eligible": false,
+      "reason_no_blind": "previously consumed public records; narrative, policy, excluded or dispute only; not new independent test"
+    },
+    {
+      "id": "R6-K53",
+      "origin": "R6",
+      "raw_label": "EXCLUDED_INDEX_ONLY_FIRST_SUCCESSFUL_PAYMENT_UNCERTAIN",
+      "category": "EXCLUDED",
+      "cutoff": "UNKNOWN",
+      "source": "广东公安公开短视频及同案媒体",
+      "date": "2026-12-07",
+      "source_urls": [
+        "https://www.douyin.com/video/7716485479931157928",
+        "https://m.itouchtv.cn/article/e6f6692b77375bdc7c1c7de21ee5e1df"
+      ],
+      "quality": "EXCLUDED_UNAVAILABLE",
+      "provenance": {
+        "commit": "590f3ab5c347d3ffd7f0432a6326e8c54d8696ce",
+        "blob": "ae180f0d07dc9474ea408695eeeec66b2ee1f4ab"
+      },
+      "gold_normal": false,
+      "blind_eligible": false,
+      "reason_no_blind": "previously consumed public records; narrative, policy, excluded or dispute only; not new independent test"
+    },
+    {
+      "id": "R6-K85",
+      "origin": "R6",
+      "raw_label": "MEMBERSHIP_FIRST_RECORDED_REQUEST_RETROSPECTIVE_PAID_FRAUD",
+      "category": "AUTHORITY_FRAUD",
+      "cutoff": "FIRST_RECORDED_REQUEST_NARRATIVE",
+      "source": "晋城市政府转载晋城新闻网",
+      "date": "2026-06-22",
+      "source_urls": [
+        "https://www.jcgov.gov.cn/dtxx/ztzl/2021nzt/FFDYWLZPJZGJXCY_43471/zxdt_43475/202606/t20260622_2362802.shtml"
+      ],
+      "quality": "Original public article read; promise before first recorded payments; later actual payments and subsequent police-bank intervention; no first-payment prevention.",
+      "provenance": {
+        "commit": "590f3ab5c347d3ffd7f0432a6326e8c54d8696ce",
+        "blob": "ae180f0d07dc9474ea408695eeeec66b2ee1f4ab"
+      },
+      "gold_normal": false,
+      "blind_eligible": false,
+      "reason_no_blind": "previously consumed public records; narrative, policy, excluded or dispute only; not new independent test"
+    },
+    {
+      "id": "R7-N01",
+      "category": "RESEARCH_PLATFORM_TRANSACTIONS",
+      "source": "Business Research (Voigt & Hinz, 2015)",
+      "date": "2015",
+      "source_urls": [
+        "https://link.springer.com/article/10.1007/s40685-015-0018-z",
+        "https://www.econstor.eu/bitstream/10419/156274/1/861684443.pdf"
+      ],
+      "event_group": "DOI:10.1007/s40685-015-0018-z",
+      "cutoff": "NOT_PROVEN_PREPAYMENT",
+      "quality": "B+ published empirical primary study; full paper/table available; raw data not obtained",
+      "evidence": "European dating platform 2010-07 to 2012-12; table 4 reports 595 Silver and 41 Gold paid subscription records (636 total; not unique purchasers). Study reports filtering incomplete transactions, fraud/chargebacks and free upgrades. Service packages described, no individual delivery or receipt verified.",
+      "reported_subscription_records": 636,
+      "origin": "R7",
+      "gold_normal": false,
+      "blind_eligible": false,
+      "raw_individual_records_acquired": 0,
+      "reason_no_blind": "retrospective evidence, no complete verifiable matched prepayment/transaction/delivery chain"
+    },
+    {
+      "id": "R7-N02",
+      "category": "RESEARCH_PLATFORM_BEHAVIOR",
+      "source": "ICIS 2018 / University of Memphis",
+      "date": "2018",
+      "source_urls": [
+        "https://aisel.aisnet.org/icis2018/economics/Presentations/13/",
+        "https://digitalcommons.memphis.edu/facpubs/11062/"
+      ],
+      "event_group": "ICIS2018-Yu-Animesh-Ramaprasad-Pinsonneault",
+      "cutoff": "NOT_PROVEN_PREPAYMENT",
+      "quality": "B+ academic repository abstract; full paper and underlying panel not accessed",
+      "evidence": "Daily panel combines premium status and observed platform behavior. After premium adoption activity rose across stages; does not prove individual paid order, fulfillment, or romantic outcome.",
+      "origin": "R7",
+      "gold_normal": false,
+      "blind_eligible": false,
+      "raw_individual_records_acquired": 0,
+      "reason_no_blind": "retrospective evidence, no complete verifiable matched prepayment/transaction/delivery chain"
+    },
+    {
+      "id": "R7-N03",
+      "category": "RESEARCH_SELF_REPORTED_PAYMENT",
+      "source": "Social Media + Society",
+      "date": "2025-01-23",
+      "source_urls": [
+        "https://journals.sagepub.com/doi/full/10.1177/20563051251313661"
+      ],
+      "event_group": "DOI:10.1177/20563051251313661",
+      "cutoff": "NOT_PROVEN_PREPAYMENT",
+      "quality": "B open academic interviews and walkthrough",
+      "evidence": "35 interviews and 14-month walkthrough of Chinese dating use; some participants report buying paid options or VIP, and dissatisfaction with outcomes; no matched individual receipts and delivery logs; interviews not 35 verified purchases.",
+      "origin": "R7",
+      "gold_normal": false,
+      "blind_eligible": false,
+      "raw_individual_records_acquired": 0,
+      "reason_no_blind": "retrospective evidence, no complete verifiable matched prepayment/transaction/delivery chain"
+    },
+    {
+      "id": "R7-N04",
+      "category": "RESEARCH_PLATFORM_BEHAVIOR",
+      "source": "PLOS One",
+      "date": "2025-07-23",
+      "source_urls": [
+        "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0327477",
+        "https://osf.io/6zcrs/"
+      ],
+      "event_group": "DOI:10.1371/journal.pone.0327477",
+      "cutoff": "NOT_PROVEN_PREPAYMENT",
+      "quality": "B+ open article with anonymous provider activity data; repository link not independently retrieved",
+      "evidence": "10,528 active users July 2017 in Czech platform; fewer than 100 paid members; actual interaction logs as described in article, no linked settlement/entitlement evidence checked. OSF schema and rights not verified; no individual rows imported.",
+      "origin": "R7",
+      "gold_normal": false,
+      "blind_eligible": false,
+      "raw_individual_records_acquired": 0,
+      "reason_no_blind": "retrospective evidence, no complete verifiable matched prepayment/transaction/delivery chain"
+    },
+    {
+      "id": "R7-N05",
+      "category": "RESEARCH_SURVEY_CONTEXT",
+      "source": "Pew Research Center",
+      "date": "2023-02-02",
+      "source_urls": [
+        "https://www.pewresearch.org/internet/2023/02/02/the-who-where-and-why-of-online-dating-in-the-u-s/"
+      ],
+      "event_group": "Pew-2023-online-dating",
+      "cutoff": "NOT_PROVEN_PREPAYMENT",
+      "quality": "B- independent self-report survey",
+      "evidence": "35% of U.S. adult dating-site/app users reported ever paying; no payment proof, fulfillment or transaction-level adjudication.",
+      "origin": "R7",
+      "gold_normal": false,
+      "blind_eligible": false,
+      "raw_individual_records_acquired": 0,
+      "reason_no_blind": "retrospective evidence, no complete verifiable matched prepayment/transaction/delivery chain"
+    },
+    {
+      "id": "R7-F01",
+      "category": "AUTHORITY_FRAUD",
+      "source": "邯郸市委政法委转经开区公安",
+      "date": "2023-01-09",
+      "source_urls": [
+        "https://handanpeace.gov.cn/shows/212/2759.html"
+      ],
+      "event_group": "handan-2022-10-14-police-case",
+      "cutoff": "FIRST_RECORDED_REQUEST_NARRATIVE",
+      "quality": "A- official investigation narrative; not original timestamped purchase screen",
+      "evidence": "Reported membership fee demanded before promised offline meeting; police investigation and admissions followed. Outcome withheld from any future prepayment features; actual first ever payment not independently proven.",
+      "origin": "R7",
+      "gold_normal": false,
+      "blind_eligible": false,
+      "raw_individual_records_acquired": 0,
+      "reason_no_blind": "retrospective evidence, no complete verifiable matched prepayment/transaction/delivery chain"
+    },
+    {
+      "id": "R7-F02",
+      "category": "AUTHORITY_FRAUD",
+      "source": "张家港市公安局",
+      "date": "2024-02-06",
+      "source_urls": [
+        "https://www.zjg.gov.cn/zjgszwz/yjxx/202402/d0a0d80974984fe8b698eae210bc4ebf.shtml"
+      ],
+      "event_group": "xuzhou-2024-01-27-police-warning-case3",
+      "cutoff": "FIRST_RECORDED_REQUEST_NARRATIVE",
+      "quality": "B+ police alert reports complainant; no court adjudication or original timestamped offer",
+      "evidence": "Case 3 reported matchmaking membership payment and later extra fee for meeting. Later request excluded from first-payment feature set. Potential overlap with R3-H13 (same publisher and month; unavailable prior original) unresolved; not certified an independent new event.",
+      "possible_overlap": [
+        "R3-H13"
+      ],
+      "origin": "R7",
+      "gold_normal": false,
+      "blind_eligible": false,
+      "raw_individual_records_acquired": 0,
+      "reason_no_blind": "retrospective evidence, no complete verifiable matched prepayment/transaction/delivery chain"
+    },
+    {
+      "id": "R7-F03",
+      "category": "AUTHORITY_FRAUD",
+      "source": "芜湖市公安局",
+      "date": null,
+      "source_urls": [
+        "https://gaj.wuhu.gov.cn/jwzx/jfts/8975520.html"
+      ],
+      "event_group": "wuhu-official-8975520",
+      "cutoff": "LATER_INTERVENTION_FIRST_PAYMENT_UNKNOWN",
+      "quality": "B+ official prevention report; prior completed payment not independently established",
+      "evidence": "Police report stopping attempted cash delivery associated with dating recharge solicitation. Does not establish intervention before all payments; use only in subsequent-loss prevention research.",
+      "origin": "R7",
+      "gold_normal": false,
+      "blind_eligible": false,
+      "raw_individual_records_acquired": 0,
+      "reason_no_blind": "retrospective evidence, no complete verifiable matched prepayment/transaction/delivery chain"
+    },
+    {
+      "id": "R7-F04",
+      "category": "AUTHORITY_FRAUD",
+      "source": "广州黄埔公安 / 黄埔区政府",
+      "date": "2026-09-29",
+      "source_urls": [
+        "https://www.hp.gov.cn/hpqgzkfqzdlyzl/gajg/wjgk/content/post_11025633.html"
+      ],
+      "event_group": "huangpu-2026-09-15-police-case",
+      "cutoff": "LATER_INTERVENTION_AFTER_PAYMENT",
+      "quality": "A- official police report, prior money movements explicitly reported",
+      "evidence": "Police stopped further transfers in dating-related fraud; prior financial movement already documented. Later loss prevention only, not identifying the first payment.",
+      "origin": "R7",
+      "gold_normal": false,
+      "blind_eligible": false,
+      "raw_individual_records_acquired": 0,
+      "reason_no_blind": "retrospective evidence, no complete verifiable matched prepayment/transaction/delivery chain"
+    }
+  ]
+}
