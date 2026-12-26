@@ -1,0 +1,118 @@
+name: Public JSON 5 and 10 MiB
+on:
+  push:
+    branches: ['verify/library-5-10-20261226']
+    paths: ['.github/workflows/library-5-10.yml']
+permissions:
+  contents: write
+jobs:
+  make5:
+    if: github.repository == 'heq5610-collab/cloud-executor-test'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    outputs:
+      pin: ${{ steps.run.outputs.pin }}
+      rev: ${{ steps.run.outputs.rev }}
+    steps:
+      - id: run
+        env:
+          GH_TOKEN: ${{ github.token }}
+          EXPECTED: ${{ github.sha }}
+        run: |
+          set -euo pipefail
+          git init -q
+          git remote add origin "https://github.com/$GITHUB_REPOSITORY.git"
+          git -c credential.helper='!gh auth git-credential' fetch --depth=1 origin "$GITHUB_REF"
+          test "$(git rev-parse FETCH_HEAD)" = "$EXPECTED"
+          git checkout -q --detach FETCH_HEAD
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          python3 - <<'PY'
+          from pathlib import Path
+          from hashlib import sha256
+          import base64,json,os
+          root=Path('large')
+          root.mkdir()
+          raw=os.urandom(10*1024*1024)
+          pins={}
+          for n in (5,10):
+              data=raw[:n*1048576]
+              count=n*1024
+              name=f'test{n}m.json'
+              header=dict(schema='public-scale-3',size=len(data),count=count,sha256=sha256(data).hexdigest())
+              rows=[json.dumps(header)[:-1]+',"parts":[']
+              for i in range(count):
+                  b=data[i*1024:i*1024+1024]
+                  s=base64.b64encode(b).decode()
+                  rows.extend(['['+str(i)+',"'+sha256(b).hexdigest()+'",', '"'+s[:684]+'",','"'+s[684:]+'"]'+(',' if i<count-1 else '')])
+              rows.append(']}')
+              packed='\n'.join(rows).encode()
+              (root/name).write_bytes(packed)
+              pins[name]=dict(**header,lines=len(rows),file_bytes=len(packed),file_sha256=sha256(packed).hexdigest(),block_sha256=[sha256(data[j:j+524288]).hexdigest() for j in range(0,len(data),524288)])
+              print('SOURCE',n,len(packed),len(rows),header['sha256'])
+          manifest=(json.dumps(pins,indent=2)+'\n').encode()
+          (root/'pins.json').write_bytes(manifest)
+          print('PIN',sha256(manifest).hexdigest())
+          with open(os.environ['GITHUB_OUTPUT'],'a') as f:print('pin='+sha256(manifest).hexdigest(),file=f)
+          PY
+          git add large
+          git commit -qm 'Synthetic make5 only [skip ci]'
+          git -c credential.helper='!gh auth git-credential' push origin HEAD:"$GITHUB_REF"
+          echo "rev=$(git rev-parse HEAD)" >> "$GITHUB_OUTPUT"
+          echo "RESULT $(git rev-parse HEAD)"
+  check5:
+    if: github.repository == 'heq5610-collab/cloud-executor-test'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    needs: make5
+    steps:
+      - id: run
+        env:
+          GH_TOKEN: ${{ github.token }}
+          EXPECTED: ${{ needs.make5.outputs.rev }}
+          PIN: ${{ needs.make5.outputs.pin }}
+        run: |
+          set -euo pipefail
+          git init -q
+          git remote add origin "https://github.com/$GITHUB_REPOSITORY.git"
+          git -c credential.helper='!gh auth git-credential' fetch --depth=1 origin "$GITHUB_REF"
+          test "$(git rev-parse FETCH_HEAD)" = "$EXPECTED"
+          git checkout -q --detach FETCH_HEAD
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          python3 - <<'PY'
+          from pathlib import Path
+          from hashlib import sha256
+          import json,base64,os
+          root=Path('large')
+          pin=(root/'pins.json').read_bytes()
+          assert sha256(pin).hexdigest()==os.environ['PIN']
+          m=json.loads(pin)
+          results={}
+          for name,meta in m.items():
+              raw=(root/name).read_bytes()
+              assert sha256(raw).hexdigest()==meta['file_sha256']
+              doc=json.loads(raw)
+              assert len(doc['parts'])==doc['count']==meta['count']
+              whole=sha256()
+              block=bytearray()
+              for j,(i,h,a,b) in enumerate(doc['parts']):
+                  assert j==i
+                  chunk=base64.b64decode(a+b,validate=True)
+                  assert len(chunk)==1024 and sha256(chunk).hexdigest()==h
+                  whole.update(chunk)
+                  block.extend(chunk)
+                  if len(block)==524288:
+                      assert sha256(block).hexdigest()==meta['block_sha256'][i//512]
+                      block.clear()
+              assert not block and whole.hexdigest()==doc['sha256']==meta['sha256']
+              results[name]=dict(parts=doc['count'],blocks=len(meta['block_sha256']),sha256=whole.hexdigest())
+              print('PASS',name,doc['count'],whole.hexdigest())
+          assert m['test10m.json']['block_sha256'][:10]==m['test5m.json']['block_sha256']
+          (root/'preflight.json').write_text(json.dumps(dict(github_only=results,library_read='pending',cross_session='pending'),indent=2)+'\n')
+          PY
+          git add large
+          git commit -qm 'Synthetic check5 only [skip ci]'
+          git -c credential.helper='!gh auth git-credential' push origin HEAD:"$GITHUB_REF"
+          echo "rev=$(git rev-parse HEAD)" >> "$GITHUB_OUTPUT"
+          echo "RESULT $(git rev-parse HEAD)"
