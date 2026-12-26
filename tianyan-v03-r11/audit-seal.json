@@ -1,0 +1,239 @@
+{
+  "version": "天眼·反诈 V0.3-R11",
+  "date": "2026-12-26",
+  "status": "PARTIAL_PASS_OFFLINE_PROTOTYPE_STRUCTURAL; REAL_DEVICE_AND_TRANSACTION_VALIDATION_PENDING",
+  "parent": {
+    "commit": "2400d79563b825f965ab3033b43a1ef71dd51ca4",
+    "registry_blob": "df57c37432c9fe547a38a636f528e3614d1fc766",
+    "seal_blob": "6af4596dcac798103badaf35b7afc0294ec47bbf",
+    "registry_sha256": "431b27b2a8b60b7c7b5eec628cf807895e67c49b3db7249e5f47e0ecef9cf093",
+    "parent_hash_matches": true
+  },
+  "prototype": {
+    "path": "tianyan-v03-r11/prototype.html",
+    "commit": "e4b986485df02b3f9db6db2dfc4cbe7927d950ee",
+    "git_blob": "93506584dcbc3f0e2c24ff2ed77ff09c7ce77158",
+    "bytes": 15480,
+    "sha256": "a7457f2b6baaab1e4654df8f8b7d15346b485bc9825e08e8aadd165315829867",
+    "exact_readback": true
+  },
+  "acceptance": {
+    "structural_case_count": 27,
+    "passed_structural_cases": 27,
+    "failed_structural_cases": 0,
+    "case_details": [
+      {
+        "name": "empty",
+        "expected": "REVIEW_REJECT",
+        "actual": "REVIEW_REJECT",
+        "pass": true,
+        "scope_preserved": null
+      },
+      {
+        "name": "default_unknown",
+        "expected": "REVIEW_REJECT",
+        "actual": "REVIEW_REJECT",
+        "pass": true,
+        "scope_preserved": null
+      },
+      {
+        "name": "missing_dimension",
+        "expected": "REVIEW_REJECT",
+        "actual": "REVIEW_REJECT",
+        "pass": true,
+        "scope_preserved": null
+      },
+      {
+        "name": "duplicate_dimension",
+        "expected": "REVIEW_REJECT",
+        "actual": "REVIEW_REJECT",
+        "pass": true,
+        "scope_preserved": null
+      },
+      {
+        "name": "future_cutoff",
+        "expected": "REVIEW_REJECT",
+        "actual": "REVIEW_REJECT",
+        "pass": true,
+        "scope_preserved": null
+      },
+      {
+        "name": "date_only_cutoff",
+        "expected": "REVIEW_REJECT",
+        "actual": "REVIEW_REJECT",
+        "pass": true,
+        "scope_preserved": null
+      },
+      {
+        "name": "unconfirmed_cutoff",
+        "expected": "REVIEW_REJECT",
+        "actual": "REVIEW_REJECT",
+        "pass": true,
+        "scope_preserved": null
+      },
+      {
+        "name": "missing_observed",
+        "expected": "REVIEW_REJECT",
+        "actual": "REVIEW_REJECT",
+        "pass": true,
+        "scope_preserved": null
+      },
+      {
+        "name": "source_after_observation",
+        "expected": "REVIEW_REJECT",
+        "actual": "REVIEW_REJECT",
+        "pass": true,
+        "scope_preserved": null
+      },
+      {
+        "name": "historical_capture_after_cutoff",
+        "expected": "REVIEW_REJECT",
+        "actual": "REVIEW_REJECT",
+        "pass": true,
+        "scope_preserved": null
+      },
+      {
+        "name": "same_second_cutoff",
+        "expected": "REVIEW_REJECT",
+        "actual": "REVIEW_REJECT",
+        "pass": true,
+        "scope_preserved": null
+      },
+      {
+        "name": "unknown_timezone",
+        "expected": "REVIEW_REJECT",
+        "actual": "REVIEW_REJECT",
+        "pass": true,
+        "scope_preserved": null
+      },
+      {
+        "name": "invalid_calendar_day",
+        "expected": "REVIEW_REJECT",
+        "actual": "REVIEW_REJECT",
+        "pass": true,
+        "scope_preserved": null
+      },
+      {
+        "name": "no_timezone",
+        "expected": "REVIEW_REJECT",
+        "actual": "REVIEW_REJECT",
+        "pass": true,
+        "scope_preserved": null
+      },
+      {
+        "name": "wrong_subject",
+        "expected": "REVIEW_REJECT",
+        "actual": "REVIEW_REJECT",
+        "pass": true,
+        "scope_preserved": null
+      },
+      {
+        "name": "no_actual_query",
+        "expected": "REVIEW_REJECT",
+        "actual": "REVIEW_REJECT",
+        "pass": true,
+        "scope_preserved": null
+      },
+      {
+        "name": "missing_review",
+        "expected": "REVIEW_REJECT",
+        "actual": "REVIEW_REJECT",
+        "pass": true,
+        "scope_preserved": null
+      },
+      {
+        "name": "missing_authorization",
+        "expected": "REVIEW_REJECT",
+        "actual": "REVIEW_REJECT",
+        "pass": true,
+        "scope_preserved": null
+      },
+      {
+        "name": "outcome_feature",
+        "expected": "REVIEW_REJECT",
+        "actual": "REVIEW_REJECT",
+        "pass": true,
+        "scope_preserved": null
+      },
+      {
+        "name": "wrong_source_type",
+        "expected": "REVIEW_REJECT",
+        "actual": "REVIEW_REJECT",
+        "pass": true,
+        "scope_preserved": null
+      },
+      {
+        "name": "unknown_enum",
+        "expected": "REVIEW_REJECT",
+        "actual": "REVIEW_REJECT",
+        "pass": true,
+        "scope_preserved": null
+      },
+      {
+        "name": "conflict",
+        "expected": "REVIEW_REJECT",
+        "actual": "REVIEW_REJECT",
+        "pass": true,
+        "scope_preserved": null
+      },
+      {
+        "name": "unsupported_stop",
+        "expected": "REVIEW_REJECT",
+        "actual": "REVIEW_REJECT",
+        "pass": true,
+        "scope_preserved": null
+      },
+      {
+        "name": "stop_after_boundary",
+        "expected": "REVIEW_REJECT",
+        "actual": "REVIEW_REJECT",
+        "pass": true,
+        "scope_preserved": null
+      },
+      {
+        "name": "valid_stop_with_unknown",
+        "expected": "PAUSE",
+        "actual": "PAUSE",
+        "pass": true,
+        "scope_preserved": true
+      },
+      {
+        "name": "valid_clear_all",
+        "expected": "NO_SPECIFIC_ALERT",
+        "actual": "NO_SPECIFIC_ALERT",
+        "pass": true,
+        "scope_preserved": null
+      },
+      {
+        "name": "injection_string_as_role",
+        "expected": "REVIEW_REJECT",
+        "actual": "REVIEW_REJECT",
+        "pass": true,
+        "scope_preserved": null
+      }
+    ],
+    "static_and_mock_ui": {
+      "dom_mock_initial_unknown": true,
+      "dom_mock_current_time_does_not_confirm": true,
+      "dom_mock_assess_unknown": true,
+      "dom_mock_reset": true,
+      "html_script_syntax": true,
+      "embedded_core_exact": true,
+      "no_external_resources": true,
+      "network_disabled_csp": true,
+      "no_storage": true,
+      "safe_text_render": true
+    },
+    "actual_browser_rendered": false,
+    "actual_device_verified": false,
+    "actual_target_transactions": 0,
+    "model_tests": 0,
+    "parameter_searches": 0,
+    "gold_normal": 0
+  },
+  "design": "Conservative timestamp cutoff strictly earlier even in prospective mode, source available <= actual observation < boundary; deliberate same-second rejection. Each of four dimensions manual scope/time/authorization/role/source checks; valid STOP prioritizes pause of only the specific payment; unknown and conflict do not green; all CLEAR is manually declared scope only. No new queries, payment, third-party contact, registration, uploads, raw personal identifiers, automatic storage; local anonymous text report.",
+  "limitations": "No external evidence authenticity checking. User declarations not independent verification. Time and source labels supplied manually, clock untrusted. DOM emulation only, not actual browser render or iOS compatibility. No actual transaction input, no accuracy or fraud classification validation. This is a draft, not mother model or live website; requires local download/open in compatible browser.",
+  "registry_push_runs_observed": 0,
+  "constraints": "Only new independent branch; no paid service, no suspicious site, no workflow dispatch, no impact on other tasks intended.",
+  "resume": "Read exact prototype and seal, verify digest. Obtain user-authorized, pre-existing anonymized case evidence; run real scenario only when available, do not create payment or new registration. Verify real browser rendering and interactions separately before operational release."
+}
