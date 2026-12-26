@@ -1,0 +1,33 @@
+{
+  "library_text_bytes": 99,
+  "text_sha256": "c38ceed9e38c44210a91d48de1e99572552909e2f61670bcb3f414cf2bfbfa74",
+  "volumes": [
+    "c1e638bd703834761b59d7389b570cd9fc49b8d5f87f7cea3c79b9a287cf64fd",
+    "f03456878c194ee7461a67daecf0785a5db37f871edc0efac6caa071a3a440d8",
+    "f1183dc149671bf14fcfd4b7f5a6d721bcf940e24b6c3c610f5ccb0d055e3c98",
+    "8e29b93dd075b13d466fb06034187bbbe94a53699c84c52aa38ceb97de198e45"
+  ],
+  "raw_library_hash_verified": false,
+  "public_fixture": {
+    "binary_sha256": "a3c2b7b794f906398fc82e5e3b1ce550c93fc618be27c0a86b066a131a39fe68",
+    "file_bytes": 12148,
+    "file_sha256": "62359a69201426ca560e9c72f81c168eba535fb86c58d4209436c4ccf7f376d4",
+    "library_return": "pending"
+  },
+  "encryption": {
+    "algorithm": "AES-256-GCM",
+    "library_version": "46.0.5",
+    "parts": 16,
+    "bytes": 1048576,
+    "sha256": "1535bf29b723911ef1098532fb3d7791d611527e5f7911ec0574a5374fa96477",
+    "match": true,
+    "negative_cases": 64,
+    "case_types": [
+      "changed",
+      "truncated",
+      "wrong_index_AAD",
+      "wrong_key"
+    ],
+    "key_scope": "ephemeral single process synthetic only"
+  }
+}
