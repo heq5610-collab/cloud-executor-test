@@ -1,0 +1,60 @@
+{
+  "version": "V0.3-R13",
+  "status": "PARTIAL_PASS",
+  "parent": "483c4fa2311b8c03998f7418be36cfd7bb5ee2d8",
+  "report_commit": "eda0739f21f1275f7f3bc316270eabb837561094",
+  "verification": {
+    "checks": [
+      {
+        "file": "mainland-adapter.js",
+        "blob": "b6b78fe6840d2f1df5fc5289e9a697b68bab23c0",
+        "digest": "e4a529c5fe3fc7edece20ce9d6b313d99ef6df710b76668873ae9c649392ff41",
+        "exact": true
+      },
+      {
+        "file": "association-report.json",
+        "blob": "9744617ff70bbdfafdc79ad9f07c0474bb9b2ee9",
+        "digest": "f4f1441a5a5cdd40b798af789d47e294ceb825ac6f107c154833abde5fde709b",
+        "exact": true
+      }
+    ],
+    "files": [
+      [
+        "tianyan-v03-r13/association-report.json",
+        "added"
+      ],
+      [
+        "tianyan-v03-r13/mainland-adapter.js",
+        "added"
+      ]
+    ],
+    "push_runs": [
+      0,
+      0
+    ],
+    "sha_vectors": [
+      "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "ba7816bf8f01cfea414140de5dae2223b00361a396177a9cb410ff61f20015ad"
+    ]
+  },
+  "acceptance": {
+    "pass": [
+      "R12 3 artifact digests match",
+      "6 USCC checksums pass",
+      "3 same-portal record matches + 1 cross-agency identity-only match",
+      "1 ICP name-only candidate; no full ID join",
+      "1 merchant/platform official relationship, repeated entries collapsed",
+      "3 reported past membership payments, same judicial source group, all prepayment refused",
+      "2 data quality conflicts retained"
+    ],
+    "blocked": [
+      "live GSXT and MIIT ICP automated query",
+      "exact verified operating, contract and payee IDs on same membership transaction",
+      "contemporaneous proof of third-party authorization",
+      "source raw files unavailable, no pretended source hashes",
+      "fully automated live network acquisition"
+    ],
+    "no_performance_claim": true
+  },
+  "scope": "No new workflow, no paid services, no registration, no transaction, no direct target interaction, no mother version changes; only branch additions."
+}
