@@ -1,0 +1,35 @@
+name: Pack64 V2 synthetic exchange
+on:
+  push:
+    branches: [verify/pack64-v2-20261226]
+    paths: [.github/workflows/pack64-v2.yml]
+permissions:
+  contents: write
+jobs:
+  exchange:
+    strategy:
+      fail-fast: false
+      matrix:
+        role: [cloud, phone]
+    runs-on: ubuntu-latest
+    timeout-minutes: 6
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - if: matrix.role == 'phone'
+        uses: actions/checkout@v4
+        with:
+          path: input
+          ref: 4eb0332801102b9cbde454d3c6afcabc25227a7f
+          persist-credentials: false
+      - if: matrix.role == 'cloud'
+        run: |
+          if ! command -v ffprobe >/dev/null; then
+            sudo apt-get -qq update
+            sudo apt-get -qq install -y ffmpeg
+          fi
+      - run: node v2/audit.mjs ${{ matrix.role }}
