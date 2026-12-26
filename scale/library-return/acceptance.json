@@ -1,0 +1,111 @@
+{
+  "source": "Library JSON text only. No repository payload used.",
+  "resume": "Saved cursor and chunks across separate script calls in same session. No machine restart.",
+  "raw_json_verified": false,
+  "files": {
+    "64": {
+      "size": 65536,
+      "sha256": "09d40cb8d6f9dc1dc0bbb04d341d7c52c14ef46e05d44932b03eda9cbb0bc233",
+      "pages": [
+        [
+          1,
+          520
+        ]
+      ],
+      "resume_line": null,
+      "parts_verified": 64,
+      "prefix_equal": true,
+      "independent_file_equal": true,
+      "read_text_chars": 98142,
+      "readback": {
+        "bytes": 65536,
+        "sha256": "09d40cb8d6f9dc1dc0bbb04d341d7c52c14ef46e05d44932b03eda9cbb0bc233",
+        "byte_differences": 0,
+        "blob": "3347dee368f8d247503f0c1b4689617c35cbe389"
+      }
+    },
+    "256": {
+      "size": 262144,
+      "sha256": "42883cb819dffaef45871109efea906a25c660ac6918db09fa4abe960c58bd40",
+      "pages": [
+        [
+          1,
+          1000
+        ],
+        [
+          1001,
+          2000
+        ],
+        [
+          2001,
+          2056
+        ]
+      ],
+      "resume_line": 1001,
+      "parts_verified": 256,
+      "prefix_equal": true,
+      "independent_file_equal": true,
+      "read_text_chars": 392252,
+      "readback": {
+        "bytes": 262144,
+        "sha256": "42883cb819dffaef45871109efea906a25c660ac6918db09fa4abe960c58bd40",
+        "byte_differences": 0,
+        "blob": "6cb51faf19741947bce59419f7aec4adeaad5376"
+      }
+    },
+    "1024": {
+      "size": 1048576,
+      "sha256": "4b8397dd16cd6a4f7da97f8f42ab43d0d6f6fa4d2d5b9c825d78ef833f97cf41",
+      "pages": [
+        [
+          1,
+          1000
+        ],
+        [
+          1001,
+          2000
+        ],
+        [
+          2001,
+          3000
+        ],
+        [
+          3001,
+          4000
+        ],
+        [
+          4001,
+          5000
+        ],
+        [
+          5001,
+          6000
+        ],
+        [
+          6001,
+          7000
+        ],
+        [
+          7001,
+          8000
+        ],
+        [
+          8001,
+          8200
+        ]
+      ],
+      "resume_line": 2001,
+      "parts_verified": 1024,
+      "prefix_equal": true,
+      "independent_file_equal": true,
+      "read_text_chars": 1568854,
+      "readback": {
+        "bytes": 1048576,
+        "sha256": "4b8397dd16cd6a4f7da97f8f42ab43d0d6f6fa4d2d5b9c825d78ef833f97cf41",
+        "byte_differences": 0,
+        "blob": "1aa30df34422fbf92de6487263b4d61145bc89db"
+      }
+    }
+  },
+  "commit": "188df7b6265c3b03233c2c4aa85e5b6c7cfe6e09"
+}
