@@ -1,0 +1,150 @@
+{
+  "scope": "fixed-version EMSCAD re-import; historical byte identity unknown",
+  "source": {
+    "url": "https://raw.githubusercontent.com/fraserg1/fraud-job-detection/df5005839e07835de406a81d65fecabbf45a84fa/fake_job_postings.csv",
+    "commit": "df5005839e07835de406a81d65fecabbf45a84fa",
+    "expected_git_blob": "c4b0b7f86c3ebe73a3746cee4eeb53db2fa3a7af",
+    "expected_bytes": 50043721,
+    "bytes": 50043721,
+    "sha256": "cec194ca0185a973d9c339d7d83c43d80fb65b2efdcd5f5a7a12c80c85cae3e2",
+    "actual_git_blob": "c4b0b7f86c3ebe73a3746cee4eeb53db2fa3a7af",
+    "verified": true
+  },
+  "status": "RECOVERY_AND_AUTOMATED_HOLDOUT_PASS",
+  "parse": {
+    "header": [
+      "job_id",
+      "title",
+      "location",
+      "department",
+      "salary_range",
+      "company_profile",
+      "description",
+      "requirements",
+      "benefits",
+      "telecommuting",
+      "has_company_logo",
+      "has_questions",
+      "employment_type",
+      "required_experience",
+      "required_education",
+      "industry",
+      "function",
+      "fraudulent"
+    ],
+    "logical_rows": 17880,
+    "class_counts": {
+      "0": 17014,
+      "1": 866
+    },
+    "unique_ids": 17880,
+    "duplicate_ids": [],
+    "missing_ids": [],
+    "extra_ids": [],
+    "physical_lines": 17881,
+    "quoted_multiline_count": 0,
+    "multiline_ids_first_30": [],
+    "wrong_width_count": 0,
+    "wrong_width_first_30": [],
+    "invalid_id_or_label_count": 0,
+    "historical_11": "historical IDs not available; valid quoted multiline records are not malformed CSV; direct one-to-one comparison unavailable"
+  },
+  "redaction": {
+    "method": "regex email/url/phone/long numeric identifiers/HTML, NFKC, lowercasing",
+    "substitutions": {
+      "email": 2,
+      "url": 285,
+      "phone": 787,
+      "long_id": 91,
+      "html": 0
+    },
+    "rows_processed": 17880,
+    "limitations": "names, addresses and other unstructured PII may remain; no claim of complete anonymization; no row-level text published"
+  },
+  "dedup": {
+    "exact_groups": 15749,
+    "removed_same_label_duplicates": 2131,
+    "quarantined_conflicting_rows": 0,
+    "conflicting_groups": 0,
+    "retained_rows": 15749,
+    "retained_class_counts": {
+      "0": 15041,
+      "1": 708
+    },
+    "near_group_count": 13895,
+    "near_pair_edges": 6380,
+    "largest_group": 111,
+    "near_method": "normalized description equality plus trigrams SimHash Hamming <=3; approximate, not all paraphrases"
+  },
+  "split": {
+    "method": "deterministic group hash, approximate 70/15/15; label independent",
+    "manifest_sha256": "54a081962654ed1ba6a7b5693a76ea340431401f8c90d99cae4ccbbf866a9cd4",
+    "counts": {
+      "train": 11097,
+      "validation": 2312,
+      "test": 2340
+    },
+    "group_counts": {
+      "train": 9798,
+      "validation": 2050,
+      "test": 2047
+    },
+    "group_overlap": 0
+  },
+  "blind_test": {
+    "scope": "automated held-out model evaluation, not independent human relabeling; test predictions digested before test labels used for scoring",
+    "algorithm": "multinomial token Naive Bayes baseline",
+    "threshold": -10.211227331376001,
+    "validation": {
+      "tp": 48,
+      "tn": 2178,
+      "fp": 28,
+      "fn": 58,
+      "precision": 0.631578947368421,
+      "recall": 0.4528301886792453,
+      "miss_rate": 0.5471698113207547,
+      "fpr": 0.012692656391659111,
+      "f1": 0.5274725274725274
+    },
+    "prediction_sha256": "4d8d2c68917db078950893d4ca37017f65ba8d433797da720666f36f7eef7085",
+    "test": {
+      "tp": 38,
+      "tn": 2207,
+      "fp": 19,
+      "fn": 76,
+      "precision": 0.6666666666666666,
+      "recall": 0.3333333333333333,
+      "miss_rate": 0.6666666666666667,
+      "fpr": 0.008535489667565139,
+      "f1": 0.4444444444444444
+    },
+    "test_default_threshold": {
+      "tp": 31,
+      "tn": 2215,
+      "fp": 11,
+      "fn": 83,
+      "precision": 0.7380952380952381,
+      "recall": 0.2719298245614035,
+      "miss_rate": 0.7280701754385965,
+      "fpr": 0.004941599281221923,
+      "f1": 0.3974358974358975
+    },
+    "always_legitimate": {
+      "tp": 0,
+      "tn": 2226,
+      "fp": 0,
+      "fn": 114,
+      "precision": 0,
+      "recall": 0.0,
+      "miss_rate": 1.0,
+      "fpr": 0.0,
+      "f1": 0
+    },
+    "average_precision": 0.5678947849438514,
+    "test_class_counts": {
+      "0": 2226,
+      "1": 114
+    },
+    "fit_scope": "train only; threshold chosen on validation only; no unresolved case records"
+  }
+}
