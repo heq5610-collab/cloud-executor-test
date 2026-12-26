@@ -1,0 +1,24 @@
+name: Pack64 isolated browser retention runtime
+on:
+  push:
+    branches: [verify/pack64-browser-runtime-20261226]
+    paths: ['.github/workflows/pack64-browser-runtime.yml']
+permissions:
+  contents: read
+jobs:
+  browser-synthetic:
+    if: github.repository == 'heq5610-collab/cloud-executor-test'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - name: Prepare free isolated Chromium test
+        shell: bash
+        run: |
+          python3 -m venv /tmp/pack64-browser-venv
+          /tmp/pack64-browser-venv/bin/pip install --disable-pip-version-check --quiet playwright==1.51.0
+          if ! command -v google-chrome >/dev/null && ! command -v chromium >/dev/null && ! command -v chromium-browser >/dev/null; then
+            /tmp/pack64-browser-venv/bin/python -m playwright install chromium
+          fi
+      - name: Actual browser profile close and reopen test
+        run: /tmp/pack64-browser-venv/bin/python pack64-browser-probe/runtime-test.py
