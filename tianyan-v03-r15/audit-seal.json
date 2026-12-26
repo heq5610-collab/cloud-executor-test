@@ -1,0 +1,35 @@
+{
+  "version": "V0.3-R15",
+  "status": "PARTIAL_PASS",
+  "parent": "0ea1c7b91ce4cf550f302769c186997df5fcdca7",
+  "report_commit": "a7d40d04b5dd338b8c03954df622a8dca424ea94",
+  "report_blob": "b7cd32b1bf5c5da88c283fe0b52e07760b0e1769",
+  "report_sha256": "997153c4e290edf2534015c53e0c4122dbadf395fe2a598d04e25b19433464be",
+  "report_exact": true,
+  "prototype_sha256": "806e3120854c7108cf1a429438e40411defc4afed699ffd203968792b3513504",
+  "observed_push_runs": [
+    0,
+    0
+  ],
+  "changes": [
+    [
+      "tianyan-v03-r15/acceptance-report.json",
+      "added"
+    ],
+    [
+      "tianyan-v03-r15/tianyan-r15-offline.html",
+      "added"
+    ]
+  ],
+  "checks": "29/29 structural and simulated DOM checks, no model test",
+  "blocked": [
+    "real browser iOS render and WebCrypto file digest",
+    "real same-event authorized prepayment evidence",
+    "independent authenticity and live official query"
+  ],
+  "sha_vectors": [
+    "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "ba7816bf8f01cfea414140de5dae2223b00361a396177a9cb410ff61f20015ad"
+  ],
+  "constraints": "No workflow dispatch; no paid tool, contact, registration, payment or mother model change."
+}
