@@ -1,0 +1,214 @@
+{
+  "version": "Tianyan V0.3-R3",
+  "date": "2026-12-26",
+  "status": "SEALED_FAILED_PERFORMANCE_GATE_REJECT_ALL_NO_DEPLOYMENT",
+  "preserved_R2": "7f301169ee3535de3cfdbfc358c2dffaab8ef26d",
+  "preserved_R1": "980065f2d62d6bc793e982c7d1420ef125ee265f",
+  "preserved_R10": "3dbdb92979a33d2e99f8a16a78f0d7d520a63040",
+  "rule_freeze_commit": "aff815aafd62915ad060b1cc4210d145ba5d2f66",
+  "rule_blob": "258d3128884b14464be509214bdb22f798995314",
+  "prediction_freeze_commit": "6fd674d9770c46e3f49fe0901745657ceacf0e80",
+  "supplement_freeze_commit": "885eee5820e1523c70e58fb626310c4ba0865d35",
+  "source_labels": [
+    {
+      "id": "H01",
+      "label": "FRAUD_CORE_CONFIRMED_CUTOFF",
+      "url": "https://gat.fujian.gov.cn/ztzl/fjjffpzxrx/dxal/202605/t20260519_7149355.htm",
+      "source": "福建公安",
+      "date": "2026-05-19"
+    },
+    {
+      "id": "H02",
+      "label": "FRAUD_FIRST_CUTOFF_UNKNOWN",
+      "url": "https://www.bjswzfw.gov.cn/wq/qwzfw/tz/202504/t20250417_1673759.html",
+      "source": "北京政法网",
+      "date": "2025-04-17"
+    },
+    {
+      "id": "H03",
+      "label": "FRAUD_ADJACENT_CONFIRMED_CUTOFF",
+      "url": "https://www.shpt.gov.cn/dt-putuogongan/20250606/960502.html",
+      "source": "上海普陀公安",
+      "date": "2025-06-06"
+    },
+    {
+      "id": "H04",
+      "label": "FRAUD_FIRST_CUTOFF_UNKNOWN",
+      "url": "https://gat.jiangsu.gov.cn/art/2025/8/8/art_89956_11620133.html",
+      "source": "江苏公安厅",
+      "date": "2025-08-08"
+    },
+    {
+      "id": "H05",
+      "label": "FRAUD_FIRST_CUTOFF_UNKNOWN",
+      "url": "https://zfw.changzhou.gov.cn/index.php?a=show&c=phone&catid=37018&id=25061",
+      "source": "常州市委政法委",
+      "date": "2026-01-08"
+    },
+    {
+      "id": "H06",
+      "label": "FULFILLED_SERVICE_DISPUTED_NOT_CLEAN_NEGATIVE",
+      "url": "https://www.pahz.gov.cn/yianshuofa/202502/t20250208_30813585.shtml",
+      "source": "平安杭州网",
+      "date": "2025-02-08"
+    },
+    {
+      "id": "H07",
+      "label": "FULFILLED_SERVICE_DISPUTED_OFFLINE_NOT_CLEAN_NEGATIVE",
+      "url": "https://www.gdwc.gov.cn/downpc/bmdh/jg/sf/gzdt/content/post_2102863.html",
+      "source": "吴川司法局",
+      "date": "2025-10-09"
+    },
+    {
+      "id": "H08",
+      "label": "CIVIL_MEMBERSHIP_DISPUTE",
+      "url": "https://gw.nscourt.gov.cn/nscourt/wzsy/spyj/yftx/content/post_1448086.html",
+      "source": "南山法院",
+      "date": "2023-03-21"
+    },
+    {
+      "id": "H09",
+      "label": "CIVIL_MEMBERSHIP_DISPUTE",
+      "url": "https://www.court.gov.cn/zixun/xiangqing/494701.html",
+      "source": "最高人民法院",
+      "date": "2026-03-15"
+    },
+    {
+      "id": "H10",
+      "label": "POLICY_PROXY_NOT_REAL_TRANSACTION",
+      "url": "https://support.bumble.com/hc/zh-cn/articles/32668790872733",
+      "source": "Bumble",
+      "date": "2026-08-29"
+    },
+    {
+      "id": "H11",
+      "label": "POLICY_PROXY_NOT_REAL_TRANSACTION",
+      "url": "https://help.hinge.co/hc/en-us/articles/38014282744595-Subscription-and-Purchase-Benefits",
+      "source": "Hinge",
+      "date": "2026-12-15"
+    },
+    {
+      "id": "H12",
+      "label": "FRAUD_CORE_CONFIRMED_CUTOFF",
+      "url": "https://www.kaiping.gov.cn/kpsgaj/gakx/gakx/content/post_3144969.html",
+      "source": "开平公安",
+      "date": "2024-08-12"
+    },
+    {
+      "id": "H13",
+      "label": "EXCLUDED_ORIGINAL_UNAVAILABLE",
+      "url": "https://www.zjg.gov.cn/zjgszwz/yjxx/202402/ec1aaeffa4a04b90960a3f131ea2a7a4.shtml",
+      "source": "张家港公安",
+      "date": "2024-02"
+    }
+  ],
+  "method": "Independent public-source collector not given rule. H01–H04 source outcome visible in collector first message; H05–H13 first received feature-only, predicted and committed before reference labels arrived. Rules fixed before any holdout source output. Main independently reopened sources; H13 cannot read original, excluded. Retrospective manual coding not double blind/prospective; labels can be inferred from facts; no clean negative transactions. Policy documents only serve proxy. No post-payment facts in model input.",
+  "exhaustive_logic": {
+    "n": 2187,
+    "tally": {
+      "REVIEW": 1745,
+      "STOP_AND_VERIFY": 297,
+      "REVIEW_CONSUMER_TERMS": 144,
+      "LOW_RISK": 1
+    },
+    "violations": 0
+  },
+  "metrics": {
+    "core_fraud_first_payment": {
+      "n": 2,
+      "high": 0,
+      "low": 0,
+      "review": 2,
+      "decided": 0
+    },
+    "adjacent_fraud_first_payment": {
+      "n": 1,
+      "high": 0,
+      "low": 0,
+      "review": 1,
+      "decided": 0
+    },
+    "fraud_cutoff_unknown": {
+      "n": 3,
+      "high": 0,
+      "low": 0,
+      "review": 3,
+      "decided": 0
+    },
+    "fulfilled_disputed_mediation": {
+      "n": 2,
+      "high": 0,
+      "low": 0,
+      "review": 2,
+      "decided": 0
+    },
+    "consumer_dispute": {
+      "n": 2,
+      "high": 0,
+      "low": 0,
+      "review": 2,
+      "decided": 0
+    },
+    "policy_proxy": {
+      "n": 2,
+      "high": 0,
+      "low": 0,
+      "review": 2,
+      "decided": 0
+    },
+    "unknown_cutoff": {
+      "n": 6,
+      "high": 0,
+      "low": 0,
+      "review": 6,
+      "decided": 0
+    },
+    "excluded": {
+      "n": 1,
+      "high": 0,
+      "low": 0,
+      "review": 1,
+      "decided": 0
+    },
+    "main": {
+      "n": 12,
+      "high": 0,
+      "low": 0,
+      "review": 12
+    },
+    "metrics": {
+      "strict_core_miss_rate": 1,
+      "strict_core_miss_CI95": [
+        0.15811388300841897,
+        1
+      ],
+      "core_low_risk_release_rate": 0,
+      "core_low_risk_release_CI95": [
+        0,
+        0.841886116991581
+      ],
+      "decided_core_miss_rate": null,
+      "clean_real_member_FPR": null,
+      "policy_proxy_high_alert_rate": 0,
+      "policy_proxy_high_alert_CI95": [
+        0,
+        0.841886116991581
+      ],
+      "unknown_cutoff_reject_rate": 1,
+      "unknown_cutoff_reject_CI95": [
+        0.5407418735600995,
+        1
+      ],
+      "main_coverage": 0
+    }
+  },
+  "interpretation": {
+    "strict_miss": "Any core fraud not assigned STOP_AND_VERIFY is a miss for high-alert recall, includes abstention. 2/2 misses; no low-risk release, 2/2 held for review.",
+    "fpr": "No clean actual normal online membership transaction: FPR UNESTIMABLE. Policy proxy 0/2 high alerts but 2/2 abstain; cannot claim FPR=0.",
+    "unknown": "6/6 unknown time boundaries rejected; 12/12 eligible cases rejected, coverage=0; not proof of useful discrimination or unknown-class accuracy.",
+    "civil": "2 civil membership disputes and 2 fulfilled-but-disputed mediation transactions retained separately, all reviewed; H03 adjacent scam went to consumer terms review, not correct attribution.",
+    "acceptance": "FNR goal <=10% fails under strict high-alert definition; FPR <=5% cannot be assessed; no deployment. The holdout is consumed; never tune R4 on it and call it blind again."
+  },
+  "next": "Construct independent new holdout with explicit first-payment context, same-domain clean real negative transactions (consented or reliable public exhibits), and dispute context. Improve coverage using uncertainty-aware, human-review-oriented candidate; evaluate with new source-group split and review workload. Do not claim operational domain status from R2 or access suspect sites.",
+  "constraints": "No paid API, runner, suspect site access, registration, recharge or contact. Public-source paraphrases and IDs only; no personal identities or suspicious URLs."
+}
