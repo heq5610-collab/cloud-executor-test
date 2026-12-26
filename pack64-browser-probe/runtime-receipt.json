@@ -1,0 +1,41 @@
+{
+  "status": "PASS_BROWSER_RUNTIME_ONLY",
+  "source_commit": "adfdaa17e0df2ea5b8a821482bc8f3195162e60f",
+  "first_attempt": {
+    "run_id": 51947839951,
+    "result": "FAIL_CSP_TEST_HARNESS_EVAL",
+    "correction": "locator assertions without eval; export refusal tested inside page; page CSP not weakened"
+  },
+  "successful_run": {
+    "run_id": 51948019103,
+    "job_id": 160613304620,
+    "browser": "Google Chrome 158.0.8127.88",
+    "checks": {
+      "first_browser_create": true,
+      "key_nonextractable_export_rejected": true,
+      "same_page_rejected": true,
+      "initial_browser_context_closed": true,
+      "new_browser_process_authenticated": true,
+      "modified_tag_rejected": true,
+      "independent_public_proof_verified": true,
+      "separate_profile_rejected": true,
+      "explicit_destroy_verified": true,
+      "destroy_survives_reload": true
+    }
+  },
+  "independent_public_verification": {
+    "status": "CHALLENGE_KNOWLEDGE_MATCH",
+    "scope": "synthetic challenge only; needs prior pinned ticket and device provenance; not hardware attestation",
+    "session": "0442a74063dcc0f31d9df80096518f7c"
+  },
+  "public_fields_only": true,
+  "limits": {
+    "actual_linux_chromium": true,
+    "real_safari_ios": false,
+    "actual_cross_chat_decryption": false,
+    "private_key_or_media_used": false,
+    "library_native_mp4": "BLOCKED_NO_SUPPORTED_INGRESS"
+  },
+  "no_paid_runner_or_artifact": true,
+  "no_existing_workflow_changed": true
+}
