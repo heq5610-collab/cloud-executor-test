@@ -1,0 +1,20 @@
+{
+  "source_commit": "cbfc5d3d02052c0c8029e61fa115400becb74ea9",
+  "prior_decode_seal": "a4e55b4ec52742e4024cf5256e6dce1b6ab5ecf4",
+  "handoff_workflow_commit": "f76f333fea94a183b377ac8013021aec2376dcf4",
+  "run_id": 51958204349,
+  "run_conclusion": "success",
+  "artifact_id": 17915004095,
+  "artifact_name": "pack64-r10-native.mp4",
+  "archive": false,
+  "artifact_bytes": 22685,
+  "artifact_sha256": "d26f69af44b33b3922e3cbe04f2e307573a635f235c4a153c465bfb0a48ea84d",
+  "artifact_expiration_utc": "2026-12-27T14:02:19Z",
+  "connector_download_status": "success",
+  "connector_reported_name": "github-actions-artifact-17915004095.zip",
+  "connector_reported_mime": "application/zip",
+  "connector_actual_bytes": "UNKNOWN",
+  "native_library_write": "PENDING",
+  "library_readback_sha256": "PENDING",
+  "decode_repeated": false
+}
