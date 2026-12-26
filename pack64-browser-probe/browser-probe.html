@@ -27,7 +27,8 @@ try{t={version:1,mode:"browser-probe",id:hex(crypto.getRandomValues(new Uint8Arr
 t.ciphertext=b64(new Uint8Array(await S.encrypt({name:"AES-GCM",iv,additionalData:aad(t),tagLength:128},key,p)));
 await access("readwrite",s=>s.add({key,ticket:t},SLOT));}finally{p.fill(0)}
 const check=await read();if(!okKey(check?.key)||JSON.stringify(check.ticket)!==JSON.stringify(t))throw Error("保存回读不一致");
-txt(t);status("本次创建及本页回读成功。只复制公开票据；封存后关闭页面，再重新打开同一地址进行恢复。");
+let exportRejected=false;try{const unexpected=new Uint8Array(await S.exportKey("raw",check.key));unexpected.fill(0)}catch(_){exportRejected=true}if(!exportRejected){await remove();throw Error("密钥导出防护检查失败，已清除合成测试")}
+txt(t);status("本次创建及本页回读成功，不可导出检查通过。只复制公开票据；封存后关闭页面，再重新打开同一地址进行恢复。");
 });
 action("ticket",async()=>{const r=await active();if(!r)throw Error("没有测试");txt(r.ticket);status("公开票据已显示，不含密钥。")});
 action("recover",async()=>{const r=await active();if(!r)throw Error("找不到已保留密钥");const t=r.ticket;if(t.init_nonce===boot||Date.now()<=t.created)throw Error("必须关闭本页，再重新打开；不能在创建页面内通过");
