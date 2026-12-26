@@ -1,0 +1,1248 @@
+{
+  "version": "Tianyan Anti-Fraud V0.2-R7",
+  "date": "2026-12-26",
+  "status": "SEALED_DEVELOPMENT_RECOGNITION_AUDIT_NO_PROMOTION",
+  "run_id": 51947034194,
+  "run_attempt": 1,
+  "job_id": 160610207746,
+  "workflow_head": "6deecf863f5310914cdc75c09bce8e122551123b",
+  "result_commit": "65b0930823039bc2a775240a25a32611ed544e39",
+  "result_path": "tianyan-v02-r7/recognition-result.json",
+  "result_git_blob": "bf8cba46b311792cfe106ed58ac6ede595ad96fb",
+  "script_git_blob": "dfae59a968fd94c48297e4242a7bfa31ae6703d3",
+  "source_sha256_reported": "cec194ca0185a973d9c339d7d83c43d80fb65b2efdcd5f5a7a12c80c85cae3e2",
+  "r3_split_manifest_reported": "54a081962654ed1ba6a7b5693a76ea340431401f8c90d99cae4ccbbf866a9cd4",
+  "prior_r6_seal": "35e7d28600dc13e5be4fd600a01928e5b31f20a7",
+  "independent_receipt_audit": {
+    "checks": 3008,
+    "failed": [],
+    "method": "direct branch and immutable commit readback, executed code inspection, recalculate confusion/triage/queue arithmetic, Wilson bounds, frozen receipt consistency, component overlaps, summaries, matched R6 partitions and conservative baseline, A/B decision equivalence",
+    "matched_R6_partitions": 4,
+    "limitations": [
+      "Raw data, score vectors, row manifests, and freeze digests not independently rehashed in this conversation; no training rerun. Brier, log loss and AP individual values runner reported, their ranges and aggregates verified, not independently recalculated from predictions.",
+      "Same development corpus; reused partitions and overlapping evaluation groups; not prospective/external blind. Threshold and Wilson guarantees do not transfer automatically to grouped evaluation or deployment.",
+      "Queue 6% is total alerts on calibration rather than exact manual workload; evaluation can exceed it. No genuine unknown-risk assessment in R7.",
+      "Platt calibration improves proper scoring metrics here, not proof of calibrated deployment probabilities or rank improvement. Group and language shift remain untested.",
+      "No row-level details published."
+    ]
+  },
+  "protocol": {
+    "scope": "six retrospective grouped development resamplings, four matched R6 partitions and two new partitions of same corpus; none external blind; evaluation groups may overlap",
+    "locked_r3_test_count": 2340,
+    "locked_r3_test_scored": false,
+    "development_rows": 13409,
+    "seeds": [
+      47,
+      101,
+      211,
+      307,
+      421,
+      587
+    ],
+    "matched_calibration": "same R6 split and selection/calibration partition; identical fit, selection, calibration and evaluation rows for all candidates within seed; probability calibration and stacking fit on selection, thresholds on calibration, evaluation labels opened only after freeze",
+    "candidates": [
+      "A_raw_balanced",
+      "B_platt_balanced",
+      "C_sqrt_weight_calibrated",
+      "D_unweighted_calibrated",
+      "E_regularized_stack"
+    ],
+    "policies": [
+      "empirical_5",
+      "wilson_5",
+      "wilson_5_queue_6"
+    ],
+    "target": "each split miss <= .10 and combined normal high+review <= .05; queue policy additionally targets high+review <= .06 of all records",
+    "probability": "raw class-weighted scores are not calibrated probabilities; Platt and regularized logistic stack using selection labels only; Brier and log loss computed on evaluation",
+    "queue": "fixed total alert workload (high plus review), 6% applied on calibration; evaluate actual review and high tier separately; cannot guarantee deployment quota",
+    "software": {
+      "scikit_learn": "1.5.2",
+      "numpy": "1.26.4"
+    }
+  },
+  "summary": {
+    "A_raw_balanced": {
+      "quality_mean": {
+        "brier": 0.02472444087374104,
+        "log_loss": 0.1186378728577532,
+        "average_precision": 0.8458039936157266
+      },
+      "policies": {
+        "empirical_5": {
+          "mean_miss": 0.09746559744409143,
+          "worst_miss": 0.1311475409836066,
+          "mean_fpr": 0.05129290942793598,
+          "worst_fpr": 0.060845515606479654,
+          "mean_review_rate": 0.046687051007757684,
+          "mean_alert_rate": 0.08906168068670724,
+          "target_pass_seeds": 0,
+          "queue_target_pass_seeds": 0,
+          "calibration_feasible_seeds": 6,
+          "all_target_met": false
+        },
+        "wilson_5": {
+          "mean_miss": 0.140097542772921,
+          "worst_miss": 0.16393442622950816,
+          "mean_fpr": 0.03547835999476393,
+          "worst_fpr": 0.05154220779220779,
+          "mean_review_rate": 0.029677401335966077,
+          "mean_alert_rate": 0.07205203101491564,
+          "target_pass_seeds": 0,
+          "queue_target_pass_seeds": 0,
+          "calibration_feasible_seeds": 6,
+          "all_target_met": false
+        },
+        "wilson_5_queue_6": {
+          "mean_miss": 0.1593050390441574,
+          "worst_miss": 0.17757009345794394,
+          "mean_fpr": 0.02681078967188612,
+          "worst_fpr": 0.036349269063611224,
+          "mean_review_rate": 0.02056641271467009,
+          "mean_alert_rate": 0.06294104239361965,
+          "target_pass_seeds": 0,
+          "queue_target_pass_seeds": 0,
+          "calibration_feasible_seeds": 6,
+          "all_target_met": false
+        }
+      }
+    },
+    "B_platt_balanced": {
+      "quality_mean": {
+        "brier": 0.01481758186970685,
+        "log_loss": 0.056531411521409315,
+        "average_precision": 0.8458039936157266
+      },
+      "policies": {
+        "empirical_5": {
+          "mean_miss": 0.09746559744409143,
+          "worst_miss": 0.1311475409836066,
+          "mean_fpr": 0.05129290942793598,
+          "worst_fpr": 0.060845515606479654,
+          "mean_review_rate": 0.046687051007757684,
+          "mean_alert_rate": 0.08906168068670724,
+          "target_pass_seeds": 0,
+          "queue_target_pass_seeds": 0,
+          "calibration_feasible_seeds": 6,
+          "all_target_met": false
+        },
+        "wilson_5": {
+          "mean_miss": 0.140097542772921,
+          "worst_miss": 0.16393442622950816,
+          "mean_fpr": 0.03547835999476393,
+          "worst_fpr": 0.05154220779220779,
+          "mean_review_rate": 0.029677401335966077,
+          "mean_alert_rate": 0.07205203101491564,
+          "target_pass_seeds": 0,
+          "queue_target_pass_seeds": 0,
+          "calibration_feasible_seeds": 6,
+          "all_target_met": false
+        },
+        "wilson_5_queue_6": {
+          "mean_miss": 0.1593050390441574,
+          "worst_miss": 0.17757009345794394,
+          "mean_fpr": 0.02681078967188612,
+          "worst_fpr": 0.036349269063611224,
+          "mean_review_rate": 0.02056641271467009,
+          "mean_alert_rate": 0.06294104239361965,
+          "target_pass_seeds": 0,
+          "queue_target_pass_seeds": 0,
+          "calibration_feasible_seeds": 6,
+          "all_target_met": false
+        }
+      }
+    },
+    "C_sqrt_weight_calibrated": {
+      "quality_mean": {
+        "brier": 0.01483053373158333,
+        "log_loss": 0.05647994024415676,
+        "average_precision": 0.8443128998369337
+      },
+      "policies": {
+        "empirical_5": {
+          "mean_miss": 0.10635995454556434,
+          "worst_miss": 0.139344262295082,
+          "mean_fpr": 0.04923052454461624,
+          "worst_fpr": 0.0616357171078625,
+          "mean_review_rate": 0.042380843737905814,
+          "mean_alert_rate": 0.08671707925658072,
+          "target_pass_seeds": 1,
+          "queue_target_pass_seeds": 0,
+          "calibration_feasible_seeds": 6,
+          "all_target_met": false
+        },
+        "wilson_5": {
+          "mean_miss": 0.12916967676332972,
+          "worst_miss": 0.15517241379310343,
+          "mean_fpr": 0.03621051565302602,
+          "worst_fpr": 0.04991883116883117,
+          "mean_review_rate": 0.028913518387830458,
+          "mean_alert_rate": 0.07324975390650536,
+          "target_pass_seeds": 1,
+          "queue_target_pass_seeds": 0,
+          "calibration_feasible_seeds": 6,
+          "all_target_met": false
+        },
+        "wilson_5_queue_6": {
+          "mean_miss": 0.1551816671934606,
+          "worst_miss": 0.1885245901639344,
+          "mean_fpr": 0.026366182027969656,
+          "worst_fpr": 0.03476886606084552,
+          "mean_review_rate": 0.01837399299599182,
+          "mean_alert_rate": 0.06271022851466673,
+          "target_pass_seeds": 0,
+          "queue_target_pass_seeds": 0,
+          "calibration_feasible_seeds": 6,
+          "all_target_met": false
+        }
+      }
+    },
+    "D_unweighted_calibrated": {
+      "quality_mean": {
+        "brier": 0.016439792484460095,
+        "log_loss": 0.06156400787285013,
+        "average_precision": 0.8173577691024615
+      },
+      "policies": {
+        "empirical_5": {
+          "mean_miss": 0.1253720111809621,
+          "worst_miss": 0.15517241379310343,
+          "mean_fpr": 0.04938907974785614,
+          "worst_fpr": 0.06400632161201106,
+          "mean_review_rate": 0.04453660496250658,
+          "mean_alert_rate": 0.08605023500827935,
+          "target_pass_seeds": 0,
+          "queue_target_pass_seeds": 0,
+          "calibration_feasible_seeds": 6,
+          "all_target_met": false
+        },
+        "wilson_5": {
+          "mean_miss": 0.1362508120215686,
+          "worst_miss": 0.18103448275862066,
+          "mean_fpr": 0.039803214728754886,
+          "worst_fpr": 0.050967996839193994,
+          "mean_review_rate": 0.034892308566641904,
+          "mean_alert_rate": 0.07640593861241467,
+          "target_pass_seeds": 0,
+          "queue_target_pass_seeds": 0,
+          "calibration_feasible_seeds": 6,
+          "all_target_met": false
+        },
+        "wilson_5_queue_6": {
+          "mean_miss": 0.1877083765018223,
+          "worst_miss": 0.2295081967213115,
+          "mean_fpr": 0.025136162910859367,
+          "worst_fpr": 0.03397866455946266,
+          "mean_review_rate": 0.018672846527403576,
+          "mean_alert_rate": 0.060186476573176335,
+          "target_pass_seeds": 0,
+          "queue_target_pass_seeds": 0,
+          "calibration_feasible_seeds": 6,
+          "all_target_met": false
+        }
+      }
+    },
+    "E_regularized_stack": {
+      "quality_mean": {
+        "brier": 0.014959399287887537,
+        "log_loss": 0.05668870304644147,
+        "average_precision": 0.8419570707487957
+      },
+      "policies": {
+        "empirical_5": {
+          "mean_miss": 0.1169198367810419,
+          "worst_miss": 0.14655172413793105,
+          "mean_fpr": 0.046915287422934014,
+          "worst_fpr": 0.060470779220779224,
+          "mean_review_rate": 0.040909222068878384,
+          "mean_alert_rate": 0.08398226924549912,
+          "target_pass_seeds": 0,
+          "queue_target_pass_seeds": 0,
+          "calibration_feasible_seeds": 6,
+          "all_target_met": false
+        },
+        "wilson_5": {
+          "mean_miss": 0.1347098992047992,
+          "worst_miss": 0.1724137931034483,
+          "mean_fpr": 0.037306486512937935,
+          "worst_fpr": 0.04543658632951403,
+          "mean_review_rate": 0.030961513686874057,
+          "mean_alert_rate": 0.07403456086349479,
+          "target_pass_seeds": 0,
+          "queue_target_pass_seeds": 0,
+          "calibration_feasible_seeds": 6,
+          "all_target_met": false
+        },
+        "wilson_5_queue_6": {
+          "mean_miss": 0.16641383299409904,
+          "worst_miss": 0.1964285714285714,
+          "mean_fpr": 0.024323671034848778,
+          "worst_fpr": 0.03524399690162665,
+          "mean_review_rate": 0.01716431477713701,
+          "mean_alert_rate": 0.060237361953757736,
+          "target_pass_seeds": 0,
+          "queue_target_pass_seeds": 0,
+          "calibration_feasible_seeds": 6,
+          "all_target_met": false
+        }
+      }
+    }
+  },
+  "eval_details": [
+    {
+      "seed": 47,
+      "eval": 2576,
+      "classes": {
+        "0": 2464,
+        "1": 112
+      },
+      "candidates": {
+        "A_raw_balanced": {
+          "empirical_5": {
+            "miss": 0.0625,
+            "fpr": 0.05762987012987013,
+            "review": 0.05240683229813665,
+            "alert": 0.09588509316770186,
+            "fp": 142,
+            "fn": 7,
+            "passed": false
+          },
+          "wilson_5": {
+            "miss": 0.0803571428571429,
+            "fpr": 0.05154220779220779,
+            "review": 0.04580745341614907,
+            "alert": 0.08928571428571429,
+            "fp": 127,
+            "fn": 9,
+            "passed": false
+          },
+          "wilson_5_queue_6": {
+            "miss": 0.1339285714285714,
+            "fpr": 0.026379870129870128,
+            "review": 0.019409937888198756,
+            "alert": 0.06288819875776397,
+            "fp": 65,
+            "fn": 15,
+            "passed": false
+          }
+        },
+        "B_platt_balanced": {
+          "empirical_5": {
+            "miss": 0.0625,
+            "fpr": 0.05762987012987013,
+            "review": 0.05240683229813665,
+            "alert": 0.09588509316770186,
+            "fp": 142,
+            "fn": 7,
+            "passed": false
+          },
+          "wilson_5": {
+            "miss": 0.0803571428571429,
+            "fpr": 0.05154220779220779,
+            "review": 0.04580745341614907,
+            "alert": 0.08928571428571429,
+            "fp": 127,
+            "fn": 9,
+            "passed": false
+          },
+          "wilson_5_queue_6": {
+            "miss": 0.1339285714285714,
+            "fpr": 0.026379870129870128,
+            "review": 0.019409937888198756,
+            "alert": 0.06288819875776397,
+            "fp": 65,
+            "fn": 15,
+            "passed": false
+          }
+        },
+        "C_sqrt_weight_calibrated": {
+          "empirical_5": {
+            "miss": 0.0803571428571429,
+            "fpr": 0.04991883116883117,
+            "review": 0.04231366459627329,
+            "alert": 0.08773291925465838,
+            "fp": 123,
+            "fn": 9,
+            "passed": true
+          },
+          "wilson_5": {
+            "miss": 0.0803571428571429,
+            "fpr": 0.04991883116883117,
+            "review": 0.04231366459627329,
+            "alert": 0.08773291925465838,
+            "fp": 123,
+            "fn": 9,
+            "passed": true
+          },
+          "wilson_5_queue_6": {
+            "miss": 0.125,
+            "fpr": 0.02922077922077922,
+            "review": 0.020574534161490684,
+            "alert": 0.06599378881987578,
+            "fp": 72,
+            "fn": 14,
+            "passed": false
+          }
+        },
+        "D_unweighted_calibrated": {
+          "empirical_5": {
+            "miss": 0.125,
+            "fpr": 0.04707792207792208,
+            "review": 0.038431677018633544,
+            "alert": 0.08307453416149069,
+            "fp": 116,
+            "fn": 14,
+            "passed": false
+          },
+          "wilson_5": {
+            "miss": 0.1339285714285714,
+            "fpr": 0.03814935064935065,
+            "review": 0.029503105590062112,
+            "alert": 0.07414596273291925,
+            "fp": 94,
+            "fn": 15,
+            "passed": false
+          },
+          "wilson_5_queue_6": {
+            "miss": 0.1696428571428571,
+            "fpr": 0.024756493506493508,
+            "review": 0.015139751552795032,
+            "alert": 0.059782608695652176,
+            "fp": 61,
+            "fn": 19,
+            "passed": false
+          }
+        },
+        "E_regularized_stack": {
+          "empirical_5": {
+            "miss": 0.0625,
+            "fpr": 0.060470779220779224,
+            "review": 0.05357142857142857,
+            "alert": 0.0986024844720497,
+            "fp": 149,
+            "fn": 7,
+            "passed": false
+          },
+          "wilson_5": {
+            "miss": 0.1071428571428571,
+            "fpr": 0.036931818181818184,
+            "review": 0.029114906832298136,
+            "alert": 0.07414596273291925,
+            "fp": 91,
+            "fn": 12,
+            "passed": false
+          },
+          "wilson_5_queue_6": {
+            "miss": 0.1964285714285714,
+            "fpr": 0.010551948051948052,
+            "review": 0,
+            "alert": 0.04503105590062112,
+            "fp": 26,
+            "fn": 22,
+            "passed": false
+          }
+        }
+      }
+    },
+    {
+      "seed": 101,
+      "eval": 2704,
+      "classes": {
+        "0": 2582,
+        "1": 122
+      },
+      "candidates": {
+        "A_raw_balanced": {
+          "empirical_5": {
+            "miss": 0.1311475409836066,
+            "fpr": 0.05112316034082107,
+            "review": 0.04105029585798817,
+            "alert": 0.08801775147928995,
+            "fp": 132,
+            "fn": 16,
+            "passed": false
+          },
+          "wilson_5": {
+            "miss": 0.16393442622950816,
+            "fpr": 0.039504260263361735,
+            "review": 0.028476331360946745,
+            "alert": 0.07544378698224852,
+            "fp": 102,
+            "fn": 20,
+            "passed": false
+          },
+          "wilson_5_queue_6": {
+            "miss": 0.17213114754098358,
+            "fpr": 0.03446940356312936,
+            "review": 0.02329881656804734,
+            "alert": 0.07026627218934911,
+            "fp": 89,
+            "fn": 21,
+            "passed": false
+          }
+        },
+        "B_platt_balanced": {
+          "empirical_5": {
+            "miss": 0.1311475409836066,
+            "fpr": 0.05112316034082107,
+            "review": 0.04105029585798817,
+            "alert": 0.08801775147928995,
+            "fp": 132,
+            "fn": 16,
+            "passed": false
+          },
+          "wilson_5": {
+            "miss": 0.16393442622950816,
+            "fpr": 0.039504260263361735,
+            "review": 0.028476331360946745,
+            "alert": 0.07544378698224852,
+            "fp": 102,
+            "fn": 20,
+            "passed": false
+          },
+          "wilson_5_queue_6": {
+            "miss": 0.17213114754098358,
+            "fpr": 0.03446940356312936,
+            "review": 0.02329881656804734,
+            "alert": 0.07026627218934911,
+            "fp": 89,
+            "fn": 21,
+            "passed": false
+          }
+        },
+        "C_sqrt_weight_calibrated": {
+          "empirical_5": {
+            "miss": 0.139344262295082,
+            "fpr": 0.04376452362509682,
+            "review": 0.029955621301775148,
+            "alert": 0.08062130177514792,
+            "fp": 113,
+            "fn": 17,
+            "passed": false
+          },
+          "wilson_5": {
+            "miss": 0.139344262295082,
+            "fpr": 0.04376452362509682,
+            "review": 0.029955621301775148,
+            "alert": 0.08062130177514792,
+            "fp": 113,
+            "fn": 17,
+            "passed": false
+          },
+          "wilson_5_queue_6": {
+            "miss": 0.1885245901639344,
+            "fpr": 0.027885360185902403,
+            "review": 0.01257396449704142,
+            "alert": 0.0632396449704142,
+            "fp": 72,
+            "fn": 23,
+            "passed": false
+          }
+        },
+        "D_unweighted_calibrated": {
+          "empirical_5": {
+            "miss": 0.1311475409836066,
+            "fpr": 0.053446940356312936,
+            "review": 0.045118343195266274,
+            "alert": 0.09023668639053255,
+            "fp": 138,
+            "fn": 16,
+            "passed": false
+          },
+          "wilson_5": {
+            "miss": 0.139344262295082,
+            "fpr": 0.048799380325329204,
+            "review": 0.04031065088757396,
+            "alert": 0.08542899408284024,
+            "fp": 126,
+            "fn": 17,
+            "passed": false
+          },
+          "wilson_5_queue_6": {
+            "miss": 0.2295081967213115,
+            "fpr": 0.027498063516653758,
+            "review": 0.015902366863905327,
+            "alert": 0.0610207100591716,
+            "fp": 71,
+            "fn": 28,
+            "passed": false
+          }
+        },
+        "E_regularized_stack": {
+          "empirical_5": {
+            "miss": 0.1311475409836066,
+            "fpr": 0.04686289697908598,
+            "review": 0.03809171597633136,
+            "alert": 0.08394970414201183,
+            "fp": 121,
+            "fn": 16,
+            "passed": false
+          },
+          "wilson_5": {
+            "miss": 0.1311475409836066,
+            "fpr": 0.039504260263361735,
+            "review": 0.03106508875739645,
+            "alert": 0.07692307692307693,
+            "fp": 102,
+            "fn": 16,
+            "passed": false
+          },
+          "wilson_5_queue_6": {
+            "miss": 0.139344262295082,
+            "fpr": 0.03524399690162665,
+            "review": 0.026627218934911243,
+            "alert": 0.07248520710059171,
+            "fp": 91,
+            "fn": 17,
+            "passed": false
+          }
+        }
+      }
+    },
+    {
+      "seed": 211,
+      "eval": 2843,
+      "classes": {
+        "0": 2727,
+        "1": 116
+      },
+      "candidates": {
+        "A_raw_balanced": {
+          "empirical_5": {
+            "miss": 0.12068965517241381,
+            "fpr": 0.03850385038503851,
+            "review": 0.030249736194161096,
+            "alert": 0.07281041153710868,
+            "fp": 105,
+            "fn": 14,
+            "passed": false
+          },
+          "wilson_5": {
+            "miss": 0.15517241379310343,
+            "fpr": 0.03006967363403007,
+            "review": 0.02075272599366866,
+            "alert": 0.06331340133661625,
+            "fp": 82,
+            "fn": 18,
+            "passed": false
+          },
+          "wilson_5_queue_6": {
+            "miss": 0.1724137931034483,
+            "fpr": 0.019801980198019802,
+            "review": 0.01020049243756595,
+            "alert": 0.05276116778051354,
+            "fp": 54,
+            "fn": 20,
+            "passed": false
+          }
+        },
+        "B_platt_balanced": {
+          "empirical_5": {
+            "miss": 0.12068965517241381,
+            "fpr": 0.03850385038503851,
+            "review": 0.030249736194161096,
+            "alert": 0.07281041153710868,
+            "fp": 105,
+            "fn": 14,
+            "passed": false
+          },
+          "wilson_5": {
+            "miss": 0.15517241379310343,
+            "fpr": 0.03006967363403007,
+            "review": 0.02075272599366866,
+            "alert": 0.06331340133661625,
+            "fp": 82,
+            "fn": 18,
+            "passed": false
+          },
+          "wilson_5_queue_6": {
+            "miss": 0.1724137931034483,
+            "fpr": 0.019801980198019802,
+            "review": 0.01020049243756595,
+            "alert": 0.05276116778051354,
+            "fp": 54,
+            "fn": 20,
+            "passed": false
+          }
+        },
+        "C_sqrt_weight_calibrated": {
+          "empirical_5": {
+            "miss": 0.1293103448275862,
+            "fpr": 0.03887055372203887,
+            "review": 0.02673232500879353,
+            "alert": 0.07281041153710868,
+            "fp": 106,
+            "fn": 15,
+            "passed": false
+          },
+          "wilson_5": {
+            "miss": 0.15517241379310343,
+            "fpr": 0.03263659699303264,
+            "review": 0.01969750263805839,
+            "alert": 0.06577558916637355,
+            "fp": 89,
+            "fn": 18,
+            "passed": false
+          },
+          "wilson_5_queue_6": {
+            "miss": 0.1724137931034483,
+            "fpr": 0.020535386872020535,
+            "review": 0.007386563489271896,
+            "alert": 0.05346465001758706,
+            "fp": 56,
+            "fn": 20,
+            "passed": false
+          }
+        },
+        "D_unweighted_calibrated": {
+          "empirical_5": {
+            "miss": 0.15517241379310343,
+            "fpr": 0.042537587092042535,
+            "review": 0.03165670066830813,
+            "alert": 0.07527259936686599,
+            "fp": 116,
+            "fn": 18,
+            "passed": false
+          },
+          "wilson_5": {
+            "miss": 0.18103448275862066,
+            "fpr": 0.029336266960029337,
+            "review": 0.017938797045374603,
+            "alert": 0.061554695743932464,
+            "fp": 80,
+            "fn": 21,
+            "passed": false
+          },
+          "wilson_5_queue_6": {
+            "miss": 0.22413793103448276,
+            "fpr": 0.016868353502016868,
+            "review": 0.004220893422441084,
+            "alert": 0.04783679212099894,
+            "fp": 46,
+            "fn": 26,
+            "passed": false
+          }
+        },
+        "E_regularized_stack": {
+          "empirical_5": {
+            "miss": 0.14655172413793105,
+            "fpr": 0.034836817015034834,
+            "review": 0.02567710165318326,
+            "alert": 0.06823777699613084,
+            "fp": 95,
+            "fn": 17,
+            "passed": false
+          },
+          "wilson_5": {
+            "miss": 0.1724137931034483,
+            "fpr": 0.03116978364503117,
+            "review": 0.021104467112205417,
+            "alert": 0.063665142455153,
+            "fp": 85,
+            "fn": 20,
+            "passed": false
+          },
+          "wilson_5_queue_6": {
+            "miss": 0.1724137931034483,
+            "fpr": 0.02346901356802347,
+            "review": 0.01371790362293352,
+            "alert": 0.056278578965881114,
+            "fp": 64,
+            "fn": 20,
+            "passed": false
+          }
+        }
+      }
+    },
+    {
+      "seed": 307,
+      "eval": 2714,
+      "classes": {
+        "0": 2600,
+        "1": 114
+      },
+      "candidates": {
+        "A_raw_balanced": {
+          "empirical_5": {
+            "miss": 0.10526315789473684,
+            "fpr": 0.04807692307692308,
+            "review": 0.04126750184229919,
+            "alert": 0.08364038319823139,
+            "fp": 125,
+            "fn": 12,
+            "passed": false
+          },
+          "wilson_5": {
+            "miss": 0.14035087719298245,
+            "fpr": 0.02923076923076923,
+            "review": 0.021739130434782608,
+            "alert": 0.06411201179071481,
+            "fp": 76,
+            "fn": 16,
+            "passed": false
+          },
+          "wilson_5_queue_6": {
+            "miss": 0.1578947368421053,
+            "fpr": 0.020384615384615383,
+            "review": 0.012527634487840826,
+            "alert": 0.05490051584377303,
+            "fp": 53,
+            "fn": 18,
+            "passed": false
+          }
+        },
+        "B_platt_balanced": {
+          "empirical_5": {
+            "miss": 0.10526315789473684,
+            "fpr": 0.04807692307692308,
+            "review": 0.04126750184229919,
+            "alert": 0.08364038319823139,
+            "fp": 125,
+            "fn": 12,
+            "passed": false
+          },
+          "wilson_5": {
+            "miss": 0.14035087719298245,
+            "fpr": 0.02923076923076923,
+            "review": 0.021739130434782608,
+            "alert": 0.06411201179071481,
+            "fp": 76,
+            "fn": 16,
+            "passed": false
+          },
+          "wilson_5_queue_6": {
+            "miss": 0.1578947368421053,
+            "fpr": 0.020384615384615383,
+            "review": 0.012527634487840826,
+            "alert": 0.05490051584377303,
+            "fp": 53,
+            "fn": 18,
+            "passed": false
+          }
+        },
+        "C_sqrt_weight_calibrated": {
+          "empirical_5": {
+            "miss": 0.10526315789473684,
+            "fpr": 0.04961538461538462,
+            "review": 0.04384672070744289,
+            "alert": 0.08511422254974207,
+            "fp": 129,
+            "fn": 12,
+            "passed": false
+          },
+          "wilson_5": {
+            "miss": 0.13157894736842102,
+            "fpr": 0.029615384615384616,
+            "review": 0.023581429624170966,
+            "alert": 0.06484893146647015,
+            "fp": 77,
+            "fn": 15,
+            "passed": false
+          },
+          "wilson_5_queue_6": {
+            "miss": 0.1578947368421053,
+            "fpr": 0.023076923076923078,
+            "review": 0.016212232866617538,
+            "alert": 0.05747973470891673,
+            "fp": 60,
+            "fn": 18,
+            "passed": false
+          }
+        },
+        "D_unweighted_calibrated": {
+          "empirical_5": {
+            "miss": 0.13157894736842102,
+            "fpr": 0.04384615384615385,
+            "review": 0.03868828297715549,
+            "alert": 0.078481945467944,
+            "fp": 114,
+            "fn": 15,
+            "passed": false
+          },
+          "wilson_5": {
+            "miss": 0.14035087719298245,
+            "fpr": 0.03538461538461538,
+            "review": 0.03021370670596905,
+            "alert": 0.07000736919675755,
+            "fp": 92,
+            "fn": 16,
+            "passed": false
+          },
+          "wilson_5_queue_6": {
+            "miss": 0.21052631578947367,
+            "fpr": 0.01769230769230769,
+            "review": 0.010316875460574797,
+            "alert": 0.050110537951363304,
+            "fp": 46,
+            "fn": 24,
+            "passed": false
+          }
+        },
+        "E_regularized_stack": {
+          "empirical_5": {
+            "miss": 0.11403508771929827,
+            "fpr": 0.04384615384615385,
+            "review": 0.03795136330140015,
+            "alert": 0.07921886514369934,
+            "fp": 114,
+            "fn": 13,
+            "passed": false
+          },
+          "wilson_5": {
+            "miss": 0.13157894736842102,
+            "fpr": 0.03538461538461538,
+            "review": 0.029108327192336036,
+            "alert": 0.07037582903463523,
+            "fp": 92,
+            "fn": 15,
+            "passed": false
+          },
+          "wilson_5_queue_6": {
+            "miss": 0.16666666666666663,
+            "fpr": 0.021538461538461538,
+            "review": 0.014369933677229182,
+            "alert": 0.05563743551952837,
+            "fp": 56,
+            "fn": 19,
+            "passed": false
+          }
+        }
+      }
+    },
+    {
+      "seed": 421,
+      "eval": 2679,
+      "classes": {
+        "0": 2531,
+        "1": 148
+      },
+      "candidates": {
+        "A_raw_balanced": {
+          "empirical_5": {
+            "miss": 0.08108108108108103,
+            "fpr": 0.060845515606479654,
+            "review": 0.05673758865248227,
+            "alert": 0.10824934677118328,
+            "fp": 154,
+            "fn": 12,
+            "passed": false
+          },
+          "wilson_5": {
+            "miss": 0.14189189189189189,
+            "fpr": 0.036349269063611224,
+            "review": 0.030235162374020158,
+            "alert": 0.08174692049272117,
+            "fp": 92,
+            "fn": 21,
+            "passed": false
+          },
+          "wilson_5_queue_6": {
+            "miss": 0.14189189189189189,
+            "fpr": 0.036349269063611224,
+            "review": 0.030235162374020158,
+            "alert": 0.08174692049272117,
+            "fp": 92,
+            "fn": 21,
+            "passed": false
+          }
+        },
+        "B_platt_balanced": {
+          "empirical_5": {
+            "miss": 0.08108108108108103,
+            "fpr": 0.060845515606479654,
+            "review": 0.05673758865248227,
+            "alert": 0.10824934677118328,
+            "fp": 154,
+            "fn": 12,
+            "passed": false
+          },
+          "wilson_5": {
+            "miss": 0.14189189189189189,
+            "fpr": 0.036349269063611224,
+            "review": 0.030235162374020158,
+            "alert": 0.08174692049272117,
+            "fp": 92,
+            "fn": 21,
+            "passed": false
+          },
+          "wilson_5_queue_6": {
+            "miss": 0.14189189189189189,
+            "fpr": 0.036349269063611224,
+            "review": 0.030235162374020158,
+            "alert": 0.08174692049272117,
+            "fp": 92,
+            "fn": 21,
+            "passed": false
+          }
+        },
+        "C_sqrt_weight_calibrated": {
+          "empirical_5": {
+            "miss": 0.08108108108108103,
+            "fpr": 0.0616357171078625,
+            "review": 0.05524449421425905,
+            "alert": 0.10899589399029488,
+            "fp": 156,
+            "fn": 12,
+            "passed": false
+          },
+          "wilson_5": {
+            "miss": 0.1283783783783784,
+            "fpr": 0.03476886606084552,
+            "review": 0.02724897349757372,
+            "alert": 0.08100037327360955,
+            "fp": 88,
+            "fn": 19,
+            "passed": false
+          },
+          "wilson_5_queue_6": {
+            "miss": 0.1283783783783784,
+            "fpr": 0.03476886606084552,
+            "review": 0.02724897349757372,
+            "alert": 0.08100037327360955,
+            "fp": 88,
+            "fn": 19,
+            "passed": false
+          }
+        },
+        "D_unweighted_calibrated": {
+          "empirical_5": {
+            "miss": 0.08783783783783783,
+            "fpr": 0.06400632161201106,
+            "review": 0.0593505039193729,
+            "alert": 0.11086226203807391,
+            "fp": 162,
+            "fn": 13,
+            "passed": false
+          },
+          "wilson_5": {
+            "miss": 0.10135135135135132,
+            "fpr": 0.050967996839193994,
+            "review": 0.04628592758491975,
+            "alert": 0.09779768570362075,
+            "fp": 129,
+            "fn": 15,
+            "passed": false
+          },
+          "wilson_5_queue_6": {
+            "miss": 0.11486486486486491,
+            "fpr": 0.03397866455946266,
+            "review": 0.029488615154908547,
+            "alert": 0.08100037327360955,
+            "fp": 86,
+            "fn": 17,
+            "passed": false
+          }
+        },
+        "E_regularized_stack": {
+          "empirical_5": {
+            "miss": 0.1351351351351351,
+            "fpr": 0.04543658632951403,
+            "review": 0.03434117207913401,
+            "alert": 0.09070548712206047,
+            "fp": 115,
+            "fn": 20,
+            "passed": false
+          },
+          "wilson_5": {
+            "miss": 0.1351351351351351,
+            "fpr": 0.04543658632951403,
+            "review": 0.03434117207913401,
+            "alert": 0.09070548712206047,
+            "fp": 115,
+            "fn": 20,
+            "passed": false
+          },
+          "wilson_5_queue_6": {
+            "miss": 0.15540540540540537,
+            "fpr": 0.033583563808771234,
+            "review": 0.02202314296379246,
+            "alert": 0.07838745800671892,
+            "fp": 85,
+            "fn": 23,
+            "passed": false
+          }
+        }
+      }
+    },
+    {
+      "seed": 587,
+      "eval": 2705,
+      "classes": {
+        "0": 2598,
+        "1": 107
+      },
+      "candidates": {
+        "A_raw_balanced": {
+          "empirical_5": {
+            "miss": 0.08411214953271029,
+            "fpr": 0.05157813702848345,
+            "review": 0.05841035120147874,
+            "alert": 0.08576709796672828,
+            "fp": 134,
+            "fn": 9,
+            "passed": false
+          },
+          "wilson_5": {
+            "miss": 0.15887850467289721,
+            "fpr": 0.02617397998460354,
+            "review": 0.031053604436229204,
+            "alert": 0.05841035120147874,
+            "fp": 68,
+            "fn": 17,
+            "passed": false
+          },
+          "wilson_5_queue_6": {
+            "miss": 0.17757009345794394,
+            "fpr": 0.023479599692070825,
+            "review": 0.027726432532347505,
+            "alert": 0.05508317929759704,
+            "fp": 61,
+            "fn": 19,
+            "passed": false
+          }
+        },
+        "B_platt_balanced": {
+          "empirical_5": {
+            "miss": 0.08411214953271029,
+            "fpr": 0.05157813702848345,
+            "review": 0.05841035120147874,
+            "alert": 0.08576709796672828,
+            "fp": 134,
+            "fn": 9,
+            "passed": false
+          },
+          "wilson_5": {
+            "miss": 0.15887850467289721,
+            "fpr": 0.02617397998460354,
+            "review": 0.031053604436229204,
+            "alert": 0.05841035120147874,
+            "fp": 68,
+            "fn": 17,
+            "passed": false
+          },
+          "wilson_5_queue_6": {
+            "miss": 0.17757009345794394,
+            "fpr": 0.023479599692070825,
+            "review": 0.027726432532347505,
+            "alert": 0.05508317929759704,
+            "fp": 61,
+            "fn": 19,
+            "passed": false
+          }
+        },
+        "C_sqrt_weight_calibrated": {
+          "empirical_5": {
+            "miss": 0.10280373831775702,
+            "fpr": 0.05157813702848345,
+            "review": 0.05619223659889094,
+            "alert": 0.08502772643253234,
+            "fp": 134,
+            "fn": 11,
+            "passed": false
+          },
+          "wilson_5": {
+            "miss": 0.14018691588785048,
+            "fpr": 0.026558891454965358,
+            "review": 0.030683918669131238,
+            "alert": 0.059519408502772646,
+            "fp": 69,
+            "fn": 15,
+            "passed": false
+          },
+          "wilson_5_queue_6": {
+            "miss": 0.15887850467289721,
+            "fpr": 0.02270977675134719,
+            "review": 0.02624768946395564,
+            "alert": 0.05508317929759704,
+            "fp": 59,
+            "fn": 17,
+            "passed": false
+          }
+        },
+        "D_unweighted_calibrated": {
+          "empirical_5": {
+            "miss": 0.12149532710280375,
+            "fpr": 0.04541955350269438,
+            "review": 0.053974121996303144,
+            "alert": 0.07837338262476895,
+            "fp": 118,
+            "fn": 13,
+            "passed": false
+          },
+          "wilson_5": {
+            "miss": 0.12149532710280375,
+            "fpr": 0.036181678214010776,
+            "review": 0.04510166358595194,
+            "alert": 0.06950092421441774,
+            "fp": 94,
+            "fn": 13,
+            "passed": false
+          },
+          "wilson_5_queue_6": {
+            "miss": 0.17757009345794394,
+            "fpr": 0.03002309468822171,
+            "review": 0.036968576709796676,
+            "alert": 0.061367837338262475,
+            "fp": 78,
+            "fn": 19,
+            "passed": false
+          }
+        },
+        "E_regularized_stack": {
+          "empirical_5": {
+            "miss": 0.11214953271028039,
+            "fpr": 0.05003849114703618,
+            "review": 0.05582255083179297,
+            "alert": 0.08317929759704251,
+            "fp": 130,
+            "fn": 12,
+            "passed": false
+          },
+          "wilson_5": {
+            "miss": 0.13084112149532712,
+            "fpr": 0.03541185527328714,
+            "review": 0.041035120147874304,
+            "alert": 0.06839186691312385,
+            "fp": 92,
+            "fn": 14,
+            "passed": false
+          },
+          "wilson_5_queue_6": {
+            "miss": 0.16822429906542058,
+            "fpr": 0.02155504234026174,
+            "review": 0.02624768946395564,
+            "alert": 0.053604436229205174,
+            "fp": 56,
+            "fn": 18,
+            "passed": false
+          }
+        }
+      }
+    }
+  ],
+  "component_paired_totals_nonunique": {
+    "both_catch": 535,
+    "B_only": 44,
+    "E_only": 55,
+    "both_miss": 85,
+    "normal_both_flag": 177,
+    "normal_B_only": 247,
+    "normal_E_only": 285
+  },
+  "decision": {
+    "all_candidates_all_seeds_pass": false,
+    "only_demonstrated_dual_pass": "C_sqrt_weight_calibrated at seed47 for empirical_5 and wilson_5; same cases, not two independent passes",
+    "queue_policy_all_target_met": false,
+    "retain_candidate_for_research": "C_sqrt_weight_calibrated and B_platt_balanced calibration layer",
+    "promote": false,
+    "mother_version_changed": false,
+    "locked_test_reopened": false,
+    "no_new_collection": true,
+    "no_active_contact": true,
+    "no_restart": true,
+    "prior_two_driver_cases": "unverified and excluded",
+    "historical_11": "unreconciled without historical IDs",
+    "redaction": "regex masking only; no full anonymization claim",
+    "public_repo_aggregate_only": true
+  },
+  "next_research": "If authorized, compare substantively different model families and group-aware internal validation, avoid repeatedly tuning on disclosed splits as independent proof; no expanded data collection unless separately authorized."
+}
