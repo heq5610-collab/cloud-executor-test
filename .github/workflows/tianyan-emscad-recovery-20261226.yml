@@ -1,0 +1,26 @@
+name: Tianyan one-time EMSCAD recovery
+on:
+  push:
+    branches: [research/tianyan-v02-r3-recovery-20261226]
+    paths: ['.github/workflows/tianyan-emscad-recovery-20261226.yml']
+permissions:
+  contents: write
+jobs:
+  recovery:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - name: Run pinned dataset audit
+        run: python3 tianyan-v02-r3/recover_emscad.py
+      - name: Persist aggregate receipt only
+        if: always()
+        shell: bash
+        run: |
+          if [ -f tianyan-v02-r3/recovery-result.json ]; then
+            git config user.name github-actions
+            git config user.email github-actions@users.noreply.github.com
+            git add -- tianyan-v02-r3/recovery-result.json
+            git diff --cached --quiet || git commit -m 'Persist Tianyan aggregate recovery receipt [skip ci]'
+            git push origin HEAD:research/tianyan-v02-r3-recovery-20261226
+          fi
