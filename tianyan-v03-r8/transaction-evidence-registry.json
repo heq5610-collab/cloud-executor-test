@@ -1,0 +1,357 @@
+{
+  "version": "天眼·反诈 V0.3-R8",
+  "date": "2026-12-26",
+  "status": "PARTIAL_PASS_LINKED_PUBLIC_CASE_NARRATIVES; GOLD_CHAIN_BLOCKED",
+  "parent": {
+    "commit": "d0f15bde0fea82dbff077b83ffb2807c8775d8d3",
+    "registry_path": "tianyan-v03-r7/evidence-registry.json",
+    "registry_blob": "0b644a5a39de4c5724f732ac4e74d82546fa7f26",
+    "seal_blob": "9cddaa92d1335b63541f55d3966d0ba0db6493a8",
+    "registry_sha256_from_R7": "3504e8cff3784951549ec6ca764a679e3a0b88a5861b6853ef2cda7e07a44b6f"
+  },
+  "counts": {
+    "prior_metadata_entries": 62,
+    "new_case_event_rows": 10,
+    "new_distinct_reported_case_clusters": 9,
+    "new_context_records": 3,
+    "new_unverified_leads": 1,
+    "confirmed_clean_normal": 0,
+    "case_categories": {
+      "CIVIL_DISPUTE": 8,
+      "SUSPECTED_THIRD_PARTY_SOLICITATION": 1,
+      "AUTHORITY_CONFIRMED_FRAUD": 1
+    },
+    "strict_online_membership_civil": 3,
+    "reported_payment_rows": 9,
+    "raw_original_payment_exhibits": 0,
+    "exact_first_payment_preterms": 0,
+    "individual_paid_feature_delivery_logs": 0,
+    "complete_gold_chains": 0,
+    "exact_prior_url_overlap": 0,
+    "unique_id_count": 14,
+    "source_url_count": 13
+  },
+  "admission_rules": {
+    "target": "Same-sector ordinary member subscription event, prepayment offer and user consent with timestamps, original verifiable payment receipt or settlement proof, linked paid membership entitlement and actual service-delivery proof, rights to use after redaction, no known unresolved dispute (not assumed from absence), event and source-group independence.",
+    "labels": "Separate normal candidate, civil dispute, confirmed fraud, suspected/unknown, regulator/group research context. A civil judgment or refund does not classify all business transactions; same individual platform purchase and third-party demand are different events, same source cluster.",
+    "dedupe": "No exact source URL overlap with 62 previous entries. HK three cases in one publisher/report, case three split into platform subscription and third-party request, not two independent cases; US case 19-55807 and FTC separately scoped as legal records, not independent platform cohort. Duplicate syndication and anonymized parties cannot be conclusively resolved; case clusters are provisional.",
+    "privacy": "Retain public institutional links, case identifier and generalized nonidentifying evidence summaries only. No consumer names, personal contact data, account identifiers, images, payment receipts, live suspected domains or instructions. No direct site visits, registration, contact or payment.",
+    "evaluation": "No small-sample retest, threshold search, training or performance estimates. R7 retained, only delta archived.",
+    "limitations": "Public original judgments or institutional summaries are direct sources of narrative, not independently acquired individual receipts. No strict complete transaction chain acquired; one research lead only, no claim of underlying dataset download."
+  },
+  "case_event_rows": [
+    {
+      "id": "R8-D01",
+      "group": "CJEU-C-641-19",
+      "category": "CIVIL_DISPUTE",
+      "sector": "ONLINE_MEMBERSHIP",
+      "source": "欧盟法院正式判决",
+      "date": "2020-10-08",
+      "urls": [
+        "https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=celex%3A62019CJ0641#page=5"
+      ],
+      "scope": "judgment paras 12–18,32",
+      "terms": "12个月会员合同及价格；报告有撤回权告知和提前履约确认",
+      "terms_level": "REPORTED_AT_CONTRACT",
+      "payment": "同一合同撤回后的收费及返还支付款诉请，具体支付时间与原始付款凭证未公开",
+      "payment_level": "JUDICIAL_REPORTED_PAYMENT",
+      "delivery": "司法材料记载已使用服务及补偿收费争议；个体功能的完整交付日志未公开",
+      "delivery_level": "REPORTED_SERVICE_USE",
+      "outcome": "撤回补偿民事争议；欧盟法院就法律解释作初步裁决，非对原案全部事实的终局判决",
+      "raw_payment_exhibit_acquired": false,
+      "raw_pre_payment_terms_acquired": false,
+      "raw_entitlement_log_acquired": false,
+      "exact_first_payment_cutoff_verified": false,
+      "gold_normal": false,
+      "blind_eligible": false,
+      "temporal_guard": "Terms narrative is not contemporaneous T0 proof; actual payment and outcome are evidence/labels only; later terms, later requests, refunds and adjudication cannot be prepayment features."
+    },
+    {
+      "id": "R8-D02",
+      "group": "Beijing4-2022-virtual-goods",
+      "category": "CIVIL_DISPUTE",
+      "sector": "ONLINE_VIRTUAL_GOODS_ADJACENT",
+      "source": "教育部普法网转载法院案例报道；北京政法网",
+      "date": "2022-05-12",
+      "urls": [
+        "https://qspfw.moe.gov.cn/html/story/20220512/19492.html",
+        "https://www.bj148.org/fw/jt/202205/t20220507_1633168.html"
+      ],
+      "scope": "教育部普法网正文33–43；北京政法网索引正文",
+      "terms": "用户协议规定购买后的虚拟商品兑换与退款限制，法院认定有醒目提醒，但无个人确认时间戳",
+      "terms_level": "REPORTED_AT_CONTRACT",
+      "payment": "司法报道确认消费者付款购买虚拟道具，未取得交易原凭证",
+      "payment_level": "JUDICIAL_REPORTED_PAYMENT",
+      "delivery": "虚拟道具实际到账；同时使用过平台相亲服务，但购买的道具未消耗，因此不能认为付费道具促成相亲",
+      "delivery_level": "REPORTED_ENTITLEMENT_DELIVERY",
+      "outcome": "二审驳回退费诉求；非付费会员订阅，不是无争议样本",
+      "raw_payment_exhibit_acquired": false,
+      "raw_pre_payment_terms_acquired": false,
+      "raw_entitlement_log_acquired": false,
+      "exact_first_payment_cutoff_verified": false,
+      "gold_normal": false,
+      "blind_eligible": false,
+      "temporal_guard": "Terms narrative is not contemporaneous T0 proof; actual payment and outcome are evidence/labels only; later terms, later requests, refunds and adjudication cannot be prepayment features."
+    },
+    {
+      "id": "R8-D03",
+      "group": "Zhengyang-2024-typical-service-case",
+      "category": "CIVIL_DISPUTE",
+      "sector": "OFFLINE_MATCHMAKING_ADJACENT",
+      "source": "驻马店中院公开正阳法院年度典型案例",
+      "date": "2024年度案例（公开日待核）",
+      "urls": [
+        "https://zmdzy.hncourt.gov.cn/public/detail.php?id=12712"
+      ],
+      "scope": "婚介服务合同案正文",
+      "terms": "合同具体列明介绍、见面机会及退费限制；签订与付款同日，精确先后未提供",
+      "terms_level": "REPORTED_SAME_DAY",
+      "payment": "法院报道合同签订当天实际付款；无原始支付流水",
+      "payment_level": "JUDICIAL_REPORTED_PAYMENT",
+      "delivery": "报告有一次实际见面与后续推荐，法院认定一定违约责任及双方责任",
+      "delivery_level": "REPORTED_SERVICE_USE",
+      "outcome": "部分退款民事判决",
+      "raw_payment_exhibit_acquired": false,
+      "raw_pre_payment_terms_acquired": false,
+      "raw_entitlement_log_acquired": false,
+      "exact_first_payment_cutoff_verified": false,
+      "gold_normal": false,
+      "blind_eligible": false,
+      "temporal_guard": "Terms narrative is not contemporaneous T0 proof; actual payment and outcome are evidence/labels only; later terms, later requests, refunds and adjudication cannot be prepayment features."
+    },
+    {
+      "id": "R8-D04",
+      "group": "Shanghai2-2026-withdrawal-no-service",
+      "category": "CIVIL_DISPUTE",
+      "sector": "OFFLINE_MATCHMAKING_ADJACENT",
+      "source": "禹州法院转载人民法院报上海二中院案件",
+      "date": "2026-11（索引月份）",
+      "urls": [
+        "https://yzsfy.hncourt.gov.cn/public/detail.php?id=9943"
+      ],
+      "scope": "全文案件事实及裁判结果",
+      "terms": "预付合同约定推荐及约见次数、期限、解约扣费；具体付款前展示及时间未公开",
+      "terms_level": "REPORTED_AT_CONTRACT",
+      "payment": "法院报道足额购买服务，未取得支付原件",
+      "payment_level": "JUDICIAL_REPORTED_PAYMENT",
+      "delivery": "双方确认提出退款时没有提供服务",
+      "delivery_level": "REPORTED_NO_DELIVERY",
+      "outcome": "民事全额退款；不等于刑事诈骗",
+      "raw_payment_exhibit_acquired": false,
+      "raw_pre_payment_terms_acquired": false,
+      "raw_entitlement_log_acquired": false,
+      "exact_first_payment_cutoff_verified": false,
+      "gold_normal": false,
+      "blind_eligible": false,
+      "temporal_guard": "Terms narrative is not contemporaneous T0 proof; actual payment and outcome are evidence/labels only; later terms, later requests, refunds and adjudication cannot be prepayment features."
+    },
+    {
+      "id": "R8-D05",
+      "group": "HKCC-590-case1",
+      "category": "CIVIL_DISPUTE",
+      "sector": "OFFLINE_MATCHMAKING_ADJACENT",
+      "source": "香港消委会第590期案例一",
+      "date": "2025-12-15",
+      "urls": [
+        "https://www.consumer.org.hk/sc/article/590-matching-service-complaints/590-matching-service-complaints-cases",
+        "https://www.consumer.org.hk/sc/press-release/p-590-matching-service-complaints"
+      ],
+      "scope": "个案一、消委会跟进",
+      "terms": "消费者现场获得口头承诺及服务合同摘要；未公开付款前文件原件",
+      "terms_level": "REPORTED_AT_CONTRACT",
+      "payment": "现金付款在调解事实中记载，无收据原件",
+      "payment_level": "MEDIATION_REPORTED_PAYMENT",
+      "delivery": "配对双方沟通及部分见面，双方对匹配质量有争议",
+      "delivery_level": "REPORTED_SERVICE_USE",
+      "outcome": "接受部分退款并终止会籍",
+      "raw_payment_exhibit_acquired": false,
+      "raw_pre_payment_terms_acquired": false,
+      "raw_entitlement_log_acquired": false,
+      "exact_first_payment_cutoff_verified": false,
+      "gold_normal": false,
+      "blind_eligible": false,
+      "temporal_guard": "Terms narrative is not contemporaneous T0 proof; actual payment and outcome are evidence/labels only; later terms, later requests, refunds and adjudication cannot be prepayment features."
+    },
+    {
+      "id": "R8-D06",
+      "group": "HKCC-590-case2",
+      "category": "CIVIL_DISPUTE",
+      "sector": "OFFLINE_MATCHMAKING_ADJACENT",
+      "source": "香港消委会第590期案例二",
+      "date": "2025-12-15",
+      "urls": [
+        "https://www.consumer.org.hk/sc/article/590-matching-service-complaints/590-matching-service-complaints-cases",
+        "https://www.consumer.org.hk/sc/press-release/p-590-matching-service-complaints"
+      ],
+      "scope": "个案二、消委会跟进",
+      "terms": "消费前咨询及推荐承诺有叙述，商家后来引用合同不同解释；不能证明付款前完整披露",
+      "terms_level": "REPORTED_AT_CONTRACT",
+      "payment": "官方调解案例载明实际付费，无原始流水",
+      "payment_level": "MEDIATION_REPORTED_PAYMENT",
+      "delivery": "报告有18名推荐对象，但是否满足约定存在争议",
+      "delivery_level": "REPORTED_SERVICE_USE",
+      "outcome": "调解未达成共识，无司法认定",
+      "raw_payment_exhibit_acquired": false,
+      "raw_pre_payment_terms_acquired": false,
+      "raw_entitlement_log_acquired": false,
+      "exact_first_payment_cutoff_verified": false,
+      "gold_normal": false,
+      "blind_eligible": false,
+      "temporal_guard": "Terms narrative is not contemporaneous T0 proof; actual payment and outcome are evidence/labels only; later terms, later requests, refunds and adjudication cannot be prepayment features."
+    },
+    {
+      "id": "R8-D07",
+      "group": "HKCC-590-case3-platform",
+      "related_group": "HKCC-590-case3",
+      "category": "CIVIL_DISPUTE",
+      "sector": "ONLINE_MEMBERSHIP",
+      "source": "香港消委会第590期案例三（平台会员交易）",
+      "date": "2025-12-15",
+      "urls": [
+        "https://www.consumer.org.hk/sc/article/590-matching-service-complaints/590-matching-service-complaints-cases",
+        "https://www.consumer.org.hk/sc/press-release/p-590-matching-service-complaints"
+      ],
+      "scope": "个案三；平台会员购买、使用、退款确认",
+      "terms": "三个月会员购买；退款限制是事后援引，未取得付款前条款快照",
+      "terms_level": "POSTHOC_TERMS_ONLY",
+      "payment": "调解案例记录2024-10会员付款；消委会记录消费者确认全额退款到账，原付款/退款凭证未取得",
+      "payment_level": "MEDIATION_REPORTED_PAYMENT",
+      "delivery": "报告约一月真实使用并在平台接收消息，未证明每项付费功能确已交付",
+      "delivery_level": "REPORTED_SERVICE_USE",
+      "outcome": "平台消费纠纷；第三方用户请求额外付款是独立事件，不能将其自动归为平台欺诈",
+      "raw_payment_exhibit_acquired": false,
+      "raw_pre_payment_terms_acquired": false,
+      "raw_entitlement_log_acquired": false,
+      "exact_first_payment_cutoff_verified": false,
+      "gold_normal": false,
+      "blind_eligible": false,
+      "temporal_guard": "Terms narrative is not contemporaneous T0 proof; actual payment and outcome are evidence/labels only; later terms, later requests, refunds and adjudication cannot be prepayment features."
+    },
+    {
+      "id": "R8-U01",
+      "group": "HKCC-590-case3-thirdparty",
+      "related_group": "HKCC-590-case3",
+      "category": "SUSPECTED_THIRD_PARTY_SOLICITATION",
+      "sector": "THIRD_PARTY_CONTACT",
+      "source": "香港消委会第590期案例三（第三方索款）",
+      "date": "2025-12-15",
+      "urls": [
+        "https://www.consumer.org.hk/sc/article/590-matching-service-complaints/590-matching-service-complaints-cases",
+        "https://www.consumer.org.hk/sc/press-release/p-590-matching-service-complaints"
+      ],
+      "scope": "个案三；第三方请求与拒绝",
+      "terms": "个案报告称对方提出见面前转账要求；身份存疑",
+      "terms_level": "REPORTED_REQUEST_BEFORE_TRANSFER",
+      "payment": "报告明确消费者拒绝该项索款，无此项付款记录",
+      "payment_level": "REPORTED_REFUSED",
+      "delivery": "未发生该项交易，无交付",
+      "delivery_level": "NOT_APPLICABLE",
+      "outcome": "疑似风险，非已确认犯罪；与D07同源同事件簇，不能计算独立案例",
+      "raw_payment_exhibit_acquired": false,
+      "raw_pre_payment_terms_acquired": false,
+      "raw_entitlement_log_acquired": false,
+      "exact_first_payment_cutoff_verified": false,
+      "gold_normal": false,
+      "blind_eligible": false,
+      "temporal_guard": "Terms narrative is not contemporaneous T0 proof; actual payment and outcome are evidence/labels only; later terms, later requests, refunds and adjudication cannot be prepayment features."
+    },
+    {
+      "id": "R8-F01",
+      "group": "Longquan-2022-recharge-criminal-case",
+      "category": "AUTHORITY_CONFIRMED_FRAUD",
+      "sector": "INDUCED_RECHARGE",
+      "source": "海门区检察院公开龙泉检察院案件",
+      "date": "2026-01-04",
+      "urls": [
+        "https://nthm.jsjc.gov.cn/zt/fzsp/202601/t20260104_1183425.shtml"
+      ],
+      "scope": "涉诈案情、电子数据及判决说明",
+      "terms": "检察机关报告以获得交友会员资格为由的充值诱导；没有原始付款前消息时间戳",
+      "terms_level": "REPORTED_REQUEST_BEFORE_TRANSFER",
+      "payment": "官方案情记载实际付款，电子数据被检察机关审查；未取得个人付款记录原件",
+      "payment_level": "AUTHORITY_REPORTED_PAYMENT",
+      "delivery": "实际承诺属于虚假交友诱导；不引用事后损失或司法认定作为事前特征",
+      "delivery_level": "AUTHORITY_REPORTED_FRAUD_NOT_FULFILLED",
+      "outcome": "公开检察案例记载一名参与者被判诈骗罪，未将其余涉案方视为均已定罪",
+      "raw_payment_exhibit_acquired": false,
+      "raw_pre_payment_terms_acquired": false,
+      "raw_entitlement_log_acquired": false,
+      "exact_first_payment_cutoff_verified": false,
+      "gold_normal": false,
+      "blind_eligible": false,
+      "temporal_guard": "Terms narrative is not contemporaneous T0 proof; actual payment and outcome are evidence/labels only; later terms, later requests, refunds and adjudication cannot be prepayment features."
+    },
+    {
+      "id": "R8-D08",
+      "group": "USCA9-19-55807",
+      "category": "CIVIL_DISPUTE",
+      "sector": "ONLINE_MEMBERSHIP",
+      "source": "美国第九巡回上诉法院公开意见",
+      "date": "2021-08-17",
+      "urls": [
+        "https://www.govinfo.gov/content/pkg/USCOURTS-ca9-19-55807/pdf/USCOURTS-ca9-19-55807-0.pdf#page=7"
+      ],
+      "scope": "p.6–7, procedural disposition",
+      "terms": "账户注册需要同意一般条款；法院记载登录协议界面出现在购买后两天，不得用作首次付款前证据；购买专属条款缺失",
+      "terms_level": "GENERAL_TERMS_NOT_PURCHASE_SNAPSHOT",
+      "payment": "法院文件记载2017-02-21付费会员购买及金额，未取得原始收据",
+      "payment_level": "JUDICIAL_REPORTED_PAYMENT",
+      "delivery": "购买后账户登录记录；登录不证明专属会员功能实际交付",
+      "delivery_level": "REPORTED_LOGIN_ONLY",
+      "outcome": "年龄差异定价相关集体诉讼；上诉法院撤销和解批准并发回，非刑事诈骗定性",
+      "raw_payment_exhibit_acquired": false,
+      "raw_pre_payment_terms_acquired": false,
+      "raw_entitlement_log_acquired": false,
+      "exact_first_payment_cutoff_verified": false,
+      "gold_normal": false,
+      "blind_eligible": false,
+      "temporal_guard": "Terms narrative is not contemporaneous T0 proof; actual payment and outcome are evidence/labels only; later terms, later requests, refunds and adjudication cannot be prepayment features."
+    }
+  ],
+  "context_records": [
+    {
+      "id": "R8-C01",
+      "group": "FTC-Match-2019-2025",
+      "category": "REGULATORY_SETTLEMENT",
+      "source": "美国FTC 2025年公告",
+      "urls": [
+        "https://www.ftc.gov/news-events/news/press-releases/2025/08/match-group-agrees-pay-14-million-permanently-stop-deceptive-advertising-cancellation-billing"
+      ],
+      "evidence": "2019监管指控涉及会员订阅诱导、披露和消费者付费权益；2025达成和解安排。非逐笔原件；指控及和解不得自动等同刑事裁判，不能将平台全部交易归为诈骗。"
+    },
+    {
+      "id": "R8-C02",
+      "group": "Jiangsu-CC-2021-mystery-shopping",
+      "category": "PAID_CONSUMER_EXPERIENCE_GROUP",
+      "source": "江苏省消保委2021报告及后续约谈（媒体公开转述）",
+      "urls": [
+        "https://www.ourjiangsu.com/a/20210926/1632646835169.shtml",
+        "https://www.zgjssw.gov.cn/yaowen/202112/t20211211_7344897.shtml"
+      ],
+      "evidence": "报道调查体验员实际充值后仍发现身份核验问题，涉及5个平台；未取得逐笔购买、原始付款凭证或完整会员功能交付；5平台不是5笔可核验交易。"
+    },
+    {
+      "id": "R8-C03",
+      "group": "JJJ-CC-2023-mystery-shopping",
+      "category": "PAID_CONSUMER_EXPERIENCE_GROUP",
+      "source": "京津冀消协2023报告（北京日报公开转述）",
+      "urls": [
+        "https://xinwen.bjd.com.cn/content/s641278ede4b03a6b6edd366b.html"
+      ],
+      "evidence": "报道25款App线上体验及3家中介的线下实际会员购买体验；其中一项有购买前承诺和后续服务争议，但无匹配订单原件。25款App不是25付费交易；3家不自动等于3独立交易。"
+    }
+  ],
+  "unverified_leads": [
+    {
+      "id": "R8-L01",
+      "group": "Pitt-Wong-2022",
+      "category": "RESEARCH_PURCHASE_LEAD",
+      "source": "匹兹堡大学2022年博士论文",
+      "urls": [
+        "https://d-scholarship.pitt.edu/42363/1/Wong_Final%20ETD.pdf#page=26",
+        "https://d-scholarship.pitt.edu/concern/etds/37b24d28-9983-4a3e-a8b2-c1cd5ba2347e?locale=en"
+      ],
+      "evidence": "协作研究员报告论文描述研究者购入高级会籍进行民族志研究；主复核仅取得大学索引，PDF直接读取失败。付款、履约和普通消费均未验证；仅作为后续查证线索，不计入已核验交易记录。"
+    }
+  ]
+}
