@@ -1,0 +1,31 @@
+name: Pack64 R10 independent decode (synthetic fixture only)
+on:
+  push:
+    branches: ['pack64/r10-independent-decode-20261226']
+    paths: ['.github/workflows/pack64-r10-independent-decode.yml']
+permissions:
+  contents: read
+jobs:
+  decode-only:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 3
+    steps:
+      - name: Decode the immutable GitHub MP4 without regeneration
+        shell: bash
+        run: |
+          set -euo pipefail
+          curl -fLsS --max-time 20 --retry 1 'https://raw.githubusercontent.com/heq5610-collab/cloud-executor-test/cbfc5d3d02052c0c8029e61fa115400becb74ea9/results/synthetic-joined.mp4' -o source.mp4
+          printf '%s\n' 'd26f69af44b33b3922e3cbe04f2e307573a635f235c4a153c465bfb0a48ea84d  source.mp4' | sha256sum -c -
+          test "$(wc -c < source.mp4)" -eq 22685
+          command -v ffmpeg >/dev/null && command -v ffprobe >/dev/null || { sudo apt-get update -qq && sudo apt-get install -y --no-install-recommends ffmpeg; }
+          ffmpeg -v error -xerror -i source.mp4 -map 0:v:0 -an -vsync 0 -f framemd5 frames.md5
+          python3 - <<'PY'
+          import hashlib, json, pathlib, subprocess
+          source = pathlib.Path('source.mp4').read_bytes()
+          rows = [x for x in pathlib.Path('frames.md5').read_text().splitlines() if x.strip() and not x.startswith('#')]
+          assert len(rows)==48, len(rows)
+          pts = [int(x.split(',')[2].strip()) for x in rows]
+          assert len(set(pts))==48 and pts==sorted(pts)
+          receipt = dict(source_commit='cbfc5d3d02052c0c8029e61fa115400becb74ea9', source_path='results/synthetic-joined.mp4', source_bytes=len(source), source_sha256=hashlib.sha256(source).hexdigest(), actual_decoded_frames=len(rows), pts_unique=len(set(pts)), frame_md5_manifest_sha256=hashlib.sha256(pathlib.Path('frames.md5').read_bytes()).hexdigest(), ffmpeg=subprocess.check_output(['ffmpeg','-version'], text=True).splitlines()[0], reencoded=False, original_replaced=False, status='PASS')
+          print('PACK64_R10_RECEIPT '+json.dumps(receipt,sort_keys=True))
+          PY
