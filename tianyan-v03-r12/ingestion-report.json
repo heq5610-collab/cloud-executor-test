@@ -1,0 +1,514 @@
+{
+  "version": "天眼·反诈 V0.3-R12",
+  "date": "2026-12-26",
+  "status": "PARTIAL_VALIDATION_PASS; REAL_TRIPARTITE_ASSOCIATION_BLOCKED",
+  "parent": {
+    "commit": "185ffd57bba08e19607b5b5c1d1bc4e8094f155e",
+    "prototype_sha256": "a7457f2b6baaab1e4654df8f8b7d15346b485bc9825e08e8aadd165315829867"
+  },
+  "inputs": {
+    "risk_receipt": {
+      "commit": "213099556beb1db8cd0711ad662dec3e6d12b6b8",
+      "path": "tianyan-v03-r2/official-csv-result.json",
+      "blob": "945bf33e4842d1438fffebe850347aeee41e7645",
+      "receipt_sha256": "08d71e6ec89b2984b9d1a17360d32b96d73f9cc656b702a2199c28380973bec0",
+      "catalog": "https://data.gov.tw/dataset/176455",
+      "raw_sha256_prior_run": "e2dc3430bad98389ef56d247f9710c2339f307878f03f0cfc9bea13e3182e745",
+      "raw_source": "https://opdadm.moi.gov.tw/api/v1/no-auth/resource/api/dataset/29E8E643-88ED-4952-B21E-BD42A3B7108C/resource/0DF5484C-F095-4E6E-BC4A-7978C45C9A88/download",
+      "raw_bytes_prior_run": 12378450,
+      "raw_rows_prior_run": 113991,
+      "raw_reacquired": false,
+      "registry_checked": "current Chinese catalog header matches receipt; exact resource link not newly fetched"
+    },
+    "r8": {
+      "commit": "f5f36c92e30029d511acbfdea933d7e4c08c2b45",
+      "path": "tianyan-v03-r8/transaction-evidence-registry.json",
+      "blob": "7d7b26b5736be662a012f6ab428099b174faf8e5",
+      "sha256": "920757435e2c936ff8e0026d8881bcf562d5603a80d6b0339fa467aebc48cb6b"
+    },
+    "sec": {
+      "url": "https://www.sec.gov/files/company_tickers.json",
+      "access": "web read application/json, limited actual extract; not complete raw bytes",
+      "filing_urls": [
+        "https://www.sec.gov/Archives/edgar/data/796343/000079634326000003/0000796343-26-000003-index-headers.html",
+        "https://www.sec.gov/Archives/edgar/data/1792789/000179278926000013/0001792789-26-000013-index-headers.html"
+      ],
+      "extracted": {
+        "rows": [
+          {
+            "cik_str": 796343,
+            "ticker": "ADBE",
+            "title": "ADOBE INC."
+          },
+          {
+            "cik_str": 1792789,
+            "ticker": "DASH",
+            "title": "DoorDash, Inc."
+          }
+        ],
+        "filings": [
+          {
+            "filed": "20260115",
+            "title": "ADOBE INC.",
+            "cik": "0000796343"
+          },
+          {
+            "filed": "20260218",
+            "title": "DoorDash, Inc.",
+            "cik": "0001792789"
+          }
+        ]
+      },
+      "raw_sha256": null
+    }
+  },
+  "channels": [
+    {
+      "source": "Taiwan police 165 dataset 176455",
+      "status": "PRIOR_RAW_CONFIRMED_CURRENT_CATALOG_READ",
+      "scope": "historical official domain listing, not operator/payee or active site"
+    },
+    {
+      "source": "US SEC company_tickers JSON + EDGAR records",
+      "status": "ACTUAL_PUBLIC_FIELDS_READ",
+      "scope": "registrant identity only, not mainland registry or payment"
+    },
+    {
+      "source": "Shenzhen open data https://opendata.sz.gov.cn/data/dataSet/toDataDetails/29200_01303583",
+      "status": "CATALOG_ONLY",
+      "scope": "historic directory, raw not acquired"
+    },
+    {
+      "source": "Shenzhen commercial entity info 29200_01300931",
+      "status": "CONDITIONAL_ACCESS_NOT_USED"
+    },
+    {
+      "source": "https://data.gov.sg/datasets/d_acbc938ec77af18f94cecc4a7c9ec720/view",
+      "status": "CATALOG_ONLY_API_READ_FAILED",
+      "scope": "agent verified directory only"
+    },
+    {
+      "source": "https://www.cr.gov.hk/docs/wrpt/RNC063/RNC063F_20260831.csv",
+      "status": "DIRECT_READ_FAILED",
+      "scope": "agent attempted, no raw data"
+    },
+    {
+      "source": "https://data.gov.tw/dataset/165027/",
+      "status": "CATALOG_ONLY",
+      "scope": "different scope ecommerce stop resolution JSON/XML; no raw acquired"
+    }
+  ],
+  "outputs": {
+    "rr": {
+      "count": 8,
+      "rows": [
+        {
+          "id": "TY009",
+          "records": [
+            {
+              "month": "11501",
+              "site_type": "假交友網站",
+              "legal_basis": "詐欺犯罪危害防制條例",
+              "applicant": "刑事警察局詐欺犯罪防制中心"
+            }
+          ],
+          "category_conflict": false,
+          "historical": "ADMINISTRATIVE_RECORD_IN_PRIOR_RECEIPT",
+          "current_activity": "UNKNOWN",
+          "operator": "UNKNOWN",
+          "payee": "UNKNOWN",
+          "service": "UNKNOWN",
+          "first_payment_usable": false,
+          "reason": "publication date relative to payment not established; receipt month is not publication timestamp"
+        },
+        {
+          "id": "TY010",
+          "records": [
+            {
+              "month": "11501",
+              "site_type": "假交友網站",
+              "legal_basis": "詐欺犯罪危害防制條例",
+              "applicant": "刑事警察局詐欺犯罪防制中心"
+            }
+          ],
+          "category_conflict": false,
+          "historical": "ADMINISTRATIVE_RECORD_IN_PRIOR_RECEIPT",
+          "current_activity": "UNKNOWN",
+          "operator": "UNKNOWN",
+          "payee": "UNKNOWN",
+          "service": "UNKNOWN",
+          "first_payment_usable": false,
+          "reason": "publication date relative to payment not established; receipt month is not publication timestamp"
+        },
+        {
+          "id": "TY011",
+          "records": [
+            {
+              "month": "11501",
+              "site_type": "假交友網站",
+              "legal_basis": "詐欺犯罪危害防制條例",
+              "applicant": "刑事警察局詐欺犯罪防制中心"
+            }
+          ],
+          "category_conflict": false,
+          "historical": "ADMINISTRATIVE_RECORD_IN_PRIOR_RECEIPT",
+          "current_activity": "UNKNOWN",
+          "operator": "UNKNOWN",
+          "payee": "UNKNOWN",
+          "service": "UNKNOWN",
+          "first_payment_usable": false,
+          "reason": "publication date relative to payment not established; receipt month is not publication timestamp"
+        },
+        {
+          "id": "TY012",
+          "records": [
+            {
+              "month": "11503",
+              "site_type": "假交友網站",
+              "legal_basis": "詐欺犯罪危害防制條例",
+              "applicant": "刑事警察局詐欺犯罪防制中心"
+            }
+          ],
+          "category_conflict": false,
+          "historical": "ADMINISTRATIVE_RECORD_IN_PRIOR_RECEIPT",
+          "current_activity": "UNKNOWN",
+          "operator": "UNKNOWN",
+          "payee": "UNKNOWN",
+          "service": "UNKNOWN",
+          "first_payment_usable": false,
+          "reason": "publication date relative to payment not established; receipt month is not publication timestamp"
+        },
+        {
+          "id": "TY013",
+          "records": [
+            {
+              "month": "11503",
+              "site_type": "假交友網站",
+              "legal_basis": "詐欺犯罪危害防制條例",
+              "applicant": "刑事警察局詐欺犯罪防制中心"
+            }
+          ],
+          "category_conflict": false,
+          "historical": "ADMINISTRATIVE_RECORD_IN_PRIOR_RECEIPT",
+          "current_activity": "UNKNOWN",
+          "operator": "UNKNOWN",
+          "payee": "UNKNOWN",
+          "service": "UNKNOWN",
+          "first_payment_usable": false,
+          "reason": "publication date relative to payment not established; receipt month is not publication timestamp"
+        },
+        {
+          "id": "TY014",
+          "records": [
+            {
+              "month": "11504",
+              "site_type": "假交友網站",
+              "legal_basis": "詐欺犯罪危害防制條例",
+              "applicant": "刑事警察局詐欺犯罪防制中心"
+            }
+          ],
+          "category_conflict": false,
+          "historical": "ADMINISTRATIVE_RECORD_IN_PRIOR_RECEIPT",
+          "current_activity": "UNKNOWN",
+          "operator": "UNKNOWN",
+          "payee": "UNKNOWN",
+          "service": "UNKNOWN",
+          "first_payment_usable": false,
+          "reason": "publication date relative to payment not established; receipt month is not publication timestamp"
+        },
+        {
+          "id": "TY015",
+          "records": [
+            {
+              "month": "11504",
+              "site_type": "假交友網站",
+              "legal_basis": "詐欺犯罪危害防制條例",
+              "applicant": "刑事警察局詐欺犯罪防制中心"
+            },
+            {
+              "month": "11504",
+              "site_type": "金融保險",
+              "legal_basis": "詐欺犯罪危害防制條例",
+              "applicant": "刑事警察局詐欺犯罪防制中心"
+            }
+          ],
+          "category_conflict": true,
+          "historical": "ADMINISTRATIVE_RECORD_IN_PRIOR_RECEIPT",
+          "current_activity": "UNKNOWN",
+          "operator": "UNKNOWN",
+          "payee": "UNKNOWN",
+          "service": "UNKNOWN",
+          "first_payment_usable": false,
+          "reason": "publication date relative to payment not established; receipt month is not publication timestamp"
+        }
+      ],
+      "source_rows_reported": 113991,
+      "source_digest_reported": "e2dc3430bad98389ef56d247f9710c2339f307878f03f0cfc9bea13e3182e745",
+      "scope": "historical receipt only, original CSV not re-read"
+    },
+    "sj": [
+      {
+        "namespace": "US_SEC_CIK",
+        "id": "0000796343",
+        "filing_date": "2026-01-15",
+        "registry_name": "ADOBE INC.",
+        "filing_name": "ADOBE INC.",
+        "match": "EXACT_ID_AND_NAME",
+        "scope": "SEC registrant only",
+        "operator": "UNKNOWN",
+        "payee": "UNKNOWN",
+        "service": "UNKNOWN",
+        "safe_business": false
+      },
+      {
+        "namespace": "US_SEC_CIK",
+        "id": "0001792789",
+        "filing_date": "2026-02-18",
+        "registry_name": "DoorDash, Inc.",
+        "filing_name": "DoorDash, Inc.",
+        "match": "EXACT_ID_AND_NAME",
+        "scope": "SEC registrant only",
+        "operator": "UNKNOWN",
+        "payee": "UNKNOWN",
+        "service": "UNKNOWN",
+        "safe_business": false
+      }
+    ],
+    "audit": [
+      {
+        "id": "R8-D01",
+        "group": "CJEU-C-641-19",
+        "category": "CIVIL_DISPUTE",
+        "reported_payment": "JUDICIAL_REPORTED_PAYMENT",
+        "raw_payment": false,
+        "raw_preterms": false,
+        "raw_delivery": false,
+        "cutoff_verified": false,
+        "association": {
+          "decision": "UNKNOWN_REVIEW",
+          "roles": {
+            "operator": "UNKNOWN",
+            "payee": "UNKNOWN",
+            "service": "UNKNOWN"
+          },
+          "cutoff": null,
+          "excluded": 0,
+          "safety_clearance": false
+        }
+      },
+      {
+        "id": "R8-D02",
+        "group": "Beijing4-2022-virtual-goods",
+        "category": "CIVIL_DISPUTE",
+        "reported_payment": "JUDICIAL_REPORTED_PAYMENT",
+        "raw_payment": false,
+        "raw_preterms": false,
+        "raw_delivery": false,
+        "cutoff_verified": false,
+        "association": {
+          "decision": "UNKNOWN_REVIEW",
+          "roles": {
+            "operator": "UNKNOWN",
+            "payee": "UNKNOWN",
+            "service": "UNKNOWN"
+          },
+          "cutoff": null,
+          "excluded": 0,
+          "safety_clearance": false
+        }
+      },
+      {
+        "id": "R8-D03",
+        "group": "Zhengyang-2024-typical-service-case",
+        "category": "CIVIL_DISPUTE",
+        "reported_payment": "JUDICIAL_REPORTED_PAYMENT",
+        "raw_payment": false,
+        "raw_preterms": false,
+        "raw_delivery": false,
+        "cutoff_verified": false,
+        "association": {
+          "decision": "UNKNOWN_REVIEW",
+          "roles": {
+            "operator": "UNKNOWN",
+            "payee": "UNKNOWN",
+            "service": "UNKNOWN"
+          },
+          "cutoff": null,
+          "excluded": 0,
+          "safety_clearance": false
+        }
+      },
+      {
+        "id": "R8-D04",
+        "group": "Shanghai2-2026-withdrawal-no-service",
+        "category": "CIVIL_DISPUTE",
+        "reported_payment": "JUDICIAL_REPORTED_PAYMENT",
+        "raw_payment": false,
+        "raw_preterms": false,
+        "raw_delivery": false,
+        "cutoff_verified": false,
+        "association": {
+          "decision": "UNKNOWN_REVIEW",
+          "roles": {
+            "operator": "UNKNOWN",
+            "payee": "UNKNOWN",
+            "service": "UNKNOWN"
+          },
+          "cutoff": null,
+          "excluded": 0,
+          "safety_clearance": false
+        }
+      },
+      {
+        "id": "R8-D05",
+        "group": "HKCC-590-case1",
+        "category": "CIVIL_DISPUTE",
+        "reported_payment": "MEDIATION_REPORTED_PAYMENT",
+        "raw_payment": false,
+        "raw_preterms": false,
+        "raw_delivery": false,
+        "cutoff_verified": false,
+        "association": {
+          "decision": "UNKNOWN_REVIEW",
+          "roles": {
+            "operator": "UNKNOWN",
+            "payee": "UNKNOWN",
+            "service": "UNKNOWN"
+          },
+          "cutoff": null,
+          "excluded": 0,
+          "safety_clearance": false
+        }
+      },
+      {
+        "id": "R8-D06",
+        "group": "HKCC-590-case2",
+        "category": "CIVIL_DISPUTE",
+        "reported_payment": "MEDIATION_REPORTED_PAYMENT",
+        "raw_payment": false,
+        "raw_preterms": false,
+        "raw_delivery": false,
+        "cutoff_verified": false,
+        "association": {
+          "decision": "UNKNOWN_REVIEW",
+          "roles": {
+            "operator": "UNKNOWN",
+            "payee": "UNKNOWN",
+            "service": "UNKNOWN"
+          },
+          "cutoff": null,
+          "excluded": 0,
+          "safety_clearance": false
+        }
+      },
+      {
+        "id": "R8-D07",
+        "group": "HKCC-590-case3-platform",
+        "category": "CIVIL_DISPUTE",
+        "reported_payment": "MEDIATION_REPORTED_PAYMENT",
+        "raw_payment": false,
+        "raw_preterms": false,
+        "raw_delivery": false,
+        "cutoff_verified": false,
+        "association": {
+          "decision": "UNKNOWN_REVIEW",
+          "roles": {
+            "operator": "UNKNOWN",
+            "payee": "UNKNOWN",
+            "service": "UNKNOWN"
+          },
+          "cutoff": null,
+          "excluded": 0,
+          "safety_clearance": false
+        }
+      },
+      {
+        "id": "R8-U01",
+        "group": "HKCC-590-case3-thirdparty",
+        "category": "SUSPECTED_THIRD_PARTY_SOLICITATION",
+        "reported_payment": "REPORTED_REFUSED",
+        "raw_payment": false,
+        "raw_preterms": false,
+        "raw_delivery": false,
+        "cutoff_verified": false,
+        "association": {
+          "decision": "UNKNOWN_REVIEW",
+          "roles": {
+            "operator": "UNKNOWN",
+            "payee": "UNKNOWN",
+            "service": "UNKNOWN"
+          },
+          "cutoff": null,
+          "excluded": 0,
+          "safety_clearance": false
+        }
+      },
+      {
+        "id": "R8-F01",
+        "group": "Longquan-2022-recharge-criminal-case",
+        "category": "AUTHORITY_CONFIRMED_FRAUD",
+        "reported_payment": "AUTHORITY_REPORTED_PAYMENT",
+        "raw_payment": false,
+        "raw_preterms": false,
+        "raw_delivery": false,
+        "cutoff_verified": false,
+        "association": {
+          "decision": "UNKNOWN_REVIEW",
+          "roles": {
+            "operator": "UNKNOWN",
+            "payee": "UNKNOWN",
+            "service": "UNKNOWN"
+          },
+          "cutoff": null,
+          "excluded": 0,
+          "safety_clearance": false
+        }
+      },
+      {
+        "id": "R8-D08",
+        "group": "USCA9-19-55807",
+        "category": "CIVIL_DISPUTE",
+        "reported_payment": "JUDICIAL_REPORTED_PAYMENT",
+        "raw_payment": false,
+        "raw_preterms": false,
+        "raw_delivery": false,
+        "cutoff_verified": false,
+        "association": {
+          "decision": "UNKNOWN_REVIEW",
+          "roles": {
+            "operator": "UNKNOWN",
+            "payee": "UNKNOWN",
+            "service": "UNKNOWN"
+          },
+          "cutoff": null,
+          "excluded": 0,
+          "safety_clearance": false
+        }
+      }
+    ]
+  },
+  "admission": {
+    "actual_risk_receipt_indicators": 7,
+    "official_rows": 8,
+    "category_conflicts": 1,
+    "actual_sec_identifier_joins": 2,
+    "actual_tripartite_payment_service_verifications": 0,
+    "r8_event_rows_checked": 10,
+    "first_payment_cutoff_proven": 0,
+    "blind_tests": 0,
+    "unknown_is_not_fraud_or_safe": true
+  },
+  "policy": {
+    "no_suspicious_site_requests": true,
+    "no_active_contact": true,
+    "no_registration": true,
+    "no_payment": true,
+    "no_new_bulk_risk_download": true,
+    "no_paid_api": true,
+    "no_small_sample_model_retest": true,
+    "no_model_changes": true,
+    "role_association_requires": "explicit verified exact identifiers with same namespace, public and observed dates strictly before cutoff; same ID not safety clearance; receipt output has no operator ownership link",
+    "next": "mainland official lawful public registry raw records, obtain legally shared redacted existing checkout merchant and receipt+service evidence without contact or payment; add no auto polling or claims before verification"
+  },
+  "adapter_sha256": "7ac1896bdec61a15b318486c8c3b1159de23463bacf1e706024935dca2451124"
+}
