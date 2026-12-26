@@ -1,0 +1,177 @@
+{
+  "version": "V0.3-R5",
+  "date": "2026-12-26",
+  "status": "SEALED_STAGED_EVIDENCE_REVIEW_BENEFIT_OBSERVED_STRICT_GATE_FAILED_NO_DEPLOYMENT",
+  "parent": "d9f58ea4f069a66b391307f27e1854613a3d9a8f",
+  "frozen_rule": "93b60553f3c6964c9b1ca2f7c1f9e69e9700deb1",
+  "rule_blob": "0f7ac4de995599ffbec80e9405105efcb102c7cd",
+  "stage1_commits": [
+    "dcc01deda4b922f764d929a160733aa81cba986d",
+    "e05a23d57ba5cdddbe904c94b283ba4526fb8451",
+    "5d8d972622b186ef7494a39651917bd185776453"
+  ],
+  "stage2_commits": [
+    "2c0cf90d110c8a9e50fc1e855bcac2a5865c1a11",
+    "1423232b8766b14dff8a2a4b206b53130a5258c8"
+  ],
+  "source_labels": [
+    {
+      "id": "H71",
+      "label": "CIVIL_MEMBERSHIP_DISPUTE",
+      "date": "2023-02-22",
+      "url": "https://www.bjjubao.org.cn/m/2023-02/22/content_44224.html",
+      "source": "北京日报法院法官案例/举报平台转载",
+      "grade": "A-",
+      "quality": "Purchase and VIP rights described; court upheld account restrictions; actual use details and prepayment channel not verified; not clean negative."
+    },
+    {
+      "id": "H26",
+      "label": "AUTHORITY_SCAM_FIRST_RECORDED_PAYMENT",
+      "date": "2024-03-21",
+      "url": "https://gaj.huangshi.gov.cn/fwms/yasf/202403/t20240321_1105064.html",
+      "source": "黄石公安",
+      "grade": "A",
+      "quality": "First documented payment request follows return promise; complete earlier payment history unknown; sensitivity excluding."
+    },
+    {
+      "id": "H83",
+      "label": "CIVIL_DISPUTE_PARTIAL_PERFORMANCE",
+      "date": "2024-07-11",
+      "url": "https://fy.huaian.gov.cn/col/11899_458884/art/17197632/172068657537467TgSloJ.html",
+      "source": "淮安中院",
+      "grade": "A",
+      "quality": "Actual service fee and partial delivery documented; written contract supplemented later, first-payment timing unknown."
+    },
+    {
+      "id": "H54",
+      "label": "AUTHORITY_SCAM_FIRST_PAYMENT_REQUEST",
+      "date": "2024-05-28",
+      "url": "https://www.ynjc.gov.cn/jcqzfxxgk/tzgg4125/20240528/1534372.html",
+      "source": "江川公安",
+      "grade": "A-",
+      "quality": "Initial membership demand explicit; additional condition not reliably first-payment aligned, excluded."
+    },
+    {
+      "id": "H12",
+      "label": "AUTHORITY_SCAM_FIRST_PAYMENT_REQUEST",
+      "date": "2025-10-15",
+      "url": "https://www.geermu.gov.cn/details?id=ff8080819983a59e0199e6acccbc02ad",
+      "source": "格尔木政府/警方警情",
+      "grade": "A-",
+      "quality": "First payment request explicitly linked to promised return; later loss not used."
+    },
+    {
+      "id": "H39",
+      "label": "ORDINARY_REPORTED_SUBSCRIPTION_NOT_GOLD_NEGATIVE",
+      "date": "2026-12-16",
+      "url": "https://www.szzg.gov.cn/2026/szzg/xyzx/202612/t20261216_5404216.htm",
+      "source": "数字中国建设峰会/人民日报",
+      "grade": "B",
+      "quality": "Annual AI subscription and usage interview, no independent invoice or dispute absence verification; adjacent sector."
+    },
+    {
+      "id": "H62",
+      "label": "ORDINARY_REPORTED_SUBSCRIPTION_NOT_GOLD_NEGATIVE",
+      "date": "2026-12-16",
+      "url": "https://www.szzg.gov.cn/2026/szzg/xyzx/202612/t20261216_5404216.htm",
+      "source": "数字中国建设峰会/人民日报",
+      "grade": "B",
+      "quality": "Professional subscription and actual usage interview; shares source cluster with H39; adjacent sector."
+    },
+    {
+      "id": "H95",
+      "label": "ORDINARY_REPORTED_SUBSCRIPTION_NOT_GOLD_NEGATIVE",
+      "date": "2023-04-26",
+      "url": "https://wxb.xzdw.gov.cn/xxh/xxhgzdt/202304/t20230426_345533.html",
+      "source": "西藏网信办/经济日报",
+      "grade": "B",
+      "quality": "Digital reading purchase and prior actual daily use described; no receipt or proof paid-member-only service use; adjacent sector."
+    }
+  ],
+  "method": "Independent collector provided minimal deidentified facts, then additional pre-payment facts, then labels after each prediction set persisted. Root reopened all seven distinct publisher URLs. For H95, other seven labels were revealed before H95 stage2 but its own label/source remained masked. Retrospective descriptions can imply outcomes; staged simulation, not prospective or actual human review. No tuning; same R4 A logic. No new runner.",
+  "logic_checks": {
+    "field_merge_cases": 27,
+    "field_merge_pass": 27,
+    "workflow_checks": [
+      {
+        "name": "postpayment-only high risk not added",
+        "pass": true
+      },
+      {
+        "name": "documented additional fact",
+        "pass": true
+      },
+      {
+        "name": "unknown time boundary remains",
+        "pass": true
+      },
+      {
+        "name": "existing high risk remains",
+        "pass": true
+      }
+    ],
+    "all_pass": true
+  },
+  "metrics": {
+    "all": {
+      "n": 8,
+      "beforeHigh": 0,
+      "afterHigh": 2,
+      "beforeReview": 8,
+      "afterReview": 6,
+      "low": 0
+    },
+    "fraud": {
+      "n": 3,
+      "beforeHigh": 0,
+      "afterHigh": 2,
+      "beforeReview": 3,
+      "afterReview": 1,
+      "low": 0
+    },
+    "civil": {
+      "n": 2,
+      "beforeHigh": 0,
+      "afterHigh": 0,
+      "beforeReview": 2,
+      "afterReview": 2,
+      "low": 0
+    },
+    "ordinary_reported": {
+      "n": 3,
+      "beforeHigh": 0,
+      "afterHigh": 0,
+      "beforeReview": 3,
+      "afterReview": 3,
+      "low": 0
+    },
+    "cutoff_unknown": {
+      "n": 4,
+      "beforeHigh": 0,
+      "afterHigh": 0,
+      "beforeReview": 4,
+      "afterReview": 4,
+      "low": 0
+    },
+    "strict_fraud_miss_before": 1,
+    "strict_fraud_miss_after": 0.3333333333333333,
+    "sensitivity_excluding_H26": {
+      "n": 2,
+      "high": 1,
+      "strict_miss": 0.5
+    },
+    "coverage_before": 0,
+    "coverage_after": 0.25,
+    "review_queue_reduction": 0.25,
+    "clean_member_fpr": null,
+    "unknown_cutoff_rejection": 1,
+    "ordinary_source_clusters": 2,
+    "strict_miss_exact_CI95": [
+      0.008403758659612626,
+      0.905700675
+    ]
+  },
+  "interpretation": "Paired same-case staged assessment: 8/8 reviewed initially, 6/8 after supplement, 2 correctly escalated to STOP_VERIFY. No LOW, no clean actual normal dating membership transaction. Strict misses 1/3 (33.3%) on narrative-based first recorded payment fraud; excluding H26 uncertain complete prior payment history 1/2 (50%). No claims 0% FPR: three ordinary transaction reports are two independent source clusters in adjacent sectors only. Civil cases both retained review. Unknown cutoff 4/4 reviewed; not proof of unknown-category accuracy. Review queue reduction 25% of eight after additional evidence, not human time or end-to-end labor savings. No release or deployment; strict miss target <=10% fails, FPR <=5% unestimable.",
+  "next": "Prioritize collection feasibility for consented, redacted, pre-payment actual normal dating membership proof without active outreach or spending. Keep official documentary controls and adjacent reported ordinary transactions distinct. Assess human review workload with consented actual case records only after authorization; no more threshold optimization on consumed holdouts. R1–R4 and V0.2-R10 remain unchanged.",
+  "constraints": "No suspect site access, registration, payment, contact, paid services, or new runner. Only public source references and anonymized facts."
+}
