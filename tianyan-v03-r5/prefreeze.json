@@ -1,0 +1,32 @@
+{
+  "version": "V0.3-R5 evidence-first review frozen",
+  "parent": "d9f58ea4f069a66b391307f27e1854613a3d9a8f",
+  "purpose": "Pre-first-payment consumer protection, not criminal attribution. No model parameter search; R4 candidate A is unchanged. R5 is a frozen evidence workflow, not new classifier. Separate automated screening and AI-assisted simulated manual review from human review.",
+  "input_feature_order": [
+    "cutoff_missing",
+    "promised_monetary_return_for_payment",
+    "unverified_specific_intimate_meeting_contingent_on_payment",
+    "explicit_deceptive_or_coercive_payment_request",
+    "documented_service_operator",
+    "documented_fee_scope_and_exit",
+    "explicit_material_contract_discrepancy",
+    "actual_purchase_context_verified"
+  ],
+  "stage1": "Use only minimal initial facts. R4 A unchanged: cutoff not distinctly established -> REVIEW; explicit documented risk -> STOP_VERIFY; explicit contract concern -> TERMS_REVIEW; LOW requires jointly documented service, payment and exit context and explicit absence of defined risk signals. Everything else REVIEW. Treat uncertainty as missing evidence, not absence.",
+  "stage2": "For REVIEW or TERMS_REVIEW only, examine additional publicly documented facts that demonstrably precede first payment. Retain stage1 facts; fill unknowns only when evidence supports, record conflicts as unknown and do not override confirmed facts. No metadata from police/court outcomes, later payment, complaints, failed cashout, victim outcome or historical domain status. No outside contact or active target access. Rerun unchanged candidate on the revised facts. A high warning remains high. If the document lacks evidence, preserve abstention.",
+  "three_tiers": {
+    "HIGH": "Stop payment and independently verify official channel; high-risk warning not confirmed fraud.",
+    "REVIEW": "Hold payment pending verification; route consumer terms separately when explicit; if information missing do not infer normal or fraudulent.",
+    "LOW": "Documented transaction and no observed risk under strict evidence requirements; not guarantee of safety."
+  },
+  "review_checklist": [
+    "Is first payment boundary independently clear?",
+    "What service is explicitly purchased and what is the contract relationship?",
+    "Are issuer and payment channel verifiable via public independent material?",
+    "Are fee and termination terms available before consent?",
+    "Is there a discrepancy, coercive request or a concrete reason to pause payment?",
+    "Document unknowns and avoid asking user to click suspicious links; refer unresolved cases to appropriate trusted official consumer-protection or police channel."
+  ],
+  "evaluation": "Independent source collector supplies deidentified minimal first-payment facts, then supplemental facts from same public pre-payment account, then labels after predictions committed. Source URLs used only for post-lock audit. Retrospective case reports may reveal label; no prospective real-world experiment. Keep real clear-cutoff fraud, ambiguous timing, documented real legitimate transactions, civil disputes and public policy proxies distinct. Report strict high-alert misses, unsafe low releases, review count before/after, coverage and true-negative FPR only if credible clean actual normal transactions. No accuracy from synthetic or policy proxy. No claims of human-reviewed labor or time saved; no target threshold adjustment. Previous R3/R4 test sets consumed.",
+  "acceptance": "Research targets FNR<=10%, FPR<=5%, useful coverage; missing clean controls blocks deployment regardless of performance. Preserve mother, historical seals; no active contact, registration, recharge, new runner or paid services."
+}
