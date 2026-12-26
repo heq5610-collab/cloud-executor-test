@@ -1,0 +1,126 @@
+{
+  "version": "V0.3-R6",
+  "date": "2026-12-26",
+  "status": "SEALED_FIRST_PAYMENT_INTERVENTION_EVIDENCE_GAP_NO_DEPLOYMENT",
+  "parent": "68564b08bec8a5b4db088ec473ff7e11618a819e",
+  "prefreeze": "52978f09eb43ba8113c977a90e6ba6df013104bf",
+  "checklist_commit": "209b52352f32614c7eeda827aa32ba30e098b501",
+  "checklist_blob": "8a24c6df50df284d99fe1988e2a635ebd1fa19c1",
+  "prediction_commits": [
+    "2b3cc7475f61168a474faec57490cff64edc573b",
+    "ef8164142d0eb5815b0c1fcba3d5dc71a31e0e91"
+  ],
+  "method": "Independent collector sent label-free first-payment facts; rules unchanged; each set of predictions committed before its labels. Root read official pages or indexed official source; K53 excluded; K28 direct open not available but independent indexed text corroborated. Retrospective manual encoding, not a prospective random evaluation.",
+  "sources": [
+    {
+      "id": "K28",
+      "label": "ADJACENT_INVESTMENT_FIRST_PAYMENT_INTERVENTION",
+      "source": "库尔勒市政府/市融媒体中心",
+      "date": "2024-09-25",
+      "url": "https://www.xjkel.gov.cn/xjkrls/c110125/202409/1b13f57cf6af4d05a91907a454092c53.shtml",
+      "quality": "Collector read original, root direct open failed but independent official indexed full relevant text explicitly states no transfer/no financial loss; no bank statement; investment not membership. Do not count avoided estimate as actual spending."
+    },
+    {
+      "id": "K74",
+      "label": "EARLY_WARNING_NO_PAYMENT_REQUEST_DOCUMENTED",
+      "source": "南京公安认证微博经新浪展示",
+      "date": "2026-07-21",
+      "url": "https://www.sina.cn/news/detail/5323150105772712.html",
+      "quality": "Root read public post; one account funds unchanged, payer denies transfer; no precise payment request or complete cross-account history."
+    },
+    {
+      "id": "K16",
+      "label": "MEMBERSHIP_FIRST_RECORDED_REQUEST_RETROSPECTIVE_PAID_FRAUD",
+      "source": "平安浙江网转载海峡导报/厦门警方",
+      "date": "2025-12-29",
+      "url": "https://www.pazjw.gov.cn/shuoan/202512/t20251229_31426672.shtml",
+      "quality": "Original public article read; first recorded membership demand known, subsequent actual multiple payments; no confirmation of first actual membership payment; no prepayment intervention."
+    },
+    {
+      "id": "K53",
+      "label": "EXCLUDED_INDEX_ONLY_FIRST_SUCCESSFUL_PAYMENT_UNCERTAIN",
+      "source": "广东公安公开短视频及同案媒体",
+      "date": "2026-12-07",
+      "url": "https://www.douyin.com/video/7716485479931157928",
+      "cross_source": "https://m.itouchtv.cn/article/e6f6692b77375bdc7c1c7de21ee5e1df",
+      "quality": "Indexed official description, original page not independently opened, apparent failed transfers do not establish no prior payment; cash intervention only; same event two reports."
+    },
+    {
+      "id": "K85",
+      "label": "MEMBERSHIP_FIRST_RECORDED_REQUEST_RETROSPECTIVE_PAID_FRAUD",
+      "source": "晋城市政府转载晋城新闻网",
+      "date": "2026-06-22",
+      "url": "https://www.jcgov.gov.cn/dtxx/ztzl/2021nzt/FFDYWLZPJZGJXCY_43471/zxdt_43475/202606/t20260622_2362802.shtml",
+      "quality": "Original public article read; promise before first recorded payments; later actual payments and subsequent police-bank intervention; no first-payment prevention."
+    }
+  ],
+  "metrics": {
+    "all_collected": {
+      "n": 5,
+      "high": 2,
+      "review": 3,
+      "low": 0,
+      "pause_recommended": 5
+    },
+    "main": {
+      "n": 4,
+      "high": 2,
+      "review": 2,
+      "low": 0,
+      "pause_recommended": 4
+    },
+    "adjacent_documented_prior_intervention": {
+      "n": 1,
+      "high": 1,
+      "review": 0,
+      "low": 0,
+      "pause_recommended": 1
+    },
+    "early_without_payment_request": {
+      "n": 1,
+      "high": 0,
+      "review": 1,
+      "low": 0,
+      "pause_recommended": 1
+    },
+    "membership_first_recorded_request_retrospective": {
+      "n": 2,
+      "high": 1,
+      "review": 1,
+      "low": 0,
+      "pause_recommended": 2
+    },
+    "excluded_index_only_uncertain": {
+      "n": 1,
+      "high": 0,
+      "review": 1,
+      "low": 0,
+      "pause_recommended": 1
+    },
+    "membership_retrospective_strict_alert_miss": 0.5,
+    "membership_retrospective_miss_CI95": [
+      0.012579117093425,
+      0.987420882906575
+    ],
+    "clean_normal_FPR": null,
+    "confirmed_narrow_first_payment_interventions": 0,
+    "confirmed_adjacent_first_payment_interventions": 1,
+    "model_executed_interventions": 0,
+    "main_coverage": 0.5,
+    "no_false_release_not_accuracy": true
+  },
+  "normal_evidence_search": {
+    "result": "No independently documented, undisputed same-sector online dating membership payment and service delivery acquired. Search public court/consumer protection, official policies and interviews. Interviews may describe ordinary purchases but do not independently document payment and delivery; disputed contracts, offline marriage service, and promotional stories not gold negatives. This is a data-access gap, not proof no such data exist.",
+    "adjacent_interview": "https://finance.sina.com.cn/tech/csj/2020-12-27/doc-iiznctke8719275.shtml (self-reported paid memberships, adverse user experiences, no clean receipt/service verification; not included in holdout)"
+  },
+  "conclusion": "Four main research cases; 2 high alerts, 2 reviews, no LOW; membership retrospective first-recorded request 1/2 high alert and 1/2 review (strict miss 50%, extremely uncertain). One documented zero-loss early police intervention, adjacent investment; zero confirmed narrow-domain first-payment interventions. K74 is early but no charge request. Model never executed actual intervention, zero causally attributable success, 4 pause suggestions not financial loss prevention. Normal FPR unestimable. Do not deploy; threshold and mother unchanged. Future R7 should shift toward evidence intake pilot using only voluntarily supplied redacted existing records and public sources, no solicitation or test payments, avoid repeat small holdouts until meaningful data available.",
+  "preserved": [
+    "V0.2-R10",
+    "V0.3-R1",
+    "V0.3-R2",
+    "V0.3-R3",
+    "V0.3-R4",
+    "V0.3-R5"
+  ],
+  "constraints": "No suspect site visit, contact, registration, payment, paid service, no runner, no other project change."
+}
