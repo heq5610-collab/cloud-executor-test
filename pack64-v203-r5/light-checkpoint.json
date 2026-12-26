@@ -1,0 +1,36 @@
+{
+  "scope": "R5 continuation; key-presence gate and import packaging, no real device execution",
+  "status": "BLOCKED_AWAITING_DEVICE",
+  "evidence": {
+    "phone_source": "phone-wire/51930041253-1:v2/Pack64V202.js",
+    "phone_delete_line": 208,
+    "delete_condition": "mode===3 and saved?.length",
+    "cloud_receiver_source": "phone-wire/51930041253-1:v2/receiver.py",
+    "cloud_receiver_key_generated_in_process": true,
+    "cloud_receiver_persistence_designed": false,
+    "legacy_key_current_existence": "UNKNOWN",
+    "keychain_remote_tool": "NOT_AVAILABLE",
+    "library_direct_binary_import": "NOT_CONFIRMED",
+    "repo_visibility": "public"
+  },
+  "package": {
+    "path": "pack64-v203-r5/Pack64-R5-Light.scriptable",
+    "commit": "f6b1d26d894cfa87039c679436f690f0745add27",
+    "blob": "ed273124aa4b93ef8863fdccf6866db63160aa54",
+    "syntax": "PASS",
+    "readback": "PASS",
+    "mock_absent_key_branch": "PASS",
+    "real_phone": "NOT_RUN"
+  },
+  "next": {
+    "absent": "report KEY_ABSENT and stop; no download, upload, key read or original substitution",
+    "present": "verify R4 hashes, authenticate historic ciphertext using local read-only key, reject altered tag, attempt full 48-frame WebCodecs decode, export audit and authenticated restored video only with user action"
+  },
+  "restrictions": {
+    "original_reply_read": false,
+    "original_video_read": false,
+    "real_key_exported": false,
+    "new_workflow_requested": false,
+    "plain_video_to_public_repo": false
+  }
+}
