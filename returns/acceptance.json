@@ -1,0 +1,33 @@
+{
+  "source": "Independent Library text reads of test5m.json and test10m.json, no sender data fallback",
+  "files": {
+    "5": {
+      "bytes": 5242880,
+      "sha256": "6fecb23cdaa4c93b752574a7c74786bfbc301343ab3ed11b5ea3b3dd53e9a2f0",
+      "pages": 22,
+      "lines": 15362,
+      "verified_parts": 5120
+    },
+    "10": {
+      "bytes": 10485760,
+      "sha256": "8b9308e1f8be475bc7b8343afb698a694984bb3eef18c79b5ecd24f9206e964a",
+      "pages": 42,
+      "lines": 30722,
+      "verified_parts": 10240
+    }
+  },
+  "workflow": 51920532181,
+  "results_commit": "239a748ab169c00611871ab7c7af913cb70bca33",
+  "readback": "Fresh sparse checkout of returns only, both cmp exact, sizes and pinned SHA-256 verified, 5 MiB prefix identical",
+  "checkpoint": "f04530b18bff68bedb74678bbe0ab59149e3647d",
+  "independent_agent_resume": {
+    "from_line": 1538,
+    "through_line": 3073,
+    "version_and_cached_block_rechecked": true,
+    "commit": "9c8ad60e48d20855189a93f098f677ecc7f774db",
+    "scope": "Separate agent context in same chat; no client restart or separate user chat tested"
+  },
+  "window_max_requested": 768,
+  "raw_json_verified": false,
+  "reverse_library_write_tested": false
+}
