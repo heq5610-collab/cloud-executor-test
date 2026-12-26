@@ -1,0 +1,61 @@
+{
+  "source": "test8.json via Library text read only",
+  "library_metadata_bytes": 12148,
+  "read_text_bytes": 12147,
+  "raw_container_verified": false,
+  "parts": [
+    {
+      "index": 0,
+      "bytes": 1024,
+      "sha256": "552e9274ae4997cd969497b2b3b928c31649fc074f44418b9d7c9bf11c8c8ec0",
+      "match": true
+    },
+    {
+      "index": 1,
+      "bytes": 1024,
+      "sha256": "12c58ccd919196c695f667469d58a726469bde5916b422c2a10758ea028d47fc",
+      "match": true
+    },
+    {
+      "index": 2,
+      "bytes": 1024,
+      "sha256": "17efcf0192b603c192724a01a803d199006481666aec7f5ee9e1fba4657e211c",
+      "match": true
+    },
+    {
+      "index": 3,
+      "bytes": 1024,
+      "sha256": "f6717138496ac26d927c3a7f962bad8527761e370b2d44d49207c4f2c810b2ac",
+      "match": true
+    },
+    {
+      "index": 4,
+      "bytes": 1024,
+      "sha256": "20f9a8891232a55f2a870e3cfe04bbf3cd835a415ada5e445a8b0eab5e8a47ce",
+      "match": true
+    },
+    {
+      "index": 5,
+      "bytes": 1024,
+      "sha256": "b9862e061f90ff9d1b149bbf5058ec398dbd5670aaf8d97eb56706362cf276f1",
+      "match": true
+    },
+    {
+      "index": 6,
+      "bytes": 1024,
+      "sha256": "5fa67d66d88c09885f24c65a710c1df76cc14bd66ece99a719a7da9c1b860afa",
+      "match": true
+    },
+    {
+      "index": 7,
+      "bytes": 1024,
+      "sha256": "9af7278698640326247fa09ec7172515dbb1c035017a42640fce18159a869c93",
+      "match": true
+    }
+  ],
+  "bytes": 8192,
+  "sha256": "a3c2b7b794f906398fc82e5e3b1ce550c93fc618be27c0a86b066a131a39fe68",
+  "matches_pinned_digest": true,
+  "source_fill": false,
+  "returned_blob": "66bca9300721ca512d330f3f67650e9092914865"
+}
