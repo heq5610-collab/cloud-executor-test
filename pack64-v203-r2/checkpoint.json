@@ -1,0 +1,45 @@
+{
+  "manifest": {
+    "format": "Pack64-V203-R2-synthetic-restart",
+    "count": 4,
+    "bytes": 81,
+    "sha256": "fe87ad0023607bd4f7738dc75983d79735071684b3db681bbdc927de86ba8c40",
+    "parts": [
+      {
+        "index": 1,
+        "bytes": 23,
+        "sha256": "bb902a7f7d66355c89afeb6b9903589f0253fa01719885a46d3e1232cb32ab01"
+      },
+      {
+        "index": 2,
+        "bytes": 23,
+        "sha256": "9e93ae6696c250cee156e2069ced2884df9f68370bc070d30b6b3c72b6cda19c"
+      },
+      {
+        "index": 3,
+        "bytes": 20,
+        "sha256": "dcacfa2db44bbb9ebe06807b37b630cc318e99d5e461e93c95fb77d9d676114d"
+      },
+      {
+        "index": 4,
+        "bytes": 15,
+        "sha256": "adcbf24994f2ec5fc2f43af9b3ada09088a7fc1b58e09eb3ba900f4d7083b440"
+      }
+    ]
+  },
+  "verified": [
+    {
+      "index": 1,
+      "bytes": 23,
+      "sha256": "bb902a7f7d66355c89afeb6b9903589f0253fa01719885a46d3e1232cb32ab01",
+      "text": "PC64 synthetic restart/"
+    },
+    {
+      "index": 2,
+      "bytes": 23,
+      "sha256": "9e93ae6696c250cee156e2069ced2884df9f68370bc070d30b6b3c72b6cda19c",
+      "text": "checkpoint partition A/"
+    }
+  ],
+  "next_part": 3
+}
