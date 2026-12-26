@@ -1,0 +1,131 @@
+{
+  "version": "Pack64 V2.0.3",
+  "historical_run": 51930041253,
+  "scope": "independent validation; metadata only; no original or plaintext video uploaded",
+  "date": "2026-12-26",
+  "ciphertext_identity": {
+    "github_blob_sha": "a73d1dbdee61be3abd219ec2b55a5f5d3703915a",
+    "github_reply_bytes": 40531,
+    "library_reply_json_exact": true,
+    "library_reply_1_json_exact": true,
+    "status": "PASS for ciphertext identity; historical AES-GCM decryption and cryptographic binding to MP4 not independently repeated"
+  },
+  "video": {
+    "bytes": 22685,
+    "sha256": "d26f69af44b33b3922e3cbe04f2e307573a635f235c4a153c465bfb0a48ea84d",
+    "structural_frames": 48,
+    "full_codec_decode": "BLOCKED: independent executor unavailable; no valid decoder"
+  },
+  "resilience": {
+    "passed": 11,
+    "total": 11,
+    "tests": [
+      {
+        "case": "missing_12",
+        "pass": true,
+        "observed": {
+          "status": "MISSING",
+          "missing": [
+            12
+          ]
+        }
+      },
+      {
+        "case": "duplicate_identical",
+        "pass": true,
+        "observed": "DUPLICATE_IDENTICAL"
+      },
+      {
+        "case": "conflicting_duplicate",
+        "pass": true,
+        "observed": "BAD_HASH"
+      },
+      {
+        "case": "corrupt_part",
+        "pass": true,
+        "observed": "BAD_HASH"
+      },
+      {
+        "case": "truncated_part",
+        "pass": true,
+        "observed": "BAD_LENGTH"
+      },
+      {
+        "case": "invalid_base64",
+        "pass": true,
+        "observed": "BAD_BASE64"
+      },
+      {
+        "case": "out_of_range_index",
+        "pass": true,
+        "observed": "UNKNOWN_INDEX"
+      },
+      {
+        "case": "reverse_order",
+        "pass": true,
+        "observed": {
+          "status": "PASS",
+          "bytes": 22685,
+          "sha256": "d26f69af44b33b3922e3cbe04f2e307573a635f235c4a153c465bfb0a48ea84d"
+        }
+      },
+      {
+        "case": "checkpoint_resume_11_plus_12",
+        "pass": true,
+        "observed": {
+          "initial_missing": [
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23
+          ],
+          "revalidated": true,
+          "finished": {
+            "status": "PASS",
+            "bytes": 22685,
+            "sha256": "d26f69af44b33b3922e3cbe04f2e307573a635f235c4a153c465bfb0a48ea84d"
+          }
+        }
+      },
+      {
+        "case": "tampered_checkpoint",
+        "pass": true,
+        "observed": {
+          "status": "BAD_CHECKPOINT",
+          "index": 7
+        }
+      },
+      {
+        "case": "wrong_final_expected_hash",
+        "pass": true,
+        "observed": {
+          "status": "BAD_FINAL_HASH",
+          "bytes": 22685,
+          "sha256": "d26f69af44b33b3922e3cbe04f2e307573a635f235c4a153c465bfb0a48ea84d"
+        }
+      }
+    ],
+    "resume_scope": "across separate JS tool invocations using saved 11-part checkpoint; not a new ChatGPT session or persisted Library payload"
+  },
+  "reverse_transfer": {
+    "probe_sha256": "2e3215ea48307381ed1ef05db02a2a405e703c62db1f48164f57b887677d8379",
+    "probe_bytes": 65,
+    "expected": "read GitHub probe and compare digest; Library write requires authorized working executor; no direct content-write tool available",
+    "library_write_status": "BLOCKED"
+  },
+  "safety": {
+    "no_new_actions_requested": true,
+    "no_original_used": true,
+    "no_keys_published": true,
+    "no_paid_services_used": true,
+    "existing_main_untouched": true
+  }
+}
