@@ -1,0 +1,29 @@
+{
+  "version": "V0.3-R3-RULE-PREFREEZE-1",
+  "parent": "7f301169ee3535de3cfdbfc358c2dffaab8ef26d",
+  "cutoff": "Information explicitly available before first payment authorization; unknown if not documented. Never use police/court outcome, later payment, cash-out failure, published label, known historical target or source reputation as model features. No inference from missing information.",
+  "features": {
+    "payment_linked_to_promised_return": "Y only if account explicitly ties payment to promised money/earnings, not ordinary discount or loyalty reward",
+    "payment_linked_to_guaranteed_offline_access": "Y only if explicitly promised personal meeting/intimacy conditional on payment; access to general dating features is not this",
+    "unverified_external_payment_request": "Y only if evidence explicitly says unfamiliar channel or unrelated payment entity, not simply unknown",
+    "explicit_misleading_terms_at_cutoff": "Y only when clear contemporaneous discrepancy stated, not a later dispute or missing description",
+    "documented_service_and_operator": "Y when publicly verifiable service/issuer clear before payment",
+    "documented_cancel_or_refund_terms": "Y when documented applicable payment/cancel terms available before payment",
+    "critical_cutoff_missing": "Y when first-payment boundary cannot be established; policy proxy separate from actual event"
+  },
+  "values": [
+    "Y",
+    "N",
+    "U"
+  ],
+  "rules_ordered": [
+    "If critical_cutoff_missing is Y or U then REVIEW",
+    "If payment_linked_to_promised_return is Y or (payment_linked_to_guaranteed_offline_access is Y and unverified_external_payment_request is Y), then STOP_AND_VERIFY",
+    "If explicit_misleading_terms_at_cutoff is Y then REVIEW_CONSUMER_TERMS",
+    "If documented_service_and_operator and documented_cancel_or_refund_terms are Y AND the four risk fields are explicitly N, then LOW_RISK",
+    "Otherwise REVIEW"
+  ],
+  "interpretation": "STOP_AND_VERIFY means pause and independently verify, never legal guilt. LOW_RISK is not safety guarantee. REVIEW and REVIEW_CONSUMER_TERMS are abstentions for binary fraud assessment; keep civil dispute as third label, not clean negative.",
+  "metrics": "For fraud real cases high-alert misses include both LOW_RISK and abstentions in conservative first-payment recall; conditional false negative on decided subset separately. Legit actual cases high-alert FPR separate from documented-policy proxies. Unknown rejection = review count/unknown. Civil disputes distinguish alert/review/low. Source/time/platform cluster counts, intervals, no generalization, no tuning after heldout.",
+  "test_design": "Independent collector with no rule details; coding of facts only before label comparison; deterministic frozen evaluation; retrospective reports and policy proxies separate, not truly prospective blind external validation. Development source R1/R2 kept separate. No contact, registration, payment or paid services."
+}
