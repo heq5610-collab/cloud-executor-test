@@ -1,0 +1,31 @@
+{
+  "run": "51930041253-1",
+  "scope": "public synthetic fixture",
+  "status": "PARTIAL_PENDING_PHONE_OUTPUT",
+  "cloud": {
+    "job": 160556740973,
+    "conclusion": "success",
+    "source": "f2406e3a4aee634a3fb52f0175980d4f639850cb:v2/receiver.py",
+    "zip_crc32": "6b00744c",
+    "extracted_mp4_sha256": "d26f69af44b33b3922e3cbe04f2e307573a635f235c4a153c465bfb0a48ea84d"
+  },
+  "return_envelope": {
+    "bytes": 40531,
+    "library_text_identical_to_github": true,
+    "github_blob": "a73d1dbdee61be3abd219ec2b55a5f5d3703915a"
+  },
+  "reference_only": {
+    "source": "d1594470022a4029f7cdd33a57e92a30fb2ed0a0:media-proof/51920861031-1/receipt.json",
+    "bytes": 22685,
+    "frames": 48
+  },
+  "phone_output": {
+    "user_reported_decryption": true,
+    "identified": false,
+    "sha256": null,
+    "bytes": null,
+    "frames": null,
+    "content_match": null
+  },
+  "source_bytes_used_for_recovery": false
+}
