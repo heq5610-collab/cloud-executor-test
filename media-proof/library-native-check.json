@@ -1,0 +1,34 @@
+{
+  "input": "synthetic Library uploads",
+  "zip": {
+    "size": 22823,
+    "extraction": "pending"
+  },
+  "mp4": {
+    "size": 22685,
+    "video_tool": {
+      "duration_seconds": 2,
+      "width": 320,
+      "height": 180,
+      "fps": 24,
+      "audio": false,
+      "observations": [
+        {
+          "seconds": 0,
+          "color": "red"
+        },
+        {
+          "seconds": 1,
+          "color": "blue"
+        }
+      ]
+    }
+  },
+  "raw_file_access": "No byte stream from Library text reads. Workspace transfer paths returned, no verified bytes available to isolated script.",
+  "relay": "no confirmed upload; destination search empty",
+  "library_binary_hashes": "pending",
+  "encrypted_return_from_library": "pending",
+  "reverse_write": "pending",
+  "earlier_runner_test_only": 51920861031,
+  "used_repository_source_for_reconstruction": false
+}
