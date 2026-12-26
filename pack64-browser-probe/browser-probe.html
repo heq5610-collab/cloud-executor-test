@@ -1,0 +1,43 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; connect-src 'none'; base-uri 'none'; form-action 'none'"><title>Pack64 浏览器合成认证探针</title><style>body{font:16px/1.6 system-ui,sans-serif;background:#f6f8fb;color:#14253a;margin:0}main{max-width:580px;margin:0 auto;padding:24px}button,textarea{font:inherit}button{display:block;padding:13px;margin:10px 0;width:100%;border:1px solid #9bb0ca;border-radius:10px;background:white;color:#14253a}button:disabled{opacity:.45}button:first-of-type{background:#154c78;color:white}textarea{box-sizing:border-box;width:100%;min-height:220px;border-radius:10px;padding:10px}#status{padding:12px;background:#e7eef7;border-radius:10px}small{display:block;color:#41556c}</style></head><body><main><h1>浏览器安全认证探针</h1><p>仅用于合成随机挑战。此页面不传输数据、不访问历史密钥，不适合保存真实视频密钥。必须通过独立可信 HTTPS 地址使用。</p><p id="status" role="status">正在检查能力……</p><button id="init" disabled>创建合成测试</button><button id="ticket" disabled>查看公开票据</button><button id="recover" disabled>再次打开后恢复验证</button><button id="destroy" disabled>清除本测试密钥</button><label for="out">公开票据 / 验证回执</label><textarea id="out" readonly></textarea><button id="copy">复制公开结果</button><small>浏览器存储可能被系统清理；24 小时有效期在打开页面时检查，不是后台自动销毁。浏览器不可导出密钥不是硬件安全区。</small></main><script>"use strict";
+(async function(){
+const el=id=>document.getElementById(id), status=(s)=>{el("status").textContent=s}, txt=(x)=>{el("out").value=JSON.stringify(x,null,2)};
+const DB="Pack64-BrowserProbe-1", STORE="probe", SLOT="one-test", TTL=86400000;
+const hex=b=>Array.from(b,x=>x.toString(16).padStart(2,"0")).join("");
+const b64=b=>btoa(String.fromCharCode(...b));
+const raw=(s,n)=>{if(typeof s!=="string"||s.length!==Math.ceil(n/3)*4)throw Error("编码长度错误");const a=atob(s);if(a.length!==n||btoa(a)!==s)throw Error("编码错误");return Uint8Array.from(a,c=>c.charCodeAt(0))};
+const S=globalThis.crypto?.subtle;
+if(!S||!isSecureContext||location.protocol!=="https:"||window.top!==window.self||!globalThis.indexedDB){status("当前环境不支持：必须独立 HTTPS 页面，不能在不可信嵌入框中运行。未创建密钥。");return}
+const sha=async b=>hex(new Uint8Array(await S.digest("SHA-256",b)));
+const boot=hex(crypto.getRandomValues(new Uint8Array(16)));
+const aad=t=>new TextEncoder().encode(JSON.stringify(["Pack64-browser-probe-v1",t.id,t.created,t.expires,t.challenge_sha256,t.init_nonce]));
+const open=()=>new Promise((resolve,reject)=>{const r=indexedDB.open(DB,1);r.onupgradeneeded=()=>r.result.createObjectStore(STORE);r.onsuccess=()=>resolve(r.result);r.onerror=()=>reject(r.error);r.onblocked=()=>reject(Error("数据库被占用"))});
+async function access(mode,action){const d=await open();try{return await new Promise((resolve,reject)=>{const t=d.transaction(STORE,mode);let r;try{r=action(t.objectStore(STORE))}catch(e){t.abort();reject(e);return}t.oncomplete=()=>resolve(r.result);t.onerror=()=>reject(t.error||r.error);t.onabort=()=>reject(t.error||r.error||Error("事务撤销"))})}finally{d.close()}}
+const read=()=>access("readonly",s=>s.get(SLOT)), remove=()=>access("readwrite",s=>s.delete(SLOT));
+const buttons=["init","recover","destroy","ticket"];
+const disabled=v=>buttons.forEach(id=>el(id).disabled=v);
+function okKey(k){return k&&k.type==="secret"&&k.extractable===false&&k.algorithm.name==="AES-GCM"&&k.algorithm.length===256&&k.usages.includes("encrypt")&&k.usages.includes("decrypt")}
+async function active(){const r=await read();if(!r)return null;if(!Number.isSafeInteger(r.ticket.expires)||Date.now()>=r.ticket.expires){await remove();throw Error("测试已过期并清除；没有续接旧密钥")}if(!okKey(r.key))throw Error("保留的密钥记录无效");return r}
+function action(id,fn){el(id).addEventListener("click",async()=>{disabled(true);try{await fn()}catch(e){status("未通过："+(e?.message||"操作失败"))}finally{disabled(false)}})}
+action("init",async()=>{if(await active())throw Error("已有测试；先恢复或明确销毁");
+const now=Date.now(), key=await S.generateKey({name:"AES-GCM",length:256},false,["encrypt","decrypt"]);
+if(!okKey(key))throw Error("不是不可导出的 AES-256 密钥");
+const p=crypto.getRandomValues(new Uint8Array(32)),iv=crypto.getRandomValues(new Uint8Array(12));
+let t;
+try{t={version:1,mode:"browser-probe",id:hex(crypto.getRandomValues(new Uint8Array(16))),init_nonce:boot,created:now,expires:now+TTL,challenge_sha256:await sha(p),iv:b64(iv)};
+t.ciphertext=b64(new Uint8Array(await S.encrypt({name:"AES-GCM",iv,additionalData:aad(t),tagLength:128},key,p)));
+await access("readwrite",s=>s.add({key,ticket:t},SLOT));}finally{p.fill(0)}
+const check=await read();if(!okKey(check?.key)||JSON.stringify(check.ticket)!==JSON.stringify(t))throw Error("保存回读不一致");
+txt(t);status("本次创建及本页回读成功。只复制公开票据；封存后关闭页面，再重新打开同一地址进行恢复。");
+});
+action("ticket",async()=>{const r=await active();if(!r)throw Error("没有测试");txt(r.ticket);status("公开票据已显示，不含密钥。")});
+action("recover",async()=>{const r=await active();if(!r)throw Error("找不到已保留密钥");const t=r.ticket;if(t.init_nonce===boot||Date.now()<=t.created)throw Error("必须关闭本页，再重新打开；不能在创建页面内通过");
+const iv=raw(t.iv,12),cipher=raw(t.ciphertext,48),params={name:"AES-GCM",iv,additionalData:aad(t),tagLength:128};
+const p=new Uint8Array(await S.decrypt(params,r.key,cipher));let proof,h;try{proof=b64(p);h=await sha(p)}finally{p.fill(0)}if(h!==t.challenge_sha256)throw Error("挑战哈希不一致");
+const bad=cipher.slice();bad[bad.length-1]^=1;let rejected=false;try{await S.decrypt(params,r.key,bad)}catch(_){rejected=true}if(!rejected)throw Error("篡改控制失败");
+txt({version:1,mode:"browser-probe",status:"AUTHENTICATED",id:t.id,init_nonce:t.init_nonce,recovery_nonce:boot,created:t.created,expires:t.expires,recovered:Date.now(),challenge_sha256:h,challenge_proof_b64:proof,key_exported:false,tampered_tag_rejected:true});status("重新打开后的认证解密通过（设备端自报）。发送回执供独立验证；不含密钥。");
+});
+action("destroy",async()=>{if(!confirm("仅删除本页面的合成测试记录和密钥？"))return;await remove();if(await read())throw Error("删除未确认");el("out").value="";status("浏览器测试记录已删除。")});
+el("copy").addEventListener("click",async()=>{try{if(!el("out").value)return;await navigator.clipboard.writeText(el("out").value);status("公开票据或回执已复制；未复制密钥。")}catch(e){el("out").select();status("请手动复制选中文本。")}});
+try{const r=await active();disabled(false);status(r?"找到合成测试记录，可恢复或查看公开票据。":"可创建合成测试；不读取手机旧密钥、不接触私人视频。")}catch(e){disabled(false);status("存储检查："+(e?.message||"失败"))}
+})().catch(()=>{document.getElementById("status").textContent="能力检查失败；没有启用私人密钥功能。"});
+</script></body></html>
