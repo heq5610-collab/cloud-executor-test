@@ -1,0 +1,25 @@
+name: Pack64 bounded browser external-chat recovery
+on:
+  push:
+    branches: [verify/pack64-browser-cross-chat-20261226]
+    paths: ['.github/workflows/pack64-browser-cross-chat.yml']
+permissions:
+  contents: write
+jobs:
+  synthetic-cross-chat:
+    if: github.repository == 'heq5610-collab/cloud-executor-test'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 11
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Prepare isolated browser
+        run: |
+          python3 -m venv /tmp/pack64-browser-venv
+          /tmp/pack64-browser-venv/bin/pip install --disable-pip-version-check --quiet playwright==1.51.0
+          if ! command -v google-chrome >/dev/null && ! command -v chromium >/dev/null && ! command -v chromium-browser >/dev/null; then
+            /tmp/pack64-browser-venv/bin/python -m playwright install chromium
+          fi
+      - name: Close browser, await public ticket response, restart and authenticate
+        run: /tmp/pack64-browser-venv/bin/python pack64-browser-probe/cross-chat-test.py
