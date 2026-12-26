@@ -1,0 +1,29 @@
+{
+  "version": "V0.3-R6 evidence and prepayment intervention",
+  "parent": "68564b08bec8a5b4db088ec473ff7e11618a819e",
+  "scope": "No parameter search, no target site access or contact, no registration/payment, no paid service. R4 A/R5 rules unchanged. Evaluate preventive action and evidence availability separately from fraud attribution and actual human intervention.",
+  "features": [
+    "cutoff_missing",
+    "promised_monetary_return_for_payment",
+    "unverified_specific_intimate_meeting_contingent_on_payment",
+    "explicit_deceptive_or_coercive_payment_request",
+    "documented_service_operator",
+    "documented_fee_scope_and_exit",
+    "explicit_material_contract_discrepancy",
+    "actual_purchase_context_verified"
+  ],
+  "triage": "R4 A unchanged: uncertain cutoff -> REVIEW; explicit prepayment risk -> STOP_VERIFY; material contract discrepancy -> TERMS_REVIEW; LOW only fully evidenced service/payment/exit and explicit absence of defined risk; else REVIEW. No postpayment outcomes, labels or government source reputation used as features.",
+  "intervention": "HIGH: stop payment; independently check authorized official channels and report if warranted. REVIEW/TERMS_REVIEW: temporarily withhold payment, preserve already-available evidence, prefer authorized consumer-protection or police channels; no direct contact with suspected parties during research. LOW: informational, no assurance. A recommended pause is not a detected fraud or a successful intervention; actual effectiveness/resolution requires outcome evidence and user consent.",
+  "evidence_intake": {
+    "minimal_records": [
+      "Redacted first-payment offer/contract or contemporaneous screenshot, timestamp/order relative to payment",
+      "Independent operator or official checkout channel evidence (using established safe source)",
+      "Documented service scope, pricing, cancellation/termination terms before payment",
+      "Redacted proof of completed voluntary legitimate payment and evidence that corresponding service was delivered; label unknown if absent"
+    ],
+    "privacy": "Do not request or publish sensitive identities, chat IDs, QR/payment codes, full transaction IDs, financial accounts, credentials or exact location. For future volunteered records use private authorized storage and data minimization, public GitHub only aggregated counts and anonymized evidence flags. No active solicitation, registration or test purchase.",
+    "groups": "Separate confirmed first-payment police intervention (explicitly no prior payment), later-payment interruption, first-recorded-payment retrospective fraud, timing unknown, civil disputes, policy-only references, ordinary actual purchase report, independently documented clean same-sector transaction. Do not conflate categories."
+  },
+  "evaluation": "Independent new collector supplies minimal first-payment facts without label/source/outcome before frozen prediction; then reveal and verify source. Count strict high alerts, reviews, release and actual historical intervention separately; measure suitability/availability of original evidence. No estimate of FPR absent independently evidenced clean same-sector purchase. No causal claim that our tool prevented harm. No comparison to R5 across unequal sets as proof of model improvement. Prior R1-R5 data not reused as new test.",
+  "gate": "FNR<=10%, FPR<=5%, useful coverage; must pass with sufficient representative data and prospective/independent validation before deployment. No automatic blacklist or classification of crime."
+}
