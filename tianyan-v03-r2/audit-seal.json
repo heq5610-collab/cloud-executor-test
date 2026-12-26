@@ -1,0 +1,258 @@
+{
+  "version": "Tianyan V0.3-R2",
+  "date": "2026-12-26",
+  "status": "OFFICIAL_CSV_VERIFIED_7_OF_7_EARLY_SAMPLE_EXPANSION_SEALED_NO_BLIND_TEST",
+  "parent": "980065f2d62d6bc793e982c7d1420ef125ee265f",
+  "preserved_R10": "3dbdb92979a33d2e99f8a16a78f0d7d520a63040",
+  "official_source": {
+    "dataset": 176455,
+    "catalog": "https://data.gov.tw/dataset/176455",
+    "run": 51957239955,
+    "receipt_commit": "213099556beb1db8cd0711ad662dec3e6d12b6b8",
+    "receipt_blob": "945bf33e4842d1438fffebe850347aeee41e7645",
+    "receipt_path": "tianyan-v03-r2/official-csv-result.json",
+    "timestamp_utc": "2026-12-26T13:53:39.319396+00:00",
+    "source_bytes": 12378450,
+    "source_sha256": "e2dc3430bad98389ef56d247f9710c2339f307878f03f0cfc9bea13e3182e745",
+    "source_sha256_independent": "e2dc3430bad98389ef56d247f9710c2339f307878f03f0cfc9bea13e3182e745",
+    "records": 113991,
+    "verified_indicators": 7,
+    "matched_rows": 8,
+    "independent_readback_checks": {
+      "sameReceipt": true,
+      "parsed": true,
+      "matched7": true,
+      "eightRows": true,
+      "twoImplementations": true,
+      "allMonthsMatch": true,
+      "allFakeDating": true,
+      "lastTwoDifferent": true
+    },
+    "limitation": "Raw public bulk CSV intentionally not persisted; source SHA-256 calculated over actual original response bytes in one runner via hashlib and sha256sum, not a separate network re-download. Receipt preserves matched fields only. Historic confirmation is administrative record, not proof of current operation or precise recharge scheme."
+  },
+  "ledger": [
+    {
+      "id": "TY009",
+      "official_historical_status": "CONFIRMED_HISTORICAL_STOP_RESOLUTION_RECORD",
+      "grade": "E3_PRIMARY_SOURCE",
+      "match_count": 1,
+      "month": "11501",
+      "categories": [
+        "假交友網站"
+      ],
+      "category_resolution": "SINGLE_MATCH",
+      "current_activity": "UNKNOWN",
+      "recharge_method": "UNKNOWN"
+    },
+    {
+      "id": "TY010",
+      "official_historical_status": "CONFIRMED_HISTORICAL_STOP_RESOLUTION_RECORD",
+      "grade": "E3_PRIMARY_SOURCE",
+      "match_count": 1,
+      "month": "11501",
+      "categories": [
+        "假交友網站"
+      ],
+      "category_resolution": "SINGLE_MATCH",
+      "current_activity": "UNKNOWN",
+      "recharge_method": "UNKNOWN"
+    },
+    {
+      "id": "TY011",
+      "official_historical_status": "CONFIRMED_HISTORICAL_STOP_RESOLUTION_RECORD",
+      "grade": "E3_PRIMARY_SOURCE",
+      "match_count": 1,
+      "month": "11501",
+      "categories": [
+        "假交友網站"
+      ],
+      "category_resolution": "SINGLE_MATCH",
+      "current_activity": "UNKNOWN",
+      "recharge_method": "UNKNOWN"
+    },
+    {
+      "id": "TY012",
+      "official_historical_status": "CONFIRMED_HISTORICAL_STOP_RESOLUTION_RECORD",
+      "grade": "E3_PRIMARY_SOURCE",
+      "match_count": 1,
+      "month": "11503",
+      "categories": [
+        "假交友網站"
+      ],
+      "category_resolution": "SINGLE_MATCH",
+      "current_activity": "UNKNOWN",
+      "recharge_method": "UNKNOWN"
+    },
+    {
+      "id": "TY013",
+      "official_historical_status": "CONFIRMED_HISTORICAL_STOP_RESOLUTION_RECORD",
+      "grade": "E3_PRIMARY_SOURCE",
+      "match_count": 1,
+      "month": "11503",
+      "categories": [
+        "假交友網站"
+      ],
+      "category_resolution": "SINGLE_MATCH",
+      "current_activity": "UNKNOWN",
+      "recharge_method": "UNKNOWN"
+    },
+    {
+      "id": "TY014",
+      "official_historical_status": "CONFIRMED_HISTORICAL_STOP_RESOLUTION_RECORD",
+      "grade": "E3_PRIMARY_SOURCE",
+      "match_count": 1,
+      "month": "11504",
+      "categories": [
+        "假交友網站"
+      ],
+      "category_resolution": "SINGLE_MATCH",
+      "current_activity": "UNKNOWN",
+      "recharge_method": "UNKNOWN"
+    },
+    {
+      "id": "TY015",
+      "official_historical_status": "CONFIRMED_HISTORICAL_STOP_RESOLUTION_RECORD",
+      "grade": "E3_PRIMARY_SOURCE",
+      "match_count": 2,
+      "month": "11504",
+      "categories": [
+        "假交友網站",
+        "金融保險"
+      ],
+      "category_resolution": "TWO_DISTINCT_OFFICIAL_CATEGORIES_COEXIST_DO_NOT_SELECT_ONE",
+      "current_activity": "UNKNOWN",
+      "recharge_method": "UNKNOWN"
+    }
+  ],
+  "new_cases": [
+    {
+      "id": "R2-F05",
+      "source": "怀化市公安局",
+      "event_date": "2025-12-27",
+      "url": "https://www.huaihua.gov.cn/gaj/c110045/202601/a7a6dec0301240939f8f2d6dcdc8eed6.shtml",
+      "prepayment_evidence": "公开广告承诺异常高额充值返现；首次转账前已出现",
+      "postpayment_only": "伪造到账截图、追加资金要求",
+      "prepayment_quality": "RETROSPECTIVE_EXPLICIT",
+      "label": "AUTHORITY_REPORTED_SCAM"
+    },
+    {
+      "id": "R2-F06",
+      "source": "湖北省公安厅/人民公安报",
+      "published": "2026-02-11",
+      "url": "https://gat.hubei.gov.cn/bmdt/dtyw/202602/t20260211_5875413.shtml",
+      "prepayment_evidence": "先要求充值才能参加有报酬的兼职",
+      "postpayment_only": "开通会员的追加要求及提现失败",
+      "prepayment_quality": "RETROSPECTIVE_EXPLICIT",
+      "label": "AUTHORITY_REPORTED_SCAM"
+    },
+    {
+      "id": "R2-F07",
+      "source": "南京市公安局",
+      "published": "2025-03-31",
+      "url": "https://gaj.nanjing.gov.cn/aqff/202503/t20250331_5107680.html",
+      "prepayment_evidence": "从陌生网页广告下载安装交友软件，客服要求升级付费会员才能交友",
+      "postpayment_only": "无首次充值；警方现场劝阻，未观察后续损失",
+      "prepayment_quality": "AUTHORITY_INTERVENTION_BEFORE_FIRST_PAYMENT",
+      "label": "AUTHORITY_IDENTIFIED_INTERCEPTED_SCAM"
+    },
+    {
+      "id": "R2-F08",
+      "source": "广州市公安局",
+      "url": "https://gaj.gz.gov.cn/gaxw/gzdt/content/post_10207771.html",
+      "prepayment_evidence": "交友网站客服以升级会员可获高额收益吸引充值",
+      "postpayment_only": "无法提现及追加支出",
+      "prepayment_quality": "RETROSPECTIVE_EXPLICIT",
+      "label": "AUTHORITY_REPORTED_SCAM"
+    },
+    {
+      "id": "R2-F09",
+      "source": "江门市公安局",
+      "published": "2025-08-11",
+      "url": "https://www.jiangmen.gov.cn/bmpd/jmsgaj/zwgk/gzdt/content/post_3345757.html",
+      "prepayment_evidence": null,
+      "postpayment_only": "刷单返利、提现障碍、警方阻止进一步损失",
+      "prepayment_quality": "FIRST_PAYMENT_BOUNDARY_UNKNOWN_EXCLUDE_FROM_EARLY_EVALUATION",
+      "label": "AUTHORITY_REPORTED_SCAM"
+    },
+    {
+      "id": "R2-F10",
+      "source": "怀化市公安局",
+      "published": "2025-07",
+      "url": "https://www.huaihua.gov.cn/gaj/c110045/202507/a923c3d247b74bd0a1a398a38c09eb7f.shtml",
+      "prepayment_evidence": "网页弹出链接和交友软件会员引导；宣称充值刷单可获高额返现",
+      "postpayment_only": "不用于早期判断",
+      "prepayment_quality": "RETROSPECTIVE_EXPLICIT",
+      "label": "AUTHORITY_REPORTED_SCAM"
+    }
+  ],
+  "new_normal_policy_platforms": [
+    {
+      "id": "R2-N03",
+      "platform": "Tinder",
+      "urls": [
+        "https://www.help.tinder.com/hc/zh-cn/articles/115004487406-Tinder-%E8%AE%A2%E9%98%85",
+        "https://www.help.tinder.com/hc/zh-cn/articles/115003554466-%E5%8F%96%E6%B6%88%E4%BD%A0%E7%9A%84%E8%AE%A2%E9%98%85"
+      ],
+      "observed": "同类交友产品的公开会员权益及取消订阅说明",
+      "label": "DOCUMENTED_POLICY_ONLY"
+    },
+    {
+      "id": "R2-N04",
+      "platform": "YouTube",
+      "urls": [
+        "https://support.google.com/youtube/answer/6308278?hl=zh-Hans"
+      ],
+      "observed": "账期、停止未来收费与取消后余期权益说明",
+      "label": "DOCUMENTED_POLICY_ONLY"
+    },
+    {
+      "id": "R2-N05",
+      "platform": "哔哩哔哩",
+      "urls": [
+        "https://www.bilibili.com/opus/547222556283689165"
+      ],
+      "observed": "历史公开说明有关会员期限、权益和取消途径；注意发布日期较旧",
+      "label": "DOCUMENTED_POLICY_ONLY"
+    },
+    {
+      "id": "R2-N06",
+      "platform": "爱奇艺",
+      "urls": [
+        "https://help.iqiyi.com/q4LchN1g/questionInfo/1230.html"
+      ],
+      "observed": "取消自动续费后仍保留本期权益",
+      "label": "DOCUMENTED_POLICY_ONLY"
+    }
+  ],
+  "consumer_dispute": {
+    "id": "R2-D01",
+    "source": "山东法院网转载广州互联网法院案例",
+    "url": "https://www.sdcourt.gov.cn/wfzy/442541/442474/41741936/index.html",
+    "label": "CIVIL_CONSUMER_DISPUTE_NOT_CRIMINAL_FRAUD_LABEL",
+    "prepayment": "体验会员购买界面的续费告知问题",
+    "postpayment": "非预期续费及网络服务合同争议",
+    "note": "Separate from fraud and normal transaction samples; do not use as clean negative."
+  },
+  "counts": {
+    "historical_indicators": 7,
+    "historical_confirmed": 7,
+    "current_activity_confirmed": 0,
+    "recharge_method_confirmed_for_7": 0,
+    "new_authority_cases": 6,
+    "total_authority_cases": 10,
+    "new_before_first_payment_intercepted": 1,
+    "new_retrospective_explicit": 4,
+    "new_first_payment_unknown_excluded": 1,
+    "new_normal_policy_groups": 4,
+    "total_normal_policy_groups": 6,
+    "new_consumer_dispute": 1,
+    "actual_normal_transaction_tests": 0,
+    "blind_tests": 0
+  },
+  "research": {
+    "cutoff": "Before first payment request is accepted; source reputation, outcome and government case label not model features. Use documented pre-payment evidence only; absence means unknown. No nonpublic data.",
+    "comparison": "Actual pre-payment intervention provides strongest temporal evidence. Retrospective accounts retain explicit first-payment boundary but are vulnerable to selection/reporting bias. Tinder is closer sector comparator than video subscriptions; public terms do not verify any actual transaction. Keep disputes separate. No FNR/FPR claims; current data selected and imbalanced.",
+    "next": "Collect consented/anonymized initial messages or public case exhibits and matched ordinary interactions before blind testing. Split by platform, case, source family and date; prevent near duplicates and post-payment leakage. Evaluate pre-payment FNR/FPR, reject rate and confidence intervals, including same-sector controls."
+  },
+  "safety": "No suspicious host requests, direct contact, registration or recharge. Standard public ubuntu-24.04 one-time workflow only. No paid API, artifact upload or other branch changes."
+}
