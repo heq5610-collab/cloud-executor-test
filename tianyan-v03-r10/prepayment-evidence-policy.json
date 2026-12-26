@@ -1,0 +1,959 @@
+{
+  "version": "天眼·反诈 V0.3-R10",
+  "date": "2026-12-26",
+  "status": "PARTIAL_PASS_PROTOCOL_AND_TEMPORAL_AUDIT; NO_TRANSACTION_LEVEL_VALIDATION",
+  "parent": {
+    "commit": "6d7e513b7802f2941af5e5542120c8f21d587f94",
+    "registry_blob": "ca9dff6b154b23d6da2dbeddde283fef20d8d420",
+    "seal_blob": "c0ed093a7f363b72aa0ab74b0e4c4a36362c7c3e",
+    "registry_sha256_from_R9": "0b69b974013da9a1d672ba69f9773c3e344136c8f5895ee9604fa31b7e685fe9"
+  },
+  "scope": "Read-only free official guidance and portal interface checks. No specific target or transaction supplied; no identifier query, contact, registration, payment, suspect-site visit, report, identity request, or QR interaction. Old 81 evidence records are preserved metadata, not independent sample count.",
+  "counts": {
+    "historical_metadata": 81,
+    "channels": 8,
+    "live_public_query_interfaces_read": 2,
+    "target_queries": 0,
+    "target_transactions": 0,
+    "eligible_T0": 0,
+    "gold_normal": 0,
+    "case_tests": 0,
+    "parameter_searches": 0
+  },
+  "sources": [
+    {
+      "id": "S01",
+      "dimension": "OPERATOR",
+      "name": "国家企业信用信息公示系统",
+      "entry": "https://www.gsxt.gov.cn/corp-query-homepage.html",
+      "guides": [
+        "https://www.jiangmen.gov.cn/bmpd/jmsscjdglj/ztzl/kbqy/kbqyqjlct/content/post_2895884.html"
+      ],
+      "source_date": "2023-07-12",
+      "access": "GUIDE_READ; NATIONAL_AND_GD_ENTRY_DIRECT_READ_FAILED",
+      "checked": "Official guide identifies registration, business scope, licenses, penalties and operations anomalies; actual company not queried.",
+      "limit": "Does not prove actual control, service delivery, current safety or historical T0 state."
+    },
+    {
+      "id": "S02",
+      "dimension": "OPERATOR",
+      "name": "信用广东",
+      "entry": "https://credit.gd.gov.cn/",
+      "guides": [
+        "https://credit.gd.gov.cn/page/creditPublic/jyycml/qiyeInfo.html"
+      ],
+      "source_date": null,
+      "access": "PUBLIC_INTERFACE_READ; NO_QUERY_SUBMITTED",
+      "checked": "Public portal shows enterprise-name or unified credit-code search and public license/penalty categories; enterprise anomaly page interface read.",
+      "limit": "Current availability/scope varies; absence of public record not absence of past violations; source date unknown for dynamic entries; no query result."
+    },
+    {
+      "id": "S03",
+      "dimension": "OPERATOR",
+      "name": "工信部非经营性互联网信息服务备案查询",
+      "entry": "https://app.gjzwfw.gov.cn/jmopen/webapp/html5/fjyxhlwxxfwbacx/index.html",
+      "guides": [
+        "https://hljca.miit.gov.cn/bsfw/bszn/art/2023/art_432d08d3362c48d8904ce25923419d72.html"
+      ],
+      "source_date": "2023 guide (date of dynamic interface unknown)",
+      "access": "ALTERNATE_OFFICIAL_INTERFACE_READ; CAPTCHA_PRESENT; MAIN_ENTRY_UNAVAILABLE",
+      "checked": "Government portal form supports name, domain and record number. No identifiers entered; template empty/error text is not an actual query result.",
+      "limit": "Registration/filing data are not merchant authorization or safety certification. Not all foreign services have Chinese filing. No captcha bypass."
+    },
+    {
+      "id": "S04",
+      "dimension": "PAYEE",
+      "name": "人民银行支付结算管理防范电信网络违法犯罪通知",
+      "entry": "https://www.pbc.gov.cn/zhengwugongkai/4081330/4406346/4693545/2025112114420396601/2019032810261349347.pdf#page=8",
+      "guides": [
+        "https://www.pbc.gov.cn/chubanwu/114566/114579/4356048/4356277/2021100915361995528.pdf#page=16"
+      ],
+      "source_date": "2019 银发〔2019〕85号",
+      "access": "OFFICIAL_DOCUMENT_INDEX_AND_PDF_OPEN; REOPEN_AT_PARTICULAR_LINE_FAILED",
+      "checked": "Official indexed material and independent reviewer confirm display of merchant/payee name by payment institutions; main retrieved formal PDF header, line-specific reopen failed.",
+      "limit": "Use only already-authorized prepayment display or existing evidence; no payment-link visit, QR scan, new order or account query. Display name does not establish final beneficiary."
+    },
+    {
+      "id": "S05",
+      "dimension": "TERMS",
+      "name": "消费者权益保护法实施条例",
+      "entry": "https://app.www.gov.cn/govdata/gov/202403/19/513111/article.html",
+      "guides": [
+        "https://www.samr.gov.cn/zw/zfxxgk/fdzdgknr/bgt/art/2024/art_0aea188276a44f0baf940ab95ee00e0a.html"
+      ],
+      "source_date": "2024-03-19 public text; effective 2024-07-01",
+      "access": "OFFICIAL_TEXT_READ",
+      "checked": "Articles 9–13 and 22 support genuine operator disclosure, price, service terms, renewals and written prepayment contract details.",
+      "limit": "Use only applicable jurisdiction/date; no retroactive application and no automatic criminal finding from contractual breach. No individual terms captured."
+    },
+    {
+      "id": "S06",
+      "dimension": "TERMS",
+      "name": "网络交易平台规则监督管理办法",
+      "entry": "https://www.samr.gov.cn/zw/zfxxgk/fdzdgknr/fgs/art/2026/art_85b474fc5a08494bb60ca6a280b98d7d.html",
+      "guides": [],
+      "source_date": "2025-12-18 promulgation; 2026-01-07 website; effective 2026-02-01",
+      "access": "OFFICIAL_TEXT_READ",
+      "checked": "Scope articles 2–3 and article 32 regarding platform membership rights and changes.",
+      "limit": "Applies only to covered operator and rules/date; no retroactive classification of earlier conduct. No specific platform assessed."
+    },
+    {
+      "id": "S07",
+      "dimension": "AUTHORITY_RISK",
+      "name": "国家反诈中心风险查询",
+      "entry": "https://gat.fujian.gov.cn/ztzl/fjjffpzxrx/yjxx/202309/t20230913_6255881.htm",
+      "guides": [
+        "https://my.china-embassy.gov.cn/chn/zt/fanzhafangpian/202205/P020220530369302090437.pdf#page=1"
+      ],
+      "source_date": "2023-09-13 guide; 2022 guide PDF",
+      "access": "OFFICIAL_GUIDE_READ; APP_NOT_USED",
+      "checked": "Police describes account and other risk indicators; app requires authorized login/registration in guide. No lookup submitted.",
+      "limit": "Not a public bulk API; no registration, device access, identity verification request, report, or contact; no hit is not proof of safety."
+    },
+    {
+      "id": "S08",
+      "dimension": "AUTHORITY_RISK",
+      "name": "香港警务处防骗视伏器",
+      "entry": "https://cyberdefender.hk/zh-cn/",
+      "guides": [
+        "https://www.adcc.gov.hk/zh-cn/alerts-detail/alerts-1581929917943390210.html",
+        "https://www.adcc.gov.hk/zh-cn/alerts-detail/alerts-1660842313340243969.html"
+      ],
+      "source_date": "2022-10-17 and 2023-05-23 guide",
+      "access": "TWO_OFFICIAL_GUIDES_READ; QUERY_ENTRY_DIRECT_READ_FAILED",
+      "checked": "Police confirms free risk reference and explicitly states no report is not assurance of safety. No identifier submitted.",
+      "limit": "Jurisdiction/coverage and snapshot date constrain interpretation. No hit/lookup failure not safe. Never infer historical status from current result."
+    }
+  ],
+  "prepayment_schema": {
+    "record_id": "Internal random ID; do not expose private account identifiers",
+    "event_id": "Group related platform and third-party events, distinguish earliest payment and later separate demands",
+    "subject": "P operator, M displayed payee, U third-party, X controller/beneficiary; unknown separately",
+    "provenance": [
+      "institution",
+      "source URL",
+      "source publication/availability time",
+      "observation/capture time",
+      "document effective date where relevant",
+      "source group",
+      "scope/jurisdiction",
+      "version/hash when original authorized",
+      "match basis",
+      "evidence status"
+    ],
+    "time_guard": {
+      "historical": "T0 = earliest independently evidenced payment instant; prepayment capture and applicable source availability must strictly precede it. Accept historical immutable source only if actual prior availability, contemporaneous mapping and timestamp order are demonstrable. If same instant/date-only overlap or any timing gap, reject. Never use present lookup to infer historical state.",
+      "prospective": "For an actual proposed payment not made: T_decision is current decision timestamp, accept evidence already observed by that time, not later. No target supplied here; no transaction assessed.",
+      "exclude": [
+        "later refund",
+        "later additional requests",
+        "postpayment service delivery",
+        "police or judicial outcomes only released later",
+        "postpayment actual settlement",
+        "current registry/blacklist inferred as past",
+        "source publication date without proof of availability and relevance",
+        "later amended terms"
+      ],
+      "law": "Apply correct jurisdiction and legally effective versions; 2026 platform rules not applied before 2026-02-01.",
+      "privacy": "No full account, ID, phone, QR, credentials or raw private chats in public GitHub. Keep only anonymized metadata; use legally authorized material."
+    }
+  },
+  "policy": {
+    "four_dimensions": {
+      "operator": {
+        "CLEAR": "Exact legally identifiable contracting operator and relevant registry/filing evidence consistent; role distinctions resolved to extent required. Not legitimacy certification.",
+        "UNKNOWN": "Entry inaccessible, no specific operator identifier or unclear applicability, or no current verified match.",
+        "CONFLICT": "Inconsistent identities or incomplete relationship, unresolved scope.",
+        "STOP": "Current transaction-specific independently established impersonation or applicable authoritative stop alert; not merely absence of filing or civil dispute."
+      },
+      "payee": {
+        "CLEAR": "Already captured payment-before-confirmation display matches actual contractual payee or independently evidenced authorization; payment beneficiary/control remains separate.",
+        "UNKNOWN": "No prepayment display/authorized document; name masked or relationship unavailable.",
+        "CONFLICT": "Name/merchant differs with unresolved legitimate routing or authorization.",
+        "STOP": "Specific request independently established as fraudulent or clearly deceptive payment destination; ordinary third-party processor not sufficient."
+      },
+      "terms": {
+        "CLEAR": "Contemporaneous terms disclose actual service, price, duration, renewals/cancellation, refund and extra fees; applicable consent available.",
+        "UNKNOWN": "Only generic current terms, verbal summary, missing or stale offer.",
+        "CONFLICT": "Terms inconsistent, misleading claim suspected, incomplete or disputed disclosure.",
+        "STOP": "Clear transaction-specific deceptive/coercive request demanding payment under a verified fraudulent premise; do not equate every unlawful clause with criminal fraud."
+      },
+      "authority_risk": {
+        "CLEAR": "Relevant authorized scoped exact search completed before cutoff without specific hit; RECORD_NO_HIT; never a safety certification.",
+        "UNKNOWN": "No search, coverage missing, unavailable, no target, uncertain identity, timestamp or relevance.",
+        "CONFLICT": "Historical record, similar name, administrative/civil dispute or unresolved ambiguous match; cannot label as current confirmed fraud.",
+        "STOP": "Current applicable authority warning/confirmed risk specifically matching the payment request or subject with verified link and no unresolved temporal scope."
+      }
+    },
+    "gate": {
+      "inputs": [
+        "operator",
+        "payee",
+        "terms",
+        "authority_risk"
+      ],
+      "states": [
+        "CLEAR",
+        "UNKNOWN",
+        "CONFLICT",
+        "STOP"
+      ],
+      "precedence": "Any STOP -> PAUSE; otherwise any UNKNOWN or CONFLICT -> REVIEW_REJECT; all CLEAR -> NO_SPECIFIC_ALERT, not approval or guarantee.",
+      "actions": {
+        "PAUSE": "Advise not to make the specific payment; protect user; do not automatically label website or person criminal, report only if user separately authorizes.",
+        "REVIEW_REJECT": "Return explicit unknown and reason, defer payment decision; no forced contact or registration, request existing authorized evidence only when user wants to supply it.",
+        "NO_SPECIFIC_ALERT": "No specific risk found in scoped checks; not permission to pay or certification of safety."
+      },
+      "reference_function_js": "(states) => {\n  const statesAllowed = [\"CLEAR\",\"UNKNOWN\",\"CONFLICT\",\"STOP\"];\n  if (!Array.isArray(states) || states.length !== 4 || states.some(s => !statesAllowed.includes(s)) || Object.keys(states).length !== 4) return \"REVIEW_REJECT\";\n  if (states.includes(\"STOP\")) return \"PAUSE\";\n  if (states.every(s => s === \"CLEAR\")) return \"NO_SPECIFIC_ALERT\";\n  return \"REVIEW_REJECT\";\n}",
+      "invalid_shape": "Reject malformed input or missing dimension; do not issue green from an empty input."
+    },
+    "invalid_input": "REVIEW_REJECT",
+    "current_turn": "All four unknown: no actual target or prepayment transaction submitted; no claim of case-level review."
+  },
+  "logic_audit": {
+    "type": "Exhaustive state-space consistency check of four-state deterministic rule only; not sample/model testing, no rates or accuracy.",
+    "combinations": 256,
+    "output_count": {
+      "PAUSE": 175,
+      "REVIEW_REJECT": 80,
+      "NO_SPECIFIC_ALERT": 1
+    },
+    "violations": 0,
+    "unknown_cannot_green": true,
+    "stop_precedence": true,
+    "invalid_state_rejected": true,
+    "malformed_structural_inputs": 8,
+    "malformed_all_rejected": true
+  },
+  "historical_temporal_audit": [
+    {
+      "id": "R1-F01",
+      "parent": "R7",
+      "original_bucket": "FRAUD_REPORTED_PLATFORM_ATTRIBUTION_UNRESOLVED",
+      "prior_cutoff": "UNKNOWN",
+      "eligible_T0": false,
+      "reason": "NO_INDIVIDUAL_VERIFIED_CAPTURE_AT_OR_BEFORE_T0_IN_R9_METADATA",
+      "risk_state": "NOT_REASSESSED_FOR_ACTUAL_TRANSACTION"
+    },
+    {
+      "id": "R1-F02",
+      "parent": "R7",
+      "original_bucket": "FRAUD_REPORTED_PLATFORM_ATTRIBUTION_UNRESOLVED",
+      "prior_cutoff": "UNKNOWN",
+      "eligible_T0": false,
+      "reason": "NO_INDIVIDUAL_VERIFIED_CAPTURE_AT_OR_BEFORE_T0_IN_R9_METADATA",
+      "risk_state": "NOT_REASSESSED_FOR_ACTUAL_TRANSACTION"
+    },
+    {
+      "id": "R1-F03",
+      "parent": "R7",
+      "original_bucket": "FRAUD_REPORTED_PLATFORM_ATTRIBUTION_UNRESOLVED",
+      "prior_cutoff": "UNKNOWN",
+      "eligible_T0": false,
+      "reason": "NO_INDIVIDUAL_VERIFIED_CAPTURE_AT_OR_BEFORE_T0_IN_R9_METADATA",
+      "risk_state": "NOT_REASSESSED_FOR_ACTUAL_TRANSACTION"
+    },
+    {
+      "id": "R1-F04",
+      "parent": "R7",
+      "original_bucket": "FRAUD_REPORTED_PLATFORM_ATTRIBUTION_UNRESOLVED",
+      "prior_cutoff": "UNKNOWN",
+      "eligible_T0": false,
+      "reason": "NO_INDIVIDUAL_VERIFIED_CAPTURE_AT_OR_BEFORE_T0_IN_R9_METADATA",
+      "risk_state": "NOT_REASSESSED_FOR_ACTUAL_TRANSACTION"
+    },
+    {
+      "id": "R1-N01",
+      "parent": "R7",
+      "original_bucket": "CONTEXT_EXCLUDED_OR_NON_EVENT",
+      "prior_cutoff": "NOT_TRANSACTION",
+      "eligible_T0": false,
+      "reason": "NON_TRANSACTION_OR_CONTEXT",
+      "risk_state": "NOT_REASSESSED_FOR_ACTUAL_TRANSACTION"
+    },
+    {
+      "id": "R1-N02",
+      "parent": "R7",
+      "original_bucket": "CONTEXT_EXCLUDED_OR_NON_EVENT",
+      "prior_cutoff": "NOT_TRANSACTION",
+      "eligible_T0": false,
+      "reason": "NON_TRANSACTION_OR_CONTEXT",
+      "risk_state": "NOT_REASSESSED_FOR_ACTUAL_TRANSACTION"
+    },
+    {
+      "id": "R1-C01",
+      "parent": "R7",
+      "original_bucket": "CONTEXT_EXCLUDED_OR_NON_EVENT",
+      "prior_cutoff": "NOT_TRANSACTION",
+      "eligible_T0": false,
+      "reason": "NON_TRANSACTION_OR_CONTEXT",
+      "risk_state": "NOT_REASSESSED_FOR_ACTUAL_TRANSACTION"
+    },
+    {
+      "id": "R2-F05",
+      "parent": "R7",
+      "original_bucket": "FRAUD_REPORTED_PLATFORM_ATTRIBUTION_UNRESOLVED",
+      "prior_cutoff": "FIRST_RECORDED_REQUEST_NARRATIVE",
+      "eligible_T0": false,
+      "reason": "NO_INDIVIDUAL_VERIFIED_CAPTURE_AT_OR_BEFORE_T0_IN_R9_METADATA",
+      "risk_state": "NOT_REASSESSED_FOR_ACTUAL_TRANSACTION"
+    },
+    {
+      "id": "R2-F06",
+      "parent": "R7",
+      "original_bucket": "FRAUD_REPORTED_PLATFORM_ATTRIBUTION_UNRESOLVED",
+      "prior_cutoff": "FIRST_RECORDED_REQUEST_NARRATIVE",
+      "eligible_T0": false,
+      "reason": "NO_INDIVIDUAL_VERIFIED_CAPTURE_AT_OR_BEFORE_T0_IN_R9_METADATA",
+      "risk_state": "NOT_REASSESSED_FOR_ACTUAL_TRANSACTION"
+    },
+    {
+      "id": "R2-F07",
+      "parent": "R7",
+      "original_bucket": "FRAUD_REPORTED_PLATFORM_ATTRIBUTION_UNRESOLVED",
+      "prior_cutoff": "REPORTED_PREPAYMENT_INTERVENTION",
+      "eligible_T0": false,
+      "reason": "NO_INDIVIDUAL_VERIFIED_CAPTURE_AT_OR_BEFORE_T0_IN_R9_METADATA",
+      "risk_state": "NOT_REASSESSED_FOR_ACTUAL_TRANSACTION"
+    },
+    {
+      "id": "R2-F08",
+      "parent": "R7",
+      "original_bucket": "FRAUD_REPORTED_PLATFORM_ATTRIBUTION_UNRESOLVED",
+      "prior_cutoff": "FIRST_RECORDED_REQUEST_NARRATIVE",
+      "eligible_T0": false,
+      "reason": "NO_INDIVIDUAL_VERIFIED_CAPTURE_AT_OR_BEFORE_T0_IN_R9_METADATA",
+      "risk_state": "NOT_REASSESSED_FOR_ACTUAL_TRANSACTION"
+    },
+    {
+      "id": "R2-F09",
+      "parent": "R7",
+      "original_bucket": "FRAUD_REPORTED_PLATFORM_ATTRIBUTION_UNRESOLVED",
+      "prior_cutoff": "UNKNOWN",
+      "eligible_T0": false,
+      "reason": "NO_INDIVIDUAL_VERIFIED_CAPTURE_AT_OR_BEFORE_T0_IN_R9_METADATA",
+      "risk_state": "NOT_REASSESSED_FOR_ACTUAL_TRANSACTION"
+    },
+    {
+      "id": "R2-F10",
+      "parent": "R7",
+      "original_bucket": "FRAUD_REPORTED_PLATFORM_ATTRIBUTION_UNRESOLVED",
+      "prior_cutoff": "FIRST_RECORDED_REQUEST_NARRATIVE",
+      "eligible_T0": false,
+      "reason": "NO_INDIVIDUAL_VERIFIED_CAPTURE_AT_OR_BEFORE_T0_IN_R9_METADATA",
+      "risk_state": "NOT_REASSESSED_FOR_ACTUAL_TRANSACTION"
+    },
+    {
+      "id": "R2-N03",
+      "parent": "R7",
+      "original_bucket": "CONTEXT_EXCLUDED_OR_NON_EVENT",
+      "prior_cutoff": "NOT_TRANSACTION",
+      "eligible_T0": false,
+      "reason": "NON_TRANSACTION_OR_CONTEXT",
+      "risk_state": "NOT_REASSESSED_FOR_ACTUAL_TRANSACTION"
+    },
+    {
+      "id": "R2-N04",
+      "parent": "R7",
+      "original_bucket": "CONTEXT_EXCLUDED_OR_NON_EVENT",
+      "prior_cutoff": "NOT_TRANSACTION",
+      "eligible_T0": false,
+      "reason": "NON_TRANSACTION_OR_CONTEXT",
+      "risk_state": "NOT_REASSESSED_FOR_ACTUAL_TRANSACTION"
+    },
+    {
+      "id": "R2-N05",
+      "parent": "R7",
+      "original_bucket": "CONTEXT_EXCLUDED_OR_NON_EVENT",
+      "prior_cutoff": "NOT_TRANSACTION",
+      "eligible_T0": false,
+      "reason": "NON_TRANSACTION_OR_CONTEXT",
+      "risk_state": "NOT_REASSESSED_FOR_ACTUAL_TRANSACTION"
+    },
+    {
+      "id": "R2-N06",
+      "parent": "R7",
+      "original_bucket": "CONTEXT_EXCLUDED_OR_NON_EVENT",
+      "prior_cutoff": "NOT_TRANSACTION",
+      "eligible_T0": false,
+      "reason": "NON_TRANSACTION_OR_CONTEXT",
+      "risk_state": "NOT_REASSESSED_FOR_ACTUAL_TRANSACTION"
+    },
+    {
+      "id": "R2-D01",
+      "parent": "R7",
+      "original_bucket": "CONSUMER_DISPUTE_NO_CRIMINAL_INFERENCE",
+      "prior_cutoff": "NOT_PROVEN_PREPAYMENT",
+      "eligible_T0": false,
+      "reason": "NO_INDIVIDUAL_VERIFIED_CAPTURE_AT_OR_BEFORE_T0_IN_R9_METADATA",
+      "risk_state": "NOT_REASSESSED_FOR_ACTUAL_TRANSACTION"
+    },
+    {
+      "id": "R3-H01",
+      "parent": "R7",
+      "original_bucket": "FRAUD_REPORTED_PLATFORM_ATTRIBUTION_UNRESOLVED",
+      "prior_cutoff": "FIRST_RECORDED_REQUEST_NARRATIVE",
+      "eligible_T0": false,
+      "reason": "NO_INDIVIDUAL_VERIFIED_CAPTURE_AT_OR_BEFORE_T0_IN_R9_METADATA",
+      "risk_state": "NOT_REASSESSED_FOR_ACTUAL_TRANSACTION"
+    },
+    {
+      "id": "R3-H02",
+      "parent": "R7",
+      "original_bucket": "FRAUD_REPORTED_PLATFORM_ATTRIBUTION_UNRESOLVED",
+      "prior_cutoff": "UNKNOWN",
+      "eligible_T0": false,
+      "reason": "NO_INDIVIDUAL_VERIFIED_CAPTURE_AT_OR_BEFORE_T0_IN_R9_METADATA",
+      "risk_state": "NOT_REASSESSED_FOR_ACTUAL_TRANSACTION"
+    },
+    {
+      "id": "R3-H03",
+      "parent": "R7",
+      "original_bucket": "FRAUD_REPORTED_PLATFORM_ATTRIBUTION_UNRESOLVED",
+      "prior_cutoff": "REPORTED_PREPAYMENT_INTERVENTION",
+      "eligible_T0": false,
+      "reason": "NO_INDIVIDUAL_VERIFIED_CAPTURE_AT_OR_BEFORE_T0_IN_R9_METADATA",
+      "risk_state": "NOT_REASSESSED_FOR_ACTUAL_TRANSACTION"
+    },
+    {
+      "id": "R3-H04",
+      "parent": "R7",
+      "original_bucket": "FRAUD_REPORTED_PLATFORM_ATTRIBUTION_UNRESOLVED",
+      "prior_cutoff": "UNKNOWN",
+      "eligible_T0": false,
+      "reason": "NO_INDIVIDUAL_VERIFIED_CAPTURE_AT_OR_BEFORE_T0_IN_R9_METADATA",
+      "risk_state": "NOT_REASSESSED_FOR_ACTUAL_TRANSACTION"
+    },
+    {
+      "id": "R3-H05",
+      "parent": "R7",
+      "original_bucket": "FRAUD_REPORTED_PLATFORM_ATTRIBUTION_UNRESOLVED",
+      "prior_cutoff": "UNKNOWN",
+      "eligible_T0": false,
+      "reason": "NO_INDIVIDUAL_VERIFIED_CAPTURE_AT_OR_BEFORE_T0_IN_R9_METADATA",
+      "risk_state": "NOT_REASSESSED_FOR_ACTUAL_TRANSACTION"
+    },
+    {
+      "id": "R3-H06",
+      "parent": "R7",
+      "original_bucket": "CONSUMER_DISPUTE_NO_CRIMINAL_INFERENCE",
+      "prior_cutoff": "NOT_PROVEN_PREPAYMENT",
+      "eligible_T0": false,
+      "reason": "NO_INDIVIDUAL_VERIFIED_CAPTURE_AT_OR_BEFORE_T0_IN_R9_METADATA",
+      "risk_state": "NOT_REASSESSED_FOR_ACTUAL_TRANSACTION"
+    },
+    {
+      "id": "R3-H07",
+      "parent": "R7",
+      "original_bucket": "CONSUMER_DISPUTE_NO_CRIMINAL_INFERENCE",
+      "prior_cutoff": "NOT_PROVEN_PREPAYMENT",
+      "eligible_T0": false,
+      "reason": "NO_INDIVIDUAL_VERIFIED_CAPTURE_AT_OR_BEFORE_T0_IN_R9_METADATA",
+      "risk_state": "NOT_REASSESSED_FOR_ACTUAL_TRANSACTION"
+    },
+    {
+      "id": "R3-H08",
+      "parent": "R7",
+      "original_bucket": "CONSUMER_DISPUTE_NO_CRIMINAL_INFERENCE",
+      "prior_cutoff": "NOT_PROVEN_PREPAYMENT",
+      "eligible_T0": false,
+      "reason": "NO_INDIVIDUAL_VERIFIED_CAPTURE_AT_OR_BEFORE_T0_IN_R9_METADATA",
+      "risk_state": "NOT_REASSESSED_FOR_ACTUAL_TRANSACTION"
+    },
+    {
+      "id": "R3-H09",
+      "parent": "R7",
+      "original_bucket": "CONSUMER_DISPUTE_NO_CRIMINAL_INFERENCE",
+      "prior_cutoff": "NOT_PROVEN_PREPAYMENT",
+      "eligible_T0": false,
+      "reason": "NO_INDIVIDUAL_VERIFIED_CAPTURE_AT_OR_BEFORE_T0_IN_R9_METADATA",
+      "risk_state": "NOT_REASSESSED_FOR_ACTUAL_TRANSACTION"
+    },
+    {
+      "id": "R3-H10",
+      "parent": "R7",
+      "original_bucket": "CONTEXT_EXCLUDED_OR_NON_EVENT",
+      "prior_cutoff": "NOT_TRANSACTION",
+      "eligible_T0": false,
+      "reason": "NON_TRANSACTION_OR_CONTEXT",
+      "risk_state": "NOT_REASSESSED_FOR_ACTUAL_TRANSACTION"
+    },
+    {
+      "id": "R3-H11",
+      "parent": "R7",
+      "original_bucket": "CONTEXT_EXCLUDED_OR_NON_EVENT",
+      "prior_cutoff": "NOT_TRANSACTION",
+      "eligible_T0": false,
+      "reason": "NON_TRANSACTION_OR_CONTEXT",
+      "risk_state": "NOT_REASSESSED_FOR_ACTUAL_TRANSACTION"
+    },
+    {
+      "id": "R3-H12",
+      "parent": "R7",
+      "original_bucket": "FRAUD_REPORTED_PLATFORM_ATTRIBUTION_UNRESOLVED",
+      "prior_cutoff": "FIRST_RECORDED_REQUEST_NARRATIVE",
+      "eligible_T0": false,
+      "reason": "NO_INDIVIDUAL_VERIFIED_CAPTURE_AT_OR_BEFORE_T0_IN_R9_METADATA",
+      "risk_state": "NOT_REASSESSED_FOR_ACTUAL_TRANSACTION"
+    },
+    {
+      "id": "R3-H13",
+      "parent": "R7",
+      "original_bucket": "CONTEXT_EXCLUDED_OR_NON_EVENT",
+      "prior_cutoff": "UNKNOWN",
+      "eligible_T0": false,
+      "reason": "NON_TRANSACTION_OR_CONTEXT",
+      "risk_state": "NOT_REASSESSED_FOR_ACTUAL_TRANSACTION"
+    },
+    {
+      "id": "R4-H01",
+      "parent": "R7",
+      "original_bucket": "FRAUD_REPORTED_PLATFORM_ATTRIBUTION_UNRESOLVED",
+      "prior_cutoff": "FIRST_RECORDED_REQUEST_NARRATIVE",
+      "eligible_T0": false,
+      "reason": "NO_INDIVIDUAL_VERIFIED_CAPTURE_AT_OR_BEFORE_T0_IN_R9_METADATA",
+      "risk_state": "NOT_REASSESSED_FOR_ACTUAL_TRANSACTION"
+    },
+    {
+      "id": "R4-H02",
+      "parent": "R7",
+      "original_bucket": "FRAUD_REPORTED_PLATFORM_ATTRIBUTION_UNRESOLVED",
+      "prior_cutoff": "FIRST_RECORDED_REQUEST_NARRATIVE",
+      "eligible_T0": false,
+      "reason": "NO_INDIVIDUAL_VERIFIED_CAPTURE_AT_OR_BEFORE_T0_IN_R9_METADATA",
+      "risk_state": "NOT_REASSESSED_FOR_ACTUAL_TRANSACTION"
+    },
+    {
+      "id": "R4-H03",
+      "parent": "R7",
+      "original_bucket": "CONTEXT_EXCLUDED_OR_NON_EVENT",
+      "prior_cutoff": "UNKNOWN",
+      "eligible_T0": false,
+      "reason": "NON_TRANSACTION_OR_CONTEXT",
+      "risk_state": "NOT_REASSESSED_FOR_ACTUAL_TRANSACTION"
+    },
+    {
+      "id": "R4-H04",
+      "parent": "R7",
+      "original_bucket": "FRAUD_REPORTED_PLATFORM_ATTRIBUTION_UNRESOLVED",
+      "prior_cutoff": "FIRST_RECORDED_REQUEST_NARRATIVE",
+      "eligible_T0": false,
+      "reason": "NO_INDIVIDUAL_VERIFIED_CAPTURE_AT_OR_BEFORE_T0_IN_R9_METADATA",
+      "risk_state": "NOT_REASSESSED_FOR_ACTUAL_TRANSACTION"
+    },
+    {
+      "id": "R4-H05",
+      "parent": "R7",
+      "original_bucket": "FRAUD_REPORTED_PLATFORM_ATTRIBUTION_UNRESOLVED",
+      "prior_cutoff": "UNKNOWN",
+      "eligible_T0": false,
+      "reason": "NO_INDIVIDUAL_VERIFIED_CAPTURE_AT_OR_BEFORE_T0_IN_R9_METADATA",
+      "risk_state": "NOT_REASSESSED_FOR_ACTUAL_TRANSACTION"
+    },
+    {
+      "id": "R4-H06",
+      "parent": "R7",
+      "original_bucket": "FRAUD_REPORTED_PLATFORM_ATTRIBUTION_UNRESOLVED",
+      "prior_cutoff": "UNKNOWN",
+      "eligible_T0": false,
+      "reason": "NO_INDIVIDUAL_VERIFIED_CAPTURE_AT_OR_BEFORE_T0_IN_R9_METADATA",
+      "risk_state": "NOT_REASSESSED_FOR_ACTUAL_TRANSACTION"
+    },
+    {
+      "id": "R4-H07",
+      "parent": "R7",
+      "original_bucket": "CONSUMER_DISPUTE_NO_CRIMINAL_INFERENCE",
+      "prior_cutoff": "NOT_PROVEN_PREPAYMENT",
+      "eligible_T0": false,
+      "reason": "NO_INDIVIDUAL_VERIFIED_CAPTURE_AT_OR_BEFORE_T0_IN_R9_METADATA",
+      "risk_state": "NOT_REASSESSED_FOR_ACTUAL_TRANSACTION"
+    },
+    {
+      "id": "R4-H08",
+      "parent": "R7",
+      "original_bucket": "FRAUD_REPORTED_PLATFORM_ATTRIBUTION_UNRESOLVED",
+      "prior_cutoff": "FIRST_RECORDED_REQUEST_NARRATIVE",
+      "eligible_T0": false,
+      "reason": "NO_INDIVIDUAL_VERIFIED_CAPTURE_AT_OR_BEFORE_T0_IN_R9_METADATA",
+      "risk_state": "NOT_REASSESSED_FOR_ACTUAL_TRANSACTION"
+    },
+    {
+      "id": "R4-H09",
+      "parent": "R7",
+      "original_bucket": "CONSUMER_DISPUTE_NO_CRIMINAL_INFERENCE",
+      "prior_cutoff": "NOT_PROVEN_PREPAYMENT",
+      "eligible_T0": false,
+      "reason": "NO_INDIVIDUAL_VERIFIED_CAPTURE_AT_OR_BEFORE_T0_IN_R9_METADATA",
+      "risk_state": "NOT_REASSESSED_FOR_ACTUAL_TRANSACTION"
+    },
+    {
+      "id": "R5-H71",
+      "parent": "R7",
+      "original_bucket": "CONSUMER_DISPUTE_NO_CRIMINAL_INFERENCE",
+      "prior_cutoff": "NOT_PROVEN_PREPAYMENT",
+      "eligible_T0": false,
+      "reason": "NO_INDIVIDUAL_VERIFIED_CAPTURE_AT_OR_BEFORE_T0_IN_R9_METADATA",
+      "risk_state": "NOT_REASSESSED_FOR_ACTUAL_TRANSACTION"
+    },
+    {
+      "id": "R5-H26",
+      "parent": "R7",
+      "original_bucket": "FRAUD_REPORTED_PLATFORM_ATTRIBUTION_UNRESOLVED",
+      "prior_cutoff": "FIRST_RECORDED_REQUEST_NARRATIVE",
+      "eligible_T0": false,
+      "reason": "NO_INDIVIDUAL_VERIFIED_CAPTURE_AT_OR_BEFORE_T0_IN_R9_METADATA",
+      "risk_state": "NOT_REASSESSED_FOR_ACTUAL_TRANSACTION"
+    },
+    {
+      "id": "R5-H83",
+      "parent": "R7",
+      "original_bucket": "CONSUMER_DISPUTE_NO_CRIMINAL_INFERENCE",
+      "prior_cutoff": "NOT_PROVEN_PREPAYMENT",
+      "eligible_T0": false,
+      "reason": "NO_INDIVIDUAL_VERIFIED_CAPTURE_AT_OR_BEFORE_T0_IN_R9_METADATA",
+      "risk_state": "NOT_REASSESSED_FOR_ACTUAL_TRANSACTION"
+    },
+    {
+      "id": "R5-H54",
+      "parent": "R7",
+      "original_bucket": "FRAUD_REPORTED_PLATFORM_ATTRIBUTION_UNRESOLVED",
+      "prior_cutoff": "FIRST_RECORDED_REQUEST_NARRATIVE",
+      "eligible_T0": false,
+      "reason": "NO_INDIVIDUAL_VERIFIED_CAPTURE_AT_OR_BEFORE_T0_IN_R9_METADATA",
+      "risk_state": "NOT_REASSESSED_FOR_ACTUAL_TRANSACTION"
+    },
+    {
+      "id": "R5-H12",
+      "parent": "R7",
+      "original_bucket": "FRAUD_REPORTED_PLATFORM_ATTRIBUTION_UNRESOLVED",
+      "prior_cutoff": "FIRST_RECORDED_REQUEST_NARRATIVE",
+      "eligible_T0": false,
+      "reason": "NO_INDIVIDUAL_VERIFIED_CAPTURE_AT_OR_BEFORE_T0_IN_R9_METADATA",
+      "risk_state": "NOT_REASSESSED_FOR_ACTUAL_TRANSACTION"
+    },
+    {
+      "id": "R5-H39",
+      "parent": "R7",
+      "original_bucket": "CONTEXT_EXCLUDED_OR_NON_EVENT",
+      "prior_cutoff": "NOT_PROVEN_PREPAYMENT",
+      "eligible_T0": false,
+      "reason": "NON_TRANSACTION_OR_CONTEXT",
+      "risk_state": "NOT_REASSESSED_FOR_ACTUAL_TRANSACTION"
+    },
+    {
+      "id": "R5-H62",
+      "parent": "R7",
+      "original_bucket": "CONTEXT_EXCLUDED_OR_NON_EVENT",
+      "prior_cutoff": "NOT_PROVEN_PREPAYMENT",
+      "eligible_T0": false,
+      "reason": "NON_TRANSACTION_OR_CONTEXT",
+      "risk_state": "NOT_REASSESSED_FOR_ACTUAL_TRANSACTION"
+    },
+    {
+      "id": "R5-H95",
+      "parent": "R7",
+      "original_bucket": "CONTEXT_EXCLUDED_OR_NON_EVENT",
+      "prior_cutoff": "NOT_PROVEN_PREPAYMENT",
+      "eligible_T0": false,
+      "reason": "NON_TRANSACTION_OR_CONTEXT",
+      "risk_state": "NOT_REASSESSED_FOR_ACTUAL_TRANSACTION"
+    },
+    {
+      "id": "R6-K28",
+      "parent": "R7",
+      "original_bucket": "FRAUD_REPORTED_PLATFORM_ATTRIBUTION_UNRESOLVED",
+      "prior_cutoff": "REPORTED_PREPAYMENT_INTERVENTION",
+      "eligible_T0": false,
+      "reason": "NO_INDIVIDUAL_VERIFIED_CAPTURE_AT_OR_BEFORE_T0_IN_R9_METADATA",
+      "risk_state": "NOT_REASSESSED_FOR_ACTUAL_TRANSACTION"
+    },
+    {
+      "id": "R6-K74",
+      "parent": "R7",
+      "original_bucket": "CONTEXT_EXCLUDED_OR_NON_EVENT",
+      "prior_cutoff": "UNKNOWN",
+      "eligible_T0": false,
+      "reason": "NON_TRANSACTION_OR_CONTEXT",
+      "risk_state": "NOT_REASSESSED_FOR_ACTUAL_TRANSACTION"
+    },
+    {
+      "id": "R6-K16",
+      "parent": "R7",
+      "original_bucket": "FRAUD_REPORTED_PLATFORM_ATTRIBUTION_UNRESOLVED",
+      "prior_cutoff": "FIRST_RECORDED_REQUEST_NARRATIVE",
+      "eligible_T0": false,
+      "reason": "NO_INDIVIDUAL_VERIFIED_CAPTURE_AT_OR_BEFORE_T0_IN_R9_METADATA",
+      "risk_state": "NOT_REASSESSED_FOR_ACTUAL_TRANSACTION"
+    },
+    {
+      "id": "R6-K53",
+      "parent": "R7",
+      "original_bucket": "CONTEXT_EXCLUDED_OR_NON_EVENT",
+      "prior_cutoff": "UNKNOWN",
+      "eligible_T0": false,
+      "reason": "NON_TRANSACTION_OR_CONTEXT",
+      "risk_state": "NOT_REASSESSED_FOR_ACTUAL_TRANSACTION"
+    },
+    {
+      "id": "R6-K85",
+      "parent": "R7",
+      "original_bucket": "FRAUD_REPORTED_PLATFORM_ATTRIBUTION_UNRESOLVED",
+      "prior_cutoff": "FIRST_RECORDED_REQUEST_NARRATIVE",
+      "eligible_T0": false,
+      "reason": "NO_INDIVIDUAL_VERIFIED_CAPTURE_AT_OR_BEFORE_T0_IN_R9_METADATA",
+      "risk_state": "NOT_REASSESSED_FOR_ACTUAL_TRANSACTION"
+    },
+    {
+      "id": "R7-N01",
+      "parent": "R7",
+      "original_bucket": "CONTEXT_EXCLUDED_OR_NON_EVENT",
+      "prior_cutoff": "NOT_PROVEN_PREPAYMENT",
+      "eligible_T0": false,
+      "reason": "NON_TRANSACTION_OR_CONTEXT",
+      "risk_state": "NOT_REASSESSED_FOR_ACTUAL_TRANSACTION"
+    },
+    {
+      "id": "R7-N02",
+      "parent": "R7",
+      "original_bucket": "CONTEXT_EXCLUDED_OR_NON_EVENT",
+      "prior_cutoff": "NOT_PROVEN_PREPAYMENT",
+      "eligible_T0": false,
+      "reason": "NON_TRANSACTION_OR_CONTEXT",
+      "risk_state": "NOT_REASSESSED_FOR_ACTUAL_TRANSACTION"
+    },
+    {
+      "id": "R7-N03",
+      "parent": "R7",
+      "original_bucket": "CONTEXT_EXCLUDED_OR_NON_EVENT",
+      "prior_cutoff": "NOT_PROVEN_PREPAYMENT",
+      "eligible_T0": false,
+      "reason": "NON_TRANSACTION_OR_CONTEXT",
+      "risk_state": "NOT_REASSESSED_FOR_ACTUAL_TRANSACTION"
+    },
+    {
+      "id": "R7-N04",
+      "parent": "R7",
+      "original_bucket": "CONTEXT_EXCLUDED_OR_NON_EVENT",
+      "prior_cutoff": "NOT_PROVEN_PREPAYMENT",
+      "eligible_T0": false,
+      "reason": "NON_TRANSACTION_OR_CONTEXT",
+      "risk_state": "NOT_REASSESSED_FOR_ACTUAL_TRANSACTION"
+    },
+    {
+      "id": "R7-N05",
+      "parent": "R7",
+      "original_bucket": "CONTEXT_EXCLUDED_OR_NON_EVENT",
+      "prior_cutoff": "NOT_PROVEN_PREPAYMENT",
+      "eligible_T0": false,
+      "reason": "NON_TRANSACTION_OR_CONTEXT",
+      "risk_state": "NOT_REASSESSED_FOR_ACTUAL_TRANSACTION"
+    },
+    {
+      "id": "R7-F01",
+      "parent": "R7",
+      "original_bucket": "FRAUD_REPORTED_PLATFORM_ATTRIBUTION_UNRESOLVED",
+      "prior_cutoff": "FIRST_RECORDED_REQUEST_NARRATIVE",
+      "eligible_T0": false,
+      "reason": "NO_INDIVIDUAL_VERIFIED_CAPTURE_AT_OR_BEFORE_T0_IN_R9_METADATA",
+      "risk_state": "NOT_REASSESSED_FOR_ACTUAL_TRANSACTION"
+    },
+    {
+      "id": "R7-F02",
+      "parent": "R7",
+      "original_bucket": "FRAUD_REPORTED_PLATFORM_ATTRIBUTION_UNRESOLVED",
+      "prior_cutoff": "FIRST_RECORDED_REQUEST_NARRATIVE",
+      "eligible_T0": false,
+      "reason": "NO_INDIVIDUAL_VERIFIED_CAPTURE_AT_OR_BEFORE_T0_IN_R9_METADATA",
+      "risk_state": "NOT_REASSESSED_FOR_ACTUAL_TRANSACTION"
+    },
+    {
+      "id": "R7-F03",
+      "parent": "R7",
+      "original_bucket": "FRAUD_REPORTED_PLATFORM_ATTRIBUTION_UNRESOLVED",
+      "prior_cutoff": "LATER_INTERVENTION_FIRST_PAYMENT_UNKNOWN",
+      "eligible_T0": false,
+      "reason": "NO_INDIVIDUAL_VERIFIED_CAPTURE_AT_OR_BEFORE_T0_IN_R9_METADATA",
+      "risk_state": "NOT_REASSESSED_FOR_ACTUAL_TRANSACTION"
+    },
+    {
+      "id": "R7-F04",
+      "parent": "R7",
+      "original_bucket": "FRAUD_REPORTED_PLATFORM_ATTRIBUTION_UNRESOLVED",
+      "prior_cutoff": "LATER_INTERVENTION_AFTER_PAYMENT",
+      "eligible_T0": false,
+      "reason": "NO_INDIVIDUAL_VERIFIED_CAPTURE_AT_OR_BEFORE_T0_IN_R9_METADATA",
+      "risk_state": "NOT_REASSESSED_FOR_ACTUAL_TRANSACTION"
+    },
+    {
+      "id": "R8-D01",
+      "parent": "R8",
+      "original_bucket": "CONSUMER_DISPUTE_NO_CRIMINAL_INFERENCE",
+      "prior_cutoff": "REPORTED_AT_CONTRACT",
+      "eligible_T0": false,
+      "reason": "NO_INDIVIDUAL_VERIFIED_CAPTURE_AT_OR_BEFORE_T0_IN_R9_METADATA",
+      "risk_state": "NOT_REASSESSED_FOR_ACTUAL_TRANSACTION"
+    },
+    {
+      "id": "R8-D02",
+      "parent": "R8",
+      "original_bucket": "CONSUMER_DISPUTE_NO_CRIMINAL_INFERENCE",
+      "prior_cutoff": "REPORTED_AT_CONTRACT",
+      "eligible_T0": false,
+      "reason": "NO_INDIVIDUAL_VERIFIED_CAPTURE_AT_OR_BEFORE_T0_IN_R9_METADATA",
+      "risk_state": "NOT_REASSESSED_FOR_ACTUAL_TRANSACTION"
+    },
+    {
+      "id": "R8-D03",
+      "parent": "R8",
+      "original_bucket": "CONSUMER_DISPUTE_NO_CRIMINAL_INFERENCE",
+      "prior_cutoff": "REPORTED_SAME_DAY",
+      "eligible_T0": false,
+      "reason": "NO_INDIVIDUAL_VERIFIED_CAPTURE_AT_OR_BEFORE_T0_IN_R9_METADATA",
+      "risk_state": "NOT_REASSESSED_FOR_ACTUAL_TRANSACTION"
+    },
+    {
+      "id": "R8-D04",
+      "parent": "R8",
+      "original_bucket": "CONSUMER_DISPUTE_NO_CRIMINAL_INFERENCE",
+      "prior_cutoff": "REPORTED_AT_CONTRACT",
+      "eligible_T0": false,
+      "reason": "NO_INDIVIDUAL_VERIFIED_CAPTURE_AT_OR_BEFORE_T0_IN_R9_METADATA",
+      "risk_state": "NOT_REASSESSED_FOR_ACTUAL_TRANSACTION"
+    },
+    {
+      "id": "R8-D05",
+      "parent": "R8",
+      "original_bucket": "CONSUMER_DISPUTE_NO_CRIMINAL_INFERENCE",
+      "prior_cutoff": "REPORTED_AT_CONTRACT",
+      "eligible_T0": false,
+      "reason": "NO_INDIVIDUAL_VERIFIED_CAPTURE_AT_OR_BEFORE_T0_IN_R9_METADATA",
+      "risk_state": "NOT_REASSESSED_FOR_ACTUAL_TRANSACTION"
+    },
+    {
+      "id": "R8-D06",
+      "parent": "R8",
+      "original_bucket": "CONSUMER_DISPUTE_NO_CRIMINAL_INFERENCE",
+      "prior_cutoff": "REPORTED_AT_CONTRACT",
+      "eligible_T0": false,
+      "reason": "NO_INDIVIDUAL_VERIFIED_CAPTURE_AT_OR_BEFORE_T0_IN_R9_METADATA",
+      "risk_state": "NOT_REASSESSED_FOR_ACTUAL_TRANSACTION"
+    },
+    {
+      "id": "R8-D07",
+      "parent": "R8",
+      "original_bucket": "CONSUMER_DISPUTE_NO_CRIMINAL_INFERENCE",
+      "prior_cutoff": "POSTHOC_TERMS_ONLY",
+      "eligible_T0": false,
+      "reason": "NO_INDIVIDUAL_VERIFIED_CAPTURE_AT_OR_BEFORE_T0_IN_R9_METADATA",
+      "risk_state": "NOT_REASSESSED_FOR_ACTUAL_TRANSACTION"
+    },
+    {
+      "id": "R8-U01",
+      "parent": "R8",
+      "original_bucket": "THIRD_PARTY_SUSPECTED_PLATFORM_UNKNOWN",
+      "prior_cutoff": "REPORTED_REQUEST_BEFORE_TRANSFER",
+      "eligible_T0": false,
+      "reason": "NO_INDIVIDUAL_VERIFIED_CAPTURE_AT_OR_BEFORE_T0_IN_R9_METADATA",
+      "risk_state": "NOT_REASSESSED_FOR_ACTUAL_TRANSACTION"
+    },
+    {
+      "id": "R8-F01",
+      "parent": "R8",
+      "original_bucket": "FRAUD_REPORTED_PLATFORM_ATTRIBUTION_UNRESOLVED",
+      "prior_cutoff": "REPORTED_REQUEST_BEFORE_TRANSFER",
+      "eligible_T0": false,
+      "reason": "NO_INDIVIDUAL_VERIFIED_CAPTURE_AT_OR_BEFORE_T0_IN_R9_METADATA",
+      "risk_state": "NOT_REASSESSED_FOR_ACTUAL_TRANSACTION"
+    },
+    {
+      "id": "R8-D08",
+      "parent": "R8",
+      "original_bucket": "CONSUMER_DISPUTE_NO_CRIMINAL_INFERENCE",
+      "prior_cutoff": "GENERAL_TERMS_NOT_PURCHASE_SNAPSHOT",
+      "eligible_T0": false,
+      "reason": "NO_INDIVIDUAL_VERIFIED_CAPTURE_AT_OR_BEFORE_T0_IN_R9_METADATA",
+      "risk_state": "NOT_REASSESSED_FOR_ACTUAL_TRANSACTION"
+    },
+    {
+      "id": "R8-C01",
+      "parent": "R8",
+      "original_bucket": "CONTEXT_EXCLUDED_OR_NON_EVENT",
+      "prior_cutoff": "NO_VERIFIED_T0",
+      "eligible_T0": false,
+      "reason": "NON_TRANSACTION_OR_CONTEXT",
+      "risk_state": "NOT_REASSESSED_FOR_ACTUAL_TRANSACTION"
+    },
+    {
+      "id": "R8-C02",
+      "parent": "R8",
+      "original_bucket": "CONTEXT_EXCLUDED_OR_NON_EVENT",
+      "prior_cutoff": "NO_VERIFIED_T0",
+      "eligible_T0": false,
+      "reason": "NON_TRANSACTION_OR_CONTEXT",
+      "risk_state": "NOT_REASSESSED_FOR_ACTUAL_TRANSACTION"
+    },
+    {
+      "id": "R8-C03",
+      "parent": "R8",
+      "original_bucket": "CONTEXT_EXCLUDED_OR_NON_EVENT",
+      "prior_cutoff": "NO_VERIFIED_T0",
+      "eligible_T0": false,
+      "reason": "NON_TRANSACTION_OR_CONTEXT",
+      "risk_state": "NOT_REASSESSED_FOR_ACTUAL_TRANSACTION"
+    },
+    {
+      "id": "R8-L01",
+      "parent": "R8",
+      "original_bucket": "CONTEXT_EXCLUDED_OR_NON_EVENT",
+      "prior_cutoff": "NO_VERIFIED_T0",
+      "eligible_T0": false,
+      "reason": "NON_TRANSACTION_OR_CONTEXT",
+      "risk_state": "NOT_REASSESSED_FOR_ACTUAL_TRANSACTION"
+    },
+    {
+      "id": "R9-F01",
+      "parent": "R9",
+      "original_bucket": "OPERATOR_RELATED_PERSONS_AND_EXTERNAL_ORGANIZATION_CONVICTED",
+      "prior_cutoff": "RETROSPECTIVE_ONLY",
+      "eligible_T0": false,
+      "reason": "RETROSPECTIVE_AUTHORITY_REPORT_WITHOUT_ORIGINAL_PREPAYMENT_CAPTURE",
+      "risk_state": "NOT_REASSESSED_FOR_ACTUAL_TRANSACTION"
+    },
+    {
+      "id": "R9-F02",
+      "parent": "R9",
+      "original_bucket": "AFFILIATE_AGENT_CONVICTED_PLATFORM_OPERATOR_UNRESOLVED",
+      "prior_cutoff": "RETROSPECTIVE_ONLY",
+      "eligible_T0": false,
+      "reason": "RETROSPECTIVE_AUTHORITY_REPORT_WITHOUT_ORIGINAL_PREPAYMENT_CAPTURE",
+      "risk_state": "NOT_REASSESSED_FOR_ACTUAL_TRANSACTION"
+    },
+    {
+      "id": "R9-F03",
+      "parent": "R9",
+      "original_bucket": "EXTERNAL_GROUP_CONVICTED_PLATFORM_OPERATOR_UNRESOLVED",
+      "prior_cutoff": "RETROSPECTIVE_ONLY",
+      "eligible_T0": false,
+      "reason": "RETROSPECTIVE_AUTHORITY_REPORT_WITHOUT_ORIGINAL_PREPAYMENT_CAPTURE",
+      "risk_state": "NOT_REASSESSED_FOR_ACTUAL_TRANSACTION"
+    },
+    {
+      "id": "R9-A01",
+      "parent": "R9",
+      "original_bucket": "OPERATOR_ADMINISTRATIVE_DECEPTIVE_MARKETING",
+      "prior_cutoff": "RETROSPECTIVE_ONLY",
+      "eligible_T0": false,
+      "reason": "RETROSPECTIVE_AUTHORITY_REPORT_WITHOUT_ORIGINAL_PREPAYMENT_CAPTURE",
+      "risk_state": "NOT_REASSESSED_FOR_ACTUAL_TRANSACTION"
+    },
+    {
+      "id": "R9-A02",
+      "parent": "R9",
+      "original_bucket": "OPERATOR_ADMINISTRATIVE_DECEPTIVE_MARKETING",
+      "prior_cutoff": "RETROSPECTIVE_ONLY",
+      "eligible_T0": false,
+      "reason": "RETROSPECTIVE_AUTHORITY_REPORT_WITHOUT_ORIGINAL_PREPAYMENT_CAPTURE",
+      "risk_state": "NOT_REASSESSED_FOR_ACTUAL_TRANSACTION"
+    }
+  ]
+}
