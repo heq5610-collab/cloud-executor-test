@@ -1,0 +1,16 @@
+{
+  "github_only": {
+    "test5m.json": {
+      "parts": 5120,
+      "blocks": 10,
+      "sha256": "6fecb23cdaa4c93b752574a7c74786bfbc301343ab3ed11b5ea3b3dd53e9a2f0"
+    },
+    "test10m.json": {
+      "parts": 10240,
+      "blocks": 20,
+      "sha256": "8b9308e1f8be475bc7b8343afb698a694984bb3eef18c79b5ecd24f9206e964a"
+    }
+  },
+  "library_read": "pending",
+  "cross_session": "pending"
+}
