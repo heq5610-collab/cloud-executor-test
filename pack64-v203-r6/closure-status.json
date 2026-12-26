@@ -1,0 +1,84 @@
+{
+  "version": "Pack64 V2.0.3-R6",
+  "scope": "new isolated synthetic MP4, not historical R5 footage",
+  "status": "PARTIAL_PASS_BLOCKED_NATIVE_LIBRARY_AND_NEW_CHAT",
+  "run": {
+    "id": 51940535679,
+    "conclusion": "success",
+    "first_attempt": {
+      "id": 51940458328,
+      "conclusion": "failure",
+      "reason": "ffmpeg unavailable at dependency check; corrected with free distribution packages"
+    },
+    "workflow_commit": "1f9da6efd2e53c751ca1a467fff7d31f3c055333",
+    "standard_public_runner": true,
+    "actions_artifact_storage_used": false
+  },
+  "source": {
+    "checkpoint_commit": "83b6251a3b7944eb00712a96e8fedeea1420d728",
+    "return_commit": "f763d38ef78ef4dc1fb6db6b0e30c00c3c24024b",
+    "runner_receipt_blob": "e227ac64af69836e93cdc566e21fc0cb776701a1"
+  },
+  "recovery": {
+    "parts": 5,
+    "part_bytes": [
+      11031,
+      11031,
+      11031,
+      11031,
+      11031
+    ],
+    "all_part_sha256_match": true,
+    "merged": {
+      "bytes": 55155,
+      "sha256": "917768fa3dfab4a8f04cd8f81b71ba2f68322faf218e2d5c8a9daeb20b18b712"
+    },
+    "cipher": {
+      "bytes": 41309,
+      "sha256": "896b1e78d43b54af66f1f62fe9dfcd6222a9bb1122f40fb598fbb83c56af1316"
+    },
+    "independent_connector_readback": true,
+    "distinct_new_chat": false
+  },
+  "authentication": {
+    "aes_gcm": "PASS",
+    "modified_tag_rejected": true,
+    "video": {
+      "bytes": 30911,
+      "sha256": "1a61792f57b8497a5bf5ffcd36040c49603409c2d47fcaf1b996c64b17929f89",
+      "decode": {
+        "frames": 48,
+        "unique_pts": 48,
+        "framemd5_sha256": "4357037d32fd53a7864e6df81cac74a13343f33f39061c0879f3dbe9d43d4c64",
+        "codec": "h264",
+        "width": 160,
+        "height": 96,
+        "ffmpeg_xerror": "PASS",
+        "ffprobe_count": 48
+      }
+    },
+    "github_return_independent_sha256_match": true,
+    "github_return_blob": "fd791ac54786fc12b3b089672b34c9aaf0b58288"
+  },
+  "key_retention": {
+    "tested": "fresh CSPRNG-generated AES-256 key retained only in live isolated runner until reconstructed ciphertext received and authenticated; no key persisted or exported",
+    "durable_cross_chat_after_process_exit": "NOT_TESTED",
+    "historical_key_status": "UNKNOWN; prior application deletes after successful export, no actual device query"
+  },
+  "library": {
+    "native_mp4": "BLOCKED",
+    "reason": "selected executor unavailable; native Library creation requires authorized local host file",
+    "html_carrier": "UNCONFIRMED",
+    "creation_key": "pack64-r6-51940535679-library-bridge",
+    "evidence": "creation returned no completed receipt; same-key reconciliation lookup returned no matching page. No further retries."
+  },
+  "safety": {
+    "historical_original_read": false,
+    "historical_key_read": false,
+    "plaintext_historical_upload": false,
+    "only_new_synthetic_media_returned": true,
+    "existing_workflows_triggered": false,
+    "main_branch_modified": false
+  },
+  "next": "Keep R6 partial evidence; native Library byte transfer requires authorized file ingress. For true fresh-chat authentication use dedicated new bounded runner or a provisioned secure long-term key store; never publish keys."
+}
