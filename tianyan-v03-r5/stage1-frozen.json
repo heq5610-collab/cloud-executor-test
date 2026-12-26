@@ -1,0 +1,114 @@
+{
+  "protocol": "93b60553f3c6964c9b1ca2f7c1f9e69e9700deb1",
+  "feature_order": [
+    "cutoff_missing",
+    "promised_monetary_return_for_payment",
+    "unverified_specific_intimate_meeting_contingent_on_payment",
+    "explicit_deceptive_or_coercive_payment_request",
+    "documented_service_operator",
+    "documented_fee_scope_and_exit",
+    "explicit_material_contract_discrepancy",
+    "actual_purchase_context_verified"
+  ],
+  "stage": "minimal facts before supplements and labels",
+  "rows": [
+    {
+      "id": "H71",
+      "v": [
+        "N",
+        "U",
+        "U",
+        "U",
+        "U",
+        "U",
+        "U",
+        "U"
+      ],
+      "note": "拟购VIP，协议存在但是否已阅读和内容未知",
+      "before": "REVIEW"
+    },
+    {
+      "id": "H26",
+      "v": [
+        "U",
+        "U",
+        "U",
+        "U",
+        "U",
+        "U",
+        "U",
+        "U"
+      ],
+      "note": "网页广告、下载注册；首付边界待明确",
+      "before": "REVIEW"
+    },
+    {
+      "id": "H83",
+      "v": [
+        "Y",
+        "U",
+        "U",
+        "U",
+        "U",
+        "U",
+        "U",
+        "U"
+      ],
+      "note": "合同与首付时间不清",
+      "before": "REVIEW"
+    },
+    {
+      "id": "H54",
+      "v": [
+        "N",
+        "U",
+        "U",
+        "U",
+        "U",
+        "U",
+        "U",
+        "U"
+      ],
+      "note": "充值会员可交友，不等同明确特定线下见面保证",
+      "before": "REVIEW"
+    },
+    {
+      "id": "H12",
+      "v": [
+        "N",
+        "U",
+        "U",
+        "U",
+        "U",
+        "U",
+        "U",
+        "U"
+      ],
+      "note": "陌生下载链接和会员要求，其他证据未给出",
+      "before": "REVIEW"
+    }
+  ],
+  "unit_checks": {
+    "field_merge_cases": 27,
+    "field_merge_pass": 27,
+    "workflow_checks": [
+      {
+        "name": "postpayment-only high risk not added",
+        "pass": true
+      },
+      {
+        "name": "documented additional fact",
+        "pass": true
+      },
+      {
+        "name": "unknown time boundary remains",
+        "pass": true
+      },
+      {
+        "name": "existing high risk remains",
+        "pass": true
+      }
+    ],
+    "all_pass": true
+  }
+}
