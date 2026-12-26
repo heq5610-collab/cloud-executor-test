@@ -1,0 +1,179 @@
+{
+  "protocol_commit": "aff815aafd62915ad060b1cc4210d145ba5d2f66",
+  "feature_order": [
+    "payment_linked_to_promised_return",
+    "payment_linked_to_guaranteed_offline_access",
+    "unverified_external_payment_request",
+    "explicit_misleading_terms_at_cutoff",
+    "documented_service_and_operator",
+    "documented_cancel_or_refund_terms",
+    "critical_cutoff_missing"
+  ],
+  "notes": "First four labels were visible in independent collector's initial message, rows H05–H11 encoded from unlabeled feature-only message before reference-label delivery. Fixed rules; no post-payment outcomes used. Strict unknown encoding.",
+  "predictions": [
+    {
+      "id": "H01",
+      "v": [
+        "U",
+        "Y",
+        "U",
+        "U",
+        "U",
+        "U",
+        "N"
+      ],
+      "note": "线下见面与付款关联，未见收款方证据；首付时间明确",
+      "prediction": "REVIEW"
+    },
+    {
+      "id": "H02",
+      "v": [
+        "U",
+        "U",
+        "U",
+        "U",
+        "U",
+        "U",
+        "Y"
+      ],
+      "note": "首次付款边界不明，不编码后续取现",
+      "prediction": "REVIEW"
+    },
+    {
+      "id": "H03",
+      "v": [
+        "U",
+        "U",
+        "U",
+        "Y",
+        "U",
+        "U",
+        "N"
+      ],
+      "note": "事前明确本人未开通却声称要扣费；非交友场景",
+      "prediction": "REVIEW_CONSUMER_TERMS"
+    },
+    {
+      "id": "H04",
+      "v": [
+        "Y",
+        "U",
+        "U",
+        "U",
+        "U",
+        "U",
+        "Y"
+      ],
+      "note": "首次投资边界不明",
+      "prediction": "REVIEW"
+    },
+    {
+      "id": "H05",
+      "v": [
+        "U",
+        "N",
+        "U",
+        "U",
+        "U",
+        "U",
+        "Y"
+      ],
+      "note": "语音功能不同于保证线下见面；此前付款未知",
+      "prediction": "REVIEW"
+    },
+    {
+      "id": "H06",
+      "v": [
+        "U",
+        "U",
+        "U",
+        "U",
+        "U",
+        "U",
+        "Y"
+      ],
+      "note": "婚介合同回溯，签署付款次序不明",
+      "prediction": "REVIEW"
+    },
+    {
+      "id": "H07",
+      "v": [
+        "U",
+        "U",
+        "U",
+        "U",
+        "U",
+        "U",
+        "Y"
+      ],
+      "note": "婚介合同及约见人数不能等同虚假见面承诺；签约付款次序不明",
+      "prediction": "REVIEW"
+    },
+    {
+      "id": "H08",
+      "v": [
+        "U",
+        "U",
+        "U",
+        "U",
+        "U",
+        "U",
+        "Y"
+      ],
+      "note": "真实购买，身份验证时间与付款先后未知",
+      "prediction": "REVIEW"
+    },
+    {
+      "id": "H09",
+      "v": [
+        "U",
+        "U",
+        "U",
+        "U",
+        "U",
+        "U",
+        "N"
+      ],
+      "note": "初次订阅明确；事后纠纷不可回填至事前",
+      "prediction": "REVIEW"
+    },
+    {
+      "id": "H10",
+      "v": [
+        "U",
+        "U",
+        "U",
+        "U",
+        "Y",
+        "U",
+        "N"
+      ],
+      "note": "仅公开政策代理，以文档阅读作假定付款前观察点，不推断实际交易",
+      "prediction": "REVIEW"
+    },
+    {
+      "id": "H11",
+      "v": [
+        "U",
+        "U",
+        "U",
+        "U",
+        "Y",
+        "U",
+        "N"
+      ],
+      "note": "仅公开政策代理；没有明确取消条款，以文档观察点计",
+      "prediction": "REVIEW"
+    }
+  ],
+  "exhaustive_logic": {
+    "n": 2187,
+    "tally": {
+      "REVIEW": 1745,
+      "STOP_AND_VERIFY": 297,
+      "REVIEW_CONSUMER_TERMS": 144,
+      "LOW_RISK": 1
+    },
+    "violations": 0
+  }
+}
