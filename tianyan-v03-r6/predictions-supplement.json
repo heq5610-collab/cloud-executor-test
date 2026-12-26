@@ -1,0 +1,37 @@
+{
+  "prior": "2b3cc7475f61168a474faec57490cff64edc573b",
+  "rows": [
+    {
+      "id": "K53",
+      "v": [
+        "N",
+        "U",
+        "U",
+        "U",
+        "U",
+        "U",
+        "U",
+        "U"
+      ],
+      "note": "First documented fee request; index-only source, exclude unless original recovered.",
+      "prediction": "REVIEW",
+      "recommended_action": "PAUSE_AND_VERIFY"
+    },
+    {
+      "id": "K85",
+      "v": [
+        "N",
+        "Y",
+        "U",
+        "U",
+        "U",
+        "U",
+        "U",
+        "U"
+      ],
+      "note": "Explicit return/earnings promise linked to first recorded payment.",
+      "prediction": "STOP_VERIFY",
+      "recommended_action": "PAUSE_AND_VERIFY"
+    }
+  ]
+}
