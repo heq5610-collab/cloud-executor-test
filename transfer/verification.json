@@ -1,0 +1,30 @@
+{
+  "scope": "public synthetic data only, GitHub -> Base64 text -> GitHub read -> decode -> binary commit -> binary read",
+  "source": "afd9b47695a0f09a1c02870d38187942f7515449",
+  "mp4": {
+    "bytes": 22685,
+    "sha256": "d26f69af44b33b3922e3cbe04f2e307573a635f235c4a153c465bfb0a48ea84d",
+    "text": "37e912301f7653f9b18addf5c619157b83fcb8ce",
+    "restored": "159e2ae3707fd28dcc29c542e9ba415a2d8969cd",
+    "byte_equal": true
+  },
+  "zip": {
+    "bytes": 22823,
+    "sha256": "993bb68ebb8152affba974bc8bea26273f91675c7cab219246b15493b2f7ea5c",
+    "method": "STORE",
+    "text": "727efea7803e742af8462c9d7e683c6e2753792d",
+    "restored": "29ef7c04562a413abb9a91afbf85897827c4bda4",
+    "byte_equal": true,
+    "member_crc32_verified": true,
+    "member_matches_source": true
+  },
+  "text_tests": {
+    "missing_final_lf": true,
+    "crlf": true,
+    "rewrap": true,
+    "truncation_rejected": true,
+    "substitution_rejected": true
+  },
+  "library_video_text_read": "pending",
+  "confidentiality": "Base64 provides no encryption"
+}
