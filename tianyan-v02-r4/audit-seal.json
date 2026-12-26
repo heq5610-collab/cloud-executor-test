@@ -1,0 +1,51 @@
+{
+  "scope": "R4 development screen, no independent blind promotion",
+  "run_id": 51940508401,
+  "run_head": "a23e1e6d051089eb25c3450ac230fb6681d934cb",
+  "workflow_conclusion": "success",
+  "result": {
+    "path": "tianyan-v02-r4/candidate-result.json",
+    "git_blob": "0e3a37d3b5405658ee24b1873fdba48d4a2db803"
+  },
+  "checks": {
+    "source_same": true,
+    "split_same": true,
+    "split_counts": true,
+    "locked": true,
+    "group_overlap": true,
+    "freeze_present": true,
+    "all_confusion_counts": true,
+    "all_three_level_counts": true,
+    "frozen_thresholds_unchanged": true,
+    "tune_only_freeze": true,
+    "selection_matches": true,
+    "tune_caps_all_pass": true
+  },
+  "source_sha256": "cec194ca0185a973d9c339d7d83c43d80fb65b2efdcd5f5a7a12c80c85cae3e2",
+  "original_split_sha256": "54a081962654ed1ba6a7b5693a76ea340431401f8c90d99cae4ccbbf866a9cd4",
+  "preverify_freeze_reported_sha256": "3b400da4cf8e86751fefebacc11cd43d72e41838b45d2faee5717bb0515576a7",
+  "selection": "LR_hybrid",
+  "selection_reason": "Frozen selection based on 2% tune FPR cap and maximum recall. Verification observations are descriptive only.",
+  "selected_development": {
+    "tp": 77,
+    "tn": 2165,
+    "fp": 41,
+    "fn": 29,
+    "precision": 0.652542372881356,
+    "recall": 0.7264150943396226,
+    "miss_rate": 0.2735849056603774,
+    "fpr": 0.0185856754306437,
+    "f1": 0.6875
+  },
+  "secondary_observation": "LR_word has lower development verification miss rate and FPR at tune 2% cap; not reselected on observed verification data",
+  "candidate_promotion": "HOLD; no fresh independent external blind data",
+  "limitations": [
+    "Prior fixed-version source fetched once again in ephemeral free runner, no new dataset collected",
+    "Historic 2340 test records locked from scoring and fitting; development verification was previously observed by R3",
+    "No raw or redacted text released to public repository; only aggregates",
+    "Regex masking incomplete; no private data/case contact",
+    "Historical English-language dataset is not evidence about local present-day Chinese recruitment",
+    "No change to mother version or scheduled workflows"
+  ],
+  "next": "Freeze R5 protocol, compare both candidates using grouped resampling on development data; keep old test locked and only claim independent external performance after a new independently labeled, authorized holdout."
+}
