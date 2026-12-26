@@ -1,0 +1,361 @@
+{
+  "version": "天眼·反诈 V0.3-R14",
+  "date": "2026-12-26",
+  "status": "PARTIAL_PASS_POLICY_AND_TIME_GUARD; SAME_TRANSACTION_ORIGINAL_EVIDENCE_BLOCKED",
+  "parent": {
+    "commit": "b10bd56f6243cd2cd19b16216164b198f7fdda38",
+    "seal_sha256": "7c42c2c6ae29155f0cb09fa55e0999c4ecc70844c57865708e802d1a3f116572",
+    "report_sha256": "f4f1441a5a5cdd40b798af789d47e294ceb825ac6f107c154833abde5fde709b",
+    "adapter_sha256": "e4a529c5fe3fc7edece20ce9d6b313d99ef6df710b76668873ae9c649392ff41"
+  },
+  "policy_inputs": [
+    {
+      "group": "R14-P01",
+      "sector": "DATING",
+      "docs": [
+        {
+          "url": "https://m.jiayuan.com/pages/2019/payment.php",
+          "lines": "1–3,9,39–43"
+        },
+        {
+          "url": "https://m.jiayuan.com/pages/2019/lianxubaoyue.php",
+          "lines": "6–10"
+        }
+      ],
+      "declared_contract": "上海花千树信息科技有限公司及关联公司",
+      "unique_contract_entity": false,
+      "declared_channel": [
+        "银行",
+        "支付宝",
+        "微信支付",
+        "iOS"
+      ],
+      "renewal_terms": true,
+      "first_payment_collection_auth": false,
+      "version_date": null,
+      "remarks": "付款条款的渠道列举为退款语境；续订授权限定后续周期；无有效版本日期"
+    },
+    {
+      "group": "R14-P02",
+      "sector": "DATING",
+      "docs": [
+        {
+          "url": "https://lp.tantanapp.com/vip13/",
+          "lines": "7–8,19,22,26,64"
+        }
+      ],
+      "declared_contract": "探探文化发展（北京）有限公司",
+      "unique_contract_entity": true,
+      "declared_channel": [
+        "第三方支付",
+        "绑定账户",
+        "银行卡"
+      ],
+      "renewal_terms": true,
+      "first_payment_collection_auth": false,
+      "version_date": null,
+      "remarks": "明确条款合同主体名称，但无本次交易签章、信用代码或收款商户"
+    },
+    {
+      "group": "R14-P03",
+      "sector": "CROSS_SECTOR_DESIGN",
+      "docs": [
+        {
+          "url": "https://2027.maka.im/terms",
+          "lines": "4–6,13"
+        },
+        {
+          "url": "https://2027.maka.im/legal/auto-renew",
+          "lines": "4–13,35"
+        }
+      ],
+      "declared_contract": "码卡（广州）科技有限公司及关联方",
+      "unique_contract_entity": false,
+      "declared_channel": [
+        "Apple App Store",
+        "微信支付",
+        "支付宝"
+      ],
+      "renewal_terms": true,
+      "first_payment_collection_auth": false,
+      "version_date": "2026-12-15",
+      "public_settlement_claim": "平台条款自述Apple内购资金由Apple收取并结算，实际单笔收款者/受益方未知",
+      "remarks": "版本日期仅为公开条款自述，不证明某付款者当时看到或同意"
+    }
+  ],
+  "institution_documents": [
+    {
+      "id": "R14-C01",
+      "kind": "DISPLAYED_ALIAS",
+      "source": "https://kf.qq.com/faq/161226RbUVvU161226JjY3M7.html",
+      "scope": "简称用于识别交易对象，账单展示示例非实际付款前证据"
+    },
+    {
+      "id": "R14-C02",
+      "kind": "DISPLAYED_ALIAS",
+      "source": "https://pay.wechatpay.cn/doc/v3/merchant/4012791854",
+      "scope": "2025-06-27文档，商户简称交易场景展示，非具体商户法定名"
+    },
+    {
+      "id": "R14-C03",
+      "kind": "SETTLEMENT_MODE",
+      "source": "https://pay.wechatpay.cn/doc/v3/partner/4012081931",
+      "scope": "2026-06-01文档，普通模式商户结算/服务商模式子商户结算，技术服务商不直接收款；不证明一笔交易采用该模式"
+    },
+    {
+      "id": "R14-C04",
+      "kind": "TECHNICAL_BINDING",
+      "source": "https://pay.wechatpay.cn/doc/v3/merchant/4013287010",
+      "scope": "AppID与商户主体异同绑定授权及协议，非资金代收授权"
+    },
+    {
+      "id": "R14-C05",
+      "kind": "REGULATORY_REQUIREMENT",
+      "source": "https://www.pbc.gov.cn/zhengwugongkai/4081330/4406346/4693545/2025112114420396601/2019032810261349347.pdf#page=8",
+      "scope": "银发2019 85号，第十七项实际交易商户/收付款方名称准确展示要求，非具体交易履行证明"
+    },
+    {
+      "id": "R14-C06",
+      "kind": "RENEWAL_MANDATE_REGULATORY_CONTEXT",
+      "source": "https://jrj.wuhan.gov.cn/ynzx_57/xwzx/202011/t20201119_1505508.shtml",
+      "scope": "政府网站2020年政策解读，代收不同于普通逐笔支付，会员费适用两两授权场景；非单笔授权或最新法律适用判断"
+    },
+    {
+      "id": "R14-C07",
+      "kind": "RENEWAL_MANDATE_REGULATORY_CONTEXT",
+      "source": "https://www.cnafc.org/cnafc/front/detail.action?id=24351ed5f5224ee2805a507fe7235ce8",
+      "scope": "银发〔2020〕248号协会转载全文实际读取，原发PDF未取得；付款人授权字段、收款人代收协议、同名账户及例外、技术意义代收与逐笔支付区分，不能当作具体交易授权"
+    }
+  ],
+  "outputs": {
+    "policy": [
+      {
+        "group": "R14-P01",
+        "sector": "DATING",
+        "documents": 2,
+        "declared_contract": "上海花千树信息科技有限公司及关联公司",
+        "unique_contract_entity": false,
+        "declared_channel": [
+          "银行",
+          "支付宝",
+          "微信支付",
+          "iOS"
+        ],
+        "renewal_terms": true,
+        "first_payment_collection_auth": false,
+        "public_settlement_claim": null,
+        "version_date": null,
+        "original_checkout": false,
+        "original_user_consent": false,
+        "actual_receipt": false,
+        "actual_settlement": false,
+        "admission": "POLICY_CONTEXT_ONLY",
+        "event_gate": {
+          "route": "UNKNOWN_REVIEW",
+          "reason": "missing event-scoped original pre-payment evidence",
+          "eligible": [],
+          "excluded": [],
+          "actual_payee": "NOT_AVAILABLE_PREPAYMENT",
+          "safety_clearance": false,
+          "fraud_label": null
+        }
+      },
+      {
+        "group": "R14-P02",
+        "sector": "DATING",
+        "documents": 1,
+        "declared_contract": "探探文化发展（北京）有限公司",
+        "unique_contract_entity": true,
+        "declared_channel": [
+          "第三方支付",
+          "绑定账户",
+          "银行卡"
+        ],
+        "renewal_terms": true,
+        "first_payment_collection_auth": false,
+        "public_settlement_claim": null,
+        "version_date": null,
+        "original_checkout": false,
+        "original_user_consent": false,
+        "actual_receipt": false,
+        "actual_settlement": false,
+        "admission": "POLICY_CONTEXT_ONLY",
+        "event_gate": {
+          "route": "UNKNOWN_REVIEW",
+          "reason": "missing event-scoped original pre-payment evidence",
+          "eligible": [],
+          "excluded": [],
+          "actual_payee": "NOT_AVAILABLE_PREPAYMENT",
+          "safety_clearance": false,
+          "fraud_label": null
+        }
+      },
+      {
+        "group": "R14-P03",
+        "sector": "CROSS_SECTOR_DESIGN",
+        "documents": 2,
+        "declared_contract": "码卡（广州）科技有限公司及关联方",
+        "unique_contract_entity": false,
+        "declared_channel": [
+          "Apple App Store",
+          "微信支付",
+          "支付宝"
+        ],
+        "renewal_terms": true,
+        "first_payment_collection_auth": false,
+        "public_settlement_claim": "平台条款自述Apple内购资金由Apple收取并结算，实际单笔收款者/受益方未知",
+        "version_date": "2026-12-15",
+        "original_checkout": false,
+        "original_user_consent": false,
+        "actual_receipt": false,
+        "actual_settlement": false,
+        "admission": "POLICY_CONTEXT_ONLY",
+        "event_gate": {
+          "route": "UNKNOWN_REVIEW",
+          "reason": "missing event-scoped original pre-payment evidence",
+          "eligible": [],
+          "excluded": [],
+          "actual_payee": "NOT_AVAILABLE_PREPAYMENT",
+          "safety_clearance": false,
+          "fraud_label": null
+        }
+      }
+    ],
+    "institution": [
+      {
+        "id": "R14-C01",
+        "kind": "DISPLAYED_ALIAS",
+        "verified_document_scope": "简称用于识别交易对象，账单展示示例非实际付款前证据",
+        "transaction_evidence": false,
+        "can_prove_actual_payee": false,
+        "source": "https://kf.qq.com/faq/161226RbUVvU161226JjY3M7.html"
+      },
+      {
+        "id": "R14-C02",
+        "kind": "DISPLAYED_ALIAS",
+        "verified_document_scope": "2025-06-27文档，商户简称交易场景展示，非具体商户法定名",
+        "transaction_evidence": false,
+        "can_prove_actual_payee": false,
+        "source": "https://pay.wechatpay.cn/doc/v3/merchant/4012791854"
+      },
+      {
+        "id": "R14-C03",
+        "kind": "SETTLEMENT_MODE",
+        "verified_document_scope": "2026-06-01文档，普通模式商户结算/服务商模式子商户结算，技术服务商不直接收款；不证明一笔交易采用该模式",
+        "transaction_evidence": false,
+        "can_prove_actual_payee": false,
+        "source": "https://pay.wechatpay.cn/doc/v3/partner/4012081931"
+      },
+      {
+        "id": "R14-C04",
+        "kind": "TECHNICAL_BINDING",
+        "verified_document_scope": "AppID与商户主体异同绑定授权及协议，非资金代收授权",
+        "transaction_evidence": false,
+        "can_prove_actual_payee": false,
+        "source": "https://pay.wechatpay.cn/doc/v3/merchant/4013287010"
+      },
+      {
+        "id": "R14-C05",
+        "kind": "REGULATORY_REQUIREMENT",
+        "verified_document_scope": "银发2019 85号，第十七项实际交易商户/收付款方名称准确展示要求，非具体交易履行证明",
+        "transaction_evidence": false,
+        "can_prove_actual_payee": false,
+        "source": "https://www.pbc.gov.cn/zhengwugongkai/4081330/4406346/4693545/2025112114420396601/2019032810261349347.pdf#page=8"
+      },
+      {
+        "id": "R14-C06",
+        "kind": "RENEWAL_MANDATE_REGULATORY_CONTEXT",
+        "verified_document_scope": "政府网站2020年政策解读，代收不同于普通逐笔支付，会员费适用两两授权场景；非单笔授权或最新法律适用判断",
+        "transaction_evidence": false,
+        "can_prove_actual_payee": false,
+        "source": "https://jrj.wuhan.gov.cn/ynzx_57/xwzx/202011/t20201119_1505508.shtml"
+      },
+      {
+        "id": "R14-C07",
+        "kind": "RENEWAL_MANDATE_REGULATORY_CONTEXT",
+        "verified_document_scope": "银发〔2020〕248号协会转载全文实际读取，原发PDF未取得；付款人授权字段、收款人代收协议、同名账户及例外、技术意义代收与逐笔支付区分，不能当作具体交易授权",
+        "transaction_evidence": false,
+        "can_prove_actual_payee": false,
+        "source": "https://www.cnafc.org/cnafc/front/detail.action?id=24351ed5f5224ee2805a507fe7235ce8"
+      }
+    ],
+    "historical_context": {
+      "id": "R14-D01",
+      "case_group": "宣州信息网络买卖合同纠纷-2025-04-05",
+      "source": "https://society.people.com.cn/n1/2025/0405/c1008-40453895.html",
+      "source_kind": "人民法院报经人民网转载的公开索引正文；直接打开失败，非判决全文或原始附件",
+      "publication_date": "2025-04-05",
+      "first_payment_date": "2023-02-23",
+      "exact_cutoff_time": null,
+      "reported_pre_payment_context": "群公告会员服务及费用，首次付款前发送支付码；原始付款确认页、可见商户名称均未取得",
+      "reported_later_identity": "法院通过支付身份信息事后核定卖家真实身份；不是付款前已知信息，也不是独立银行结算凭证",
+      "classification": "CIVIL_CONTRACT_DISPUTE_ONLY",
+      "proofs": [
+        {
+          "kind": "REPORTED_PREPAYMENT_CONTEXT",
+          "event_id": "R14-D01",
+          "source_ref": "https://society.people.com.cn/n1/2025/0405/c1008-40453895.html",
+          "original_verified": false
+        },
+        {
+          "kind": "LATER_IDENTITY_FINDING",
+          "event_id": "R14-D01",
+          "source_ref": "https://society.people.com.cn/n1/2025/0405/c1008-40453895.html",
+          "original_verified": false
+        }
+      ],
+      "actual_payment_exhibit": false,
+      "raw_checkout": false,
+      "exact_contract_legal_identity_before_payment": false,
+      "transaction_authorization": false,
+      "gate": {
+        "route": "UNKNOWN_REVIEW",
+        "reason": "missing event-scoped original pre-payment evidence",
+        "eligible": [],
+        "excluded": [
+          {
+            "kind": "REPORTED_PREPAYMENT_CONTEXT",
+            "reason": "RETROSPECTIVE_OR_POST_PAYMENT_LABEL_ONLY"
+          },
+          {
+            "kind": "LATER_IDENTITY_FINDING",
+            "reason": "RETROSPECTIVE_OR_POST_PAYMENT_LABEL_ONLY"
+          }
+        ],
+        "actual_payee": "NOT_AVAILABLE_PREPAYMENT",
+        "safety_clearance": false,
+        "fraud_label": null
+      }
+    }
+  },
+  "counts": {
+    "policy_groups": 3,
+    "dating_groups": 2,
+    "policy_documents": 5,
+    "institution_documents": 7,
+    "declared_named_contract_party_without_affiliate_clause": 1,
+    "renewal_policy_groups": 3,
+    "actual_first_payment_checkout_receipt": 0,
+    "verified_event_specific_collection_authorization": 0,
+    "actual_same_event_full_chain": 0,
+    "new_historical_case_groups": 1,
+    "actual_independent_blind_tests": 0
+  },
+  "limits": [
+    "Direct web page text/limited PDF excerpts, not full source raw bytes; no original-source SHA256",
+    "Terms are organization self-disclosure and may not reflect actual transaction; date unknown for two groups",
+    "No actual checkout, merchant settlement record, individual contract acceptance, or authorization; no payment initiated",
+    "Policy groups not clean normal or blind samples; legal case not fraud conviction",
+    "New historical case source indexed direct open failed; post-payment finding excluded",
+    "Offline adapter uses extracted fields, not live automated website/API access",
+    "No repeated R13 3 historical events evaluation; preserved previous archive"
+  ],
+  "time_policy": {
+    "cutoff": "actual instant immediately before first payment confirmation; if exact time unknown always refuse event-level admission",
+    "original": "require source artifact bytes digest and verified event-specific time; no claim that digest alone proves truth",
+    "roles": "display alias must bind to intended merchant ID, contract ID separate, settlement after payment only, technical authorization not collection/renewal authorization",
+    "data_minimization": "no personal names, account IDs, payment QR images, actual account data, or target site interaction"
+  },
+  "adapter_sha256": "1b776df22d2bf5eb16024b562c3fb90ed96b0c1c66dec2b905d16f34e0e9c057",
+  "constraints": "no contact, no suspicious-site visits, no registration, no payment, no paid service, no blind retest, no model modification, no Actions requested"
+}
