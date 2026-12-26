@@ -1,0 +1,59 @@
+name: Dot synthetic encrypted media roundtrip
+on:
+  push:
+    branches: [dot-media-crypto-20261226]
+    paths: ['.github/workflows/dot-library-crypto-20261226.yml']
+permissions:
+  contents: write
+jobs:
+  synthetic-receiver:
+    runs-on: ubuntu-latest
+    timeout-minutes: 6
+    steps:
+      - name: Ephemeral receiver and encrypted return
+        env:
+          TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          node <<'NODE'
+          const c = require('node:crypto');
+          const {spawnSync}=require('node:child_process');
+          const assert=require('node:assert/strict');
+          const repo=process.env.GITHUB_REPOSITORY, branch='dot-media-crypto-20261226', run=process.env.GITHUB_RUN_ID;
+          const root='https://api.github.com/repos/'+repo+'/contents/dot-crypto/';
+          const headers={'Authorization':'Bearer '+process.env.TOKEN,'Accept':'application/vnd.github+json','User-Agent':'dot-fixture-receiver'};
+          const hash=b=>c.createHash('sha256').update(b).digest('hex');
+          const fingerprint=k=>hash(c.createPublicKey(k).export({type:'spki',format:'der'}));
+          const b64=b=>b.toString('base64'), un=s=>Buffer.from(s,'base64');
+          const delay=ms=>new Promise(r=>setTimeout(r,ms));
+          async function put(path,x){const r=await fetch(root+path,{method:'PUT',headers,body:JSON.stringify({message:'Synthetic crypto fixture '+path,branch,content:b64(Buffer.from(JSON.stringify(x)))})});if(!r.ok)throw new Error('write '+path+' '+r.status);return (await r.json()).commit.sha}
+          async function get(path){const r=await fetch(root+path+'?ref='+branch,{headers});if(r.status===404)return null;if(!r.ok)throw new Error('read '+path+' '+r.status);return JSON.parse(un((await r.json()).content).toString())}
+          function aad(dir,challenge,rp,sp,sha,size){return Buffer.from(JSON.stringify(['DOT-SYNTH-1',dir,run,challenge,rp,sp,sha,size]))}
+          function encrypt(data,pub,a){const k=c.randomBytes(32),iv=c.randomBytes(12),cipher=c.createCipheriv('aes-256-gcm',k,iv);cipher.setAAD(a);return {wrapped:b64(c.publicEncrypt({key:pub,oaepHash:'sha256',padding:c.constants.RSA_PKCS1_OAEP_PADDING},k)),iv:b64(iv),ct:b64(Buffer.concat([cipher.update(data),cipher.final()])),tag:b64(cipher.getAuthTag())}}
+          function decrypt(p,key,a){const k=c.privateDecrypt({key,oaepHash:'sha256',padding:c.constants.RSA_PKCS1_OAEP_PADDING},un(p.wrapped));const d=c.createDecipheriv('aes-256-gcm',k,un(p.iv));d.setAAD(a);d.setAuthTag(un(p.tag));return Buffer.concat([d.update(un(p.ct)),d.final()])}
+          (async()=>{
+            const kp=c.generateKeyPairSync('rsa',{modulusLength:3072,publicKeyEncoding:{type:'spki',format:'pem'},privateKeyEncoding:{type:'pkcs8',format:'pem'}});
+            const challenge=c.randomBytes(32).toString('hex'),rp=fingerprint(kp.publicKey);
+            await put('hello.json',{schema:'DOT-SYNTH-1',run,challenge,recipient:rp,public_key:kp.publicKey,workflow_sha:process.env.GITHUB_SHA});
+            console.log('receiver public challenge published');
+            let p=null;for(let i=0;i<50&&!p;i++){p=await get('packet.json');if(!p)await delay(5000)}
+            if(!p)throw new Error('sender packet timeout');
+            const sp=fingerprint(p.sender_public_key);
+            assert.equal(p.run,run);assert.equal(p.challenge,challenge);assert.equal(p.recipient,rp);assert.equal(p.sender,sp);
+            const sha='993bb68ebb8152affba974bc8bea26273f91675c7cab219246b15493b2f7ea5c', size=22823;
+            assert.equal(p.sha256,sha);assert.equal(p.size,size);
+            const a=aad('dot-to-gh',challenge,rp,sp,sha,size),data=decrypt(p,kp.privateKey,a);
+            assert.equal(data.length,size);assert.equal(hash(data),sha);
+            const py=spawnSync('python3',['-c',"import sys,io,zipfile,hashlib\nb=sys.stdin.buffer.read()\nwith zipfile.ZipFile(io.BytesIO(b)) as z:\n assert z.testzip() is None\n assert hashlib.sha256(z.read('synthetic-joined.mp4')).hexdigest()=='d26f69af44b33b3922e3cbe04f2e307573a635f235c4a153c465bfb0a48ea84d'"],{input:data});
+            assert.equal(py.status,0);
+            const corrupted=un(p.ct);corrupted[0]^=1;
+            assert.throws(()=>decrypt({...p,ct:b64(corrupted)},kp.privateKey,a));
+            assert.throws(()=>decrypt(p,kp.privateKey,Buffer.from('wrong aad')));
+            const wrong=c.generateKeyPairSync('rsa',{modulusLength:2048}).privateKey;
+            assert.throws(()=>decrypt(p,wrong,a));
+            assert.throws(()=>decrypt({...p,ct:b64(un(p.ct).subarray(0,-1))},kp.privateKey,a));
+            const out=encrypt(data,p.sender_public_key,aad('gh-to-dot',challenge,rp,sp,sha,size));
+            await put('return.json',{run,challenge,recipient:rp,sender:sp,sha256:sha,size,...out});
+            await put('receipt.json',{scope:'synthetic only',run,challenge,recipient:rp,sender:sp,received_size:size,sha256:sha,zip_crc:'PASS',embedded_mp4:'PASS',ciphertext_tamper:'rejected',truncation:'rejected',wrong_aad:'rejected',wrong_key:'rejected',return_encrypted:true,private_key_published:false});
+            console.log('verified encrypted fixture; encrypted return committed');
+          })().catch(e=>{console.error(e.message);process.exit(1)});
+          NODE
