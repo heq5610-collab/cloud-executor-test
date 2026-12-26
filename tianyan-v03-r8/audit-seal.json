@@ -1,0 +1,56 @@
+{
+  "version": "天眼·反诈 V0.3-R8",
+  "date": "2026-12-26",
+  "status": "PARTIAL_PASS_LINKED_PUBLIC_CASE_NARRATIVES; GOLD_CHAIN_BLOCKED",
+  "parent": {
+    "commit": "d0f15bde0fea82dbff077b83ffb2807c8775d8d3",
+    "registry_path": "tianyan-v03-r7/evidence-registry.json",
+    "registry_blob": "0b644a5a39de4c5724f732ac4e74d82546fa7f26",
+    "seal_blob": "9cddaa92d1335b63541f55d3966d0ba0db6493a8",
+    "registry_sha256_from_R7": "3504e8cff3784951549ec6ca764a679e3a0b88a5861b6853ef2cda7e07a44b6f"
+  },
+  "registry": {
+    "path": "tianyan-v03-r8/transaction-evidence-registry.json",
+    "commit": "f5f36c92e30029d511acbfdea933d7e4c08c2b45",
+    "git_blob": "7d7b26b5736be662a012f6ab428099b174faf8e5",
+    "bytes": 20527,
+    "sha256": "920757435e2c936ff8e0026d8881bcf562d5603a80d6b0339fa467aebc48cb6b"
+  },
+  "counts": {
+    "prior_metadata_entries": 62,
+    "new_case_event_rows": 10,
+    "new_distinct_reported_case_clusters": 9,
+    "new_context_records": 3,
+    "new_unverified_leads": 1,
+    "confirmed_clean_normal": 0,
+    "case_categories": {
+      "CIVIL_DISPUTE": 8,
+      "SUSPECTED_THIRD_PARTY_SOLICITATION": 1,
+      "AUTHORITY_CONFIRMED_FRAUD": 1
+    },
+    "strict_online_membership_civil": 3,
+    "reported_payment_rows": 9,
+    "raw_original_payment_exhibits": 0,
+    "exact_first_payment_preterms": 0,
+    "individual_paid_feature_delivery_logs": 0,
+    "complete_gold_chains": 0,
+    "exact_prior_url_overlap": 0,
+    "unique_id_count": 14,
+    "source_url_count": 13
+  },
+  "checks": {
+    "readback_exact": true,
+    "parent_sha256": true,
+    "registry_sha256": true,
+    "unique_ids": true,
+    "all_source_present": true,
+    "all_per_event_time_status": true,
+    "no_raw_inflation": true,
+    "related_events_clustered": true,
+    "zero_old_exact_url_overlap": true
+  },
+  "registry_push_runs_observed": 0,
+  "scope": "Passive public research only; no direct contact, registration, payment, paid service, small-sample tests, parameter search or model changes. Only independent research branch.",
+  "sha_method": "UTF-8 SHA-256 independently computed locally in JS, validated against empty and abc known vectors; R7 and R8 independently read back.",
+  "remaining": "Gold normal data absent. Prioritize already existing legally shareable receipt+prepayment terms+linked delivery for online membership, with authorization/redaction. No new outreach or paid transactions. Preserve source groups and unknown status; no evaluation until admission gate met."
+}
