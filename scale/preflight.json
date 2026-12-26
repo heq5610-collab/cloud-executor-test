@@ -1,0 +1,23 @@
+{
+  "scope": "GitHub only, 193-line file windows, no Library data",
+  "results": {
+    "test64.json": {
+      "pages": 3,
+      "resumed_at_line": 387,
+      "parts": 64,
+      "sha256": "09d40cb8d6f9dc1dc0bbb04d341d7c52c14ef46e05d44932b03eda9cbb0bc233"
+    },
+    "test256.json": {
+      "pages": 11,
+      "resumed_at_line": 387,
+      "parts": 256,
+      "sha256": "42883cb819dffaef45871109efea906a25c660ac6918db09fa4abe960c58bd40"
+    },
+    "test1024.json": {
+      "pages": 43,
+      "resumed_at_line": 387,
+      "parts": 1024,
+      "sha256": "4b8397dd16cd6a4f7da97f8f42ab43d0d6f6fa4d2d5b9c825d78ef833f97cf41"
+    }
+  }
+}
