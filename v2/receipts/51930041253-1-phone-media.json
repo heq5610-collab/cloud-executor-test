@@ -1,0 +1,55 @@
+{
+  "previous": "1e4b0ac02de5524eddf3f011ddf6a72990bb4fa8",
+  "run": "51930041253-1",
+  "scope": "public synthetic fixture",
+  "status": "PHONE_MEDIA_CHECK_PASSED_RAW_DIGEST_PENDING",
+  "cloud": {
+    "job": 160556740973,
+    "conclusion": "success",
+    "source": "f2406e3a4aee634a3fb52f0175980d4f639850cb:v2/receiver.py",
+    "zip_crc32": "6b00744c",
+    "extracted_mp4_sha256": "d26f69af44b33b3922e3cbe04f2e307573a635f235c4a153c465bfb0a48ea84d"
+  },
+  "return_envelope": {
+    "bytes": 40531,
+    "library_text_identical_to_github": true,
+    "github_blob": "a73d1dbdee61be3abd219ec2b55a5f5d3703915a"
+  },
+  "reference_only": {
+    "source": "d1594470022a4029f7cdd33a57e92a30fb2ed0a0:media-proof/51920861031-1/receipt.json",
+    "bytes": 22685,
+    "frames": 48
+  },
+  "phone_output": {
+    "identified": true,
+    "user_reported_decryption": true,
+    "session_filename_matches": true,
+    "bytes": 22685,
+    "duration_seconds": 2,
+    "width": 320,
+    "height": 180,
+    "source_fps": 24,
+    "audio": false,
+    "sampling": {
+      "basis": "research_fps_grid",
+      "fps": 24,
+      "pages": 4,
+      "short_side": 32,
+      "count": 48,
+      "distinct_encoded_images": 2,
+      "red": [
+        1,
+        24
+      ],
+      "blue": [
+        25,
+        48
+      ]
+    },
+    "visual_pattern_matches": true,
+    "independent_encoded_frame_count": null,
+    "sha256": null,
+    "byte_equality": null
+  },
+  "source_bytes_used_for_recovery": false
+}
