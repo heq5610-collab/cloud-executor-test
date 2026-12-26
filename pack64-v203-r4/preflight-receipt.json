@@ -1,0 +1,57 @@
+{
+  "version": "R4",
+  "status": "PREPARATION_PASS_FRESH_CHAT_PENDING",
+  "scope": "Current-chat GitHub readback of actual encrypted package; no decryption, no video decoding, no old chat source used",
+  "report": {
+    "checkpoint_blob": "446b34403f18911656a7fbd3a1835442326e66b6",
+    "remaining_blob": "9a67a2d602355d31f3627218e616aac141026143",
+    "initial_missing": [
+      3,
+      4,
+      5
+    ],
+    "results": [
+      {
+        "index": 1,
+        "bytes": 8192,
+        "sha256": "e265be67a4353ebe277e3f4ca275e3edcbba6dd02ef833865fc8c1778a0ebf12",
+        "pass": true
+      },
+      {
+        "index": 2,
+        "bytes": 8192,
+        "sha256": "02a3401cfa3155a3ee0da9472287501a7a9b22406598d6b8a48d95b3755d7bb5",
+        "pass": true
+      },
+      {
+        "index": 3,
+        "bytes": 8192,
+        "sha256": "4fe1189c3c6418083f46ff8ee6106ce034bf159539fc2535cee05cdf6d496704",
+        "pass": true
+      },
+      {
+        "index": 4,
+        "bytes": 8192,
+        "sha256": "a5c6fcb6b50570768bcbc1623a5e1f8106fd95a5e2f377baa73f2a5df5edabec",
+        "pass": true
+      },
+      {
+        "index": 5,
+        "bytes": 7763,
+        "sha256": "7492760b2e4ac557388f8407d3397fc8a29cdb9f497fe23b3af6960c37d01dd4",
+        "pass": true
+      }
+    ],
+    "actual_file": {
+      "bytes": 40531,
+      "sha256": "b9e7049c84570f0741fa3fc56710036f7059b3a2b5fb62a4d878722e7b5a21d9"
+    },
+    "actual_cipher": {
+      "bytes": 30341,
+      "sha256": "743339031772f90a3b224d2ffa93db599b38ae27d1abe0dd76d2734f38feacba"
+    },
+    "pass": true
+  },
+  "source_visibility": "public; only duplicate existing encrypted bytes, no new plaintext or keys",
+  "no_paid_tools_invoked": true
+}
