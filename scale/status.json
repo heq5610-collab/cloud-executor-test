@@ -1,0 +1,48 @@
+{
+  "run": 51917953466,
+  "library_paging_control": {
+    "name": "test8.json",
+    "windows": [
+      [
+        1,
+        15
+      ],
+      [
+        16,
+        30
+      ],
+      [
+        31,
+        45
+      ],
+      [
+        46,
+        47
+      ]
+    ],
+    "resumed_at_line": 16,
+    "sha256": "a3c2b7b794f906398fc82e5e3b1ce550c93fc618be27c0a86b066a131a39fe68",
+    "parts_verified": 8,
+    "scope": "separate calls, same session, 15 lines requested"
+  },
+  "github_readback_checks": [
+    {
+      "name": "test64.json",
+      "bytes": 65536,
+      "verified": true
+    },
+    {
+      "name": "test256.json",
+      "bytes": 262144,
+      "verified": true
+    },
+    {
+      "name": "test1024.json",
+      "bytes": 1048576,
+      "verified": true
+    }
+  ],
+  "library_new_inputs": "pending",
+  "pin_commit": "a987a7934e11e322bef9ba022853ac8e9a444aff",
+  "rule": "Use only Library input data for return. No fallback to GitHub originals."
+}
