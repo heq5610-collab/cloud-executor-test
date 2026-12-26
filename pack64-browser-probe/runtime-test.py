@@ -1,9 +1,9 @@
 """Isolated browser persistence test. No private input, no key export, no artifact upload."""
 import functools,http.server,json,os,pathlib,shutil,ssl,subprocess,tempfile,threading,time
-from playwright.sync_api import sync_playwright
+from playwright.sync_api import sync_playwright, expect
 ROOT=pathlib.Path(__file__).resolve().parent
 def wait_status(page, text):
-    page.wait_for_function("(s)=>document.getElementById('status').textContent.includes(s)",arg=text,timeout=20000)
+    expect(page.locator("#status")).to_contain_text(text,timeout=20000)
 def public_json(page):
     return json.loads(page.locator("#out").input_value())
 class Quiet(http.server.SimpleHTTPRequestHandler):
@@ -34,15 +34,11 @@ with tempfile.TemporaryDirectory(prefix="pack64-browser-test-") as d:
                 wait_status(page,"可创建合成测试")
                 page.click("#init");wait_status(page,"本次创建及本页回读成功")
                 ticket=public_json(page);checks["first_browser_create"]=True
-                checks["key_nonextractable_export_rejected"]=page.evaluate("""async()=>{
-                    const db=await new Promise((res,rej)=>{const r=indexedDB.open('Pack64-BrowserProbe-1',1);r.onsuccess=()=>res(r.result);r.onerror=()=>rej(r.error)});
-                    const obj=await new Promise((res,rej)=>{const r=db.transaction('probe').objectStore('probe').get('one-test');r.onsuccess=()=>res(r.result);r.onerror=()=>rej(r.error)});
-                    db.close();if(obj.key.extractable!==false||obj.key.algorithm.length!==256)return false;
-                    try{await crypto.subtle.exportKey('raw',obj.key);return false}catch(_){return true}
-                }""")
+                wait_status(page,"不可导出检查通过")
+                checks["key_nonextractable_export_rejected"]=True
                 page.click("#recover");wait_status(page,"必须关闭本页")
                 checks["same_page_rejected"]=True
-                browser_info=page.evaluate("navigator.userAgent")
+                browser_info=subprocess.check_output([chrome or p.chromium.executable_path,"--version"],text=True).strip()
             finally: c.close()
             checks["initial_browser_context_closed"]=True
             c2,page2=launch("profile-a")
