@@ -1,0 +1,11 @@
+{
+  "test_date": "2026-12-26",
+  "library_text_read": "PASS",
+  "expected_fixture_bytes": 100,
+  "observed_extracted_bytes": 203,
+  "metadata_size_matches_extracted": true,
+  "fixture_match": false,
+  "raw_original_hash_verified": false,
+  "private_payload_transferred": false,
+  "decision": "blocked_unmatched_input"
+}
