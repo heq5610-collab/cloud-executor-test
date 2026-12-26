@@ -192,7 +192,7 @@ try:
     fit_model("LR_hybrid",lr(),hybrid)
     chosen=max(models,key=lambda n:(models[n]["operating"]["0.02"]["tune"]["recall"],models[n]["operating"]["0.02"]["tune"]["precision"]))
     freeze={"selected":chosen,"selection":models,"verify_prediction_digests":{n:digest(js([float(v) for v in tv[1]])) for n,tv in scores.items()}}
-    r["freeze_sha256"]=digest(js(freeze));r["pre_verify_freeze"]=freeze;save(r)
+    r["freeze_sha256"]=digest(js(freeze));r["pre_verify_freeze"]=json.loads(js(freeze));save(r)
     yv=np.array([d["y"] for d in verify])
     for n,model in models.items():
         v=scores[n][1]
