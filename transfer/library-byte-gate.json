@@ -1,0 +1,16 @@
+{
+  "scope": "public synthetic fixtures only",
+  "reference_manifest": "474c831fdead945184b46ee95a1506f25e883d16/transfer/verification.json",
+  "reported_sizes": {
+    "restored.zip": 22823,
+    "restored.mp4": 22685
+  },
+  "status": "BLOCKED_BEFORE_BYTE_READ",
+  "size_check": "MATCH",
+  "sha256_computed": false,
+  "unzip": false,
+  "encrypted_return": false,
+  "reverse_upload": false,
+  "source_fallback": false,
+  "resume": "Read both Library objects as bytes independently. Compare SHA256 with reference manifest before transfer. Do not retrieve fixture bytes from GitHub."
+}
