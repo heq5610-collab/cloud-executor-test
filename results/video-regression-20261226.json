@@ -1,0 +1,23 @@
+{
+  "bytes": 22685,
+  "duration": 2,
+  "ffmpeg_version": "ffmpeg version 6.1.1-3ubuntu5 Copyright (c) 2000-2023 the FFmpeg developers",
+  "ffprobe_version": "ffprobe version 6.1.1-3ubuntu5 Copyright (c) 2007-2023 the FFmpeg developers",
+  "first_rgb": [
+    255,
+    0,
+    0
+  ],
+  "fps": 24,
+  "frames": 48,
+  "height": 180,
+  "second_rgb": [
+    0,
+    0,
+    255
+  ],
+  "sha256": "d26f69af44b33b3922e3cbe04f2e307573a635f235c4a153c465bfb0a48ea84d",
+  "silent": true,
+  "synthetic": true,
+  "width": 320
+}
