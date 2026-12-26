@@ -1,0 +1,64 @@
+{
+  "version": "V0.3-R12",
+  "status": "PARTIAL_PASS",
+  "parent": "185ffd57bba08e19607b5b5c1d1bc4e8094f155e",
+  "report_commit": "7d3aa4366ea13cdf12256c715afa8799633134e1",
+  "verified": {
+    "checks": [
+      {
+        "path": "passive-adapter.js",
+        "blob": "23a322c858755025ed7434b9c127a00dd217e644",
+        "sha256": "7ac1896bdec61a15b318486c8c3b1159de23463bacf1e706024935dca2451124",
+        "exact": true
+      },
+      {
+        "path": "ingestion-report.json",
+        "blob": "fb4707b850118b5d2324405135d7e550392d66b5",
+        "sha256": "79d0444720da635c3fa8927b6d16823268514e5b238e4be99b0545a0b3f56e29",
+        "exact": true
+      }
+    ],
+    "files": [
+      {
+        "filename": "tianyan-v03-r12/ingestion-report.json",
+        "status": "added",
+        "additions": 514,
+        "deletions": 0,
+        "changes": 514,
+        "previous_filename": null
+      },
+      {
+        "filename": "tianyan-v03-r12/passive-adapter.js",
+        "status": "added",
+        "additions": 27,
+        "deletions": 0,
+        "changes": 27,
+        "previous_filename": null
+      }
+    ],
+    "runCounts": [
+      0,
+      0
+    ]
+  },
+  "acceptance": {
+    "pass": [
+      "R11 prototype SHA256 matches",
+      "R8 registry SHA256 matches",
+      "R2 receipt read and ingested; 7 unique IDs 8 rows 1 conflicting category",
+      "SEC actual extracted fields join 2 exact CIKs and names",
+      "10 existing case events withheld pending actual payment/role/time proof",
+      "GitHub two artifact readbacks exact"
+    ],
+    "blocked": [
+      "mainland raw registry acquisition",
+      "three-role real payment-service association",
+      "prepayment contemporaneous evidence",
+      "fresh full risk CSV hash; intentionally not downloaded again",
+      "fully automatic network acquisition; current adapter offline and sourced excerpts"
+    ],
+    "no_accuracy_claim": true
+  },
+  "sha_method": "Independent SHA-256 in JS; empty and abc vectors verified, UTF-8 bytes",
+  "constraints": "No workflows launched, no paid API, no registration/payment/direct contact/active suspect site, no mother version changes. Two artifact commits observed zero push runs."
+}
