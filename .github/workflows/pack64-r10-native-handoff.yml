@@ -1,0 +1,26 @@
+name: Pack64 R10 native MP4 handoff (no decode)
+on:
+  push:
+    branches: ['pack64/r10-independent-decode-20261226']
+    paths: ['.github/workflows/pack64-r10-native-handoff.yml']
+permissions:
+  contents: read
+jobs:
+  handoff:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 2
+    steps:
+      - name: Fetch fixed synthetic fixture without transformation
+        shell: bash
+        run: |
+          set -euo pipefail
+          curl -fLsS --max-time 20 --retry 1 'https://raw.githubusercontent.com/heq5610-collab/cloud-executor-test/cbfc5d3d02052c0c8029e61fa115400becb74ea9/results/synthetic-joined.mp4' -o pack64-r10-native.mp4
+          test "$(wc -c < pack64-r10-native.mp4)" = 22685
+          printf '%s\n' 'd26f69af44b33b3922e3cbe04f2e307573a635f235c4a153c465bfb0a48ea84d  pack64-r10-native.mp4' | sha256sum -c -
+      - name: Publish one native file, not ZIP
+        uses: actions/upload-artifact@bbbca2ddaa5d8feaa63e36b76fdaad77386f024f
+        with:
+          path: pack64-r10-native.mp4
+          archive: false
+          retention-days: 1
+          if-no-files-found: error
