@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; connect-src 'none'; img-src 'none'; frame-src 'none'; form-action 'none'; base-uri 'none'"><title>天眼·反诈 V0.3-R11 离线核查原型</title>
+<style>
+:root{color-scheme:light dark;--bg:#f1f5f4;--panel:#fff;--text:#18302f;--muted:#526866;--line:#d1dfdb;--accent:#176d62;--warn:#885b13;--stop:#a62a37}
+@media(prefers-color-scheme:dark){:root{--bg:#142222;--panel:#1e3130;--text:#edf5f3;--muted:#afc5c1;--line:#405552;--accent:#7adac8;--warn:#f2cb86;--stop:#ff9ba4}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);font:16px/1.55 system-ui,sans-serif}main{max-width:820px;margin:auto;padding:20px 14px 42px}h1{font-size:1.6rem;margin:0 0 8px}h2{font-size:1.2rem;margin:0 0 12px}h3{font-size:1rem;margin:0}p{margin:7px 0 12px}.muted,small{color:var(--muted)}section,fieldset{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:16px;margin:14px 0;min-width:0}legend{font-weight:700;padding:0 7px}label{display:block;margin:12px 0 5px;font-weight:600}input[type=text],select,textarea{display:block;width:100%;font:inherit;color:var(--text);background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:10px;min-height:44px}textarea{min-height:120px;resize:vertical}label.check{display:flex;align-items:flex-start;gap:9px;font-weight:400;margin:9px 0}input[type=checkbox]{width:20px;height:20px;flex:0 0 20px;accent-color:var(--accent);margin:3px 0}button{font:inherit;font-weight:650;padding:10px 14px;border:1px solid var(--accent);border-radius:8px;color:var(--accent);background:var(--panel);min-height:44px;cursor:pointer}button.primary{background:var(--accent);color:var(--bg)}.actions{display:flex;gap:8px;flex-wrap:wrap;margin:14px 0}.row{display:grid;grid-template-columns:1fr 1fr;gap:12px}.notice{border-left:4px solid var(--warn);padding:8px 12px;color:var(--warn)}.result{border-left:5px solid var(--warn)}.result[data-state=PAUSE]{border-left-color:var(--stop)}.result[data-state=NO_SPECIFIC_ALERT]{border-left-color:var(--accent)}.outrow{padding:11px 0;border-top:1px solid var(--line)}.tag{font-size:.84em;font-weight:bold;color:var(--muted);margin-left:8px}summary{cursor:pointer;font-weight:650}.details-inner{padding-top:6px}@media(max-width:560px){.row{grid-template-columns:1fr}main{padding:15px 10px 30px}}
+</style></head><body><main>
+<header><h1>天眼·反诈 · 付款前被动核查</h1><p class="muted">V0.3-R11 离线原型｜仅人工证据整理与分流，不连接任何查询服务。</p></header>
+<section><h2>核查边界</h2><p class="notice">不要填写姓名、账号、电话号码、订单号、网址、二维码或聊天原文。此页只需匿名状态与时间。对于没有足够证据的项，保留“未知”。</p>
+<label for="mode">场景</label><select id="mode"><option value="PROSPECTIVE">付款前拟决策（尚未付款）</option><option value="HISTORICAL">历史首付款时间审计</option></select>
+<label for="cutoff">决策时间 / 已确认最早付款时间（带时区和秒）</label><input id="cutoff" type="text" placeholder="2026-12-26T22:09:00+08:00" autocomplete="off" spellcheck="false">
+<div class="actions"><button id="now" type="button">填入设备当前时间（仅拟决策）</button></div>
+<label class="check"><input id="boundary" type="checkbox">已确认该边界：拟决策尚未付款，或历史最早付款时间有独立证据。</label><small>设备时间不构成原始交易证据。时间相等或缺乏精确先后次序，一律拒判。</small></section>
+<div id="dimensions"></div>
+<div class="actions"><button id="assess" class="primary" type="button">生成匿名核查结论</button><button id="reset" type="button">清空全部输入</button></div>
+<section class="result" id="result" data-state="REVIEW_REJECT" aria-live="polite"><h2 id="verdict">待核查 · 未知拒判</h2><p id="notice">尚未提供完整证据，请暂缓付款。</p><div id="detail"></div><details><summary>匿名结果（可手动复制）</summary><label for="report">仅分流结果、主体类别及缺口；不会自动保存或上传</label><textarea id="report" readonly></textarea></details></section>
+<p class="muted">原型不独立鉴别文件真伪、不提供官方查询结果、不判断网站是否合法，不自动认定犯罪；没有风险命中也不意味安全。</p>
+<noscript>此原型需要浏览器启用 JavaScript；未运行时不能给出核查结论。</noscript></main>
+<script>
+const Engine=(() => {
+"use strict";
+const DIMS=["operator","payee","terms","authority_risk"];
+const RULES={
+operator:{name:"经营主体",roles:["P"],sources:["REGISTRY_AND_CONTRACT"],checks:[["identity","官方登记与合同经营主体相符"],["applicable","备案及许可适用范围已经核查（不适用时有依据）"]]},
+payee:{name:"收款主体",roles:["M"],sources:["AUTHORIZED_PREPAYMENT_DISPLAY"],checks:[["display","已有付款前页面显示实际收款名称"],["authorization","与合同收款方相符或有独立代收授权"]]},
+terms:{name:"会员承诺",roles:["P","M"],sources:["AUTHORIZED_PREPAYMENT_TERMS"],checks:[["price","明确服务价格、期限及额外费用"],["delivery","明确会员权益、服务范围"],["cancellation","明确续费、取消及退款条件"]]},
+authority_risk:{name:"权威风险记录",roles:["P","M","U","X"],sources:["AUTHORIZED_SCOPE_RISK_LOOKUP"],checks:[["query","已有合法、具体且实际完成的权威风险查询"],["coverage","所有本次相关主体均已按适用范围查询，身份精确匹配且时间可追溯"],["nohit","在该范围没有特定风险命中（不等于安全）"]]}
+};
+const STATES=["UNKNOWN","CONFLICT","CLEAR","STOP"];
+const ROLE_LABEL={P:"P 平台/签约经营者",M:"M 收款商户",U:"U 第三方账户",X:"X 实际控制者"};
+const STOP_SOURCES=["OFFICIAL_EXACT_WARNING","AUTHORIZED_PREPAYMENT_DIRECT_EVIDENCE"];
+function time(s){
+ if(typeof s!=="string")return NaN;
+ const m=/^(\d{4})-(\d{2})-(\d{2})T(\d{2}):(\d{2}):(\d{2})(?:\.\d{1,3})?(Z|[+-]\d{2}:\d{2})$/.exec(s);
+ if(!m)return NaN;
+ const y=+m[1],mo=+m[2],d=+m[3],h=+m[4],mi=+m[5],se=+m[6],tz=m[7];
+ if(y<1900||mo<1||mo>12||d<1||d>new Date(Date.UTC(y,mo,0)).getUTCDate()||h>23||mi>59||se>59)return NaN;
+ if(tz==="-00:00")return NaN;
+ if(tz!=="Z"&&(+tz.slice(1,3)>14||+tz.slice(4)>59||(+tz.slice(1,3)===14&&+tz.slice(4)!==0)))return NaN;
+ return Date.parse(s);
+}
+const reject=(id,reason)=>({id,state:"UNKNOWN",reason,subject:null});
+function evaluate(input,nowMs=Date.now()){
+ const root={version:"V0.3-R11",basis:"人工声明的结构化元数据；未独立核验原始证据",result:"REVIEW_REJECT",dimensions:[],notice:"暂缓付款；不构成犯罪认定，不自动查询任何主体。"};
+ const validRoot=input&&typeof input==="object"&&["PROSPECTIVE","HISTORICAL"].includes(input.mode)&&input.boundaryConfirmed===true&&Number.isFinite(nowMs);
+ const t0=validRoot?time(input.cutoff):NaN;
+ const rootOK=validRoot&&Number.isFinite(t0)&&t0<=nowMs;
+ const sourceRows=Array.isArray(input?.dimensions)?input.dimensions:[];
+ const validShape=sourceRows.length===4&&DIMS.every(id=>sourceRows.filter(x=>x&&x.id===id).length===1);
+ if(!rootOK||!validShape){
+  root.dimensions=DIMS.map(id=>reject(id,!rootOK?"决策/历史首付边界未确认、时间无效或在未来":"维度缺失、重复或结构无效"));
+  return root;
+ }
+ for(const id of DIMS){
+  const r=sourceRows.find(x=>x.id===id),rule=RULES[id];
+  if(!STATES.includes(r.claim)){root.dimensions.push(reject(id,"非法状态"));continue}
+  if(r.claim==="UNKNOWN"){root.dimensions.push(reject(id,"没有足够、可关联的付款前证据"));continue}
+  if(!rule.roles.includes(r.subject)){root.dimensions.push(reject(id,"主体角色不匹配或未确定"));continue}
+  const a=time(r.availableAt),o=time(r.observedAt);
+  if(!Number.isFinite(a)||!Number.isFinite(o)||a>o||o>=t0||a>=t0){
+   root.dimensions.push(reject(id,"明确时区的证据可知时间、观察时间缺失/无效/晚于或等于边界；拒绝事后信息"));continue
+  }
+  if(r.scopeConfirmed!==true||r.authorized!==true||r.originalTimeConfirmed!==true||r.notOutcome!==true||r.humanReviewed!==true){
+   root.dimensions.push(reject(id,"授权、原始时间、主体适用范围、非事后结果或人工复核未确认"));continue
+  }
+  if(r.claim==="STOP"){
+   if(!STOP_SOURCES.includes(r.source)||r.stopExact!==true){root.dimensions.push(reject(id,"停止依据缺少具体交易关联或权威/直接证据"));continue}
+   root.dimensions.push({id,state:"STOP",subject:r.subject,reason:"人工已标记有具体支付风险证据；只暂停该项付款，不归罪其他主体"});continue
+  }
+  if(!rule.sources.includes(r.source)){root.dimensions.push(reject(id,"未提供该维适用的证据类型"));continue}
+  if(r.claim==="CONFLICT"){root.dimensions.push({id,state:"CONFLICT",subject:r.subject,reason:"人工记录的证据冲突，拒绝判为无风险"});continue}
+  if(!r.checks||!rule.checks.every(([k])=>r.checks[k]===true)){root.dimensions.push(reject(id,"所需逐项核查尚未全部完成"));continue}
+  root.dimensions.push({id,state:"CLEAR",subject:r.subject,reason:"人工声明的本维核查条件齐备；未外部验证"});
+ }
+ if(root.dimensions.some(x=>x.state==="STOP")){root.result="PAUSE";root.notice="暂停具体付款请求。不要自动认定平台或其他主体犯罪。"}
+ else if(root.dimensions.every(x=>x.state==="CLEAR")){root.result="NO_SPECIFIC_ALERT";root.notice="仅在人工报告的核查范围内暂未发现特定风险；原始证据未外部验证，不是安全证明，不是付款建议。"}
+ return root;
+}
+return {evaluate,DIMS,RULES,ROLE_LABEL,time};
+})();
+const $=id=>document.getElementById(id);
+const sourceNames={REGISTRY_AND_CONTRACT:"已有官方登记 + 合同资料",AUTHORIZED_PREPAYMENT_DISPLAY:"已有授权的付款前收款显示",AUTHORIZED_PREPAYMENT_TERMS:"已有授权的付款前会员条款",AUTHORIZED_SCOPE_RISK_LOOKUP:"已有实际完成的官方风险查询",OFFICIAL_EXACT_WARNING:"已有具体交易相关权威风险证据",AUTHORIZED_PREPAYMENT_DIRECT_EVIDENCE:"已有授权的直接危险证据"};
+function node(tag,txt){const e=document.createElement(tag);if(txt!==undefined)e.textContent=txt;return e}
+function select(parent,id,label,options){const l=node("label",label);l.htmlFor=id;parent.append(l);const s=node("select");s.id=id;for(const [v,t] of options){const o=node("option",t);o.value=v;s.append(o)}parent.append(s)}
+function inp(parent,id,label){const l=node("label",label);l.htmlFor=id;parent.append(l);const i=node("input");i.type="text";i.id=id;i.placeholder="2026-12-26T22:00:00+08:00";i.autocomplete="off";i.spellcheck=false;parent.append(i)}
+function check(parent,id,label){const l=node("label");l.className="check";const i=node("input");i.type="checkbox";i.id=id;l.append(i,document.createTextNode(label));parent.append(l)}
+const basicChecks=[["scopeConfirmed","主体与本次具体付款/查询范围相符，证据适用日期已核查"],["authorized","资料已合法取得并获准使用"],["originalTimeConfirmed","原始可知时间与实际观察时间均有可靠依据"],["notOutcome","仅用付款前可知证据，未引用退款、事后查处等结果"],["humanReviewed","已人工复核来源及以上元数据（本原型不会独立验证）"]];
+for(const id of Engine.DIMS){const r=Engine.RULES[id],fs=node("fieldset");fs.append(node("legend",r.name));select(fs,id+"_claim","人工证据状态",[["UNKNOWN","未知 / 未核查"],["CONFLICT","证据冲突"],["CLEAR","核查条件齐备"],["STOP","发现具体高风险证据"]]);const de=node("details");de.append(node("summary","填写匿名证据条件"));const inner=node("div");inner.className="details-inner";select(inner,id+"_subject","证据归属主体",[["","未确认"],...r.roles.map(v=>[v,Engine.ROLE_LABEL[v]])]);select(inner,id+"_source","已有证据类型",[["","未提供"],...r.sources.map(v=>[v,sourceNames[v]]),...["OFFICIAL_EXACT_WARNING","AUTHORIZED_PREPAYMENT_DIRECT_EVIDENCE"].map(v=>[v,sourceNames[v]])]);const row=node("div");row.className="row";const a=node("div"),b=node("div");inp(a,id+"_availableAt","来源可知时间（带时区、秒）");inp(b,id+"_observedAt","实际观察/留存时间（带时区、秒）");row.append(a,b);inner.append(row);for(const [k,t] of basicChecks)check(inner,id+"_"+k,t);inner.append(node("h3","核查条件齐备时逐项确认"));for(const [k,t] of r.checks)check(inner,id+"_c_"+k,t);check(inner,id+"_stopExact","仅高风险标记：权威警示或直接危险证据与本次付款及该主体确切关联，并非泛化标签");de.append(inner);fs.append(de);$( "dimensions").append(fs);$(id+"_claim").addEventListener("change",()=>{if($(id+"_claim").value!=="UNKNOWN")de.open=true;invalidate()});}
+function read(){return {mode:$("mode").value,cutoff:$("cutoff").value.trim(),boundaryConfirmed:$("boundary").checked,dimensions:Engine.DIMS.map(id=>({id,claim:$(id+"_claim").value,subject:$(id+"_subject").value,source:$(id+"_source").value,availableAt:$(id+"_availableAt").value.trim(),observedAt:$(id+"_observedAt").value.trim(),...Object.fromEntries(basicChecks.map(([k])=>[k,$(id+"_"+k).checked])),stopExact:$(id+"_stopExact").checked,checks:Object.fromEntries(Engine.RULES[id].checks.map(([k])=>[k,$(id+"_c_"+k).checked]))}))}}
+const labels={PAUSE:"一级 · 暂停具体付款",REVIEW_REJECT:"二级 · 人工核查 / 未知拒判",NO_SPECIFIC_ALERT:"三级 · 人工所报范围暂未发现特定风险"};
+function render(out){$("result").dataset.state=out.result;$("verdict").textContent=labels[out.result];$("notice").textContent=out.notice;$("detail").replaceChildren();for(const d of out.dimensions){const line=node("div");line.className="outrow";const h=node("h3",Engine.RULES[d.id].name);const tag=node("span",({"UNKNOWN":"未知","CONFLICT":"冲突","CLEAR":"人工条件齐备","STOP":"暂停"})[d.state]);tag.className="tag";h.append(tag);line.append(h,node("p",(d.subject?Engine.ROLE_LABEL[d.subject]+"：":"")+d.reason));$("detail").append(line)}$("report").value=JSON.stringify(out,null,2)}
+function invalidate(){ $("result").dataset.state="REVIEW_REJECT";$("verdict").textContent="待重新核查 · 未知拒判";$("notice").textContent="资料发生变化；之前结论不再适用。";$("detail").replaceChildren();$("report").value=""}
+$("now").addEventListener("click",()=>{if($("mode").value==="PROSPECTIVE"){$("cutoff").value=new Date().toISOString();$("boundary").checked=false;invalidate()}});
+$("mode").addEventListener("change",()=>{$("boundary").checked=false;$("now").disabled=$("mode").value!=="PROSPECTIVE";invalidate()});
+document.addEventListener("input",e=>{if(e.target.id!=="report")invalidate()});
+$("assess").addEventListener("click",()=>render(Engine.evaluate(read())));
+$("reset").addEventListener("click",()=>{for(const i of document.querySelectorAll("input")){if(i.type==="checkbox")i.checked=false;else i.value=""}for(const s of document.querySelectorAll("select"))s.selectedIndex=0;for(const d of document.querySelectorAll("details"))d.open=false;$("now").disabled=false;render(Engine.evaluate(read()))});
+render(Engine.evaluate(read()));
+</script></body></html>
