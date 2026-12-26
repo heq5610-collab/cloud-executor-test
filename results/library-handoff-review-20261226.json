@@ -1,0 +1,13 @@
+{
+  "prior_checkpoint": "ae6903643018f65451e0c4828ff1a06e2dd16ff2",
+  "source_blob": "a7beba2391a09704645ba761b1e732be3bd60a78",
+  "expected_sha256": "001c01c4043282a162bf9c46b18a6a0c4a8fdab0ec0e424fe1d44e2537af1aed",
+  "workspace_staging": "unavailable",
+  "library_oidc_exchange": "not_exposed_by_connector",
+  "protected_remote_input_and_zero_cost": "not_verified",
+  "new_session_requested": false,
+  "fixture_transfer": "not_started",
+  "library_readback": "pending",
+  "github_fixture_return": "pending",
+  "resume": "Stage pinned public bytes in a working trusted workspace, create Library file once, retrieve its raw saved version independently. Only return matching bytes to a new test path."
+}
