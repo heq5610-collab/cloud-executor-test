@@ -1,0 +1,256 @@
+name: Cross-run random 10 and 50 MiB
+on:
+  push:
+    branches: ['verify/cross-run-10-50-20261226']
+    paths: ['.github/workflows/cross-run-10-50.yml']
+permissions:
+  contents: read
+jobs:
+  emit:
+    if: github.repository == 'heq5610-collab/cloud-executor-test'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: write
+    outputs:
+      rev: ${{ steps.run.outputs.rev }}
+      pin: ${{ steps.run.outputs.pin }}
+    steps:
+      - id: run
+        env:
+          GH_TOKEN: ${{ github.token }}
+          EXPECTED: ${{ github.sha }}
+        run: |
+          set -euo pipefail
+          git init -q
+          git remote add origin "https://github.com/$GITHUB_REPOSITORY.git"
+          git -c credential.helper='!gh auth git-credential' fetch --depth=1 origin "$GITHUB_REF"
+          test "$(git rev-parse FETCH_HEAD)" = "$EXPECTED"
+          git checkout -q --detach FETCH_HEAD
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          echo "MACHINE $(sha256sum /proc/sys/kernel/random/boot_id | cut -d' ' -f1)"
+          python3 - <<'PY'
+          import os, json, hashlib, base64, pathlib, subprocess, time
+          root=pathlib.Path('cross-run')
+          sha=lambda b:hashlib.sha256(b).hexdigest()
+          unit=1<<20
+          def output(k,v):
+              with open(os.environ['GITHUB_OUTPUT'],'a') as f: print(k+'='+v,file=f)
+          def decode(p,part):
+              s=b''.join(p.read_bytes().split())
+              b=base64.b64decode(s,validate=True)
+              if base64.b64encode(b)!=s or len(b)!=unit or sha(b)!=part['sha256']: raise ValueError(p.name)
+              return b
+          def manifest():
+              data=(root/'manifest.json').read_bytes()
+              assert sha(data)==os.environ['PIN']
+              return json.loads(data)
+          root.mkdir()
+          m={}
+          for n in (10,50):
+              h=hashlib.sha256()
+              parts=[]
+              seen=set()
+              for i in range(1,n+1):
+                  b=os.urandom(unit)
+                  h.update(b)
+                  seen.update(b[j:j+16] for j in range(0,unit,16))
+                  s=base64.encodebytes(b)
+                  name=f'm{n}-{i:02}.b64'
+                  (root/name).write_bytes(s)
+                  blob=hashlib.sha1(b'blob '+str(len(s)).encode()+b'\0'+s).hexdigest()
+                  parts.append(dict(name=name,sha256=sha(b),blob=blob))
+              assert len(seen)==n*unit//16
+              m[str(n)]=dict(parts=parts,sha256=h.hexdigest(),unique16=len(seen),bytes=n*unit)
+              print('SENT',n,h.hexdigest(),len(seen))
+              del seen
+          data=(json.dumps(m,indent=2)+'\n').encode()
+          (root/'manifest.json').write_bytes(data)
+          output('pin',sha(data))
+          print('PIN',sha(data))
+          PY
+          git add -A cross-run
+          git commit -qm 'Synthetic cross-run emit [skip ci]'
+          git -c credential.helper='!gh auth git-credential' push origin HEAD:"$GITHUB_REF"
+          echo "rev=$(git rev-parse HEAD)" >> "$GITHUB_OUTPUT"
+          echo "RESULT $(git rev-parse HEAD)"
+  cp:
+    if: github.repository == 'heq5610-collab/cloud-executor-test'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    needs: emit
+    permissions:
+      contents: write
+    outputs:
+      rev: ${{ steps.run.outputs.rev }}
+    steps:
+      - id: run
+        env:
+          GH_TOKEN: ${{ github.token }}
+          EXPECTED: ${{ needs.emit.outputs.rev }}
+          PIN: ${{ needs.emit.outputs.pin }}
+        run: |
+          set -euo pipefail
+          git init -q
+          git remote add origin "https://github.com/$GITHUB_REPOSITORY.git"
+          git -c credential.helper='!gh auth git-credential' fetch --depth=1 origin "$GITHUB_REF"
+          test "$(git rev-parse FETCH_HEAD)" = "$EXPECTED"
+          git checkout -q --detach FETCH_HEAD
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          echo "MACHINE $(sha256sum /proc/sys/kernel/random/boot_id | cut -d' ' -f1)"
+          python3 - <<'PY'
+          import os, json, hashlib, base64, pathlib, subprocess, time
+          root=pathlib.Path('cross-run')
+          sha=lambda b:hashlib.sha256(b).hexdigest()
+          unit=1<<20
+          def output(k,v):
+              with open(os.environ['GITHUB_OUTPUT'],'a') as f: print(k+'='+v,file=f)
+          def decode(p,part):
+              s=b''.join(p.read_bytes().split())
+              b=base64.b64decode(s,validate=True)
+              if base64.b64encode(b)!=s or len(b)!=unit or sha(b)!=part['sha256']: raise ValueError(p.name)
+              return b
+          def manifest():
+              data=(root/'manifest.json').read_bytes()
+              assert sha(data)==os.environ['PIN']
+              return json.loads(data)
+          m=manifest()
+          state={}
+          for key,x in m.items():
+              cut=int(key)*4//5
+              for i,part in enumerate(x['parts'],1):
+                  p=root/part['name']
+                  if i<=cut: decode(p,part)
+                  if i>cut or i==3: p.unlink()
+                  elif i==6:
+                      s=p.read_bytes()
+                      p.write_bytes((b'A' if s[0]!=65 else b'B')+s[1:])
+              state[key]=cut
+              print('CHECKPOINT',key,cut)
+          (root/'progress.json').write_text(json.dumps(state))
+          PY
+          git add -A cross-run
+          git commit -qm 'Synthetic cross-run cp [skip ci]'
+          git -c credential.helper='!gh auth git-credential' push origin HEAD:"$GITHUB_REF"
+          echo "rev=$(git rev-parse HEAD)" >> "$GITHUB_OUTPUT"
+          echo "RESULT $(git rev-parse HEAD)"
+  resume:
+    if: github.repository == 'heq5610-collab/cloud-executor-test'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    needs: [emit, cp]
+    permissions:
+      contents: write
+    outputs:
+      rev: ${{ steps.run.outputs.rev }}
+    steps:
+      - id: run
+        env:
+          GH_TOKEN: ${{ github.token }}
+          EXPECTED: ${{ needs.cp.outputs.rev }}
+          PIN: ${{ needs.emit.outputs.pin }}
+        run: |
+          set -euo pipefail
+          git init -q
+          git remote add origin "https://github.com/$GITHUB_REPOSITORY.git"
+          git -c credential.helper='!gh auth git-credential' fetch --depth=1 origin "$GITHUB_REF"
+          test "$(git rev-parse FETCH_HEAD)" = "$EXPECTED"
+          git checkout -q --detach FETCH_HEAD
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          echo "MACHINE $(sha256sum /proc/sys/kernel/random/boot_id | cut -d' ' -f1)"
+          python3 - <<'PY'
+          import os, json, hashlib, base64, pathlib, subprocess, time
+          root=pathlib.Path('cross-run')
+          sha=lambda b:hashlib.sha256(b).hexdigest()
+          unit=1<<20
+          def output(k,v):
+              with open(os.environ['GITHUB_OUTPUT'],'a') as f: print(k+'='+v,file=f)
+          def decode(p,part):
+              s=b''.join(p.read_bytes().split())
+              b=base64.b64decode(s,validate=True)
+              if base64.b64encode(b)!=s or len(b)!=unit or sha(b)!=part['sha256']: raise ValueError(p.name)
+              return b
+          def manifest():
+              data=(root/'manifest.json').read_bytes()
+              assert sha(data)==os.environ['PIN']
+              return json.loads(data)
+          m=manifest()
+          state=json.loads((root/'progress.json').read_text())
+          rep={}
+          for key,x in m.items():
+              cut=state[key]
+              assert cut==int(key)*4//5
+              reasons={'missing':[],'digest':[],'new':[],'reuse':[]}
+              for i,part in enumerate(x['parts'],1):
+                  p=root/part['name']
+                  try: decode(p,part)
+                  except FileNotFoundError: why='missing' if i<=cut else 'new'
+                  except ValueError: why='digest'
+                  else: why='reuse'
+                  reasons[why].append(i)
+                  if why=='reuse': continue
+                  assert subprocess.run(['git','cat-file','-e',part['blob']],capture_output=True).returncode!=0
+                  api='repos/'+os.environ['GITHUB_REPOSITORY']+'/git/blobs/'+part['blob']
+                  for attempt in range(3):
+                      try:
+                          s=subprocess.check_output(['gh','api','-H','Accept: application/vnd.github.raw+json',api])
+                          if s.startswith(b'{'): s=base64.b64decode(json.loads(s)['content'])
+                          p.write_bytes(s)
+                          decode(p,part)
+                          break
+                      except Exception:
+                          if attempt==2: raise
+                          time.sleep(3)
+              assert reasons['missing']==[3] and reasons['digest']==[6]
+              assert len(reasons['reuse'])==cut-2 and reasons['new']==list(range(cut+1,int(key)+1))
+              dest=root/('restored-'+key+'.bin')
+              with dest.open('xb') as f:
+                  for part in x['parts']: f.write(decode(root/part['name'],part))
+              assert dest.stat().st_size==x['bytes'] and sha(dest.read_bytes())==x['sha256']
+              rep[key]=dict(checkpoint=cut,classification=reasons,sha256=x['sha256'],bytes=x['bytes'])
+              print('RESTORED',key,x['sha256'],reasons)
+          (root/'receipt.json').write_text(json.dumps(rep,indent=2)+'\n')
+          PY
+          git add -A cross-run
+          git commit -qm 'Synthetic cross-run resume [skip ci]'
+          git -c credential.helper='!gh auth git-credential' push origin HEAD:"$GITHUB_REF"
+          echo "rev=$(git rev-parse HEAD)" >> "$GITHUB_OUTPUT"
+          echo "RESULT $(git rev-parse HEAD)"
+  audit:
+    if: github.repository == 'heq5610-collab/cloud-executor-test'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    needs: [emit, resume]
+    steps:
+      - id: run
+        env:
+          GH_TOKEN: ${{ github.token }}
+          EXPECTED: ${{ needs.resume.outputs.rev }}
+          PIN: ${{ needs.emit.outputs.pin }}
+        run: |
+          set -euo pipefail
+          git init -q
+          git remote add origin "https://github.com/$GITHUB_REPOSITORY.git"
+          git -c credential.helper='!gh auth git-credential' fetch --depth=1 origin "$GITHUB_REF"
+          test "$(git rev-parse FETCH_HEAD)" = "$EXPECTED"
+          git checkout -q --detach FETCH_HEAD
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          echo "MACHINE $(sha256sum /proc/sys/kernel/random/boot_id | cut -d' ' -f1)"
+          cd cross-run
+          test "$(sha256sum manifest.json | cut -d' ' -f1)" = "$PIN"
+          for n in 10 50; do
+            : > merged
+            for part in m$n-*.b64; do
+              base64 -d "$part" > block
+              test "$(sha256sum block | cut -d' ' -f1)" = "$(jq -r --arg k "$n" --arg f "$part" '.[$k].parts[] | select(.name==$f) | .sha256' manifest.json)"
+              cat block >> merged
+            done
+            cmp merged "restored-$n.bin"
+            test "$(stat -c%s merged)" = "$((n*1048576))"
+            test "$(sha256sum merged | cut -d' ' -f1)" = "$(jq -r --arg k "$n" '.[$k].sha256' manifest.json)"
+            echo "AUDIT_OK $n $(sha256sum merged)"
+          done
