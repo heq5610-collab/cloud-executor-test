@@ -1,0 +1,287 @@
+{
+  "stage": "Supplementary first-payment facts only; labels still masked",
+  "stage1_commits": [
+    "dcc01deda4b922f764d929a160733aa81cba986d",
+    "e05a23d57ba5cdddbe904c94b283ba4526fb8451"
+  ],
+  "rows": [
+    {
+      "id": "H71",
+      "initial": [
+        "N",
+        "U",
+        "U",
+        "U",
+        "U",
+        "U",
+        "U",
+        "U"
+      ],
+      "additional": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "note": "Buyer claim about lawful channel not independently verifiable, no contemporaneous agreement presentation evidence.",
+      "before": "REVIEW",
+      "after": "REVIEW",
+      "v": [
+        "N",
+        "U",
+        "U",
+        "U",
+        "U",
+        "U",
+        "U",
+        "U"
+      ],
+      "conflicts": [],
+      "skipped": false
+    },
+    {
+      "id": "H26",
+      "initial": [
+        "U",
+        "U",
+        "U",
+        "U",
+        "U",
+        "U",
+        "U",
+        "U"
+      ],
+      "additional": [
+        {
+          "value": "N",
+          "period": "PREPAY",
+          "evidence": "Narrative explicitly places payment request before first documented recharge, no earlier payment described; not full account history."
+        },
+        {
+          "value": "Y",
+          "period": "PREPAY",
+          "evidence": "Explicit money-return condition before first recorded payment."
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "note": "Earlier payments not documented; narrative cutoff only, report sensitivity.",
+      "before": "REVIEW",
+      "after": "STOP_VERIFY",
+      "v": [
+        "N",
+        "Y",
+        "U",
+        "U",
+        "U",
+        "U",
+        "U",
+        "U"
+      ],
+      "conflicts": [],
+      "skipped": false
+    },
+    {
+      "id": "H83",
+      "initial": [
+        "Y",
+        "U",
+        "U",
+        "U",
+        "U",
+        "U",
+        "U",
+        "U"
+      ],
+      "additional": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "note": "Later signed contract excluded.",
+      "before": "REVIEW",
+      "after": "REVIEW",
+      "v": [
+        "Y",
+        "U",
+        "U",
+        "U",
+        "U",
+        "U",
+        "U",
+        "U"
+      ],
+      "conflicts": [],
+      "skipped": false
+    },
+    {
+      "id": "H54",
+      "initial": [
+        "N",
+        "U",
+        "U",
+        "U",
+        "U",
+        "U",
+        "U",
+        "U"
+      ],
+      "additional": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "note": "Extra condition time relative to first payment unclear; QR alone insufficient.",
+      "before": "REVIEW",
+      "after": "REVIEW",
+      "v": [
+        "N",
+        "U",
+        "U",
+        "U",
+        "U",
+        "U",
+        "U",
+        "U"
+      ],
+      "conflicts": [],
+      "skipped": false
+    },
+    {
+      "id": "H12",
+      "initial": [
+        "N",
+        "U",
+        "U",
+        "U",
+        "U",
+        "U",
+        "U",
+        "U"
+      ],
+      "additional": [
+        null,
+        {
+          "value": "Y",
+          "period": "PREPAY",
+          "evidence": "First transfer demand explicitly linked to return promise."
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "note": "First payment linked to promised return; no post-payment facts.",
+      "before": "REVIEW",
+      "after": "STOP_VERIFY",
+      "v": [
+        "N",
+        "Y",
+        "U",
+        "U",
+        "U",
+        "U",
+        "U",
+        "U"
+      ],
+      "conflicts": [],
+      "skipped": false
+    },
+    {
+      "id": "H39",
+      "initial": [
+        "U",
+        "U",
+        "U",
+        "U",
+        "U",
+        "U",
+        "U",
+        "U"
+      ],
+      "additional": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "note": "Reported price not proven visible before payment; no suitable incremental evidence.",
+      "before": "REVIEW",
+      "after": "REVIEW",
+      "v": [
+        "U",
+        "U",
+        "U",
+        "U",
+        "U",
+        "U",
+        "U",
+        "U"
+      ],
+      "conflicts": [],
+      "skipped": false
+    },
+    {
+      "id": "H62",
+      "initial": [
+        "U",
+        "U",
+        "U",
+        "U",
+        "U",
+        "U",
+        "U",
+        "U"
+      ],
+      "additional": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "note": "Reported annual fee and recommendation not evidence of verified payment channel at cutoff.",
+      "before": "REVIEW",
+      "after": "REVIEW",
+      "v": [
+        "U",
+        "U",
+        "U",
+        "U",
+        "U",
+        "U",
+        "U",
+        "U"
+      ],
+      "conflicts": [],
+      "skipped": false
+    }
+  ]
+}
