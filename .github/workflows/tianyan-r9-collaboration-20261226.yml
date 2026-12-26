@@ -1,0 +1,38 @@
+name: Tianyan R9 one-time grouped stability
+on:
+  push:
+    branches: [research/tianyan-v02-r9-collaboration-20261226]
+    paths: ['.github/workflows/tianyan-r9-collaboration-20261226.yml']
+permissions:
+  contents: write
+jobs:
+  stability:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 44
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Syntax validation
+        run: python -m py_compile tianyan-v02-r9/collaboration.py
+      - name: Install pinned open source numerical packages
+        run: python -m pip install --disable-pip-version-check numpy==1.26.4 scipy==1.13.1 scikit-learn==1.5.2
+      - name: Run six matched grouped development splits
+        timeout-minutes: 40
+        env:
+          OMP_NUM_THREADS: '2'
+          OPENBLAS_NUM_THREADS: '2'
+          MKL_NUM_THREADS: '2'
+        run: python tianyan-v02-r9/collaboration.py
+      - name: Persist aggregate receipt only
+        if: always()
+        shell: bash
+        run: |
+          if [ -f tianyan-v02-r9/collaboration-result.json ]; then
+            git config user.name github-actions
+            git config user.email github-actions@users.noreply.github.com
+            git add -- tianyan-v02-r9/collaboration-result.json
+            git diff --cached --quiet || git commit -m 'Persist Tianyan R9 aggregate stability [skip ci]'
+            git push origin HEAD:research/tianyan-v02-r9-collaboration-20261226
+          fi
