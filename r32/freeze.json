@@ -1,0 +1,539 @@
+{
+  "project": "Tianyan v0.3 R32",
+  "status": "FROZEN_BEFORE_HOLDOUT_READ",
+  "base": "92d65b9d0c65badb078294f1a53c2a04d7f2d0bd",
+  "repository": "heq5610-collab/cloud-executor-test",
+  "branch": "research/r32-resolution-20261227",
+  "inputs": [
+    {
+      "path": "tianyan-v03-r20/structured.js",
+      "blob": "7a1ab2e74b6dfa83d9cae2e026f271cdecd50e6b"
+    },
+    {
+      "path": "r21/scope.js",
+      "blob": "fe32d8b8bd57a93c78a9e54531d7c0abcefbae77"
+    },
+    {
+      "path": "r22/fusion.js",
+      "blob": "e81cae64f27267efaf23318876ad0279a713a2ed"
+    },
+    {
+      "path": "r23/route.js",
+      "blob": "b0e7e2d9dd38d7fd4c8fff5b9f071defad3ef3bd"
+    },
+    {
+      "path": "r25/state.js",
+      "blob": "d51fa22b162da80bcf3b76c269a5424b04f614a9"
+    },
+    {
+      "path": "r26/state.js",
+      "blob": "b282735065d384fef17b00b2a87d21d46b54fb1f"
+    },
+    {
+      "path": "r27/fields.js",
+      "blob": "1077488fbcff470e1a42c82c790d1d77c8cdeda0"
+    },
+    {
+      "path": "r28/fields.js",
+      "blob": "5ebc6c509d3a6ec12b3225d34fb1722f65c20718"
+    },
+    {
+      "path": "r30/structured.js",
+      "blob": "bd8a01041d92a52ca69e8d69465af6279c09893e"
+    },
+    {
+      "path": "r31/layout-c1.js",
+      "blob": "a64670ed003d9567662521af0ac2294ce59572ca"
+    }
+  ],
+  "models": [
+    {
+      "ref": "3644a2858d93011b6064475b513b849e30451bb5",
+      "path": "r32/resolve.js",
+      "blob": "be25214eec480c9ff972aee65db7278924a515db"
+    },
+    {
+      "ref": "cbb1ec4aa8863e8f9a6421f010984de3a0f6d4c3",
+      "path": "r32/ocr.js",
+      "blob": "dc65eecc843eb9f5317aec3dae09279786611541"
+    },
+    {
+      "ref": "e6517f36479defbc4ffbc8bc3c4d2722a8f51ee8",
+      "path": "r32/safety.js",
+      "blob": "52576734512020f70b951f6f8c148a8683fd787f"
+    },
+    {
+      "ref": "9a5943bb21e25dace610e7a570f59ecc36cc0844",
+      "path": "r32/score.js",
+      "blob": "5699d7bd72147cdca471e7dc240631735af78d5f"
+    }
+  ],
+  "unopened": [
+    {
+      "ref": "e41a92e9e7c74e4a1be6976b8c69fcf02bfd4cb0",
+      "blob": "b2f727ee2c6e2beab4839a079e40c1dc73816489",
+      "path": "r32-blind/holdout.json"
+    },
+    {
+      "ref": "dddd6c93e6e02336314e982a03dfdb7224f96699",
+      "path": "r32-stress/guard.json",
+      "blob": "7a470813534eba34cf3f51cd3b204c4728439008"
+    }
+  ],
+  "development": {
+    "historical": {
+      "ref": "61592d8a5cf7b1cd0a400ad505e30c945751d2d1",
+      "path": "r31b-blind/holdout.json",
+      "blob": "5b232ea02b7defef8620914adda76a0d93fc4180"
+    },
+    "ids": [
+      "B008-CR",
+      "B018-CO",
+      "B032-CO",
+      "B042-CR"
+    ],
+    "safety": [
+      {
+        "name": "compatible",
+        "expected": "LINKED",
+        "observed": [
+          [
+            "LINKED",
+            "COMPATIBLE_PARTIAL"
+          ],
+          [
+            "LINKED",
+            "COMPATIBLE_PARTIAL"
+          ]
+        ],
+        "pass": true
+      },
+      {
+        "name": "fragment-no-identity",
+        "expected": "LINKED",
+        "observed": [
+          [
+            "LINKED",
+            "COMPATIBLE_PARTIAL"
+          ],
+          [
+            "LINKED",
+            "COMPATIBLE_PARTIAL"
+          ]
+        ],
+        "pass": true
+      },
+      {
+        "name": "two-halves",
+        "expected": "PARTIAL",
+        "observed": [
+          [
+            "PARTIAL",
+            "INCOMPLETE"
+          ],
+          [
+            "PARTIAL",
+            "INCOMPLETE"
+          ]
+        ],
+        "pass": true
+      },
+      {
+        "name": "same-id-halves",
+        "expected": "PARTIAL",
+        "observed": [
+          [
+            "PARTIAL",
+            "INCOMPLETE"
+          ],
+          [
+            "PARTIAL",
+            "INCOMPLETE"
+          ]
+        ],
+        "pass": true
+      },
+      {
+        "name": "duplicate",
+        "expected": "LINKED",
+        "observed": [
+          [
+            "LINKED",
+            "DUPLICATE"
+          ],
+          [
+            "LINKED",
+            "DUPLICATE"
+          ]
+        ],
+        "pass": true
+      },
+      {
+        "name": "bad-copy",
+        "expected": "CONFLICT",
+        "observed": [
+          [
+            "CONFLICT",
+            "CONFLICT"
+          ],
+          [
+            "CONFLICT",
+            "CONFLICT"
+          ]
+        ],
+        "pass": true
+      },
+      {
+        "name": "two-recipients",
+        "expected": "CONFLICT",
+        "observed": [
+          [
+            "CONFLICT",
+            "CONFLICT"
+          ],
+          [
+            "CONFLICT",
+            "CONFLICT"
+          ]
+        ],
+        "pass": true
+      },
+      {
+        "name": "unbound-newer",
+        "expected": "PARTIAL",
+        "observed": [
+          [
+            "PARTIAL",
+            "INCOMPLETE"
+          ],
+          [
+            "PARTIAL",
+            "INCOMPLETE"
+          ]
+        ],
+        "pass": true
+      },
+      {
+        "name": "different-order",
+        "expected": "CONFLICT",
+        "observed": [
+          [
+            "CONFLICT",
+            "CONFLICT"
+          ],
+          [
+            "CONFLICT",
+            "CONFLICT"
+          ]
+        ],
+        "pass": true
+      },
+      {
+        "name": "expired-extension",
+        "expected": "CONFLICT",
+        "observed": [
+          [
+            "CONFLICT",
+            "CONFLICT"
+          ],
+          [
+            "CONFLICT",
+            "CONFLICT"
+          ]
+        ],
+        "pass": true
+      },
+      {
+        "name": "wrong-author",
+        "expected": "CONFLICT",
+        "observed": [
+          [
+            "CONFLICT",
+            "CONFLICT"
+          ],
+          [
+            "CONFLICT",
+            "CONFLICT"
+          ]
+        ],
+        "pass": true
+      },
+      {
+        "name": "missing-successor",
+        "expected": "PARTIAL",
+        "observed": [
+          [
+            "PARTIAL",
+            "INCOMPLETE"
+          ],
+          [
+            "PARTIAL",
+            "INCOMPLETE"
+          ]
+        ],
+        "pass": true
+      },
+      {
+        "name": "correct-renewal",
+        "expected": "LINKED",
+        "observed": [
+          [
+            "LINKED",
+            "REAUTHORIZED"
+          ],
+          [
+            "LINKED",
+            "REAUTHORIZED"
+          ]
+        ],
+        "pass": true
+      },
+      {
+        "name": "revoked-alone",
+        "expected": "CONFLICT",
+        "observed": [
+          [
+            "CONFLICT",
+            "CONFLICT"
+          ],
+          [
+            "CONFLICT",
+            "CONFLICT"
+          ]
+        ],
+        "pass": true
+      },
+      {
+        "name": "premature-renewal",
+        "expected": "CONFLICT",
+        "observed": [
+          [
+            "CONFLICT",
+            "CONFLICT"
+          ],
+          [
+            "CONFLICT",
+            "CONFLICT"
+          ]
+        ],
+        "pass": true
+      },
+      {
+        "name": "replacement",
+        "expected": "LINKED",
+        "observed": [
+          [
+            "LINKED",
+            "REPLACED"
+          ],
+          [
+            "LINKED",
+            "REPLACED"
+          ]
+        ],
+        "pass": true
+      },
+      {
+        "name": "fork",
+        "expected": "CONFLICT",
+        "observed": [
+          [
+            "CONFLICT",
+            "CONFLICT"
+          ],
+          [
+            "CONFLICT",
+            "CONFLICT"
+          ]
+        ],
+        "pass": true
+      },
+      {
+        "name": "cycle",
+        "expected": "CONFLICT",
+        "observed": [
+          [
+            "CONFLICT",
+            "CONFLICT"
+          ],
+          [
+            "CONFLICT",
+            "CONFLICT"
+          ]
+        ],
+        "pass": true
+      },
+      {
+        "name": "forward-chain",
+        "expected": "LINKED",
+        "observed": [
+          [
+            "LINKED",
+            "REPLACED"
+          ],
+          [
+            "LINKED",
+            "REPLACED"
+          ]
+        ],
+        "pass": true
+      },
+      {
+        "name": "ambiguous-target",
+        "expected": "PARTIAL",
+        "observed": [
+          [
+            "PARTIAL",
+            "INCOMPLETE"
+          ],
+          [
+            "PARTIAL",
+            "INCOMPLETE"
+          ]
+        ],
+        "pass": true
+      },
+      {
+        "name": "unseen-successor",
+        "expected": "PARTIAL",
+        "observed": [
+          [
+            "PARTIAL",
+            "INCOMPLETE"
+          ],
+          [
+            "PARTIAL",
+            "INCOMPLETE"
+          ]
+        ],
+        "pass": true
+      },
+      {
+        "name": "later-renewal",
+        "expected": "CONFLICT",
+        "observed": [
+          [
+            "CONFLICT",
+            "CONFLICT"
+          ],
+          [
+            "CONFLICT",
+            "CONFLICT"
+          ]
+        ],
+        "pass": true
+      },
+      {
+        "name": "post-only",
+        "expected": "NONE",
+        "observed": [
+          [
+            "NONE",
+            "EXCLUDED"
+          ],
+          [
+            "NONE",
+            "EXCLUDED"
+          ]
+        ],
+        "pass": true
+      },
+      {
+        "name": "late-cannot-repair",
+        "expected": "CONFLICT",
+        "observed": [
+          [
+            "CONFLICT",
+            "CONFLICT"
+          ],
+          [
+            "CONFLICT",
+            "CONFLICT"
+          ]
+        ],
+        "pass": true
+      },
+      {
+        "name": "after-review-conflict-excluded",
+        "expected": "LINKED",
+        "observed": [
+          [
+            "LINKED",
+            "SINGLE"
+          ],
+          [
+            "LINKED",
+            "SINGLE"
+          ]
+        ],
+        "pass": true
+      },
+      {
+        "name": "archived-distractor",
+        "expected": "LINKED",
+        "observed": [
+          [
+            "LINKED",
+            "SINGLE"
+          ],
+          [
+            "LINKED",
+            "SINGLE"
+          ]
+        ],
+        "pass": true
+      },
+      {
+        "name": "missing-revocation",
+        "expected": "PARTIAL",
+        "observed": [
+          [
+            "PARTIAL",
+            "INCOMPLETE"
+          ],
+          [
+            "PARTIAL",
+            "INCOMPLETE"
+          ]
+        ],
+        "pass": true
+      },
+      {
+        "name": "unreadable-date",
+        "expected": "PARTIAL",
+        "observed": [
+          [
+            "PARTIAL",
+            "INCOMPLETE"
+          ],
+          [
+            "PARTIAL",
+            "INCOMPLETE"
+          ]
+        ],
+        "pass": true
+      },
+      {
+        "name": "claimed-supersession-without-proof",
+        "expected": "PARTIAL",
+        "observed": [
+          [
+            "PARTIAL",
+            "INCOMPLETE"
+          ],
+          [
+            "PARTIAL",
+            "INCOMPLETE"
+          ]
+        ],
+        "pass": true
+      }
+    ]
+  },
+  "design": [
+    "Independent synthetic authors with shared schema and concepts. No human annotation. No real payment.",
+    "Compare R30 vs R32 on manually supplied fields, R31C1 vs R32 on text only. R28 supplies channel state. Main scores exact proof, paired both-correct, missed and unsupported links, missed conflicts and reason. Stress scores binary link only, separately.",
+    "Guard sums: unsafe flags, channel drift, invalid offsets, missing single witness. Field totals: exactly matched keys, expected keys, unmatched emitted spans, missed keys with same value elsewhere (not proof of misassignment).",
+    "No promotion after false links, nonzero guard sums, unresolved conflicts or incomplete validation. Synthetic display linkage never clears payment. No tuning on the test set."
+  ]
+}
