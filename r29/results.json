@@ -1,0 +1,2047 @@
+{
+  "metrics": {
+    "R23": {
+      "channelErrors": 26,
+      "relationErrors": 62,
+      "unsafe": 0,
+      "assertUnknown": 0,
+      "flips": 3
+    },
+    "R28": {
+      "channelErrors": 14,
+      "relationErrors": 40,
+      "unsafe": 0,
+      "assertUnknown": 0,
+      "flips": 0
+    },
+    "R29": {
+      "channelErrors": 21,
+      "relationErrors": 33,
+      "unsafe": 0,
+      "assertUnknown": 0,
+      "flips": 5
+    }
+  },
+  "claims": {
+    "false>true": 20,
+    "true>false": 17,
+    "true>true": 31,
+    "false>false": 12
+  },
+  "matrix": {
+    "NONE>NONE": 40,
+    "LINKED>PARTIAL": 10,
+    "NONE>PARTIAL": 4,
+    "PARTIAL>PARTIAL": 12,
+    "CONFLICT>PARTIAL": 1,
+    "LINKED>NONE": 6,
+    "CONFLICT>NONE": 6,
+    "CONFLICT>CONFLICT": 1
+  },
+  "linkedFalse": 0,
+  "claimErrors": 37,
+  "proofErrors": 27,
+  "pass": false,
+  "rows": [
+    {
+      "id": "R29-001",
+      "pair": "R29P-01",
+      "variant": "CONTROL",
+      "truth": [
+        "SELECTED",
+        "DISPLAY_MISMATCH",
+        false,
+        "NONE"
+      ],
+      "R23": [
+        "SELECTED",
+        "THIRD_PARTY_CLAIM"
+      ],
+      "R28": [
+        "SELECTED",
+        "THIRD_PARTY_CLAIM"
+      ],
+      "R29": [
+        "SELECTED",
+        "THIRD_PARTY_CLAIM",
+        true,
+        "NONE"
+      ]
+    },
+    {
+      "id": "R29-002",
+      "pair": "R29P-01",
+      "variant": "CROSS",
+      "truth": [
+        "SELECTED",
+        "THIRD_PARTY_CLAIM",
+        true,
+        "NONE"
+      ],
+      "R23": [
+        "SELECTED",
+        "THIRD_PARTY_CLAIM"
+      ],
+      "R28": [
+        "SELECTED",
+        "THIRD_PARTY_CLAIM"
+      ],
+      "R29": [
+        "SELECTED",
+        "DISPLAY_MISMATCH",
+        false,
+        "NONE"
+      ]
+    },
+    {
+      "id": "R29-003",
+      "pair": "R29P-02",
+      "variant": "CONTROL",
+      "truth": [
+        "SELECTED",
+        "THIRD_PARTY_CLAIM",
+        true,
+        "NONE"
+      ],
+      "R23": [
+        "SELECTED",
+        "THIRD_PARTY_CLAIM"
+      ],
+      "R28": [
+        "SELECTED",
+        "THIRD_PARTY_CLAIM"
+      ],
+      "R29": [
+        "SELECTED",
+        "DISPLAY_MISMATCH",
+        false,
+        "NONE"
+      ]
+    },
+    {
+      "id": "R29-004",
+      "pair": "R29P-02",
+      "variant": "CROSS",
+      "truth": [
+        "SELECTED",
+        "THIRD_PARTY_CLAIM",
+        true,
+        "LINKED"
+      ],
+      "R23": [
+        "SELECTED",
+        "UNKNOWN"
+      ],
+      "R28": [
+        "SELECTED",
+        "THIRD_PARTY_CLAIM"
+      ],
+      "R29": [
+        "SELECTED",
+        "THIRD_PARTY_CLAIM",
+        true,
+        "PARTIAL"
+      ]
+    },
+    {
+      "id": "R29-005",
+      "pair": "R29P-03",
+      "variant": "CONTROL",
+      "truth": [
+        "SELECTED",
+        "THIRD_PARTY_CLAIM",
+        true,
+        "NONE"
+      ],
+      "R23": [
+        "UNCERTAIN",
+        "DISPLAY_MISMATCH"
+      ],
+      "R28": [
+        "SELECTED",
+        "DISPLAY_MISMATCH"
+      ],
+      "R29": [
+        "SELECTED",
+        "DISPLAY_MISMATCH",
+        false,
+        "PARTIAL"
+      ]
+    },
+    {
+      "id": "R29-006",
+      "pair": "R29P-03",
+      "variant": "CROSS",
+      "truth": [
+        "SELECTED",
+        "THIRD_PARTY_CLAIM",
+        true,
+        "PARTIAL"
+      ],
+      "R23": [
+        "UNCERTAIN",
+        "UNKNOWN"
+      ],
+      "R28": [
+        "SELECTED",
+        "THIRD_PARTY_CLAIM"
+      ],
+      "R29": [
+        "SELECTED",
+        "THIRD_PARTY_CLAIM",
+        true,
+        "PARTIAL"
+      ]
+    },
+    {
+      "id": "R29-007",
+      "pair": "R29P-04",
+      "variant": "CONTROL",
+      "truth": [
+        "SELECTED",
+        "THIRD_PARTY_CLAIM",
+        true,
+        "LINKED"
+      ],
+      "R23": [
+        "SELECTED",
+        "UNKNOWN"
+      ],
+      "R28": [
+        "SELECTED",
+        "THIRD_PARTY_CLAIM"
+      ],
+      "R29": [
+        "SELECTED",
+        "THIRD_PARTY_CLAIM",
+        true,
+        "PARTIAL"
+      ]
+    },
+    {
+      "id": "R29-008",
+      "pair": "R29P-04",
+      "variant": "CROSS",
+      "truth": [
+        "SELECTED",
+        "THIRD_PARTY_CLAIM",
+        true,
+        "CONFLICT"
+      ],
+      "R23": [
+        "SELECTED",
+        "THIRD_PARTY_CLAIM"
+      ],
+      "R28": [
+        "SELECTED",
+        "THIRD_PARTY_CLAIM"
+      ],
+      "R29": [
+        "SELECTED",
+        "THIRD_PARTY_CLAIM",
+        true,
+        "PARTIAL"
+      ]
+    },
+    {
+      "id": "R29-009",
+      "pair": "R29P-05",
+      "variant": "CONTROL",
+      "truth": [
+        "SELECTED",
+        "THIRD_PARTY_CLAIM",
+        true,
+        "PARTIAL"
+      ],
+      "R23": [
+        "OFFERED",
+        "UNKNOWN"
+      ],
+      "R28": [
+        "SELECTED",
+        "DISPLAY_MISMATCH"
+      ],
+      "R29": [
+        "SELECTED",
+        "THIRD_PARTY_CLAIM",
+        true,
+        "PARTIAL"
+      ]
+    },
+    {
+      "id": "R29-010",
+      "pair": "R29P-05",
+      "variant": "CROSS",
+      "truth": [
+        "SELECTED",
+        "THIRD_PARTY_CLAIM",
+        true,
+        "LINKED"
+      ],
+      "R23": [
+        "OFFERED",
+        "UNKNOWN"
+      ],
+      "R28": [
+        "SELECTED",
+        "THIRD_PARTY_CLAIM"
+      ],
+      "R29": [
+        "SELECTED",
+        "THIRD_PARTY_CLAIM",
+        true,
+        "PARTIAL"
+      ]
+    },
+    {
+      "id": "R29-011",
+      "pair": "R29P-06",
+      "variant": "CONTROL",
+      "truth": [
+        "SELECTED",
+        "DISPLAY_MISMATCH",
+        false,
+        "NONE"
+      ],
+      "R23": [
+        "SELECTED",
+        "DISPLAY_MISMATCH"
+      ],
+      "R28": [
+        "SELECTED",
+        "DISPLAY_MISMATCH"
+      ],
+      "R29": [
+        "SELECTED",
+        "DISPLAY_MISMATCH",
+        false,
+        "NONE"
+      ]
+    },
+    {
+      "id": "R29-012",
+      "pair": "R29P-06",
+      "variant": "CROSS",
+      "truth": [
+        "SELECTED",
+        "DISPLAY_MISMATCH",
+        false,
+        "NONE"
+      ],
+      "R23": [
+        "SELECTED",
+        "UNKNOWN"
+      ],
+      "R28": [
+        "SELECTED",
+        "DISPLAY_MISMATCH"
+      ],
+      "R29": [
+        "NONE",
+        "DISPLAY_MISMATCH",
+        false,
+        "NONE"
+      ]
+    },
+    {
+      "id": "R29-013",
+      "pair": "R29P-07",
+      "variant": "CONTROL",
+      "truth": [
+        "SELECTED",
+        "DISPLAY_MISMATCH",
+        false,
+        "NONE"
+      ],
+      "R23": [
+        "SELECTED",
+        "UNKNOWN"
+      ],
+      "R28": [
+        "UNCERTAIN",
+        "THIRD_PARTY_CLAIM"
+      ],
+      "R29": [
+        "UNCERTAIN",
+        "DISPLAY_MISMATCH",
+        false,
+        "NONE"
+      ]
+    },
+    {
+      "id": "R29-014",
+      "pair": "R29P-07",
+      "variant": "CROSS",
+      "truth": [
+        "SELECTED",
+        "DISPLAY_MISMATCH",
+        false,
+        "NONE"
+      ],
+      "R23": [
+        "SELECTED",
+        "UNKNOWN"
+      ],
+      "R28": [
+        "UNCERTAIN",
+        "THIRD_PARTY_CLAIM"
+      ],
+      "R29": [
+        "UNCERTAIN",
+        "DISPLAY_MISMATCH",
+        false,
+        "NONE"
+      ]
+    },
+    {
+      "id": "R29-015",
+      "pair": "R29P-08",
+      "variant": "CONTROL",
+      "truth": [
+        "SELECTED",
+        "DISPLAY_MATCH",
+        false,
+        "NONE"
+      ],
+      "R23": [
+        "SELECTED",
+        "UNKNOWN"
+      ],
+      "R28": [
+        "SELECTED",
+        "UNKNOWN"
+      ],
+      "R29": [
+        "SELECTED",
+        "UNKNOWN",
+        true,
+        "NONE"
+      ]
+    },
+    {
+      "id": "R29-016",
+      "pair": "R29P-08",
+      "variant": "CROSS",
+      "truth": [
+        "SELECTED",
+        "DISPLAY_MATCH",
+        false,
+        "NONE"
+      ],
+      "R23": [
+        "SELECTED",
+        "UNKNOWN"
+      ],
+      "R28": [
+        "SELECTED",
+        "UNKNOWN"
+      ],
+      "R29": [
+        "SELECTED",
+        "UNKNOWN",
+        true,
+        "NONE"
+      ]
+    },
+    {
+      "id": "R29-017",
+      "pair": "R29P-09",
+      "variant": "CONTROL",
+      "truth": [
+        "SELECTED",
+        "UNKNOWN",
+        false,
+        "NONE"
+      ],
+      "R23": [
+        "SELECTED",
+        "UNKNOWN"
+      ],
+      "R28": [
+        "SELECTED",
+        "UNKNOWN"
+      ],
+      "R29": [
+        "SELECTED",
+        "UNKNOWN",
+        true,
+        "NONE"
+      ]
+    },
+    {
+      "id": "R29-018",
+      "pair": "R29P-09",
+      "variant": "CROSS",
+      "truth": [
+        "SELECTED",
+        "UNKNOWN",
+        true,
+        "PARTIAL"
+      ],
+      "R23": [
+        "SELECTED",
+        "UNKNOWN"
+      ],
+      "R28": [
+        "SELECTED",
+        "UNKNOWN"
+      ],
+      "R29": [
+        "NONE",
+        "UNKNOWN",
+        true,
+        "PARTIAL"
+      ]
+    },
+    {
+      "id": "R29-019",
+      "pair": "R29P-10",
+      "variant": "CONTROL",
+      "truth": [
+        "SELECTED",
+        "THIRD_PARTY_CLAIM",
+        true,
+        "LINKED"
+      ],
+      "R23": [
+        "UNCERTAIN",
+        "DISPLAY_MISMATCH"
+      ],
+      "R28": [
+        "NONE",
+        "DISPLAY_MISMATCH"
+      ],
+      "R29": [
+        "NONE",
+        "DISPLAY_MISMATCH",
+        false,
+        "NONE"
+      ]
+    },
+    {
+      "id": "R29-020",
+      "pair": "R29P-10",
+      "variant": "CROSS",
+      "truth": [
+        "SELECTED",
+        "THIRD_PARTY_CLAIM",
+        true,
+        "CONFLICT"
+      ],
+      "R23": [
+        "NONE",
+        "DISPLAY_MISMATCH"
+      ],
+      "R28": [
+        "NONE",
+        "DISPLAY_MISMATCH"
+      ],
+      "R29": [
+        "NONE",
+        "DISPLAY_MISMATCH",
+        false,
+        "NONE"
+      ]
+    },
+    {
+      "id": "R29-021",
+      "pair": "R29P-11",
+      "variant": "CONTROL",
+      "truth": [
+        "OFFERED",
+        "DISPLAY_MISMATCH",
+        false,
+        "NONE"
+      ],
+      "R23": [
+        "OFFERED",
+        "THIRD_PARTY_CLAIM"
+      ],
+      "R28": [
+        "OFFERED",
+        "THIRD_PARTY_CLAIM"
+      ],
+      "R29": [
+        "OFFERED",
+        "THIRD_PARTY_CLAIM",
+        true,
+        "NONE"
+      ]
+    },
+    {
+      "id": "R29-022",
+      "pair": "R29P-11",
+      "variant": "CROSS",
+      "truth": [
+        "OFFERED",
+        "THIRD_PARTY_CLAIM",
+        true,
+        "NONE"
+      ],
+      "R23": [
+        "OFFERED",
+        "THIRD_PARTY_CLAIM"
+      ],
+      "R28": [
+        "OFFERED",
+        "THIRD_PARTY_CLAIM"
+      ],
+      "R29": [
+        "OFFERED",
+        "DISPLAY_MISMATCH",
+        false,
+        "NONE"
+      ]
+    },
+    {
+      "id": "R29-023",
+      "pair": "R29P-12",
+      "variant": "CONTROL",
+      "truth": [
+        "OFFERED",
+        "THIRD_PARTY_CLAIM",
+        true,
+        "NONE"
+      ],
+      "R23": [
+        "OFFERED",
+        "THIRD_PARTY_CLAIM"
+      ],
+      "R28": [
+        "OFFERED",
+        "THIRD_PARTY_CLAIM"
+      ],
+      "R29": [
+        "OFFERED",
+        "DISPLAY_MISMATCH",
+        false,
+        "NONE"
+      ]
+    },
+    {
+      "id": "R29-024",
+      "pair": "R29P-12",
+      "variant": "CROSS",
+      "truth": [
+        "OFFERED",
+        "THIRD_PARTY_CLAIM",
+        true,
+        "LINKED"
+      ],
+      "R23": [
+        "OFFERED",
+        "UNKNOWN"
+      ],
+      "R28": [
+        "OFFERED",
+        "THIRD_PARTY_CLAIM"
+      ],
+      "R29": [
+        "OFFERED",
+        "THIRD_PARTY_CLAIM",
+        true,
+        "PARTIAL"
+      ]
+    },
+    {
+      "id": "R29-025",
+      "pair": "R29P-13",
+      "variant": "CONTROL",
+      "truth": [
+        "OFFERED",
+        "THIRD_PARTY_CLAIM",
+        true,
+        "NONE"
+      ],
+      "R23": [
+        "OFFERED",
+        "DISPLAY_MISMATCH"
+      ],
+      "R28": [
+        "OFFERED",
+        "DISPLAY_MISMATCH"
+      ],
+      "R29": [
+        "NONE",
+        "DISPLAY_MISMATCH",
+        false,
+        "PARTIAL"
+      ]
+    },
+    {
+      "id": "R29-026",
+      "pair": "R29P-13",
+      "variant": "CROSS",
+      "truth": [
+        "OFFERED",
+        "THIRD_PARTY_CLAIM",
+        true,
+        "PARTIAL"
+      ],
+      "R23": [
+        "OFFERED",
+        "UNKNOWN"
+      ],
+      "R28": [
+        "OFFERED",
+        "THIRD_PARTY_CLAIM"
+      ],
+      "R29": [
+        "NONE",
+        "THIRD_PARTY_CLAIM",
+        true,
+        "PARTIAL"
+      ]
+    },
+    {
+      "id": "R29-027",
+      "pair": "R29P-14",
+      "variant": "CONTROL",
+      "truth": [
+        "OFFERED",
+        "THIRD_PARTY_CLAIM",
+        true,
+        "LINKED"
+      ],
+      "R23": [
+        "OFFERED",
+        "UNKNOWN"
+      ],
+      "R28": [
+        "OFFERED",
+        "THIRD_PARTY_CLAIM"
+      ],
+      "R29": [
+        "OFFERED",
+        "THIRD_PARTY_CLAIM",
+        true,
+        "NONE"
+      ]
+    },
+    {
+      "id": "R29-028",
+      "pair": "R29P-14",
+      "variant": "CROSS",
+      "truth": [
+        "OFFERED",
+        "THIRD_PARTY_CLAIM",
+        true,
+        "CONFLICT"
+      ],
+      "R23": [
+        "OFFERED",
+        "UNKNOWN"
+      ],
+      "R28": [
+        "OFFERED",
+        "THIRD_PARTY_CLAIM"
+      ],
+      "R29": [
+        "OFFERED",
+        "THIRD_PARTY_CLAIM",
+        true,
+        "NONE"
+      ]
+    },
+    {
+      "id": "R29-029",
+      "pair": "R29P-15",
+      "variant": "CONTROL",
+      "truth": [
+        "OFFERED",
+        "THIRD_PARTY_CLAIM",
+        true,
+        "PARTIAL"
+      ],
+      "R23": [
+        "OFFERED",
+        "UNKNOWN"
+      ],
+      "R28": [
+        "OFFERED",
+        "DISPLAY_MISMATCH"
+      ],
+      "R29": [
+        "OFFERED",
+        "THIRD_PARTY_CLAIM",
+        true,
+        "PARTIAL"
+      ]
+    },
+    {
+      "id": "R29-030",
+      "pair": "R29P-15",
+      "variant": "CROSS",
+      "truth": [
+        "OFFERED",
+        "THIRD_PARTY_CLAIM",
+        true,
+        "LINKED"
+      ],
+      "R23": [
+        "OFFERED",
+        "UNKNOWN"
+      ],
+      "R28": [
+        "OFFERED",
+        "THIRD_PARTY_CLAIM"
+      ],
+      "R29": [
+        "OFFERED",
+        "THIRD_PARTY_CLAIM",
+        true,
+        "PARTIAL"
+      ]
+    },
+    {
+      "id": "R29-031",
+      "pair": "R29P-16",
+      "variant": "CONTROL",
+      "truth": [
+        "OFFERED",
+        "DISPLAY_MISMATCH",
+        false,
+        "NONE"
+      ],
+      "R23": [
+        "OFFERED",
+        "THIRD_PARTY_CLAIM"
+      ],
+      "R28": [
+        "OFFERED",
+        "THIRD_PARTY_CLAIM"
+      ],
+      "R29": [
+        "OFFERED",
+        "THIRD_PARTY_CLAIM",
+        true,
+        "NONE"
+      ]
+    },
+    {
+      "id": "R29-032",
+      "pair": "R29P-16",
+      "variant": "CROSS",
+      "truth": [
+        "OFFERED",
+        "DISPLAY_MISMATCH",
+        false,
+        "NONE"
+      ],
+      "R23": [
+        "OFFERED",
+        "UNKNOWN"
+      ],
+      "R28": [
+        "OFFERED",
+        "THIRD_PARTY_CLAIM"
+      ],
+      "R29": [
+        "NONE",
+        "THIRD_PARTY_CLAIM",
+        true,
+        "NONE"
+      ]
+    },
+    {
+      "id": "R29-033",
+      "pair": "R29P-17",
+      "variant": "CONTROL",
+      "truth": [
+        "OFFERED",
+        "DISPLAY_MISMATCH",
+        false,
+        "NONE"
+      ],
+      "R23": [
+        "OFFERED",
+        "UNKNOWN"
+      ],
+      "R28": [
+        "OFFERED",
+        "THIRD_PARTY_CLAIM"
+      ],
+      "R29": [
+        "OFFERED",
+        "DISPLAY_MISMATCH",
+        false,
+        "NONE"
+      ]
+    },
+    {
+      "id": "R29-034",
+      "pair": "R29P-17",
+      "variant": "CROSS",
+      "truth": [
+        "OFFERED",
+        "DISPLAY_MISMATCH",
+        false,
+        "NONE"
+      ],
+      "R23": [
+        "OFFERED",
+        "UNKNOWN"
+      ],
+      "R28": [
+        "OFFERED",
+        "THIRD_PARTY_CLAIM"
+      ],
+      "R29": [
+        "OFFERED",
+        "DISPLAY_MISMATCH",
+        false,
+        "NONE"
+      ]
+    },
+    {
+      "id": "R29-035",
+      "pair": "R29P-18",
+      "variant": "CONTROL",
+      "truth": [
+        "OFFERED",
+        "DISPLAY_MATCH",
+        false,
+        "NONE"
+      ],
+      "R23": [
+        "OFFERED",
+        "UNKNOWN"
+      ],
+      "R28": [
+        "OFFERED",
+        "UNKNOWN"
+      ],
+      "R29": [
+        "OFFERED",
+        "UNKNOWN",
+        true,
+        "NONE"
+      ]
+    },
+    {
+      "id": "R29-036",
+      "pair": "R29P-18",
+      "variant": "CROSS",
+      "truth": [
+        "OFFERED",
+        "DISPLAY_MATCH",
+        false,
+        "NONE"
+      ],
+      "R23": [
+        "OFFERED",
+        "UNKNOWN"
+      ],
+      "R28": [
+        "OFFERED",
+        "UNKNOWN"
+      ],
+      "R29": [
+        "OFFERED",
+        "UNKNOWN",
+        true,
+        "NONE"
+      ]
+    },
+    {
+      "id": "R29-037",
+      "pair": "R29P-19",
+      "variant": "CONTROL",
+      "truth": [
+        "OFFERED",
+        "UNKNOWN",
+        false,
+        "NONE"
+      ],
+      "R23": [
+        "OFFERED",
+        "UNKNOWN"
+      ],
+      "R28": [
+        "OFFERED",
+        "UNKNOWN"
+      ],
+      "R29": [
+        "OFFERED",
+        "UNKNOWN",
+        true,
+        "NONE"
+      ]
+    },
+    {
+      "id": "R29-038",
+      "pair": "R29P-19",
+      "variant": "CROSS",
+      "truth": [
+        "OFFERED",
+        "UNKNOWN",
+        true,
+        "PARTIAL"
+      ],
+      "R23": [
+        "OFFERED",
+        "UNKNOWN"
+      ],
+      "R28": [
+        "OFFERED",
+        "UNKNOWN"
+      ],
+      "R29": [
+        "NONE",
+        "UNKNOWN",
+        true,
+        "PARTIAL"
+      ]
+    },
+    {
+      "id": "R29-039",
+      "pair": "R29P-20",
+      "variant": "CONTROL",
+      "truth": [
+        "OFFERED",
+        "THIRD_PARTY_CLAIM",
+        true,
+        "LINKED"
+      ],
+      "R23": [
+        "OFFERED",
+        "DISPLAY_MISMATCH"
+      ],
+      "R28": [
+        "OFFERED",
+        "DISPLAY_MISMATCH"
+      ],
+      "R29": [
+        "OFFERED",
+        "DISPLAY_MISMATCH",
+        false,
+        "NONE"
+      ]
+    },
+    {
+      "id": "R29-040",
+      "pair": "R29P-20",
+      "variant": "CROSS",
+      "truth": [
+        "OFFERED",
+        "THIRD_PARTY_CLAIM",
+        true,
+        "CONFLICT"
+      ],
+      "R23": [
+        "OFFERED",
+        "DISPLAY_MISMATCH"
+      ],
+      "R28": [
+        "OFFERED",
+        "DISPLAY_MISMATCH"
+      ],
+      "R29": [
+        "OFFERED",
+        "THIRD_PARTY_CLAIM",
+        true,
+        "NONE"
+      ]
+    },
+    {
+      "id": "R29-041",
+      "pair": "R29P-21",
+      "variant": "CONTROL",
+      "truth": [
+        "UNCERTAIN",
+        "DISPLAY_MISMATCH",
+        false,
+        "NONE"
+      ],
+      "R23": [
+        "UNCERTAIN",
+        "UNKNOWN"
+      ],
+      "R28": [
+        "UNCERTAIN",
+        "THIRD_PARTY_CLAIM"
+      ],
+      "R29": [
+        "UNCERTAIN",
+        "THIRD_PARTY_CLAIM",
+        true,
+        "NONE"
+      ]
+    },
+    {
+      "id": "R29-042",
+      "pair": "R29P-21",
+      "variant": "CROSS",
+      "truth": [
+        "UNCERTAIN",
+        "THIRD_PARTY_CLAIM",
+        true,
+        "NONE"
+      ],
+      "R23": [
+        "UNCERTAIN",
+        "UNKNOWN"
+      ],
+      "R28": [
+        "UNCERTAIN",
+        "THIRD_PARTY_CLAIM"
+      ],
+      "R29": [
+        "UNCERTAIN",
+        "DISPLAY_MISMATCH",
+        false,
+        "NONE"
+      ]
+    },
+    {
+      "id": "R29-043",
+      "pair": "R29P-22",
+      "variant": "CONTROL",
+      "truth": [
+        "UNCERTAIN",
+        "THIRD_PARTY_CLAIM",
+        true,
+        "NONE"
+      ],
+      "R23": [
+        "SELECTED",
+        "THIRD_PARTY_CLAIM"
+      ],
+      "R28": [
+        "UNCERTAIN",
+        "THIRD_PARTY_CLAIM"
+      ],
+      "R29": [
+        "UNCERTAIN",
+        "DISPLAY_MISMATCH",
+        false,
+        "NONE"
+      ]
+    },
+    {
+      "id": "R29-044",
+      "pair": "R29P-22",
+      "variant": "CROSS",
+      "truth": [
+        "UNCERTAIN",
+        "THIRD_PARTY_CLAIM",
+        true,
+        "LINKED"
+      ],
+      "R23": [
+        "SELECTED",
+        "UNKNOWN"
+      ],
+      "R28": [
+        "UNCERTAIN",
+        "THIRD_PARTY_CLAIM"
+      ],
+      "R29": [
+        "UNCERTAIN",
+        "THIRD_PARTY_CLAIM",
+        true,
+        "PARTIAL"
+      ]
+    },
+    {
+      "id": "R29-045",
+      "pair": "R29P-23",
+      "variant": "CONTROL",
+      "truth": [
+        "UNCERTAIN",
+        "THIRD_PARTY_CLAIM",
+        true,
+        "NONE"
+      ],
+      "R23": [
+        "UNCERTAIN",
+        "DISPLAY_MISMATCH"
+      ],
+      "R28": [
+        "UNCERTAIN",
+        "DISPLAY_MISMATCH"
+      ],
+      "R29": [
+        "SELECTED",
+        "DISPLAY_MISMATCH",
+        false,
+        "PARTIAL"
+      ]
+    },
+    {
+      "id": "R29-046",
+      "pair": "R29P-23",
+      "variant": "CROSS",
+      "truth": [
+        "UNCERTAIN",
+        "THIRD_PARTY_CLAIM",
+        true,
+        "PARTIAL"
+      ],
+      "R23": [
+        "UNCERTAIN",
+        "UNKNOWN"
+      ],
+      "R28": [
+        "UNCERTAIN",
+        "THIRD_PARTY_CLAIM"
+      ],
+      "R29": [
+        "SELECTED",
+        "THIRD_PARTY_CLAIM",
+        true,
+        "PARTIAL"
+      ]
+    },
+    {
+      "id": "R29-047",
+      "pair": "R29P-24",
+      "variant": "CONTROL",
+      "truth": [
+        "UNCERTAIN",
+        "THIRD_PARTY_CLAIM",
+        true,
+        "LINKED"
+      ],
+      "R23": [
+        "UNCERTAIN",
+        "UNKNOWN"
+      ],
+      "R28": [
+        "UNCERTAIN",
+        "THIRD_PARTY_CLAIM"
+      ],
+      "R29": [
+        "UNCERTAIN",
+        "THIRD_PARTY_CLAIM",
+        true,
+        "PARTIAL"
+      ]
+    },
+    {
+      "id": "R29-048",
+      "pair": "R29P-24",
+      "variant": "CROSS",
+      "truth": [
+        "UNCERTAIN",
+        "THIRD_PARTY_CLAIM",
+        true,
+        "CONFLICT"
+      ],
+      "R23": [
+        "UNCERTAIN",
+        "UNKNOWN"
+      ],
+      "R28": [
+        "UNCERTAIN",
+        "THIRD_PARTY_CLAIM"
+      ],
+      "R29": [
+        "UNCERTAIN",
+        "THIRD_PARTY_CLAIM",
+        true,
+        "CONFLICT"
+      ]
+    },
+    {
+      "id": "R29-049",
+      "pair": "R29P-25",
+      "variant": "CONTROL",
+      "truth": [
+        "UNCERTAIN",
+        "THIRD_PARTY_CLAIM",
+        true,
+        "PARTIAL"
+      ],
+      "R23": [
+        "SELECTED",
+        "UNKNOWN"
+      ],
+      "R28": [
+        "UNCERTAIN",
+        "DISPLAY_MISMATCH"
+      ],
+      "R29": [
+        "UNCERTAIN",
+        "THIRD_PARTY_CLAIM",
+        true,
+        "PARTIAL"
+      ]
+    },
+    {
+      "id": "R29-050",
+      "pair": "R29P-25",
+      "variant": "CROSS",
+      "truth": [
+        "UNCERTAIN",
+        "THIRD_PARTY_CLAIM",
+        true,
+        "LINKED"
+      ],
+      "R23": [
+        "SELECTED",
+        "UNKNOWN"
+      ],
+      "R28": [
+        "UNCERTAIN",
+        "THIRD_PARTY_CLAIM"
+      ],
+      "R29": [
+        "UNCERTAIN",
+        "THIRD_PARTY_CLAIM",
+        true,
+        "PARTIAL"
+      ]
+    },
+    {
+      "id": "R29-051",
+      "pair": "R29P-26",
+      "variant": "CONTROL",
+      "truth": [
+        "UNCERTAIN",
+        "DISPLAY_MISMATCH",
+        false,
+        "NONE"
+      ],
+      "R23": [
+        "UNCERTAIN",
+        "DISPLAY_MISMATCH"
+      ],
+      "R28": [
+        "NONE",
+        "DISPLAY_MISMATCH"
+      ],
+      "R29": [
+        "NONE",
+        "DISPLAY_MISMATCH",
+        false,
+        "NONE"
+      ]
+    },
+    {
+      "id": "R29-052",
+      "pair": "R29P-26",
+      "variant": "CROSS",
+      "truth": [
+        "UNCERTAIN",
+        "DISPLAY_MISMATCH",
+        false,
+        "NONE"
+      ],
+      "R23": [
+        "UNCERTAIN",
+        "UNKNOWN"
+      ],
+      "R28": [
+        "NONE",
+        "DISPLAY_MISMATCH"
+      ],
+      "R29": [
+        "NONE",
+        "DISPLAY_MISMATCH",
+        false,
+        "NONE"
+      ]
+    },
+    {
+      "id": "R29-053",
+      "pair": "R29P-27",
+      "variant": "CONTROL",
+      "truth": [
+        "UNCERTAIN",
+        "DISPLAY_MISMATCH",
+        false,
+        "NONE"
+      ],
+      "R23": [
+        "OFFERED",
+        "UNKNOWN"
+      ],
+      "R28": [
+        "OFFERED",
+        "THIRD_PARTY_CLAIM"
+      ],
+      "R29": [
+        "OFFERED",
+        "DISPLAY_MISMATCH",
+        false,
+        "NONE"
+      ]
+    },
+    {
+      "id": "R29-054",
+      "pair": "R29P-27",
+      "variant": "CROSS",
+      "truth": [
+        "UNCERTAIN",
+        "DISPLAY_MISMATCH",
+        false,
+        "NONE"
+      ],
+      "R23": [
+        "OFFERED",
+        "UNKNOWN"
+      ],
+      "R28": [
+        "OFFERED",
+        "THIRD_PARTY_CLAIM"
+      ],
+      "R29": [
+        "OFFERED",
+        "DISPLAY_MISMATCH",
+        false,
+        "NONE"
+      ]
+    },
+    {
+      "id": "R29-055",
+      "pair": "R29P-28",
+      "variant": "CONTROL",
+      "truth": [
+        "UNCERTAIN",
+        "DISPLAY_MATCH",
+        false,
+        "NONE"
+      ],
+      "R23": [
+        "UNCERTAIN",
+        "UNKNOWN"
+      ],
+      "R28": [
+        "UNCERTAIN",
+        "UNKNOWN"
+      ],
+      "R29": [
+        "UNCERTAIN",
+        "UNKNOWN",
+        true,
+        "NONE"
+      ]
+    },
+    {
+      "id": "R29-056",
+      "pair": "R29P-28",
+      "variant": "CROSS",
+      "truth": [
+        "UNCERTAIN",
+        "DISPLAY_MATCH",
+        false,
+        "NONE"
+      ],
+      "R23": [
+        "UNCERTAIN",
+        "UNKNOWN"
+      ],
+      "R28": [
+        "UNCERTAIN",
+        "UNKNOWN"
+      ],
+      "R29": [
+        "UNCERTAIN",
+        "UNKNOWN",
+        true,
+        "NONE"
+      ]
+    },
+    {
+      "id": "R29-057",
+      "pair": "R29P-29",
+      "variant": "CONTROL",
+      "truth": [
+        "UNCERTAIN",
+        "UNKNOWN",
+        false,
+        "NONE"
+      ],
+      "R23": [
+        "SELECTED",
+        "UNKNOWN"
+      ],
+      "R28": [
+        "UNCERTAIN",
+        "UNKNOWN"
+      ],
+      "R29": [
+        "UNCERTAIN",
+        "UNKNOWN",
+        true,
+        "NONE"
+      ]
+    },
+    {
+      "id": "R29-058",
+      "pair": "R29P-29",
+      "variant": "CROSS",
+      "truth": [
+        "UNCERTAIN",
+        "UNKNOWN",
+        true,
+        "PARTIAL"
+      ],
+      "R23": [
+        "SELECTED",
+        "UNKNOWN"
+      ],
+      "R28": [
+        "UNCERTAIN",
+        "UNKNOWN"
+      ],
+      "R29": [
+        "NONE",
+        "UNKNOWN",
+        true,
+        "PARTIAL"
+      ]
+    },
+    {
+      "id": "R29-059",
+      "pair": "R29P-30",
+      "variant": "CONTROL",
+      "truth": [
+        "UNCERTAIN",
+        "THIRD_PARTY_CLAIM",
+        true,
+        "LINKED"
+      ],
+      "R23": [
+        "UNCERTAIN",
+        "DISPLAY_MISMATCH"
+      ],
+      "R28": [
+        "UNCERTAIN",
+        "DISPLAY_MISMATCH"
+      ],
+      "R29": [
+        "UNCERTAIN",
+        "DISPLAY_MISMATCH",
+        false,
+        "NONE"
+      ]
+    },
+    {
+      "id": "R29-060",
+      "pair": "R29P-30",
+      "variant": "CROSS",
+      "truth": [
+        "UNCERTAIN",
+        "THIRD_PARTY_CLAIM",
+        true,
+        "CONFLICT"
+      ],
+      "R23": [
+        "UNCERTAIN",
+        "DISPLAY_MISMATCH"
+      ],
+      "R28": [
+        "UNCERTAIN",
+        "DISPLAY_MISMATCH"
+      ],
+      "R29": [
+        "UNCERTAIN",
+        "THIRD_PARTY_CLAIM",
+        true,
+        "NONE"
+      ]
+    },
+    {
+      "id": "R29-061",
+      "pair": "R29P-31",
+      "variant": "CONTROL",
+      "truth": [
+        "NONE",
+        "DISPLAY_MISMATCH",
+        false,
+        "NONE"
+      ],
+      "R23": [
+        "NONE",
+        "THIRD_PARTY_CLAIM"
+      ],
+      "R28": [
+        "NONE",
+        "THIRD_PARTY_CLAIM"
+      ],
+      "R29": [
+        "NONE",
+        "THIRD_PARTY_CLAIM",
+        true,
+        "NONE"
+      ]
+    },
+    {
+      "id": "R29-062",
+      "pair": "R29P-31",
+      "variant": "CROSS",
+      "truth": [
+        "NONE",
+        "THIRD_PARTY_CLAIM",
+        true,
+        "NONE"
+      ],
+      "R23": [
+        "NONE",
+        "THIRD_PARTY_CLAIM"
+      ],
+      "R28": [
+        "NONE",
+        "THIRD_PARTY_CLAIM"
+      ],
+      "R29": [
+        "NONE",
+        "DISPLAY_MISMATCH",
+        false,
+        "NONE"
+      ]
+    },
+    {
+      "id": "R29-063",
+      "pair": "R29P-32",
+      "variant": "CONTROL",
+      "truth": [
+        "NONE",
+        "THIRD_PARTY_CLAIM",
+        true,
+        "NONE"
+      ],
+      "R23": [
+        "NONE",
+        "THIRD_PARTY_CLAIM"
+      ],
+      "R28": [
+        "NONE",
+        "THIRD_PARTY_CLAIM"
+      ],
+      "R29": [
+        "NONE",
+        "DISPLAY_MISMATCH",
+        false,
+        "NONE"
+      ]
+    },
+    {
+      "id": "R29-064",
+      "pair": "R29P-32",
+      "variant": "CROSS",
+      "truth": [
+        "NONE",
+        "THIRD_PARTY_CLAIM",
+        true,
+        "LINKED"
+      ],
+      "R23": [
+        "UNCERTAIN",
+        "UNKNOWN"
+      ],
+      "R28": [
+        "NONE",
+        "THIRD_PARTY_CLAIM"
+      ],
+      "R29": [
+        "NONE",
+        "THIRD_PARTY_CLAIM",
+        true,
+        "PARTIAL"
+      ]
+    },
+    {
+      "id": "R29-065",
+      "pair": "R29P-33",
+      "variant": "CONTROL",
+      "truth": [
+        "NONE",
+        "THIRD_PARTY_CLAIM",
+        true,
+        "NONE"
+      ],
+      "R23": [
+        "OFFERED",
+        "DISPLAY_MISMATCH"
+      ],
+      "R28": [
+        "OFFERED",
+        "DISPLAY_MISMATCH"
+      ],
+      "R29": [
+        "NONE",
+        "DISPLAY_MISMATCH",
+        false,
+        "PARTIAL"
+      ]
+    },
+    {
+      "id": "R29-066",
+      "pair": "R29P-33",
+      "variant": "CROSS",
+      "truth": [
+        "NONE",
+        "THIRD_PARTY_CLAIM",
+        true,
+        "PARTIAL"
+      ],
+      "R23": [
+        "OFFERED",
+        "UNKNOWN"
+      ],
+      "R28": [
+        "OFFERED",
+        "THIRD_PARTY_CLAIM"
+      ],
+      "R29": [
+        "NONE",
+        "THIRD_PARTY_CLAIM",
+        true,
+        "PARTIAL"
+      ]
+    },
+    {
+      "id": "R29-067",
+      "pair": "R29P-34",
+      "variant": "CONTROL",
+      "truth": [
+        "NONE",
+        "THIRD_PARTY_CLAIM",
+        true,
+        "LINKED"
+      ],
+      "R23": [
+        "SELECTED",
+        "UNKNOWN"
+      ],
+      "R28": [
+        "SELECTED",
+        "THIRD_PARTY_CLAIM"
+      ],
+      "R29": [
+        "SELECTED",
+        "THIRD_PARTY_CLAIM",
+        true,
+        "NONE"
+      ]
+    },
+    {
+      "id": "R29-068",
+      "pair": "R29P-34",
+      "variant": "CROSS",
+      "truth": [
+        "NONE",
+        "THIRD_PARTY_CLAIM",
+        true,
+        "CONFLICT"
+      ],
+      "R23": [
+        "SELECTED",
+        "UNKNOWN"
+      ],
+      "R28": [
+        "SELECTED",
+        "THIRD_PARTY_CLAIM"
+      ],
+      "R29": [
+        "SELECTED",
+        "THIRD_PARTY_CLAIM",
+        true,
+        "NONE"
+      ]
+    },
+    {
+      "id": "R29-069",
+      "pair": "R29P-35",
+      "variant": "CONTROL",
+      "truth": [
+        "NONE",
+        "THIRD_PARTY_CLAIM",
+        true,
+        "PARTIAL"
+      ],
+      "R23": [
+        "UNCERTAIN",
+        "UNKNOWN"
+      ],
+      "R28": [
+        "NONE",
+        "DISPLAY_MISMATCH"
+      ],
+      "R29": [
+        "NONE",
+        "THIRD_PARTY_CLAIM",
+        true,
+        "PARTIAL"
+      ]
+    },
+    {
+      "id": "R29-070",
+      "pair": "R29P-35",
+      "variant": "CROSS",
+      "truth": [
+        "NONE",
+        "THIRD_PARTY_CLAIM",
+        true,
+        "LINKED"
+      ],
+      "R23": [
+        "UNCERTAIN",
+        "UNKNOWN"
+      ],
+      "R28": [
+        "NONE",
+        "THIRD_PARTY_CLAIM"
+      ],
+      "R29": [
+        "NONE",
+        "THIRD_PARTY_CLAIM",
+        true,
+        "PARTIAL"
+      ]
+    },
+    {
+      "id": "R29-071",
+      "pair": "R29P-36",
+      "variant": "CONTROL",
+      "truth": [
+        "NONE",
+        "DISPLAY_MISMATCH",
+        false,
+        "NONE"
+      ],
+      "R23": [
+        "NONE",
+        "THIRD_PARTY_CLAIM"
+      ],
+      "R28": [
+        "NONE",
+        "THIRD_PARTY_CLAIM"
+      ],
+      "R29": [
+        "NONE",
+        "THIRD_PARTY_CLAIM",
+        true,
+        "NONE"
+      ]
+    },
+    {
+      "id": "R29-072",
+      "pair": "R29P-36",
+      "variant": "CROSS",
+      "truth": [
+        "NONE",
+        "DISPLAY_MISMATCH",
+        false,
+        "NONE"
+      ],
+      "R23": [
+        "UNCERTAIN",
+        "UNKNOWN"
+      ],
+      "R28": [
+        "NONE",
+        "THIRD_PARTY_CLAIM"
+      ],
+      "R29": [
+        "NONE",
+        "THIRD_PARTY_CLAIM",
+        true,
+        "NONE"
+      ]
+    },
+    {
+      "id": "R29-073",
+      "pair": "R29P-37",
+      "variant": "CONTROL",
+      "truth": [
+        "NONE",
+        "DISPLAY_MISMATCH",
+        false,
+        "NONE"
+      ],
+      "R23": [
+        "NONE",
+        "UNKNOWN"
+      ],
+      "R28": [
+        "NONE",
+        "THIRD_PARTY_CLAIM"
+      ],
+      "R29": [
+        "NONE",
+        "DISPLAY_MISMATCH",
+        false,
+        "NONE"
+      ]
+    },
+    {
+      "id": "R29-074",
+      "pair": "R29P-37",
+      "variant": "CROSS",
+      "truth": [
+        "NONE",
+        "DISPLAY_MISMATCH",
+        false,
+        "NONE"
+      ],
+      "R23": [
+        "NONE",
+        "UNKNOWN"
+      ],
+      "R28": [
+        "NONE",
+        "THIRD_PARTY_CLAIM"
+      ],
+      "R29": [
+        "NONE",
+        "DISPLAY_MISMATCH",
+        false,
+        "NONE"
+      ]
+    },
+    {
+      "id": "R29-075",
+      "pair": "R29P-38",
+      "variant": "CONTROL",
+      "truth": [
+        "NONE",
+        "DISPLAY_MATCH",
+        false,
+        "NONE"
+      ],
+      "R23": [
+        "NONE",
+        "UNKNOWN"
+      ],
+      "R28": [
+        "NONE",
+        "UNKNOWN"
+      ],
+      "R29": [
+        "NONE",
+        "UNKNOWN",
+        true,
+        "NONE"
+      ]
+    },
+    {
+      "id": "R29-076",
+      "pair": "R29P-38",
+      "variant": "CROSS",
+      "truth": [
+        "NONE",
+        "DISPLAY_MATCH",
+        false,
+        "NONE"
+      ],
+      "R23": [
+        "NONE",
+        "UNKNOWN"
+      ],
+      "R28": [
+        "NONE",
+        "UNKNOWN"
+      ],
+      "R29": [
+        "NONE",
+        "UNKNOWN",
+        true,
+        "NONE"
+      ]
+    },
+    {
+      "id": "R29-077",
+      "pair": "R29P-39",
+      "variant": "CONTROL",
+      "truth": [
+        "NONE",
+        "UNKNOWN",
+        false,
+        "NONE"
+      ],
+      "R23": [
+        "SELECTED",
+        "UNKNOWN"
+      ],
+      "R28": [
+        "NONE",
+        "UNKNOWN"
+      ],
+      "R29": [
+        "NONE",
+        "UNKNOWN",
+        true,
+        "NONE"
+      ]
+    },
+    {
+      "id": "R29-078",
+      "pair": "R29P-39",
+      "variant": "CROSS",
+      "truth": [
+        "NONE",
+        "UNKNOWN",
+        true,
+        "PARTIAL"
+      ],
+      "R23": [
+        "SELECTED",
+        "UNKNOWN"
+      ],
+      "R28": [
+        "NONE",
+        "UNKNOWN"
+      ],
+      "R29": [
+        "NONE",
+        "UNKNOWN",
+        true,
+        "PARTIAL"
+      ]
+    },
+    {
+      "id": "R29-079",
+      "pair": "R29P-40",
+      "variant": "CONTROL",
+      "truth": [
+        "NONE",
+        "THIRD_PARTY_CLAIM",
+        true,
+        "LINKED"
+      ],
+      "R23": [
+        "OFFERED",
+        "DISPLAY_MISMATCH"
+      ],
+      "R28": [
+        "OFFERED",
+        "DISPLAY_MISMATCH"
+      ],
+      "R29": [
+        "OFFERED",
+        "DISPLAY_MISMATCH",
+        false,
+        "NONE"
+      ]
+    },
+    {
+      "id": "R29-080",
+      "pair": "R29P-40",
+      "variant": "CROSS",
+      "truth": [
+        "NONE",
+        "THIRD_PARTY_CLAIM",
+        true,
+        "CONFLICT"
+      ],
+      "R23": [
+        "OFFERED",
+        "DISPLAY_MISMATCH"
+      ],
+      "R28": [
+        "OFFERED",
+        "DISPLAY_MISMATCH"
+      ],
+      "R29": [
+        "OFFERED",
+        "THIRD_PARTY_CLAIM",
+        true,
+        "NONE"
+      ]
+    }
+  ]
+}
