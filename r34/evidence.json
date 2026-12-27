@@ -1,0 +1,333 @@
+{
+  "scope": "境内用户线索。并非服务器或运营者属地认定。仅收录有正文出处的公开资料，按来源编号，不计为独立受害者人数。",
+  "cutoff": "2026-12-27",
+  "recentPaymentWindow": [
+    "2026-09-29",
+    "2026-12-27"
+  ],
+  "discovery": "检索政府、公安、司法、媒体及投诉平台公开索引，归并同案转载，未直接访问嫌疑站、查询其解析状态或提交检测。搜索摘要不能单独进入案例。",
+  "sources": [
+    {
+      "id": "H1",
+      "published": "2016-07-22",
+      "basis": "历史单篇报道",
+      "topic": "公众号交友充值",
+      "observed": "文章自述付费50元后未再收到回应，正文点名完整主机。无确切付款日、收款人或新近运营佐证，不将发布日期填为付款日。",
+      "url": "https://www.jiemian.com/article/756905.html",
+      "paidBetween": null,
+      "hostDigest": "fa1a9b62815c6ad7207fc54bda627ecb09fd9564327a3349676d1815982c3835",
+      "verifiedLive": false,
+      "mainlandList": "UNKNOWN"
+    },
+    {
+      "id": "A1",
+      "published": "2026-08-11",
+      "basis": "警方披露",
+      "topic": "交友应用反复改名",
+      "observed": "2月25日报案，累计损失8万余元。警方描述同一团伙频繁更换多款应用名称与包装，未公布改名前后对应主机。",
+      "url": "https://www.jcgov.gov.cn/dtxx/zxts/202608/t20260811_2379891.shtml",
+      "paidBetween": null,
+      "hostDigest": null,
+      "verifiedLive": false,
+      "mainlandList": "UNKNOWN"
+    },
+    {
+      "id": "A2",
+      "published": "2026-09-08",
+      "basis": "警方办案报道",
+      "topic": "共用充值入口",
+      "observed": "宁波多案共用同一充值链接，受害人称花费1.4万余元。报道未披露链接和付款日。不能由此复原主机名或证明换域。",
+      "url": "https://cs.zjol.com.cn/qlxzxd/fzxc/202609/t20260909_31900021.shtml",
+      "paidBetween": null,
+      "hostDigest": null,
+      "verifiedLive": false,
+      "mainlandList": "UNKNOWN"
+    },
+    {
+      "id": "A3",
+      "published": "2022-12-11",
+      "basis": "品牌回应",
+      "topic": "冒用红娘身份",
+      "observed": "报道中品牌方称有人冒充工作人员邀约会员。没有公开精确涉事主机，不能向正规平台或任何域名归责。",
+      "url": "https://www.thepaper.cn/newsDetail_forward_21120789",
+      "paidBetween": null,
+      "hostDigest": null,
+      "verifiedLive": false,
+      "mainlandList": "UNKNOWN"
+    },
+    {
+      "id": "A4",
+      "published": "2026-11-11",
+      "basis": "公安厅公开报道",
+      "topic": "交友缴费后以解冻为由要求再付款",
+      "observed": "11月5日下载后已付数百元会员费并多次充值，6日警方拦下后续70万元。该笔未转出，不能计入损失。没有逐笔收款人。",
+      "url": "https://gat.hubei.gov.cn/bmdt/dtyw/202611/t20261111_6083002.shtml",
+      "paidBetween": [
+        "2026-11-05",
+        "2026-11-06"
+      ],
+      "hostDigest": null,
+      "verifiedLive": false,
+      "mainlandList": "UNKNOWN"
+    },
+    {
+      "id": "A5",
+      "published": "2026-08-26",
+      "basis": "网警披露",
+      "topic": "墙面网址引流到应用",
+      "observed": "8月24日三次合计55447元。报道披露的是应用名，不能用作网址。",
+      "url": "https://jubao.xzdw.gov.cn/zxdt/202608/t20260826_692474.html",
+      "paidBetween": [
+        "2026-08-24",
+        "2026-08-24"
+      ],
+      "hostDigest": null,
+      "verifiedLive": false,
+      "mainlandList": "UNKNOWN"
+    },
+    {
+      "id": "A6",
+      "published": "2026-04-17",
+      "basis": "警方披露",
+      "topic": "网页下载后经群收款",
+      "observed": "3月10日下载，12日报警，58笔共8000元。单案多笔不能当成58名独立用户。",
+      "url": "https://www.thepaper.cn/newsDetail_forward_32998132",
+      "paidBetween": [
+        "2026-03-10",
+        "2026-03-12"
+      ],
+      "hostDigest": null,
+      "verifiedLive": false,
+      "mainlandList": "UNKNOWN"
+    },
+    {
+      "id": "A7",
+      "published": "2026-09-29",
+      "basis": "警方披露",
+      "topic": "发布日与警情日期不同",
+      "observed": "9月15日接警、9月29日公开。尚未转出的3万余元不算支付。不能以窗口首日的发布日期计入近期付款。",
+      "url": "https://www.hp.gov.cn/gzhpga/gkmlpt/content/11/11025/post_11025632.html",
+      "paidBetween": null,
+      "hostDigest": null,
+      "verifiedLive": false,
+      "mainlandList": "UNKNOWN"
+    },
+    {
+      "id": "P1",
+      "published": "2026-11-25",
+      "basis": "媒体访谈",
+      "topic": "平台代称与另一受访者分列",
+      "observed": "代称Y平台用户称累计充值4万元，另一人称充值3.4万元，2026年10月是后者被拉黑时间。无单笔日期，不合并成一条付款或两条同站证据。",
+      "url": "https://www.thepaper.cn/newsDetail_forward_34550402",
+      "paidBetween": null,
+      "hostDigest": null,
+      "verifiedLive": false,
+      "mainlandList": "UNKNOWN"
+    },
+    {
+      "id": "P2",
+      "published": "2026-12-11",
+      "basis": "媒体披露争议",
+      "topic": "多年累计聊天充值",
+      "observed": "受访者称2023至2026年累计22万元。报道同时载有平台反驳及有关部门未发现违法的核查情况。不可与同品牌商城装扮协议、其他地区企业或另一报道串联。",
+      "url": "https://www.thepaper.cn/newsDetail_forward_34663100",
+      "paidBetween": null,
+      "hostDigest": null,
+      "verifiedLive": false,
+      "mainlandList": "UNKNOWN"
+    },
+    {
+      "id": "P3",
+      "published": "2026-11-06",
+      "basis": "媒体转述",
+      "topic": "消费后联系方式未解锁",
+      "observed": "报道转述升至指定等级仍未解锁的争议，未给出单笔日期及网站主机。来源转载不能充当第二个独立来源。",
+      "url": "https://www.thepaper.cn/newsDetail_forward_34420659",
+      "paidBetween": null,
+      "hostDigest": null,
+      "verifiedLive": false,
+      "mainlandList": "UNKNOWN"
+    },
+    {
+      "id": "P4",
+      "published": "2026-04-24",
+      "basis": "投诉自述",
+      "topic": "付费送礼解锁联系方式",
+      "observed": "投诉的具体日期仍是占位符，19元购买190钻石是例子。无交易日、精确付款凭证或主机。",
+      "url": "https://ts.voc.com.cn/question/view/2344210.html",
+      "paidBetween": null,
+      "hostDigest": null,
+      "verifiedLive": false,
+      "mainlandList": "UNKNOWN"
+    },
+    {
+      "id": "P5",
+      "published": "2026-12-08",
+      "basis": "媒体调查",
+      "topic": "交友充值及代聊",
+      "observed": "转述商店评价及用户自述，未公开具体付款日和涉事主机。不能用发布日期替代付款日。",
+      "url": "https://wxb.xzdw.gov.cn/wlzl/202612/t20261208_714149.html",
+      "paidBetween": null,
+      "hostDigest": null,
+      "verifiedLive": false,
+      "mainlandList": "UNKNOWN"
+    },
+    {
+      "id": "B1",
+      "published": "2026-12-18",
+      "basis": "范围对照",
+      "topic": "婚介合同纠纷",
+      "observed": "以退费条款不合理的行政整改案例为边界，不能用于给交友网站标注诈骗。",
+      "url": "https://mzj.fuzhou.gov.cn/zwgk/dtxx/mzdt/202612/t20261218_5405326.htm",
+      "paidBetween": null,
+      "hostDigest": null,
+      "verifiedLive": false,
+      "mainlandList": "UNKNOWN"
+    },
+    {
+      "id": "B2",
+      "published": "2025-08-19",
+      "basis": "范围对照",
+      "topic": "其他行业更换域名",
+      "observed": "检察机关披露虚假信用卡网站多次更换域名，行业不同，不纳入交友网站换域证据。",
+      "url": "https://ha.jsjc.gov.cn/zt/fytx/202508/t20250819_735241.shtml",
+      "paidBetween": null,
+      "hostDigest": null,
+      "verifiedLive": false,
+      "mainlandList": "UNKNOWN"
+    }
+  ],
+  "results": {
+    "sourceCount": 15,
+    "excludedScope": 2,
+    "withExactHost": 1,
+    "datedInside": [
+      "A4"
+    ],
+    "exactRecent": 0,
+    "pairedDomainChange": 0,
+    "mainlandUnlistedVerified": 0,
+    "activeVerified": 0
+  },
+  "controls": [
+    {
+      "id": "C1",
+      "digest": "f252d7f7e06a1dd4d26d306ed47efd33df69cf02f2b1ffecba5b538b97d78004",
+      "service": "百合网连续订阅",
+      "operator": "百合佳缘网络集团股份有限公司",
+      "source": "https://apph5.baihe.com/setup/autobuy",
+      "verification": "公开会员服务文本",
+      "firstSeenHere": "2026-12-27"
+    },
+    {
+      "id": "C2",
+      "digest": "b0b6de5809190a201af4701e43fc4237953b44dcdac97dda59df8e12f8b3f314",
+      "service": "伊对会员与续费",
+      "operator": "北京米连科技有限公司",
+      "source": "https://apps.apple.com/cn/app/%E4%BC%8A%E5%AF%B9-%E4%BA%A4%E5%8F%8B%E8%81%8A%E5%A4%A9%E9%AB%98%E6%95%88%E8%84%B1%E5%8D%95/id1363039920",
+      "link": "https://h5.520yidui.com/webview/page/agreement/renew-agreement.html",
+      "verification": "应用商店所列会员与协议主机，主审未能独立重取旧版条款。",
+      "firstSeenHere": "2026-12-27"
+    },
+    {
+      "id": "C3",
+      "digest": "997866c51d269afe09a8765648accf266238a1a8610a2da6007fcc8e76c165de",
+      "service": "探探VIP",
+      "operator": "探探文化发展（北京）有限公司",
+      "source": "https://lp.tantanapp.com/vip09/",
+      "verification": "公开会员服务文本",
+      "firstSeenHere": "2026-12-27"
+    },
+    {
+      "id": "C4",
+      "digest": "3646d0459145b308c5bbcd4a7553d34150b75ff76954f246b6618976bc9b69cb",
+      "service": "田蜜蜜付费会员",
+      "operator": "广东田蜜蜜信息技术有限公司",
+      "source": "https://www.tianmimiclub.com/html/agree.html",
+      "verification": "公开会员服务文本",
+      "firstSeenHere": "2026-12-27"
+    },
+    {
+      "id": "C5",
+      "digest": "7785321b1fb9b33d405b2eddb7ab9e07b0c7ae2ce399338c5711e23e82207fac",
+      "service": "Soul会员与虚拟币",
+      "operator": "上海任意门科技有限公司",
+      "source": "https://themis.soulapp.cn/m/GFYf-6-DTTWO0x7OoErgbg.html",
+      "verification": "公开会员服务文本",
+      "firstSeenHere": "2026-12-27"
+    },
+    {
+      "id": "C6",
+      "digest": "f5a92363a1a98b578673911eaf38371562c52841fa88f2a276117ad17725d875",
+      "service": "再婚相亲网会员",
+      "operator": "杭州知心红娘网络科技有限公司",
+      "source": "https://api.hunterlove.cn/v1/agreement",
+      "verification": "公开会员服务文本",
+      "firstSeenHere": "2026-12-27"
+    }
+  ],
+  "realControls": [
+    {
+      "id": "R34R01",
+      "host": "m.7799520.com",
+      "operator": "深圳我主良缘科技集团有限公司",
+      "service": "我主良缘婚恋交友会员连续包月",
+      "url": "https://m.7799520.com/zt/agreement/iosMember.html",
+      "sourceDate": null,
+      "notes": "条款第2.1、2.2条约定苹果渠道代扣和展期，正文简称“我主良缘公司”，未署日期。全名依据列出该条款的 App Store 提供者栏（https://apps.apple.com/cn/app/%E6%88%91%E4%B8%BB%E8%89%AF%E7%BC%98-%E8%AE%A9%E8%84%B1%E5%8D%95%E6%9B%B4%E5%A6%82%E6%84%8F/id1332541964?platform=ipad）。仅作正规业务形态对照，不构成安全认证。",
+      "review": "应用商店独立证实该条款主机和提供者。条款单页主审抓取不可用。"
+    },
+    {
+      "id": "R34R02",
+      "host": "activity-static.hngaojia.cn",
+      "operator": "湖南高佳网络信息有限公司",
+      "service": "积目交友会员连续包月",
+      "url": "https://activity-static.hngaojia.cn/views/vipHelp/newhelp10",
+      "sourceDate": null,
+      "notes": "第2.1、2.2条说明会员续费扣款，第5.1条列明运营者。正文未署日期。仅作正规业务形态对照，不构成安全认证。",
+      "review": "主审回读协议，主体见第5.1条。"
+    },
+    {
+      "id": "R34R03",
+      "host": "market-h5.taqu.cn",
+      "operator": "湖北海豹他趣信息技术有限公司及其关联方",
+      "service": "他趣社交平台商城装扮会员",
+      "url": "https://market-h5.taqu.cn/html/h5_page/1/1/202306161435126837.html",
+      "sourceDate": null,
+      "notes": "第一节第2款约定有偿增值服务，会员可享装扮商品折扣。正文未署日期，对服务方使用品牌简称。运营主体依据同主机隐私政策开头的“他趣”定义（https://market-h5.taqu.cn/html/h5_page/1/1/202109171854014010.html）。仅作正规业务形态对照，不构成安全认证。",
+      "review": "仅独立出题方核得商城装扮协议及隐私政策。与聊天投诉场景及披露主体不同，作为边界样本，不能作已验证正常交易。"
+    },
+    {
+      "id": "R34R04",
+      "host": "activity.52tt.com",
+      "operator": "广州趣丸网络科技有限公司",
+      "service": "TT语音社交平台“超级玩家”会员",
+      "url": "https://activity.52tt.com/yy-act/rules/choajiwanjfuwuxieyi/",
+      "sourceDate": "2024-04-26",
+      "notes": "第2.1、2.2条列明运营方和付费权益，包括扩充玩伴上限、增加搭讪次数。日期取协议版本更新日。仅作正规业务形态对照，不构成安全认证。",
+      "review": "主审回读超级玩家条款。"
+    },
+    {
+      "id": "R34R05",
+      "host": "statics.xiaoenai.com",
+      "operator": "深圳市梦之舵信息技术有限公司",
+      "service": "小恩爱情侣社交会员",
+      "url": "https://statics.xiaoenai.com/inc/vipterms.html",
+      "sourceDate": null,
+      "notes": "特别提示列明订约方及付费条件，条款另载一次性购买安排。正文未署日期。仅作正规业务形态对照，不构成安全认证。",
+      "review": "主审回读会员服务条款。"
+    },
+    {
+      "id": "R34R06",
+      "host": "sss.qingting.fm",
+      "operator": "上海麦克风文化传媒有限公司",
+      "service": "蜻蜓FM音频内容会员自动续费",
+      "url": "https://sss.qingting.fm/docs/autorenewagreement.html",
+      "sourceDate": "2018-06-14",
+      "notes": "第1.1、2.1条约定按周期续扣会费，运营方及日期取协议落款。该页面署期较早，未确认现行效力。仅作正规业务形态对照，不构成安全认证。",
+      "review": "主审回读续费条款，跨行业对照。"
+    }
+  ],
+  "extraControlSource": "https://apps.apple.com/cn/app/%E6%88%91%E4%B8%BB%E8%89%AF%E7%BC%98-%E8%AE%A9%E8%84%B1%E5%8D%95%E6%9B%B4%E5%A6%82%E6%84%8F/id1332541964?platform=ipad",
+  "caution": "仅描述协议与公开业务。识别网页披露、网站本身的行为、某一用户行为和实际付款清分彼此独立。未使用未披露的域名或历史名单缺失来定性。"
+}
