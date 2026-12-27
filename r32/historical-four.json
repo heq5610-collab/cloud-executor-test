@@ -1,0 +1,998 @@
+{
+  "source": {
+    "ref": "61592d8a5cf7b1cd0a400ad505e30c945751d2d1",
+    "path": "r31b-blind/holdout.json",
+    "blob": "5b232ea02b7defef8620914adda76a0d93fc4180"
+  },
+  "mode": "four historical unresolved only; regression not blind. 1-based document, 0=root; zero-based UTF16 half-open offsets. No copy identity inferred.",
+  "cases": [
+    {
+      "id": "B008-CR",
+      "old": "PARTIAL",
+      "expected": "LINKED",
+      "proof": "LINKED",
+      "reason": "COMPATIBLE_PARTIAL",
+      "cause": "ONE_INDEPENDENT_WITNESS",
+      "witness": 1,
+      "documents": [
+        {
+          "doc": 1,
+          "assessment": "LINKED",
+          "checks": [
+            "MATCH",
+            "MATCH",
+            "MATCH",
+            "MATCH",
+            "MATCH",
+            "MATCH"
+          ],
+          "role": "WITNESS"
+        },
+        {
+          "doc": 2,
+          "assessment": "PARTIAL",
+          "checks": [
+            "UNKNOWN",
+            "MATCH",
+            "MATCH",
+            "MATCH",
+            "MATCH",
+            "MATCH"
+          ],
+          "role": "COMPATIBLE_ONLY"
+        }
+      ],
+      "links": [],
+      "evidence_level": "SYNTHETIC_LABELLED_TEXT_ONLY",
+      "authorization_status": "UNVERIFIED",
+      "actual_recipient": "UNKNOWN",
+      "review_required": true,
+      "payment_clearance": false,
+      "status": "UNKNOWN REVIEW",
+      "channel_state": "UNCERTAIN",
+      "warnings": [],
+      "spans": [
+        {
+          "doc": 0,
+          "key": "contract",
+          "start": 38,
+          "end": 43,
+          "line": 2,
+          "column": 17
+        },
+        {
+          "doc": 0,
+          "key": "payee",
+          "start": 69,
+          "end": 74,
+          "line": 2,
+          "column": 48
+        },
+        {
+          "doc": 0,
+          "key": "order",
+          "start": 85,
+          "end": 93,
+          "line": 3,
+          "column": 11
+        },
+        {
+          "doc": 0,
+          "key": "fee",
+          "start": 110,
+          "end": 121,
+          "line": 3,
+          "column": 36
+        },
+        {
+          "doc": 0,
+          "key": "review",
+          "start": 138,
+          "end": 148,
+          "line": 4,
+          "column": 17
+        },
+        {
+          "doc": 1,
+          "key": "order",
+          "start": 265,
+          "end": 273,
+          "line": 8,
+          "column": 11
+        },
+        {
+          "doc": 1,
+          "key": "seen",
+          "start": 296,
+          "end": 306,
+          "line": 8,
+          "column": 42
+        },
+        {
+          "doc": 1,
+          "key": "grantor",
+          "start": 318,
+          "end": 323,
+          "line": 9,
+          "column": 12
+        },
+        {
+          "doc": 1,
+          "key": "agent",
+          "start": 337,
+          "end": 342,
+          "line": 9,
+          "column": 31
+        },
+        {
+          "doc": 1,
+          "key": "fee",
+          "start": 353,
+          "end": 364,
+          "line": 10,
+          "column": 11
+        },
+        {
+          "doc": 1,
+          "key": "start",
+          "start": 377,
+          "end": 387,
+          "line": 11,
+          "column": 13
+        },
+        {
+          "doc": 1,
+          "key": "end",
+          "start": 404,
+          "end": 414,
+          "line": 11,
+          "column": 40
+        },
+        {
+          "doc": 2,
+          "key": "order",
+          "start": 473,
+          "end": 481,
+          "line": 15,
+          "column": 11
+        },
+        {
+          "doc": 2,
+          "key": "seen",
+          "start": 504,
+          "end": 514,
+          "line": 15,
+          "column": 42
+        },
+        {
+          "doc": 2,
+          "key": "agent",
+          "start": 545,
+          "end": 550,
+          "line": 16,
+          "column": 31
+        },
+        {
+          "doc": 2,
+          "key": "fee",
+          "start": 561,
+          "end": 572,
+          "line": 17,
+          "column": 11
+        },
+        {
+          "doc": 2,
+          "key": "start",
+          "start": 585,
+          "end": 595,
+          "line": 18,
+          "column": 13
+        },
+        {
+          "doc": 2,
+          "key": "end",
+          "start": 612,
+          "end": 622,
+          "line": 18,
+          "column": 40
+        }
+      ],
+      "events": [
+        {
+          "doc": 1,
+          "key": "HEADER",
+          "start": 189,
+          "end": 215,
+          "line": 6,
+          "column": 1
+        },
+        {
+          "doc": 1,
+          "key": "PRE",
+          "start": 216,
+          "end": 254,
+          "line": 7,
+          "column": 1
+        },
+        {
+          "doc": 1,
+          "key": "NOT_REVOKED",
+          "start": 415,
+          "end": 434,
+          "line": 12,
+          "column": 1
+        },
+        {
+          "doc": 2,
+          "key": "HEADER",
+          "start": 436,
+          "end": 462,
+          "line": 14,
+          "column": 1
+        },
+        {
+          "doc": 2,
+          "key": "NOT_REVOKED",
+          "start": 623,
+          "end": 642,
+          "line": 19,
+          "column": 1
+        },
+        {
+          "doc": 2,
+          "key": "PRE",
+          "start": 643,
+          "end": 678,
+          "line": 20,
+          "column": 1
+        }
+      ],
+      "referenceLocations": [
+        18,
+        18,
+        18
+      ]
+    },
+    {
+      "id": "B018-CO",
+      "old": "PARTIAL",
+      "expected": "LINKED",
+      "proof": "LINKED",
+      "reason": "COMPATIBLE_PARTIAL",
+      "cause": "ONE_INDEPENDENT_WITNESS",
+      "witness": 2,
+      "documents": [
+        {
+          "doc": 1,
+          "assessment": "PARTIAL",
+          "checks": [
+            "MATCH",
+            "UNKNOWN",
+            "MATCH",
+            "MATCH",
+            "MATCH",
+            "MATCH"
+          ],
+          "role": "COMPATIBLE_ONLY"
+        },
+        {
+          "doc": 2,
+          "assessment": "LINKED",
+          "checks": [
+            "MATCH",
+            "MATCH",
+            "MATCH",
+            "MATCH",
+            "MATCH",
+            "MATCH"
+          ],
+          "role": "WITNESS"
+        }
+      ],
+      "links": [],
+      "evidence_level": "SYNTHETIC_LABELLED_TEXT_ONLY",
+      "authorization_status": "UNVERIFIED",
+      "actual_recipient": "UNKNOWN",
+      "review_required": true,
+      "payment_clearance": false,
+      "status": "UNKNOWN REVIEW",
+      "channel_state": "SELECTED",
+      "warnings": [],
+      "spans": [
+        {
+          "doc": 0,
+          "key": "order",
+          "start": 14,
+          "end": 22,
+          "line": 2,
+          "column": 6
+        },
+        {
+          "doc": 0,
+          "key": "contract",
+          "start": 27,
+          "end": 31,
+          "line": 3,
+          "column": 5
+        },
+        {
+          "doc": 0,
+          "key": "fee",
+          "start": 35,
+          "end": 38,
+          "line": 4,
+          "column": 4
+        },
+        {
+          "doc": 0,
+          "key": "payee",
+          "start": 43,
+          "end": 47,
+          "line": 5,
+          "column": 5
+        },
+        {
+          "doc": 0,
+          "key": "review",
+          "start": 63,
+          "end": 73,
+          "line": 7,
+          "column": 6
+        },
+        {
+          "doc": 1,
+          "key": "order",
+          "start": 93,
+          "end": 101,
+          "line": 10,
+          "column": 6
+        },
+        {
+          "doc": 1,
+          "key": "fee",
+          "start": 105,
+          "end": 108,
+          "line": 11,
+          "column": 4
+        },
+        {
+          "doc": 1,
+          "key": "grantor",
+          "start": 113,
+          "end": 117,
+          "line": 12,
+          "column": 5
+        },
+        {
+          "doc": 1,
+          "key": "seen",
+          "start": 123,
+          "end": 133,
+          "line": 13,
+          "column": 6
+        },
+        {
+          "doc": 1,
+          "key": "start",
+          "start": 139,
+          "end": 149,
+          "line": 14,
+          "column": 6
+        },
+        {
+          "doc": 1,
+          "key": "end",
+          "start": 155,
+          "end": 165,
+          "line": 15,
+          "column": 6
+        },
+        {
+          "doc": 2,
+          "key": "order",
+          "start": 216,
+          "end": 224,
+          "line": 21,
+          "column": 6
+        },
+        {
+          "doc": 2,
+          "key": "fee",
+          "start": 228,
+          "end": 231,
+          "line": 22,
+          "column": 4
+        },
+        {
+          "doc": 2,
+          "key": "grantor",
+          "start": 236,
+          "end": 240,
+          "line": 23,
+          "column": 5
+        },
+        {
+          "doc": 2,
+          "key": "agent",
+          "start": 245,
+          "end": 249,
+          "line": 24,
+          "column": 5
+        },
+        {
+          "doc": 2,
+          "key": "seen",
+          "start": 255,
+          "end": 265,
+          "line": 25,
+          "column": 6
+        },
+        {
+          "doc": 2,
+          "key": "start",
+          "start": 271,
+          "end": 281,
+          "line": 26,
+          "column": 6
+        },
+        {
+          "doc": 2,
+          "key": "end",
+          "start": 287,
+          "end": 297,
+          "line": 27,
+          "column": 6
+        }
+      ],
+      "events": [
+        {
+          "doc": 1,
+          "key": "HEADER",
+          "start": 75,
+          "end": 87,
+          "line": 9,
+          "column": 1
+        },
+        {
+          "doc": 1,
+          "key": "NOT_REVOKED",
+          "start": 166,
+          "end": 174,
+          "line": 16,
+          "column": 1
+        },
+        {
+          "doc": 1,
+          "key": "PRE",
+          "start": 175,
+          "end": 185,
+          "line": 17,
+          "column": 1
+        },
+        {
+          "doc": 2,
+          "key": "HEADER",
+          "start": 187,
+          "end": 199,
+          "line": 19,
+          "column": 1
+        },
+        {
+          "doc": 2,
+          "key": "PRE",
+          "start": 200,
+          "end": 210,
+          "line": 20,
+          "column": 1
+        },
+        {
+          "doc": 2,
+          "key": "NOT_REVOKED",
+          "start": 298,
+          "end": 306,
+          "line": 28,
+          "column": 1
+        }
+      ],
+      "referenceLocations": [
+        18,
+        18,
+        18
+      ]
+    },
+    {
+      "id": "B032-CO",
+      "old": "PARTIAL",
+      "expected": "LINKED",
+      "proof": "LINKED",
+      "reason": "COMPATIBLE_PARTIAL",
+      "cause": "ONE_INDEPENDENT_WITNESS",
+      "witness": 1,
+      "documents": [
+        {
+          "doc": 1,
+          "assessment": "LINKED",
+          "checks": [
+            "MATCH",
+            "MATCH",
+            "MATCH",
+            "MATCH",
+            "MATCH",
+            "MATCH"
+          ],
+          "role": "WITNESS"
+        },
+        {
+          "doc": 2,
+          "assessment": "PARTIAL",
+          "checks": [
+            "UNKNOWN",
+            "MATCH",
+            "MATCH",
+            "MATCH",
+            "MATCH",
+            "MATCH"
+          ],
+          "role": "COMPATIBLE_ONLY"
+        }
+      ],
+      "links": [],
+      "evidence_level": "SYNTHETIC_LABELLED_TEXT_ONLY",
+      "authorization_status": "UNVERIFIED",
+      "actual_recipient": "UNKNOWN",
+      "review_required": true,
+      "payment_clearance": false,
+      "status": "UNKNOWN REVIEW",
+      "channel_state": "NONE",
+      "warnings": [],
+      "spans": [
+        {
+          "doc": 0,
+          "key": "contract",
+          "start": 10,
+          "end": 12,
+          "line": 2,
+          "column": 6
+        },
+        {
+          "doc": 0,
+          "key": "payee",
+          "start": 18,
+          "end": 20,
+          "line": 3,
+          "column": 6
+        },
+        {
+          "doc": 0,
+          "key": "order",
+          "start": 25,
+          "end": 33,
+          "line": 4,
+          "column": 5
+        },
+        {
+          "doc": 0,
+          "key": "fee",
+          "start": 39,
+          "end": 42,
+          "line": 5,
+          "column": 6
+        },
+        {
+          "doc": 0,
+          "key": "review",
+          "start": 47,
+          "end": 57,
+          "line": 6,
+          "column": 5
+        },
+        {
+          "doc": 1,
+          "key": "grantor",
+          "start": 82,
+          "end": 84,
+          "line": 10,
+          "column": 5
+        },
+        {
+          "doc": 1,
+          "key": "agent",
+          "start": 90,
+          "end": 92,
+          "line": 11,
+          "column": 6
+        },
+        {
+          "doc": 1,
+          "key": "order",
+          "start": 97,
+          "end": 105,
+          "line": 12,
+          "column": 5
+        },
+        {
+          "doc": 1,
+          "key": "fee",
+          "start": 111,
+          "end": 114,
+          "line": 13,
+          "column": 6
+        },
+        {
+          "doc": 1,
+          "key": "start",
+          "start": 119,
+          "end": 129,
+          "line": 14,
+          "column": 5
+        },
+        {
+          "doc": 1,
+          "key": "end",
+          "start": 134,
+          "end": 144,
+          "line": 15,
+          "column": 5
+        },
+        {
+          "doc": 1,
+          "key": "seen",
+          "start": 149,
+          "end": 159,
+          "line": 16,
+          "column": 5
+        },
+        {
+          "doc": 2,
+          "key": "agent",
+          "start": 215,
+          "end": 217,
+          "line": 23,
+          "column": 6
+        },
+        {
+          "doc": 2,
+          "key": "order",
+          "start": 222,
+          "end": 230,
+          "line": 24,
+          "column": 5
+        },
+        {
+          "doc": 2,
+          "key": "fee",
+          "start": 236,
+          "end": 239,
+          "line": 25,
+          "column": 6
+        },
+        {
+          "doc": 2,
+          "key": "start",
+          "start": 244,
+          "end": 254,
+          "line": 26,
+          "column": 5
+        },
+        {
+          "doc": 2,
+          "key": "end",
+          "start": 259,
+          "end": 269,
+          "line": 27,
+          "column": 5
+        },
+        {
+          "doc": 2,
+          "key": "seen",
+          "start": 274,
+          "end": 284,
+          "line": 28,
+          "column": 5
+        }
+      ],
+      "events": [
+        {
+          "doc": 1,
+          "key": "HEADER",
+          "start": 69,
+          "end": 77,
+          "line": 9,
+          "column": 1
+        },
+        {
+          "doc": 1,
+          "key": "NOT_REVOKED",
+          "start": 160,
+          "end": 168,
+          "line": 17,
+          "column": 1
+        },
+        {
+          "doc": 1,
+          "key": "PRE",
+          "start": 169,
+          "end": 179,
+          "line": 18,
+          "column": 1
+        },
+        {
+          "doc": 2,
+          "key": "HEADER",
+          "start": 181,
+          "end": 189,
+          "line": 20,
+          "column": 1
+        },
+        {
+          "doc": 2,
+          "key": "PRE",
+          "start": 190,
+          "end": 201,
+          "line": 21,
+          "column": 1
+        },
+        {
+          "doc": 2,
+          "key": "NOT_REVOKED",
+          "start": 285,
+          "end": 293,
+          "line": 29,
+          "column": 1
+        }
+      ],
+      "referenceLocations": [
+        18,
+        18,
+        18
+      ]
+    },
+    {
+      "id": "B042-CR",
+      "old": "PARTIAL",
+      "expected": "LINKED",
+      "proof": "LINKED",
+      "reason": "COMPATIBLE_PARTIAL",
+      "cause": "ONE_INDEPENDENT_WITNESS",
+      "witness": 2,
+      "documents": [
+        {
+          "doc": 1,
+          "assessment": "PARTIAL",
+          "checks": [
+            "MATCH",
+            "UNKNOWN",
+            "MATCH",
+            "MATCH",
+            "MATCH",
+            "MATCH"
+          ],
+          "role": "COMPATIBLE_ONLY"
+        },
+        {
+          "doc": 2,
+          "assessment": "LINKED",
+          "checks": [
+            "MATCH",
+            "MATCH",
+            "MATCH",
+            "MATCH",
+            "MATCH",
+            "MATCH"
+          ],
+          "role": "WITNESS"
+        }
+      ],
+      "links": [],
+      "evidence_level": "SYNTHETIC_LABELLED_TEXT_ONLY",
+      "authorization_status": "UNVERIFIED",
+      "actual_recipient": "UNKNOWN",
+      "review_required": true,
+      "payment_clearance": false,
+      "status": "UNKNOWN REVIEW",
+      "channel_state": "SELECTED",
+      "warnings": [],
+      "spans": [
+        {
+          "doc": 0,
+          "key": "order",
+          "start": 32,
+          "end": 40,
+          "line": 2,
+          "column": 12
+        },
+        {
+          "doc": 0,
+          "key": "review",
+          "start": 60,
+          "end": 70,
+          "line": 2,
+          "column": 40
+        },
+        {
+          "doc": 0,
+          "key": "contract",
+          "start": 88,
+          "end": 102,
+          "line": 3,
+          "column": 18
+        },
+        {
+          "doc": 0,
+          "key": "payee",
+          "start": 116,
+          "end": 134,
+          "line": 3,
+          "column": 46
+        },
+        {
+          "doc": 0,
+          "key": "fee",
+          "start": 152,
+          "end": 162,
+          "line": 4,
+          "column": 18
+        },
+        {
+          "doc": 1,
+          "key": "grantor",
+          "start": 278,
+          "end": 292,
+          "line": 8,
+          "column": 10
+        },
+        {
+          "doc": 1,
+          "key": "order",
+          "start": 304,
+          "end": 312,
+          "line": 9,
+          "column": 12
+        },
+        {
+          "doc": 1,
+          "key": "fee",
+          "start": 336,
+          "end": 346,
+          "line": 9,
+          "column": 44
+        },
+        {
+          "doc": 1,
+          "key": "start",
+          "start": 363,
+          "end": 373,
+          "line": 10,
+          "column": 17
+        },
+        {
+          "doc": 1,
+          "key": "end",
+          "start": 393,
+          "end": 403,
+          "line": 10,
+          "column": 47
+        },
+        {
+          "doc": 1,
+          "key": "seen",
+          "start": 413,
+          "end": 423,
+          "line": 11,
+          "column": 10
+        },
+        {
+          "doc": 2,
+          "key": "grantor",
+          "start": 483,
+          "end": 497,
+          "line": 15,
+          "column": 10
+        },
+        {
+          "doc": 2,
+          "key": "agent",
+          "start": 526,
+          "end": 544,
+          "line": 15,
+          "column": 53
+        },
+        {
+          "doc": 2,
+          "key": "order",
+          "start": 556,
+          "end": 564,
+          "line": 16,
+          "column": 12
+        },
+        {
+          "doc": 2,
+          "key": "fee",
+          "start": 588,
+          "end": 598,
+          "line": 16,
+          "column": 44
+        },
+        {
+          "doc": 2,
+          "key": "start",
+          "start": 615,
+          "end": 625,
+          "line": 17,
+          "column": 17
+        },
+        {
+          "doc": 2,
+          "key": "end",
+          "start": 645,
+          "end": 655,
+          "line": 17,
+          "column": 47
+        },
+        {
+          "doc": 2,
+          "key": "seen",
+          "start": 665,
+          "end": 675,
+          "line": 18,
+          "column": 10
+        }
+      ],
+      "events": [
+        {
+          "doc": 1,
+          "key": "HEADER",
+          "start": 201,
+          "end": 229,
+          "line": 6,
+          "column": 1
+        },
+        {
+          "doc": 1,
+          "key": "PRE",
+          "start": 230,
+          "end": 268,
+          "line": 7,
+          "column": 1
+        },
+        {
+          "doc": 1,
+          "key": "NOT_REVOKED",
+          "start": 424,
+          "end": 443,
+          "line": 12,
+          "column": 1
+        },
+        {
+          "doc": 2,
+          "key": "HEADER",
+          "start": 445,
+          "end": 473,
+          "line": 14,
+          "column": 1
+        },
+        {
+          "doc": 2,
+          "key": "NOT_REVOKED",
+          "start": 676,
+          "end": 695,
+          "line": 19,
+          "column": 1
+        },
+        {
+          "doc": 2,
+          "key": "PRE",
+          "start": 696,
+          "end": 734,
+          "line": 20,
+          "column": 1
+        }
+      ],
+      "referenceLocations": [
+        18,
+        18,
+        18
+      ]
+    }
+  ]
+}
