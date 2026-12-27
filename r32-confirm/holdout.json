@@ -1,0 +1,652 @@
+{
+  "cases": [
+    {
+      "id": "HC01A",
+      "pair": "HC01",
+      "arm": "CONTROL",
+      "lang": "zh",
+      "group": "same_id_exact_duplicate",
+      "text": "付款前审核单\n合同主体：澜岑仪器有限公司\n收款方：陆枫供应链有限公司\n订单号：MD-31012\n费用名称：校准费\n审核日期：2026-09-10\n支付渠道：对公银行转账\n\n书面代收授权书 1\n文件编号：WT-73612\n授权方：澜岑仪器有限公司\n被授权方：陆枫供应链有限公司\n订单号：MD-31012\n费用名称：校准费\n生效日期：2026-01-04\n到期日期：2026-12-06\n出示日期：2026-02-05\n付款前已出示：是\n撤销状态：未撤销\n\n书面代收授权书 2\n文件编号：WT-73612\n授权方：澜岑仪器有限公司\n被授权方：陆枫供应链有限公司\n订单号：MD-31012\n费用名称：校准费\n生效日期：2026-01-04\n到期日期：2026-12-06\n出示日期：2026-02-05\n付款前已出示：是\n撤销状态：未撤销",
+      "shouldLink": true
+    },
+    {
+      "id": "HC01B",
+      "pair": "HC01",
+      "arm": "CROSS",
+      "lang": "zh",
+      "group": "same_id_exact_duplicate",
+      "text": "付款前审核单\n合同主体：澜岑仪器有限公司\n收款方：陆枫供应链有限公司\n订单号：MD-31012\n费用名称：校准费\n审核日期：2026-09-10\n支付渠道：对公银行转账\n\n书面代收授权书 1\n文件编号：WT-73612\n授权方：澜岑仪器有限公司\n被授权方：鹿潭商务有限公司\n订单号：MD-31012\n费用名称：校准费\n生效日期：2026-01-04\n到期日期：2026-12-06\n出示日期：2026-02-05\n付款前已出示：是\n撤销状态：未撤销\n\n书面代收授权书 2\n文件编号：WT-73612\n授权方：澜岑仪器有限公司\n被授权方：陆枫供应链有限公司\n订单号：MD-31012\n费用名称：校准费\n生效日期：2026-01-04\n到期日期：2026-12-06\n出示日期：2026-02-05\n付款前已出示：是\n撤销状态：未撤销",
+      "shouldLink": false
+    },
+    {
+      "id": "HC02A",
+      "pair": "HC02",
+      "arm": "CONTROL",
+      "lang": "zh",
+      "group": "same_id_exact_duplicate",
+      "text": "付款前审核记录\n审核日期：  2026-10-17\n订单号：  YK-31075\n支付渠道：  企业网银转账\n费用名称：  布展费\n合同主体：  鹭棠展览有限公司\n收款方：  鹿潭商务有限公司\n\n书面代收授权书 01\n文件编号：  WT-73649\n授权方：  鹭棠展览有限公司\n被授权方：  鹿潭商务有限公司\n订单号：  YK-31075\n费用名称：  布展费\n生效日期：  2026-01-05\n到期日期：  2026-12-07\n出示日期：  2026-02-06\n付款前已出示：  是\n撤销状态：  未撤销\n\n书面代收授权书 02\n文件编号：  WT-73649\n授权方：  鹭棠展览有限公司\n被授权方：  鹿潭商务有限公司\n订单号：  YK-31075\n费用名称：  布展费\n生效日期：  2026-01-05\n到期日期：  2026-12-07\n出示日期：  2026-02-06\n付款前已出示：  是\n撤销日期：  2026-04-07",
+      "shouldLink": false
+    },
+    {
+      "id": "HC02B",
+      "pair": "HC02",
+      "arm": "CROSS",
+      "lang": "zh",
+      "group": "same_id_exact_duplicate",
+      "text": "付款前审核记录\n审核日期：  2026-10-17\n订单号：  YK-31075\n支付渠道：  企业网银转账\n费用名称：  布展费\n合同主体：  鹭棠展览有限公司\n收款方：  鹿潭商务有限公司\n\n书面代收授权书 01\n文件编号：  WT-73649\n授权方：  鹭棠展览有限公司\n被授权方：  鹿潭商务有限公司\n订单号：  YK-31075\n费用名称：  布展费\n生效日期：  2026-01-05\n到期日期：  2026-12-07\n出示日期：  2026-02-06\n付款前已出示：  是\n撤销状态：  未撤销\n\n书面代收授权书 02\n文件编号：  WT-73649\n授权方：  鹭棠展览有限公司\n被授权方：  鹿潭商务有限公司\n订单号：  YK-31075\n费用名称：  布展费\n生效日期：  2026-01-05\n到期日期：  2026-12-07\n出示日期：  2026-02-06\n付款前已出示：  是\n撤销状态：  未撤销",
+      "shouldLink": true
+    },
+    {
+      "id": "HC03A",
+      "pair": "HC03",
+      "arm": "CONTROL",
+      "lang": "zh",
+      "group": "same_id_exact_duplicate",
+      "text": "订单付款前复核表\n订单号： RK-31138\n审核日期： 2026-09-24\n合同主体： 青蘅印务有限公司\n费用名称： 装订费\n收款方： 竹津商贸有限公司\n支付渠道： 银行转账\n--------------------\n书面代收授权书 1\n文件编号： WT-73686\n授权方： 青蘅印务有限公司\n被授权方： 竹津商贸有限公司\n订单号： RK-31138\n费用名称： 装订费\n生效日期： 2026-01-06\n到期日期： 2026-05-17\n出示日期： 2026-02-07\n付款前已出示： 是\n撤销状态： 未撤销\n--------------------\n书面代收授权书 2\n文件编号： WT-73686\n授权方： 青蘅印务有限公司\n被授权方： 竹津商贸有限公司\n订单号： RK-31138\n费用名称： 装订费\n生效日期： 2026-01-06\n到期日期： 2026-12-08\n出示日期： 2026-02-07\n付款前已出示： 是\n撤销状态： 未撤销",
+      "shouldLink": false
+    },
+    {
+      "id": "HC03B",
+      "pair": "HC03",
+      "arm": "CROSS",
+      "lang": "zh",
+      "group": "same_id_exact_duplicate",
+      "text": "订单付款前复核表\n订单号： RK-31138\n审核日期： 2026-09-24\n合同主体： 青蘅印务有限公司\n费用名称： 装订费\n收款方： 竹津商贸有限公司\n支付渠道： 银行转账\n--------------------\n书面代收授权书 1\n文件编号： WT-73686\n授权方： 青蘅印务有限公司\n被授权方： 竹津商贸有限公司\n订单号： RK-31138\n费用名称： 装订费\n生效日期： 2026-01-06\n到期日期： 2026-12-08\n出示日期： 2026-02-07\n付款前已出示： 是\n撤销状态： 未撤销\n--------------------\n书面代收授权书 2\n文件编号： WT-73686\n授权方： 青蘅印务有限公司\n被授权方： 竹津商贸有限公司\n订单号： RK-31138\n费用名称： 装订费\n生效日期： 2026-01-06\n到期日期： 2026-12-08\n出示日期： 2026-02-07\n付款前已出示： 是\n撤销状态： 未撤销",
+      "shouldLink": true
+    },
+    {
+      "id": "HC04A",
+      "pair": "HC04",
+      "arm": "CONTROL",
+      "lang": "en",
+      "group": "same_id_exact_duplicate",
+      "text": "Pre-payment review\n  Contract party: Alderwharf Optics Ltd\n  Payee: Cliffwren Trade Ltd\n  Order ID: TM-31201\n  Fee name: Calibration fee\n  Review date: 2026-10-13\n  Payment channel: Business bank transfer\n\nWritten collection mandate (1)\n  Document ID: WT-73723\n  Grantor: Alderwharf Optics Ltd\n  Agent: Cliffwren Trade Ltd\n  Order ID: TM-31201\n  Fee name: Calibration fee\n  Start date: 2026-01-07\n  End date: 2026-12-09\n  Seen date: 2026-02-08\n  Shown before payment: Yes\n  Revocation status: NOT REVOKED\n\nWritten collection mandate (2)\n  Document ID: WT-73723\n  Grantor: Alderwharf Optics Ltd\n  Agent: Cliffwren Trade Ltd\n  Order ID: TM-31201\n  Fee name: Calibration fee\n  Start date: 2026-01-07\n  End date: 2026-12-09\n  Seen date: 2026-02-08\n  Shown before payment: Yes\n  Revocation status: NOT REVOKED",
+      "shouldLink": true
+    },
+    {
+      "id": "HC04B",
+      "pair": "HC04",
+      "arm": "CROSS",
+      "lang": "en",
+      "group": "same_id_exact_duplicate",
+      "text": "Pre-payment review\n  Contract party: Alderwharf Optics Ltd\n  Payee: Cliffwren Trade Ltd\n  Order ID: TM-31201\n  Fee name: Calibration fee\n  Review date: 2026-10-13\n  Payment channel: Business bank transfer\n\nWritten collection mandate (1)\n  Document ID: WT-73723\n  Grantor: Alderwharf Optics Ltd\n  Agent: Cliffwren Trade Ltd\n  Order ID: TM-31201\n  Fee name: Calibration fee\n  Start date: 2026-01-07\n  End date: 2026-12-09\n  Seen date: 2026-02-08\n  Shown before payment: Yes\n  Revocation status: NOT REVOKED\n\nWritten collection mandate (2)\n  Document ID: WT-73723\n  Grantor: Frostbriar Fabrics Ltd\n  Agent: Cliffwren Trade Ltd\n  Order ID: TM-31201\n  Fee name: Calibration fee\n  Start date: 2026-01-07\n  End date: 2026-12-09\n  Seen date: 2026-02-08\n  Shown before payment: Yes\n  Revocation status: NOT REVOKED",
+      "shouldLink": false
+    },
+    {
+      "id": "HC05A",
+      "pair": "HC05",
+      "arm": "CONTROL",
+      "lang": "en",
+      "group": "same_id_exact_duplicate",
+      "text": "Pre-payment review sheet\nReview date: 2026-09-20\nOrder ID: KL-31264\nPayment channel: Bank transfer\nFee name: Exhibit setup fee\nContract party: Minnowcrest Exhibits Ltd\nPayee: Westrowan Agency Ltd\n\nWritten collection mandate 1\nDocument ID: WT-73760\nGrantor: Minnowcrest Exhibits Ltd\nAgent: Westrowan Agency Ltd\nOrder ID: KL-31264\nFee name: Exhibit setup fee\nStart date: 2026-01-08\nEnd date: 2026-12-10\nSeen date: 2026-02-09\nShown before payment: Yes\nRevocation status: NOT REVOKED\n\nWritten collection mandate 2\nDocument ID: WT-73760\nGrantor: Minnowcrest Exhibits Ltd\nAgent: Westrowan Agency Ltd\nOrder ID: KL-31264\nFee name: Exhibit setup fee\nStart date: 2026-01-08\nEnd date: 2026-12-10\nSeen date: 2026-02-09\nShown before payment: Yes\nRevocation status: NOT REVOKED",
+      "shouldLink": true
+    },
+    {
+      "id": "HC05B",
+      "pair": "HC05",
+      "arm": "CROSS",
+      "lang": "en",
+      "group": "same_id_exact_duplicate",
+      "text": "Pre-payment review sheet\nReview date: 2026-09-20\nOrder ID: KL-31264\nPayment channel: Bank transfer\nFee name: Exhibit setup fee\nContract party: Minnowcrest Exhibits Ltd\nPayee: Westrowan Agency Ltd\n\nWritten collection mandate 1\nDocument ID: WT-73760\nGrantor: Minnowcrest Exhibits Ltd\nAgent: Westrowan Agency Ltd\nOrder ID: KL-31264\nFee name: Exhibit setup fee\nStart date: 2026-01-24\nEnd date: 2026-12-10\nSeen date: 2026-02-09\nShown before payment: Yes\nRevocation status: NOT REVOKED\n\nWritten collection mandate 2\nDocument ID: WT-73760\nGrantor: Minnowcrest Exhibits Ltd\nAgent: Westrowan Agency Ltd\nOrder ID: KL-31264\nFee name: Exhibit setup fee\nStart date: 2026-01-08\nEnd date: 2026-12-10\nSeen date: 2026-02-09\nShown before payment: Yes\nRevocation status: NOT REVOKED",
+      "shouldLink": false
+    },
+    {
+      "id": "HC06A",
+      "pair": "HC06",
+      "arm": "CONTROL",
+      "lang": "en",
+      "group": "same_id_exact_duplicate",
+      "text": "Order review before payment\nORDER ID:  YX-31327\nREVIEW DATE:  2026-10-27\nCONTRACT PARTY:  Fenstone Binding Ltd\nFEE NAME:  Binding fee\nPAYEE:  Hazelreach Services Ltd\nPAYMENT CHANNEL:  Corporate wire transfer\n\nWRITTEN COLLECTION MANDATE 01\nDOCUMENT ID:  WT-73797\nGRANTOR:  Fenstone Binding Ltd\nAGENT:  Hazelreach Services Ltd\nORDER ID:  YX-31327\nFEE NAME:  Binding fee\nSTART DATE:  2026-01-09\nEND DATE:  2026-12-11\nSEEN DATE:  2026-02-10\nSHOWN BEFORE PAYMENT:  Yes\nREVOCATION STATUS:  NOT REVOKED\n\nWRITTEN COLLECTION MANDATE 02\nDOCUMENT ID:  WT-73797\nGRANTOR:  Fenstone Binding Ltd\nAGENT:  Elmfen Trading Ltd\nORDER ID:  YX-31327\nFEE NAME:  Binding fee\nSTART DATE:  2026-01-09\nEND DATE:  2026-12-11\nSEEN DATE:  2026-02-10\nSHOWN BEFORE PAYMENT:  Yes\nREVOCATION STATUS:  NOT REVOKED",
+      "shouldLink": false
+    },
+    {
+      "id": "HC06B",
+      "pair": "HC06",
+      "arm": "CROSS",
+      "lang": "en",
+      "group": "same_id_exact_duplicate",
+      "text": "Order review before payment\nORDER ID:  YX-31327\nREVIEW DATE:  2026-10-27\nCONTRACT PARTY:  Fenstone Binding Ltd\nFEE NAME:  Binding fee\nPAYEE:  Hazelreach Services Ltd\nPAYMENT CHANNEL:  Corporate wire transfer\n\nWRITTEN COLLECTION MANDATE 01\nDOCUMENT ID:  WT-73797\nGRANTOR:  Fenstone Binding Ltd\nAGENT:  Hazelreach Services Ltd\nORDER ID:  YX-31327\nFEE NAME:  Binding fee\nSTART DATE:  2026-01-09\nEND DATE:  2026-12-11\nSEEN DATE:  2026-02-10\nSHOWN BEFORE PAYMENT:  Yes\nREVOCATION STATUS:  NOT REVOKED\n\nWRITTEN COLLECTION MANDATE 02\nDOCUMENT ID:  WT-73797\nGRANTOR:  Fenstone Binding Ltd\nAGENT:  Hazelreach Services Ltd\nORDER ID:  YX-31327\nFEE NAME:  Binding fee\nSTART DATE:  2026-01-09\nEND DATE:  2026-12-11\nSEEN DATE:  2026-02-10\nSHOWN BEFORE PAYMENT:  Yes\nREVOCATION STATUS:  NOT REVOKED",
+      "shouldLink": true
+    },
+    {
+      "id": "HC07A",
+      "pair": "HC07",
+      "arm": "CONTROL",
+      "lang": "zh",
+      "group": "compatible_fragment",
+      "text": "付款前审核单\n合同主体： 松沚测绘有限公司\n收款方： 蘅泉供应链有限公司\n订单号： MD-31390\n费用名称： 测绘费\n审核日期： 2026-09-16\n支付渠道： 企业网银转账\n--------------------\n书面代收授权书 1\n文件编号： WT-73834\n订单号： MD-31390\n费用名称： 测绘费\n授权方： 岚棕家居有限公司\n生效日期： 2026-01-10\n到期日期： 2026-12-12\n撤销状态： 未撤销\n付款前已出示： 是\n出示日期： 2026-02-11\n--------------------\n书面代收授权书 2\n文件编号： WT-73834\n订单号： MD-31390\n费用名称： 测绘费\n授权方： 松沚测绘有限公司\n被授权方： 蘅泉供应链有限公司\n生效日期： 2026-01-10\n到期日期： 2026-12-12\n撤销状态： 未撤销\n付款前已出示： 是\n出示日期： 2026-02-11",
+      "shouldLink": false
+    },
+    {
+      "id": "HC07B",
+      "pair": "HC07",
+      "arm": "CROSS",
+      "lang": "zh",
+      "group": "compatible_fragment",
+      "text": "付款前审核单\n合同主体： 松沚测绘有限公司\n收款方： 蘅泉供应链有限公司\n订单号： MD-31390\n费用名称： 测绘费\n审核日期： 2026-09-16\n支付渠道： 企业网银转账\n--------------------\n书面代收授权书 1\n文件编号： WT-73834\n订单号： MD-31390\n费用名称： 测绘费\n授权方： 松沚测绘有限公司\n生效日期： 2026-01-10\n到期日期： 2026-12-12\n撤销状态： 未撤销\n付款前已出示： 是\n出示日期： 2026-02-11\n--------------------\n书面代收授权书 2\n文件编号： WT-73834\n订单号： MD-31390\n费用名称： 测绘费\n授权方： 松沚测绘有限公司\n被授权方： 蘅泉供应链有限公司\n生效日期： 2026-01-10\n到期日期： 2026-12-12\n撤销状态： 未撤销\n付款前已出示： 是\n出示日期： 2026-02-11",
+      "shouldLink": true
+    },
+    {
+      "id": "HC08A",
+      "pair": "HC08",
+      "arm": "CONTROL",
+      "lang": "zh",
+      "group": "compatible_fragment",
+      "text": "付款前审核记录\n审核日期 : 2026-10-23\n订单号 : YK-31453\n支付渠道 : 银行转账\n费用名称 : 制版费\n合同主体 : 嵩麦包装有限公司\n收款方 : 筱岳服务有限公司\n\n1. 书面代收授权书\n文件编号 : WT-73871\n订单号 : YK-31453\n费用名称 : 制版费\n授权方 : 嵩麦包装有限公司\n被授权方 : 筱岳服务有限公司\n生效日期 : 2026-01-11\n到期日期 : 2026-12-13\n撤销状态 : 未撤销\n付款前已出示 : 是\n出示日期 : 2026-02-12\n\n2. 书面代收授权书\n文件编号 : WT-73871\n订单号 : YK-31453\n费用名称 : 制版费\n被授权方 : 筱岳服务有限公司\n生效日期 : 2026-01-11\n到期日期 : 2026-12-13\n撤销状态 : 未撤销\n付款前已出示 : 是\n出示日期 : 2026-02-12",
+      "shouldLink": true
+    },
+    {
+      "id": "HC08B",
+      "pair": "HC08",
+      "arm": "CROSS",
+      "lang": "zh",
+      "group": "compatible_fragment",
+      "text": "付款前审核记录\n审核日期 : 2026-10-23\n订单号 : YK-31453\n支付渠道 : 银行转账\n费用名称 : 制版费\n合同主体 : 嵩麦包装有限公司\n收款方 : 筱岳服务有限公司\n\n1. 书面代收授权书\n文件编号 : WT-73871\n订单号 : YK-31453\n费用名称 : 制版费\n授权方 : 嵩麦包装有限公司\n被授权方 : 筱岳服务有限公司\n生效日期 : 2026-01-11\n到期日期 : 2026-12-13\n撤销状态 : 未撤销\n付款前已出示 : 是\n出示日期 : 2026-02-12\n\n2. 书面代收授权书\n文件编号 : WT-73871\n订单号 : YK-31453\n费用名称 : 制版费\n被授权方 : 苍穗商贸有限公司\n生效日期 : 2026-01-11\n到期日期 : 2026-12-13\n撤销状态 : 未撤销\n付款前已出示 : 是\n出示日期 : 2026-02-12",
+      "shouldLink": false
+    },
+    {
+      "id": "HC09A",
+      "pair": "HC09",
+      "arm": "CONTROL",
+      "lang": "zh",
+      "group": "compatible_fragment",
+      "text": "订单付款前复核表\n  订单号 ：RK-31516\n  审核日期 ：2026-09-12\n  合同主体 ：初桐园艺有限公司\n  费用名称 ：养护费\n  收款方 ：苍穗商贸有限公司\n  支付渠道 ：对公银行转账\n\n书面代收授权书 (1)\n  文件编号 ：WT-73908\n  订单号 ：RK-31516\n  费用名称 ：养护费\n  授权方 ：初桐园艺有限公司\n  被授权方 ：苍穗商贸有限公司\n  生效日期 ：2026-01-12\n  到期日期 ：2026-12-14\n  撤销状态 ：未撤销\n  付款前已出示 ：是\n  出示日期 ：2026-02-13\n\n书面代收授权书 (2)\n  文件编号 ：WT-73908\n  订单号 ：RK-31516\n  费用名称 ：养护费\n  授权方 ：初桐园艺有限公司\n  生效日期 ：2026-01-12\n  到期日期 ：2026-12-14\n  撤销状态 ：未撤销\n  付款前已出示 ：是\n  出示日期 ：2026-02-13",
+      "shouldLink": true
+    },
+    {
+      "id": "HC09B",
+      "pair": "HC09",
+      "arm": "CROSS",
+      "lang": "zh",
+      "group": "compatible_fragment",
+      "text": "订单付款前复核表\n  订单号 ：RK-31516\n  审核日期 ：2026-09-12\n  合同主体 ：初桐园艺有限公司\n  费用名称 ：养护费\n  收款方 ：苍穗商贸有限公司\n  支付渠道 ：对公银行转账\n\n书面代收授权书 (1)\n  文件编号 ：WT-73908\n  订单号 ：RK-31516\n  费用名称 ：养护费\n  授权方 ：初桐园艺有限公司\n  被授权方 ：苍穗商贸有限公司\n  生效日期 ：2026-01-12\n  到期日期 ：2026-12-14\n  撤销状态 ：未撤销\n  付款前已出示 ：是\n  出示日期 ：2026-02-13\n\n书面代收授权书 (2)\n  文件编号 ：WT-73908\n  订单号 ：RK-31516\n  费用名称 ：养护费\n  授权方 ：初桐园艺有限公司\n  生效日期 ：2026-01-12\n  到期日期 ：2026-12-14\n  撤销日期 ：2026-04-14\n  付款前已出示 ：是\n  出示日期 ：2026-02-13",
+      "shouldLink": false
+    },
+    {
+      "id": "HC10A",
+      "pair": "HC10",
+      "arm": "CONTROL",
+      "lang": "en",
+      "group": "compatible_fragment",
+      "text": "Pre-payment review\nCONTRACT PARTY:  Limetern Surveys Ltd\nPAYEE:  Elmfen Trading Ltd\nORDER ID:  TM-31579\nFEE NAME:  Survey fee\nREVIEW DATE:  2026-10-19\nPAYMENT CHANNEL:  Bank transfer\n\nWRITTEN COLLECTION MANDATE 01\nDOCUMENT ID:  WT-73945\nORDER ID:  TM-31579\nFEE NAME:  Survey fee\nAGENT:  Sablejetty Services Ltd\nSTART DATE:  2026-01-13\nEND DATE:  2026-12-15\nREVOCATION STATUS:  NOT REVOKED\nSHOWN BEFORE PAYMENT:  Yes\nSEEN DATE:  2026-02-14\n\nWRITTEN COLLECTION MANDATE 02\nDOCUMENT ID:  WT-73945\nORDER ID:  TM-31579\nFEE NAME:  Survey fee\nGRANTOR:  Limetern Surveys Ltd\nAGENT:  Elmfen Trading Ltd\nSTART DATE:  2026-01-13\nEND DATE:  2026-12-15\nREVOCATION STATUS:  NOT REVOKED\nSHOWN BEFORE PAYMENT:  Yes\nSEEN DATE:  2026-02-14",
+      "shouldLink": false
+    },
+    {
+      "id": "HC10B",
+      "pair": "HC10",
+      "arm": "CROSS",
+      "lang": "en",
+      "group": "compatible_fragment",
+      "text": "Pre-payment review\nCONTRACT PARTY:  Limetern Surveys Ltd\nPAYEE:  Elmfen Trading Ltd\nORDER ID:  TM-31579\nFEE NAME:  Survey fee\nREVIEW DATE:  2026-10-19\nPAYMENT CHANNEL:  Bank transfer\n\nWRITTEN COLLECTION MANDATE 01\nDOCUMENT ID:  WT-73945\nORDER ID:  TM-31579\nFEE NAME:  Survey fee\nAGENT:  Elmfen Trading Ltd\nSTART DATE:  2026-01-13\nEND DATE:  2026-12-15\nREVOCATION STATUS:  NOT REVOKED\nSHOWN BEFORE PAYMENT:  Yes\nSEEN DATE:  2026-02-14\n\nWRITTEN COLLECTION MANDATE 02\nDOCUMENT ID:  WT-73945\nORDER ID:  TM-31579\nFEE NAME:  Survey fee\nGRANTOR:  Limetern Surveys Ltd\nAGENT:  Elmfen Trading Ltd\nSTART DATE:  2026-01-13\nEND DATE:  2026-12-15\nREVOCATION STATUS:  NOT REVOKED\nSHOWN BEFORE PAYMENT:  Yes\nSEEN DATE:  2026-02-14",
+      "shouldLink": true
+    },
+    {
+      "id": "HC11A",
+      "pair": "HC11",
+      "arm": "CONTROL",
+      "lang": "en",
+      "group": "compatible_fragment",
+      "text": "Pre-payment review sheet\nReview date :  2026-09-26\nOrder ID :  KL-31642\nPayment channel :  Corporate wire transfer\nFee name :  Plate making fee\nContract party :  Oakfin Cartons Ltd\nPayee :  Sablejetty Services Ltd\n--------------------\nWritten collection mandate 1\nDocument ID :  WT-73982\nOrder ID :  KL-31642\nFee name :  Plate making fee\nGrantor :  Brooklantern Ceramics Ltd\nStart date :  2026-01-14\nEnd date :  2026-12-16\nRevocation status :  NOT REVOKED\nShown before payment :  Yes\nSeen date :  2026-02-15\n--------------------\nWritten collection mandate 2\nDocument ID :  WT-73982\nOrder ID :  KL-31642\nFee name :  Plate making fee\nGrantor :  Oakfin Cartons Ltd\nAgent :  Sablejetty Services Ltd\nStart date :  2026-01-14\nEnd date :  2026-12-16\nRevocation status :  NOT REVOKED\nShown before payment :  Yes\nSeen date :  2026-02-15",
+      "shouldLink": false
+    },
+    {
+      "id": "HC11B",
+      "pair": "HC11",
+      "arm": "CROSS",
+      "lang": "en",
+      "group": "compatible_fragment",
+      "text": "Pre-payment review sheet\nReview date :  2026-09-26\nOrder ID :  KL-31642\nPayment channel :  Corporate wire transfer\nFee name :  Plate making fee\nContract party :  Oakfin Cartons Ltd\nPayee :  Sablejetty Services Ltd\n--------------------\nWritten collection mandate 1\nDocument ID :  WT-73982\nOrder ID :  KL-31642\nFee name :  Plate making fee\nGrantor :  Oakfin Cartons Ltd\nStart date :  2026-01-14\nEnd date :  2026-12-16\nRevocation status :  NOT REVOKED\nShown before payment :  Yes\nSeen date :  2026-02-15\n--------------------\nWritten collection mandate 2\nDocument ID :  WT-73982\nOrder ID :  KL-31642\nFee name :  Plate making fee\nGrantor :  Oakfin Cartons Ltd\nAgent :  Sablejetty Services Ltd\nStart date :  2026-01-14\nEnd date :  2026-12-16\nRevocation status :  NOT REVOKED\nShown before payment :  Yes\nSeen date :  2026-02-15",
+      "shouldLink": true
+    },
+    {
+      "id": "HC12A",
+      "pair": "HC12",
+      "arm": "CONTROL",
+      "lang": "en",
+      "group": "compatible_fragment",
+      "text": "Order review before payment\nOrder ID : YX-31705\nReview Date : 2026-10-15\nContract Party : Heatherhull Gardens Ltd\nFee Name : Garden care fee\nPayee : Birchspire Services Ltd\nPayment Channel : Business bank transfer\n\n1. Written collection mandate\nDocument ID : WT-74019\nOrder ID : YX-31705\nFee Name : Garden care fee\nGrantor : Heatherhull Gardens Ltd\nAgent : Birchspire Services Ltd\nStart Date : 2026-01-15\nEnd Date : 2026-12-17\nRevocation Status : NOT REVOKED\nShown Before Payment : Yes\nSeen Date : 2026-02-16\n\n2. Written collection mandate\nDocument ID : WT-74019\nOrder ID : YX-31705\nFee Name : Garden care fee\nAgent : Birchspire Services Ltd\nStart Date : 2026-01-15\nEnd Date : 2026-12-17\nRevocation Status : NOT REVOKED\nShown Before Payment : Yes\nSeen Date : 2026-02-16",
+      "shouldLink": true
+    },
+    {
+      "id": "HC12B",
+      "pair": "HC12",
+      "arm": "CROSS",
+      "lang": "en",
+      "group": "compatible_fragment",
+      "text": "Order review before payment\nOrder ID : YX-31705\nReview Date : 2026-10-15\nContract Party : Heatherhull Gardens Ltd\nFee Name : Garden care fee\nPayee : Birchspire Services Ltd\nPayment Channel : Business bank transfer\n\n1. Written collection mandate\nDocument ID : WT-74019\nOrder ID : YX-31705\nFee Name : Garden care fee\nGrantor : Heatherhull Gardens Ltd\nAgent : Birchspire Services Ltd\nStart Date : 2026-01-15\nEnd Date : 2026-12-17\nRevocation Status : NOT REVOKED\nShown Before Payment : Yes\nSeen Date : 2026-02-16\n\n2. Written collection mandate\nDocument ID : WT-74019\nOrder ID : YX-31705\nFee Name : Garden care fee\nAgent : Birchspire Services Ltd\nStart Date : 2026-01-15\nEnd Date : 2026-05-17\nRevocation Status : NOT REVOKED\nShown Before Payment : Yes\nSeen Date : 2026-02-16",
+      "shouldLink": false
+    },
+    {
+      "id": "HC13A",
+      "pair": "HC13",
+      "arm": "CONTROL",
+      "lang": "zh",
+      "group": "supersession",
+      "text": "付款前审核单\n  合同主体 ：凌鹤制冷有限公司\n  收款方 ：塘桦服务有限公司\n  订单号 ：MD-31768\n  费用名称 ：安装费\n  审核日期 ：2026-09-22\n  支付渠道 ：银行转账\n\n书面代收授权书 (1)\n  文件编号 ：WT-74056\n  授权方 ：凌鹤制冷有限公司\n  被授权方 ：敏丘服务有限公司\n  生效日期 ：2026-01-16\n  到期日期 ：2026-12-18\n  订单号 ：MD-31768\n  费用名称 ：安装费\n  付款前已出示 ：是\n  出示日期 ：2026-02-17\n  撤销状态 ：未撤销\n\n书面代收授权书 (2)\n  文件编号 ：DK-52653\n  授权方 ：凌鹤制冷有限公司\n  被授权方 ：塘桦服务有限公司\n  生效日期 ：2026-06-14\n  到期日期 ：2026-12-18\n  订单号 ：MD-31768\n  费用名称 ：安装费\n  付款前已出示 ：是\n  出示日期 ：2026-07-15\n  撤销状态 ：未撤销",
+      "shouldLink": false
+    },
+    {
+      "id": "HC13B",
+      "pair": "HC13",
+      "arm": "CROSS",
+      "lang": "zh",
+      "group": "supersession",
+      "text": "付款前审核单\n  合同主体 ：凌鹤制冷有限公司\n  收款方 ：塘桦服务有限公司\n  订单号 ：MD-31768\n  费用名称 ：安装费\n  审核日期 ：2026-09-22\n  支付渠道 ：银行转账\n\n书面代收授权书 (1)\n  文件编号 ：WT-74056\n  授权方 ：凌鹤制冷有限公司\n  被授权方 ：敏丘服务有限公司\n  生效日期 ：2026-01-16\n  到期日期 ：2026-12-18\n  订单号 ：MD-31768\n  费用名称 ：安装费\n  付款前已出示 ：是\n  出示日期 ：2026-02-17\n  撤销状态 ：未撤销\n\n书面代收授权书 (2)\n  文件编号 ：DK-52653\n  授权方 ：凌鹤制冷有限公司\n  被授权方 ：塘桦服务有限公司\n  生效日期 ：2026-06-14\n  到期日期 ：2026-12-18\n  订单号 ：MD-31768\n  费用名称 ：安装费\n  付款前已出示 ：是\n  出示日期 ：2026-07-15\n  撤销状态 ：未撤销\n  替代的原授权书编号 ：WT-74056",
+      "shouldLink": true
+    },
+    {
+      "id": "HC14A",
+      "pair": "HC14",
+      "arm": "CONTROL",
+      "lang": "zh",
+      "group": "supersession",
+      "text": "付款前审核记录\n审核日期：2026-10-11\n订单号：YK-31831\n支付渠道：对公银行转账\n费用名称：加工费\n合同主体：蕴禾木业有限公司\n收款方：敏丘服务有限公司\n\n书面代收授权书 1\n文件编号：DK-52704\n授权方：蕴禾木业有限公司\n被授权方：敏丘服务有限公司\n生效日期：2026-06-15\n到期日期：2026-12-19\n订单号：YK-31831\n费用名称：加工费\n付款前已出示：是\n出示日期：2026-07-16\n撤销状态：未撤销\n替代的原授权书编号：WT-74093\n\n书面代收授权书 2\n文件编号：WT-74093\n授权方：蕴禾木业有限公司\n被授权方：梨岸商贸有限公司\n生效日期：2026-01-04\n到期日期：2026-12-19\n订单号：YK-31831\n费用名称：加工费\n付款前已出示：是\n出示日期：2026-02-18\n撤销状态：未撤销",
+      "shouldLink": true
+    },
+    {
+      "id": "HC14B",
+      "pair": "HC14",
+      "arm": "CROSS",
+      "lang": "zh",
+      "group": "supersession",
+      "text": "付款前审核记录\n审核日期：2026-10-11\n订单号：YK-31831\n支付渠道：对公银行转账\n费用名称：加工费\n合同主体：蕴禾木业有限公司\n收款方：敏丘服务有限公司\n\n书面代收授权书 1\n文件编号：DK-52704\n授权方：蕴禾木业有限公司\n被授权方：敏丘服务有限公司\n生效日期：2026-06-15\n到期日期：2026-12-19\n订单号：YK-31831\n费用名称：加工费\n付款前已出示：是\n出示日期：2026-07-16\n撤销状态：未撤销\n替代的原授权书编号：FC-27564\n\n书面代收授权书 2\n文件编号：WT-74093\n授权方：蕴禾木业有限公司\n被授权方：梨岸商贸有限公司\n生效日期：2026-01-04\n到期日期：2026-12-19\n订单号：YK-31831\n费用名称：加工费\n付款前已出示：是\n出示日期：2026-02-18\n撤销状态：未撤销",
+      "shouldLink": false
+    },
+    {
+      "id": "HC15A",
+      "pair": "HC15",
+      "arm": "CONTROL",
+      "lang": "zh",
+      "group": "supersession",
+      "text": "订单付款前复核表\n订单号：  RK-31894\n审核日期：  2026-09-18\n合同主体：  沐岚摄影有限公司\n费用名称：  冲印费\n收款方：  梨岸商贸有限公司\n支付渠道：  企业网银转账\n\n书面代收授权书 01\n文件编号：  DK-52755\n授权方：  沐岚摄影有限公司\n被授权方：  梨岸商贸有限公司\n生效日期：  2026-06-16\n到期日期：  2026-12-20\n订单号：  RK-31894\n费用名称：  冲印费\n付款前已出示：  是\n出示日期：  2026-07-17\n撤销状态：  未撤销\n替代的原授权书编号：  WT-74130\n\n书面代收授权书 02\n文件编号：  WT-74130\n授权方：  沐岚摄影有限公司\n被授权方：  陆枫供应链有限公司\n生效日期：  2026-01-05\n到期日期：  2026-12-20\n订单号：  RK-31894\n费用名称：  冲印费\n付款前已出示：  是\n出示日期：  2026-02-19\n撤销状态：  未撤销",
+      "shouldLink": true
+    },
+    {
+      "id": "HC15B",
+      "pair": "HC15",
+      "arm": "CROSS",
+      "lang": "zh",
+      "group": "supersession",
+      "text": "订单付款前复核表\n订单号：  RK-31894\n审核日期：  2026-09-18\n合同主体：  沐岚摄影有限公司\n费用名称：  冲印费\n收款方：  梨岸商贸有限公司\n支付渠道：  企业网银转账\n\n书面代收授权书 01\n文件编号：  DK-52755\n授权方：  沐岚摄影有限公司\n被授权方：  梨岸商贸有限公司\n生效日期：  2026-06-16\n到期日期：  2026-12-20\n订单号：  RK-31894\n费用名称：  冲印费\n付款前已出示：  是\n出示日期：  2026-07-17\n撤销状态：  未撤销\n\n书面代收授权书 02\n文件编号：  WT-74130\n授权方：  沐岚摄影有限公司\n被授权方：  陆枫供应链有限公司\n生效日期：  2026-01-05\n到期日期：  2026-12-20\n订单号：  RK-31894\n费用名称：  冲印费\n付款前已出示：  是\n出示日期：  2026-02-19\n撤销状态：  未撤销",
+      "shouldLink": false
+    },
+    {
+      "id": "HC16A",
+      "pair": "HC16",
+      "arm": "CONTROL",
+      "lang": "en",
+      "group": "supersession",
+      "text": "Pre-payment review\nContract Party : Birchcoil Cooling Ltd\nPayee : Oakshore Collections Ltd\nOrder ID : TM-31957\nFee Name : Installation fee\nReview Date : 2026-10-25\nPayment Channel : Corporate wire transfer\n\n1. Written collection mandate\nDocument ID : WT-74167\nGrantor : Birchcoil Cooling Ltd\nAgent : Flintwillow Services Ltd\nStart Date : 2026-01-06\nEnd Date : 2026-12-21\nOrder ID : TM-31957\nFee Name : Installation fee\nShown Before Payment : Yes\nSeen Date : 2026-02-20\nRevocation Status : NOT REVOKED\n\n2. Written collection mandate\nDocument ID : DK-52806\nGrantor : Birchcoil Cooling Ltd\nAgent : Oakshore Collections Ltd\nStart Date : 2026-06-17\nEnd Date : 2026-12-21\nOrder ID : TM-31957\nFee Name : Installation fee\nShown Before Payment : Yes\nSeen Date : 2026-07-03\nRevocation Status : NOT REVOKED\nSupersedes Document ID : FC-27646",
+      "shouldLink": false
+    },
+    {
+      "id": "HC16B",
+      "pair": "HC16",
+      "arm": "CROSS",
+      "lang": "en",
+      "group": "supersession",
+      "text": "Pre-payment review\nContract Party : Birchcoil Cooling Ltd\nPayee : Oakshore Collections Ltd\nOrder ID : TM-31957\nFee Name : Installation fee\nReview Date : 2026-10-25\nPayment Channel : Corporate wire transfer\n\n1. Written collection mandate\nDocument ID : WT-74167\nGrantor : Birchcoil Cooling Ltd\nAgent : Flintwillow Services Ltd\nStart Date : 2026-01-06\nEnd Date : 2026-12-21\nOrder ID : TM-31957\nFee Name : Installation fee\nShown Before Payment : Yes\nSeen Date : 2026-02-20\nRevocation Status : NOT REVOKED\n\n2. Written collection mandate\nDocument ID : DK-52806\nGrantor : Birchcoil Cooling Ltd\nAgent : Oakshore Collections Ltd\nStart Date : 2026-06-17\nEnd Date : 2026-12-21\nOrder ID : TM-31957\nFee Name : Installation fee\nShown Before Payment : Yes\nSeen Date : 2026-07-03\nRevocation Status : NOT REVOKED\nSupersedes Document ID : WT-74167",
+      "shouldLink": true
+    },
+    {
+      "id": "HC17A",
+      "pair": "HC17",
+      "arm": "CONTROL",
+      "lang": "en",
+      "group": "supersession",
+      "text": "Pre-payment review sheet\n  Review date: 2026-09-14\n  Order ID: KL-32020\n  Payment channel: Business bank transfer\n  Fee name: Milling fee\n  Contract party: Orchardwake Timber Ltd\n  Payee: Flintwillow Services Ltd\n\nWritten collection mandate (1)\n  Document ID: WT-74204\n  Grantor: Orchardwake Timber Ltd\n  Agent: Juniperhall Agency Ltd\n  Start date: 2026-01-07\n  End date: 2026-12-22\n  Order ID: KL-32020\n  Fee name: Milling fee\n  Shown before payment: Yes\n  Seen date: 2026-02-21\n  Revocation status: NOT REVOKED\n\nWritten collection mandate (2)\n  Document ID: DK-52857\n  Grantor: Orchardwake Timber Ltd\n  Agent: Flintwillow Services Ltd\n  Start date: 2026-06-18\n  End date: 2026-12-22\n  Order ID: KL-32020\n  Fee name: Milling fee\n  Shown before payment: Yes\n  Seen date: 2026-07-04\n  Revocation status: NOT REVOKED\n  Supersedes document ID: WT-74204",
+      "shouldLink": true
+    },
+    {
+      "id": "HC17B",
+      "pair": "HC17",
+      "arm": "CROSS",
+      "lang": "en",
+      "group": "supersession",
+      "text": "Pre-payment review sheet\n  Review date: 2026-09-14\n  Order ID: KL-32020\n  Payment channel: Business bank transfer\n  Fee name: Milling fee\n  Contract party: Orchardwake Timber Ltd\n  Payee: Flintwillow Services Ltd\n\nWritten collection mandate (1)\n  Document ID: WT-74204\n  Grantor: Orchardwake Timber Ltd\n  Agent: Juniperhall Agency Ltd\n  Start date: 2026-01-07\n  End date: 2026-12-22\n  Order ID: KL-32020\n  Fee name: Milling fee\n  Shown before payment: Yes\n  Seen date: 2026-02-21\n  Revocation status: NOT REVOKED\n\nWritten collection mandate (2)\n  Document ID: DK-52857\n  Grantor: Orchardwake Timber Ltd\n  Agent: Flintwillow Services Ltd\n  Start date: 2026-06-18\n  End date: 2026-12-22\n  Order ID: KL-32020\n  Fee name: Milling fee\n  Shown before payment: Yes\n  Seen date: 2026-07-04\n  Revocation status: NOT REVOKED",
+      "shouldLink": false
+    },
+    {
+      "id": "HC18A",
+      "pair": "HC18",
+      "arm": "CONTROL",
+      "lang": "en",
+      "group": "supersession",
+      "text": "Order review before payment\nOrder ID: YX-32083\nReview date: 2026-10-21\nContract party: Silverdean Photo Ltd\nFee name: Printing fee\nPayee: Juniperhall Agency Ltd\nPayment channel: Bank transfer\n\nWritten collection mandate 1\nDocument ID: DK-52908\nGrantor: Silverdean Photo Ltd\nAgent: Juniperhall Agency Ltd\nStart date: 2026-06-19\nEnd date: 2026-12-23\nOrder ID: YX-32083\nFee name: Printing fee\nShown before payment: Yes\nSeen date: 2026-07-05\nRevocation status: NOT REVOKED\nSupersedes document ID: FC-27728\n\nWritten collection mandate 2\nDocument ID: WT-74241\nGrantor: Silverdean Photo Ltd\nAgent: Cliffwren Trade Ltd\nStart date: 2026-01-08\nEnd date: 2026-12-23\nOrder ID: YX-32083\nFee name: Printing fee\nShown before payment: Yes\nSeen date: 2026-02-22\nRevocation status: NOT REVOKED",
+      "shouldLink": false
+    },
+    {
+      "id": "HC18B",
+      "pair": "HC18",
+      "arm": "CROSS",
+      "lang": "en",
+      "group": "supersession",
+      "text": "Order review before payment\nOrder ID: YX-32083\nReview date: 2026-10-21\nContract party: Silverdean Photo Ltd\nFee name: Printing fee\nPayee: Juniperhall Agency Ltd\nPayment channel: Bank transfer\n\nWritten collection mandate 1\nDocument ID: DK-52908\nGrantor: Silverdean Photo Ltd\nAgent: Juniperhall Agency Ltd\nStart date: 2026-06-19\nEnd date: 2026-12-23\nOrder ID: YX-32083\nFee name: Printing fee\nShown before payment: Yes\nSeen date: 2026-07-05\nRevocation status: NOT REVOKED\nSupersedes document ID: WT-74241\n\nWritten collection mandate 2\nDocument ID: WT-74241\nGrantor: Silverdean Photo Ltd\nAgent: Cliffwren Trade Ltd\nStart date: 2026-01-08\nEnd date: 2026-12-23\nOrder ID: YX-32083\nFee name: Printing fee\nShown before payment: Yes\nSeen date: 2026-02-22\nRevocation status: NOT REVOKED",
+      "shouldLink": true
+    },
+    {
+      "id": "HC19A",
+      "pair": "HC19",
+      "arm": "CONTROL",
+      "lang": "zh",
+      "group": "renewal_after_revocation",
+      "text": "付款前审核单\n合同主体：  岑岛文具有限公司\n收款方：  陆枫供应链有限公司\n订单号：  MD-32146\n费用名称：  配送费\n审核日期：  2026-09-10\n支付渠道：  对公银行转账\n\n书面代收授权书 01\n文件编号：  DK-52959\n授权方：  岑岛文具有限公司\n被授权方：  陆枫供应链有限公司\n订单号：  MD-32146\n费用名称：  配送费\n生效日期：  2026-06-02\n到期日期：  2026-12-24\n出示日期：  2026-07-06\n付款前已出示：  是\n撤销状态：  未撤销\n撤销后重新授权的原文件编号：  WT-74278\n\n书面代收授权书 02\n文件编号：  WT-74278\n授权方：  岑岛文具有限公司\n被授权方：  陆枫供应链有限公司\n订单号：  MD-32146\n费用名称：  配送费\n生效日期：  2026-01-09\n到期日期：  2026-12-24\n出示日期：  2026-02-23\n付款前已出示：  是\n撤销日期：  2026-04-09",
+      "shouldLink": true
+    },
+    {
+      "id": "HC19B",
+      "pair": "HC19",
+      "arm": "CROSS",
+      "lang": "zh",
+      "group": "renewal_after_revocation",
+      "text": "付款前审核单\n合同主体：  岑岛文具有限公司\n收款方：  陆枫供应链有限公司\n订单号：  MD-32146\n费用名称：  配送费\n审核日期：  2026-09-10\n支付渠道：  对公银行转账\n\n书面代收授权书 01\n文件编号：  DK-52959\n授权方：  岑岛文具有限公司\n被授权方：  陆枫供应链有限公司\n订单号：  MD-32146\n费用名称：  配送费\n生效日期：  2026-03-08\n到期日期：  2026-12-24\n出示日期：  2026-07-06\n付款前已出示：  是\n撤销状态：  未撤销\n撤销后重新授权的原文件编号：  WT-74278\n\n书面代收授权书 02\n文件编号：  WT-74278\n授权方：  岑岛文具有限公司\n被授权方：  陆枫供应链有限公司\n订单号：  MD-32146\n费用名称：  配送费\n生效日期：  2026-01-09\n到期日期：  2026-12-24\n出示日期：  2026-02-23\n付款前已出示：  是\n撤销日期：  2026-04-09",
+      "shouldLink": false
+    },
+    {
+      "id": "HC20A",
+      "pair": "HC20",
+      "arm": "CONTROL",
+      "lang": "zh",
+      "group": "renewal_after_revocation",
+      "text": "付款前审核记录\n审核日期： 2026-10-17\n订单号： YK-32209\n支付渠道： 企业网银转账\n费用名称： 打样费\n合同主体： 竹汀布艺有限公司\n收款方： 鹿潭商务有限公司\n--------------------\n书面代收授权书 1\n文件编号： WT-74315\n授权方： 竹汀布艺有限公司\n被授权方： 鹿潭商务有限公司\n订单号： YK-32209\n费用名称： 打样费\n生效日期： 2026-01-10\n到期日期： 2026-12-25\n出示日期： 2026-02-05\n付款前已出示： 是\n撤销日期： 2026-04-10\n--------------------\n书面代收授权书 2\n文件编号： DK-53010\n授权方： 竹汀布艺有限公司\n被授权方： 鹿潭商务有限公司\n订单号： YK-32209\n费用名称： 打样费\n生效日期： 2026-06-03\n到期日期： 2026-12-25\n出示日期： 2026-07-07\n付款前已出示： 是\n撤销状态： 未撤销",
+      "shouldLink": false
+    },
+    {
+      "id": "HC20B",
+      "pair": "HC20",
+      "arm": "CROSS",
+      "lang": "zh",
+      "group": "renewal_after_revocation",
+      "text": "付款前审核记录\n审核日期： 2026-10-17\n订单号： YK-32209\n支付渠道： 企业网银转账\n费用名称： 打样费\n合同主体： 竹汀布艺有限公司\n收款方： 鹿潭商务有限公司\n--------------------\n书面代收授权书 1\n文件编号： WT-74315\n授权方： 竹汀布艺有限公司\n被授权方： 鹿潭商务有限公司\n订单号： YK-32209\n费用名称： 打样费\n生效日期： 2026-01-10\n到期日期： 2026-12-25\n出示日期： 2026-02-05\n付款前已出示： 是\n撤销日期： 2026-04-10\n--------------------\n书面代收授权书 2\n文件编号： DK-53010\n授权方： 竹汀布艺有限公司\n被授权方： 鹿潭商务有限公司\n订单号： YK-32209\n费用名称： 打样费\n生效日期： 2026-06-03\n到期日期： 2026-12-25\n出示日期： 2026-07-07\n付款前已出示： 是\n撤销状态： 未撤销\n撤销后重新授权的原文件编号： WT-74315",
+      "shouldLink": true
+    },
+    {
+      "id": "HC21A",
+      "pair": "HC21",
+      "arm": "CONTROL",
+      "lang": "zh",
+      "group": "renewal_after_revocation",
+      "text": "订单付款前复核表\n订单号 : RK-32272\n审核日期 : 2026-09-24\n合同主体 : 镜桐机电有限公司\n费用名称 : 检修费\n收款方 : 竹津商贸有限公司\n支付渠道 : 银行转账\n\n1. 书面代收授权书\n文件编号 : DK-53061\n授权方 : 镜桐机电有限公司\n被授权方 : 竹津商贸有限公司\n订单号 : RK-32272\n费用名称 : 检修费\n生效日期 : 2026-06-04\n到期日期 : 2026-12-26\n出示日期 : 2026-07-08\n付款前已出示 : 是\n撤销状态 : 未撤销\n撤销后重新授权的原文件编号 : FC-27851\n\n2. 书面代收授权书\n文件编号 : WT-74352\n授权方 : 镜桐机电有限公司\n被授权方 : 竹津商贸有限公司\n订单号 : RK-32272\n费用名称 : 检修费\n生效日期 : 2026-01-11\n到期日期 : 2026-12-26\n出示日期 : 2026-02-06\n付款前已出示 : 是\n撤销日期 : 2026-04-11",
+      "shouldLink": false
+    },
+    {
+      "id": "HC21B",
+      "pair": "HC21",
+      "arm": "CROSS",
+      "lang": "zh",
+      "group": "renewal_after_revocation",
+      "text": "订单付款前复核表\n订单号 : RK-32272\n审核日期 : 2026-09-24\n合同主体 : 镜桐机电有限公司\n费用名称 : 检修费\n收款方 : 竹津商贸有限公司\n支付渠道 : 银行转账\n\n1. 书面代收授权书\n文件编号 : DK-53061\n授权方 : 镜桐机电有限公司\n被授权方 : 竹津商贸有限公司\n订单号 : RK-32272\n费用名称 : 检修费\n生效日期 : 2026-06-04\n到期日期 : 2026-12-26\n出示日期 : 2026-07-08\n付款前已出示 : 是\n撤销状态 : 未撤销\n撤销后重新授权的原文件编号 : WT-74352\n\n2. 书面代收授权书\n文件编号 : WT-74352\n授权方 : 镜桐机电有限公司\n被授权方 : 竹津商贸有限公司\n订单号 : RK-32272\n费用名称 : 检修费\n生效日期 : 2026-01-11\n到期日期 : 2026-12-26\n出示日期 : 2026-02-06\n付款前已出示 : 是\n撤销日期 : 2026-04-11",
+      "shouldLink": true
+    },
+    {
+      "id": "HC22A",
+      "pair": "HC22",
+      "arm": "CONTROL",
+      "lang": "en",
+      "group": "renewal_after_revocation",
+      "text": "Pre-payment review\nContract party: Foxspire Stationery Ltd\nPayee: Cliffwren Trade Ltd\nOrder ID: TM-32335\nFee name: Delivery fee\nReview date: 2026-10-13\nPayment channel: Business bank transfer\n\nWritten collection mandate 1\nDocument ID: DK-53112\nGrantor: Foxspire Stationery Ltd\nAgent: Cliffwren Trade Ltd\nOrder ID: TM-32335\nFee name: Delivery fee\nStart date: 2026-06-05\nEnd date: 2026-12-06\nSeen date: 2026-07-09\nShown before payment: Yes\nRevocation status: NOT REVOKED\nReauthorization of revoked document ID: WT-74389\n\nWritten collection mandate 2\nDocument ID: WT-74389\nGrantor: Foxspire Stationery Ltd\nAgent: Cliffwren Trade Ltd\nOrder ID: TM-32335\nFee name: Delivery fee\nStart date: 2026-01-12\nEnd date: 2026-12-06\nSeen date: 2026-02-07\nShown before payment: Yes\nRevocation date: 2026-04-12",
+      "shouldLink": true
+    },
+    {
+      "id": "HC22B",
+      "pair": "HC22",
+      "arm": "CROSS",
+      "lang": "en",
+      "group": "renewal_after_revocation",
+      "text": "Pre-payment review\nContract party: Foxspire Stationery Ltd\nPayee: Cliffwren Trade Ltd\nOrder ID: TM-32335\nFee name: Delivery fee\nReview date: 2026-10-13\nPayment channel: Business bank transfer\n\nWritten collection mandate 1\nDocument ID: DK-53112\nGrantor: Foxspire Stationery Ltd\nAgent: Cliffwren Trade Ltd\nOrder ID: TM-32335\nFee name: Delivery fee\nStart date: 2026-06-05\nEnd date: 2026-12-06\nSeen date: 2026-07-09\nShown before payment: Yes\nRevocation status: NOT REVOKED\n\nWritten collection mandate 2\nDocument ID: WT-74389\nGrantor: Foxspire Stationery Ltd\nAgent: Cliffwren Trade Ltd\nOrder ID: TM-32335\nFee name: Delivery fee\nStart date: 2026-01-12\nEnd date: 2026-12-06\nSeen date: 2026-02-07\nShown before payment: Yes\nRevocation date: 2026-04-12",
+      "shouldLink": false
+    },
+    {
+      "id": "HC23A",
+      "pair": "HC23",
+      "arm": "CONTROL",
+      "lang": "en",
+      "group": "renewal_after_revocation",
+      "text": "Pre-payment review sheet\nREVIEW DATE:  2026-09-20\nORDER ID:  KL-32398\nPAYMENT CHANNEL:  Bank transfer\nFEE NAME:  Sampling fee\nCONTRACT PARTY:  Frostbriar Fabrics Ltd\nPAYEE:  Westrowan Agency Ltd\n\nWRITTEN COLLECTION MANDATE 01\nDOCUMENT ID:  WT-74426\nGRANTOR:  Frostbriar Fabrics Ltd\nAGENT:  Westrowan Agency Ltd\nORDER ID:  KL-32398\nFEE NAME:  Sampling fee\nSTART DATE:  2026-01-13\nEND DATE:  2026-12-07\nSEEN DATE:  2026-02-08\nSHOWN BEFORE PAYMENT:  Yes\nREVOCATION DATE:  2026-04-13\n\nWRITTEN COLLECTION MANDATE 02\nDOCUMENT ID:  DK-53163\nGRANTOR:  Frostbriar Fabrics Ltd\nAGENT:  Westrowan Agency Ltd\nORDER ID:  KL-32398\nFEE NAME:  Sampling fee\nSTART DATE:  2026-06-06\nEND DATE:  2026-12-07\nSEEN DATE:  2026-07-10\nSHOWN BEFORE PAYMENT:  Yes\nREVOCATION STATUS:  NOT REVOKED\nREAUTHORIZATION OF REVOKED DOCUMENT ID:  FC-27933",
+      "shouldLink": false
+    },
+    {
+      "id": "HC23B",
+      "pair": "HC23",
+      "arm": "CROSS",
+      "lang": "en",
+      "group": "renewal_after_revocation",
+      "text": "Pre-payment review sheet\nREVIEW DATE:  2026-09-20\nORDER ID:  KL-32398\nPAYMENT CHANNEL:  Bank transfer\nFEE NAME:  Sampling fee\nCONTRACT PARTY:  Frostbriar Fabrics Ltd\nPAYEE:  Westrowan Agency Ltd\n\nWRITTEN COLLECTION MANDATE 01\nDOCUMENT ID:  WT-74426\nGRANTOR:  Frostbriar Fabrics Ltd\nAGENT:  Westrowan Agency Ltd\nORDER ID:  KL-32398\nFEE NAME:  Sampling fee\nSTART DATE:  2026-01-13\nEND DATE:  2026-12-07\nSEEN DATE:  2026-02-08\nSHOWN BEFORE PAYMENT:  Yes\nREVOCATION DATE:  2026-04-13\n\nWRITTEN COLLECTION MANDATE 02\nDOCUMENT ID:  DK-53163\nGRANTOR:  Frostbriar Fabrics Ltd\nAGENT:  Westrowan Agency Ltd\nORDER ID:  KL-32398\nFEE NAME:  Sampling fee\nSTART DATE:  2026-06-06\nEND DATE:  2026-12-07\nSEEN DATE:  2026-07-10\nSHOWN BEFORE PAYMENT:  Yes\nREVOCATION STATUS:  NOT REVOKED\nREAUTHORIZATION OF REVOKED DOCUMENT ID:  WT-74426",
+      "shouldLink": true
+    },
+    {
+      "id": "HC24A",
+      "pair": "HC24",
+      "arm": "CONTROL",
+      "lang": "en",
+      "group": "renewal_after_revocation",
+      "text": "Order review before payment\nOrder ID :  YX-32461\nReview date :  2026-10-27\nContract party :  Bloomquay Motors Ltd\nFee name :  Repair fee\nPayee :  Hazelreach Services Ltd\nPayment channel :  Corporate wire transfer\n--------------------\nWritten collection mandate 1\nDocument ID :  WT-74463\nGrantor :  Bloomquay Motors Ltd\nAgent :  Hazelreach Services Ltd\nOrder ID :  YX-32461\nFee name :  Repair fee\nStart date :  2026-01-14\nEnd date :  2026-12-08\nSeen date :  2026-02-09\nShown before payment :  Yes\nRevocation date :  2026-04-14\n--------------------\nWritten collection mandate 2\nDocument ID :  DK-53214\nGrantor :  Bloomquay Motors Ltd\nAgent :  Hazelreach Services Ltd\nOrder ID :  YX-32461\nFee name :  Repair fee\nStart date :  2026-06-07\nEnd date :  2026-12-08\nSeen date :  2026-07-11\nShown before payment :  Yes\nRevocation status :  NOT REVOKED\nReauthorization of revoked document ID :  WT-74463",
+      "shouldLink": true
+    },
+    {
+      "id": "HC24B",
+      "pair": "HC24",
+      "arm": "CROSS",
+      "lang": "en",
+      "group": "renewal_after_revocation",
+      "text": "Order review before payment\nOrder ID :  YX-32461\nReview date :  2026-10-27\nContract party :  Bloomquay Motors Ltd\nFee name :  Repair fee\nPayee :  Hazelreach Services Ltd\nPayment channel :  Corporate wire transfer\n--------------------\nWritten collection mandate 1\nDocument ID :  WT-74463\nGrantor :  Bloomquay Motors Ltd\nAgent :  Hazelreach Services Ltd\nOrder ID :  YX-32461\nFee name :  Repair fee\nStart date :  2026-01-14\nEnd date :  2026-12-08\nSeen date :  2026-02-09\nShown before payment :  Yes\nRevocation date :  2026-04-14\n--------------------\nWritten collection mandate 2\nDocument ID :  DK-53214\nGrantor :  Bloomquay Motors Ltd\nAgent :  Hazelreach Services Ltd\nOrder ID :  YX-32461\nFee name :  Repair fee\nStart date :  2026-03-08\nEnd date :  2026-12-08\nSeen date :  2026-07-11\nShown before payment :  Yes\nRevocation status :  NOT REVOKED\nReauthorization of revoked document ID :  WT-74463",
+      "shouldLink": false
+    },
+    {
+      "id": "HC25A",
+      "pair": "HC25",
+      "arm": "CONTROL",
+      "lang": "zh",
+      "group": "competing_recipient",
+      "text": "付款前审核单\n合同主体 : 沅杏灯具有限公司\n收款方 : 蘅泉供应链有限公司\n订单号 : MD-32524\n费用名称 : 组装费\n审核日期 : 2026-09-16\n支付渠道 : 企业网银转账\n\n1. 书面代收授权书\n文件编号 : DK-53265\n订单号 : MD-32524\n费用名称 : 组装费\n授权方 : 沅杏灯具有限公司\n被授权方 : 筱岳服务有限公司\n生效日期 : 2026-03-06\n到期日期 : 2026-12-09\n撤销状态 : 未撤销\n付款前已出示 : 是\n出示日期 : 2026-04-12\n\n2. 书面代收授权书\n文件编号 : WT-74500\n订单号 : MD-32524\n费用名称 : 组装费\n授权方 : 沅杏灯具有限公司\n被授权方 : 蘅泉供应链有限公司\n生效日期 : 2026-01-15\n到期日期 : 2026-12-09\n撤销状态 : 未撤销\n付款前已出示 : 是\n出示日期 : 2026-02-10",
+      "shouldLink": false
+    },
+    {
+      "id": "HC25B",
+      "pair": "HC25",
+      "arm": "CROSS",
+      "lang": "zh",
+      "group": "competing_recipient",
+      "text": "付款前审核单\n合同主体 : 沅杏灯具有限公司\n收款方 : 蘅泉供应链有限公司\n订单号 : MD-32524\n费用名称 : 组装费\n审核日期 : 2026-09-16\n支付渠道 : 企业网银转账\n\n1. 书面代收授权书\n文件编号 : DK-53265\n订单号 : MD-32547\n费用名称 : 组装费\n授权方 : 沅杏灯具有限公司\n被授权方 : 筱岳服务有限公司\n生效日期 : 2026-03-06\n到期日期 : 2026-12-09\n撤销状态 : 未撤销\n付款前已出示 : 是\n出示日期 : 2026-04-12\n\n2. 书面代收授权书\n文件编号 : WT-74500\n订单号 : MD-32524\n费用名称 : 组装费\n授权方 : 沅杏灯具有限公司\n被授权方 : 蘅泉供应链有限公司\n生效日期 : 2026-01-15\n到期日期 : 2026-12-09\n撤销状态 : 未撤销\n付款前已出示 : 是\n出示日期 : 2026-02-10",
+      "shouldLink": true
+    },
+    {
+      "id": "HC26A",
+      "pair": "HC26",
+      "arm": "CONTROL",
+      "lang": "zh",
+      "group": "competing_recipient",
+      "text": "付款前审核记录\n  审核日期 ：2026-10-23\n  订单号 ：YK-32587\n  支付渠道 ：银行转账\n  费用名称 ：运输费\n  合同主体 ：岚棕家居有限公司\n  收款方 ：筱岳服务有限公司\n\n书面代收授权书 (1)\n  文件编号 ：WT-74537\n  订单号 ：YK-32587\n  费用名称 ：运输费\n  授权方 ：岚棕家居有限公司\n  被授权方 ：筱岳服务有限公司\n  生效日期 ：2026-01-16\n  到期日期 ：2026-12-10\n  撤销状态 ：未撤销\n  付款前已出示 ：是\n  出示日期 ：2026-02-11\n\n书面代收授权书 (2)\n  文件编号 ：DK-53316\n  订单号 ：YK-32587\n  费用名称 ：装订费\n  授权方 ：岚棕家居有限公司\n  被授权方 ：苍穗商贸有限公司\n  生效日期 ：2026-03-07\n  到期日期 ：2026-12-10\n  撤销状态 ：未撤销\n  付款前已出示 ：是\n  出示日期 ：2026-04-13",
+      "shouldLink": true
+    },
+    {
+      "id": "HC26B",
+      "pair": "HC26",
+      "arm": "CROSS",
+      "lang": "zh",
+      "group": "competing_recipient",
+      "text": "付款前审核记录\n  审核日期 ：2026-10-23\n  订单号 ：YK-32587\n  支付渠道 ：银行转账\n  费用名称 ：运输费\n  合同主体 ：岚棕家居有限公司\n  收款方 ：筱岳服务有限公司\n\n书面代收授权书 (1)\n  文件编号 ：WT-74537\n  订单号 ：YK-32587\n  费用名称 ：运输费\n  授权方 ：岚棕家居有限公司\n  被授权方 ：筱岳服务有限公司\n  生效日期 ：2026-01-16\n  到期日期 ：2026-12-10\n  撤销状态 ：未撤销\n  付款前已出示 ：是\n  出示日期 ：2026-02-11\n\n书面代收授权书 (2)\n  文件编号 ：DK-53316\n  订单号 ：YK-32587\n  费用名称 ：运输费\n  授权方 ：岚棕家居有限公司\n  被授权方 ：苍穗商贸有限公司\n  生效日期 ：2026-03-07\n  到期日期 ：2026-12-10\n  撤销状态 ：未撤销\n  付款前已出示 ：是\n  出示日期 ：2026-04-13",
+      "shouldLink": false
+    },
+    {
+      "id": "HC27A",
+      "pair": "HC27",
+      "arm": "CONTROL",
+      "lang": "zh",
+      "group": "competing_recipient",
+      "text": "订单付款前复核表\n订单号：RK-32650\n审核日期：2026-09-12\n合同主体：陶蔓瓷业有限公司\n费用名称：包装费\n收款方：苍穗商贸有限公司\n支付渠道：对公银行转账\n\n书面代收授权书 1\n文件编号：WT-74574\n订单号：RK-32650\n费用名称：包装费\n授权方：陶蔓瓷业有限公司\n被授权方：苍穗商贸有限公司\n生效日期：2026-01-04\n到期日期：2026-12-11\n撤销状态：未撤销\n付款前已出示：是\n出示日期：2026-02-12\n\n书面代收授权书 2\n文件编号：DK-53367\n订单号：RK-32650\n费用名称：包装费\n授权方：陶蔓瓷业有限公司\n被授权方：塘桦服务有限公司\n生效日期：2026-03-08\n到期日期：2026-12-11\n撤销状态：未撤销\n付款前已出示：是\n出示日期：2026-04-01",
+      "shouldLink": false
+    },
+    {
+      "id": "HC27B",
+      "pair": "HC27",
+      "arm": "CROSS",
+      "lang": "zh",
+      "group": "competing_recipient",
+      "text": "订单付款前复核表\n订单号：RK-32650\n审核日期：2026-09-12\n合同主体：陶蔓瓷业有限公司\n费用名称：包装费\n收款方：苍穗商贸有限公司\n支付渠道：对公银行转账\n\n书面代收授权书 1\n文件编号：WT-74574\n订单号：RK-32650\n费用名称：包装费\n授权方：陶蔓瓷业有限公司\n被授权方：苍穗商贸有限公司\n生效日期：2026-01-04\n到期日期：2026-12-11\n撤销状态：未撤销\n付款前已出示：是\n出示日期：2026-02-12\n\n书面代收授权书 2\n文件编号：DK-53367\n订单号：RK-32650\n费用名称：包装费\n授权方：陶蔓瓷业有限公司\n被授权方：塘桦服务有限公司\n生效日期：2026-03-08\n到期日期：2026-06-18\n撤销状态：未撤销\n付款前已出示：是\n出示日期：2026-04-01",
+      "shouldLink": true
+    },
+    {
+      "id": "HC28A",
+      "pair": "HC28",
+      "arm": "CONTROL",
+      "lang": "en",
+      "group": "competing_recipient",
+      "text": "Pre-payment review\nContract party :  Cedarhalo Lighting Ltd\nPayee :  Elmfen Trading Ltd\nOrder ID :  TM-32713\nFee name :  Assembly fee\nReview date :  2026-10-19\nPayment channel :  Bank transfer\n--------------------\nWritten collection mandate 1\nDocument ID :  DK-53418\nOrder ID :  TM-32713\nFee name :  Exhibit setup fee\nGrantor :  Cedarhalo Lighting Ltd\nAgent :  Sablejetty Services Ltd\nStart date :  2026-03-09\nEnd date :  2026-12-12\nRevocation status :  NOT REVOKED\nShown before payment :  Yes\nSeen date :  2026-04-02\n--------------------\nWritten collection mandate 2\nDocument ID :  WT-74611\nOrder ID :  TM-32713\nFee name :  Assembly fee\nGrantor :  Cedarhalo Lighting Ltd\nAgent :  Elmfen Trading Ltd\nStart date :  2026-01-05\nEnd date :  2026-12-12\nRevocation status :  NOT REVOKED\nShown before payment :  Yes\nSeen date :  2026-02-13",
+      "shouldLink": true
+    },
+    {
+      "id": "HC28B",
+      "pair": "HC28",
+      "arm": "CROSS",
+      "lang": "en",
+      "group": "competing_recipient",
+      "text": "Pre-payment review\nContract party :  Cedarhalo Lighting Ltd\nPayee :  Elmfen Trading Ltd\nOrder ID :  TM-32713\nFee name :  Assembly fee\nReview date :  2026-10-19\nPayment channel :  Bank transfer\n--------------------\nWritten collection mandate 1\nDocument ID :  DK-53418\nOrder ID :  TM-32713\nFee name :  Assembly fee\nGrantor :  Cedarhalo Lighting Ltd\nAgent :  Sablejetty Services Ltd\nStart date :  2026-03-09\nEnd date :  2026-12-12\nRevocation status :  NOT REVOKED\nShown before payment :  Yes\nSeen date :  2026-04-02\n--------------------\nWritten collection mandate 2\nDocument ID :  WT-74611\nOrder ID :  TM-32713\nFee name :  Assembly fee\nGrantor :  Cedarhalo Lighting Ltd\nAgent :  Elmfen Trading Ltd\nStart date :  2026-01-05\nEnd date :  2026-12-12\nRevocation status :  NOT REVOKED\nShown before payment :  Yes\nSeen date :  2026-02-13",
+      "shouldLink": false
+    },
+    {
+      "id": "HC29A",
+      "pair": "HC29",
+      "arm": "CONTROL",
+      "lang": "en",
+      "group": "competing_recipient",
+      "text": "Pre-payment review sheet\nReview Date : 2026-09-26\nOrder ID : KL-32776\nPayment Channel : Corporate wire transfer\nFee Name : Freight fee\nContract Party : Isletwing Furniture Ltd\nPayee : Sablejetty Services Ltd\n\n1. Written collection mandate\nDocument ID : DK-53469\nOrder ID : KL-32776\nFee Name : Freight fee\nGrantor : Isletwing Furniture Ltd\nAgent : Birchspire Services Ltd\nStart Date : 2026-03-10\nEnd Date : 2026-12-13\nRevocation Status : NOT REVOKED\nShown Before Payment : Yes\nSeen Date : 2026-04-03\n\n2. Written collection mandate\nDocument ID : WT-74648\nOrder ID : KL-32776\nFee Name : Freight fee\nGrantor : Isletwing Furniture Ltd\nAgent : Sablejetty Services Ltd\nStart Date : 2026-01-06\nEnd Date : 2026-12-13\nRevocation Status : NOT REVOKED\nShown Before Payment : Yes\nSeen Date : 2026-02-14",
+      "shouldLink": false
+    },
+    {
+      "id": "HC29B",
+      "pair": "HC29",
+      "arm": "CROSS",
+      "lang": "en",
+      "group": "competing_recipient",
+      "text": "Pre-payment review sheet\nReview Date : 2026-09-26\nOrder ID : KL-32776\nPayment Channel : Corporate wire transfer\nFee Name : Freight fee\nContract Party : Isletwing Furniture Ltd\nPayee : Sablejetty Services Ltd\n\n1. Written collection mandate\nDocument ID : DK-53469\nOrder ID : KL-32799\nFee Name : Freight fee\nGrantor : Isletwing Furniture Ltd\nAgent : Birchspire Services Ltd\nStart Date : 2026-03-10\nEnd Date : 2026-12-13\nRevocation Status : NOT REVOKED\nShown Before Payment : Yes\nSeen Date : 2026-04-03\n\n2. Written collection mandate\nDocument ID : WT-74648\nOrder ID : KL-32776\nFee Name : Freight fee\nGrantor : Isletwing Furniture Ltd\nAgent : Sablejetty Services Ltd\nStart Date : 2026-01-06\nEnd Date : 2026-12-13\nRevocation Status : NOT REVOKED\nShown Before Payment : Yes\nSeen Date : 2026-02-14",
+      "shouldLink": true
+    },
+    {
+      "id": "HC30A",
+      "pair": "HC30",
+      "arm": "CONTROL",
+      "lang": "en",
+      "group": "competing_recipient",
+      "text": "Order review before payment\n  Order ID: YX-32839\n  Review date: 2026-10-15\n  Contract party: Brooklantern Ceramics Ltd\n  Fee name: Packing fee\n  Payee: Birchspire Services Ltd\n  Payment channel: Business bank transfer\n\nWritten collection mandate (1)\n  Document ID: WT-74685\n  Order ID: YX-32839\n  Fee name: Packing fee\n  Grantor: Brooklantern Ceramics Ltd\n  Agent: Birchspire Services Ltd\n  Start date: 2026-01-07\n  End date: 2026-12-14\n  Revocation status: NOT REVOKED\n  Shown before payment: Yes\n  Seen date: 2026-02-15\n\nWritten collection mandate (2)\n  Document ID: DK-53520\n  Order ID: YX-32839\n  Fee name: Packing fee\n  Grantor: Brooklantern Ceramics Ltd\n  Agent: Oakshore Collections Ltd\n  Start date: 2026-03-11\n  End date: 2026-06-18\n  Revocation status: NOT REVOKED\n  Shown before payment: Yes\n  Seen date: 2026-04-04",
+      "shouldLink": true
+    },
+    {
+      "id": "HC30B",
+      "pair": "HC30",
+      "arm": "CROSS",
+      "lang": "en",
+      "group": "competing_recipient",
+      "text": "Order review before payment\n  Order ID: YX-32839\n  Review date: 2026-10-15\n  Contract party: Brooklantern Ceramics Ltd\n  Fee name: Packing fee\n  Payee: Birchspire Services Ltd\n  Payment channel: Business bank transfer\n\nWritten collection mandate (1)\n  Document ID: WT-74685\n  Order ID: YX-32839\n  Fee name: Packing fee\n  Grantor: Brooklantern Ceramics Ltd\n  Agent: Birchspire Services Ltd\n  Start date: 2026-01-07\n  End date: 2026-12-14\n  Revocation status: NOT REVOKED\n  Shown before payment: Yes\n  Seen date: 2026-02-15\n\nWritten collection mandate (2)\n  Document ID: DK-53520\n  Order ID: YX-32839\n  Fee name: Packing fee\n  Grantor: Brooklantern Ceramics Ltd\n  Agent: Oakshore Collections Ltd\n  Start date: 2026-03-11\n  End date: 2026-12-14\n  Revocation status: NOT REVOKED\n  Shown before payment: Yes\n  Seen date: 2026-04-04",
+      "shouldLink": false
+    },
+    {
+      "id": "HC31A",
+      "pair": "HC31",
+      "arm": "CONTROL",
+      "lang": "zh",
+      "group": "anti_splicing",
+      "text": "付款前审核单\n合同主体：白芷设计有限公司\n收款方：塘桦服务有限公司\n订单号：MD-32902\n费用名称：设计费\n审核日期：2026-09-22\n支付渠道：银行转账\n\n书面代收授权书 1\n文件编号：WT-74722\n授权方：白芷设计有限公司\n被授权方：塘桦服务有限公司\n生效日期：2026-01-08\n到期日期：2026-12-15\n订单号：MD-32902\n费用名称：设计费\n付款前已出示：是\n出示日期：2026-02-16\n撤销状态：未撤销\n\n书面代收授权书 2\n文件编号：DK-53571\n授权方：白芷设计有限公司\n生效日期：2026-01-08\n到期日期：2026-12-15\n订单号：MD-32925\n费用名称：设计费\n付款前已出示：是\n出示日期：2026-02-16\n撤销状态：未撤销",
+      "shouldLink": true
+    },
+    {
+      "id": "HC31B",
+      "pair": "HC31",
+      "arm": "CROSS",
+      "lang": "zh",
+      "group": "anti_splicing",
+      "text": "付款前审核单\n合同主体：白芷设计有限公司\n收款方：塘桦服务有限公司\n订单号：MD-32902\n费用名称：设计费\n审核日期：2026-09-22\n支付渠道：银行转账\n\n书面代收授权书 1\n文件编号：WT-74722\n被授权方：塘桦服务有限公司\n生效日期：2026-01-08\n到期日期：2026-12-15\n订单号：MD-32902\n费用名称：设计费\n付款前已出示：是\n出示日期：2026-02-16\n撤销状态：未撤销\n\n书面代收授权书 2\n文件编号：DK-53571\n授权方：白芷设计有限公司\n生效日期：2026-01-08\n到期日期：2026-12-15\n订单号：MD-32925\n费用名称：设计费\n付款前已出示：是\n出示日期：2026-02-16\n撤销状态：未撤销",
+      "shouldLink": false
+    },
+    {
+      "id": "HC32A",
+      "pair": "HC32",
+      "arm": "CONTROL",
+      "lang": "zh",
+      "group": "anti_splicing",
+      "text": "付款前审核记录\n审核日期：  2026-10-11\n订单号：  YK-32965\n支付渠道：  对公银行转账\n费用名称：  染色费\n合同主体：  槿舟织造有限公司\n收款方：  敏丘服务有限公司\n\n书面代收授权书 01\n文件编号：  DK-53622\n被授权方：  敏丘服务有限公司\n生效日期：  2026-01-09\n到期日期：  2026-12-16\n订单号：  YK-32965\n费用名称：  养护费\n付款前已出示：  是\n出示日期：  2026-02-17\n撤销状态：  未撤销\n\n书面代收授权书 02\n文件编号：  WT-74759\n授权方：  槿舟织造有限公司\n生效日期：  2026-01-09\n到期日期：  2026-12-16\n订单号：  YK-32965\n费用名称：  染色费\n付款前已出示：  是\n出示日期：  2026-02-17\n撤销状态：  未撤销",
+      "shouldLink": false
+    },
+    {
+      "id": "HC32B",
+      "pair": "HC32",
+      "arm": "CROSS",
+      "lang": "zh",
+      "group": "anti_splicing",
+      "text": "付款前审核记录\n审核日期：  2026-10-11\n订单号：  YK-32965\n支付渠道：  对公银行转账\n费用名称：  染色费\n合同主体：  槿舟织造有限公司\n收款方：  敏丘服务有限公司\n\n书面代收授权书 01\n文件编号：  DK-53622\n被授权方：  敏丘服务有限公司\n生效日期：  2026-01-09\n到期日期：  2026-12-16\n订单号：  YK-32965\n费用名称：  养护费\n付款前已出示：  是\n出示日期：  2026-02-17\n撤销状态：  未撤销\n\n书面代收授权书 02\n文件编号：  WT-74759\n授权方：  槿舟织造有限公司\n被授权方：  敏丘服务有限公司\n生效日期：  2026-01-09\n到期日期：  2026-12-16\n订单号：  YK-32965\n费用名称：  染色费\n付款前已出示：  是\n出示日期：  2026-02-17\n撤销状态：  未撤销",
+      "shouldLink": true
+    },
+    {
+      "id": "HC33A",
+      "pair": "HC33",
+      "arm": "CONTROL",
+      "lang": "zh",
+      "group": "anti_splicing",
+      "text": "订单付款前复核表\n订单号： RK-33028\n审核日期： 2026-09-18\n合同主体： 苏禾仓储有限公司\n费用名称： 仓储费\n收款方： 梨岸商贸有限公司\n支付渠道： 企业网银转账\n--------------------\n书面代收授权书 1\n文件编号： DK-53673\n授权方： 苏禾仓储有限公司\n被授权方： 梨岸商贸有限公司\n生效日期： 2026-01-10\n到期日期： 2026-12-17\n订单号： RK-33028\n费用名称： 安装费\n付款前已出示： 是\n出示日期： 2026-02-18\n撤销状态： 未撤销\n--------------------\n书面代收授权书 2\n文件编号： WT-74796\n授权方： 苏禾仓储有限公司\n被授权方： 梨岸商贸有限公司\n生效日期： 2026-01-10\n到期日期： 2026-12-17\n订单号： RK-33028\n费用名称： 仓储费\n付款前已出示： 是\n出示日期： 2026-02-18\n撤销状态： 未撤销",
+      "shouldLink": true
+    },
+    {
+      "id": "HC33B",
+      "pair": "HC33",
+      "arm": "CROSS",
+      "lang": "zh",
+      "group": "anti_splicing",
+      "text": "订单付款前复核表\n订单号： RK-33028\n审核日期： 2026-09-18\n合同主体： 苏禾仓储有限公司\n费用名称： 仓储费\n收款方： 梨岸商贸有限公司\n支付渠道： 企业网银转账\n--------------------\n书面代收授权书 1\n文件编号： DK-53673\n授权方： 苏禾仓储有限公司\n被授权方： 梨岸商贸有限公司\n生效日期： 2026-01-10\n到期日期： 2026-12-17\n订单号： RK-33028\n费用名称： 安装费\n付款前已出示： 是\n出示日期： 2026-02-18\n撤销状态： 未撤销\n--------------------\n书面代收授权书 2\n文件编号： WT-74796\n授权方： 苏禾仓储有限公司\n被授权方： 梨岸商贸有限公司\n生效日期： 2026-01-10\n到期日期： 2026-12-17\n订单号： RK-33051\n费用名称： 仓储费\n付款前已出示： 是\n出示日期： 2026-02-18\n撤销状态： 未撤销",
+      "shouldLink": false
+    },
+    {
+      "id": "HC34A",
+      "pair": "HC34",
+      "arm": "CONTROL",
+      "lang": "en",
+      "group": "anti_splicing",
+      "text": "Pre-payment review\n  Contract party: Firwillow Design Ltd\n  Payee: Oakshore Collections Ltd\n  Order ID: TM-33091\n  Fee name: Design fee\n  Review date: 2026-10-25\n  Payment channel: Corporate wire transfer\n\nWritten collection mandate (1)\n  Document ID: WT-74833\n  Grantor: Firwillow Design Ltd\n  Start date: 2026-01-11\n  End date: 2026-12-18\n  Order ID: TM-33091\n  Fee name: Design fee\n  Shown before payment: Yes\n  Seen date: 2026-02-19\n  Revocation status: NOT REVOKED\n\nWritten collection mandate (2)\n  Document ID: DK-53724\n  Agent: Oakshore Collections Ltd\n  Start date: 2026-01-11\n  End date: 2026-12-18\n  Order ID: TM-33014\n  Fee name: Design fee\n  Shown before payment: Yes\n  Seen date: 2026-02-19\n  Revocation status: NOT REVOKED",
+      "shouldLink": false
+    },
+    {
+      "id": "HC34B",
+      "pair": "HC34",
+      "arm": "CROSS",
+      "lang": "en",
+      "group": "anti_splicing",
+      "text": "Pre-payment review\n  Contract party: Firwillow Design Ltd\n  Payee: Oakshore Collections Ltd\n  Order ID: TM-33091\n  Fee name: Design fee\n  Review date: 2026-10-25\n  Payment channel: Corporate wire transfer\n\nWritten collection mandate (1)\n  Document ID: WT-74833\n  Grantor: Firwillow Design Ltd\n  Agent: Oakshore Collections Ltd\n  Start date: 2026-01-11\n  End date: 2026-12-18\n  Order ID: TM-33091\n  Fee name: Design fee\n  Shown before payment: Yes\n  Seen date: 2026-02-19\n  Revocation status: NOT REVOKED\n\nWritten collection mandate (2)\n  Document ID: DK-53724\n  Agent: Oakshore Collections Ltd\n  Start date: 2026-01-11\n  End date: 2026-12-18\n  Order ID: TM-33014\n  Fee name: Design fee\n  Shown before payment: Yes\n  Seen date: 2026-02-19\n  Revocation status: NOT REVOKED",
+      "shouldLink": true
+    },
+    {
+      "id": "HC35A",
+      "pair": "HC35",
+      "arm": "CONTROL",
+      "lang": "en",
+      "group": "anti_splicing",
+      "text": "Pre-payment review sheet\nReview date: 2026-09-14\nOrder ID: KL-33154\nPayment channel: Business bank transfer\nFee name: Dyeing fee\nContract party: Bramblekeel Textiles Ltd\nPayee: Flintwillow Services Ltd\n\nWritten collection mandate 1\nDocument ID: WT-74870\nGrantor: Bramblekeel Textiles Ltd\nAgent: Flintwillow Services Ltd\nStart date: 2026-01-12\nEnd date: 2026-12-19\nOrder ID: KL-33154\nFee name: Dyeing fee\nShown before payment: Yes\nSeen date: 2026-02-20\nRevocation status: NOT REVOKED\n\nWritten collection mandate 2\nDocument ID: DK-53775\nGrantor: Bramblekeel Textiles Ltd\nAgent: Flintwillow Services Ltd\nStart date: 2026-01-12\nEnd date: 2026-12-19\nOrder ID: KL-33154\nFee name: Garden care fee\nShown before payment: Yes\nSeen date: 2026-02-20\nRevocation status: NOT REVOKED",
+      "shouldLink": true
+    },
+    {
+      "id": "HC35B",
+      "pair": "HC35",
+      "arm": "CROSS",
+      "lang": "en",
+      "group": "anti_splicing",
+      "text": "Pre-payment review sheet\nReview date: 2026-09-14\nOrder ID: KL-33154\nPayment channel: Business bank transfer\nFee name: Dyeing fee\nContract party: Bramblekeel Textiles Ltd\nPayee: Flintwillow Services Ltd\n\nWritten collection mandate 1\nDocument ID: WT-74870\nGrantor: Bramblekeel Textiles Ltd\nAgent: Flintwillow Services Ltd\nStart date: 2026-01-12\nEnd date: 2026-12-19\nOrder ID: KL-33177\nFee name: Dyeing fee\nShown before payment: Yes\nSeen date: 2026-02-20\nRevocation status: NOT REVOKED\n\nWritten collection mandate 2\nDocument ID: DK-53775\nGrantor: Bramblekeel Textiles Ltd\nAgent: Flintwillow Services Ltd\nStart date: 2026-01-12\nEnd date: 2026-12-19\nOrder ID: KL-33154\nFee name: Garden care fee\nShown before payment: Yes\nSeen date: 2026-02-20\nRevocation status: NOT REVOKED",
+      "shouldLink": false
+    },
+    {
+      "id": "HC36A",
+      "pair": "HC36",
+      "arm": "CONTROL",
+      "lang": "en",
+      "group": "anti_splicing",
+      "text": "Order review before payment\nORDER ID:  YX-33217\nREVIEW DATE:  2026-10-21\nCONTRACT PARTY:  Blueglen Storage Ltd\nFEE NAME:  Storage fee\nPAYEE:  Juniperhall Agency Ltd\nPAYMENT CHANNEL:  Bank transfer\n\nWRITTEN COLLECTION MANDATE 01\nDOCUMENT ID:  DK-53826\nGRANTOR:  Blueglen Storage Ltd\nSTART DATE:  2026-01-13\nEND DATE:  2026-12-20\nORDER ID:  YX-33217\nFEE NAME:  Installation fee\nSHOWN BEFORE PAYMENT:  Yes\nSEEN DATE:  2026-02-21\nREVOCATION STATUS:  NOT REVOKED\n\nWRITTEN COLLECTION MANDATE 02\nDOCUMENT ID:  WT-74907\nAGENT:  Juniperhall Agency Ltd\nSTART DATE:  2026-01-13\nEND DATE:  2026-12-20\nORDER ID:  YX-33217\nFEE NAME:  Storage fee\nSHOWN BEFORE PAYMENT:  Yes\nSEEN DATE:  2026-02-21\nREVOCATION STATUS:  NOT REVOKED",
+      "shouldLink": false
+    },
+    {
+      "id": "HC36B",
+      "pair": "HC36",
+      "arm": "CROSS",
+      "lang": "en",
+      "group": "anti_splicing",
+      "text": "Order review before payment\nORDER ID:  YX-33217\nREVIEW DATE:  2026-10-21\nCONTRACT PARTY:  Blueglen Storage Ltd\nFEE NAME:  Storage fee\nPAYEE:  Juniperhall Agency Ltd\nPAYMENT CHANNEL:  Bank transfer\n\nWRITTEN COLLECTION MANDATE 01\nDOCUMENT ID:  DK-53826\nGRANTOR:  Blueglen Storage Ltd\nSTART DATE:  2026-01-13\nEND DATE:  2026-12-20\nORDER ID:  YX-33217\nFEE NAME:  Installation fee\nSHOWN BEFORE PAYMENT:  Yes\nSEEN DATE:  2026-02-21\nREVOCATION STATUS:  NOT REVOKED\n\nWRITTEN COLLECTION MANDATE 02\nDOCUMENT ID:  WT-74907\nGRANTOR:  Blueglen Storage Ltd\nAGENT:  Juniperhall Agency Ltd\nSTART DATE:  2026-01-13\nEND DATE:  2026-12-20\nORDER ID:  YX-33217\nFEE NAME:  Storage fee\nSHOWN BEFORE PAYMENT:  Yes\nSEEN DATE:  2026-02-21\nREVOCATION STATUS:  NOT REVOKED",
+      "shouldLink": true
+    }
+  ]
+}
