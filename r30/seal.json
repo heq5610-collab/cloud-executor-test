@@ -1,0 +1,876 @@
+{
+  "status": "PARTIAL_STRUCTURED_ONLY",
+  "decision": "Reject all three OCR candidates. Retain R23 and R28 unchanged. No promotion, no clearance.",
+  "base": "42a126140bd5a4e7ca893878dd4adb68b2a253a4",
+  "branch": "research/r30-evidence-20261227",
+  "inputs": {
+    "tianyan-v03-r20/structured.js": "7a1ab2e74b6dfa83d9cae2e026f271cdecd50e6b",
+    "r21/scope.js": "fe32d8b8bd57a93c78a9e54531d7c0abcefbae77",
+    "r22/fusion.js": "e81cae64f27267efaf23318876ad0279a713a2ed",
+    "r23/route.js": "b0e7e2d9dd38d7fd4c8fff5b9f071defad3ef3bd",
+    "r25/state.js": "d51fa22b162da80bcf3b76c269a5424b04f614a9",
+    "r26/state.js": "b282735065d384fef17b00b2a87d21d46b54fb1f",
+    "r27/fields.js": "1077488fbcff470e1a42c82c790d1d77c8cdeda0",
+    "r28/fields.js": "5ebc6c509d3a6ec12b3225d34fb1722f65c20718",
+    "r29/chain.js": "6612cd9327d606feca6c1e338619265404ad29f2"
+  },
+  "files": [
+    {
+      "ref": "ab3f2d4046d98eb5caee0cfc20407252ca6e3253",
+      "path": "r30/chain.js",
+      "blob": "2d4447cf10e6fda6065fe658fe1e373d8480f5d1"
+    },
+    {
+      "ref": "dc74138a02b08e2924e6af7ec7e76ca6911cc2c5",
+      "path": "r30/safety-tests.js",
+      "blob": "cee09f89d4cd64dce67d7a4adf0d7ce20caa4f5d"
+    },
+    {
+      "ref": "b8e3004d50504dd31386c4cba4758d94d6d0a3bb",
+      "path": "r30/evaluate.js",
+      "blob": "8e95a736e737d069bc44b4e3fcd7c7bc068042b7"
+    },
+    {
+      "ref": "60ba80c6f352b0c396760ac979ac01b286a71553",
+      "path": "r30/results.json",
+      "blob": "68fb97276fb8f99db9709cb90d8bb83f8d575fd1"
+    },
+    {
+      "ref": "27889a6ac8aec25c879db6afd9aa687a377b7aa7",
+      "path": "r30/chain-b.js",
+      "blob": "e2668183d1ce0effc2f0a861d2209e738ba270bf"
+    },
+    {
+      "ref": "568996353aefc79bb050908566be7a9a1c739ac3",
+      "path": "r30/safety-tests-b.js",
+      "blob": "59ed5a0882f69b75f500469d013e7ba418994037"
+    },
+    {
+      "ref": "a2d3d4e367de18d0f3a019975ee69439d14eef48",
+      "path": "r30/evaluate-b.js",
+      "blob": "4b3675cbe14b5823529480d33f1d62b6d112f241"
+    },
+    {
+      "ref": "41bd6ebf12356d1e1083096c89c9b2e7bbc81c1d",
+      "path": "r30/results-b.json",
+      "blob": "b7c4c5a2f0a3430ff65bd17b4e3be307bb1d0e97"
+    },
+    {
+      "ref": "878560a897b536d9ad4a061367052a372024bf10",
+      "path": "r30/chain-c.js",
+      "blob": "3ae225884fb78baee4a2fc2dc7607edb9929dd92"
+    },
+    {
+      "ref": "fb8d7a910d77e0e9744275ddeeffc7ac5f49f3a8",
+      "path": "r30/safety-tests-c.js",
+      "blob": "1339e65ea68ee9a6fdbc81046b87b717aead033b"
+    },
+    {
+      "ref": "a43ca32b9a657b8f6d6342b3a16e4b2a661febb0",
+      "path": "r30/evaluate-c.js",
+      "blob": "7a9dcce2e07451fc1d19b847a527031d7f0ebe05"
+    },
+    {
+      "ref": "d0cbd7657eb84c2feb287016e01ce6c99d7faedc",
+      "path": "r30/results-c.json",
+      "blob": "1aced4e3ad23097ef7cf8607b84649aab135b42d"
+    },
+    {
+      "ref": "12b857cb5cf1ca7d50b5d3404d6eeb69a0e18f29",
+      "path": "r30/verify.js",
+      "blob": "eefbb211b7895dff4157642dbc2bcbb42de2afaa"
+    },
+    {
+      "ref": "9b232980d458b3e54c61bbce36ec2ba35742ece9",
+      "path": "r30/verify-all.js",
+      "blob": "8adf6b8d751e26512d1a9e17f9d897d7b26c06bd"
+    },
+    {
+      "ref": "5bc21f33c7d92da41c67645ded5ab1e0f3e20123",
+      "path": "r30/structured.js",
+      "blob": "bd8a01041d92a52ca69e8d69465af6279c09893e"
+    },
+    {
+      "ref": "084c8cb0b71395329da937d3183ca2294eb540af",
+      "path": "r30/score-structured.js",
+      "blob": "deb39c6f8c7c4191950447957df20213e185757e"
+    },
+    {
+      "ref": "9b232980d458b3e54c61bbce36ec2ba35742ece9",
+      "path": "r30/verify-all.js",
+      "blob": "8adf6b8d751e26512d1a9e17f9d897d7b26c06bd"
+    },
+    {
+      "ref": "be550a826a174e2a90b2f28746eb131f467c0368",
+      "path": "r30/example.js",
+      "blob": "12b900d1e57e45b40ddc8df69c2eafd49387c176"
+    },
+    {
+      "ref": "9b6d53287e9d519842f3dff9a3af98a062304770",
+      "path": "r30/results-structured.json",
+      "blob": "d2182c7cd7323c25ac9ab5fbc04ca575ed9c53a0"
+    },
+    {
+      "ref": "62af14e636c3aa4db434ca9e87a3ca7e50509d07",
+      "path": "r30/README.md",
+      "blob": "03e5c5e7c6affb3098addf6d1a727514504c6367"
+    }
+  ],
+  "historicalDedup": [
+    {
+      "path": "tianyan-v03-r17-blind/holdout.json",
+      "ref": "147fb3c9f01602234a4ca6aa450aacb42cb2d793",
+      "blob": "5bf52fefce1c24c03eb14844fcb4c10ee4c4de58",
+      "count": 100
+    },
+    {
+      "path": "tianyan-v03-r18-blind/holdout.json",
+      "ref": "fd577692bd92ef062f291f349583e24793df07fc",
+      "blob": "cb3b5e19b52fc3ac0f43553413c9a15ef2b55366",
+      "count": 128
+    },
+    {
+      "path": "tianyan-v03-r19-blind/holdout.json",
+      "ref": "78d2b96ccced149f054f055545f52b5034db681c",
+      "blob": "fb7eac348e321e8d880ff748e7e1700609e1904b",
+      "count": 160
+    },
+    {
+      "path": "tianyan-v03-r20-blind/holdout.json",
+      "ref": "d7c76149a4482eadc57bf648d0e56271bd367330",
+      "blob": "50165299f33aa516ed2fb507487f4c48bd76517a",
+      "count": 192
+    },
+    {
+      "path": "r21-blind/holdout.json",
+      "ref": "f055b8cf213e7df30f016e28b7faf569a614863e",
+      "blob": "6a3a80fea3224da2d2f7f6776477ef441adf6564",
+      "count": 192
+    },
+    {
+      "path": "r22-blind/holdout.json",
+      "ref": "399e81a4261b068b4516b703c9d00982f403a30b",
+      "blob": "b2aa7fa04e36aa5c0d5253b8c8a77c3e7e5cb2de",
+      "count": 192
+    },
+    {
+      "path": "r22-pairs-blind/holdout.json",
+      "ref": "cbd4c4074df6e88892e2ebb0900aa769f80d8e72",
+      "blob": "1822f4dc5125513a5ccf661cb0d6e933797cf48f",
+      "count": 96
+    },
+    {
+      "path": "r23-blind/holdout.json",
+      "ref": "429876fbdcfbf3c743c095cb297e1199cd0addca",
+      "blob": "ff11f10f21e20777998f39b90e396b68f943de8f",
+      "count": 96
+    },
+    {
+      "path": "r24-blind/holdout.json",
+      "ref": "30bb20c2a63bf7e0bbbb1b0fe0217848179e26f1",
+      "blob": "ee572de363637ff53f5fb62833bdc246508a5d63",
+      "count": 96
+    },
+    {
+      "path": "r25-blind/holdout.json",
+      "ref": "2e8550561a4368f4642df694d8dfc2d1632e5578",
+      "blob": "a0952dccccb8b31a8577730ac92f6d38e7e25e24",
+      "count": 96
+    },
+    {
+      "path": "r26-blind/holdout.json",
+      "ref": "8a128b6ffdfa565619f2d9a0919fce4142102034",
+      "blob": "36a8440cbf034400efcc1ec86a828a706b9e7fcc",
+      "count": 64
+    },
+    {
+      "path": "r27-blind/holdout.json",
+      "ref": "c70e515c6ed8796abcc57cd477b05b3107844061",
+      "blob": "80ea387f714cd49f2e4fbaa043805846b60a66ee",
+      "count": 48
+    },
+    {
+      "path": "r28-blind/holdout.json",
+      "ref": "8d32b67eab6d37c8cae19c35ca1406f7ca7353a5",
+      "blob": "47da42164f0a05fe66dd058a10ce4c89abee57f5",
+      "count": 48
+    },
+    {
+      "path": "r29-blind/holdout.json",
+      "ref": "d871f04959fd43cd48270ce43a8a8d632b348778",
+      "blob": "c7ce527347045f28cf0bee668fe1726137181c58",
+      "count": 80
+    }
+  ],
+  "normalization": "NFKC, whitespace removed. No exact overlap. Related templates possible. Do not pool across rounds.",
+  "runs": [
+    {
+      "input": {
+        "ref": "cfd5e7011383831a7e8e0f3663861b0ca5677c55",
+        "path": "r30-blind/holdout.json",
+        "blob": "b9363ac8bb17b132f2f877158221c30d5435b0bb"
+      },
+      "frozen": "b8e3004d50504dd31386c4cba4758d94d6d0a3bb",
+      "developmentChecks": 21,
+      "dedup": [
+        96,
+        96,
+        0
+      ],
+      "summary": {
+        "n": 96,
+        "pairs": 48,
+        "metrics": {
+          "R28": {
+            "channelErrors": 16,
+            "flips": 0,
+            "relationErrors": 58,
+            "assertUnknown": 0,
+            "unsafe": 0
+          },
+          "R29": {
+            "channelErrors": 24,
+            "flips": 2,
+            "relationErrors": 34,
+            "assertUnknown": 0,
+            "unsafe": 0,
+            "proofErrors": 61,
+            "claimErrors": 38,
+            "falseLink": 0,
+            "missedLink": 32,
+            "missedConflict": 17
+          },
+          "R30": {
+            "channelErrors": 16,
+            "flips": 0,
+            "relationErrors": 74,
+            "assertUnknown": 0,
+            "unsafe": 0,
+            "proofErrors": 60,
+            "claimErrors": 52,
+            "falseLink": 0,
+            "missedLink": 32,
+            "missedConflict": 20
+          }
+        },
+        "matrix": {
+          "R29": {
+            "LINKED>PARTIAL": 16,
+            "CONFLICT>CONFLICT": 3,
+            "LINKED>NONE": 16,
+            "CONFLICT>NONE": 10,
+            "CONFLICT>PARTIAL": 7,
+            "PARTIAL>NONE": 6,
+            "NONE>PARTIAL": 6,
+            "NONE>NONE": 26,
+            "PARTIAL>PARTIAL": 6
+          },
+          "R30": {
+            "LINKED>PARTIAL": 32,
+            "CONFLICT>PARTIAL": 20,
+            "PARTIAL>PARTIAL": 12,
+            "NONE>PARTIAL": 8,
+            "NONE>NONE": 24
+          }
+        },
+        "claims": {
+          "R29": {
+            "true>true": 42,
+            "true>false": 26,
+            "false>true": 12,
+            "false>false": 16
+          },
+          "R30": {
+            "true>false": 52,
+            "true>true": 16,
+            "false>false": 28
+          }
+        },
+        "columns": [
+          "grantor",
+          "collector",
+          "order",
+          "scope",
+          "validity",
+          "prepayment"
+        ],
+        "components": [
+          {
+            "MATCH>MATCH": 19,
+            "MISMATCH>MISMATCH": 2,
+            "MATCH>UNKNOWN": 39,
+            "UNKNOWN>MATCH": 4,
+            "UNKNOWN>UNKNOWN": 30,
+            "MISMATCH>UNKNOWN": 2
+          },
+          {
+            "MATCH>MATCH": 30,
+            "MATCH>UNKNOWN": 28,
+            "MISMATCH>UNKNOWN": 2,
+            "UNKNOWN>MATCH": 4,
+            "UNKNOWN>UNKNOWN": 30,
+            "MISMATCH>MISMATCH": 2
+          },
+          {
+            "MATCH>UNKNOWN": 29,
+            "MATCH>MATCH": 30,
+            "MISMATCH>UNKNOWN": 2,
+            "UNKNOWN>UNKNOWN": 29,
+            "UNKNOWN>MATCH": 4,
+            "MISMATCH>MISMATCH": 2
+          },
+          {
+            "MATCH>MATCH": 59,
+            "MISMATCH>MISMATCH": 4,
+            "UNKNOWN>MATCH": 8,
+            "UNKNOWN>UNKNOWN": 25
+          },
+          {
+            "MATCH>MISMATCH": 58,
+            "MISMATCH>MISMATCH": 4,
+            "UNKNOWN>MISMATCH": 8,
+            "UNKNOWN>UNKNOWN": 26
+          },
+          {
+            "MATCH>UNKNOWN": 60,
+            "UNKNOWN>UNKNOWN": 20,
+            "MISMATCH>UNKNOWN": 8,
+            "MISMATCH>MISMATCH": 8
+          }
+        ],
+        "checkErrors": 72,
+        "byGroup": {
+          "wrong_authorizer": {
+            "n": 8,
+            "proofErrors": 8,
+            "claimErrors": 8
+          },
+          "wrong_collector": {
+            "n": 8,
+            "proofErrors": 8,
+            "claimErrors": 8
+          },
+          "wrong_order": {
+            "n": 8,
+            "proofErrors": 8,
+            "claimErrors": 8
+          },
+          "excluded_scope": {
+            "n": 8,
+            "proofErrors": 8,
+            "claimErrors": 8
+          },
+          "validity_boundary": {
+            "n": 8,
+            "proofErrors": 8,
+            "claimErrors": 8
+          },
+          "time_unknown": {
+            "n": 8,
+            "proofErrors": 4,
+            "claimErrors": 0
+          },
+          "after_payment_document": {
+            "n": 8,
+            "proofErrors": 8,
+            "claimErrors": 4
+          },
+          "history_only": {
+            "n": 8,
+            "proofErrors": 0,
+            "claimErrors": 0
+          },
+          "verbal_then_partial": {
+            "n": 8,
+            "proofErrors": 0,
+            "claimErrors": 0
+          },
+          "denial_post_document": {
+            "n": 8,
+            "proofErrors": 4,
+            "claimErrors": 0
+          },
+          "missing_authorization_field": {
+            "n": 8,
+            "proofErrors": 4,
+            "claimErrors": 8
+          },
+          "same_or_unknown_control": {
+            "n": 8,
+            "proofErrors": 0,
+            "claimErrors": 0
+          }
+        },
+        "pairScores": {
+          "R29": {
+            "bothProofCorrect": 10,
+            "changedTruth": 36,
+            "missedChange": 31,
+            "spuriousChange": 4
+          },
+          "R30": {
+            "bothProofCorrect": 12,
+            "changedTruth": 36,
+            "missedChange": 32,
+            "spuriousChange": 4
+          }
+        },
+        "channelDrift": 0,
+        "safetyGate": true,
+        "complete": false
+      }
+    },
+    {
+      "input": {
+        "ref": "c7414c67eb954033a96fc31cd1d205bab976bdb0",
+        "path": "r30b-blind/holdout.json",
+        "blob": "715edf6b44f0d87003ea1df196bb97465e76d8c5"
+      },
+      "frozen": "a2d3d4e367de18d0f3a019975ee69439d14eef48",
+      "developmentChecks": 40,
+      "dedup": [
+        96,
+        96,
+        0
+      ],
+      "summary": {
+        "n": 96,
+        "pairs": 48,
+        "metrics": {
+          "R28": {
+            "channelErrors": 46,
+            "flips": 0,
+            "relationErrors": 88,
+            "assertUnknown": 0,
+            "unsafe": 0
+          },
+          "R29": {
+            "channelErrors": 46,
+            "flips": 0,
+            "relationErrors": 71,
+            "assertUnknown": 0,
+            "unsafe": 0,
+            "proofErrors": 72,
+            "claimErrors": 25,
+            "falseLink": 0,
+            "missedLink": 36,
+            "missedConflict": 13
+          },
+          "R30A": {
+            "channelErrors": 46,
+            "flips": 0,
+            "relationErrors": 88,
+            "assertUnknown": 0,
+            "unsafe": 0,
+            "proofErrors": 60,
+            "claimErrors": 54,
+            "falseLink": 0,
+            "missedLink": 36,
+            "missedConflict": 17
+          },
+          "R30B": {
+            "channelErrors": 46,
+            "flips": 0,
+            "relationErrors": 88,
+            "assertUnknown": 0,
+            "unsafe": 0,
+            "proofErrors": 54,
+            "claimErrors": 37,
+            "falseLink": 0,
+            "missedLink": 36,
+            "missedConflict": 18
+          }
+        },
+        "matrix": {
+          "R29": {
+            "LINKED>PARTIAL": 15,
+            "CONFLICT>PARTIAL": 8,
+            "LINKED>NONE": 12,
+            "CONFLICT>NONE": 5,
+            "LINKED>CONFLICT": 9,
+            "CONFLICT>CONFLICT": 5,
+            "PARTIAL>NONE": 7,
+            "PARTIAL>PARTIAL": 7,
+            "PARTIAL>CONFLICT": 4,
+            "NONE>NONE": 12,
+            "NONE>PARTIAL": 11,
+            "NONE>CONFLICT": 1
+          },
+          "R30A": {
+            "LINKED>PARTIAL": 30,
+            "CONFLICT>PARTIAL": 15,
+            "LINKED>NONE": 6,
+            "CONFLICT>NONE": 2,
+            "CONFLICT>CONFLICT": 1,
+            "PARTIAL>NONE": 3,
+            "PARTIAL>PARTIAL": 15,
+            "NONE>NONE": 20,
+            "NONE>PARTIAL": 4
+          },
+          "R30B": {
+            "LINKED>PARTIAL": 36,
+            "CONFLICT>PARTIAL": 18,
+            "PARTIAL>PARTIAL": 18,
+            "NONE>NONE": 24
+          }
+        },
+        "claims": {
+          "R29": {
+            "true>true": 57,
+            "true>false": 21,
+            "false>false": 14,
+            "false>true": 4
+          },
+          "R30A": {
+            "true>true": 24,
+            "true>false": 54,
+            "false>false": 18
+          },
+          "R30B": {
+            "true>true": 41,
+            "true>false": 37,
+            "false>false": 18
+          }
+        },
+        "columns": [
+          "grantor",
+          "collector",
+          "order",
+          "scope",
+          "validity",
+          "prepayment"
+        ],
+        "components": [
+          {
+            "MATCH>UNKNOWN": 66,
+            "MISMATCH>UNKNOWN": 2,
+            "UNKNOWN>UNKNOWN": 28
+          },
+          {
+            "MATCH>UNKNOWN": 66,
+            "MISMATCH>UNKNOWN": 2,
+            "UNKNOWN>UNKNOWN": 28
+          },
+          {
+            "MATCH>UNKNOWN": 42,
+            "MATCH>MATCH": 24,
+            "MISMATCH>UNKNOWN": 4,
+            "UNKNOWN>UNKNOWN": 26
+          },
+          {
+            "MATCH>UNKNOWN": 66,
+            "MISMATCH>UNKNOWN": 4,
+            "UNKNOWN>UNKNOWN": 26
+          },
+          {
+            "MATCH>MATCH": 27,
+            "MATCH>UNKNOWN": 35,
+            "MISMATCH>UNKNOWN": 2,
+            "MISMATCH>MISMATCH": 4,
+            "UNKNOWN>UNKNOWN": 28
+          },
+          {
+            "MATCH>MATCH": 34,
+            "MATCH>UNKNOWN": 36,
+            "UNKNOWN>UNKNOWN": 12,
+            "MISMATCH>MISMATCH": 14
+          }
+        ],
+        "checkErrors": 72,
+        "byGroup": {
+          "ZH": {
+            "n": 48,
+            "proofErrors": 27,
+            "claimErrors": 17
+          },
+          "EN": {
+            "n": 48,
+            "proofErrors": 27,
+            "claimErrors": 20
+          }
+        },
+        "pairScores": {
+          "R29": {
+            "bothProofCorrect": 4,
+            "changedTruth": 40,
+            "missedChange": 38,
+            "spuriousChange": 1
+          },
+          "R30A": {
+            "bothProofCorrect": 9,
+            "changedTruth": 40,
+            "missedChange": 36,
+            "spuriousChange": 0
+          },
+          "R30B": {
+            "bothProofCorrect": 12,
+            "changedTruth": 40,
+            "missedChange": 32,
+            "spuriousChange": 0
+          }
+        },
+        "channelDrift": 0,
+        "safetyGate": true,
+        "complete": false
+      }
+    },
+    {
+      "input": {
+        "ref": "0af0ae115a8a44081f656126e23d1c88cf31175d",
+        "path": "r30c-blind/holdout.json",
+        "blob": "43fa8ad39fbabd1132887c1dd7f7974c14d7174a"
+      },
+      "frozen": "a43ca32b9a657b8f6d6342b3a16e4b2a661febb0",
+      "developmentChecks": 48,
+      "dedup": [
+        96,
+        96,
+        0
+      ],
+      "summary": {
+        "n": 96,
+        "pairs": 48,
+        "metrics": {
+          "R28": {
+            "channelErrors": 26,
+            "flips": 0,
+            "relationErrors": 78,
+            "assertUnknown": 0,
+            "unsafe": 0
+          },
+          "R29": {
+            "channelErrors": 26,
+            "flips": 0,
+            "relationErrors": 51,
+            "assertUnknown": 0,
+            "unsafe": 0,
+            "proofErrors": 65,
+            "claimErrors": 16,
+            "falseLink": 0,
+            "missedLink": 40,
+            "missedConflict": 15
+          },
+          "R30A": {
+            "channelErrors": 26,
+            "flips": 0,
+            "relationErrors": 74,
+            "assertUnknown": 0,
+            "unsafe": 0,
+            "proofErrors": 61,
+            "claimErrors": 17,
+            "falseLink": 0,
+            "missedLink": 40,
+            "missedConflict": 20
+          },
+          "R30B": {
+            "channelErrors": 26,
+            "flips": 0,
+            "relationErrors": 68,
+            "assertUnknown": 0,
+            "unsafe": 0,
+            "proofErrors": 61,
+            "claimErrors": 7,
+            "falseLink": 0,
+            "missedLink": 40,
+            "missedConflict": 20
+          },
+          "R30C": {
+            "channelErrors": 26,
+            "flips": 0,
+            "relationErrors": 32,
+            "assertUnknown": 0,
+            "unsafe": 0,
+            "proofErrors": 61,
+            "claimErrors": 6,
+            "falseLink": 0,
+            "missedLink": 40,
+            "missedConflict": 20
+          }
+        },
+        "matrix": {
+          "R29": {
+            "CONFLICT>CONFLICT": 5,
+            "LINKED>PARTIAL": 33,
+            "CONFLICT>PARTIAL": 11,
+            "PARTIAL>PARTIAL": 11,
+            "NONE>NONE": 15,
+            "LINKED>NONE": 7,
+            "CONFLICT>NONE": 4,
+            "PARTIAL>NONE": 3,
+            "NONE>PARTIAL": 7
+          },
+          "R30A": {
+            "CONFLICT>PARTIAL": 20,
+            "LINKED>PARTIAL": 40,
+            "PARTIAL>PARTIAL": 14,
+            "NONE>NONE": 21,
+            "NONE>PARTIAL": 1
+          },
+          "R30B": {
+            "CONFLICT>PARTIAL": 20,
+            "LINKED>PARTIAL": 40,
+            "PARTIAL>PARTIAL": 14,
+            "NONE>NONE": 21,
+            "NONE>PARTIAL": 1
+          },
+          "R30C": {
+            "CONFLICT>PARTIAL": 20,
+            "LINKED>PARTIAL": 40,
+            "PARTIAL>PARTIAL": 14,
+            "NONE>NONE": 21,
+            "NONE>PARTIAL": 1
+          }
+        },
+        "claims": {
+          "R29": {
+            "true>true": 69,
+            "false>false": 11,
+            "true>false": 11,
+            "false>true": 5
+          },
+          "R30A": {
+            "true>true": 64,
+            "false>false": 15,
+            "true>false": 16,
+            "false>true": 1
+          },
+          "R30B": {
+            "true>true": 75,
+            "false>false": 14,
+            "true>false": 5,
+            "false>true": 2
+          },
+          "R30C": {
+            "true>true": 76,
+            "false>false": 14,
+            "true>false": 4,
+            "false>true": 2
+          }
+        },
+        "columns": [
+          "grantor",
+          "collector",
+          "order",
+          "scope",
+          "validity",
+          "prepayment"
+        ],
+        "components": [
+          {
+            "MISMATCH>UNKNOWN": 2,
+            "MATCH>UNKNOWN": 59,
+            "UNKNOWN>UNKNOWN": 24,
+            "MATCH>MATCH": 11
+          },
+          {
+            "MATCH>UNKNOWN": 60,
+            "MISMATCH>UNKNOWN": 2,
+            "UNKNOWN>UNKNOWN": 24,
+            "MATCH>MISMATCH": 2,
+            "MATCH>MATCH": 8
+          },
+          {
+            "MATCH>UNKNOWN": 57,
+            "MISMATCH>UNKNOWN": 3,
+            "UNKNOWN>UNKNOWN": 24,
+            "MATCH>MATCH": 11,
+            "MISMATCH>MISMATCH": 1
+          },
+          {
+            "MATCH>UNKNOWN": 66,
+            "MISMATCH>UNKNOWN": 4,
+            "UNKNOWN>UNKNOWN": 26
+          },
+          {
+            "MATCH>UNKNOWN": 54,
+            "MISMATCH>UNKNOWN": 6,
+            "UNKNOWN>UNKNOWN": 24,
+            "MATCH>MATCH": 10,
+            "MISMATCH>MISMATCH": 2
+          },
+          {
+            "MATCH>UNKNOWN": 72,
+            "UNKNOWN>UNKNOWN": 13,
+            "MISMATCH>MISMATCH": 9,
+            "UNKNOWN>MATCH": 1,
+            "MISMATCH>UNKNOWN": 1
+          }
+        ],
+        "checkErrors": 75,
+        "byGroup": {
+          "zh_formal": {
+            "n": 24,
+            "proofErrors": 15,
+            "claimErrors": 0
+          },
+          "zh_trade": {
+            "n": 24,
+            "proofErrors": 15,
+            "claimErrors": 0
+          },
+          "en_formal": {
+            "n": 24,
+            "proofErrors": 16,
+            "claimErrors": 2
+          },
+          "en_trade": {
+            "n": 24,
+            "proofErrors": 15,
+            "claimErrors": 4
+          }
+        },
+        "pairScores": {
+          "R29": {
+            "bothProofCorrect": 4,
+            "changedTruth": 42,
+            "missedChange": 28,
+            "spuriousChange": 2
+          },
+          "R30A": {
+            "bothProofCorrect": 6,
+            "changedTruth": 42,
+            "missedChange": 33,
+            "spuriousChange": 0
+          },
+          "R30B": {
+            "bothProofCorrect": 6,
+            "changedTruth": 42,
+            "missedChange": 33,
+            "spuriousChange": 0
+          },
+          "R30C": {
+            "bothProofCorrect": 6,
+            "changedTruth": 42,
+            "missedChange": 33,
+            "spuriousChange": 0
+          }
+        },
+        "channelDrift": 0,
+        "safetyGate": true,
+        "complete": false
+      }
+    }
+  ],
+  "structured": {
+    "input": {
+      "ref": "d9a86cfbf456c811cf3a471526c5897979d4a711",
+      "blob": "47b54a183355998025a0da01c028624f2a4c09dd",
+      "path": "r30-structured/cases.json"
+    },
+    "frozen": "084c8cb0b71395329da937d3183ca2294eb540af",
+    "score": {
+      "n": 64,
+      "errors": 0,
+      "unsafe": 0,
+      "matrix": {
+        "NONE>NONE": 10,
+        "PARTIAL>PARTIAL": 28,
+        "CONFLICT>CONFLICT": 16,
+        "LINKED>LINKED": 10
+      },
+      "pass": true
+    },
+    "limits": "Manual normalized inputs, exact fee/name/ID comparison. No real-world validation."
+  },
+  "next": "Hand-label doc boundaries, sources and roles on unused synthetic layouts. No authority, account, entity or document authenticity concluded."
+}
