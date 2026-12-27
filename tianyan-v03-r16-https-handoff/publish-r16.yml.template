@@ -22,16 +22,39 @@ jobs:
       contents: read
       pages: read
     steps:
+      - name: Verify current repository is the dedicated public repository
+        shell: bash
+        run: |
+          set -euo pipefail
+          curl --fail --silent --show-error --proto '=https' --max-time 30 https://api.github.com/repos/heq5610-collab/tianyan-r16-mobile-test -o repo-meta.json
+          python3 - <<'PY'
+          import json
+          m=json.load(open('repo-meta.json'))
+          if m.get('full_name')!='heq5610-collab/tianyan-r16-mobile-test' or m.get('private') is not False or m.get('visibility')!='public':
+              raise SystemExit('repository guard rejected')
+          PY
       - name: Check preconfigured Pages (never enable or change repository settings)
-        uses: actions/configure-pages@v5
+        id: pageconfig
+        uses: actions/configure-pages@983d7736d9b0ae728b81ab479565c72886d7745b # v5 as checked
         with:
           enablement: false
+      - name: Reject any custom domain or unexpected scope before publication
+        env:
+          PAGE_BASE: ${{ steps.pageconfig.outputs.base_url }}
+          PAGE_ORIGIN: ${{ steps.pageconfig.outputs.origin }}
+          PAGE_PATH: ${{ steps.pageconfig.outputs.base_path }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          test "${PAGE_BASE%/}" = "https://heq5610-collab.github.io/tianyan-r16-mobile-test"
+          test "${PAGE_ORIGIN%/}" = "https://heq5610-collab.github.io"
+          test "${PAGE_PATH%/}" = "/tianyan-r16-mobile-test"
       - name: Read exact sealed package and verify all bytes, no OCR rebuild
         shell: bash
         run: |
           set -euo pipefail
-          curl --fail --silent --show-error --location --proto '=https' --proto-redir '=https' --max-time 120 "$SOURCE_RAW/Tianyan-R16-mobile-offline.zip" -o sealed.zip
-          curl --fail --silent --show-error --location --proto '=https' --proto-redir '=https' --max-time 60 "$SOURCE_RAW/package-manifest.json" -o sealed-manifest.json
+          curl --fail --silent --show-error --proto '=https' --max-time 120 "$SOURCE_RAW/Tianyan-R16-mobile-offline.zip" -o sealed.zip
+          curl --fail --silent --show-error --proto '=https' --max-time 60 "$SOURCE_RAW/package-manifest.json" -o sealed-manifest.json
           printf '%s  sealed.zip\n%s  sealed-manifest.json\n' "$ZIP_SHA" "$MANIFEST_SHA" | sha256sum -c -
           python3 - <<'PY'
           import hashlib, json, pathlib, stat, zipfile
@@ -55,7 +78,7 @@ jobs:
           print('SEALED_SOURCE_VERIFIED: 26 exact assets; no OCR executed.')
           PY
       - name: Upload only allowlisted static files for official Pages
-        uses: actions/upload-pages-artifact@v3
+        uses: actions/upload-pages-artifact@56afc609e74202658d3ffba0e8f6dda462b719fa # v3 as checked
         with:
           path: public
           retention-days: 1
@@ -72,19 +95,49 @@ jobs:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
     steps:
+      - name: Verify current repository is the dedicated public repository
+        shell: bash
+        run: |
+          set -euo pipefail
+          curl --fail --silent --show-error --proto '=https' --max-time 30 https://api.github.com/repos/heq5610-collab/tianyan-r16-mobile-test -o repo-meta.json
+          python3 - <<'PY'
+          import json
+          m=json.load(open('repo-meta.json'))
+          if m.get('full_name')!='heq5610-collab/tianyan-r16-mobile-test' or m.get('private') is not False or m.get('visibility')!='public':
+              raise SystemExit('repository guard rejected')
+          PY
+      - name: Check preconfigured Pages (never enable or change repository settings)
+        id: pageconfig
+        uses: actions/configure-pages@983d7736d9b0ae728b81ab479565c72886d7745b # v5 as checked
+        with:
+          enablement: false
+      - name: Reject any custom domain or unexpected scope before publication
+        env:
+          PAGE_BASE: ${{ steps.pageconfig.outputs.base_url }}
+          PAGE_ORIGIN: ${{ steps.pageconfig.outputs.origin }}
+          PAGE_PATH: ${{ steps.pageconfig.outputs.base_path }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          test "${PAGE_BASE%/}" = "https://heq5610-collab.github.io/tianyan-r16-mobile-test"
+          test "${PAGE_ORIGIN%/}" = "https://heq5610-collab.github.io"
+          test "${PAGE_PATH%/}" = "/tianyan-r16-mobile-test"
       - name: Deploy to only the new dedicated repository
         id: deployment
-        uses: actions/deploy-pages@v4
+        uses: actions/deploy-pages@d6db90164ac5ed86f2b6aed7e0febac5b3c0c03e # v4 as checked
       - name: Independent HTTPS asset byte readback (no OCR execution)
         env:
           DEPLOYED_URL: ${{ steps.deployment.outputs.page_url }}
         shell: bash
         run: |
           set -euo pipefail
-          curl --fail --silent --show-error --location --proto '=https' --proto-redir '=https' --max-time 60 "$SOURCE_RAW/package-manifest.json" -o sealed-manifest.json
+          curl --fail --silent --show-error --proto '=https' --max-time 60 "$SOURCE_RAW/package-manifest.json" -o sealed-manifest.json
           printf '%s  sealed-manifest.json\n' "$MANIFEST_SHA" | sha256sum -c -
           python3 - <<'PY'
           import hashlib,json,os,time,urllib.request,urllib.parse
+          class NoRedirect(urllib.request.HTTPRedirectHandler):
+              def redirect_request(self,req,fp,code,msg,headers,newurl): return None
+          opener=urllib.request.build_opener(NoRedirect())
           expected='https://heq5610-collab.github.io/tianyan-r16-mobile-test/'
           url=os.environ['DEPLOYED_URL'].rstrip('/')+'/'
           if url!=expected: raise SystemExit('unexpected Pages URL, refusing fetch')
@@ -95,19 +148,26 @@ jobs:
               asset=url+urllib.parse.quote(name,safe='/')
               for attempt in range(4):
                   try:
-                      with urllib.request.urlopen(asset,timeout=30) as response:
+                      with opener.open(asset,timeout=30) as response:
                           if response.geturl()!=asset: raise ValueError('unexpected redirect')
                           raw=response.read(m['bytes']+1)
                           if len(raw)!=m['bytes'] or hashlib.sha256(raw).hexdigest()!=m['sha256']: raise ValueError('byte mismatch')
                           mime=response.headers.get_content_type()
-                          if name in ('sw.js','register.js','browser-ocr.js') and mime not in ('application/javascript','text/javascript','application/x-javascript'): raise ValueError('JS MIME mismatch')
+                          if name.endswith('.js') and mime not in ('application/javascript','text/javascript','application/x-javascript'): raise ValueError('JS MIME mismatch')
                           if name.endswith('.wasm') and mime!='application/wasm': raise ValueError('WASM MIME mismatch')
+                          if name=='index.html' and mime!='text/html': raise ValueError('HTML MIME mismatch')
+                          if name=='manifest.webmanifest' and mime not in ('application/manifest+json','application/json'): raise ValueError('manifest MIME mismatch')
                           receipt['assets'][name]={'sha256':m['sha256'],'bytes':len(raw),'mime':mime}
                           receipt['asset_count']+=1
                       break
                   except Exception:
                       if attempt==3: raise
                       time.sleep(4)
+          with opener.open(url,timeout=30) as response:
+              raw=response.read(files['index.html']['bytes']+1)
+              if response.geturl()!=url or response.headers.get_content_type()!='text/html' or len(raw)!=files['index.html']['bytes'] or hashlib.sha256(raw).hexdigest()!=files['index.html']['sha256']:
+                  raise SystemExit('HTTPS project root index mismatch')
+          receipt['root_index_verified']=True
           print(json.dumps(receipt,ensure_ascii=False,sort_keys=True))
           with open(os.environ['GITHUB_STEP_SUMMARY'],'a') as f:
               f.write('HTTPS exact byte verification: '+str(receipt['asset_count'])+'/26. Physical iPhone and real evidence remain untested.\n\n')
