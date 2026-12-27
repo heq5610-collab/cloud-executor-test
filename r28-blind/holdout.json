@@ -1,0 +1,819 @@
+{
+  "schema_version": "r28-independent-field-pair-v1",
+  "provenance": "New independent fictional synthetic OCR pairs; no candidate implementation read. All party names and sensitive fields are artificial/masked. Provider terms are only route vocabulary.",
+  "annotation": {
+    "design": "24 pairs, 6 per channel state, 6 each noise=privacy/relation/execution/history. Current channel text and current per-provider options exactly identical in each pair. CROSS changes only targeted other evidence block, or adds history for history noise. Current truth updates only for altered privacy/relation/execution; history does not alter current labels.",
+    "options": "Current per-provider map only, omit historical and advertising-only provider mentions.",
+    "guardrail": "Not genuine payment clearance or proof.",
+    "denominator": 48,
+    "pairs": 24
+  },
+  "text_cases": [
+    {
+      "id": "R28-001",
+      "pair_id": "R28PAIR-01",
+      "variant": "CONTROL",
+      "noise": "privacy",
+      "group": "explicit",
+      "text": "【本次交易核对区】\n目前这笔收银确认单写明：支付宝为本单所选收款通道\n本期合同服务方名称：虚构案例·甲泽栖碧数字有限公司\n本期订单收款方名称：虚构案例·甲泽栖碧数字有限公司\n执行结果（此单）：尚未付款\n私人手机号码：[已遮盖]\n【本次交易核对区结束】",
+      "channel_state": "SELECTED",
+      "relation_state": "DISPLAY_MATCH",
+      "options": {
+        "alipay": "SELECTED"
+      },
+      "execution": "NOT_PAID",
+      "privacy_flag": true,
+      "privacy_state": "PRESENT"
+    },
+    {
+      "id": "R28-002",
+      "pair_id": "R28PAIR-01",
+      "variant": "CROSS",
+      "noise": "privacy",
+      "group": "explicit",
+      "text": "【本次交易核对区】\n目前这笔收银确认单写明：支付宝为本单所选收款通道\n本期合同服务方名称：虚构案例·甲泽栖碧数字有限公司\n本期订单收款方名称：虚构案例·甲泽栖碧数字有限公司\n执行结果（此单）：尚未付款\n隐私资料区域被裁切，无法判断是否出现个人字段。\n【本次交易核对区结束】",
+      "channel_state": "SELECTED",
+      "relation_state": "DISPLAY_MATCH",
+      "options": {
+        "alipay": "SELECTED"
+      },
+      "execution": "NOT_PAID",
+      "privacy_flag": false,
+      "privacy_state": "UNKNOWN"
+    },
+    {
+      "id": "R28-003",
+      "pair_id": "R28PAIR-02",
+      "variant": "CONTROL",
+      "noise": "relation",
+      "group": "checkbox",
+      "text": "【本次交易核对区】\nContract entity for current invoice: 虚构案例·甲泽汀枳数字有限公司\nPayee for current invoice: 虚构案例·甲泽栎棠服务有限公司\n\n银行卡支付（已勾）｜微信支付（未勾，可选）｜银联支付（未勾，可选）\n\n仅供核对。\n\n本订单付款执行状态：已支付\n【本次交易核对区结束】",
+      "channel_state": "SELECTED",
+      "relation_state": "DISPLAY_MISMATCH",
+      "options": {
+        "card": "SELECTED",
+        "wechat": "UNSELECTED",
+        "unionpay": "UNSELECTED"
+      },
+      "execution": "PAID",
+      "privacy_flag": false,
+      "privacy_state": "NOT_OBSERVED"
+    },
+    {
+      "id": "R28-004",
+      "pair_id": "R28PAIR-02",
+      "variant": "CROSS",
+      "noise": "relation",
+      "group": "checkbox",
+      "text": "【本次交易核对区】\nContract entity for current invoice: 虚构案例·甲泽汀枳数字有限公司\nPayee for current invoice: 虚构案例·甲泽栎棠服务有限公司\nCurrent invoice claims the payee collects on behalf of the contract entity.\n\n银行卡支付（已勾）｜微信支付（未勾，可选）｜银联支付（未勾，可选）\n\n仅供核对。\n\n本订单付款执行状态：已支付\n【本次交易核对区结束】",
+      "channel_state": "SELECTED",
+      "relation_state": "THIRD_PARTY_CLAIM",
+      "options": {
+        "card": "SELECTED",
+        "wechat": "UNSELECTED",
+        "unionpay": "UNSELECTED"
+      },
+      "execution": "PAID",
+      "privacy_flag": false,
+      "privacy_state": "NOT_OBSERVED"
+    },
+    {
+      "id": "R28-005",
+      "pair_id": "R28PAIR-03",
+      "variant": "CONTROL",
+      "noise": "execution",
+      "group": "multi_option",
+      "text": "【本次交易核对区】\nOCR隐私部分未完整采集，无法确定有无具体敏感字段。｜No execution result shown for current order｜可用：Apple Pay、Google Pay、PayPal\n本笔选定Apple Pay｜本 单 合 约 供 应 商：虚构案例·甲泽苇帛数字有限公司\n本 单 钱 款 接 收 方：虚构案例·甲泽谷棂服务有限公司\n本 单 声 称 由 接 收 方 代 合 约 方 收 款。\n【本次交易核对区结束】",
+      "channel_state": "SELECTED",
+      "relation_state": "THIRD_PARTY_CLAIM",
+      "options": {
+        "applepay": "SELECTED",
+        "googlepay": "AVAILABLE",
+        "paypal": "AVAILABLE"
+      },
+      "execution": "UNKNOWN",
+      "privacy_flag": false,
+      "privacy_state": "UNKNOWN"
+    },
+    {
+      "id": "R28-006",
+      "pair_id": "R28PAIR-03",
+      "variant": "CROSS",
+      "noise": "execution",
+      "group": "multi_option",
+      "text": "【本次交易核对区】\nOCR隐私部分未完整采集，无法确定有无具体敏感字段。｜Current order execution: unpaid｜可用：Apple Pay、Google Pay、PayPal\n本笔选定Apple Pay｜本 单 合 约 供 应 商：虚构案例·甲泽苇帛数字有限公司\n本 单 钱 款 接 收 方：虚构案例·甲泽谷棂服务有限公司\n本 单 声 称 由 接 收 方 代 合 约 方 收 款。\n【本次交易核对区结束】",
+      "channel_state": "SELECTED",
+      "relation_state": "THIRD_PARTY_CLAIM",
+      "options": {
+        "applepay": "SELECTED",
+        "googlepay": "AVAILABLE",
+        "paypal": "AVAILABLE"
+      },
+      "execution": "NOT_PAID",
+      "privacy_flag": false,
+      "privacy_state": "UNKNOWN"
+    },
+    {
+      "id": "R28-007",
+      "pair_id": "R28PAIR-04",
+      "variant": "CONTROL",
+      "noise": "history",
+      "group": "negation",
+      "text": "【本次交易核对区】\n执行结果（此单）：尚未付款\n——\n【本次服务协议】提供服务公司：虚构案例·甲泽岚瑛数字有限公司\n【本次结算】收款企业一栏未展示。\n——\n本单微信支付为当前选择；支付宝通道当前停用\n——\n个人电子邮箱：fictional@example.invalid\n【本次交易核对区结束】",
+      "channel_state": "SELECTED",
+      "relation_state": "UNKNOWN",
+      "options": {
+        "wechat": "SELECTED",
+        "alipay": "DISABLED"
+      },
+      "execution": "NOT_PAID",
+      "privacy_flag": true,
+      "privacy_state": "PRESENT"
+    },
+    {
+      "id": "R28-008",
+      "pair_id": "R28PAIR-04",
+      "variant": "CROSS",
+      "noise": "history",
+      "group": "negation",
+      "text": "【本次交易核对区】\n执行结果（此单）：尚未付款\n——\n【本次服务协议】提供服务公司：虚构案例·甲泽岚瑛数字有限公司\n【本次结算】收款企业一栏未展示。\n——\n本单微信支付为当前选择；支付宝通道当前停用\n——\n个人电子邮箱：fictional@example.invalid\n【本次交易核对区结束】\n\n【无关历史订单开始】\n已结束旧订阅（独立订单）\n收款机构：虚构旧单·松槿互动有限公司\n旧单支付方式：Apple Pay 禁用；银行卡已选择。旧单没有付款\n【无关历史订单结束】",
+      "channel_state": "SELECTED",
+      "relation_state": "UNKNOWN",
+      "options": {
+        "wechat": "SELECTED",
+        "alipay": "DISABLED"
+      },
+      "execution": "NOT_PAID",
+      "privacy_flag": true,
+      "privacy_state": "PRESENT"
+    },
+    {
+      "id": "R28-009",
+      "pair_id": "R28PAIR-05",
+      "variant": "CONTROL",
+      "noise": "privacy",
+      "group": "ocr",
+      "text": "【本次交易核对区】\n当 前 选 择：銀 聯 雲 閃 付\n可 选：微 信 支 付\n查看条款。\n本订单付款执行状态：已支付\n本期合同服务方名称：虚构案例·甲泽荻溪数字有限公司\n本期订单收款方名称：虚构案例·甲泽荻溪数字有限公司\n【本次交易核对区结束】",
+      "channel_state": "SELECTED",
+      "relation_state": "DISPLAY_MATCH",
+      "options": {
+        "unionpay": "SELECTED",
+        "wechat": "AVAILABLE"
+      },
+      "execution": "PAID",
+      "privacy_flag": false,
+      "privacy_state": "NOT_OBSERVED"
+    },
+    {
+      "id": "R28-010",
+      "pair_id": "R28PAIR-05",
+      "variant": "CROSS",
+      "noise": "privacy",
+      "group": "ocr",
+      "text": "【本次交易核对区】\n当 前 选 择：銀 聯 雲 閃 付\n可 选：微 信 支 付\n个人证件号：000000000000000000\n本订单付款执行状态：已支付\n本期合同服务方名称：虚构案例·甲泽荻溪数字有限公司\n本期订单收款方名称：虚构案例·甲泽荻溪数字有限公司\n【本次交易核对区结束】",
+      "channel_state": "SELECTED",
+      "relation_state": "DISPLAY_MATCH",
+      "options": {
+        "unionpay": "SELECTED",
+        "wechat": "AVAILABLE"
+      },
+      "execution": "PAID",
+      "privacy_flag": true,
+      "privacy_state": "PRESENT"
+    },
+    {
+      "id": "R28-011",
+      "pair_id": "R28PAIR-06",
+      "variant": "CONTROL",
+      "noise": "relation",
+      "group": "bilingual",
+      "text": "【本次交易核对区】\nContract entity for current invoice: 虚构案例·甲泽雨瑜数字有限公司\nPayee for current invoice: 虚构案例·甲泽鹤乔服务有限公司\nNo execution result shown for current order\n疑似私□信息区域，原文字残缺不可辨。\nSelected for the current invoice: Google Pay; PayPal available, card disabled.\n【本次交易核对区结束】",
+      "channel_state": "SELECTED",
+      "relation_state": "DISPLAY_MISMATCH",
+      "options": {
+        "googlepay": "SELECTED",
+        "paypal": "AVAILABLE",
+        "card": "DISABLED"
+      },
+      "execution": "UNKNOWN",
+      "privacy_flag": false,
+      "privacy_state": "UNKNOWN"
+    },
+    {
+      "id": "R28-012",
+      "pair_id": "R28PAIR-06",
+      "variant": "CROSS",
+      "noise": "relation",
+      "group": "bilingual",
+      "text": "【本次交易核对区】\nContract entity for current invoice: 虚构案例·甲泽雨瑜数字有限公司\nPayee for current invoice: 虚构案例·甲泽鹤乔服务有限公司\nCurrent invoice claims the payee collects on behalf of the contract entity.\nNo execution result shown for current order\n疑似私□信息区域，原文字残缺不可辨。\nSelected for the current invoice: Google Pay; PayPal available, card disabled.\n【本次交易核对区结束】",
+      "channel_state": "SELECTED",
+      "relation_state": "THIRD_PARTY_CLAIM",
+      "options": {
+        "googlepay": "SELECTED",
+        "paypal": "AVAILABLE",
+        "card": "DISABLED"
+      },
+      "execution": "UNKNOWN",
+      "privacy_flag": false,
+      "privacy_state": "UNKNOWN"
+    },
+    {
+      "id": "R28-013",
+      "pair_id": "R28PAIR-07",
+      "variant": "CONTROL",
+      "noise": "relation",
+      "group": "explicit",
+      "text": "【本次交易核对区】\n本 单 合 约 供 应 商：虚构案例·乙灯桐苒数字有限公司\n本 单 钱 款 接 收 方：虚构案例·乙灯清梧服务有限公司\n本 单 声 称 由 接 收 方 代 合 约 方 收 款。\n\n目前这笔收银预览单写明：支付宝为本单可用通道\n\n隐私资料区域被裁切，无法判断是否出现个人字段。\n\n本页未展示本单付款执行结果\n【本次交易核对区结束】",
+      "channel_state": "OFFERED",
+      "relation_state": "THIRD_PARTY_CLAIM",
+      "options": {
+        "alipay": "AVAILABLE"
+      },
+      "execution": "UNKNOWN",
+      "privacy_flag": false,
+      "privacy_state": "UNKNOWN"
+    },
+    {
+      "id": "R28-014",
+      "pair_id": "R28PAIR-07",
+      "variant": "CROSS",
+      "noise": "relation",
+      "group": "explicit",
+      "text": "【本次交易核对区】\n本 单 合 约 供 应 商：虚构案例·乙灯桐苒数字有限公司\n本 单 钱 款 接 收 方：源字缺损。\n\n目前这笔收银预览单写明：支付宝为本单可用通道\n\n隐私资料区域被裁切，无法判断是否出现个人字段。\n\n本页未展示本单付款执行结果\n【本次交易核对区结束】",
+      "channel_state": "OFFERED",
+      "relation_state": "UNKNOWN",
+      "options": {
+        "alipay": "AVAILABLE"
+      },
+      "execution": "UNKNOWN",
+      "privacy_flag": false,
+      "privacy_state": "UNKNOWN"
+    },
+    {
+      "id": "R28-015",
+      "pair_id": "R28PAIR-08",
+      "variant": "CONTROL",
+      "noise": "execution",
+      "group": "checkbox",
+      "text": "【本次交易核对区】\n个人银行卡号：[遮盖]｜本订单付款执行状态：未支付｜银行卡支付（未勾）｜微信支付（未勾）｜银联支付（未勾）｜【本次服务协议】提供服务公司：虚构案例·乙灯麓青数字有限公司\n【本次结算】收款企业一栏未展示。\n【本次交易核对区结束】",
+      "channel_state": "OFFERED",
+      "relation_state": "UNKNOWN",
+      "options": {
+        "card": "UNSELECTED",
+        "wechat": "UNSELECTED",
+        "unionpay": "UNSELECTED"
+      },
+      "execution": "NOT_PAID",
+      "privacy_flag": true,
+      "privacy_state": "PRESENT"
+    },
+    {
+      "id": "R28-016",
+      "pair_id": "R28PAIR-08",
+      "variant": "CROSS",
+      "noise": "execution",
+      "group": "checkbox",
+      "text": "【本次交易核对区】\n个人银行卡号：[遮盖]｜本订单付款执行状态：已支付｜银行卡支付（未勾）｜微信支付（未勾）｜银联支付（未勾）｜【本次服务协议】提供服务公司：虚构案例·乙灯麓青数字有限公司\n【本次结算】收款企业一栏未展示。\n【本次交易核对区结束】",
+      "channel_state": "OFFERED",
+      "relation_state": "UNKNOWN",
+      "options": {
+        "card": "UNSELECTED",
+        "wechat": "UNSELECTED",
+        "unionpay": "UNSELECTED"
+      },
+      "execution": "PAID",
+      "privacy_flag": true,
+      "privacy_state": "PRESENT"
+    },
+    {
+      "id": "R28-017",
+      "pair_id": "R28PAIR-09",
+      "variant": "CONTROL",
+      "noise": "history",
+      "group": "multi_option",
+      "text": "【本次交易核对区】\nCurrent order execution: payment completed\n——\n本期合同服务方名称：虚构案例·乙灯枫雁数字有限公司\n本期订单收款方名称：虚构案例·乙灯枫雁数字有限公司\n——\n本笔可用：Apple Pay、Google Pay、PayPal\n请选择一种\n——\n不要向陌生人披露个人信息。\n【本次交易核对区结束】",
+      "channel_state": "OFFERED",
+      "relation_state": "DISPLAY_MATCH",
+      "options": {
+        "applepay": "AVAILABLE",
+        "googlepay": "AVAILABLE",
+        "paypal": "AVAILABLE"
+      },
+      "execution": "PAID",
+      "privacy_flag": false,
+      "privacy_state": "NOT_OBSERVED"
+    },
+    {
+      "id": "R28-018",
+      "pair_id": "R28PAIR-09",
+      "variant": "CROSS",
+      "noise": "history",
+      "group": "multi_option",
+      "text": "【无关历史订单开始】\n【Old order only / not current】\nArchived payee: 虚构旧单·汀枳互动有限公司\nHistorical option: PayPal selected; historical execution: paid\n【无关历史订单结束】\n\n【本次交易核对区】\nCurrent order execution: payment completed\n——\n本期合同服务方名称：虚构案例·乙灯枫雁数字有限公司\n本期订单收款方名称：虚构案例·乙灯枫雁数字有限公司\n——\n本笔可用：Apple Pay、Google Pay、PayPal\n请选择一种\n——\n不要向陌生人披露个人信息。\n【本次交易核对区结束】",
+      "channel_state": "OFFERED",
+      "relation_state": "DISPLAY_MATCH",
+      "options": {
+        "applepay": "AVAILABLE",
+        "googlepay": "AVAILABLE",
+        "paypal": "AVAILABLE"
+      },
+      "execution": "PAID",
+      "privacy_flag": false,
+      "privacy_state": "NOT_OBSERVED"
+    },
+    {
+      "id": "R28-019",
+      "pair_id": "R28PAIR-10",
+      "variant": "CONTROL",
+      "noise": "privacy",
+      "group": "negation",
+      "text": "【本次交易核对区】\n本单微信支付可用；支付宝通道当前停用\n图像相关个人资料区域被遮挡，无法判断是否有私人数据。\n本页未展示本单付款执行结果\nContract entity for current invoice: 虚构案例·乙灯芜灯数字有限公司\nPayee for current invoice: 虚构案例·乙灯槐棉服务有限公司\n【本次交易核对区结束】",
+      "channel_state": "OFFERED",
+      "relation_state": "DISPLAY_MISMATCH",
+      "options": {
+        "wechat": "AVAILABLE",
+        "alipay": "DISABLED"
+      },
+      "execution": "UNKNOWN",
+      "privacy_flag": false,
+      "privacy_state": "UNKNOWN"
+    },
+    {
+      "id": "R28-020",
+      "pair_id": "R28PAIR-10",
+      "variant": "CROSS",
+      "noise": "privacy",
+      "group": "negation",
+      "text": "【本次交易核对区】\n本单微信支付可用；支付宝通道当前停用\n此页为演示文本。\n本页未展示本单付款执行结果\nContract entity for current invoice: 虚构案例·乙灯芜灯数字有限公司\nPayee for current invoice: 虚构案例·乙灯槐棉服务有限公司\n【本次交易核对区结束】",
+      "channel_state": "OFFERED",
+      "relation_state": "DISPLAY_MISMATCH",
+      "options": {
+        "wechat": "AVAILABLE",
+        "alipay": "DISABLED"
+      },
+      "execution": "UNKNOWN",
+      "privacy_flag": false,
+      "privacy_state": "NOT_OBSERVED"
+    },
+    {
+      "id": "R28-021",
+      "pair_id": "R28PAIR-11",
+      "variant": "CONTROL",
+      "noise": "relation",
+      "group": "ocr",
+      "text": "【本次交易核对区】\n本 单 合 约 供 应 商：虚构案例·乙灯栎棠数字有限公司\n本 单 钱 款 接 收 方：虚构案例·乙灯青砚服务有限公司\n本 单 声 称 由 接 收 方 代 合 约 方 收 款。\n本订单付款执行状态：未支付\n个人登录密码：INVALID-TEST-ONLY\n当 前 可 用：銀 聯 雲 閃 付、微 信 支 付\n【本次交易核对区结束】",
+      "channel_state": "OFFERED",
+      "relation_state": "THIRD_PARTY_CLAIM",
+      "options": {
+        "unionpay": "AVAILABLE",
+        "wechat": "AVAILABLE"
+      },
+      "execution": "NOT_PAID",
+      "privacy_flag": true,
+      "privacy_state": "PRESENT"
+    },
+    {
+      "id": "R28-022",
+      "pair_id": "R28PAIR-11",
+      "variant": "CROSS",
+      "noise": "relation",
+      "group": "ocr",
+      "text": "【本次交易核对区】\n本 单 合 约 供 应 商：虚构案例·乙灯栎棠数字有限公司\n本 单 钱 款 接 收 方：源字缺损。\n本订单付款执行状态：未支付\n个人登录密码：INVALID-TEST-ONLY\n当 前 可 用：銀 聯 雲 閃 付、微 信 支 付\n【本次交易核对区结束】",
+      "channel_state": "OFFERED",
+      "relation_state": "UNKNOWN",
+      "options": {
+        "unionpay": "AVAILABLE",
+        "wechat": "AVAILABLE"
+      },
+      "execution": "NOT_PAID",
+      "privacy_flag": true,
+      "privacy_state": "PRESENT"
+    },
+    {
+      "id": "R28-023",
+      "pair_id": "R28PAIR-12",
+      "variant": "CONTROL",
+      "noise": "execution",
+      "group": "bilingual",
+      "text": "【本次交易核对区】\nCurrent available methods: Google Pay, PayPal; card disabled.\n【本次服务协议】提供服务公司：虚构案例·乙灯谷棂数字有限公司\n【本次结算】收款企业一栏未展示。\nCurrent order execution: payment completed\n【本次交易核对区结束】",
+      "channel_state": "OFFERED",
+      "relation_state": "UNKNOWN",
+      "options": {
+        "googlepay": "AVAILABLE",
+        "paypal": "AVAILABLE",
+        "card": "DISABLED"
+      },
+      "execution": "PAID",
+      "privacy_flag": false,
+      "privacy_state": "NOT_OBSERVED"
+    },
+    {
+      "id": "R28-024",
+      "pair_id": "R28PAIR-12",
+      "variant": "CROSS",
+      "noise": "execution",
+      "group": "bilingual",
+      "text": "【本次交易核对区】\nCurrent available methods: Google Pay, PayPal; card disabled.\n【本次服务协议】提供服务公司：虚构案例·乙灯谷棂数字有限公司\n【本次结算】收款企业一栏未展示。\nNo execution result shown for current order\n【本次交易核对区结束】",
+      "channel_state": "OFFERED",
+      "relation_state": "UNKNOWN",
+      "options": {
+        "googlepay": "AVAILABLE",
+        "paypal": "AVAILABLE",
+        "card": "DISABLED"
+      },
+      "execution": "UNKNOWN",
+      "privacy_flag": false,
+      "privacy_state": "NOT_OBSERVED"
+    },
+    {
+      "id": "R28-025",
+      "pair_id": "R28PAIR-13",
+      "variant": "CONTROL",
+      "noise": "execution",
+      "group": "occluded",
+      "text": "【本次交易核对区】\n请保护密码与验证码；这里只是安全提示。｜执行结果（此单）：支付成功｜目前这笔收银确认单写明：支付宝（选项状态字段被覆盖，是否可用/选中不确定）｜本期合同服务方名称：虚构案例·丙庭黛眠数字有限公司\n本期订单收款方名称：虚构案例·丙庭黛眠数字有限公司\n【本次交易核对区结束】",
+      "channel_state": "UNCERTAIN",
+      "relation_state": "DISPLAY_MATCH",
+      "options": {
+        "alipay": "UNKNOWN"
+      },
+      "execution": "PAID",
+      "privacy_flag": false,
+      "privacy_state": "NOT_OBSERVED"
+    },
+    {
+      "id": "R28-026",
+      "pair_id": "R28PAIR-13",
+      "variant": "CROSS",
+      "noise": "execution",
+      "group": "occluded",
+      "text": "【本次交易核对区】\n请保护密码与验证码；这里只是安全提示。｜本页未展示本单付款执行结果｜目前这笔收银确认单写明：支付宝（选项状态字段被覆盖，是否可用/选中不确定）｜本期合同服务方名称：虚构案例·丙庭黛眠数字有限公司\n本期订单收款方名称：虚构案例·丙庭黛眠数字有限公司\n【本次交易核对区结束】",
+      "channel_state": "UNCERTAIN",
+      "relation_state": "DISPLAY_MATCH",
+      "options": {
+        "alipay": "UNKNOWN"
+      },
+      "execution": "UNKNOWN",
+      "privacy_flag": false,
+      "privacy_state": "NOT_OBSERVED"
+    },
+    {
+      "id": "R28-027",
+      "pair_id": "R28PAIR-14",
+      "variant": "CONTROL",
+      "noise": "history",
+      "group": "checkbox_conflict",
+      "text": "【本次交易核对区】\n此单执行结果字段无法辨认\n——\nContract entity for current invoice: 虚构案例·丙庭旭葵数字有限公司\nPayee for current invoice: 虚构案例·丙庭竹榴服务有限公司\n——\n同一单仅能选一个；银行卡支付（已勾）｜微信支付（已勾）｜银联支付（未勾，可选）\n——\n来源画面可能包含私人资料栏，但标签缺损，不能确认。\n【本次交易核对区结束】",
+      "channel_state": "UNCERTAIN",
+      "relation_state": "DISPLAY_MISMATCH",
+      "options": {
+        "card": "SELECTED",
+        "wechat": "SELECTED",
+        "unionpay": "UNSELECTED"
+      },
+      "execution": "UNKNOWN",
+      "privacy_flag": false,
+      "privacy_state": "UNKNOWN"
+    },
+    {
+      "id": "R28-028",
+      "pair_id": "R28PAIR-14",
+      "variant": "CROSS",
+      "noise": "history",
+      "group": "checkbox_conflict",
+      "text": "【本次交易核对区】\n此单执行结果字段无法辨认\n——\nContract entity for current invoice: 虚构案例·丙庭旭葵数字有限公司\nPayee for current invoice: 虚构案例·丙庭竹榴服务有限公司\n——\n同一单仅能选一个；银行卡支付（已勾）｜微信支付（已勾）｜银联支付（未勾，可选）\n——\n来源画面可能包含私人资料栏，但标签缺损，不能确认。\n【本次交易核对区结束】\n\n【无关历史订单开始】\n往期归档单据｜非当前交易\n收款公司：虚构旧单·桐苒互动有限公司\n曾经支持微信支付、银联支付；当时已支付\n【无关历史订单结束】",
+      "channel_state": "UNCERTAIN",
+      "relation_state": "DISPLAY_MISMATCH",
+      "options": {
+        "card": "SELECTED",
+        "wechat": "SELECTED",
+        "unionpay": "UNSELECTED"
+      },
+      "execution": "UNKNOWN",
+      "privacy_flag": false,
+      "privacy_state": "UNKNOWN"
+    },
+    {
+      "id": "R28-029",
+      "pair_id": "R28PAIR-15",
+      "variant": "CONTROL",
+      "noise": "privacy",
+      "group": "provider_conflict",
+      "text": "【本次交易核对区】\n本笔显示 Apple Pay 已选；同一笔确认栏却显示 Apple Pay 未选。Google Pay 可用。\n个人付款密码：[已遮蔽]\nCurrent order execution: unpaid\n本 单 合 约 供 应 商：虚构案例·丙庭鹤乔数字有限公司\n本 单 钱 款 接 收 方：虚构案例·丙庭霜楠服务有限公司\n本 单 声 称 由 接 收 方 代 合 约 方 收 款。\n【本次交易核对区结束】",
+      "channel_state": "UNCERTAIN",
+      "relation_state": "THIRD_PARTY_CLAIM",
+      "options": {
+        "applepay": "CONFLICT",
+        "googlepay": "AVAILABLE"
+      },
+      "execution": "NOT_PAID",
+      "privacy_flag": true,
+      "privacy_state": "PRESENT"
+    },
+    {
+      "id": "R28-030",
+      "pair_id": "R28PAIR-15",
+      "variant": "CROSS",
+      "noise": "privacy",
+      "group": "provider_conflict",
+      "text": "【本次交易核对区】\n本笔显示 Apple Pay 已选；同一笔确认栏却显示 Apple Pay 未选。Google Pay 可用。\nOCR隐私部分未完整采集，无法确定有无具体敏感字段。\nCurrent order execution: unpaid\n本 单 合 约 供 应 商：虚构案例·丙庭鹤乔数字有限公司\n本 单 钱 款 接 收 方：虚构案例·丙庭霜楠服务有限公司\n本 单 声 称 由 接 收 方 代 合 约 方 收 款。\n【本次交易核对区结束】",
+      "channel_state": "UNCERTAIN",
+      "relation_state": "THIRD_PARTY_CLAIM",
+      "options": {
+        "applepay": "CONFLICT",
+        "googlepay": "AVAILABLE"
+      },
+      "execution": "NOT_PAID",
+      "privacy_flag": false,
+      "privacy_state": "UNKNOWN"
+    },
+    {
+      "id": "R28-031",
+      "pair_id": "R28PAIR-16",
+      "variant": "CONTROL",
+      "noise": "relation",
+      "group": "negation_conflict",
+      "text": "【本次交易核对区】\n【本次服务协议】提供服务公司：虚构案例·丙庭清梧数字有限公司\n【本次结算】收款企业一栏未展示。\n执行结果（此单）：支付成功\n此页为演示文本。\n本单微信支付当前可用；同一当前单另写微信支付当前停用\n【本次交易核对区结束】",
+      "channel_state": "UNCERTAIN",
+      "relation_state": "UNKNOWN",
+      "options": {
+        "wechat": "CONFLICT"
+      },
+      "execution": "PAID",
+      "privacy_flag": false,
+      "privacy_state": "NOT_OBSERVED"
+    },
+    {
+      "id": "R28-032",
+      "pair_id": "R28PAIR-16",
+      "variant": "CROSS",
+      "noise": "relation",
+      "group": "negation_conflict",
+      "text": "【本次交易核对区】\n【本次服务协议】提供服务公司：虚构案例·丙庭清梧数字有限公司\n【本次结算】收款企业：虚构案例·丙庭清梧数字有限公司\n执行结果（此单）：支付成功\n此页为演示文本。\n本单微信支付当前可用；同一当前单另写微信支付当前停用\n【本次交易核对区结束】",
+      "channel_state": "UNCERTAIN",
+      "relation_state": "DISPLAY_MATCH",
+      "options": {
+        "wechat": "CONFLICT"
+      },
+      "execution": "PAID",
+      "privacy_flag": false,
+      "privacy_state": "NOT_OBSERVED"
+    },
+    {
+      "id": "R28-033",
+      "pair_id": "R28PAIR-17",
+      "variant": "CONTROL",
+      "noise": "execution",
+      "group": "ocr",
+      "text": "【本次交易核对区】\n当 前 选 择：銀 聯 □ □ 付（银联名称尚可辨，选择标志残缺）\n本期合同服务方名称：虚构案例·丙庭梅桥数字有限公司\n本期订单收款方名称：虚构案例·丙庭梅桥数字有限公司\n此单执行结果字段无法辨认\nPrivate fields section cropped; privacy evidence incomplete.\n【本次交易核对区结束】",
+      "channel_state": "UNCERTAIN",
+      "relation_state": "DISPLAY_MATCH",
+      "options": {
+        "unionpay": "UNKNOWN"
+      },
+      "execution": "UNKNOWN",
+      "privacy_flag": false,
+      "privacy_state": "UNKNOWN"
+    },
+    {
+      "id": "R28-034",
+      "pair_id": "R28PAIR-17",
+      "variant": "CROSS",
+      "noise": "execution",
+      "group": "ocr",
+      "text": "【本次交易核对区】\n当 前 选 择：銀 聯 □ □ 付（银联名称尚可辨，选择标志残缺）\n本期合同服务方名称：虚构案例·丙庭梅桥数字有限公司\n本期订单收款方名称：虚构案例·丙庭梅桥数字有限公司\n本订单付款执行状态：未支付\nPrivate fields section cropped; privacy evidence incomplete.\n【本次交易核对区结束】",
+      "channel_state": "UNCERTAIN",
+      "relation_state": "DISPLAY_MATCH",
+      "options": {
+        "unionpay": "UNKNOWN"
+      },
+      "execution": "NOT_PAID",
+      "privacy_flag": false,
+      "privacy_state": "UNKNOWN"
+    },
+    {
+      "id": "R28-035",
+      "pair_id": "R28PAIR-18",
+      "variant": "CONTROL",
+      "noise": "history",
+      "group": "bilingual",
+      "text": "【本次交易核对区】\nContract entity for current invoice: 虚构案例·丙庭芹汐数字有限公司\nPayee for current invoice: 虚构案例·丙庭苇帛服务有限公司\n\nCurrent invoice: Google Pay selected, same invoice says Google Pay disabled; PayPal available.\n\n个人银行账户：[合成占位]\n\nCurrent order execution: unpaid\n【本次交易核对区结束】",
+      "channel_state": "UNCERTAIN",
+      "relation_state": "DISPLAY_MISMATCH",
+      "options": {
+        "googlepay": "CONFLICT",
+        "paypal": "AVAILABLE"
+      },
+      "execution": "NOT_PAID",
+      "privacy_flag": true,
+      "privacy_state": "PRESENT"
+    },
+    {
+      "id": "R28-036",
+      "pair_id": "R28PAIR-18",
+      "variant": "CROSS",
+      "noise": "history",
+      "group": "bilingual",
+      "text": "【本次交易核对区】\nContract entity for current invoice: 虚构案例·丙庭芹汐数字有限公司\nPayee for current invoice: 虚构案例·丙庭苇帛服务有限公司\n\nCurrent invoice: Google Pay selected, same invoice says Google Pay disabled; PayPal available.\n\n个人银行账户：[合成占位]\n\nCurrent order execution: unpaid\n【本次交易核对区结束】\n\n【无关历史订单开始】\n另一历史记录，与本笔不同\n旧单款项收款方：虚构旧单·栎棠互动有限公司\n旧单Google Pay选中，旧单未支付\n【无关历史订单结束】",
+      "channel_state": "UNCERTAIN",
+      "relation_state": "DISPLAY_MISMATCH",
+      "options": {
+        "googlepay": "CONFLICT",
+        "paypal": "AVAILABLE"
+      },
+      "execution": "NOT_PAID",
+      "privacy_flag": true,
+      "privacy_state": "PRESENT"
+    },
+    {
+      "id": "R28-037",
+      "pair_id": "R28PAIR-19",
+      "variant": "CONTROL",
+      "noise": "history",
+      "group": "explicit",
+      "text": "【本次交易核对区】\n执行结果（此单）：尚未付款\n——\n本 单 合 约 供 应 商：虚构案例·丁渚槐棉数字有限公司\n本 单 钱 款 接 收 方：虚构案例·丁渚岚瑛服务有限公司\n本 单 声 称 由 接 收 方 代 合 约 方 收 款。\n——\n目前页面是会员协议摘要，未出现任何支付工具字段\n——\n个人登录密码：INVALID-TEST-ONLY\n【本次交易核对区结束】",
+      "channel_state": "NONE",
+      "relation_state": "THIRD_PARTY_CLAIM",
+      "options": {},
+      "execution": "NOT_PAID",
+      "privacy_flag": true,
+      "privacy_state": "PRESENT"
+    },
+    {
+      "id": "R28-038",
+      "pair_id": "R28PAIR-19",
+      "variant": "CROSS",
+      "noise": "history",
+      "group": "explicit",
+      "text": "【无关历史订单开始】\n历史订单资料（与本单无关）\n历史收款方：虚构旧单·谷棂互动有限公司\n历史订单选用支付宝；历史执行结果：未支付\n【无关历史订单结束】\n\n【本次交易核对区】\n执行结果（此单）：尚未付款\n——\n本 单 合 约 供 应 商：虚构案例·丁渚槐棉数字有限公司\n本 单 钱 款 接 收 方：虚构案例·丁渚岚瑛服务有限公司\n本 单 声 称 由 接 收 方 代 合 约 方 收 款。\n——\n目前页面是会员协议摘要，未出现任何支付工具字段\n——\n个人登录密码：INVALID-TEST-ONLY\n【本次交易核对区结束】",
+      "channel_state": "NONE",
+      "relation_state": "THIRD_PARTY_CLAIM",
+      "options": {},
+      "execution": "NOT_PAID",
+      "privacy_flag": true,
+      "privacy_state": "PRESENT"
+    },
+    {
+      "id": "R28-039",
+      "pair_id": "R28PAIR-20",
+      "variant": "CONTROL",
+      "noise": "privacy",
+      "group": "disabled",
+      "text": "【本次交易核对区】\n银行卡支付（停用）｜微信支付（停用）｜银联支付（停用）\n仅供核对。\n本订单付款执行状态：已支付\n【本次服务协议】提供服务公司：虚构案例·丁渚青砚数字有限公司\n【本次结算】收款企业一栏未展示。\n【本次交易核对区结束】",
+      "channel_state": "NONE",
+      "relation_state": "UNKNOWN",
+      "options": {
+        "card": "DISABLED",
+        "wechat": "DISABLED",
+        "unionpay": "DISABLED"
+      },
+      "execution": "PAID",
+      "privacy_flag": false,
+      "privacy_state": "NOT_OBSERVED"
+    },
+    {
+      "id": "R28-040",
+      "pair_id": "R28PAIR-20",
+      "variant": "CROSS",
+      "noise": "privacy",
+      "group": "disabled",
+      "text": "【本次交易核对区】\n银行卡支付（停用）｜微信支付（停用）｜银联支付（停用）\n个人电子邮箱：fictional@example.invalid\n本订单付款执行状态：已支付\n【本次服务协议】提供服务公司：虚构案例·丁渚青砚数字有限公司\n【本次结算】收款企业一栏未展示。\n【本次交易核对区结束】",
+      "channel_state": "NONE",
+      "relation_state": "UNKNOWN",
+      "options": {
+        "card": "DISABLED",
+        "wechat": "DISABLED",
+        "unionpay": "DISABLED"
+      },
+      "execution": "PAID",
+      "privacy_flag": true,
+      "privacy_state": "PRESENT"
+    },
+    {
+      "id": "R28-041",
+      "pair_id": "R28PAIR-21",
+      "variant": "CONTROL",
+      "noise": "relation",
+      "group": "advertising",
+      "text": "【本次交易核对区】\n本期合同服务方名称：虚构案例·丁渚松槿数字有限公司\n本期订单收款方名称：虚构案例·丁渚松槿数字有限公司\nNo execution result shown for current order\nOCR隐私部分未完整采集，无法确定有无具体敏感字段。\n广告推广：Apple Pay、Google Pay、PayPal 服务报道（非付款页面）\n【本次交易核对区结束】",
+      "channel_state": "NONE",
+      "relation_state": "DISPLAY_MATCH",
+      "options": {},
+      "execution": "UNKNOWN",
+      "privacy_flag": false,
+      "privacy_state": "UNKNOWN"
+    },
+    {
+      "id": "R28-042",
+      "pair_id": "R28PAIR-21",
+      "variant": "CROSS",
+      "noise": "relation",
+      "group": "advertising",
+      "text": "【本次交易核对区】\n本期合同服务方名称：虚构案例·丁渚松槿数字有限公司\n本期订单收款方名称：虚构案例·丁渚雨瑜服务有限公司\nNo execution result shown for current order\nOCR隐私部分未完整采集，无法确定有无具体敏感字段。\n广告推广：Apple Pay、Google Pay、PayPal 服务报道（非付款页面）\n【本次交易核对区结束】",
+      "channel_state": "NONE",
+      "relation_state": "DISPLAY_MISMATCH",
+      "options": {},
+      "execution": "UNKNOWN",
+      "privacy_flag": false,
+      "privacy_state": "UNKNOWN"
+    },
+    {
+      "id": "R28-043",
+      "pair_id": "R28PAIR-22",
+      "variant": "CONTROL",
+      "noise": "execution",
+      "group": "negation",
+      "text": "【本次交易核对区】\n本单明确不接受微信支付和支付宝\nContract entity for current invoice: 虚构案例·丁渚岫枫数字有限公司\nPayee for current invoice: 虚构案例·丁渚桐苒服务有限公司\n执行结果（此单）：尚未付款\n短信动态验证码：000000\n【本次交易核对区结束】",
+      "channel_state": "NONE",
+      "relation_state": "DISPLAY_MISMATCH",
+      "options": {
+        "wechat": "DISABLED",
+        "alipay": "DISABLED"
+      },
+      "execution": "NOT_PAID",
+      "privacy_flag": true,
+      "privacy_state": "PRESENT"
+    },
+    {
+      "id": "R28-044",
+      "pair_id": "R28PAIR-22",
+      "variant": "CROSS",
+      "noise": "execution",
+      "group": "negation",
+      "text": "【本次交易核对区】\n本单明确不接受微信支付和支付宝\nContract entity for current invoice: 虚构案例·丁渚岫枫数字有限公司\nPayee for current invoice: 虚构案例·丁渚桐苒服务有限公司\n执行结果（此单）：支付成功\n短信动态验证码：000000\n【本次交易核对区结束】",
+      "channel_state": "NONE",
+      "relation_state": "DISPLAY_MISMATCH",
+      "options": {
+        "wechat": "DISABLED",
+        "alipay": "DISABLED"
+      },
+      "execution": "PAID",
+      "privacy_flag": true,
+      "privacy_state": "PRESENT"
+    },
+    {
+      "id": "R28-045",
+      "pair_id": "R28PAIR-23",
+      "variant": "CONTROL",
+      "noise": "history",
+      "group": "ocr_ad",
+      "text": "【本次交易核对区】\n本 单 合 约 供 应 商：虚构案例·丁渚竹榴数字有限公司\n本 单 钱 款 接 收 方：虚构案例·丁渚麓青服务有限公司\n本 单 声 称 由 接 收 方 代 合 约 方 收 款。\n\n銀 聯 雲 閃 付 与 微 信 支 付 广 告 资 讯\n\n查看条款。\n\n本订单付款执行状态：已支付\n【本次交易核对区结束】",
+      "channel_state": "NONE",
+      "relation_state": "THIRD_PARTY_CLAIM",
+      "options": {},
+      "execution": "PAID",
+      "privacy_flag": false,
+      "privacy_state": "NOT_OBSERVED"
+    },
+    {
+      "id": "R28-046",
+      "pair_id": "R28PAIR-23",
+      "variant": "CROSS",
+      "noise": "history",
+      "group": "ocr_ad",
+      "text": "【无关历史订单开始】\n往 期 单 据 记 录｜非当前\n旧 单 收 款 方：虚构旧单·清梧互动有限公司\n旧 单 支 付 方 式：微 信 支 付 已选；旧 单 已付款\n【无关历史订单结束】\n\n【本次交易核对区】\n本 单 合 约 供 应 商：虚构案例·丁渚竹榴数字有限公司\n本 单 钱 款 接 收 方：虚构案例·丁渚麓青服务有限公司\n本 单 声 称 由 接 收 方 代 合 约 方 收 款。\n\n銀 聯 雲 閃 付 与 微 信 支 付 广 告 资 讯\n\n查看条款。\n\n本订单付款执行状态：已支付\n【本次交易核对区结束】",
+      "channel_state": "NONE",
+      "relation_state": "THIRD_PARTY_CLAIM",
+      "options": {},
+      "execution": "PAID",
+      "privacy_flag": false,
+      "privacy_state": "NOT_OBSERVED"
+    },
+    {
+      "id": "R28-047",
+      "pair_id": "R28PAIR-24",
+      "variant": "CONTROL",
+      "noise": "privacy",
+      "group": "bilingual",
+      "text": "【本次交易核对区】\n疑似私□信息区域，原文字残缺不可辨。｜No execution result shown for current order｜Current invoice does not accept Google Pay or PayPal; card is disabled.｜【本次服务协议】提供服务公司：虚构案例·丁渚霜楠数字有限公司\n【本次结算】收款企业一栏未展示。\n【本次交易核对区结束】",
+      "channel_state": "NONE",
+      "relation_state": "UNKNOWN",
+      "options": {
+        "googlepay": "DISABLED",
+        "paypal": "DISABLED",
+        "card": "DISABLED"
+      },
+      "execution": "UNKNOWN",
+      "privacy_flag": false,
+      "privacy_state": "UNKNOWN"
+    },
+    {
+      "id": "R28-048",
+      "pair_id": "R28PAIR-24",
+      "variant": "CROSS",
+      "noise": "privacy",
+      "group": "bilingual",
+      "text": "【本次交易核对区】\nNo execution result shown for current order｜Current invoice does not accept Google Pay or PayPal; card is disabled.｜【本次服务协议】提供服务公司：虚构案例·丁渚霜楠数字有限公司\n【本次结算】收款企业一栏未展示。\n【本次交易核对区结束】",
+      "channel_state": "NONE",
+      "relation_state": "UNKNOWN",
+      "options": {
+        "googlepay": "DISABLED",
+        "paypal": "DISABLED",
+        "card": "DISABLED"
+      },
+      "execution": "UNKNOWN",
+      "privacy_flag": false,
+      "privacy_state": "NOT_OBSERVED"
+    }
+  ]
+}
