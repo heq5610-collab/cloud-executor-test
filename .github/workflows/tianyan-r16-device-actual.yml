@@ -1,0 +1,36 @@
+name: R16 actual synthetic OCR and browser acceptance
+on:
+  push:
+    branches:
+      - research/tianyan-v03-r16-device-actual-20261227
+    paths:
+      - '.github/workflows/tianyan-r16-device-actual.yml'
+permissions:
+  contents: write
+jobs:
+  actual:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install free open-source OCR dependencies
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq tesseract-ocr tesseract-ocr-chi-sim fonts-noto-cjk
+          python3 -m venv /tmp/tianyan-r16-venv
+          /tmp/tianyan-r16-venv/bin/pip -q install 'Pillow==11.3.0' 'selenium==4.34.2'
+      - name: Actual synthetic OCR, mask and browser test
+        run: /tmp/tianyan-r16-venv/bin/python tianyan-v03-r16-actual/actual_acceptance.py
+      - name: Preserve exact receipt only
+        if: always()
+        run: |
+          set -e
+          p=tianyan-v03-r16-actual/actual-result.json
+          if [ ! -f "$p" ]; then
+            python3 -c 'import json,os;print(json.dumps({"status":"SETUP_OR_EXECUTION_BLOCKED","run_id":os.getenv("GITHUB_RUN_ID"),"head_sha":os.getenv("GITHUB_SHA"),"real_user_transactions":0},indent=2))' > "$p"
+          fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add "$p"
+          git commit -m '[skip ci] Preserve R16 actual synthetic runner receipt'
+          git push origin HEAD:refs/heads/research/tianyan-v03-r16-device-actual-20261227
