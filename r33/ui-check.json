@@ -1,0 +1,37 @@
+{
+  "type": "V8 isolated script plus stub DOM, not real browser or device",
+  "results": [
+    [
+      "TY009",
+      "已确认有历史记录"
+    ],
+    [
+      "A01",
+      "疑似诱导充值风险"
+    ],
+    [
+      "A02",
+      "有投诉线索，待核实"
+    ],
+    [
+      "C01",
+      "有公开付费模式对照资料"
+    ],
+    [
+      "other",
+      "待核实"
+    ],
+    [
+      "credential",
+      "待核实"
+    ]
+  ],
+  "blockedAccess": "No script using any network API, CSP default/connect disallow. No logs of submitted URLs. Browser/OS outside page not covered.",
+  "relatedTest": "scope-results.json",
+  "matrix": {
+    "CONFIRMED_HISTORY>CONFIRMED_HISTORY": 12,
+    "UNKNOWN>UNKNOWN": 24,
+    "CONTROL>CONTROL": 6,
+    "SUSPECTED>SUSPECTED": 6
+  }
+}
