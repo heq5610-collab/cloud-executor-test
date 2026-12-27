@@ -1,0 +1,6 @@
+{
+  "freeze": "58209d843ef83b155537b7a2794d3987e6c93038",
+  "labels": "S stop,V verify,I informational,U abstain. S,V = alert. I never signifies safety.",
+  "metrics": "all risks without S or V count as missed, including U. false alert = S or V / all normal. coverage = non-U / all. pair success = risk alert and normal I. baseline P01 unknown on unlisted URLs. No tuning after reveal.",
+  "input": "URL only; synthetic reserved domains, separate from reports"
+}
