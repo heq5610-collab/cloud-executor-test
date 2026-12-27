@@ -1,0 +1,89 @@
+{
+  "case_id": "TY-V03-QR-01",
+  "as_of": "2026-12-27",
+  "zone": "Asia/Shanghai",
+  "status": "OPEN_PARTIAL",
+  "grade": "C",
+  "fraud_assessment": "UNKNOWN",
+  "source_kind": "private_screenshot",
+  "retained_source_on_public_branch": false,
+  "observations": {
+    "host_sha256": "407e93dc47f406dea44b6065e0750d8ffe60d3ef8ada2a81f5d55458b24aae9c",
+    "registered_domain_sha256": "2d4bce70bddf7abd087b5859ac22b69266fdc9cd7837f425e572a2844ad7c14b",
+    "hash_scope": "lowercase ASCII, no scheme/path/port or final newline. A comparison key, not a secrecy guarantee or a screenshot digest.",
+    "page_type": "视频会员推广页",
+    "action_requested": "邀请他人填写代码",
+    "reward_claim": "每次增加一天会员，可累积",
+    "payment_demand_visible": false,
+    "actual_reward_granted": "UNKNOWN",
+    "screenshot_date": null,
+    "transaction_date": null,
+    "continuous_operation": "UNKNOWN"
+  },
+  "qr": {
+    "status": "NO_VALIDATED_PAYLOAD",
+    "source_pixels_available_to_decoder": false,
+    "manual_estimate_modules": 33,
+    "diagnostic": "Manual grid failed correction. Neither normal nor transposed orientation gave a valid result, including forced format diagnostics. Grid not retained.",
+    "encoded_host": null,
+    "exact_match": null,
+    "same_registered_domain": null,
+    "redirect_target": null,
+    "redirect_followed": false
+  },
+  "business": {
+    "brand": null,
+    "developer": null,
+    "operator": null,
+    "contract_party": null,
+    "website_filing": null,
+    "price": null,
+    "channel": null,
+    "payment_processor": null,
+    "actual_payee": null,
+    "auto_renew": null,
+    "confirmed_charge": null,
+    "linked_complaints": [],
+    "complaint_universe": "UNKNOWN",
+    "independent_of_other_cases": true
+  },
+  "sources": [
+    {
+      "channel": "WHOIS via Malwarebytes",
+      "result": "No usable ownership or registration dates returned. Unable to read direct registry RDAP with available viewer. Registration status unresolved."
+    },
+    {
+      "channel": "Domain-specific search of publicly indexed records",
+      "scope": [
+        "government and regulator notices",
+        "enterprise and ICP indexing",
+        "app stores",
+        "Black Cat",
+        "12315",
+        "consumer associations"
+      ],
+      "result": "No direct match returned. Not a complete lookup of the underlying databases."
+    },
+    {
+      "channel": "Third-party product guides",
+      "result": "One origin, two documents. Five navigation labels in matching order plus a referral feature. No direct host or operator link. Do not attribute any business or complaints.",
+      "type": "comparison_only",
+      "refs": [
+        "https://softdocs.tech/software/lutube/docs/app-variants/",
+        "https://softdocs.tech/software/lutube/docs/upgrade-vip/"
+      ]
+    },
+    {
+      "channel": "Complaint publication limits",
+      "ref": "https://www.samr.gov.cn/zw/zfxxgk/fdzdgknr/zfjcs/art/2023/art_a56f2982d6df4d759b1b548d07e3a839.html",
+      "relevant_articles": [
+        6,
+        8,
+        9
+      ]
+    }
+  ],
+  "decision": "未核实前暂停转发。不能由推广奖励推出收费、收款身份或安全结论。",
+  "next": "Use existing local pixels with offline decoder. Compare exact hostname and registered domain separately. Only use public-domain-only searches for any newly validated hostname. Do not request navigation or new purchases. Use already held redacted agreements or receipts for operator/payment attribution.",
+  "excluded_from_training_and_benchmarks": true
+}
