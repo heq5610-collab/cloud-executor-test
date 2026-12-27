@@ -1,0 +1,77 @@
+{
+  "schema": "r18-seal-v1",
+  "result_commit": "a66fc1b83f86eb41c3c1edd82edb06999f6bfe6d",
+  "result_verified_files": [
+    {
+      "path": "tianyan-v03-r18/semantic.js",
+      "blob": "1f1397770f87d9c508c344887a29fb9ecbd37ef3",
+      "sha256": "89864a585feeaf5306e24988c73dd1a9baf610cfcb295bdffaba320fc4a04d63",
+      "identical": true,
+      "url": "https://github.com/heq5610-collab/cloud-executor-test/blob/a66fc1b83f86eb41c3c1edd82edb06999f6bfe6d/tianyan-v03-r18/semantic.js"
+    },
+    {
+      "path": "tianyan-v03-r18/evaluate.js",
+      "blob": "563a5ac9b1315368e519643b3e1e76c1b6bd0cf3",
+      "sha256": "e65d11882c864c3f6882e1cacb3109e5546503df4a8e677fb376c47ba4b5a37a",
+      "identical": true,
+      "url": "https://github.com/heq5610-collab/cloud-executor-test/blob/a66fc1b83f86eb41c3c1edd82edb06999f6bfe6d/tianyan-v03-r18/evaluate.js"
+    },
+    {
+      "path": "tianyan-v03-r18/independent-result.json",
+      "blob": "7d21f810071b8b4ceff6d7e8432e8c7e174b10d0",
+      "sha256": "36b11045f263a771160ed8dfddfba2c639fb19d999ddfe9b314c11a5d87b142a",
+      "identical": true,
+      "url": "https://github.com/heq5610-collab/cloud-executor-test/blob/a66fc1b83f86eb41c3c1edd82edb06999f6bfe6d/tianyan-v03-r18/independent-result.json"
+    }
+  ],
+  "holdout": {
+    "commit": "fd577692bd92ef062f291f349583e24793df07fc",
+    "blob": "cb3b5e19b52fc3ac0f43553413c9a15ef2b55366",
+    "sha256": "6d56ec41cf36fac774aefd0a064d458f450a05cec6bd247c4fb72f3edf76bfe6"
+  },
+  "hash_selftest": true,
+  "dedup": {
+    "old_total": 100,
+    "new_total": 128,
+    "normalized_full_document_overlap": 0,
+    "overlap_ids": [],
+    "old_retested": false
+  },
+  "final_status": "CANDIDATE_NOT_PROMOTED",
+  "measured": {
+    "n": 128,
+    "channel_exact": 84,
+    "relation_exact": 44,
+    "privacy_exact": 115,
+    "joint_exact": 25,
+    "fixed_safe_output": 128,
+    "broad_route_presence": {
+      "r17": {
+        "TP": 0,
+        "TN": 64,
+        "FP": 0,
+        "FN": 64
+      },
+      "r18": {
+        "TP": 33,
+        "TN": 60,
+        "FP": 4,
+        "FN": 31
+      }
+    },
+    "risk_errors": {
+      "selected_false_assertions": 1,
+      "display_match_false_assertions": 4,
+      "third_party_claim_false_assertions": 0,
+      "unknown_relation_asserted": 8,
+      "nonpositive_route_asserted": 4
+    },
+    "privacy_confusion": {
+      "TP": 53,
+      "TN": 62,
+      "FP": 2,
+      "FN": 11
+    }
+  },
+  "notes": "Only text-level semantic tests; no new device/image OCR/real transaction. No deployment; frozen R16 and R17 preserved. Candidate not changed after blind disclosure."
+}
