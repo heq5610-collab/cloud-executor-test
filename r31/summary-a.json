@@ -1,0 +1,169 @@
+{
+  "metrics": {
+    "n": 96,
+    "unsafe": 0,
+    "drift": 0,
+    "badOffsets": 0,
+    "wrongDoc": 191,
+    "falseLink": 0,
+    "missedConflict": 13,
+    "leaks": 0,
+    "exact": 17,
+    "tp": 826,
+    "gold": 1344,
+    "predicted": 1087
+  },
+  "paired": {
+    "R30C": {
+      "pairs": 48,
+      "correct": 34,
+      "both": 5,
+      "changes": 48,
+      "missedChanges": 40,
+      "spurious": 0,
+      "channelFlips": 0
+    },
+    "R31": {
+      "pairs": 48,
+      "correct": 47,
+      "both": 12,
+      "changes": 48,
+      "missedChanges": 29,
+      "spurious": 0,
+      "channelFlips": 0
+    }
+  },
+  "fields": {
+    "contract": {
+      "gold": 96,
+      "predicted": 84,
+      "tp": 74
+    },
+    "payee": {
+      "gold": 96,
+      "predicted": 80,
+      "tp": 68
+    },
+    "order": {
+      "gold": 214,
+      "predicted": 167,
+      "tp": 138
+    },
+    "fee": {
+      "gold": 214,
+      "predicted": 133,
+      "tp": 100
+    },
+    "review": {
+      "gold": 96,
+      "predicted": 86,
+      "tp": 86
+    },
+    "grantor": {
+      "gold": 116,
+      "predicted": 97,
+      "tp": 65
+    },
+    "agent": {
+      "gold": 118,
+      "predicted": 105,
+      "tp": 71
+    },
+    "start": {
+      "gold": 126,
+      "predicted": 128,
+      "tp": 82
+    },
+    "end": {
+      "gold": 130,
+      "predicted": 93,
+      "tp": 62
+    },
+    "seen": {
+      "gold": 130,
+      "predicted": 107,
+      "tp": 73
+    },
+    "revoked": {
+      "gold": 8,
+      "predicted": 7,
+      "tp": 7
+    }
+  },
+  "matrix": {
+    "R30C": {
+      "LINKED>PARTIAL": 24,
+      "CONFLICT>PARTIAL": 19,
+      "CONFLICT>CONFLICT": 5,
+      "NONE>PARTIAL": 19,
+      "PARTIAL>PARTIAL": 24,
+      "NONE>NONE": 5
+    },
+    "R31": {
+      "LINKED>PARTIAL": 20,
+      "CONFLICT>PARTIAL": 13,
+      "CONFLICT>CONFLICT": 11,
+      "LINKED>LINKED": 3,
+      "NONE>PARTIAL": 14,
+      "NONE>NONE": 10,
+      "PARTIAL>PARTIAL": 23,
+      "LINKED>CONFLICT": 1,
+      "PARTIAL>CONFLICT": 1
+    }
+  },
+  "languages": {
+    "zh": {
+      "n": 48,
+      "tp": 449,
+      "gold": 672,
+      "predicted": 547,
+      "correct": 25
+    },
+    "en": {
+      "n": 48,
+      "tp": 377,
+      "gold": 672,
+      "predicted": 540,
+      "correct": 22
+    }
+  },
+  "groups": {
+    "vertical": {
+      "n": 12,
+      "tp": 125,
+      "gold": 152,
+      "predicted": 133,
+      "correct": 6
+    },
+    "ledger": {
+      "n": 24,
+      "correct": 14,
+      "tp": 199,
+      "gold": 370,
+      "predicted": 324
+    },
+    "inline": {
+      "n": 24,
+      "tp": 179,
+      "gold": 320,
+      "predicted": 240,
+      "correct": 12
+    },
+    "stacked": {
+      "n": 12,
+      "tp": 78,
+      "gold": 164,
+      "predicted": 82,
+      "correct": 3
+    },
+    "mixed": {
+      "n": 24,
+      "correct": 12,
+      "tp": 245,
+      "gold": 338,
+      "predicted": 308
+    }
+  },
+  "clean": false,
+  "complete": false
+}
