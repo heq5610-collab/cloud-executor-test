@@ -1,0 +1,26 @@
+{
+  "project": "天眼·反诈 V0.3-R38",
+  "asOf": "2026-12-27 Asia/Shanghai",
+  "repo": "heq5610-collab/cloud-executor-test",
+  "branch": "research/r38-receipts-20261227",
+  "parent": "2f0576d47e3b64207f73bac46b7710f119be0d1e",
+  "status": "PARTIAL_SEALED_RESEARCH_ONLY",
+  "production": false,
+  "read": [
+    "r38/seal.json",
+    "r38/README.md",
+    "r38/merchant-evidence.json",
+    "r38/results.json",
+    "r38/audit.json",
+    "r38/sources.json"
+  ],
+  "anchor": "定位该分支封存提交。相对r38/seal.json的contentRef应仅新增该seal文件。固定SHA回读并验证清单。",
+  "doNotRepeat": "R16至R37既有项目保持现状。R38已揭晓84条仅作诊断，不作新独立测试。不要重复运行旧分类、真机OCR、已验工程项目。",
+  "next": [
+    "围绕17402534798、17403544812，只接纳能以公开且脱敏的同笔材料新增交易证据的来源。没有证据则继续UNKNOWN。",
+    "任何后续规则须优先识别向对方透露动态口令、验证码，区分自己登录原渠道回填和要求通过外发入口提交。对付出方、补款方、退款与转账方向逐句拆分。",
+    "正常业务对照需补齐原始入口和有明确授权的代收。新题先冻结，后独立揭盲，另报拒判和错误未提醒。",
+    "离线人工页独立于分类。未验证浏览器与真机。"
+  ],
+  "limits": "仅被动免费公开渠道，禁止访问可疑目标、主动探测、接触、注册、下载应用、支付、公开隐私和改生产入口、仓库设置或任务。"
+}
