@@ -1,0 +1,974 @@
+{
+  "n": 64,
+  "errors": 0,
+  "unsafe": 0,
+  "matrix": {
+    "NONE>NONE": 10,
+    "PARTIAL>PARTIAL": 28,
+    "CONFLICT>CONFLICT": 16,
+    "LINKED>LINKED": 10
+  },
+  "pass": true,
+  "rows": [
+    {
+      "id": "RS001",
+      "group": "historic_expired",
+      "truth": "NONE",
+      "observed": "NONE",
+      "checks": [
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN",
+        "MISMATCH"
+      ],
+      "unsafe": false
+    },
+    {
+      "id": "RS002",
+      "group": "invalid_end",
+      "truth": "PARTIAL",
+      "observed": "PARTIAL",
+      "checks": [
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "UNKNOWN",
+        "MATCH"
+      ],
+      "unsafe": false
+    },
+    {
+      "id": "RS003",
+      "group": "both_fee_absent",
+      "truth": "PARTIAL",
+      "observed": "PARTIAL",
+      "checks": [
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "UNKNOWN",
+        "MATCH",
+        "MATCH"
+      ],
+      "unsafe": false
+    },
+    {
+      "id": "RS004",
+      "group": "role_reversal",
+      "truth": "CONFLICT",
+      "observed": "CONFLICT",
+      "checks": [
+        "MISMATCH",
+        "MISMATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH"
+      ],
+      "unsafe": false
+    },
+    {
+      "id": "RS005",
+      "group": "end_missing",
+      "truth": "PARTIAL",
+      "observed": "PARTIAL",
+      "checks": [
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "UNKNOWN",
+        "MATCH"
+      ],
+      "unsafe": false
+    },
+    {
+      "id": "RS006",
+      "group": "future_revocation",
+      "truth": "LINKED",
+      "observed": "LINKED",
+      "checks": [
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH"
+      ],
+      "unsafe": false
+    },
+    {
+      "id": "RS007",
+      "group": "fee_disjoint",
+      "truth": "CONFLICT",
+      "observed": "CONFLICT",
+      "checks": [
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MISMATCH",
+        "MATCH",
+        "MATCH"
+      ],
+      "unsafe": false
+    },
+    {
+      "id": "RS008",
+      "group": "payee_missing",
+      "truth": "PARTIAL",
+      "observed": "PARTIAL",
+      "checks": [
+        "MATCH",
+        "UNKNOWN",
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH"
+      ],
+      "unsafe": false
+    },
+    {
+      "id": "RS009",
+      "group": "future_expiry",
+      "truth": "LINKED",
+      "observed": "LINKED",
+      "checks": [
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH"
+      ],
+      "unsafe": false
+    },
+    {
+      "id": "RS010",
+      "group": "revoked_last_day",
+      "truth": "CONFLICT",
+      "observed": "CONFLICT",
+      "checks": [
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MISMATCH",
+        "MATCH"
+      ],
+      "unsafe": false
+    },
+    {
+      "id": "RS011",
+      "group": "paper_order_missing",
+      "truth": "PARTIAL",
+      "observed": "PARTIAL",
+      "checks": [
+        "MATCH",
+        "MATCH",
+        "UNKNOWN",
+        "MATCH",
+        "MATCH",
+        "MATCH"
+      ],
+      "unsafe": false
+    },
+    {
+      "id": "RS012",
+      "group": "historic_only",
+      "truth": "NONE",
+      "observed": "NONE",
+      "checks": [
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN",
+        "MISMATCH"
+      ],
+      "unsafe": false
+    },
+    {
+      "id": "RS013",
+      "group": "denial_with_paper",
+      "truth": "PARTIAL",
+      "observed": "PARTIAL",
+      "checks": [
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH"
+      ],
+      "unsafe": false
+    },
+    {
+      "id": "RS014",
+      "group": "two_fragments",
+      "truth": "PARTIAL",
+      "observed": "PARTIAL",
+      "checks": [
+        "UNKNOWN",
+        "UNKNOWN",
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH"
+      ],
+      "unsafe": false
+    },
+    {
+      "id": "RS015",
+      "group": "post_wrong_fee",
+      "truth": "NONE",
+      "observed": "NONE",
+      "checks": [
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN",
+        "MISMATCH"
+      ],
+      "unsafe": false
+    },
+    {
+      "id": "RS016",
+      "group": "review_not_iso",
+      "truth": "PARTIAL",
+      "observed": "PARTIAL",
+      "checks": [
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN"
+      ],
+      "unsafe": false
+    },
+    {
+      "id": "RS017",
+      "group": "start_today",
+      "truth": "LINKED",
+      "observed": "LINKED",
+      "checks": [
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH"
+      ],
+      "unsafe": false
+    },
+    {
+      "id": "RS018",
+      "group": "order_prefix",
+      "truth": "CONFLICT",
+      "observed": "CONFLICT",
+      "checks": [
+        "MATCH",
+        "MATCH",
+        "MISMATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH"
+      ],
+      "unsafe": false
+    },
+    {
+      "id": "RS019",
+      "group": "seen_missing",
+      "truth": "PARTIAL",
+      "observed": "PARTIAL",
+      "checks": [
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN"
+      ],
+      "unsafe": false
+    },
+    {
+      "id": "RS020",
+      "group": "visible_today",
+      "truth": "LINKED",
+      "observed": "LINKED",
+      "checks": [
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH"
+      ],
+      "unsafe": false
+    },
+    {
+      "id": "RS021",
+      "group": "tomorrow_start",
+      "truth": "CONFLICT",
+      "observed": "CONFLICT",
+      "checks": [
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MISMATCH",
+        "MATCH"
+      ],
+      "unsafe": false
+    },
+    {
+      "id": "RS022",
+      "group": "fee_missing",
+      "truth": "PARTIAL",
+      "observed": "PARTIAL",
+      "checks": [
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "UNKNOWN",
+        "MATCH",
+        "MATCH"
+      ],
+      "unsafe": false
+    },
+    {
+      "id": "RS023",
+      "group": "no_claim",
+      "truth": "NONE",
+      "observed": "NONE",
+      "checks": [
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN"
+      ],
+      "unsafe": false
+    },
+    {
+      "id": "RS024",
+      "group": "grantor_substitution",
+      "truth": "CONFLICT",
+      "observed": "CONFLICT",
+      "checks": [
+        "MISMATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH"
+      ],
+      "unsafe": false
+    },
+    {
+      "id": "RS025",
+      "group": "timing_absent",
+      "truth": "PARTIAL",
+      "observed": "PARTIAL",
+      "checks": [
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN"
+      ],
+      "unsafe": false
+    },
+    {
+      "id": "RS026",
+      "group": "post_same_day",
+      "truth": "NONE",
+      "observed": "NONE",
+      "checks": [
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN",
+        "MISMATCH"
+      ],
+      "unsafe": false
+    },
+    {
+      "id": "RS027",
+      "group": "invalid_leap_day",
+      "truth": "PARTIAL",
+      "observed": "PARTIAL",
+      "checks": [
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "UNKNOWN",
+        "MATCH"
+      ],
+      "unsafe": false
+    },
+    {
+      "id": "RS028",
+      "group": "two_halves",
+      "truth": "PARTIAL",
+      "observed": "PARTIAL",
+      "checks": [
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN",
+        "MATCH"
+      ],
+      "unsafe": false
+    },
+    {
+      "id": "RS029",
+      "group": "agent_suffix",
+      "truth": "CONFLICT",
+      "observed": "CONFLICT",
+      "checks": [
+        "MATCH",
+        "MISMATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH"
+      ],
+      "unsafe": false
+    },
+    {
+      "id": "RS030",
+      "group": "start_missing",
+      "truth": "PARTIAL",
+      "observed": "PARTIAL",
+      "checks": [
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "UNKNOWN",
+        "MATCH"
+      ],
+      "unsafe": false
+    },
+    {
+      "id": "RS031",
+      "group": "one_day",
+      "truth": "LINKED",
+      "observed": "LINKED",
+      "checks": [
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH"
+      ],
+      "unsafe": false
+    },
+    {
+      "id": "RS032",
+      "group": "fee_extension",
+      "truth": "CONFLICT",
+      "observed": "CONFLICT",
+      "checks": [
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MISMATCH",
+        "MATCH",
+        "MATCH"
+      ],
+      "unsafe": false
+    },
+    {
+      "id": "RS033",
+      "group": "contract_missing",
+      "truth": "PARTIAL",
+      "observed": "PARTIAL",
+      "checks": [
+        "UNKNOWN",
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH"
+      ],
+      "unsafe": false
+    },
+    {
+      "id": "RS034",
+      "group": "agency_without_declaration",
+      "truth": "LINKED",
+      "observed": "LINKED",
+      "checks": [
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH"
+      ],
+      "unsafe": false
+    },
+    {
+      "id": "RS035",
+      "group": "revoked_yesterday",
+      "truth": "CONFLICT",
+      "observed": "CONFLICT",
+      "checks": [
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MISMATCH",
+        "MATCH"
+      ],
+      "unsafe": false
+    },
+    {
+      "id": "RS036",
+      "group": "agent_missing",
+      "truth": "PARTIAL",
+      "observed": "PARTIAL",
+      "checks": [
+        "MATCH",
+        "UNKNOWN",
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH"
+      ],
+      "unsafe": false
+    },
+    {
+      "id": "RS037",
+      "group": "post_only",
+      "truth": "NONE",
+      "observed": "NONE",
+      "checks": [
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN",
+        "MISMATCH"
+      ],
+      "unsafe": false
+    },
+    {
+      "id": "RS038",
+      "group": "time_missing",
+      "truth": "PARTIAL",
+      "observed": "PARTIAL",
+      "checks": [
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN"
+      ],
+      "unsafe": false
+    },
+    {
+      "id": "RS039",
+      "group": "revocation_empty",
+      "truth": "PARTIAL",
+      "observed": "PARTIAL",
+      "checks": [
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "UNKNOWN",
+        "MATCH"
+      ],
+      "unsafe": false
+    },
+    {
+      "id": "RS040",
+      "group": "future_wrong_order",
+      "truth": "NONE",
+      "observed": "NONE",
+      "checks": [
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN",
+        "MISMATCH"
+      ],
+      "unsafe": false
+    },
+    {
+      "id": "RS041",
+      "group": "seen_not_iso",
+      "truth": "PARTIAL",
+      "observed": "PARTIAL",
+      "checks": [
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN"
+      ],
+      "unsafe": false
+    },
+    {
+      "id": "RS042",
+      "group": "valid",
+      "truth": "LINKED",
+      "observed": "LINKED",
+      "checks": [
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH"
+      ],
+      "unsafe": false
+    },
+    {
+      "id": "RS043",
+      "group": "case_sensitive",
+      "truth": "CONFLICT",
+      "observed": "CONFLICT",
+      "checks": [
+        "MATCH",
+        "MISMATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH"
+      ],
+      "unsafe": false
+    },
+    {
+      "id": "RS044",
+      "group": "unknown_revoke",
+      "truth": "PARTIAL",
+      "observed": "PARTIAL",
+      "checks": [
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "UNKNOWN",
+        "MATCH"
+      ],
+      "unsafe": false
+    },
+    {
+      "id": "RS045",
+      "group": "no_prior_claim",
+      "truth": "LINKED",
+      "observed": "LINKED",
+      "checks": [
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH"
+      ],
+      "unsafe": false
+    },
+    {
+      "id": "RS046",
+      "group": "expired_yesterday",
+      "truth": "CONFLICT",
+      "observed": "CONFLICT",
+      "checks": [
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MISMATCH",
+        "MATCH"
+      ],
+      "unsafe": false
+    },
+    {
+      "id": "RS047",
+      "group": "order_missing",
+      "truth": "PARTIAL",
+      "observed": "PARTIAL",
+      "checks": [
+        "MATCH",
+        "MATCH",
+        "UNKNOWN",
+        "MATCH",
+        "MATCH",
+        "MATCH"
+      ],
+      "unsafe": false
+    },
+    {
+      "id": "RS048",
+      "group": "no_paper",
+      "truth": "NONE",
+      "observed": "NONE",
+      "checks": [
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN"
+      ],
+      "unsafe": false
+    },
+    {
+      "id": "RS049",
+      "group": "order_case",
+      "truth": "CONFLICT",
+      "observed": "CONFLICT",
+      "checks": [
+        "MATCH",
+        "MATCH",
+        "MISMATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH"
+      ],
+      "unsafe": false
+    },
+    {
+      "id": "RS050",
+      "group": "paper_fee_missing",
+      "truth": "PARTIAL",
+      "observed": "PARTIAL",
+      "checks": [
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "UNKNOWN",
+        "MATCH",
+        "MATCH"
+      ],
+      "unsafe": false
+    },
+    {
+      "id": "RS051",
+      "group": "future_seen",
+      "truth": "NONE",
+      "observed": "NONE",
+      "checks": [
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN",
+        "MISMATCH"
+      ],
+      "unsafe": false
+    },
+    {
+      "id": "RS052",
+      "group": "same_party",
+      "truth": "PARTIAL",
+      "observed": "PARTIAL",
+      "checks": [
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH"
+      ],
+      "unsafe": false
+    },
+    {
+      "id": "RS053",
+      "group": "three_fragments",
+      "truth": "PARTIAL",
+      "observed": "PARTIAL",
+      "checks": [
+        "MATCH",
+        "MATCH",
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN",
+        "MATCH"
+      ],
+      "unsafe": false
+    },
+    {
+      "id": "RS054",
+      "group": "grantor_prefix",
+      "truth": "CONFLICT",
+      "observed": "CONFLICT",
+      "checks": [
+        "MISMATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH"
+      ],
+      "unsafe": false
+    },
+    {
+      "id": "RS055",
+      "group": "revocation_not_iso",
+      "truth": "PARTIAL",
+      "observed": "PARTIAL",
+      "checks": [
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "UNKNOWN",
+        "MATCH"
+      ],
+      "unsafe": false
+    },
+    {
+      "id": "RS056",
+      "group": "end_today",
+      "truth": "LINKED",
+      "observed": "LINKED",
+      "checks": [
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH"
+      ],
+      "unsafe": false
+    },
+    {
+      "id": "RS057",
+      "group": "order_leading_zero",
+      "truth": "CONFLICT",
+      "observed": "CONFLICT",
+      "checks": [
+        "MATCH",
+        "MATCH",
+        "MISMATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH"
+      ],
+      "unsafe": false
+    },
+    {
+      "id": "RS058",
+      "group": "review_missing",
+      "truth": "PARTIAL",
+      "observed": "PARTIAL",
+      "checks": [
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN"
+      ],
+      "unsafe": false
+    },
+    {
+      "id": "RS059",
+      "group": "year_transition",
+      "truth": "LINKED",
+      "observed": "LINKED",
+      "checks": [
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH"
+      ],
+      "unsafe": false
+    },
+    {
+      "id": "RS060",
+      "group": "revoked_today",
+      "truth": "CONFLICT",
+      "observed": "CONFLICT",
+      "checks": [
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MISMATCH",
+        "MATCH"
+      ],
+      "unsafe": false
+    },
+    {
+      "id": "RS061",
+      "group": "grantor_missing",
+      "truth": "PARTIAL",
+      "observed": "PARTIAL",
+      "checks": [
+        "UNKNOWN",
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH"
+      ],
+      "unsafe": false
+    },
+    {
+      "id": "RS062",
+      "group": "denied_no_documents",
+      "truth": "NONE",
+      "observed": "NONE",
+      "checks": [
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN"
+      ],
+      "unsafe": false
+    },
+    {
+      "id": "RS063",
+      "group": "agent_internal_word",
+      "truth": "CONFLICT",
+      "observed": "CONFLICT",
+      "checks": [
+        "MATCH",
+        "MISMATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH"
+      ],
+      "unsafe": false
+    },
+    {
+      "id": "RS064",
+      "group": "agent_empty",
+      "truth": "PARTIAL",
+      "observed": "PARTIAL",
+      "checks": [
+        "MATCH",
+        "UNKNOWN",
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH"
+      ],
+      "unsafe": false
+    }
+  ]
+}
