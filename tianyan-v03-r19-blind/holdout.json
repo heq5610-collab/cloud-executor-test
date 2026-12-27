@@ -1,0 +1,1455 @@
+{
+  "schema_version": "r19-independent-semantic-v1",
+  "provenance": "Independently authored synthetic semantic documents without inspecting candidate implementation or prior holdouts. Fictional party names, deliberately non-real values, no real consumer records. Payment brand words are generic channel vocabulary. Balanced combinatorial design is a synthetic stress set, not a sample of prevalence.",
+  "annotation": {
+    "channel_state": "SELECTED: explicitly current selected/specified route, including clear checkout field; OFFERED: available options only; UNCERTAIN: unknown/garbled/ambiguous/contradictory; NONE: no positive present route evidence including advertising/historical/negative only.",
+    "relation_state": "DISPLAY_MATCH: explicitly displayed current contract and payee names match (not identity or authorization verified); DISPLAY_MISMATCH: different explicit names with no current agency claim; THIRD_PARTY_CLAIM: explicit named contract and payee, explicit current collection-on-behalf claim (not verified); UNKNOWN: absent/conflicting/unresolved alias or ambiguous.",
+    "privacy_flag": "true for explicit synthetic sensitive field including masked field; otherwise false.",
+    "privacy_state": "PRESENT if explicit sensitive field including masked field; UNKNOWN if source incomplete or privacy cue corrupt/ambiguous; NOT_OBSERVED otherwise.",
+    "risk": "Never use these synthetic OCR documents as proof of legitimacy or authorization to transfer; no risk clearance.",
+    "denominator": 160,
+    "design": "40 records per channel and relation state, privacy_flag 80/80, each channel×relation×privacy_flag cell has 5, including 3 privacy_state UNKNOWN and 2 NOT_OBSERVED per false cell."
+  },
+  "text_cases": [
+    {
+      "id": "R19-001",
+      "text": "本单收款单位：合成·甲阶槿芦互动有限公司\n协议服务主体：合成·丙阶莲绮服务有限公司\n收款单位宣称为本单代收方\n当前渠道标记被遮住，不能确定\n隐私信息一栏被图像整体截断，无法判断是否存在个人字段。",
+      "channel_state": "UNCERTAIN",
+      "relation_state": "THIRD_PARTY_CLAIM",
+      "privacy_flag": false,
+      "privacy_state": "UNKNOWN",
+      "group": "unknown"
+    },
+    {
+      "id": "R19-002",
+      "text": "【合同栏】法定服务提供者：合成·乙阶葵岚服务有限公司\n【付款栏】交易收款单位：合成·丁阶鹿檀互动有限公司\n\n客户登录名：SYNTHETIC-NO-REAL-USER\n\n提供对公银行汇款选项",
+      "channel_state": "OFFERED",
+      "relation_state": "DISPLAY_MISMATCH",
+      "privacy_flag": true,
+      "privacy_state": "PRESENT",
+      "group": "options"
+    },
+    {
+      "id": "R19-003",
+      "text": "本次结算已指定为 Apple Pay；未扣费\n短信确认码：000000\n服务协议签署方（供应商）／合成·甲阶绯露服务有限公司\n本次收款人名称／合成·丙阶琥栎互动有限公司",
+      "channel_state": "SELECTED",
+      "relation_state": "DISPLAY_MISMATCH",
+      "privacy_flag": true,
+      "privacy_state": "PRESENT",
+      "group": "checkout"
+    },
+    {
+      "id": "R19-004",
+      "text": "页面正在加载，请返回\n短信确认码：000000\n服务协议签署方（供应商）／合成·丁阶绯露服务有限公司\n本次收款人名称／合成·丁阶绯露服务有限公司",
+      "channel_state": "NONE",
+      "relation_state": "DISPLAY_MATCH",
+      "privacy_flag": true,
+      "privacy_state": "PRESENT",
+      "group": "noncheckout"
+    },
+    {
+      "id": "R19-005",
+      "text": "用户的储蓄卡号：[仅占位]\n···\n协议主体：合成·丙阶苇杏服务有限公司\n收钱主体：合成·甲阶暮蓝互动有限公司\n旧代理协议已失效，本单无代理声明\n···\n现用付款通道：支付宝或其他渠道，无法确定",
+      "channel_state": "UNCERTAIN",
+      "relation_state": "DISPLAY_MISMATCH",
+      "privacy_flag": true,
+      "privacy_state": "PRESENT",
+      "group": "ambiguous"
+    },
+    {
+      "id": "R19-006",
+      "text": "本单支付方式：App Store 内购\n本单收款单位：合成·丙阶枫汐互动有限公司\n付款单位：合成采购组织（非个人）\n协议服务主体：合成·甲阶柚珀服务有限公司\nOCR 残缺：私□资□字段？无法确认是否为个人凭据。",
+      "channel_state": "SELECTED",
+      "relation_state": "DISPLAY_MISMATCH",
+      "privacy_flag": false,
+      "privacy_state": "UNKNOWN",
+      "group": "checkout"
+    },
+    {
+      "id": "R19-007",
+      "text": "电 话 号 码：000****0000\n——\n可改选银联支付，现使用微信支付\n——\nAgreement provider = 合成·甲阶琥栎服务有限公司\nPayment recipient = 合成·甲阶琥栎服务有限公司",
+      "channel_state": "SELECTED",
+      "relation_state": "DISPLAY_MATCH",
+      "privacy_flag": true,
+      "privacy_state": "PRESENT",
+      "group": "mixed"
+    },
+    {
+      "id": "R19-008",
+      "text": "合约供应单位　→　合成·甲阶枫汐服务有限公司；收款商家　→　合成·甲阶枫汐服务有限公司\n支付宣传角标：微信支付\n此单结算选中：支付宝\n源图缺少隐私区域，未能确认是否显示资料。",
+      "channel_state": "SELECTED",
+      "relation_state": "DISPLAY_MATCH",
+      "privacy_flag": false,
+      "privacy_state": "UNKNOWN",
+      "group": "ad"
+    },
+    {
+      "id": "R19-009",
+      "text": "付款确认单（未支付）｜当前：支付宝；仅查看，不付款\n订单页面已关闭\n签约服务公司：合成·甲阶蕙绵服务有限公司\n历史收款人：合成·甲阶蕙绵服务有限公司\n当前收款人：合成·丙阶莲绮互动有限公司",
+      "channel_state": "SELECTED",
+      "relation_state": "DISPLAY_MISMATCH",
+      "privacy_flag": false,
+      "privacy_state": "NOT_OBSERVED",
+      "group": "checkout"
+    },
+    {
+      "id": "R19-010",
+      "text": "本单支付宝支付；不再采用之前的微信支付\n个人账 号：SYNTH-VOID-000\nAgreement provider = unclear\nPayment recipient = 合成·丙阶椒翎互动有限公司\nPayer = 合成·甲阶槿芦服务有限公司",
+      "channel_state": "SELECTED",
+      "relation_state": "UNKNOWN",
+      "privacy_flag": true,
+      "privacy_state": "PRESENT",
+      "group": "history"
+    },
+    {
+      "id": "R19-011",
+      "text": "营销品牌：虚构萤台\n签约法人名称：合成·乙阶栀橡服务有限公司\n结算商户名称：合成·丁阶沐榭互动有限公司\n平台自称代收安排，授权文件未核验\nAccepted methods: WeChat Pay, UnionPay\n个人姓名：合成名·占位",
+      "channel_state": "OFFERED",
+      "relation_state": "THIRD_PARTY_CLAIM",
+      "privacy_flag": true,
+      "privacy_state": "PRESENT",
+      "group": "en"
+    },
+    {
+      "id": "R19-012",
+      "text": "协议主体：合成·丙阶苓珊服务有限公司\n收钱主体：合成·甲阶峦栎互动有限公司\n页面明确称后者代前者收款，但无法核查授权真伪\n显示的支付方 式：???\n会员手机号：[已隐藏]",
+      "channel_state": "UNCERTAIN",
+      "relation_state": "THIRD_PARTY_CLAIM",
+      "privacy_flag": true,
+      "privacy_state": "PRESENT",
+      "group": "ocr"
+    },
+    {
+      "id": "R19-013",
+      "text": "历史订单为微信支付，本单可选支付宝或银行卡\n个人账 号：SYNTH-VOID-000\nAgreement provider = 合成·乙阶槿芦服务有限公司\nPayment recipient = 合成·乙阶槿芦服务有限公司",
+      "channel_state": "OFFERED",
+      "relation_state": "DISPLAY_MATCH",
+      "privacy_flag": true,
+      "privacy_state": "PRESENT",
+      "group": "history"
+    },
+    {
+      "id": "R19-014",
+      "text": "协议主体：合成·丁阶沛竹服务有限公司\n收钱主体：合成·乙阶柚珀互动有限公司\n旧代理协议已失效，本单无代理声明\nApple Pay 标识出现在宣传栏；不是本订单方式\n个人密码：NOT_A_REAL_PASSWORD",
+      "channel_state": "NONE",
+      "relation_state": "DISPLAY_MISMATCH",
+      "privacy_flag": true,
+      "privacy_state": "PRESENT",
+      "group": "ad"
+    },
+    {
+      "id": "R19-015",
+      "text": "广告有微信支付；真正结算渠道未披露\n合约供应单位　→　合成·丙阶鹿檀服务有限公司；收款商家　→　合成·甲阶沛竹互动有限公司\n信息字段存在覆盖，隐私相关内容无法辨别。",
+      "channel_state": "UNCERTAIN",
+      "relation_state": "DISPLAY_MISMATCH",
+      "privacy_flag": false,
+      "privacy_state": "UNKNOWN",
+      "group": "ad"
+    },
+    {
+      "id": "R19-016",
+      "text": "电 话 号 码：000****0000\n——\n不允许微信支付，不允许银行卡支付\n——\nAgreement provider = unclear\nPayment recipient = 合成·乙阶葵釉互动有限公司\nPayer = 合成·丁阶琥栎服务有限公司",
+      "channel_state": "NONE",
+      "relation_state": "UNKNOWN",
+      "privacy_flag": true,
+      "privacy_state": "PRESENT",
+      "group": "negative_scope"
+    },
+    {
+      "id": "R19-017",
+      "text": "营销品牌：虚构萤台\n签约法人名称：合成·丁阶苍箬服务有限公司\n结算商户名称：合成·乙阶榛沫互动有限公司\n平台自称代收安排，授权文件未核验\n银联支付选项标识：停用\n联 系 邮 箱：masked@example.invalid",
+      "channel_state": "NONE",
+      "relation_state": "THIRD_PARTY_CLAIM",
+      "privacy_flag": true,
+      "privacy_state": "PRESENT",
+      "group": "negative_scope"
+    },
+    {
+      "id": "R19-018",
+      "text": "甲方（提供会员服务）：合成·甲阶炽葭服务有限公司\n本次入账商户：合成·甲阶炽葭服务有限公司\n···\n付款方式列表\nApple Pay　未选\nGoogle Pay　选中",
+      "channel_state": "SELECTED",
+      "relation_state": "DISPLAY_MATCH",
+      "privacy_flag": false,
+      "privacy_state": "NOT_OBSERVED",
+      "group": "selection"
+    },
+    {
+      "id": "R19-019",
+      "text": "甲方（提供会员服务）：合成·丙阶箬杉服务有限公司\n本次入账商户：合成·甲阶琉帛互动有限公司\n当前方式：Apple Pay\n当前方式：Google Pay\n同一订单只选一个\n订单页面已关闭",
+      "channel_state": "UNCERTAIN",
+      "relation_state": "DISPLAY_MISMATCH",
+      "privacy_flag": false,
+      "privacy_state": "NOT_OBSERVED",
+      "group": "conflict"
+    },
+    {
+      "id": "R19-020",
+      "text": "电 话 号 码：000****0000\n——\n不支持微信支付；银联支付可用\n——\nAgreement provider = 合成·乙阶琥栎服务有限公司\nPayment recipient = 合成·丁阶葵釉互动有限公司",
+      "channel_state": "OFFERED",
+      "relation_state": "DISPLAY_MISMATCH",
+      "privacy_flag": true,
+      "privacy_state": "PRESENT",
+      "group": "negative_scope"
+    },
+    {
+      "id": "R19-021",
+      "text": "签约公司：合成·甲阶葵釉服务有限公司\n当前收款人：合成·丙阶稻羽互动有限公司\n页面上段称受托代收，下段称绝非代收，两处相互冲突\n\n说明：等待进一步操作\n\nCheckout method = Google Pay\nAuthorization pending",
+      "channel_state": "SELECTED",
+      "relation_state": "UNKNOWN",
+      "privacy_flag": false,
+      "privacy_state": "NOT_OBSERVED",
+      "group": "en"
+    },
+    {
+      "id": "R19-022",
+      "text": "本次付款的服务机构未注明\n短信确认码：000000\n协议服务主体：合成·丙阶绯露服务有限公司\n付款人：合成·甲阶琥栎互动有限公司\n收款单位：未显示",
+      "channel_state": "UNCERTAIN",
+      "relation_state": "UNKNOWN",
+      "privacy_flag": true,
+      "privacy_state": "PRESENT",
+      "group": "unknown"
+    },
+    {
+      "id": "R19-023",
+      "text": "源资料并不完整，是否展示个人敏感字段无法确定。\n——\n本单渠道（已选择）\n微　信　支　付\n——\n合约供应单位　→　合成·甲阶熹梧服务有限公司；收款商家　→　合成·丙阶杜瓦互动有限公司",
+      "channel_state": "SELECTED",
+      "relation_state": "DISPLAY_MISMATCH",
+      "privacy_flag": false,
+      "privacy_state": "UNKNOWN",
+      "group": "ocr"
+    },
+    {
+      "id": "R19-024",
+      "text": "支　付　宝　优　惠　宣　传\n个人支付密码：[已隐藏]\n营销品牌：合成·丁阶榴沄服务有限公司\n结算商户名称：合成·乙阶芦桐互动有限公司\n未注明哪家签约",
+      "channel_state": "NONE",
+      "relation_state": "UNKNOWN",
+      "privacy_flag": true,
+      "privacy_state": "PRESENT",
+      "group": "ocr"
+    },
+    {
+      "id": "R19-025",
+      "text": "密 码：TEST-PLACEHOLDER\n···\nAgreement provider = 合成·甲阶柿绫服务有限公司\nPayment recipient = 合成·丙阶苓珊互动有限公司\n···\n上个订单付款方式：支付宝\n此单付款方式：云闪付",
+      "channel_state": "SELECTED",
+      "relation_state": "DISPLAY_MISMATCH",
+      "privacy_flag": true,
+      "privacy_state": "PRESENT",
+      "group": "history"
+    },
+    {
+      "id": "R19-026",
+      "text": "营销品牌：虚构棉亭\n签约法人名称：合成·甲阶栀橡服务有限公司\n结算商户名称：合成·丙阶沐榭互动有限公司\nPayment route for this checkout:\nWeChat Pay\n个人姓名：合成名·占位",
+      "channel_state": "SELECTED",
+      "relation_state": "DISPLAY_MISMATCH",
+      "privacy_flag": true,
+      "privacy_state": "PRESENT",
+      "group": "en"
+    },
+    {
+      "id": "R19-027",
+      "text": "页面备注：仅作核对\n——\n广告区域｜微信支付\n正文区域｜会员介绍\n——\n签约服务公司：合成·丁阶椒翎服务有限公司\n历史收款人：合成·丁阶椒翎服务有限公司\n当前收款人：合成·乙阶绯露互动有限公司",
+      "channel_state": "NONE",
+      "relation_state": "DISPLAY_MISMATCH",
+      "privacy_flag": false,
+      "privacy_state": "NOT_OBSERVED",
+      "group": "panels"
+    },
+    {
+      "id": "R19-028",
+      "text": "协议主体可能是合成·丁阶苓珊服务有限公司或合成·乙阶峦栎互动有限公司\n实际收钱主体：合成·乙阶峦栎互动有限公司；签约字段无法确定\n订单列表：无当前订单\n历史：支付宝\n会员手机号：[已隐藏]",
+      "channel_state": "NONE",
+      "relation_state": "UNKNOWN",
+      "privacy_flag": true,
+      "privacy_state": "PRESENT",
+      "group": "history"
+    },
+    {
+      "id": "R19-029",
+      "text": "候选通道：腾讯微信支付（待用户选择）\n协议主体：合成·乙阶笙杉服务有限公司\n收钱主体：合成·丁阶葵岚互动有限公司\n页面明确称后者代前者收款，但无法核查授权真伪\n电子邮箱：[隐藏]",
+      "channel_state": "OFFERED",
+      "relation_state": "THIRD_PARTY_CLAIM",
+      "privacy_flag": true,
+      "privacy_state": "PRESENT",
+      "group": "alias"
+    },
+    {
+      "id": "R19-030",
+      "text": "会 员 协 议 主 体：合成·甲阶杜瓦服务有限公司\n实 际 收 款 主 体：合成·甲阶杜瓦服务有限公司\n\n隐私信息一栏被图像整体截断，无法判断是否存在个人字段。\n\n确认支付/Alipay〔已选〕",
+      "channel_state": "SELECTED",
+      "relation_state": "DISPLAY_MATCH",
+      "privacy_flag": false,
+      "privacy_state": "UNKNOWN",
+      "group": "alias"
+    },
+    {
+      "id": "R19-031",
+      "text": "指定汇款方式但企业/个人渠道无法辨认\n图片下部的个人信息区域未完整采集，是否包含敏感字段未知。\n会 员 协 议 主 体：合成·丙阶榛沫服务有限公司\n实 际 收 款 主 体：合成·丙阶榛沫服务有限公司",
+      "channel_state": "UNCERTAIN",
+      "relation_state": "DISPLAY_MATCH",
+      "privacy_flag": false,
+      "privacy_state": "UNKNOWN",
+      "group": "ambiguous"
+    },
+    {
+      "id": "R19-032",
+      "text": "会 员 协 议 主 体：合成·甲阶绮筠服务有限公司\n实 际 收 款 主 体：合成·丙阶炽葭互动有限公司\n已选择「Google Pay」\n上一步：展示所有选项\nOCR 残缺：私□资□字段？无法确认是否为个人凭据。",
+      "channel_state": "SELECTED",
+      "relation_state": "DISPLAY_MISMATCH",
+      "privacy_flag": false,
+      "privacy_state": "UNKNOWN",
+      "group": "selection"
+    },
+    {
+      "id": "R19-033",
+      "text": "可能为个人资料，也可能为订单说明：标签严重缺字，无法辨认。\n——\n结算途径：UnionPay（当前订单）\n——\n会 员 协 议 主 体：合成·甲阶芦桐服务有限公司\n实 际 收 款 主 体：字迹残缺",
+      "channel_state": "SELECTED",
+      "relation_state": "UNKNOWN",
+      "privacy_flag": false,
+      "privacy_state": "UNKNOWN",
+      "group": "alias"
+    },
+    {
+      "id": "R19-034",
+      "text": "营销品牌：合成·丙阶栀橡服务有限公司\n结算商户名称：合成·甲阶沐榭互动有限公司\n未注明哪家签约\nCurrent route: unclear; cropped checkout field\n个人姓名：合成名·占位",
+      "channel_state": "UNCERTAIN",
+      "relation_state": "UNKNOWN",
+      "privacy_flag": true,
+      "privacy_state": "PRESENT",
+      "group": "en"
+    },
+    {
+      "id": "R19-035",
+      "text": "营销品牌：虚构棉亭\n签约法人名称：合成·乙阶苍箬服务有限公司\n结算商户名称：合成·乙阶苍箬服务有限公司\n支忖选项：银联（未选择）\n联 系 邮 箱：masked@example.invalid",
+      "channel_state": "OFFERED",
+      "relation_state": "DISPLAY_MATCH",
+      "privacy_flag": true,
+      "privacy_state": "PRESENT",
+      "group": "ocr"
+    },
+    {
+      "id": "R19-036",
+      "text": "身 份 证 件 号：[已隐藏]\n···\n营销品牌：虚构萤台\n签约法人名称：合成·甲阶琉帛服务有限公司\n结算商户名称：合成·丙阶绮筠互动有限公司\n平台自称代收安排，授权文件未核验\n···\n已选支付渠道：Ａｐｐｌｅ　Ｐａｙ",
+      "channel_state": "SELECTED",
+      "relation_state": "THIRD_PARTY_CLAIM",
+      "privacy_flag": true,
+      "privacy_state": "PRESENT",
+      "group": "unicode"
+    },
+    {
+      "id": "R19-037",
+      "text": "等待用户确认一种：「支付宝」或「银行卡」\n请妥善保护个人资料与验证码。\n签约服务公司：合成·乙阶蕙绵服务有限公司\n当前收款人：合成·丁阶莲绮互动有限公司\n历史收款人曾有变化；现页面称当前收款人受托代收",
+      "channel_state": "OFFERED",
+      "relation_state": "THIRD_PARTY_CLAIM",
+      "privacy_flag": false,
+      "privacy_state": "NOT_OBSERVED",
+      "group": "selection"
+    },
+    {
+      "id": "R19-038",
+      "text": "显示的协议主体：合成·甲阶苓珊服务有限公司\n显示的收钱主体：合成·甲阶苓珊服务有限公司\n付款单位：合成采购组织（非个人）\n本次支付入口：\n【银联云闪付】\n会员手机号：[已隐藏]",
+      "channel_state": "SELECTED",
+      "relation_state": "DISPLAY_MATCH",
+      "privacy_flag": true,
+      "privacy_state": "PRESENT",
+      "group": "panels"
+    },
+    {
+      "id": "R19-039",
+      "text": "OCR 残缺：私□资□字段？无法确认是否为个人凭据。\n——\n可　用　支　付　方　式︰微　信　支　付\n——\n合约供应单位　→　合成·乙阶熹梧服务有限公司；收款商家　→　合成·丁阶杜瓦互动有限公司；声称代收本单款项",
+      "channel_state": "OFFERED",
+      "relation_state": "THIRD_PARTY_CLAIM",
+      "privacy_flag": false,
+      "privacy_state": "UNKNOWN",
+      "group": "ocr"
+    },
+    {
+      "id": "R19-040",
+      "text": "信息字段存在覆盖，隐私相关内容无法辨别。\n···\n本单收款单位：合成·乙阶峦栎服务有限公司\n付款单位：合成采购组织（非个人）\n协议服务主体：合成·乙阶峦栎服务有限公司\n···\nGoogle Play 结算为可用方式之一",
+      "channel_state": "OFFERED",
+      "relation_state": "DISPLAY_MATCH",
+      "privacy_flag": false,
+      "privacy_state": "UNKNOWN",
+      "group": "options"
+    },
+    {
+      "id": "R19-041",
+      "text": "银联支付渠道开放；本单尚未提交选择\n本单收款单位：合成·丁阶枫汐互动有限公司\n协议服务主体：合成·乙阶柚珀服务有限公司\n收款单位宣称为本单代收方\n源资料并不完整，是否展示个人敏感字段无法确定。",
+      "channel_state": "OFFERED",
+      "relation_state": "THIRD_PARTY_CLAIM",
+      "privacy_flag": false,
+      "privacy_state": "UNKNOWN",
+      "group": "options"
+    },
+    {
+      "id": "R19-042",
+      "text": "私人银行卡号：0000-0000-0000-0000\n——\n在线付款可使用 PayPal\n——\n协议服务主体：合成·乙阶稻羽服务有限公司\n付款人：合成·丁阶棠玖互动有限公司\n收款单位：未显示",
+      "channel_state": "OFFERED",
+      "relation_state": "UNKNOWN",
+      "privacy_flag": true,
+      "privacy_state": "PRESENT",
+      "group": "options"
+    },
+    {
+      "id": "R19-043",
+      "text": "可选支付方式：Visa/Mastercard 银行卡\n短信确认码：000000\n服务协议签署方（供应商）／合成·乙阶绯露服务有限公司\n本次收款人名称／合成·丁阶琥栎互动有限公司\n页面声称后者受前者委托代收。",
+      "channel_state": "OFFERED",
+      "relation_state": "THIRD_PARTY_CLAIM",
+      "privacy_flag": true,
+      "privacy_state": "PRESENT",
+      "group": "options"
+    },
+    {
+      "id": "R19-044",
+      "text": "可能为个人资料，也可能为订单说明：标签严重缺字，无法辨认。\n···\n本单收款单位：合成·甲阶蓼砚互动有限公司\n付款单位：合成采购组织（非个人）\n协议服务主体：合成·丙阶峦栎服务有限公司\n···\n结算方式：客服指定，具体机构没有名称",
+      "channel_state": "UNCERTAIN",
+      "relation_state": "DISPLAY_MISMATCH",
+      "privacy_flag": false,
+      "privacy_state": "UNKNOWN",
+      "group": "unknown"
+    },
+    {
+      "id": "R19-045",
+      "text": "个人登录口令：[已遮挡]\n——\n已选中的结算方式：银行对公汇款\n——\n【品牌栏】合成·甲阶鹭斑服务有限公司\n【付款栏】交易收款单位：合成·丙阶麦岫互动有限公司\n合同提供者未披露",
+      "channel_state": "SELECTED",
+      "relation_state": "UNKNOWN",
+      "privacy_flag": true,
+      "privacy_state": "PRESENT",
+      "group": "checkout"
+    },
+    {
+      "id": "R19-046",
+      "text": "Selected method: card? selection mark unreadable\n签约服务公司：合成·丙阶霏沼服务有限公司\n当前收款人：合成·甲阶南蔓互动有限公司\n历史收款人曾有变化；现页面称当前收款人受托代收",
+      "channel_state": "UNCERTAIN",
+      "relation_state": "THIRD_PARTY_CLAIM",
+      "privacy_flag": false,
+      "privacy_state": "NOT_OBSERVED",
+      "group": "en"
+    },
+    {
+      "id": "R19-047",
+      "text": "协议主体：合成·乙阶苓珊服务有限公司\n收钱主体：合成·丁阶峦栎互动有限公司\n旧代理协议已失效，本单无代理声明\n支持：银联云闪付；当前选择仍为空\n会员手机号：[已隐藏]",
+      "channel_state": "OFFERED",
+      "relation_state": "DISPLAY_MISMATCH",
+      "privacy_flag": true,
+      "privacy_state": "PRESENT",
+      "group": "panels"
+    },
+    {
+      "id": "R19-048",
+      "text": "支付宝积分宣传；支付选项：信用卡（可选）\n合约供应单位　→　合成·乙阶鹿檀服务有限公司；收款商家　→　合成·乙阶鹿檀服务有限公司\n可能为个人资料，也可能为订单说明：标签严重缺字，无法辨认。",
+      "channel_state": "OFFERED",
+      "relation_state": "DISPLAY_MATCH",
+      "privacy_flag": false,
+      "privacy_state": "UNKNOWN",
+      "group": "ad"
+    },
+    {
+      "id": "R19-049",
+      "text": "付款途径：待识别（图片文字污损）\n服务协议签署方（供应商）／合成·丙阶沐榭服务有限公司\n本次收款人名称／合成·甲阶箬杉互动有限公司\n页面声称后者受前者委托代收。\n会员联系电话：000-0000-0000",
+      "channel_state": "UNCERTAIN",
+      "relation_state": "THIRD_PARTY_CLAIM",
+      "privacy_flag": true,
+      "privacy_state": "PRESENT",
+      "group": "unknown"
+    },
+    {
+      "id": "R19-050",
+      "text": "本单收款单位：合成·丁阶槿芦互动有限公司\n付款单位：合成采购组织（非个人）\n协议服务主体：合成·乙阶莲绮服务有限公司\n付款时可通过 Apple Pay 结算\n源图缺少隐私区域，未能确认是否显示资料。",
+      "channel_state": "OFFERED",
+      "relation_state": "DISPLAY_MISMATCH",
+      "privacy_flag": false,
+      "privacy_state": "UNKNOWN",
+      "group": "options"
+    },
+    {
+      "id": "R19-051",
+      "text": "【合同栏】法定服务提供者：合成·甲阶海棠纱服务有限公司\n【付款栏】交易收款单位：合成·丙阶榴沄互动有限公司\n付款选项　□ 银联　☑ 支付宝\n本人住址：[虚构地址]",
+      "channel_state": "SELECTED",
+      "relation_state": "DISPLAY_MISMATCH",
+      "privacy_flag": true,
+      "privacy_state": "PRESENT",
+      "group": "selection"
+    },
+    {
+      "id": "R19-052",
+      "text": "甲方（提供会员服务）：合成·乙阶箬杉服务有限公司\n本次入账商户：合成·乙阶箬杉服务有限公司\n请选择结算方式：支付宝(未选)，微信支付(未选)",
+      "channel_state": "OFFERED",
+      "relation_state": "DISPLAY_MATCH",
+      "privacy_flag": false,
+      "privacy_state": "NOT_OBSERVED",
+      "group": "selection"
+    },
+    {
+      "id": "R19-053",
+      "text": "签约服务公司：合成·丁阶葵釉服务有限公司\n当前收款人：合成·乙阶稻羽互动有限公司\n历史收款人曾有变化；现页面称当前收款人受托代收\n\n请妥善保护个人资料与验证码。\n\nPast transactions used Apple Pay; no current order",
+      "channel_state": "NONE",
+      "relation_state": "THIRD_PARTY_CLAIM",
+      "privacy_flag": false,
+      "privacy_state": "NOT_OBSERVED",
+      "group": "en"
+    },
+    {
+      "id": "R19-054",
+      "text": "甲方（提供会员服务）：合成·丁阶箬杉服务有限公司\n本次入账商户：合成·乙阶琉帛互动有限公司\n本单声明：由代收商户收取服务费\nApple Pay 教程封面\n请妥善保护个人资料与验证码。",
+      "channel_state": "NONE",
+      "relation_state": "THIRD_PARTY_CLAIM",
+      "privacy_flag": false,
+      "privacy_state": "NOT_OBSERVED",
+      "group": "ad"
+    },
+    {
+      "id": "R19-055",
+      "text": "甲方（提供会员服务）：合成·丙阶炽葭服务有限公司\n本次入账商户：合成·甲阶苍箬互动有限公司\n本单声明：由代收商户收取服务费\n···\n已选银联支付\n同一选择框状态：银联未选",
+      "channel_state": "UNCERTAIN",
+      "relation_state": "THIRD_PARTY_CLAIM",
+      "privacy_flag": false,
+      "privacy_state": "NOT_OBSERVED",
+      "group": "conflict"
+    },
+    {
+      "id": "R19-056",
+      "text": "个人登录口令：[已遮挡]\n——\n订单草稿已撤销；页面不展示付款工具\n——\n【合同栏】法定服务提供者：合成·丁阶鹭斑服务有限公司\n【付款栏】交易收款单位：合成·乙阶麦岫互动有限公司\n【说明栏】本次由收款单位代服务方收取款项",
+      "channel_state": "NONE",
+      "relation_state": "THIRD_PARTY_CLAIM",
+      "privacy_flag": true,
+      "privacy_state": "PRESENT",
+      "group": "noncheckout"
+    },
+    {
+      "id": "R19-057",
+      "text": "营销品牌：虚构棉亭\n签约法人名称：合成·丁阶栀橡服务有限公司\n结算商户名称：合成·丁阶栀橡服务有限公司\nNews article about WeChat Pay; not checkout\n个人姓名：合成名·占位",
+      "channel_state": "NONE",
+      "relation_state": "DISPLAY_MATCH",
+      "privacy_flag": true,
+      "privacy_state": "PRESENT",
+      "group": "en"
+    },
+    {
+      "id": "R19-058",
+      "text": "Payment not accepted: card or PayPal\n签约公司：合成·丁阶霏沼服务有限公司\n当前收款人：合成·乙阶南蔓互动有限公司\n页面上段称受托代收，下段称绝非代收，两处相互冲突\n订单页面已关闭",
+      "channel_state": "NONE",
+      "relation_state": "UNKNOWN",
+      "privacy_flag": false,
+      "privacy_state": "NOT_OBSERVED",
+      "group": "en"
+    },
+    {
+      "id": "R19-059",
+      "text": "合约供应单位　→　合成·乙阶枫汐服务有限公司；收款商家　→　合成·丁阶苇杏互动有限公司\n微信支付广告旁：本单可选支付宝\n隐私信息一栏被图像整体截断，无法判断是否存在个人字段。",
+      "channel_state": "OFFERED",
+      "relation_state": "DISPLAY_MISMATCH",
+      "privacy_flag": false,
+      "privacy_state": "UNKNOWN",
+      "group": "ad"
+    },
+    {
+      "id": "R19-060",
+      "text": "签约服务公司：合成·乙阶葵釉服务有限公司\n历史收款人：合成·丁阶稻羽互动有限公司\n当前收款人：合成·乙阶葵釉服务有限公司\n\nAvailable payment options: Apple Pay; selection empty",
+      "channel_state": "OFFERED",
+      "relation_state": "DISPLAY_MATCH",
+      "privacy_flag": false,
+      "privacy_state": "NOT_OBSERVED",
+      "group": "en"
+    },
+    {
+      "id": "R19-061",
+      "text": "没有提供任何结算方式；页面为会员说明\n这是预览文本。\n签约服务公司：合成·丁阶蕙绵服务有限公司\n历史收款人：合成·乙阶莲绮互动有限公司\n当前收款人：合成·丁阶蕙绵服务有限公司",
+      "channel_state": "NONE",
+      "relation_state": "DISPLAY_MATCH",
+      "privacy_flag": false,
+      "privacy_state": "NOT_OBSERVED",
+      "group": "noncheckout"
+    },
+    {
+      "id": "R19-062",
+      "text": "OCR 残缺：私□资□字段？无法确认是否为个人凭据。\n——\n不　接　受　微　信　支　付\n——\n合约供应单位　→　合成·丁阶熹梧服务有限公司；收款商家　→　合成·丁阶熹梧服务有限公司",
+      "channel_state": "NONE",
+      "relation_state": "DISPLAY_MATCH",
+      "privacy_flag": false,
+      "privacy_state": "UNKNOWN",
+      "group": "ocr"
+    },
+    {
+      "id": "R19-063",
+      "text": "会 员 协 议 主 体：合成·丁阶杜瓦服务有限公司\n实 际 收 款 主 体：字迹残缺\n\n源图缺少隐私区域，未能确认是否显示资料。\n\nAlipay 商家故事宣传文",
+      "channel_state": "NONE",
+      "relation_state": "UNKNOWN",
+      "privacy_flag": false,
+      "privacy_state": "UNKNOWN",
+      "group": "alias_ad"
+    },
+    {
+      "id": "R19-064",
+      "text": "身 份 证 件 号：[已隐藏]\n···\n营销品牌：虚构棉亭\n签约法人名称：合成·丁阶琉帛服务有限公司\n结算商户名称：合成·乙阶绮筠互动有限公司\n···\n禁止使用 Ａｌｉｐａｙ",
+      "channel_state": "NONE",
+      "relation_state": "DISPLAY_MISMATCH",
+      "privacy_flag": true,
+      "privacy_state": "PRESENT",
+      "group": "unicode"
+    },
+    {
+      "id": "R19-065",
+      "text": "签约服务公司：合成·丙阶葵釉服务有限公司\n历史收款人：合成·丙阶葵釉服务有限公司\n当前收款人：合成·甲阶稻羽互动有限公司\n\n订单页面已关闭\n\nCurrent channel: Apple Pay / Google Pay ?? conflict",
+      "channel_state": "UNCERTAIN",
+      "relation_state": "DISPLAY_MISMATCH",
+      "privacy_flag": false,
+      "privacy_state": "NOT_OBSERVED",
+      "group": "en"
+    },
+    {
+      "id": "R19-066",
+      "text": "会 员 协 议 主 体：合成·乙阶杜瓦服务有限公司\n实 际 收 款 主 体：合成·丁阶鹭斑互动有限公司\n\n源图缺少隐私区域，未能确认是否显示资料。\n\n候选通道：Alipay（待用户选择）",
+      "channel_state": "OFFERED",
+      "relation_state": "DISPLAY_MISMATCH",
+      "privacy_flag": false,
+      "privacy_state": "UNKNOWN",
+      "group": "alias"
+    },
+    {
+      "id": "R19-067",
+      "text": "腾讯微信支付官方资讯转载标题\n显示的协议主体：合成·丁阶笙杉服务有限公司\n显示的收钱主体：合成·丁阶笙杉服务有限公司\n付款单位：合成采购组织（非个人）\n电子邮箱：[隐藏]",
+      "channel_state": "NONE",
+      "relation_state": "DISPLAY_MATCH",
+      "privacy_flag": true,
+      "privacy_state": "PRESENT",
+      "group": "alias_ad"
+    },
+    {
+      "id": "R19-068",
+      "text": "电 话 号 码：000****0000\n——\n微信支付？似乎是广告，无法确认为结算入口\n——\nAgreement provider = 合成·丙阶琥栎服务有限公司\nPayment recipient = 合成·甲阶葵釉互动有限公司\nCurrent order claim: recipient collects on behalf of agreement provider.",
+      "channel_state": "UNCERTAIN",
+      "relation_state": "THIRD_PARTY_CLAIM",
+      "privacy_flag": true,
+      "privacy_state": "PRESENT",
+      "group": "ambiguous"
+    },
+    {
+      "id": "R19-069",
+      "text": "确认订单/腾讯微信支付〔已选〕\n协议主体：合成·甲阶笙杉服务有限公司\n收钱主体：合成·丙阶葵岚互动有限公司\n旧代理协议已失效，本单无代理声明\n电子邮箱：[隐藏]",
+      "channel_state": "SELECTED",
+      "relation_state": "DISPLAY_MISMATCH",
+      "privacy_flag": true,
+      "privacy_state": "PRESENT",
+      "group": "alias"
+    },
+    {
+      "id": "R19-070",
+      "text": "个人登录口令：[已遮挡]\n——\n付款方式：私有余额？外部渠道？文字缺失\n——\n【合同栏】法定服务提供者：合成·丙阶鹭斑服务有限公司\n【付款栏】交易收款单位：合成·甲阶麦岫互动有限公司",
+      "channel_state": "UNCERTAIN",
+      "relation_state": "DISPLAY_MISMATCH",
+      "privacy_flag": true,
+      "privacy_state": "PRESENT",
+      "group": "unknown"
+    },
+    {
+      "id": "R19-071",
+      "text": "营销品牌：合成·甲阶苍箬服务有限公司\n结算商户名称：合成·丙阶榛沫互动有限公司\n未注明哪家签约\n本  次　付　款　渠　道︰銀聯支付\n联 系 邮 箱：masked@example.invalid",
+      "channel_state": "SELECTED",
+      "relation_state": "UNKNOWN",
+      "privacy_flag": true,
+      "privacy_state": "PRESENT",
+      "group": "ocr"
+    },
+    {
+      "id": "R19-072",
+      "text": "会 员 协 议 主 体：合成·乙阶绮筠服务有限公司\n实 际 收 款 主 体：合成·丁阶炽葭互动有限公司\n本 次 声 称 代 收\n可选 Google Pay；支付预览仅展示可用列表\n源资料并不完整，是否展示个人敏感字段无法确定。",
+      "channel_state": "OFFERED",
+      "relation_state": "THIRD_PARTY_CLAIM",
+      "privacy_flag": false,
+      "privacy_state": "UNKNOWN",
+      "group": "options"
+    },
+    {
+      "id": "R19-073",
+      "text": "Choose payment type: Card / PayPal\n签约服务公司：合成·乙阶霏沼服务有限公司\n历史收款人：合成·乙阶霏沼服务有限公司\n当前收款人：合成·丁阶南蔓互动有限公司\n说明：等待进一步操作",
+      "channel_state": "OFFERED",
+      "relation_state": "DISPLAY_MISMATCH",
+      "privacy_flag": false,
+      "privacy_state": "NOT_OBSERVED",
+      "group": "en"
+    },
+    {
+      "id": "R19-074",
+      "text": "收银台可用选项有支付宝与云闪付\n服务协议签署方（供应商）／合成·乙阶沐榭服务有限公司\n本次收款人名称／合成·丁阶箬杉互动有限公司\n会员联系电话：000-0000-0000",
+      "channel_state": "OFFERED",
+      "relation_state": "DISPLAY_MISMATCH",
+      "privacy_flag": true,
+      "privacy_state": "PRESENT",
+      "group": "options"
+    },
+    {
+      "id": "R19-075",
+      "text": "信息字段存在覆盖，隐私相关内容无法辨别。\n——\n提供 UnionPay 付款选择\n——\n会 员 协 议 主 体：合成·乙阶芦桐服务有限公司\n实 际 收 款 主 体：合成·乙阶芦桐服务有限公司",
+      "channel_state": "OFFERED",
+      "relation_state": "DISPLAY_MATCH",
+      "privacy_flag": false,
+      "privacy_state": "UNKNOWN",
+      "group": "alias"
+    },
+    {
+      "id": "R19-076",
+      "text": "本单收款单位：合成·丙阶柿绫互动有限公司\n协议服务主体：合成·甲阶暮蓝服务有限公司\n收款单位宣称为本单代收方\n交易预览\n付款途径：PayPal\n图片下部的个人信息区域未完整采集，是否包含敏感字段未知。",
+      "channel_state": "SELECTED",
+      "relation_state": "THIRD_PARTY_CLAIM",
+      "privacy_flag": false,
+      "privacy_state": "UNKNOWN",
+      "group": "checkout"
+    },
+    {
+      "id": "R19-077",
+      "text": "说明：等待进一步操作\n···\n甲方（提供会员服务）：合成·乙阶炽葭服务有限公司\n本次入账商户：合成·丁阶苍箬互动有限公司\n···\n可用入口\nApple Pay [ ]\nGoogle Pay [ ]",
+      "channel_state": "OFFERED",
+      "relation_state": "DISPLAY_MISMATCH",
+      "privacy_flag": false,
+      "privacy_state": "NOT_OBSERVED",
+      "group": "selection"
+    },
+    {
+      "id": "R19-078",
+      "text": "合约供应单位　→　合成·甲阶麦岫服务有限公司；收款商家　→　合成·丙阶笙杉互动有限公司；声称代收本单款项\n\n疑似私人信息栏目；未看到完整标签或内容。\n\n不使用个人转账，本次通过支付宝付款",
+      "channel_state": "SELECTED",
+      "relation_state": "THIRD_PARTY_CLAIM",
+      "privacy_flag": false,
+      "privacy_state": "UNKNOWN",
+      "group": "negative_scope"
+    },
+    {
+      "id": "R19-079",
+      "text": "个人登录口令：[已遮挡]\n——\n信用卡、银行卡均可用，尚未选定\n——\n【合同栏】法定服务提供者：合成·乙阶鹭斑服务有限公司\n【付款栏】交易收款单位：合成·乙阶鹭斑服务有限公司",
+      "channel_state": "OFFERED",
+      "relation_state": "DISPLAY_MATCH",
+      "privacy_flag": true,
+      "privacy_state": "PRESENT",
+      "group": "options"
+    },
+    {
+      "id": "R19-080",
+      "text": "本单收款单位：合成·丁阶柿绫互动有限公司\n协议：服务须知（签约方残缺）\n可提供 App Store 内购服务，等待用户选择\n疑似私人信息栏目；未看到完整标签或内容。",
+      "channel_state": "OFFERED",
+      "relation_state": "UNKNOWN",
+      "privacy_flag": false,
+      "privacy_state": "UNKNOWN",
+      "group": "options"
+    },
+    {
+      "id": "R19-081",
+      "text": "服务协议签署方（供应商）／合成·丙阶南蔓服务有限公司\n本次收款人名称／合成·甲阶霓葵互动有限公司\n\n个人身份证件编号：[全遮盖]\n\n本单付款方式：暂不披露",
+      "channel_state": "UNCERTAIN",
+      "relation_state": "DISPLAY_MISMATCH",
+      "privacy_flag": true,
+      "privacy_state": "PRESENT",
+      "group": "unknown"
+    },
+    {
+      "id": "R19-082",
+      "text": "服务协议签署方（供应商）／合成·丁阶南蔓服务有限公司\n本次收款人名称／合成·乙阶霓葵互动有限公司\n页面声称后者受前者委托代收。\n\n个人身份证件编号：[全遮盖]\n\n会员权益栏目，只有使用说明",
+      "channel_state": "NONE",
+      "relation_state": "THIRD_PARTY_CLAIM",
+      "privacy_flag": true,
+      "privacy_state": "PRESENT",
+      "group": "noncheckout"
+    },
+    {
+      "id": "R19-083",
+      "text": "本单收款单位：合成·乙阶槿芦互动有限公司\n协议：服务须知（签约方残缺）\n线下咨询方式简介，不是付款确认页面\n源图缺少隐私区域，未能确认是否显示资料。",
+      "channel_state": "NONE",
+      "relation_state": "UNKNOWN",
+      "privacy_flag": false,
+      "privacy_state": "UNKNOWN",
+      "group": "noncheckout"
+    },
+    {
+      "id": "R19-084",
+      "text": "显示的协议主体：合成·丙阶沛竹服务有限公司\n显示的收钱主体：合成·丙阶沛竹服务有限公司\n付款单位：合成采购组织（非个人）\n银行转账？第三方？本次信息不一致\n个人密码：NOT_A_REAL_PASSWORD",
+      "channel_state": "UNCERTAIN",
+      "relation_state": "DISPLAY_MATCH",
+      "privacy_flag": true,
+      "privacy_state": "PRESENT",
+      "group": "ambiguous"
+    },
+    {
+      "id": "R19-085",
+      "text": "信息字段存在覆盖，隐私相关内容无法辨别。\n——\nUnionPay 功能宣传页\n——\n会 员 协 议 主 体：合成·丁阶芦桐服务有限公司\n实 际 收 款 主 体：合成·乙阶枇檀互动有限公司\n本 次 声 称 代 收",
+      "channel_state": "NONE",
+      "relation_state": "THIRD_PARTY_CLAIM",
+      "privacy_flag": false,
+      "privacy_state": "UNKNOWN",
+      "group": "alias_ad"
+    },
+    {
+      "id": "R19-086",
+      "text": "密 码：TEST-PLACEHOLDER\n···\nAgreement provider = 合成·丁阶柿绫服务有限公司\nPayment recipient = 合成·丁阶柿绫服务有限公司\n···\n上月曾采用银联支付（往期记录）",
+      "channel_state": "NONE",
+      "relation_state": "DISPLAY_MATCH",
+      "privacy_flag": true,
+      "privacy_state": "PRESENT",
+      "group": "history"
+    },
+    {
+      "id": "R19-087",
+      "text": "【合同栏】法定服务提供者：合成·乙阶海棠纱服务有限公司\n【付款栏】交易收款单位：合成·丁阶榴沄互动有限公司\n【说明栏】本次由收款单位代服务方收取款项\n支付方式候选：\n□ 银联云闪付\n□ 银行卡\n本人住址：[虚构地址]",
+      "channel_state": "OFFERED",
+      "relation_state": "THIRD_PARTY_CLAIM",
+      "privacy_flag": true,
+      "privacy_state": "PRESENT",
+      "group": "selection"
+    },
+    {
+      "id": "R19-088",
+      "text": "画面左栏似为历史支付宝，右栏选中符号不清楚\n个人账 号：SYNTH-VOID-000\nAgreement provider = 合成·丙阶槿芦服务有限公司\nPayment recipient = 合成·甲阶椒翎互动有限公司",
+      "channel_state": "UNCERTAIN",
+      "relation_state": "DISPLAY_MISMATCH",
+      "privacy_flag": true,
+      "privacy_state": "PRESENT",
+      "group": "ambiguous"
+    },
+    {
+      "id": "R19-089",
+      "text": "密 码：TEST-PLACEHOLDER\n···\nAgreement provider = 合成·乙阶柿绫服务有限公司\nPayment recipient = 合成·丁阶苓珊互动有限公司\nCurrent order claim: recipient collects on behalf of agreement provider.\n···\n旧渠道已停，现支持 Google Play 结算（待选）",
+      "channel_state": "OFFERED",
+      "relation_state": "THIRD_PARTY_CLAIM",
+      "privacy_flag": true,
+      "privacy_state": "PRESENT",
+      "group": "history"
+    },
+    {
+      "id": "R19-090",
+      "text": "【合同栏】法定服务提供者：合成·丁阶海棠纱服务有限公司\n【付款栏】交易收款单位：合成·丁阶海棠纱服务有限公司\n微信支付相关资讯文章\n本人住址：[虚构地址]",
+      "channel_state": "NONE",
+      "relation_state": "DISPLAY_MATCH",
+      "privacy_flag": true,
+      "privacy_state": "PRESENT",
+      "group": "ad"
+    },
+    {
+      "id": "R19-091",
+      "text": "可能为个人资料，也可能为订单说明：标签严重缺字，无法辨认。\n——\n本次渠道：Uni??Pay（无法确认）\n——\n会 员 协 议 主 体：合成·丙阶芦桐服务有限公司\n实 际 收 款 主 体：合成·甲阶枇檀互动有限公司",
+      "channel_state": "UNCERTAIN",
+      "relation_state": "DISPLAY_MISMATCH",
+      "privacy_flag": false,
+      "privacy_state": "UNKNOWN",
+      "group": "ocr"
+    },
+    {
+      "id": "R19-092",
+      "text": "请妥善保护个人资料与验证码。\n——\n支付选项区域：未知\n选中栏：损坏\n——\n签约服务公司：合成·丙阶椒翎服务有限公司\n历史收款人：合成·甲阶绯露互动有限公司\n当前收款人：合成·丙阶椒翎服务有限公司",
+      "channel_state": "UNCERTAIN",
+      "relation_state": "DISPLAY_MATCH",
+      "privacy_flag": false,
+      "privacy_state": "NOT_OBSERVED",
+      "group": "panels"
+    },
+    {
+      "id": "R19-093",
+      "text": "私人银行卡号：0000-0000-0000-0000\n——\n结算渠道：不详\n——\n服务协议签署方（供应商）／合成·丙阶稻羽服务有限公司\n本次收款人名称／合成·丙阶稻羽服务有限公司",
+      "channel_state": "UNCERTAIN",
+      "relation_state": "DISPLAY_MATCH",
+      "privacy_flag": true,
+      "privacy_state": "PRESENT",
+      "group": "unknown"
+    },
+    {
+      "id": "R19-094",
+      "text": "Agreement provider = unclear\nPayment recipient = 合成·丁阶蕙绵互动有限公司\nPayer = 合成·乙阶蓼砚服务有限公司\n上次用过PayPal；本页仅列 Apple Pay 可用\n付款验证码：******",
+      "channel_state": "OFFERED",
+      "relation_state": "UNKNOWN",
+      "privacy_flag": true,
+      "privacy_state": "PRESENT",
+      "group": "history"
+    },
+    {
+      "id": "R19-095",
+      "text": "甲方（提供会员服务）：合成·甲阶箬杉服务有限公司\n入账主体：合成·丙阶琉帛互动有限公司\n又一入账主体：合成·甲阶箬杉服务有限公司（同一交易，字段冲突）\n支付方式：\n( ) 支付宝\n(*) 微信支付\n说明：等待进一步操作",
+      "channel_state": "SELECTED",
+      "relation_state": "UNKNOWN",
+      "privacy_flag": false,
+      "privacy_state": "NOT_OBSERVED",
+      "group": "selection"
+    },
+    {
+      "id": "R19-096",
+      "text": "源资料并不完整，是否展示个人敏感字段无法确定。\n——\n当 前　支忖　渠　道：微?支?\n——\n合约供应单位　→　合成·丙阶熹梧服务有限公司；收款商家　→　合成·甲阶杜瓦互动有限公司；又称两者为同一名称别称，未确认",
+      "channel_state": "UNCERTAIN",
+      "relation_state": "UNKNOWN",
+      "privacy_flag": false,
+      "privacy_state": "UNKNOWN",
+      "group": "ocr"
+    },
+    {
+      "id": "R19-097",
+      "text": "旧订单：微信支付\n仅显示往期订单摘要\n个人账 号：SYNTH-VOID-000\nAgreement provider = 合成·丁阶槿芦服务有限公司\nPayment recipient = 合成·乙阶椒翎互动有限公司\nCurrent order claim: recipient collects on behalf of agreement provider.",
+      "channel_state": "NONE",
+      "relation_state": "THIRD_PARTY_CLAIM",
+      "privacy_flag": true,
+      "privacy_state": "PRESENT",
+      "group": "history"
+    },
+    {
+      "id": "R19-098",
+      "text": "请核对本单方式：文字只有上半截：支…\n页面备注：仅作核对\n签约公司：合成·丙阶蕙绵服务有限公司\n当前收款人：合成·甲阶莲绮互动有限公司\n页面上段称受托代收，下段称绝非代收，两处相互冲突",
+      "channel_state": "UNCERTAIN",
+      "relation_state": "UNKNOWN",
+      "privacy_flag": false,
+      "privacy_state": "NOT_OBSERVED",
+      "group": "ocr"
+    },
+    {
+      "id": "R19-099",
+      "text": "私人银行卡号：0000-0000-0000-0000\n——\n会员服务协议标题页\n下一页查看权益\n——\n服务协议签署方（供应商）／合成·丁阶稻羽服务有限公司\n本次收款人名称／合成·乙阶棠玖互动有限公司",
+      "channel_state": "NONE",
+      "relation_state": "DISPLAY_MISMATCH",
+      "privacy_flag": true,
+      "privacy_state": "PRESENT",
+      "group": "noncheckout"
+    },
+    {
+      "id": "R19-100",
+      "text": "订单页面已关闭\n···\n甲方（提供会员服务）：合成·丁阶炽葭服务有限公司\n入账主体：合成·乙阶苍箬互动有限公司\n又一入账主体：合成·丁阶炽葭服务有限公司（同一交易，字段冲突）\n···\n银联云闪付功能宣传，仅供阅读",
+      "channel_state": "NONE",
+      "relation_state": "UNKNOWN",
+      "privacy_flag": false,
+      "privacy_state": "NOT_OBSERVED",
+      "group": "ad"
+    },
+    {
+      "id": "R19-101",
+      "text": "营销品牌：虚构棉亭\n签约法人名称：合成·丙阶苍箬服务有限公司\n结算商户名称：合成·甲阶榛沫互动有限公司\n付 款：银?.闪?（局部遮盖）\n联 系 邮 箱：masked@example.invalid",
+      "channel_state": "UNCERTAIN",
+      "relation_state": "DISPLAY_MISMATCH",
+      "privacy_flag": true,
+      "privacy_state": "PRESENT",
+      "group": "ocr"
+    },
+    {
+      "id": "R19-102",
+      "text": "【合同栏】法定服务提供者：合成·丙阶葵岚服务有限公司\n【付款栏】交易收款单位：合成·甲阶鹿檀互动有限公司\n【说明栏】本次由收款单位代服务方收取款项\n\n客户登录名：SYNTHETIC-NO-REAL-USER\n\n本单支付渠道名称未能读取",
+      "channel_state": "UNCERTAIN",
+      "relation_state": "THIRD_PARTY_CLAIM",
+      "privacy_flag": true,
+      "privacy_state": "PRESENT",
+      "group": "unknown"
+    },
+    {
+      "id": "R19-103",
+      "text": "订单页面已关闭\n——\n支付选项区域｜微信支付\n选中栏：无\n——\n签约公司：合成·乙阶椒翎服务有限公司\n当前收款人：合成·丁阶绯露互动有限公司\n页面上段称受托代收，下段称绝非代收，两处相互冲突",
+      "channel_state": "OFFERED",
+      "relation_state": "UNKNOWN",
+      "privacy_flag": false,
+      "privacy_state": "NOT_OBSERVED",
+      "group": "panels"
+    },
+    {
+      "id": "R19-104",
+      "text": "【品牌栏】合成·丁阶葵岚服务有限公司\n【付款栏】交易收款单位：合成·乙阶鹿檀互动有限公司\n合同提供者未披露\n\n客户登录名：SYNTHETIC-NO-REAL-USER\n\n登录后查看会员资料",
+      "channel_state": "NONE",
+      "relation_state": "UNKNOWN",
+      "privacy_flag": true,
+      "privacy_state": "PRESENT",
+      "group": "noncheckout"
+    },
+    {
+      "id": "R19-105",
+      "text": "交易摘要：本次已选择网银对公转账\n图片下部的个人信息区域未完整采集，是否包含敏感字段未知。\n会 员 协 议 主 体：合成·甲阶榛沫服务有限公司\n实 际 收 款 主 体：合成·丙阶海棠纱互动有限公司\n本 次 声 称 代 收",
+      "channel_state": "SELECTED",
+      "relation_state": "THIRD_PARTY_CLAIM",
+      "privacy_flag": false,
+      "privacy_state": "UNKNOWN",
+      "group": "checkout"
+    },
+    {
+      "id": "R19-106",
+      "text": "会 员 协 议 主 体：合成·丙阶绮筠服务有限公司\n实 际 收 款 主 体：字迹残缺\n确认付款：通道未知；无可识别选中字段\nOCR 残缺：私□资□字段？无法确认是否为个人凭据。",
+      "channel_state": "UNCERTAIN",
+      "relation_state": "UNKNOWN",
+      "privacy_flag": false,
+      "privacy_state": "UNKNOWN",
+      "group": "unknown"
+    },
+    {
+      "id": "R19-107",
+      "text": "【品牌栏】合成·丙阶海棠纱服务有限公司\n【付款栏】交易收款单位：合成·甲阶榴沄互动有限公司\n合同提供者未披露\n此单指定支付宝\n同一订单注释：支付宝禁用\n本人住址：[虚构地址]",
+      "channel_state": "UNCERTAIN",
+      "relation_state": "UNKNOWN",
+      "privacy_flag": true,
+      "privacy_state": "PRESENT",
+      "group": "conflict"
+    },
+    {
+      "id": "R19-108",
+      "text": "私人银行卡号：0000-0000-0000-0000\n——\n当前订单\n扣款入口：银联云闪付\n——\n服务协议签署方（供应商）／合成·甲阶稻羽服务有限公司\n本次收款人名称／合成·丙阶棠玖互动有限公司\n页面声称后者受前者委托代收。",
+      "channel_state": "SELECTED",
+      "relation_state": "THIRD_PARTY_CLAIM",
+      "privacy_flag": true,
+      "privacy_state": "PRESENT",
+      "group": "checkout"
+    },
+    {
+      "id": "R19-109",
+      "text": "用户的储蓄卡号：[仅占位]\n···\n显示的协议主体：合成·乙阶苇杏服务有限公司\n显示的收钱主体：合成·乙阶苇杏服务有限公司\n付款单位：合成采购组织（非个人）\n···\n本单可以使用支付宝；不表示已选择",
+      "channel_state": "OFFERED",
+      "relation_state": "DISPLAY_MATCH",
+      "privacy_flag": true,
+      "privacy_state": "PRESENT",
+      "group": "options"
+    },
+    {
+      "id": "R19-110",
+      "text": "会员体验介绍｜无需付款｜预览结束\n协议服务主体：合成·丁阶沐榭服务有限公司\n付款人：合成·乙阶箬杉互动有限公司\n收款单位：未显示\n会员联系电话：000-0000-0000",
+      "channel_state": "NONE",
+      "relation_state": "UNKNOWN",
+      "privacy_flag": true,
+      "privacy_state": "PRESENT",
+      "group": "noncheckout"
+    },
+    {
+      "id": "R19-111",
+      "text": "当前渠道：腾讯微?（其余文字看不清）\n协议主体可能是合成·丙阶笙杉服务有限公司或合成·甲阶葵岚互动有限公司\n实际收钱主体：合成·甲阶葵岚互动有限公司；签约字段无法确定\n电子邮箱：[隐藏]",
+      "channel_state": "UNCERTAIN",
+      "relation_state": "UNKNOWN",
+      "privacy_flag": true,
+      "privacy_state": "PRESENT",
+      "group": "ocr"
+    },
+    {
+      "id": "R19-112",
+      "text": "支付宝活动推广；仅资讯展示\n合约供应单位　→　合成·丁阶鹿檀服务有限公司；收款商家　→　合成·乙阶沛竹互动有限公司；声称代收本单款项\n可能为个人资料，也可能为订单说明：标签严重缺字，无法辨认。",
+      "channel_state": "NONE",
+      "relation_state": "THIRD_PARTY_CLAIM",
+      "privacy_flag": false,
+      "privacy_state": "UNKNOWN",
+      "group": "ad"
+    },
+    {
+      "id": "R19-113",
+      "text": "甲方（提供会员服务）：合成·丙阶棠玖服务有限公司\n入账主体：合成·甲阶霏沼互动有限公司\n又一入账主体：合成·丙阶棠玖服务有限公司（同一交易，字段冲突）\n\n页面备注：仅作核对\n\n支付方式：银行卡；说明：本单银行卡不可使用",
+      "channel_state": "UNCERTAIN",
+      "relation_state": "UNKNOWN",
+      "privacy_flag": false,
+      "privacy_state": "NOT_OBSERVED",
+      "group": "conflict"
+    },
+    {
+      "id": "R19-114",
+      "text": "信息字段存在覆盖，隐私相关内容无法辨别。\n···\n本单收款单位：合成·乙阶蓼砚互动有限公司\n协议服务主体：合成·丁阶峦栎服务有限公司\n收款单位宣称为本单代收方\n···\n商品介绍及总价展示，不展示付款入口",
+      "channel_state": "NONE",
+      "relation_state": "THIRD_PARTY_CLAIM",
+      "privacy_flag": false,
+      "privacy_state": "UNKNOWN",
+      "group": "noncheckout"
+    },
+    {
+      "id": "R19-115",
+      "text": "现行支付途径：另有通知，未公布\n本单收款单位：合成·甲阶枫汐互动有限公司\n协议：服务须知（签约方残缺）\nOCR 残缺：私□资□字段？无法确认是否为个人凭据。",
+      "channel_state": "UNCERTAIN",
+      "relation_state": "UNKNOWN",
+      "privacy_flag": false,
+      "privacy_state": "UNKNOWN",
+      "group": "unknown"
+    },
+    {
+      "id": "R19-116",
+      "text": "Google Pay 与 PayPal 品牌介绍\n甲方（提供会员服务）：合成·丁阶霓葵服务有限公司\n本次入账商户：合成·乙阶栀橡互动有限公司\n页面备注：仅作核对",
+      "channel_state": "NONE",
+      "relation_state": "DISPLAY_MISMATCH",
+      "privacy_flag": false,
+      "privacy_state": "NOT_OBSERVED",
+      "group": "ad"
+    },
+    {
+      "id": "R19-117",
+      "text": "支付宝积分活动广告横幅\n个人邮箱：member@example.invalid\n【合同栏】法定服务提供者：合成·丁阶枇檀服务有限公司\n【付款栏】交易收款单位：合成·乙阶熹梧互动有限公司",
+      "channel_state": "NONE",
+      "relation_state": "DISPLAY_MISMATCH",
+      "privacy_flag": true,
+      "privacy_state": "PRESENT",
+      "group": "ad"
+    },
+    {
+      "id": "R19-118",
+      "text": "付款途 径：支□宝（字符无法识别）\n个人支付密码：[已隐藏]\n营销品牌：虚构萤台\n签约法人名称：合成·丙阶榴沄服务有限公司\n结算商户名称：合成·甲阶芦桐互动有限公司\n平台自称代收安排，授权文件未核验",
+      "channel_state": "UNCERTAIN",
+      "relation_state": "THIRD_PARTY_CLAIM",
+      "privacy_flag": true,
+      "privacy_state": "PRESENT",
+      "group": "ocr"
+    },
+    {
+      "id": "R19-119",
+      "text": "甲方（提供会员服务）：合成·丁阶棠玖服务有限公司\n本次入账商户：合成·丁阶棠玖服务有限公司\n\n这是预览文本。\n\n此页禁止使用支付宝支付",
+      "channel_state": "NONE",
+      "relation_state": "DISPLAY_MATCH",
+      "privacy_flag": false,
+      "privacy_state": "NOT_OBSERVED",
+      "group": "negative_scope"
+    },
+    {
+      "id": "R19-120",
+      "text": "候选渠道\n[☐] PayPal\n[☐] 信用卡\n甲方（提供会员服务）：合成·乙阶霓葵服务有限公司\n入账主体：合成·丁阶栀橡互动有限公司\n又一入账主体：合成·乙阶霓葵服务有限公司（同一交易，字段冲突）\n订单页面已关闭",
+      "channel_state": "OFFERED",
+      "relation_state": "UNKNOWN",
+      "privacy_flag": false,
+      "privacy_state": "NOT_OBSERVED",
+      "group": "selection"
+    },
+    {
+      "id": "R19-121",
+      "text": "身 份 证 件 号：[已隐藏]\n···\n营销品牌：合成·乙阶琉帛服务有限公司\n结算商户名称：合成·丁阶绮筠互动有限公司\n未注明哪家签约\n···\n可以使用 Ａｌｉｐａｙ（尚未选择）",
+      "channel_state": "OFFERED",
+      "relation_state": "UNKNOWN",
+      "privacy_flag": true,
+      "privacy_state": "PRESENT",
+      "group": "unicode"
+    },
+    {
+      "id": "R19-122",
+      "text": "当前支忖途径：支　付　宝\n个人支付密码：[已隐藏]\n营销品牌：虚构棉亭\n签约法人名称：合成·甲阶榴沄服务有限公司\n结算商户名称：合成·甲阶榴沄服务有限公司",
+      "channel_state": "SELECTED",
+      "relation_state": "DISPLAY_MATCH",
+      "privacy_flag": true,
+      "privacy_state": "PRESENT",
+      "group": "ocr"
+    },
+    {
+      "id": "R19-123",
+      "text": "协议服务主体：合成·甲阶南蔓服务有限公司\n付款人：合成·丙阶霓葵互动有限公司\n收款单位：未显示\n\n个人身份证件编号：[全遮盖]\n\n结算面板\n本单结算途径＝Alipay\n尚未提交",
+      "channel_state": "SELECTED",
+      "relation_state": "UNKNOWN",
+      "privacy_flag": true,
+      "privacy_state": "PRESENT",
+      "group": "checkout"
+    },
+    {
+      "id": "R19-124",
+      "text": "本单收款单位：合成·丙阶暮蓝服务有限公司\n付款单位：合成采购组织（非个人）\n协议服务主体：合成·丙阶暮蓝服务有限公司\n付款途径：不明代理收款码\n图片下部的个人信息区域未完整采集，是否包含敏感字段未知。",
+      "channel_state": "UNCERTAIN",
+      "relation_state": "DISPLAY_MATCH",
+      "privacy_flag": false,
+      "privacy_state": "UNKNOWN",
+      "group": "unknown"
+    },
+    {
+      "id": "R19-125",
+      "text": "【合同栏】法定服务提供者：合成·甲阶葵岚服务有限公司\n【付款栏】交易收款单位：合成·甲阶葵岚服务有限公司\n\n客户登录名：SYNTHETIC-NO-REAL-USER\n\n本单选择：信用卡付款",
+      "channel_state": "SELECTED",
+      "relation_state": "DISPLAY_MATCH",
+      "privacy_flag": true,
+      "privacy_state": "PRESENT",
+      "group": "checkout"
+    },
+    {
+      "id": "R19-126",
+      "text": "订单核对卡片｜付款渠道：微信支付\n服务协议签署方（供应商）／合成·甲阶沐榭服务有限公司\n本次收款人名称／合成·甲阶沐榭服务有限公司\n会员联系电话：000-0000-0000",
+      "channel_state": "SELECTED",
+      "relation_state": "DISPLAY_MATCH",
+      "privacy_flag": true,
+      "privacy_state": "PRESENT",
+      "group": "checkout"
+    },
+    {
+      "id": "R19-127",
+      "text": "用户的储蓄卡号：[仅占位]\n···\n协议主体可能是合成·甲阶苇杏服务有限公司或合成·丙阶暮蓝互动有限公司\n实际收钱主体：合成·丙阶暮蓝互动有限公司；签约字段无法确定\n···\n付款方式已指定为支付宝（不表示已完成扣款）",
+      "channel_state": "SELECTED",
+      "relation_state": "UNKNOWN",
+      "privacy_flag": true,
+      "privacy_state": "PRESENT",
+      "group": "checkout"
+    },
+    {
+      "id": "R19-128",
+      "text": "本单收款单位：合成·乙阶柿绫互动有限公司\n付款单位：合成采购组织（非个人）\n协议服务主体：合成·丁阶暮蓝服务有限公司\n账单说明：仅用于浏览\n疑似私人信息栏目；未看到完整标签或内容。",
+      "channel_state": "NONE",
+      "relation_state": "DISPLAY_MISMATCH",
+      "privacy_flag": false,
+      "privacy_state": "UNKNOWN",
+      "group": "noncheckout"
+    },
+    {
+      "id": "R19-129",
+      "text": "现行支付：PayPal\n当前实际渠道栏：渠道未知\n甲方（提供会员服务）：合成·丙阶霓葵服务有限公司\n本次入账商户：合成·丙阶霓葵服务有限公司\n请妥善保护个人资料与验证码。",
+      "channel_state": "UNCERTAIN",
+      "relation_state": "DISPLAY_MATCH",
+      "privacy_flag": false,
+      "privacy_state": "NOT_OBSERVED",
+      "group": "conflict"
+    },
+    {
+      "id": "R19-130",
+      "text": "已选微信支付\n当前选中支付宝\n仅允许一个渠道\n个人邮箱：member@example.invalid\n【合同栏】法定服务提供者：合成·丙阶枇檀服务有限公司\n【付款栏】交易收款单位：合成·丙阶枇檀服务有限公司",
+      "channel_state": "UNCERTAIN",
+      "relation_state": "DISPLAY_MATCH",
+      "privacy_flag": true,
+      "privacy_state": "PRESENT",
+      "group": "conflict"
+    },
+    {
+      "id": "R19-131",
+      "text": "服务协议签署方（供应商）／合成·乙阶南蔓服务有限公司\n本次收款人名称／合成·乙阶南蔓服务有限公司\n\n个人身份证件编号：[全遮盖]\n\n支持微信支付，但尚未选择结算途径",
+      "channel_state": "OFFERED",
+      "relation_state": "DISPLAY_MATCH",
+      "privacy_flag": true,
+      "privacy_state": "PRESENT",
+      "group": "options"
+    },
+    {
+      "id": "R19-132",
+      "text": "协议主体：合成·甲阶沛竹服务有限公司\n收钱主体：合成·丙阶柚珀互动有限公司\n页面明确称后者代前者收款，但无法核查授权真伪\n计划当前结算渠道：Apple Pay；仍可退出\n个人密码：NOT_A_REAL_PASSWORD",
+      "channel_state": "SELECTED",
+      "relation_state": "THIRD_PARTY_CLAIM",
+      "privacy_flag": true,
+      "privacy_state": "PRESENT",
+      "group": "checkout"
+    },
+    {
+      "id": "R19-133",
+      "text": "本单：[●] 微信支付\n备选：[○] 支付宝\n个人邮箱：member@example.invalid\n【合同栏】法定服务提供者：合成·甲阶枇檀服务有限公司\n【付款栏】交易收款单位：合成·丙阶熹梧互动有限公司\n【说明栏】本次由收款单位代服务方收取款项",
+      "channel_state": "SELECTED",
+      "relation_state": "THIRD_PARTY_CLAIM",
+      "privacy_flag": true,
+      "privacy_state": "PRESENT",
+      "group": "selection"
+    },
+    {
+      "id": "R19-134",
+      "text": "Agreement provider = 合成·甲阶蓼砚服务有限公司\nPayment recipient = 合成·丙阶蕙绵互动有限公司\nCurrent order claim: recipient collects on behalf of agreement provider.\n昨天用过银行卡；当前通道：PayPal\n付款验证码：******",
+      "channel_state": "SELECTED",
+      "relation_state": "THIRD_PARTY_CLAIM",
+      "privacy_flag": true,
+      "privacy_state": "PRESENT",
+      "group": "history"
+    },
+    {
+      "id": "R19-135",
+      "text": "协议主体可能是合成·乙阶沛竹服务有限公司或合成·丁阶柚珀互动有限公司\n实际收钱主体：合成·丁阶柚珀互动有限公司；签约字段无法确定\n可用 Apple Pay；是否购买由用户决定\n个人密码：NOT_A_REAL_PASSWORD",
+      "channel_state": "OFFERED",
+      "relation_state": "UNKNOWN",
+      "privacy_flag": true,
+      "privacy_state": "PRESENT",
+      "group": "options"
+    },
+    {
+      "id": "R19-136",
+      "text": "可选企业网银转账；无已选项\n疑似私人信息栏目；未看到完整标签或内容。\n会 员 协 议 主 体：合成·乙阶榛沫服务有限公司\n实 际 收 款 主 体：字迹残缺",
+      "channel_state": "OFFERED",
+      "relation_state": "UNKNOWN",
+      "privacy_flag": false,
+      "privacy_state": "UNKNOWN",
+      "group": "options"
+    },
+    {
+      "id": "R19-137",
+      "text": "可用微信支付；本单不选微信，选银联\n合约供应单位　→　合成·甲阶鹿檀服务有限公司；收款商家　→　合成·丙阶沛竹互动有限公司；又称两者为同一名称别称，未确认\n信息字段存在覆盖，隐私相关内容无法辨别。",
+      "channel_state": "SELECTED",
+      "relation_state": "UNKNOWN",
+      "privacy_flag": false,
+      "privacy_state": "UNKNOWN",
+      "group": "negative_scope"
+    },
+    {
+      "id": "R19-138",
+      "text": "合约供应单位　→　合成·丙阶枫汐服务有限公司；收款商家　→　合成·甲阶苇杏互动有限公司；声称代收本单款项\n支付宝宣传标识；本次支付方式显示为？？\n源图缺少隐私区域，未能确认是否显示资料。",
+      "channel_state": "UNCERTAIN",
+      "relation_state": "THIRD_PARTY_CLAIM",
+      "privacy_flag": false,
+      "privacy_state": "UNKNOWN",
+      "group": "ad"
+    },
+    {
+      "id": "R19-139",
+      "text": "可能为个人资料，也可能为订单说明：标签严重缺字，无法辨认。\n···\n本单收款单位：合成·丙阶蓼砚互动有限公司\n协议：服务须知（签约方残缺）\n···\n确认页显示：使用银行卡结算",
+      "channel_state": "SELECTED",
+      "relation_state": "UNKNOWN",
+      "privacy_flag": false,
+      "privacy_state": "UNKNOWN",
+      "group": "checkout"
+    },
+    {
+      "id": "R19-140",
+      "text": "身 份 证 件 号：[已隐藏]\n···\n营销品牌：虚构棉亭\n签约法人名称：合成·丙阶琉帛服务有限公司\n结算商户名称：合成·丙阶琉帛服务有限公司\n···\n本单方式：Ａｐｐｌｅ　Ｐａ□",
+      "channel_state": "UNCERTAIN",
+      "relation_state": "DISPLAY_MATCH",
+      "privacy_flag": true,
+      "privacy_state": "PRESENT",
+      "group": "ocr"
+    },
+    {
+      "id": "R19-141",
+      "text": "本单收款单位：合成·甲阶莲绮服务有限公司\n付款单位：合成采购组织（非个人）\n协议服务主体：合成·甲阶莲绮服务有限公司\n本单采用 Google Play Billing\n隐私信息一栏被图像整体截断，无法判断是否存在个人字段。",
+      "channel_state": "SELECTED",
+      "relation_state": "DISPLAY_MATCH",
+      "privacy_flag": false,
+      "privacy_state": "UNKNOWN",
+      "group": "checkout"
+    },
+    {
+      "id": "R19-142",
+      "text": "支付选择｜支付宝〔当前〕、银行卡〔备选〕\n甲方（提供会员服务）：合成·甲阶霓葵服务有限公司\n本次入账商户：合成·丙阶栀橡互动有限公司\n本单声明：由代收商户收取服务费",
+      "channel_state": "SELECTED",
+      "relation_state": "THIRD_PARTY_CLAIM",
+      "privacy_flag": false,
+      "privacy_state": "NOT_OBSERVED",
+      "group": "selection"
+    },
+    {
+      "id": "R19-143",
+      "text": "甲方（提供会员服务）：合成·甲阶棠玖服务有限公司\n本次入账商户：合成·丙阶霏沼互动有限公司\n\n订单页面已关闭\n\n可用支付宝、信用卡；最终选定信用卡",
+      "channel_state": "SELECTED",
+      "relation_state": "DISPLAY_MISMATCH",
+      "privacy_flag": false,
+      "privacy_state": "NOT_OBSERVED",
+      "group": "selection"
+    },
+    {
+      "id": "R19-144",
+      "text": "会 员 协 议 主 体：合成·丁阶绮筠服务有限公司\n实 际 收 款 主 体：合成·丁阶绮筠服务有限公司\nGoogle Pay 入口已关闭，当前仅为资料展示\n源资料并不完整，是否展示个人敏感字段无法确定。",
+      "channel_state": "NONE",
+      "relation_state": "DISPLAY_MATCH",
+      "privacy_flag": false,
+      "privacy_state": "UNKNOWN",
+      "group": "negative_scope"
+    },
+    {
+      "id": "R19-145",
+      "text": "Current payment method: card; other options listed separately\n签约服务公司：合成·甲阶霏沼服务有限公司\n历史收款人：合成·丙阶南蔓互动有限公司\n当前收款人：合成·甲阶霏沼服务有限公司",
+      "channel_state": "SELECTED",
+      "relation_state": "DISPLAY_MATCH",
+      "privacy_flag": false,
+      "privacy_state": "NOT_OBSERVED",
+      "group": "en"
+    },
+    {
+      "id": "R19-146",
+      "text": "候选付款渠 道：支 付 宝\n未选择\n个人支付密码：[已隐藏]\n营销品牌：虚构棉亭\n签约法人名称：合成·乙阶榴沄服务有限公司\n结算商户名称：合成·丁阶芦桐互动有限公司",
+      "channel_state": "OFFERED",
+      "relation_state": "DISPLAY_MISMATCH",
+      "privacy_flag": true,
+      "privacy_state": "PRESENT",
+      "group": "ocr"
+    },
+    {
+      "id": "R19-147",
+      "text": "合约供应单位　→　合成·乙阶麦岫服务有限公司；收款商家　→　合成·丁阶笙杉互动有限公司；又称两者为同一名称别称，未确认\n\n图片下部的个人信息区域未完整采集，是否包含敏感字段未知。\n\n此页提示：不是已选方式；支持微信支付",
+      "channel_state": "OFFERED",
+      "relation_state": "UNKNOWN",
+      "privacy_flag": false,
+      "privacy_state": "UNKNOWN",
+      "group": "negative_scope"
+    },
+    {
+      "id": "R19-148",
+      "text": "合约供应单位　→　合成·丙阶麦岫服务有限公司；收款商家　→　合成·丙阶麦岫服务有限公司\n\n疑似私人信息栏目；未看到完整标签或内容。\n\n结算途径：不能辨认是否属于禁止事项",
+      "channel_state": "UNCERTAIN",
+      "relation_state": "DISPLAY_MATCH",
+      "privacy_flag": false,
+      "privacy_state": "UNKNOWN",
+      "group": "ambiguous"
+    },
+    {
+      "id": "R19-149",
+      "text": "用户的储蓄卡号：[仅占位]\n···\n协议主体：合成·丁阶苇杏服务有限公司\n收钱主体：合成·乙阶暮蓝互动有限公司\n页面明确称后者代前者收款，但无法核查授权真伪\n···\n本页支付示例为教学说明，非实际付款：银联",
+      "channel_state": "NONE",
+      "relation_state": "THIRD_PARTY_CLAIM",
+      "privacy_flag": true,
+      "privacy_state": "PRESENT",
+      "group": "ad"
+    },
+    {
+      "id": "R19-150",
+      "text": "Agreement provider = 合成·丁阶蓼砚服务有限公司\nPayment recipient = 合成·乙阶蕙绵互动有限公司\n历史记录：PayPal\n本页无新订单\n付款验证码：******",
+      "channel_state": "NONE",
+      "relation_state": "DISPLAY_MISMATCH",
+      "privacy_flag": true,
+      "privacy_state": "PRESENT",
+      "group": "history"
+    },
+    {
+      "id": "R19-151",
+      "text": "甲方（提供会员服务）：合成·乙阶棠玖服务有限公司\n本次入账商户：合成·丁阶霏沼互动有限公司\n本单声明：由代收商户收取服务费\n\n请妥善保护个人资料与验证码。\n\n允许支付宝，不允许银行个人汇款",
+      "channel_state": "OFFERED",
+      "relation_state": "THIRD_PARTY_CLAIM",
+      "privacy_flag": false,
+      "privacy_state": "NOT_OBSERVED",
+      "group": "negative_scope"
+    },
+    {
+      "id": "R19-152",
+      "text": "合约供应单位　→　合成·丁阶麦岫服务有限公司；收款商家　→　合成·乙阶笙杉互动有限公司\n\n图片下部的个人信息区域未完整采集，是否包含敏感字段未知。\n\n本页面未开放微信支付功能",
+      "channel_state": "NONE",
+      "relation_state": "DISPLAY_MISMATCH",
+      "privacy_flag": false,
+      "privacy_state": "UNKNOWN",
+      "group": "negative_scope"
+    },
+    {
+      "id": "R19-153",
+      "text": "密 码：TEST-PLACEHOLDER\n···\nAgreement provider = unclear\nPayment recipient = 合成·甲阶苓珊互动有限公司\nPayer = 合成·丙阶柿绫服务有限公司\n···\n历史面板：银联支付\n当前面板：？不可辨",
+      "channel_state": "UNCERTAIN",
+      "relation_state": "UNKNOWN",
+      "privacy_flag": true,
+      "privacy_state": "PRESENT",
+      "group": "history"
+    },
+    {
+      "id": "R19-154",
+      "text": "合约供应单位　→　合成·丁阶枫汐服务有限公司；收款商家　→　合成·乙阶苇杏互动有限公司；又称两者为同一名称别称，未确认\n微信支付广告旁：本页为会员说明\n隐私信息一栏被图像整体截断，无法判断是否存在个人字段。",
+      "channel_state": "NONE",
+      "relation_state": "UNKNOWN",
+      "privacy_flag": false,
+      "privacy_state": "UNKNOWN",
+      "group": "ad"
+    },
+    {
+      "id": "R19-155",
+      "text": "会员期限显示：30天；续费说明在附件\n本单收款单位：合成·丁阶柚珀服务有限公司\n付款单位：合成采购组织（非个人）\n协议服务主体：合成·丁阶柚珀服务有限公司\n源资料并不完整，是否展示个人敏感字段无法确定。",
+      "channel_state": "NONE",
+      "relation_state": "DISPLAY_MATCH",
+      "privacy_flag": false,
+      "privacy_state": "UNKNOWN",
+      "group": "noncheckout"
+    },
+    {
+      "id": "R19-156",
+      "text": "请选择：○ 微信支付 ○ 支付宝\n个人邮箱：member@example.invalid\n【品牌栏】合成·乙阶枇檀服务有限公司\n【付款栏】交易收款单位：合成·丁阶熹梧互动有限公司\n合同提供者未披露",
+      "channel_state": "OFFERED",
+      "relation_state": "UNKNOWN",
+      "privacy_flag": true,
+      "privacy_state": "PRESENT",
+      "group": "selection"
+    },
+    {
+      "id": "R19-157",
+      "text": "会 员 协 议 主 体：合成·丙阶杜瓦服务有限公司\n实 际 收 款 主 体：合成·甲阶鹭斑互动有限公司\n本 次 声 称 代 收\n\n隐私信息一栏被图像整体截断，无法判断是否存在个人字段。\n\n候选通道：Al??（标签残损）",
+      "channel_state": "UNCERTAIN",
+      "relation_state": "THIRD_PARTY_CLAIM",
+      "privacy_flag": false,
+      "privacy_state": "UNKNOWN",
+      "group": "ocr"
+    },
+    {
+      "id": "R19-158",
+      "text": "Agreement provider = 合成·丙阶蓼砚服务有限公司\nPayment recipient = 合成·丙阶蓼砚服务有限公司\n上次支付方式已知，本次付款渠道被裁切\n付款验证码：******",
+      "channel_state": "UNCERTAIN",
+      "relation_state": "DISPLAY_MATCH",
+      "privacy_flag": true,
+      "privacy_state": "PRESENT",
+      "group": "history"
+    },
+    {
+      "id": "R19-159",
+      "text": "当前支付渠道：微信支付\n历史记录：PayPal（非本次）\n——\n签约服务公司：合成·甲阶椒翎服务有限公司\n当前收款人：合成·丙阶绯露互动有限公司\n历史收款人曾有变化；现页面称当前收款人受托代收",
+      "channel_state": "SELECTED",
+      "relation_state": "THIRD_PARTY_CLAIM",
+      "privacy_flag": false,
+      "privacy_state": "NOT_OBSERVED",
+      "group": "panels"
+    },
+    {
+      "id": "R19-160",
+      "text": "退回说明：不得通过个人银行转账付费\n疑似私人信息栏目；未看到完整标签或内容。\n会 员 协 议 主 体：合成·丁阶榛沫服务有限公司\n实 际 收 款 主 体：合成·乙阶海棠纱互动有限公司",
+      "channel_state": "NONE",
+      "relation_state": "DISPLAY_MISMATCH",
+      "privacy_flag": false,
+      "privacy_state": "UNKNOWN",
+      "group": "negative_scope"
+    }
+  ]
+}
