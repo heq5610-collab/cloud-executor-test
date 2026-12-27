@@ -1,0 +1,13 @@
+{
+  "version": "R34.1",
+  "reason": "No encodable cues before first access in five initial cases. Keep R34 and its results fixed.",
+  "question": "Does a separate source caution cover more cases before first contact? No new domain attribution.",
+  "newCue": "UNASKED_AD: unsolicited dating pop-up, unsolicited direct dating link or street card / QR. Excludes ordinary video, search, unknown origin and in-app behaviour.",
+  "frozenRule": "Only alert on observed cues before first access; no invented host. Existing red stops unchanged. New source-only caution counts separately. Missing inputs retained. No replay of the first eight cases.",
+  "scope": "Different retrospective official case set, independent abstractor blind to code but aware of outcomes. Raw cue IDs for structured UI. Count strong stops, caution-only and misses. No specificity estimate without matched safe invitations.",
+  "preserved": {
+    "ref": "1627911952910808f5bcf6b5fce5738e4e21a161",
+    "path": "r34/R34-offline.html",
+    "blob": "7abe7ff02b3488453f9506ecfdbbfc4aed29e25e"
+  }
+}
