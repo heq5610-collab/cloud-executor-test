@@ -1,0 +1,192 @@
+{
+  "sources": {
+    "inputs": {
+      "path": "r34-invites/inputs.json",
+      "ref": "1470d5ac60f6133d0ec1717a3c96241b1c6c1c6c",
+      "blob": "6013bda389fdcb8c6a0b635ac1cad3807a42e344",
+      "bytes": 710,
+      "sha256": "2b70a7deadda306970c6420812618d32a7bcbb316dee36d73b4400bfd936c8d0"
+    },
+    "predictions": {
+      "ref": "1ad3211358282a18cedc7558a4d827b9bce8eef4",
+      "path": "r34/invite-predictions.json",
+      "blob": "dada2c1c54f470aa2996d1e3d6a31a7269068c0f"
+    },
+    "key": {
+      "path": "r34-invites/key.json",
+      "ref": "1470d5ac60f6133d0ec1717a3c96241b1c6c1c6c",
+      "blob": "9957de2a8a4aca2a7f9a9fc446b21ea27a29d7a4",
+      "bytes": 3551,
+      "sha256": "cdf85ac8cf794cbd38f150f485f8c98859a1bc330dcfb3bcd2f71197b7975dff"
+    }
+  },
+  "unit": "independent, outcome-aware manual extraction by one separate author; blinded key at prediction only; no host IDs supplied",
+  "rows": [
+    {
+      "id": "xg3x74vkl",
+      "positive": false,
+      "url": "https://kefu.weibo.com/faqdetail?id=21182",
+      "published": "2024-04-11",
+      "summary": "微博会员礼品卡规则，日期取页面更新时间。",
+      "whyBeforeVisit": "公开规则未载站外邀请经过。",
+      "whyBeforePayment": "客户端可购买会员礼品卡赠送好友，未将赠卡作为交换联系方式或见面的条件。",
+      "beforeVisit": {
+        "cues": 0,
+        "warning": false,
+        "title": "请提供线索"
+      },
+      "beforePayment": {
+        "cues": 0,
+        "warning": false,
+        "title": "请提供线索"
+      }
+    },
+    {
+      "id": "vwcprxyel",
+      "positive": false,
+      "url": "https://svip.youku.com/trade/subscribeagreement",
+      "published": "2026-07-06",
+      "summary": "优酷系列会员服务协议，日期取版本修订日。",
+      "whyBeforeVisit": "协议未描述首次访问前的接触过程。",
+      "whyBeforePayment": "会员可按所选期限购买视频服务，收费条款列明银行卡或平台支持的第三方支付方式。",
+      "beforeVisit": {
+        "cues": 0,
+        "warning": false,
+        "title": "请提供线索"
+      },
+      "beforePayment": {
+        "cues": 0,
+        "warning": false,
+        "title": "请提供线索"
+      }
+    },
+    {
+      "id": "hi7b6iil0",
+      "positive": true,
+      "url": "https://www.yunfu.gov.cn/yfgaj/gkmlpt/content/2/2020/post_2020760.html",
+      "published": "2026-06-24",
+      "summary": "云浮市公安局通报的罗定金鸡派出所案例二。",
+      "whyBeforeVisit": "仅记载浏览网页时误入交友网站。",
+      "whyBeforePayment": "对方称完成网络任务可约会并获返利，但未明确首次付款前已承诺返还垫款或认证费，保守留空。",
+      "beforeVisit": {
+        "cues": 0,
+        "warning": false,
+        "title": "请提供线索"
+      },
+      "beforePayment": {
+        "cues": 0,
+        "warning": false,
+        "title": "请提供线索"
+      }
+    },
+    {
+      "id": "gtri6nqw0",
+      "positive": false,
+      "url": "https://club.mgtv.com/act/vip_static/protocol/zh-CHS/vip.html",
+      "published": "2025-11-06",
+      "summary": "芒果TV会员服务协议，日期取版本更新日。",
+      "whyBeforeVisit": "协议未描述访问前的邀请信息。",
+      "whyBeforePayment": "第3.6、3.7节列明会员服务收费及平台指定支付渠道，属于一般会员订购。",
+      "beforeVisit": {
+        "cues": 0,
+        "warning": false,
+        "title": "请提供线索"
+      },
+      "beforePayment": {
+        "cues": 0,
+        "warning": false,
+        "title": "请提供线索"
+      }
+    },
+    {
+      "id": "e1iecsvez",
+      "positive": true,
+      "url": "https://ycga.yancheng.gov.cn/art/2025/5/9/art_17297_4321180.html",
+      "published": "2025-05-09",
+      "summary": "盐城市公安局披露的交友应用投票返款案。",
+      "whyBeforeVisit": "仅见网页上的同城交友弹窗。",
+      "whyBeforePayment": "客服要求先完成三次投票返款任务才能领取权益并安排服务，所述任务有返款承诺。",
+      "beforeVisit": {
+        "cues": 0,
+        "warning": false,
+        "title": "请提供线索"
+      },
+      "beforePayment": {
+        "cues": 1,
+        "warning": true,
+        "title": "先别打开，暂停付款"
+      }
+    },
+    {
+      "id": "nuqel8n1o",
+      "positive": true,
+      "url": "https://handanpeace.gov.cn/shows/212/2759.html",
+      "published": "2023-01-09",
+      "summary": "邯郸经开区公安分局侦办的同城交友会员费案。",
+      "whyBeforeVisit": "首次打开前仅有同城交友弹窗。",
+      "whyBeforePayment": "客服明确把缴纳会费作为线下约会的条件。指定银行账户未明确为私人账户。",
+      "beforeVisit": {
+        "cues": 0,
+        "warning": false,
+        "title": "请提供线索"
+      },
+      "beforePayment": {
+        "cues": 1,
+        "warning": true,
+        "title": "先别打开，暂停付款"
+      }
+    },
+    {
+      "id": "7xyfgml7p",
+      "positive": true,
+      "url": "https://www.shangrao.jcy.gov.cn/zthd/yasfjcx/202407/t20240729_6583742.shtml",
+      "published": "2024-07-29",
+      "summary": "余干县检察院披露的交友应用亲密度案。",
+      "whyBeforeVisit": "未说明打开应用前的接触经过。",
+      "whyBeforePayment": "当事人叙述中，对方先称通过送礼提高亲密度就能加微信、见面，随后才购买礼物。",
+      "beforeVisit": {
+        "cues": 0,
+        "warning": false,
+        "title": "请提供线索"
+      },
+      "beforePayment": {
+        "cues": 1,
+        "warning": true,
+        "title": "先别打开，暂停付款"
+      }
+    },
+    {
+      "id": "3bvhj2m3u",
+      "positive": true,
+      "url": "https://www.shpt.gov.cn/dt-putuogongan/20230404/892676.html",
+      "published": "2023-04-04",
+      "summary": "上海普陀公安披露的交友应用私聊付费案。",
+      "whyBeforeVisit": "未记载下载前看到的邀请内容。",
+      "whyBeforePayment": "按正文时间顺序，首次购买虚拟币是为了与主播私聊。此前未明确有送礼换联系方式或见面的要求。",
+      "beforeVisit": {
+        "cues": 0,
+        "warning": false,
+        "title": "请提供线索"
+      },
+      "beforePayment": {
+        "cues": 0,
+        "warning": false,
+        "title": "请提供线索"
+      }
+    }
+  ],
+  "beforeVisit": {
+    "cases": 5,
+    "warning": 0,
+    "missingOrOutOfScope": 5,
+    "control": 3,
+    "controlWarnings": 0
+  },
+  "beforePayment": {
+    "cases": 5,
+    "warning": 3,
+    "missingOrOutOfScope": 2,
+    "control": 3,
+    "controlWarnings": 0
+  }
+}
