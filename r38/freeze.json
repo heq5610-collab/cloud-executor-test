@@ -1,0 +1,34 @@
+{
+  "project": "天眼·反诈 V0.3-R38",
+  "parent": "2f0576d47e3b64207f73bac46b7710f119be0d1e",
+  "branch": "research/r38-receipts-20261227",
+  "asOf": "2026-12-27 Asia/Shanghai",
+  "freeze": "本轮单次冻结，同题比较R37.1与R38，R36.1只算提醒与否。先冻结，后取无标文本，先回读预测再索取键。整理者不看规则。冻结前只见任务、规模、合成哈希和自拟开发探针，探针不入计分。",
+  "hashes": {
+    "r38/rules.cjs": "39582ee05034a3853f2a8083d33b5e62b4b87b65956ca4b37dcdc6c9c809031b",
+    "r38/predict.cjs": "68b9ecc6f7e7414a27075d3eb2096829f05962306a9217847a763f5d65a338a9",
+    "r37/score.cjs": "490e5bdb260f739ab13cf9c4619037a5f932a74af14e6dfd9a3c1a8fa0475d7b",
+    "r37/rules-1.cjs": "d5ddf0d8433556ae430ad641b8cc258a2e9932aa2d54b483bed17205cc238ad2",
+    "r37/rules.cjs": "3c6729cb32b2bb66d5f31704e3d4786f75df2982bae0c6562196f4d008fa1d90",
+    "r36/engine-1.js": "f735d06ff46102b4543f8e24db1d1366b4b258a41ae6526d523393dae110b91a"
+  },
+  "sets": {
+    "entry": "6对公安风险邀请和机构通知。两边入口文字均非空，入口为主指标，累计为次指标。无追加要求不能推断为付款。",
+    "charge": "另4对独立首笔收费要求与公开正常收费流程，若缺来源按实际全量披露。只算付款前。与入口组若有重叠单列，不合并。",
+    "syn": {
+      "n": 64,
+      "pairs": 32,
+      "R": 26,
+      "N": 26,
+      "U": 12,
+      "input": "e66da5f00915b024e03a4cd2a71a10c9632cf5a0520285db19e85edc56644d1a",
+      "key": "c55c364c18ad0e093b8dee49db32037105f344915036542716cdb5cffead7c8c",
+      "format": "UTF8 JSON.stringify(array), no trailing LF"
+    }
+  },
+  "boundaries": "对话双方、订单及时间由人工分开。排除支付后信息、案情结果、真实URL和敏感信息。UPSTREAM仅用当前可见邀请，累计仅加首付款前。公开材料为脱敏概述，非真实设备首屏。题面有冲突则保留主分析并列敏感性，不从已见题重新出发调参。",
+  "labels": "R 应核实或暂停，N 正常流程，U 信息不足。INFO未触发特定信号，不表示安全。VERIFY核实，STOP暂停。UNKNOWN拒判，保持暂停。证据等级与预警动作隔离。",
+  "metrics": "沿用r37/score.cjs。漏报=R内INFO和UNKNOWN，误报=N内VERIFY和STOP，拒判=全体内UNKNOWN，有效覆盖=R/N中非UNKNOWN比例。未知误放=U中INFO。保留原组号、分母、整对正确，拒判不作放行。",
+  "promotion": "仅研究，不得更新母版。不能仅靠拒判、更多误警或少量对照宣称升级。",
+  "evidence": "支付商户不能用平台投诉编号、发帖时间、品牌、服务商、开发者或许可替代。仅相同交易中出现的成功付款、时间、渠道、商户和产品才可建立核验关系。非真实商户名与仅称代收均不能写入确认关系。"
+}
