@@ -1,0 +1,80 @@
+{
+  "window": "2026-09-29 至 2026-12-27，90 个自然日，上海时间",
+  "scope": {
+    "riskRows": [
+      "E4",
+      "E6",
+      "E7",
+      "E8",
+      "E11",
+      "W1",
+      "W2",
+      "W7",
+      "W8",
+      "W9",
+      "W10",
+      "W13",
+      "A1",
+      "A4",
+      "A7",
+      "A8",
+      "B4",
+      "B5",
+      "B6",
+      "B8"
+    ],
+    "distinctOfficialPages": 16,
+    "method": "在公安、政法、政府公开材料中复核涉事主机正文和付款日期。剔除报道网站、页脚、ICP备案查询入口。另按通报场景、近期交友投诉、应用改名及品牌冒用等词检索。未主动访问、解析或测试嫌疑网址，未读取投诉附件。"
+  },
+  "findings": [
+    {
+      "index": "E7",
+      "visible": "2026-11-13 接触墙面广告，11-15 报案，警方披露期间有转账。",
+      "date": "在窗口内，未给具体每笔时间",
+      "missing": "主机、实际收款方、同站第二条独立证据",
+      "url": "https://gaj.benxi.gov.cn/xqfj/hrmzzzxgaj/jftx1/content_671070"
+    },
+    {
+      "index": "A4",
+      "visible": "近期案件。警方说明先开会员再刷单垫资。",
+      "date": "2026-11-10 发布，不推算付款日",
+      "missing": "确切时点、主机、收款方",
+      "url": "https://gaj.huaibei.gov.cn/jwzx/jfts/58061157.html"
+    },
+    {
+      "index": "A7",
+      "visible": "线下现金交付前被拦截。",
+      "date": "2026-12-21 发布，不推算付款日",
+      "missing": "此前是否实际付款、主机、收款方",
+      "url": "https://gaj.wuhu.gov.cn/jwzx/jfts/8975520.html"
+    },
+    {
+      "index": "C1",
+      "source": "公开投诉页面，编号 17402534798",
+      "posted": "2026-10-28",
+      "claim": "用户称因交换联系方式和见面承诺付费赠礼，之后仍被要求继续付费。",
+      "date": "自述在窗口内，未验交易",
+      "status": "一方陈述。无可核的完整主机与收款主体。",
+      "sourceId": "17402534798"
+    },
+    {
+      "index": "C2",
+      "source": "公开投诉页面，编号 17403544812",
+      "posted": "2026-12-15",
+      "claim": "同一应用名称下的聊天充值与退款争议。",
+      "date": "只核到投诉日，未见完整支付时间",
+      "status": "正文不完整，不能确认其与前条的销售话术、主体或交易相同。",
+      "sourceId": "17403544812"
+    }
+  ],
+  "limits": "C1、C2 只记不同投诉编号，不按两个独立付款人计，均不参加测试或名单匹配。聚合页、搜索卡片、相同投诉的镜像未计。没有证据把品牌、引流账号、合同主体、收款人和主机相互等同。",
+  "status": {
+    "confirmedCurrentlyChargingHosts": 0,
+    "suspectedNewHosts": 0,
+    "verifiedDomainMigrations": 0,
+    "verifiedImpersonationOnExactNewHost": 0,
+    "mainlandWatchlist": "UNKNOWN",
+    "clearedHosts": 0
+  },
+  "note": "仅限本轮可复核材料。没有覆盖全部平台、搜索结果或实时官方名单。未发现不等于不存在。"
+}
