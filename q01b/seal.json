@@ -1,0 +1,38 @@
+{
+  "track": "Q01B",
+  "base": "1bb39bed7b71f5a778c59b741d4b20eb6bb5fe15",
+  "branch": "research/q01b-merchant-20261227",
+  "contentCommit": "6a8af5d218aa8cac75ea7fd614089fdfbf442330",
+  "format": "SHA-256 UTF-8, manifest excluded",
+  "files": [
+    {
+      "path": "q01b/check.cjs",
+      "ref": "4f153321cde2f44a7b7a5a37fad973e36d2a1395",
+      "sha256": "9001c4be554e8bce9cecbce61d40684c8167e09a9f72a9415766b5ca293ae07c",
+      "bytes": 2870
+    },
+    {
+      "path": "q01b/cases.cjs",
+      "ref": "5e0a83733cfe05c14a34c5802bab76db1eaf0297",
+      "sha256": "c76023345c0892b7a582c9009bc7b997359f9f3d9ef1691496f4c16b46fed224",
+      "bytes": 3480
+    },
+    {
+      "path": "q01b/review.json",
+      "ref": "e8a28799e13ab338643ce9ca7f6c812628a82a0c",
+      "sha256": "21cbb7c2c24b47513915da1a23b0d6605948af73bdcc700353c4be09368f00ee",
+      "bytes": 4133
+    },
+    {
+      "path": "q01b/README.md",
+      "ref": "6a8af5d218aa8cac75ea7fd614089fdfbf442330",
+      "sha256": "42d8a0dafc0023973b7df31874660430a38aaf666f12dccdeecfb45de68d6256",
+      "bytes": 3660
+    }
+  ],
+  "priorGate": {
+    "sha256": "540f2cf996e5278412ba8c2794cfa6162ba68246ba263c1e3e4bf8df8db095dd",
+    "bytes": 2723
+  },
+  "release": "RESEARCH_ONLY_NO_DEPLOY"
+}
