@@ -1,0 +1,222 @@
+{
+  "base": {
+    "ref": "684145132e745e493a6d18b18215fea754d0bda9",
+    "path": "r32/freeze.json",
+    "blob": "4aacdc3113d78f62793783bca020afe0eccc3cd8"
+  },
+  "first_set": [
+    {
+      "ref": "717bd108a727dc619b97cabd7dfdc6c52f764482",
+      "path": "r32/blind-a.json",
+      "blob": "4d57072b709016576a2aacb713dafe649c591b93"
+    },
+    {
+      "ref": "684ee6ebb9b5e6cb7aa4e8d977b5c96b8d4a2e97",
+      "path": "r32/stress-a.json",
+      "blob": "75bd56939b3f64007e5557375ad4d46dd05959b1"
+    }
+  ],
+  "new_models": [
+    {
+      "ref": "806edf3b2f8ee5fd6a66f30c96f53299578e16b5",
+      "path": "r32/resolve-b.js",
+      "blob": "4d00c56a93b789632fcd091c30c2a731d002f023"
+    },
+    {
+      "ref": "1e0367cbba2710d65e782c15730b460a0ee22402",
+      "path": "r32/ocr-b.js",
+      "blob": "c6085b3d52892b9e1f09c1be1f774bb7869c64b3"
+    },
+    {
+      "ref": "0970768e15be2d7f82781e6e79db92440359a970",
+      "path": "r32/probes-b.js",
+      "blob": "40ae33b6cabdc990f33f30bcab00442c30ba07aa"
+    }
+  ],
+  "development": [
+    {
+      "name": "clearly-new",
+      "expected": true,
+      "proof": "LINKED",
+      "reason": "REPLACED",
+      "cause": "ONE_INDEPENDENT_WITNESS",
+      "warnings": [],
+      "pass": true
+    },
+    {
+      "name": "no-pointer",
+      "expected": false,
+      "proof": "CONFLICT",
+      "reason": "CONFLICT",
+      "cause": "COMPETING_RECIPIENT",
+      "warnings": [],
+      "pass": true
+    },
+    {
+      "name": "review-only",
+      "expected": false,
+      "proof": "PARTIAL",
+      "reason": "INCOMPLETE",
+      "cause": "TIMING_UNRESOLVED",
+      "warnings": [],
+      "pass": true
+    },
+    {
+      "name": "renewal",
+      "expected": true,
+      "proof": "LINKED",
+      "reason": "REAUTHORIZED",
+      "cause": "ONE_INDEPENDENT_WITNESS",
+      "warnings": [],
+      "pass": true
+    },
+    {
+      "name": "same-day",
+      "expected": false,
+      "proof": "PARTIAL",
+      "reason": "INCOMPLETE",
+      "cause": "SAME_DAY_SEQUENCE_UNKNOWN",
+      "warnings": [],
+      "pass": true
+    },
+    {
+      "name": "dropped-name",
+      "expected": false,
+      "proof": "PARTIAL",
+      "reason": "INCOMPLETE",
+      "cause": "INCOMPLETE_TRANSITION",
+      "warnings": [],
+      "pass": true
+    },
+    {
+      "name": "unknown-id",
+      "expected": false,
+      "proof": "CONFLICT",
+      "reason": "CONFLICT",
+      "cause": "COMPETING_RECIPIENT",
+      "warnings": [
+        "UNKNOWN_REFERENCE"
+      ],
+      "pass": true
+    },
+    {
+      "name": "conflicting-copy",
+      "expected": false,
+      "proof": "CONFLICT",
+      "reason": "CONFLICT",
+      "cause": "ID_COLLISION",
+      "warnings": [],
+      "pass": true
+    },
+    {
+      "name": "mixed-pre",
+      "expected": false,
+      "proof": "PARTIAL",
+      "reason": "INCOMPLETE",
+      "cause": "TIMING_UNRESOLVED",
+      "warnings": [
+        "MIXED_TIMING"
+      ],
+      "pass": true
+    },
+    {
+      "name": "postdated-status",
+      "expected": false,
+      "proof": "PARTIAL",
+      "reason": "INCOMPLETE",
+      "cause": "LAYOUT_REVIEW",
+      "warnings": [
+        "UPDATED_AFTER_DISPLAY",
+        "STATUS_AFTER_CUTOFF"
+      ],
+      "pass": true
+    },
+    {
+      "name": "unrelated",
+      "expected": true,
+      "proof": "LINKED",
+      "reason": "SINGLE",
+      "cause": "ONE_INDEPENDENT_WITNESS",
+      "warnings": [],
+      "pass": true
+    },
+    {
+      "name": "denial",
+      "expected": false,
+      "proof": "PARTIAL",
+      "reason": "INCOMPLETE",
+      "cause": "LAYOUT_REVIEW",
+      "warnings": [
+        "NEGATED_SCOPE"
+      ],
+      "pass": true
+    },
+    {
+      "name": "other-order",
+      "expected": false,
+      "proof": "CONFLICT",
+      "reason": "CONFLICT",
+      "cause": "WRONG_GRANTOR_ORDER_OR_FEE",
+      "warnings": [],
+      "pass": true
+    },
+    {
+      "name": "same-id-splice",
+      "expected": false,
+      "proof": "PARTIAL",
+      "reason": "INCOMPLETE",
+      "cause": "NO_INDEPENDENT_WITNESS",
+      "warnings": [],
+      "pass": true
+    },
+    {
+      "name": "duplicate",
+      "expected": true,
+      "proof": "LINKED",
+      "reason": "DUPLICATE",
+      "cause": "ONE_INDEPENDENT_WITNESS",
+      "warnings": [],
+      "pass": true
+    },
+    {
+      "name": "misplaced-caption",
+      "expected": false,
+      "proof": "PARTIAL",
+      "reason": "INCOMPLETE",
+      "cause": "TIMING_UNRESOLVED",
+      "warnings": [],
+      "pass": true
+    },
+    {
+      "name": "competing-incomplete",
+      "expected": false,
+      "proof": "CONFLICT",
+      "reason": "CONFLICT",
+      "cause": "ID_COLLISION",
+      "warnings": [],
+      "pass": true
+    },
+    {
+      "name": "unknown-revocation",
+      "expected": false,
+      "proof": "PARTIAL",
+      "reason": "INCOMPLETE",
+      "cause": "TIMING_UNRESOLVED",
+      "warnings": [
+        "MIXED_TIMING",
+        "UNCLEAR_REVOCATION"
+      ],
+      "pass": true
+    }
+  ],
+  "unopened": {
+    "ref": "03203f933cf2aaf3601d99f791c1f0df4591bd3b",
+    "path": "r32-confirm/holdout.json",
+    "blob": "570707b6223c4ae749d06705cd5f3f270c27d423"
+  },
+  "design": [
+    "Use frozen score.js stress mode on fresh confirmation only. Binary positive means complete standalone displayed evidence. Hide pair id, arm, language, group and gold from all parsers. Compare R31C1 and R32B. Reference text only, no OCR image recognition. Report both-correct pairs, recall, unsupported links and abstentions.",
+    "B supports explicit labelled fields and per-section dates. No before-review proxy for payment visibility. Explicit time ordering required for same-day revocation and subsequent renewal. Ignore unrelated business exhibits for completion. Keep independent timing checks, refuse uncertain cases. No payment approval.",
+    "Development uses the four unresolved historical cases plus review of exposed failure modes from first sets. No new blind claims for them. Do not merge scores."
+  ]
+}
