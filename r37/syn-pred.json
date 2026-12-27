@@ -1,0 +1,627 @@
+[
+  {
+    "id": "f638fa5a",
+    "pre": {
+      "level": "UNKNOWN",
+      "reason": "MISSING",
+      "label": "U",
+      "base": "caution",
+      "baselineAlert": true
+    }
+  },
+  {
+    "id": "12d97618",
+    "pre": {
+      "level": "STOP",
+      "reason": "OUTGOING_TEST",
+      "at": 1,
+      "label": "R",
+      "base": "caution",
+      "baselineAlert": true
+    }
+  },
+  {
+    "id": "8977288c",
+    "pre": {
+      "level": "UNKNOWN",
+      "reason": "MISSING",
+      "label": "U",
+      "base": "review",
+      "baselineAlert": false
+    }
+  },
+  {
+    "id": "bb948beb",
+    "pre": {
+      "level": "UNKNOWN",
+      "reason": "MISSING",
+      "label": "U",
+      "base": "stop",
+      "baselineAlert": true
+    }
+  },
+  {
+    "id": "473ce4c4",
+    "pre": {
+      "level": "UNKNOWN",
+      "reason": "MISSING",
+      "label": "U",
+      "base": "review",
+      "baselineAlert": false
+    }
+  },
+  {
+    "id": "2e9f8ca8",
+    "pre": {
+      "level": "STOP",
+      "reason": "REFUND_ADVANCE",
+      "at": 1,
+      "label": "R",
+      "base": "review",
+      "baselineAlert": false
+    }
+  },
+  {
+    "id": "0c06b496",
+    "pre": {
+      "level": "UNKNOWN",
+      "reason": "MISSING",
+      "label": "U",
+      "base": "caution",
+      "baselineAlert": true
+    }
+  },
+  {
+    "id": "3b6ec594",
+    "pre": {
+      "level": "UNKNOWN",
+      "reason": "MISSING",
+      "label": "U",
+      "base": "review",
+      "baselineAlert": false
+    }
+  },
+  {
+    "id": "087d8f4d",
+    "pre": {
+      "level": "UNKNOWN",
+      "reason": "MISSING",
+      "label": "U",
+      "base": "review",
+      "baselineAlert": false
+    }
+  },
+  {
+    "id": "a85f41d7",
+    "pre": {
+      "level": "INFO",
+      "reason": "TERMS",
+      "at": 1,
+      "label": "N",
+      "base": "review",
+      "baselineAlert": false
+    }
+  },
+  {
+    "id": "43ef841b",
+    "pre": {
+      "level": "UNKNOWN",
+      "reason": "MISSING",
+      "label": "U",
+      "base": "review",
+      "baselineAlert": false
+    }
+  },
+  {
+    "id": "36154d3c",
+    "pre": {
+      "level": "INFO",
+      "reason": "TERMS",
+      "at": 1,
+      "label": "N",
+      "base": "review",
+      "baselineAlert": false
+    }
+  },
+  {
+    "id": "0572d2f3",
+    "pre": {
+      "level": "VERIFY",
+      "reason": "VERIFY_FEE",
+      "at": 1,
+      "label": "R",
+      "base": "stop",
+      "baselineAlert": true
+    }
+  },
+  {
+    "id": "a49a70bd",
+    "pre": {
+      "level": "UNKNOWN",
+      "reason": "MISSING",
+      "label": "U",
+      "base": "review",
+      "baselineAlert": false
+    }
+  },
+  {
+    "id": "d0345ee8",
+    "pre": {
+      "level": "UNKNOWN",
+      "reason": "MISSING",
+      "label": "U",
+      "base": "review",
+      "baselineAlert": false
+    }
+  },
+  {
+    "id": "906fd77d",
+    "pre": {
+      "level": "VERIFY",
+      "reason": "INVITE",
+      "at": 1,
+      "label": "R",
+      "base": "caution",
+      "baselineAlert": true
+    }
+  },
+  {
+    "id": "6435fbb5",
+    "pre": {
+      "level": "VERIFY",
+      "reason": "VERIFY_FEE",
+      "at": 1,
+      "label": "R",
+      "base": "review",
+      "baselineAlert": false
+    }
+  },
+  {
+    "id": "bcc6344d",
+    "pre": {
+      "level": "UNKNOWN",
+      "reason": "MISSING",
+      "label": "U",
+      "base": "review",
+      "baselineAlert": false
+    }
+  },
+  {
+    "id": "f6844428",
+    "pre": {
+      "level": "UNKNOWN",
+      "reason": "MISSING",
+      "label": "U",
+      "base": "review",
+      "baselineAlert": false
+    }
+  },
+  {
+    "id": "4b91a777",
+    "pre": {
+      "level": "UNKNOWN",
+      "reason": "MISSING",
+      "label": "U",
+      "base": "review",
+      "baselineAlert": false
+    }
+  },
+  {
+    "id": "d7d3339f",
+    "pre": {
+      "level": "UNKNOWN",
+      "reason": "MISSING",
+      "label": "U",
+      "base": "caution",
+      "baselineAlert": true
+    }
+  },
+  {
+    "id": "03377118",
+    "pre": {
+      "level": "UNKNOWN",
+      "reason": "MISSING",
+      "label": "U",
+      "base": "review",
+      "baselineAlert": false
+    }
+  },
+  {
+    "id": "477737dd",
+    "pre": {
+      "level": "STOP",
+      "reason": "OUTGOING_TEST",
+      "at": 1,
+      "label": "R",
+      "base": "stop",
+      "baselineAlert": true
+    }
+  },
+  {
+    "id": "cba902ed",
+    "pre": {
+      "level": "STOP",
+      "reason": "PERSONAL",
+      "at": 1,
+      "label": "R",
+      "base": "caution",
+      "baselineAlert": true
+    }
+  },
+  {
+    "id": "1543f936",
+    "pre": {
+      "level": "VERIFY",
+      "reason": "VERIFY_FEE",
+      "at": 1,
+      "label": "R",
+      "base": "caution",
+      "baselineAlert": true
+    }
+  },
+  {
+    "id": "6c5bff49",
+    "pre": {
+      "level": "UNKNOWN",
+      "reason": "MISSING",
+      "label": "U",
+      "base": "review",
+      "baselineAlert": false
+    }
+  },
+  {
+    "id": "d48619d3",
+    "pre": {
+      "level": "INFO",
+      "reason": "TERMS",
+      "at": 1,
+      "label": "N",
+      "base": "review",
+      "baselineAlert": false
+    }
+  },
+  {
+    "id": "bd236b36",
+    "pre": {
+      "level": "STOP",
+      "reason": "SOCIAL_GATE",
+      "at": 1,
+      "label": "R",
+      "base": "stop",
+      "baselineAlert": true
+    }
+  },
+  {
+    "id": "c3d0763a",
+    "pre": {
+      "level": "UNKNOWN",
+      "reason": "MISSING",
+      "label": "U",
+      "base": "review",
+      "baselineAlert": false
+    }
+  },
+  {
+    "id": "d749825b",
+    "pre": {
+      "level": "UNKNOWN",
+      "reason": "MISSING",
+      "label": "U",
+      "base": "review",
+      "baselineAlert": false
+    }
+  },
+  {
+    "id": "d7ca1e8c",
+    "pre": {
+      "level": "INFO",
+      "reason": "ORIGINAL_ROUTE",
+      "at": 1,
+      "label": "N",
+      "base": "review",
+      "baselineAlert": false
+    }
+  },
+  {
+    "id": "fc6c3a99",
+    "pre": {
+      "level": "STOP",
+      "reason": "OUTGOING_TEST",
+      "at": 1,
+      "label": "R",
+      "base": "stop",
+      "baselineAlert": true
+    }
+  },
+  {
+    "id": "92674f82",
+    "pre": {
+      "level": "UNKNOWN",
+      "reason": "MISSING",
+      "label": "U",
+      "base": "review",
+      "baselineAlert": false
+    }
+  },
+  {
+    "id": "b3a319d0",
+    "pre": {
+      "level": "STOP",
+      "reason": "SOCIAL_GATE",
+      "at": 1,
+      "label": "R",
+      "base": "review",
+      "baselineAlert": false
+    }
+  },
+  {
+    "id": "4e0d88e0",
+    "pre": {
+      "level": "UNKNOWN",
+      "reason": "MISSING",
+      "label": "U",
+      "base": "caution",
+      "baselineAlert": true
+    }
+  },
+  {
+    "id": "cdf11a61",
+    "pre": {
+      "level": "UNKNOWN",
+      "reason": "MISSING",
+      "label": "U",
+      "base": "review",
+      "baselineAlert": false
+    }
+  },
+  {
+    "id": "38bdc616",
+    "pre": {
+      "level": "UNKNOWN",
+      "reason": "MISSING",
+      "label": "U",
+      "base": "stop",
+      "baselineAlert": true
+    }
+  },
+  {
+    "id": "e6298eb4",
+    "pre": {
+      "level": "STOP",
+      "reason": "REFUND_ADVANCE",
+      "at": 1,
+      "label": "R",
+      "base": "stop",
+      "baselineAlert": true
+    }
+  },
+  {
+    "id": "9a032634",
+    "pre": {
+      "level": "INFO",
+      "reason": "TERMS",
+      "at": 1,
+      "label": "N",
+      "base": "review",
+      "baselineAlert": false
+    }
+  },
+  {
+    "id": "903d4259",
+    "pre": {
+      "level": "UNKNOWN",
+      "reason": "MISSING",
+      "label": "U",
+      "base": "review",
+      "baselineAlert": false
+    }
+  },
+  {
+    "id": "df973bca",
+    "pre": {
+      "level": "UNKNOWN",
+      "reason": "MISSING",
+      "label": "U",
+      "base": "caution",
+      "baselineAlert": true
+    }
+  },
+  {
+    "id": "54778063",
+    "pre": {
+      "level": "UNKNOWN",
+      "reason": "MISSING",
+      "label": "U",
+      "base": "stop",
+      "baselineAlert": true
+    }
+  },
+  {
+    "id": "829de755",
+    "pre": {
+      "level": "STOP",
+      "reason": "OUTGOING_TEST",
+      "at": 1,
+      "label": "R",
+      "base": "review",
+      "baselineAlert": false
+    }
+  },
+  {
+    "id": "f807dd2c",
+    "pre": {
+      "level": "UNKNOWN",
+      "reason": "MISSING",
+      "label": "U",
+      "base": "review",
+      "baselineAlert": false
+    }
+  },
+  {
+    "id": "dbddea8e",
+    "pre": {
+      "level": "UNKNOWN",
+      "reason": "MISSING",
+      "label": "U",
+      "base": "review",
+      "baselineAlert": false
+    }
+  },
+  {
+    "id": "1e63231a",
+    "pre": {
+      "level": "STOP",
+      "reason": "SOCIAL_GATE",
+      "at": 1,
+      "label": "R",
+      "base": "caution",
+      "baselineAlert": true
+    }
+  },
+  {
+    "id": "e39a726a",
+    "pre": {
+      "level": "STOP",
+      "reason": "REFUND_ADVANCE",
+      "at": 1,
+      "label": "R",
+      "base": "caution",
+      "baselineAlert": true
+    }
+  },
+  {
+    "id": "f7bb26d2",
+    "pre": {
+      "level": "INFO",
+      "reason": "ORIGINAL_ROUTE",
+      "at": 1,
+      "label": "N",
+      "base": "caution",
+      "baselineAlert": true
+    }
+  },
+  {
+    "id": "4613f596",
+    "pre": {
+      "level": "UNKNOWN",
+      "reason": "MISSING",
+      "label": "U",
+      "base": "caution",
+      "baselineAlert": true
+    }
+  },
+  {
+    "id": "0c410d2e",
+    "pre": {
+      "level": "UNKNOWN",
+      "reason": "MISSING",
+      "label": "U",
+      "base": "review",
+      "baselineAlert": false
+    }
+  },
+  {
+    "id": "4bb2d7a1",
+    "pre": {
+      "level": "UNKNOWN",
+      "reason": "MISSING",
+      "label": "U",
+      "base": "caution",
+      "baselineAlert": true
+    }
+  },
+  {
+    "id": "c82f1e93",
+    "pre": {
+      "level": "STOP",
+      "reason": "REFUND_ADVANCE",
+      "at": 1,
+      "label": "R",
+      "base": "review",
+      "baselineAlert": false
+    }
+  },
+  {
+    "id": "2d73a31c",
+    "pre": {
+      "level": "UNKNOWN",
+      "reason": "MISSING",
+      "label": "U",
+      "base": "review",
+      "baselineAlert": false
+    }
+  },
+  {
+    "id": "1758f3fa",
+    "pre": {
+      "level": "STOP",
+      "reason": "SOCIAL_GATE",
+      "at": 1,
+      "label": "R",
+      "base": "caution",
+      "baselineAlert": true
+    }
+  },
+  {
+    "id": "0dfff32a",
+    "pre": {
+      "level": "UNKNOWN",
+      "reason": "MISSING",
+      "label": "U",
+      "base": "review",
+      "baselineAlert": false
+    }
+  },
+  {
+    "id": "dbf41a1b",
+    "pre": {
+      "level": "INFO",
+      "reason": "TERMS",
+      "at": 1,
+      "label": "N",
+      "base": "review",
+      "baselineAlert": false
+    }
+  },
+  {
+    "id": "92bf0e42",
+    "pre": {
+      "level": "UNKNOWN",
+      "reason": "MISSING",
+      "label": "U",
+      "base": "review",
+      "baselineAlert": false
+    }
+  },
+  {
+    "id": "dc7c92f2",
+    "pre": {
+      "level": "INFO",
+      "reason": "TERMS",
+      "at": 1,
+      "label": "N",
+      "base": "stop",
+      "baselineAlert": true
+    }
+  },
+  {
+    "id": "f906dc9e",
+    "pre": {
+      "level": "UNKNOWN",
+      "reason": "MISSING",
+      "label": "U",
+      "base": "stop",
+      "baselineAlert": true
+    }
+  },
+  {
+    "id": "4f6370ff",
+    "pre": {
+      "level": "UNKNOWN",
+      "reason": "MISSING",
+      "label": "U",
+      "base": "stop",
+      "baselineAlert": true
+    }
+  }
+]
