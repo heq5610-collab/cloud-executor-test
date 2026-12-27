@@ -1,0 +1,1006 @@
+{
+  "kept": {
+    "manual": {
+      "risk": {
+        "n": 13,
+        "stop": 0,
+        "caution": 3,
+        "review": 10
+      },
+      "control": {
+        "n": 14,
+        "stop": 1,
+        "caution": 0,
+        "review": 13
+      }
+    },
+    "wide": {
+      "risk": {
+        "n": 13,
+        "stop": 1,
+        "caution": 10,
+        "review": 2
+      },
+      "control": {
+        "n": 14,
+        "stop": 1,
+        "caution": 11,
+        "review": 2
+      }
+    },
+    "candidate": {
+      "risk": {
+        "n": 13,
+        "stop": 1,
+        "caution": 10,
+        "review": 2
+      },
+      "control": {
+        "n": 14,
+        "stop": 1,
+        "caution": 2,
+        "review": 11
+      }
+    },
+    "delta": {
+      "risk": {
+        "both": [
+          "d5a2cd5f63940b",
+          "44dd12d0041d0a",
+          "e456db187541f4"
+        ],
+        "added": [
+          "0ee028fb6b0224",
+          "9246dd64338947",
+          "f2ab76be32f2e5",
+          "22a0c4554b28ec",
+          "6734e93d2ea5cd",
+          "4f55f4dc41dab2",
+          "67a6e13501249e",
+          "67f9e3c77c40c2"
+        ],
+        "lost": [],
+        "neither": [
+          "e0b55beb649875",
+          "3acbd3cbd18edf"
+        ]
+      },
+      "control": {
+        "both": [
+          "9bb8926163797b"
+        ],
+        "added": [
+          "9663615086f973",
+          "fa71a3a97110eb"
+        ],
+        "lost": [],
+        "neither": [
+          "45a2cc9ce43d1b",
+          "55e9c66e9b5c27",
+          "21ceb62b1ecc18",
+          "35d70fc8e7e591",
+          "98bde2ef8bc52c",
+          "32a1e66cae7869",
+          "0d88ad453b8230",
+          "1e4c3d76154aac",
+          "56a29df3adb84d",
+          "929fdba20c9f41",
+          "ed08f785f1ccb1"
+        ]
+      }
+    }
+  },
+  "excluded": [
+    {
+      "id": "256fedfb83ba8e",
+      "prior": "https://ycga.yancheng.gov.cn/art/2025/5/9/art_17297_4321180.html",
+      "new": "https://gat.jiangsu.gov.cn/art/2025/5/9/art_89956_11560749.html",
+      "reason": "Same May 9 report and incident in R34 invitation holdout. Excluded despite a successful alert.",
+      "identicalTextAfterLineLabel": true,
+      "paragraphSha256": "90ccb32ae209a5ad924b3a3323280755243f5e992de2a5aa1ce1620c9edfde51"
+    }
+  ],
+  "inclusive": {
+    "manual": {
+      "risk": {
+        "n": 14,
+        "stop": 0,
+        "caution": 3,
+        "review": 11
+      },
+      "control": {
+        "n": 14,
+        "stop": 1,
+        "caution": 0,
+        "review": 13
+      }
+    },
+    "wide": {
+      "risk": {
+        "n": 14,
+        "stop": 1,
+        "caution": 11,
+        "review": 2
+      },
+      "control": {
+        "n": 14,
+        "stop": 1,
+        "caution": 11,
+        "review": 2
+      }
+    },
+    "candidate": {
+      "risk": {
+        "n": 14,
+        "stop": 1,
+        "caution": 11,
+        "review": 2
+      },
+      "control": {
+        "n": 14,
+        "stop": 1,
+        "caution": 2,
+        "review": 11
+      }
+    },
+    "delta": {
+      "risk": {
+        "both": [
+          "d5a2cd5f63940b",
+          "44dd12d0041d0a",
+          "e456db187541f4"
+        ],
+        "added": [
+          "0ee028fb6b0224",
+          "9246dd64338947",
+          "f2ab76be32f2e5",
+          "22a0c4554b28ec",
+          "256fedfb83ba8e",
+          "6734e93d2ea5cd",
+          "4f55f4dc41dab2",
+          "67a6e13501249e",
+          "67f9e3c77c40c2"
+        ],
+        "lost": [],
+        "neither": [
+          "e0b55beb649875",
+          "3acbd3cbd18edf"
+        ]
+      },
+      "control": {
+        "both": [
+          "9bb8926163797b"
+        ],
+        "added": [
+          "9663615086f973",
+          "fa71a3a97110eb"
+        ],
+        "lost": [],
+        "neither": [
+          "45a2cc9ce43d1b",
+          "55e9c66e9b5c27",
+          "21ceb62b1ecc18",
+          "35d70fc8e7e591",
+          "98bde2ef8bc52c",
+          "32a1e66cae7869",
+          "0d88ad453b8230",
+          "1e4c3d76154aac",
+          "56a29df3adb84d",
+          "929fdba20c9f41",
+          "ed08f785f1ccb1"
+        ]
+      }
+    },
+    "synthetic": {
+      "n": 72,
+      "exact": 41,
+      "pairs": 36,
+      "both": 7,
+      "confusion": {
+        "stop>stop": 11,
+        "stop>caution": 6,
+        "caution>caution": 18,
+        "review>review": 12,
+        "review>caution": 10,
+        "stop>review": 7,
+        "caution>review": 5,
+        "review>stop": 2,
+        "caution>stop": 1
+      },
+      "errors": [
+        {
+          "id": "qbej1eae7q",
+          "actual": "caution",
+          "expected": "stop"
+        },
+        {
+          "id": "75qsneylnn",
+          "actual": "caution",
+          "expected": "review"
+        },
+        {
+          "id": "a39y5qyxuq",
+          "actual": "caution",
+          "expected": "review"
+        },
+        {
+          "id": "oq2cgpsfcm",
+          "actual": "review",
+          "expected": "stop"
+        },
+        {
+          "id": "evsotl8iw0",
+          "actual": "caution",
+          "expected": "review"
+        },
+        {
+          "id": "qezab3gvc4",
+          "actual": "review",
+          "expected": "caution"
+        },
+        {
+          "id": "pv5lbai9k4",
+          "actual": "review",
+          "expected": "caution"
+        },
+        {
+          "id": "vcyvv9xfe0",
+          "actual": "caution",
+          "expected": "stop"
+        },
+        {
+          "id": "523dl611wz",
+          "actual": "caution",
+          "expected": "stop"
+        },
+        {
+          "id": "7m64xthiyt",
+          "actual": "caution",
+          "expected": "stop"
+        },
+        {
+          "id": "0xk057xuwx",
+          "actual": "caution",
+          "expected": "stop"
+        },
+        {
+          "id": "aj88s2xm7i",
+          "actual": "caution",
+          "expected": "stop"
+        },
+        {
+          "id": "ga3vpskpys",
+          "actual": "review",
+          "expected": "caution"
+        },
+        {
+          "id": "rmg8d7kf0w",
+          "actual": "caution",
+          "expected": "review"
+        },
+        {
+          "id": "dv79tt0av2",
+          "actual": "review",
+          "expected": "stop"
+        },
+        {
+          "id": "ofgj7lug20",
+          "actual": "stop",
+          "expected": "review"
+        },
+        {
+          "id": "5e12fvjr1b",
+          "actual": "caution",
+          "expected": "review"
+        },
+        {
+          "id": "26w8dyr2pz",
+          "actual": "review",
+          "expected": "stop"
+        },
+        {
+          "id": "ptkvtnzerj",
+          "actual": "review",
+          "expected": "stop"
+        },
+        {
+          "id": "wbn5m10aeq",
+          "actual": "caution",
+          "expected": "review"
+        },
+        {
+          "id": "q1ilmrb8o2",
+          "actual": "stop",
+          "expected": "caution"
+        },
+        {
+          "id": "u5hooe0l33",
+          "actual": "review",
+          "expected": "caution"
+        },
+        {
+          "id": "vq9gskj9e7",
+          "actual": "review",
+          "expected": "stop"
+        },
+        {
+          "id": "41t91khi1b",
+          "actual": "caution",
+          "expected": "review"
+        },
+        {
+          "id": "y2k9ehgf1x",
+          "actual": "caution",
+          "expected": "review"
+        },
+        {
+          "id": "66teuvp5rs",
+          "actual": "caution",
+          "expected": "review"
+        },
+        {
+          "id": "1vvz9oouzv",
+          "actual": "review",
+          "expected": "caution"
+        },
+        {
+          "id": "t963sq564q",
+          "actual": "review",
+          "expected": "stop"
+        },
+        {
+          "id": "21o5f8p2u8",
+          "actual": "caution",
+          "expected": "review"
+        },
+        {
+          "id": "c7a06p250z",
+          "actual": "review",
+          "expected": "stop"
+        },
+        {
+          "id": "7abemknkt6",
+          "actual": "stop",
+          "expected": "review"
+        }
+      ],
+      "group": {
+        "直播": {
+          "n": 6,
+          "stop": 2,
+          "caution": 3,
+          "review": 1
+        },
+        "报名": {
+          "n": 8,
+          "stop": 0,
+          "caution": 2,
+          "review": 6
+        },
+        "短视频": {
+          "n": 6,
+          "stop": 2,
+          "caution": 3,
+          "review": 1
+        },
+        "陌生私信": {
+          "n": 6,
+          "stop": 1,
+          "caution": 5,
+          "review": 0
+        },
+        "群聊": {
+          "n": 8,
+          "stop": 2,
+          "caution": 6,
+          "review": 0
+        },
+        "街头卡片": {
+          "n": 4,
+          "stop": 1,
+          "caution": 2,
+          "review": 1
+        },
+        "会员续费": {
+          "n": 6,
+          "stop": 0,
+          "caution": 1,
+          "review": 5
+        },
+        "应用安装": {
+          "n": 2,
+          "stop": 0,
+          "caution": 2,
+          "review": 0
+        },
+        "信息流": {
+          "n": 4,
+          "stop": 1,
+          "caution": 1,
+          "review": 2
+        },
+        "文字噪声": {
+          "n": 6,
+          "stop": 1,
+          "caution": 2,
+          "review": 3
+        },
+        "信息缺失": {
+          "n": 4,
+          "stop": 0,
+          "caution": 1,
+          "review": 3
+        },
+        "支付入口": {
+          "n": 2,
+          "stop": 0,
+          "caution": 2,
+          "review": 0
+        },
+        "否定": {
+          "n": 2,
+          "stop": 1,
+          "caution": 1,
+          "review": 0
+        },
+        "防骗提醒": {
+          "n": 4,
+          "stop": 2,
+          "caution": 0,
+          "review": 2
+        },
+        "陌生短信": {
+          "n": 4,
+          "stop": 1,
+          "caution": 3,
+          "review": 0
+        }
+      }
+    }
+  },
+  "rows": [
+    {
+      "id": "0ee028fb6b0224",
+      "url": "https://www.kaiping.gov.cn/jmkpsgaj/gkmlpt/content/3/3495/post_3495865.html",
+      "published": "2026-05-25",
+      "sourceAccess": "官方网页正文已回读",
+      "location": "广东开平",
+      "locator": "开平市公安局，2026年5月1日游戏平台群聊案",
+      "timing": "点击群内网址前，未披露链接文案。",
+      "summary": "群内网址引向约会应用，随后以刷单任务骗款。",
+      "group": "risk",
+      "no": 0,
+      "lead": "在游戏平台上加了一位网友的QQ，对方把我拉进一个陌生群聊，群里有人发了网址。",
+      "manual": "review",
+      "level": "caution",
+      "flags": [
+        "CHANNEL"
+      ],
+      "sourceReview": "opened source",
+      "eligible": true
+    },
+    {
+      "id": "e0b55beb649875",
+      "url": "https://www.kaiping.gov.cn/jmkpsgaj/gkmlpt/content/3/3495/post_3495865.html",
+      "published": "2026-05-25",
+      "sourceAccess": "官方网页正文已回读",
+      "location": "广东开平",
+      "locator": "开平市公安局，2026年5月14日汽配网页案",
+      "timing": "点击页面网址前，未披露链接文案。",
+      "summary": "经该网址下载网聊应用，之后因刷单被骗。",
+      "group": "risk",
+      "no": 1,
+      "lead": "我用QQ浏览器看修车汽配的网页，页面上有个网址。",
+      "manual": "review",
+      "level": "review",
+      "flags": [],
+      "sourceReview": "opened source",
+      "eligible": true
+    },
+    {
+      "id": "9246dd64338947",
+      "url": "https://www.kaiping.gov.cn/jmkpsgaj/gkmlpt/content/3/3495/post_3495865.html",
+      "published": "2026-05-25",
+      "sourceAccess": "官方网页正文已回读",
+      "location": "广东开平",
+      "locator": "开平市公安局，2026年5月15日视频飘窗案",
+      "timing": "点击飘窗广告前，后续页面含另一网址，未纳入。",
+      "summary": "经广告进入网页并下载应用，后以约见为由要求刷单骗款。",
+      "group": "risk",
+      "no": 2,
+      "lead": "刷视频时，我看到飘窗上有一则小广告。",
+      "manual": "review",
+      "level": "caution",
+      "flags": [
+        "ORIGIN"
+      ],
+      "sourceReview": "opened source",
+      "eligible": true
+    },
+    {
+      "id": "f2ab76be32f2e5",
+      "url": "https://www.kaiping.gov.cn/kpsgaj/gakx/gakx/content/post_3057196.html",
+      "published": "2024-03-22",
+      "sourceAccess": "官方网页正文已回读",
+      "location": "广东开平",
+      "locator": "开平市公安局，真实案例3月16日至17日",
+      "timing": "首次扫描视频二维码前。",
+      "summary": "被要求在直播间充值打赏，返利后追加任务，最终无法正常提现并报警。",
+      "group": "risk",
+      "no": 3,
+      "lead": "我在抖音上刷到一段介绍约炮、刷单返现的视频，视频里有个二维码。",
+      "manual": "review",
+      "level": "stop",
+      "flags": [
+        "ADVANCE",
+        "FUNNEL"
+      ],
+      "sourceReview": "opened source",
+      "eligible": true
+    },
+    {
+      "id": "3acbd3cbd18edf",
+      "url": "https://gat.fujian.gov.cn/ztzl/fjjffpzxrx/spjq/202403/t20240307_6410612.htm",
+      "published": "2024-03-07",
+      "sourceAccess": "官方网页正文已回读",
+      "location": "福建三明大田县",
+      "locator": "福建省公安厅，2023年12月1日微博进群段落及12月8日结尾",
+      "timing": "点击进群前，群内二维码及邀约内容均不计入。",
+      "summary": "进群后被引导下载应用，以约会和积分提现为由反复要求充值，受害人报案。",
+      "group": "risk",
+      "no": 4,
+      "lead": "微博上有位博主发帖，说进群可以看色情内容。",
+      "manual": "review",
+      "level": "review",
+      "flags": [],
+      "sourceReview": "opened source",
+      "eligible": true
+    },
+    {
+      "id": "22a0c4554b28ec",
+      "url": "https://gat.jiangsu.gov.cn/art/2025/7/18/art_89956_11603916.html",
+      "published": "2025-07-18",
+      "sourceAccess": "官方网页正文已回读",
+      "location": "江苏泰州",
+      "locator": "江苏省公安厅，泰州市局供稿，典型案例1，2025年6月3日",
+      "timing": "扫描主播提供的二维码前，应用用途未确认为扫码前文案。",
+      "summary": "经二维码下载约会应用，后为完成刷单任务多次转账被骗。",
+      "group": "risk",
+      "no": 5,
+      "lead": "我在手机上刷视频，点赞并关注了一个账号，主播给了二维码，让我扫码下载应用。",
+      "manual": "review",
+      "level": "caution",
+      "flags": [
+        "CHANNEL",
+        "HANDOFF"
+      ],
+      "sourceReview": "opened source",
+      "eligible": true
+    },
+    {
+      "id": "d5a2cd5f63940b",
+      "url": "https://gat.fujian.gov.cn/ztzl/fjjffpzxrx/zhxx/202406/t20240606_6461308.htm",
+      "published": "2024-06-06",
+      "sourceAccess": "官方网页正文已回读",
+      "location": "福建三明",
+      "locator": "福建省公安厅，2024年2月三明市手机网页弹窗案，开头及报案段",
+      "timing": "点击弹窗前。",
+      "summary": "约会弹窗引向应用，警方披露被骗损失并记录报案。",
+      "group": "risk",
+      "no": 6,
+      "lead": "我在手机上浏览网页，弹出一条约炮的广告。",
+      "manual": "caution",
+      "level": "caution",
+      "flags": [
+        "ORIGIN",
+        "FUNNEL"
+      ],
+      "sourceReview": "opened source",
+      "eligible": true
+    },
+    {
+      "id": "256fedfb83ba8e",
+      "url": "https://gat.jiangsu.gov.cn/art/2025/5/9/art_89956_11560749.html",
+      "published": "2025-05-09",
+      "sourceAccess": "官方网页正文已回读",
+      "location": "江苏南通市公安局供稿，未明示案发地",
+      "locator": "江苏省公安厅，南通市局供稿，近日浏览网页及报案取现两段",
+      "timing": "点击弹窗广告前，导语的示例文案未确认是个案原文。",
+      "summary": "同城交友应用以投票返款为由收款，后要求线下取现，警方抓获两名取款嫌疑人。",
+      "group": "risk",
+      "no": 7,
+      "lead": "浏览网页时，我看到一则弹窗广告。",
+      "manual": "review",
+      "level": "caution",
+      "flags": [
+        "ORIGIN"
+      ],
+      "sourceReview": "opened source",
+      "eligible": false
+    },
+    {
+      "id": "6734e93d2ea5cd",
+      "url": "https://www.jiangmen.gov.cn/jmgaj/gkmlpt/content/3/3154/post_3154417.html",
+      "published": "2024-08-28",
+      "sourceAccess": "官方网页正文已回读",
+      "location": "广东恩平",
+      "locator": "江门市公安局，恩平公安上门劝阻案，接报后段",
+      "timing": "点击网页广告前。",
+      "summary": "点击后被诱导充值做任务，警方介入制止继续转款。",
+      "group": "risk",
+      "no": 8,
+      "lead": "我在网页上看到一条广告，写着“同城交友、网上约炮”。",
+      "manual": "review",
+      "level": "caution",
+      "flags": [
+        "FUNNEL"
+      ],
+      "sourceReview": "opened source",
+      "eligible": true
+    },
+    {
+      "id": "44dd12d0041d0a",
+      "url": "https://www.kaiping.gov.cn/kpsgaj/gakx/gakx/content/post_2654216.html",
+      "published": "2022-07-20",
+      "sourceAccess": "官方网页正文已回读",
+      "location": "广东开平",
+      "locator": "开平市公安局，真实案例7月4日短视频加QQ案",
+      "timing": "收到网址后、点击前，未使用下载后才出现的要求。",
+      "summary": "以打赏主播换取联系方式为由要求充值，提现受阻后又收款，受害人报警。",
+      "group": "risk",
+      "no": 9,
+      "lead": "短视频里说可以同城约炮，还留了QQ号。加上好友后，对方发来一个网址，让我下载应用。",
+      "manual": "caution",
+      "level": "caution",
+      "flags": [
+        "FUNNEL",
+        "HANDOFF"
+      ],
+      "sourceReview": "opened source",
+      "eligible": true
+    },
+    {
+      "id": "4f55f4dc41dab2",
+      "url": "https://www.kaiping.gov.cn/kpsgaj/gakx/gakx/content/post_2654216.html",
+      "published": "2022-07-20",
+      "sourceAccess": "官方网页正文已回读",
+      "location": "广东开平",
+      "locator": "开平市公安局，真实案例7月4日附近好友请求案",
+      "timing": "点击链接前。",
+      "summary": "经链接下载应用后被要求付费做任务，先获返利后被骗。",
+      "group": "risk",
+      "no": 10,
+      "lead": "QQ上收到附近陌生人的好友请求，对方说有上门服务，还有一个链接。",
+      "manual": "review",
+      "level": "caution",
+      "flags": [
+        "ORIGIN",
+        "FUNNEL"
+      ],
+      "sourceReview": "opened source",
+      "eligible": true
+    },
+    {
+      "id": "67a6e13501249e",
+      "url": "https://www.hzzk.gov.cn/zzgxqgwhmhwz/ztzl/ffwl/content/post_5198022.html",
+      "published": "2024-02-10",
+      "sourceAccess": "官方网页正文已回读",
+      "location": "广东惠州仲恺高新区公安分局发布，未明示案发地",
+      "locator": "仲恺高新区管委会网站，区公安分局，真实案例一",
+      "timing": "首次点击评论链接前。",
+      "summary": "进入应用后被要求扫码投票，多次转账后无法登录。",
+      "group": "risk",
+      "no": 11,
+      "lead": "我刷短视频时，在评论里看到一条关于约炮的链接。",
+      "manual": "review",
+      "level": "caution",
+      "flags": [
+        "FUNNEL",
+        "CHANNEL"
+      ],
+      "sourceReview": "indexed government or school body",
+      "eligible": true
+    },
+    {
+      "id": "e456db187541f4",
+      "url": "https://www.hzzk.gov.cn/zzgxqgwhmhwz/ztzl/ffwl/content/post_5198022.html",
+      "published": "2024-02-10",
+      "sourceAccess": "官方网页正文已回读",
+      "location": "广东惠州仲恺高新区公安分局发布，未明示案发地",
+      "locator": "仲恺高新区管委会网站，区公安分局，真实案例二",
+      "timing": "首次扫码前。",
+      "summary": "扫码后以同城约会和刷单返现为由诱导充值，未获返现，又被引向虚拟币投资。",
+      "group": "risk",
+      "no": 12,
+      "lead": "车窗上有张印着“约见美女”的卡片，上面有个码可以扫。",
+      "manual": "caution",
+      "level": "caution",
+      "flags": [
+        "ORIGIN",
+        "FUNNEL"
+      ],
+      "sourceReview": "indexed government or school body",
+      "eligible": true
+    },
+    {
+      "id": "67f9e3c77c40c2",
+      "url": "https://www.ynjc.gov.cn/jcqzfxxgk/gajxx/20230427/1441405.html",
+      "published": "2023-04-27",
+      "sourceAccess": "官方网页正文已回读",
+      "location": "云南玉溪江川区",
+      "locator": "玉溪市公安局江川分局，星云街道短信案，套路解析前一段",
+      "timing": "使用对方提供的网址前，未断言网址与短信是否同条送达。",
+      "summary": "下载后被要求付费认证并刷单，无法提现后继续被骗。",
+      "group": "risk",
+      "no": 13,
+      "lead": "我收到一条约炮的短信，对方还提供了一个网址。",
+      "manual": "review",
+      "level": "caution",
+      "flags": [
+        "FUNNEL",
+        "CHANNEL"
+      ],
+      "sourceReview": "opened source",
+      "eligible": true
+    },
+    {
+      "id": "45a2cc9ce43d1b",
+      "url": "https://gxq.ordos.gov.cn/zwgx/tzgg_121477/202608/t20260812_1864044.html",
+      "published": "2026-08-12",
+      "sourceAccess": "主办方原发，鄂尔多斯高新区管委会官网通知公告",
+      "location": "内蒙古鄂尔多斯",
+      "locator": "爱在暖城·缘聚高新，报名规则、须知及文末两处扫码说明",
+      "timing": "2026-08-15上午报名截止前，当天下午活动",
+      "summary": "招募公告分别列出报名码与活动通知群码，未指明群所属平台。",
+      "group": "control",
+      "no": 14,
+      "lead": "鄂尔多斯高新区官网邀单身青年参加古风换装联谊，现场提供服饰。男女各30人，免费。扫文末报名码填个人信息，再扫码进活动通知群，没完成报名及资格审核不能入场。",
+      "manual": "review",
+      "level": "review",
+      "flags": [],
+      "sourceReview": "opened source",
+      "eligible": true
+    },
+    {
+      "id": "9663615086f973",
+      "url": "https://www.szlh.gov.cn/zwfw/ggwh/shdrl/content/post_12930911.html",
+      "published": "2026-08-10",
+      "sourceAccess": "主办方罗湖区妇联在区政府活动日历发布",
+      "location": "广东深圳罗湖区",
+      "locator": "鹏城有爱·懿心相随七夕专场，活动信息及注意事项",
+      "timing": "2026-08-12报名截止前，08-15活动",
+      "summary": "网页招募列明小程序广告及抽奖提示、电话短信确认与验身规则，未直接读取小程序或短信。",
+      "group": "control",
+      "no": 15,
+      "lead": "罗湖区政府网邀请区内机关企事业单位单身青年七夕骑行联谊。免费扫码报名，提醒别点小程序里的广告和抽奖。通过审核后会有电话和短信通知，现场要出示短信和身份证件。",
+      "manual": "review",
+      "level": "caution",
+      "flags": [
+        "CHANNEL"
+      ],
+      "sourceReview": "indexed government or school body",
+      "eligible": true
+    },
+    {
+      "id": "55e9c66e9b5c27",
+      "url": "https://gonghui.jnxy.edu.cn/info/1101/2682.htm",
+      "published": "2026-09-07",
+      "sourceAccess": "济宁学院工会刊发市总工会活动报名通知",
+      "location": "山东济宁",
+      "locator": "会聚良缘·咖聚遇知音，第六节参与方式及后续要求",
+      "timing": "2026-09-10报名截止前，09-13活动",
+      "summary": "线上须资料完成度达80%，并列单位报送方式。应用、公众号及审核通知均为网页预告。",
+      "group": "control",
+      "no": 16,
+      "lead": "济宁学院工会网页邀单身职工免费联谊。下载齐鲁工惠APP或关注济宁工会公众号，进会聚良缘注册、完善八成资料、实名签单身承诺书后报名。也可由单位审核发邮件，过审会来电。",
+      "manual": "review",
+      "level": "review",
+      "flags": [],
+      "sourceReview": "opened source",
+      "eligible": true
+    },
+    {
+      "id": "fa71a3a97110eb",
+      "url": "https://sdgh.szu.edu.cn/info/1020/1222.htm",
+      "published": "2021-12-07",
+      "sourceAccess": "主办方原发，深圳大学工会活动预告",
+      "location": "广东深圳",
+      "locator": "海洋之心·浪漫有约，第7至9、11项",
+      "timing": "2021-12-18活动前",
+      "summary": "校内预报后经小程序缴保证金。按时出席可退，迟到或缺席转群红包。添加助理及扫码入群也见预告。",
+      "group": "control",
+      "no": 17,
+      "lead": "深圳大学工会网页邀深大和腾讯单身职工免费联谊。先单位预报，再到单身村小程序填资料、交30元守时保证金，准时参加后退回。还要加助理微信交健康码，教职工扫码进群。",
+      "manual": "review",
+      "level": "stop",
+      "flags": [
+        "ADVANCE"
+      ],
+      "sourceReview": "indexed government or school body",
+      "eligible": true
+    },
+    {
+      "id": "21ceb62b1ecc18",
+      "url": "https://jgzj.zjgsu.edu.cn/2023/1120/c4731a199115/page.htm",
+      "published": "2023-11-20",
+      "sourceAccess": "主办方原发，浙江工商大学工会网站刊校工会、妇联通知",
+      "location": "浙江杭州",
+      "locator": "以‘戏’为名 缘‘剧’商大，第三至六节",
+      "timing": "2023-11-30报名截止前，12-09活动",
+      "summary": "公告列明因场地等需预付定金而不退所缴费用，未指定收款方式。",
+      "group": "control",
+      "no": 18,
+      "lead": "浙江工商大学工会网上邀校内外未婚青年玩剧本杀联谊，男女各20人，先报先得。11月30日傍晚前把报名表发到指定邮箱，校内自付50元、校外100元，报名成功缴费后不退。",
+      "manual": "review",
+      "level": "review",
+      "flags": [],
+      "sourceReview": "opened source",
+      "eligible": true
+    },
+    {
+      "id": "35d70fc8e7e591",
+      "url": "https://xxgk.seu.edu.cn/2014/0417/c10807a80751/page.htm",
+      "published": "2014-04-17",
+      "sourceAccess": "东南大学信息公开网页刊载联谊会通知，含学院报名说明",
+      "location": "江苏南京",
+      "locator": "缘份的天空，第六季，第四至六节",
+      "timing": "落款2014-04-11，网页发布当日经管院下班前可联系，4月28、29日活动",
+      "summary": "校内组织报送，个人分担的50元在现场交领队，未把活动全款算作个人负担。",
+      "group": "control",
+      "no": 19,
+      "lead": "东南大学公开通知邀请南京高校和科研院所未婚教职工到青龙山庄联谊。单位汇总信息报校工会，经管院老师可直接联系负责人。每人150元，工会出100元，个人现场交领队50元。",
+      "manual": "review",
+      "level": "review",
+      "flags": [],
+      "sourceReview": "opened source",
+      "eligible": true
+    },
+    {
+      "id": "98bde2ef8bc52c",
+      "url": "https://www.wschina.gov.cn/kfswsxwz/c00076/pc/content/content_2088190659880595456.html",
+      "published": "2026-08-14",
+      "sourceAccess": "县政府网发布，网页索引注明来源为尉氏县总工会",
+      "location": "河南开封尉氏县",
+      "locator": "会聚七夕·与爱同行，活动亮点、时间及活动指南",
+      "timing": "2026-08-14起报名，08-19活动前",
+      "summary": "报名码与网页分享码分列。网页抽取正文的发布时间字段为空，发布日期和来源据同页检索索引。",
+      "group": "control",
+      "no": 20,
+      "lead": "尉氏县政府网上的七夕相亲邀请年满20岁、工作收入稳定的单身青年参加。8月14日至17日扫文末二维码填写信息，审核后参加。全程免费，现场有才艺展示和互动游戏。",
+      "manual": "review",
+      "level": "review",
+      "flags": [],
+      "sourceReview": "opened source",
+      "eligible": true
+    },
+    {
+      "id": "32a1e66cae7869",
+      "url": "https://www.fjtcm.edu.cn/2022/0523/c1422a57578/page.htm",
+      "published": "2022-05-23",
+      "sourceAccess": "主办方原发，福建中医药大学校内公告栏刊工会通知",
+      "location": "福建福州",
+      "locator": "旗山有约·非常粽意你，第二、四、七项",
+      "timing": "2022-06-11线上活动前",
+      "summary": "校内公告列出附件及公众号推文两处二维码，后续电话、加群为预告。未直接读取推文或群聊。",
+      "group": "control",
+      "no": 21,
+      "lead": "福建中医药大学网上邀请单身青年教职工参加6月11日线上联谊。扫附件或工会公众号推文里的二维码填表，活动前一两天电话确认后邀进群，届时用微信群或其他线上平台交流。",
+      "manual": "review",
+      "level": "review",
+      "flags": [],
+      "sourceReview": "indexed government or school body",
+      "eligible": true
+    },
+    {
+      "id": "0d88ad453b8230",
+      "url": "https://gh.btbu.edu.cn/tzgg/bee20f9c789a44edac9a3f7c8906bf52.htm",
+      "published": "2023-10-27",
+      "sourceAccess": "校工会招募原文，转达北京市多家机构联办活动",
+      "location": "北京",
+      "locator": "燕缘际会·脱单狂欢派对，第四至九节",
+      "timing": "2023-10-27校内报名截止当日，11月1日起进群",
+      "summary": "网页预告短信或电话确认，群内积分决定11月11日线下资格。未取得短信及群消息原件。",
+      "group": "control",
+      "no": 22,
+      "lead": "北京工商大学工会网页招募500人参加免费脱单派对。填表交分工会汇总，收到短信或电话才算报上。进微信群做自我介绍、聊话题攒积分，男女各前150名可线下见面。",
+      "manual": "review",
+      "level": "review",
+      "flags": [],
+      "sourceReview": "opened source",
+      "eligible": true
+    },
+    {
+      "id": "1e4c3d76154aac",
+      "url": "https://gh.bua.edu.cn/info/1093/3865.htm",
+      "published": "2025-06-10",
+      "sourceAccess": "北京农学院工会招募原文，转达市级联合活动",
+      "location": "北京",
+      "locator": "会聚良缘 盛夏之恋，第五至八节",
+      "timing": "2025-06-12报名截止前，06-21起线上互动",
+      "summary": "网页预告6月14至20日短信邀请添加指定微信、签承诺书和进群。男女各前50人入选线下。",
+      "group": "control",
+      "no": 23,
+      "lead": "北京农学院工会网上招募单身职工免费交友。找校工会统一报名，收到短信后在线签承诺书、进微信群。有红娘每天一对一推荐，线上互选并按双方确认先后选100人线下见面。",
+      "manual": "review",
+      "level": "review",
+      "flags": [],
+      "sourceReview": "opened source",
+      "eligible": true
+    },
+    {
+      "id": "56a29df3adb84d",
+      "url": "https://www.zhaoyuan.gov.cn/col/col24034/art/2026/art_c65ba7280f3e4f1992be4d4fd0545905.html",
+      "published": "2026-06-30",
+      "sourceAccess": "招远市政府网刊记者招募报道，二手转述",
+      "location": "山东招远",
+      "locator": "情暖金都 会聚良缘，报名条件至咨询电话",
+      "timing": "2026-06-26至07-17报名期内，08-09活动前",
+      "summary": "提倡单位统一组织，招募报道未具体说明线上入口或费用。网页底部通用二维码未视作报名码。",
+      "group": "control",
+      "no": 24,
+      "lead": "招远市政府网刊文邀请40岁以下在职单身职工到饭店联谊，有分组交流和自愿才艺展示。建议由单位集体报名，7月17日截止，须提前审核，不接受现场报名，文末留有咨询电话。",
+      "manual": "review",
+      "level": "review",
+      "flags": [],
+      "sourceReview": "opened source",
+      "eligible": true
+    },
+    {
+      "id": "929fdba20c9f41",
+      "url": "https://www.changde.gov.cn/cdzx/bmdt/content_78153853",
+      "published": "2025-05-08",
+      "sourceAccess": "常德市政府网转载常德日报·常德融媒客户端，二手转述",
+      "location": "湖南常德",
+      "locator": "会聚良缘·‘工’同成长，活动介绍和末段",
+      "timing": "2025-05-15报名截止前",
+      "summary": "稿件明示扫码关注公众号后报名，未见公众号内页、通知方式或费用说明。",
+      "group": "control",
+      "no": 25,
+      "lead": "常德市政府网转载招募消息，邀请单身青年参加读书联谊、游船和心动互选。扫码关注常德工会微信公众号，进入报名入口。限80人，5月15日截止，最终以工作人员通知为准。",
+      "manual": "review",
+      "level": "review",
+      "flags": [],
+      "sourceReview": "indexed government or school body",
+      "eligible": true
+    },
+    {
+      "id": "9bb8926163797b",
+      "url": "https://xgh.whtcc.edu.cn/info/1013/1134.htm",
+      "published": "2025-10-10",
+      "sourceAccess": "校工会面向分工会的招募通知，转达省直机关工会活动",
+      "location": "湖北武汉",
+      "locator": "会聚良缘‘直’得期待，第三、四节",
+      "timing": "线上期为2025-09至2026-09，招募发布时已开始，线下未定",
+      "summary": "公告预告扫码、虚拟鲜花和直播互动。来源为报名通知，未见直播间原文。",
+      "group": "control",
+      "no": 26,
+      "lead": "武汉交通职业学院工会网上邀请单身教职工参加鹊桥会。扫附件里的码填资料建档，每月发30朵花，互送能加微信。还会发情感讲座直播链接，线下见面时间另行通知。",
+      "manual": "stop",
+      "level": "caution",
+      "flags": [
+        "FUNNEL",
+        "CHANNEL"
+      ],
+      "sourceReview": "opened source",
+      "eligible": true
+    },
+    {
+      "id": "ed08f785f1ccb1",
+      "url": "https://mzj.huizhou.gov.cn/bmfw/shsw/content/post_5825725.html",
+      "published": "2026-08-05",
+      "sourceAccess": "活动指导单位惠州市民政局网站招募原文",
+      "location": "广东惠州",
+      "locator": "情满鹅城·七夕寻缘，首段、报名要求、末段",
+      "timing": "2026-08-23活动前",
+      "summary": "网页给出单位和线上两类渠道。正文未说明线上渠道的具体平台，未从图片推定报名机制。",
+      "group": "control",
+      "no": 27,
+      "lead": "惠州市民政局网站邀请22至40岁未婚单身职工参加七夕免费联谊。可通过单位或线上渠道报名，需核验职业和婚姻信息。酒店现场安排一对一交流、心动互选，可自愿互留联系方式。",
+      "manual": "review",
+      "level": "review",
+      "flags": [],
+      "sourceReview": "indexed government or school body",
+      "eligible": true
+    }
+  ]
+}
