@@ -1,0 +1,75 @@
+{
+  "asOf": "2026-12-27",
+  "branch": "research/r34-mainland-20261227",
+  "parent": {
+    "commit": "117b316b3415b1c49d81a8f180e6eb00b1e93028",
+    "sealSha256": "281607913f2510423344e23820734e89ff41f71d4b0ed162086d0f3f32b36e70",
+    "rehash": [
+      [
+        "r33/engine.js",
+        "1f9d67423193a9cadecb248d7ab7882b9676627571519741e79ac03e44c1bee3"
+      ],
+      [
+        "r33/evidence.json",
+        "fe0a544934905a7744bb0a5957a0207fa4d4c40c6b9a21d5fdfececf6b934f68"
+      ],
+      [
+        "r33/official-receipt.json",
+        "e58ccab2c391330263d7193d3c6e3ec912d20cab3c92fb1bc2e8f6034969507d"
+      ],
+      [
+        "r33/R33.2-offline.html",
+        "0e53146687ac4b58dd8ab6fa4875dcebd16f853be6e9d507eaf051ea2f75f02d"
+      ],
+      [
+        "r33/snapshot.json",
+        "04d3957fb9fb16c63072ae45e4ff4d72642cb5b50b240d07fb45379175e7b04e"
+      ],
+      [
+        "r33/supplement.json",
+        "2562c555205f3ed90e8cbbe87d2f0ed08f0f55d940ba37826ee5c83bd6a86b29"
+      ]
+    ]
+  },
+  "scope": "Public pre-visit evidence, never contact a suspect host. Unknown risk by default. No clearance. No person-level data.",
+  "rule": [
+    "Exact ASCII hostname, never inherit between parent and child, redirect or migrated names. Bare aliases cannot transport records. Valid dated evidence must be visible by cutoff and not withdrawn.",
+    "HISTORY is a historical official record. SUSPECTED requires exact rights-holder denial or two source-family- and event-distinct dated inducement complaints with a common nonempty payee, last 90 calendar days inclusive. Single complaint can warn but cannot establish a site verdict. Ordinary billing excluded.",
+    "CONTROL requires dated independent terms and operator evidence for the same identity without dispute. Single terms pages are context only. Otherwise UNKNOWN.",
+    "Recent E = TOPUP payment day from 2026-09-29 through 2026-12-27 inclusive with an incident ID. REPORT if E, MULTIDAY if qualifying suspected pair with distinct payment dates, else NONE. Never certifies live status. Publication cannot replace payment date.",
+    "Warning = history, suspected, valid TOPUP even if old, or prior invitation to prepay to meet, deposit-to-refund task or off-platform transfer. URL navigation hazard alerts tracked separately."
+  ],
+  "blind": "Independent test author. Commit executable before reading inputs, commit predictions before reading key. Report exact tuple, pairs, warning FP and FN, no reuse or tuning. Synthetic measures specification agreement only.",
+  "real": "Separate independently selected public fee terms hosts. Run frozen mobile on exact host without cues before key. Measure risk alerts, missing coverage and abstentions separately. No ground truth of safety. No extrapolation to real fraud. Development hosts excluded.",
+  "development": [
+    [
+      "C1",
+      "f252d7f7e06a1dd4d26d306ed47efd33df69cf02f2b1ffecba5b538b97d78004"
+    ],
+    [
+      "C2",
+      "b0b6de5809190a201af4701e43fc4237953b44dcdac97dda59df8e12f8b3f314"
+    ],
+    [
+      "C3",
+      "997866c51d269afe09a8765648accf266238a1a8610a2da6007fcc8e76c165de"
+    ],
+    [
+      "C4",
+      "3646d0459145b308c5bbcd4a7553d34150b75ff76954f246b6618976bc9b69cb"
+    ],
+    [
+      "C5",
+      "7785321b1fb9b33d405b2eddb7ab9e07b0c7ae2ce399338c5711e23e82207fac"
+    ],
+    [
+      "C6",
+      "f5a92363a1a98b578673911eaf38371562c52841fa88f2a276117ad17725d875"
+    ]
+  ],
+  "archive": [
+    "H1",
+    "fa1a9b62815c6ad7207fc54bda627ecb09fd9564327a3349676d1815982c3835"
+  ],
+  "safety": "A mainland register match is UNKNOWN without direct coverage. A Taiwan 165 stop-resolution CSV check is a separate historical comparator only. No current service claims absent same-host payment and independently dated corroboration."
+}
