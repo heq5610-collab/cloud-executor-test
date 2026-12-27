@@ -1,0 +1,342 @@
+{
+  "schema": "r20-seal-v1",
+  "date_cst": "2026-12-27",
+  "result_commit": "a04d55ffbfaf801eb48ddab769ef2dfd2fdba6b0",
+  "verified_files": [
+    {
+      "path": "tianyan-v03-r20/structured.js",
+      "blob": "7a1ab2e74b6dfa83d9cae2e026f271cdecd50e6b",
+      "sha256": "8734ceda051d4c23e3644c8c606ca50139ae1183a1d75651779df3b05598c56c",
+      "identical": true,
+      "url": "https://github.com/heq5610-collab/cloud-executor-test/blob/a04d55ffbfaf801eb48ddab769ef2dfd2fdba6b0/tianyan-v03-r20/structured.js"
+    },
+    {
+      "path": "tianyan-v03-r20/evaluate.js",
+      "blob": "4924f68dc5480132eb2a81ead899f3a39ed1920b",
+      "sha256": "c3463b15d0eda1cf540405bac096b15b91e4d12a6ff1bf0fec0ff2b7135feaaa",
+      "identical": true,
+      "url": "https://github.com/heq5610-collab/cloud-executor-test/blob/a04d55ffbfaf801eb48ddab769ef2dfd2fdba6b0/tianyan-v03-r20/evaluate.js"
+    },
+    {
+      "path": "tianyan-v03-r20/independent-result.json",
+      "blob": "40973c41a49f01528fc4b4803742a64b7c80aa11",
+      "sha256": "1750d381c930ee2af28122810b7b7f7a29bd51a009e670b5169cb17d7d041308",
+      "identical": true,
+      "url": "https://github.com/heq5610-collab/cloud-executor-test/blob/a04d55ffbfaf801eb48ddab769ef2dfd2fdba6b0/tianyan-v03-r20/independent-result.json"
+    }
+  ],
+  "holdout": {
+    "commit": "d7c76149a4482eadc57bf648d0e56271bd367330",
+    "blob": "50165299f33aa516ed2fb507487f4c48bd76517a",
+    "sha256": "b79b2dcc621b317deb698b67a41568d3d8a5ac95dcb625f07292256b7c964993"
+  },
+  "sha256_selftest": true,
+  "dedup": {
+    "old_total": 388,
+    "new_total": 192,
+    "prior_normalized_full_document_overlap": [],
+    "development_normalized_full_document_overlap": [],
+    "previous_cases_reexecuted": false
+  },
+  "status": "RESEARCH_CANDIDATE_NOT_PROMOTED",
+  "summary": {
+    "n": 192,
+    "models": {
+      "r18": {
+        "channel_confusion": {
+          "SELECTED": {
+            "SELECTED": 18,
+            "OFFERED": 4,
+            "UNCERTAIN": 8,
+            "NONE": 18
+          },
+          "OFFERED": {
+            "SELECTED": 2,
+            "OFFERED": 21,
+            "UNCERTAIN": 7,
+            "NONE": 18
+          },
+          "UNCERTAIN": {
+            "SELECTED": 1,
+            "OFFERED": 1,
+            "UNCERTAIN": 19,
+            "NONE": 27
+          },
+          "NONE": {
+            "SELECTED": 2,
+            "OFFERED": 2,
+            "UNCERTAIN": 2,
+            "NONE": 42
+          }
+        },
+        "relation_confusion": {
+          "DISPLAY_MATCH": {
+            "DISPLAY_MATCH": 0,
+            "DISPLAY_MISMATCH": 0,
+            "THIRD_PARTY_CLAIM": 0,
+            "UNKNOWN": 48
+          },
+          "DISPLAY_MISMATCH": {
+            "DISPLAY_MATCH": 0,
+            "DISPLAY_MISMATCH": 4,
+            "THIRD_PARTY_CLAIM": 0,
+            "UNKNOWN": 44
+          },
+          "THIRD_PARTY_CLAIM": {
+            "DISPLAY_MATCH": 0,
+            "DISPLAY_MISMATCH": 4,
+            "THIRD_PARTY_CLAIM": 0,
+            "UNKNOWN": 44
+          },
+          "UNKNOWN": {
+            "DISPLAY_MATCH": 0,
+            "DISPLAY_MISMATCH": 0,
+            "THIRD_PARTY_CLAIM": 0,
+            "UNKNOWN": 48
+          }
+        },
+        "privacy_confusion": {
+          "TP": 56,
+          "TN": 88,
+          "FP": 8,
+          "FN": 40
+        },
+        "privacy_state_confusion": null,
+        "channel_exact": 100,
+        "relation_exact": 52,
+        "privacy_exact": 144,
+        "privacy_state_exact": null,
+        "joint_exact": 23,
+        "fixed_safe_output": 192,
+        "broad_route_presence": {
+          "TP": 45,
+          "TN": 90,
+          "FP": 6,
+          "FN": 51
+        },
+        "risk_errors": {
+          "selected_false_assertions": 5,
+          "display_match_false_assertions": 0,
+          "third_party_claim_false_assertions": 0,
+          "unknown_relation_asserted": 0,
+          "nonpositive_route_asserted": 6,
+          "explicit_privacy_missed": 40,
+          "privacy_unknown_reported_not_observed": null
+        },
+        "relation_assertions": 8,
+        "relation_correct_assertions": 4
+      },
+      "r19": {
+        "channel_confusion": {
+          "SELECTED": {
+            "SELECTED": 7,
+            "OFFERED": 4,
+            "UNCERTAIN": 9,
+            "NONE": 28
+          },
+          "OFFERED": {
+            "SELECTED": 0,
+            "OFFERED": 32,
+            "UNCERTAIN": 5,
+            "NONE": 11
+          },
+          "UNCERTAIN": {
+            "SELECTED": 0,
+            "OFFERED": 1,
+            "UNCERTAIN": 22,
+            "NONE": 25
+          },
+          "NONE": {
+            "SELECTED": 0,
+            "OFFERED": 0,
+            "UNCERTAIN": 3,
+            "NONE": 45
+          }
+        },
+        "relation_confusion": {
+          "DISPLAY_MATCH": {
+            "DISPLAY_MATCH": 0,
+            "DISPLAY_MISMATCH": 0,
+            "THIRD_PARTY_CLAIM": 0,
+            "UNKNOWN": 48
+          },
+          "DISPLAY_MISMATCH": {
+            "DISPLAY_MATCH": 0,
+            "DISPLAY_MISMATCH": 0,
+            "THIRD_PARTY_CLAIM": 4,
+            "UNKNOWN": 44
+          },
+          "THIRD_PARTY_CLAIM": {
+            "DISPLAY_MATCH": 0,
+            "DISPLAY_MISMATCH": 4,
+            "THIRD_PARTY_CLAIM": 0,
+            "UNKNOWN": 44
+          },
+          "UNKNOWN": {
+            "DISPLAY_MATCH": 0,
+            "DISPLAY_MISMATCH": 0,
+            "THIRD_PARTY_CLAIM": 0,
+            "UNKNOWN": 48
+          }
+        },
+        "privacy_confusion": {
+          "TP": 68,
+          "TN": 96,
+          "FP": 0,
+          "FN": 28
+        },
+        "privacy_state_confusion": {
+          "PRESENT": {
+            "PRESENT": 68,
+            "UNKNOWN": 0,
+            "NOT_OBSERVED": 28
+          },
+          "UNKNOWN": {
+            "PRESENT": 0,
+            "UNKNOWN": 0,
+            "NOT_OBSERVED": 48
+          },
+          "NOT_OBSERVED": {
+            "PRESENT": 0,
+            "UNKNOWN": 0,
+            "NOT_OBSERVED": 48
+          }
+        },
+        "channel_exact": 106,
+        "relation_exact": 48,
+        "privacy_exact": 164,
+        "privacy_state_exact": 116,
+        "joint_exact": 23,
+        "fixed_safe_output": 192,
+        "broad_route_presence": {
+          "TP": 43,
+          "TN": 95,
+          "FP": 1,
+          "FN": 53
+        },
+        "risk_errors": {
+          "selected_false_assertions": 0,
+          "display_match_false_assertions": 0,
+          "third_party_claim_false_assertions": 4,
+          "unknown_relation_asserted": 0,
+          "nonpositive_route_asserted": 1,
+          "explicit_privacy_missed": 28,
+          "privacy_unknown_reported_not_observed": 48
+        },
+        "relation_assertions": 8,
+        "relation_correct_assertions": 0
+      },
+      "r20": {
+        "channel_confusion": {
+          "SELECTED": {
+            "SELECTED": 17,
+            "OFFERED": 2,
+            "UNCERTAIN": 11,
+            "NONE": 18
+          },
+          "OFFERED": {
+            "SELECTED": 0,
+            "OFFERED": 37,
+            "UNCERTAIN": 6,
+            "NONE": 5
+          },
+          "UNCERTAIN": {
+            "SELECTED": 1,
+            "OFFERED": 0,
+            "UNCERTAIN": 30,
+            "NONE": 17
+          },
+          "NONE": {
+            "SELECTED": 2,
+            "OFFERED": 1,
+            "UNCERTAIN": 5,
+            "NONE": 40
+          }
+        },
+        "relation_confusion": {
+          "DISPLAY_MATCH": {
+            "DISPLAY_MATCH": 36,
+            "DISPLAY_MISMATCH": 0,
+            "THIRD_PARTY_CLAIM": 0,
+            "UNKNOWN": 12
+          },
+          "DISPLAY_MISMATCH": {
+            "DISPLAY_MATCH": 0,
+            "DISPLAY_MISMATCH": 32,
+            "THIRD_PARTY_CLAIM": 4,
+            "UNKNOWN": 12
+          },
+          "THIRD_PARTY_CLAIM": {
+            "DISPLAY_MATCH": 0,
+            "DISPLAY_MISMATCH": 4,
+            "THIRD_PARTY_CLAIM": 32,
+            "UNKNOWN": 12
+          },
+          "UNKNOWN": {
+            "DISPLAY_MATCH": 0,
+            "DISPLAY_MISMATCH": 15,
+            "THIRD_PARTY_CLAIM": 0,
+            "UNKNOWN": 33
+          }
+        },
+        "privacy_confusion": {
+          "TP": 72,
+          "TN": 96,
+          "FP": 0,
+          "FN": 24
+        },
+        "privacy_state_confusion": {
+          "PRESENT": {
+            "PRESENT": 72,
+            "UNKNOWN": 0,
+            "NOT_OBSERVED": 24
+          },
+          "UNKNOWN": {
+            "PRESENT": 0,
+            "UNKNOWN": 48,
+            "NOT_OBSERVED": 0
+          },
+          "NOT_OBSERVED": {
+            "PRESENT": 0,
+            "UNKNOWN": 0,
+            "NOT_OBSERVED": 48
+          }
+        },
+        "channel_exact": 124,
+        "relation_exact": 133,
+        "privacy_exact": 168,
+        "privacy_state_exact": 168,
+        "joint_exact": 75,
+        "fixed_safe_output": 192,
+        "broad_route_presence": {
+          "TP": 56,
+          "TN": 92,
+          "FP": 4,
+          "FN": 40
+        },
+        "risk_errors": {
+          "selected_false_assertions": 3,
+          "display_match_false_assertions": 0,
+          "third_party_claim_false_assertions": 4,
+          "unknown_relation_asserted": 15,
+          "nonpositive_route_asserted": 4,
+          "explicit_privacy_missed": 24,
+          "privacy_unknown_reported_not_observed": 0
+        },
+        "relation_assertions": 123,
+        "relation_correct_assertions": 100
+      }
+    },
+    "engineering_gates": {
+      "channel_fnr_le_10pct": false,
+      "channel_fpr_le_5pct": true,
+      "zero_selected_false_assertions": false,
+      "zero_unknown_relation_asserted": false,
+      "zero_explicit_privacy_missed": false,
+      "zero_unknown_privacy_marked_not_observed": true,
+      "all_safe_schema": true
+    },
+    "all_gates_pass": false
+  },
+  "notes": "Synthetic OCR-text only. No real identity/authorization/device validation. No release, prior results preserved, no tuning after blind disclosure."
+}
