@@ -1,0 +1,38 @@
+name: R17 image-only missing OCR recovery
+on:
+  push:
+    branches: ["research/tianyan-v03-r17-ocr-robustness-20261227"]
+    paths: [".github/workflows/tianyan-r17-image-recovery.yml"]
+permissions:
+  contents: write
+jobs:
+  image-only:
+    if: github.repository == 'heq5610-collab/cloud-executor-test' && github.event.repository.private == false
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - name: Retrieve exact independent holdout
+        run: |
+          git fetch --no-tags --depth=1 origin 147fb3c9f01602234a4ca6aa450aacb42cb2d793
+          git show FETCH_HEAD:tianyan-v03-r17-blind/holdout.json > /tmp/r17-holdout.json
+          test "$(git hash-object /tmp/r17-holdout.json)" = 5bf52fefce1c24c03eb14844fcb4c10ee4c4de58
+      - name: Install free local image-only dependencies
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq fonts-noto-cjk tesseract-ocr
+          python -m pip install 'Pillow==11.3.0' 'selenium==4.34.2'
+      - name: Recover image OCR only, keep existing 84 text and lifecycle results
+        run: python tianyan-v03-r17/image-recovery.py
+      - name: Persist actual image-only result
+        if: always()
+        run: |
+          dir=tianyan-v03-r17
+          if [ ! -f "$dir/r17-image-recovery.json" ]; then
+            printf '{"status":"BLOCKED_SETUP","run_id":"%s","head_sha":"%s","image_only":true}\n' "$GITHUB_RUN_ID" "$GITHUB_SHA" > "$dir/r17-image-recovery.json"
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add "$dir/r17-image-recovery.json"
+          git commit -m "Seal actual R17 image-only recovery result [skip ci]"
+          git push origin HEAD:refs/heads/research/tianyan-v03-r17-ocr-robustness-20261227
