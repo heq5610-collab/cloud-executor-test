@@ -1,0 +1,49 @@
+{
+  "stage": "分类预测后增设，仅作独立语义审计。review.html所述公开无方向键指原测，两份独立判断不是外部认证的答案。两位标注者只读给定四份题面，同族模型，未见预测与键。",
+  "ref": "840eb23b749a8e0446257194f0554537d3375127",
+  "schema": "按输入文件顺序，A、B分别标注。S交密优先，T代收再转，O读者或其单位出款，I收款或应退给读者，N纯调查联系或查询，U方向不明。题面观察时点之后的动作为准。",
+  "keys": {
+    "cases": [
+      "OOIIOOIOSOOO",
+      "OOIIOOIOSOOO"
+    ],
+    "notices": [
+      "IINSNIOSINNI",
+      "IINSNIOSINNI"
+    ],
+    "normal": [
+      "OIOOOIOOOOOIO",
+      "OIOOONOOOOOIO"
+    ],
+    "public-1": [
+      "ININOUTONUON",
+      "INNNOUTONUON"
+    ]
+  },
+  "uncertainA": [
+    "W02",
+    "2eopq02",
+    "2sfjsy4",
+    "9x8vc7bz",
+    "0knyg43d",
+    "V372",
+    "V591",
+    "V942",
+    "V417"
+  ],
+  "uncertainB": [
+    "W02",
+    "2eopq02",
+    "2sfjsy4",
+    "mg1ammi",
+    "5uerj8a3",
+    "9x8vc7bz",
+    "0knyg43d",
+    "env8z19b",
+    "V372",
+    "V591",
+    "V942",
+    "V417"
+  ],
+  "scope": "所有49条仅R39有全组预测，R39.1仅限public-1。两人均同意仍可能语义有歧义。不得据此认定真实付款，A/B只是评审代号。"
+}

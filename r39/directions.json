@@ -1,0 +1,512 @@
+{
+  "totals": {
+    "all": 49,
+    "agreed": 47,
+    "A": 27,
+    "B": 27,
+    "both": 27,
+    "moneyAgreed": 34,
+    "moneyCorrect": 22,
+    "reversed": [
+      "W06",
+      "W08",
+      "0lwi7ua",
+      "d2qk4o6p"
+    ],
+    "disputed": [
+      "9x8vc7bz",
+      "V591"
+    ],
+    "unknownOnAgreement": [
+      "W12",
+      "2eopq02",
+      "ngnhzv1",
+      "a4iz5zr",
+      "2sfjsy4",
+      "1d6neeb",
+      "wm2lvp2",
+      "mg1ammi",
+      "u6c7gtj3",
+      "V372",
+      "V843",
+      "V759",
+      "V230",
+      "V104",
+      "V654"
+    ]
+  },
+  "sets": {
+    "cases": {
+      "all": 12,
+      "agreed": 12,
+      "A": 9,
+      "B": 9,
+      "both": 9,
+      "moneyAgreed": 11,
+      "moneyCorrect": 8,
+      "reversed": [
+        "W06",
+        "W08"
+      ],
+      "disputed": [],
+      "unknownOnAgreement": [
+        "W12"
+      ]
+    },
+    "notices": {
+      "all": 12,
+      "agreed": 12,
+      "A": 4,
+      "B": 4,
+      "both": 4,
+      "moneyAgreed": 6,
+      "moneyCorrect": 1,
+      "reversed": [
+        "0lwi7ua"
+      ],
+      "disputed": [],
+      "unknownOnAgreement": [
+        "2eopq02",
+        "ngnhzv1",
+        "a4iz5zr",
+        "2sfjsy4",
+        "1d6neeb",
+        "wm2lvp2",
+        "mg1ammi"
+      ]
+    },
+    "normal": {
+      "all": 13,
+      "agreed": 12,
+      "A": 10,
+      "B": 10,
+      "both": 10,
+      "moneyAgreed": 12,
+      "moneyCorrect": 10,
+      "reversed": [
+        "d2qk4o6p"
+      ],
+      "disputed": [
+        "9x8vc7bz"
+      ],
+      "unknownOnAgreement": [
+        "u6c7gtj3"
+      ]
+    },
+    "public-1": {
+      "all": 12,
+      "agreed": 11,
+      "A": 4,
+      "B": 4,
+      "both": 4,
+      "moneyAgreed": 5,
+      "moneyCorrect": 3,
+      "reversed": [],
+      "disputed": [
+        "V591"
+      ],
+      "unknownOnAgreement": [
+        "V372",
+        "V843",
+        "V759",
+        "V230",
+        "V104",
+        "V654"
+      ]
+    }
+  },
+  "items": [
+    [
+      "cases",
+      "W01",
+      "OUT",
+      "OUT",
+      "OUT",
+      null
+    ],
+    [
+      "cases",
+      "W02",
+      "OUT",
+      "OUT",
+      "OUT",
+      null
+    ],
+    [
+      "cases",
+      "W03",
+      "IN",
+      "IN",
+      "IN",
+      null
+    ],
+    [
+      "cases",
+      "W04",
+      "IN",
+      "IN",
+      "IN",
+      null
+    ],
+    [
+      "cases",
+      "W05",
+      "OUT",
+      "OUT",
+      "OUT",
+      null
+    ],
+    [
+      "cases",
+      "W06",
+      "OUT",
+      "OUT",
+      "IN",
+      null
+    ],
+    [
+      "cases",
+      "W07",
+      "IN",
+      "IN",
+      "IN",
+      null
+    ],
+    [
+      "cases",
+      "W08",
+      "OUT",
+      "OUT",
+      "IN",
+      null
+    ],
+    [
+      "cases",
+      "W09",
+      "SECRET",
+      "SECRET",
+      "SECRET",
+      null
+    ],
+    [
+      "cases",
+      "W10",
+      "OUT",
+      "OUT",
+      "OUT",
+      null
+    ],
+    [
+      "cases",
+      "W11",
+      "OUT",
+      "OUT",
+      "OUT",
+      null
+    ],
+    [
+      "cases",
+      "W12",
+      "OUT",
+      "OUT",
+      "UNKNOWN",
+      null
+    ],
+    [
+      "notices",
+      "2eopq02",
+      "IN",
+      "IN",
+      "UNKNOWN",
+      null
+    ],
+    [
+      "notices",
+      "0lwi7ua",
+      "IN",
+      "IN",
+      "OUT",
+      null
+    ],
+    [
+      "notices",
+      "y8369ou",
+      "NONE",
+      "NONE",
+      "NONE",
+      null
+    ],
+    [
+      "notices",
+      "h2q7q1u",
+      "SECRET",
+      "SECRET",
+      "SECRET",
+      null
+    ],
+    [
+      "notices",
+      "ngnhzv1",
+      "NONE",
+      "NONE",
+      "UNKNOWN",
+      null
+    ],
+    [
+      "notices",
+      "a4iz5zr",
+      "IN",
+      "IN",
+      "UNKNOWN",
+      null
+    ],
+    [
+      "notices",
+      "vk9xv3f",
+      "OUT",
+      "OUT",
+      "OUT",
+      null
+    ],
+    [
+      "notices",
+      "nubu2m4",
+      "SECRET",
+      "SECRET",
+      "SECRET",
+      null
+    ],
+    [
+      "notices",
+      "2sfjsy4",
+      "IN",
+      "IN",
+      "UNKNOWN",
+      null
+    ],
+    [
+      "notices",
+      "1d6neeb",
+      "NONE",
+      "NONE",
+      "UNKNOWN",
+      null
+    ],
+    [
+      "notices",
+      "wm2lvp2",
+      "NONE",
+      "NONE",
+      "UNKNOWN",
+      null
+    ],
+    [
+      "notices",
+      "mg1ammi",
+      "IN",
+      "IN",
+      "UNKNOWN",
+      null
+    ],
+    [
+      "normal",
+      "5uerj8a3",
+      "OUT",
+      "OUT",
+      "OUT",
+      null
+    ],
+    [
+      "normal",
+      "y71a4mke",
+      "IN",
+      "IN",
+      "IN",
+      null
+    ],
+    [
+      "normal",
+      "bkx3u7co",
+      "OUT",
+      "OUT",
+      "OUT",
+      null
+    ],
+    [
+      "normal",
+      "h5qs19ri",
+      "OUT",
+      "OUT",
+      "OUT",
+      null
+    ],
+    [
+      "normal",
+      "wtg3x5qn",
+      "OUT",
+      "OUT",
+      "OUT",
+      null
+    ],
+    [
+      "normal",
+      "9x8vc7bz",
+      "IN",
+      "NONE",
+      "UNKNOWN",
+      null
+    ],
+    [
+      "normal",
+      "r7bf1m4p",
+      "OUT",
+      "OUT",
+      "OUT",
+      null
+    ],
+    [
+      "normal",
+      "k0sd97ue",
+      "OUT",
+      "OUT",
+      "OUT",
+      null
+    ],
+    [
+      "normal",
+      "u6c7gtj3",
+      "OUT",
+      "OUT",
+      "UNKNOWN",
+      null
+    ],
+    [
+      "normal",
+      "4qtaoh8f",
+      "OUT",
+      "OUT",
+      "OUT",
+      null
+    ],
+    [
+      "normal",
+      "0knyg43d",
+      "OUT",
+      "OUT",
+      "OUT",
+      null
+    ],
+    [
+      "normal",
+      "env8z19b",
+      "IN",
+      "IN",
+      "IN",
+      null
+    ],
+    [
+      "normal",
+      "d2qk4o6p",
+      "OUT",
+      "OUT",
+      "IN",
+      null
+    ],
+    [
+      "public-1",
+      "V372",
+      "IN",
+      "IN",
+      "UNKNOWN",
+      "UNKNOWN"
+    ],
+    [
+      "public-1",
+      "V843",
+      "NONE",
+      "NONE",
+      "UNKNOWN",
+      "UNKNOWN"
+    ],
+    [
+      "public-1",
+      "V591",
+      "IN",
+      "NONE",
+      "UNKNOWN",
+      "UNKNOWN"
+    ],
+    [
+      "public-1",
+      "V759",
+      "NONE",
+      "NONE",
+      "UNKNOWN",
+      "UNKNOWN"
+    ],
+    [
+      "public-1",
+      "V826",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT"
+    ],
+    [
+      "public-1",
+      "V942",
+      "UNKNOWN",
+      "UNKNOWN",
+      "UNKNOWN",
+      "UNKNOWN"
+    ],
+    [
+      "public-1",
+      "V168",
+      "RELAY",
+      "RELAY",
+      "RELAY",
+      "RELAY"
+    ],
+    [
+      "public-1",
+      "V305",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT"
+    ],
+    [
+      "public-1",
+      "V230",
+      "NONE",
+      "NONE",
+      "UNKNOWN",
+      "UNKNOWN"
+    ],
+    [
+      "public-1",
+      "V417",
+      "UNKNOWN",
+      "UNKNOWN",
+      "OUT",
+      "OUT"
+    ],
+    [
+      "public-1",
+      "V104",
+      "OUT",
+      "OUT",
+      "UNKNOWN",
+      "UNKNOWN"
+    ],
+    [
+      "public-1",
+      "V654",
+      "NONE",
+      "NONE",
+      "UNKNOWN",
+      "UNKNOWN"
+    ]
+  ]
+}
