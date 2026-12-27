@@ -1,0 +1,43 @@
+{
+  "run": 52071064777,
+  "job": 161005787425,
+  "conclusion": "success",
+  "version": "Google Chrome 158.0.8127.88",
+  "sha256": "78e66a1df6686dd7ea5c38ec32070867432f921fb4e8e777057af48d4c32e526",
+  "checks": [
+    [
+      320,
+      15,
+      15,
+      1
+    ],
+    [
+      390,
+      15,
+      15,
+      1
+    ],
+    [
+      430,
+      15,
+      15,
+      1
+    ]
+  ],
+  "workflow": {
+    "ref": "1dbf23e1eb3e1a8dc3cc83c9074cdea4f91410d8",
+    "branch": "research/r35-ui-20261227",
+    "path": ".github/workflows/r35-ui.yml",
+    "blob": "6d3dd242c40d58290339e500044381c58d68d055",
+    "bytes": 4427,
+    "sha256": "b75dcc86f200b7abc214276f6a325fe3b0d3f40a3c20c3549a17f6e6fe48c581"
+  },
+  "columns": [
+    "main content CSS pixels",
+    "passed",
+    "cases",
+    "pagehideReset"
+  ],
+  "mode": "Headless Chrome / standard GitHub public runner. Local file, CSP, host resolution disabled. Fixed-width layout on desktop. Not a physical device, non-Chrome engine, capture or a live deployment.",
+  "assertions": "Each width tests 15 new invitation scenarios including manual/URL combinations, invalid addresses, excessive length, literal input, no active links, no image injection, input erasure, stale result reset and overflow."
+}
