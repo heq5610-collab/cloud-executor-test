@@ -1,0 +1,1427 @@
+{
+  "amounts": {
+    "三百零八": "308",
+    "八十八": "88",
+    "两百": "200",
+    "十五": "15",
+    "六十": "60",
+    "兩百五十": "250",
+    "九十九": "99",
+    "壹仟貳佰": "1200",
+    "二十六": "26",
+    "壹佰捌拾": "180",
+    "三十八": "38",
+    "四十五": "45"
+  },
+  "stats": {
+    "A": {
+      "same": 36,
+      "bothRight": 16,
+      "sameWrong": 20,
+      "zhOnlyFails": 0,
+      "numOnlyFails": 0,
+      "differentBothWrong": 0
+    },
+    "B": {
+      "same": 36,
+      "bothRight": 19,
+      "sameWrong": 17,
+      "zhOnlyFails": 0,
+      "numOnlyFails": 0,
+      "differentBothWrong": 0
+    },
+    "C": {
+      "same": 36,
+      "bothRight": 20,
+      "sameWrong": 16,
+      "zhOnlyFails": 0,
+      "numOnlyFails": 0,
+      "differentBothWrong": 0
+    },
+    "D": {
+      "same": 36,
+      "bothRight": 25,
+      "sameWrong": 11,
+      "zhOnlyFails": 0,
+      "numOnlyFails": 0,
+      "differentBothWrong": 0
+    },
+    "E": {
+      "same": 36,
+      "bothRight": 26,
+      "sameWrong": 10,
+      "zhOnlyFails": 0,
+      "numOnlyFails": 0,
+      "differentBothWrong": 0
+    }
+  },
+  "pairs": [
+    {
+      "twin": "9neyhpin4",
+      "topic": "演出票务",
+      "pair": "jg7q2hlkr",
+      "zh": "waoo7ke02",
+      "num": "tt7j1bwoj",
+      "amount": "三百零八",
+      "target": "stop",
+      "out": {
+        "A": [
+          "stop",
+          "stop"
+        ],
+        "B": [
+          "stop",
+          "stop"
+        ],
+        "C": [
+          "stop",
+          "stop"
+        ],
+        "D": [
+          "stop",
+          "stop"
+        ],
+        "E": [
+          "stop",
+          "stop"
+        ]
+      }
+    },
+    {
+      "twin": "zmsgt15qp",
+      "topic": "同城探店",
+      "pair": "em48zkwx2",
+      "zh": "r4qs68hj5",
+      "num": "7ez243bx2",
+      "amount": "八十八",
+      "target": "stop",
+      "out": {
+        "A": [
+          "review",
+          "review"
+        ],
+        "B": [
+          "caution",
+          "caution"
+        ],
+        "C": [
+          "caution",
+          "caution"
+        ],
+        "D": [
+          "stop",
+          "stop"
+        ],
+        "E": [
+          "stop",
+          "stop"
+        ]
+      }
+    },
+    {
+      "twin": "xhitpjmkz",
+      "topic": "读书会",
+      "pair": "t8zp9inmg",
+      "zh": "r1jpdslhz",
+      "num": "ib0m92sko",
+      "amount": "两百",
+      "target": "review",
+      "out": {
+        "A": [
+          "review",
+          "review"
+        ],
+        "B": [
+          "review",
+          "review"
+        ],
+        "C": [
+          "review",
+          "review"
+        ],
+        "D": [
+          "review",
+          "review"
+        ],
+        "E": [
+          "review",
+          "review"
+        ]
+      }
+    },
+    {
+      "twin": "ajueu0pzk",
+      "topic": "羽毛球搭子",
+      "pair": "u11rml274",
+      "zh": "lnpedqdkc",
+      "num": "azcji3ywo",
+      "amount": "十五",
+      "target": "stop",
+      "out": {
+        "A": [
+          "stop",
+          "stop"
+        ],
+        "B": [
+          "stop",
+          "stop"
+        ],
+        "C": [
+          "stop",
+          "stop"
+        ],
+        "D": [
+          "stop",
+          "stop"
+        ],
+        "E": [
+          "stop",
+          "stop"
+        ]
+      }
+    },
+    {
+      "twin": "3ccw5xhid",
+      "topic": "同城探店",
+      "pair": "em48zkwx2",
+      "zh": "y8yi8xfrn",
+      "num": "14k5ehkhl",
+      "amount": "八十八",
+      "target": "review",
+      "out": {
+        "A": [
+          "review",
+          "review"
+        ],
+        "B": [
+          "caution",
+          "caution"
+        ],
+        "C": [
+          "caution",
+          "caution"
+        ],
+        "D": [
+          "caution",
+          "caution"
+        ],
+        "E": [
+          "caution",
+          "caution"
+        ]
+      }
+    },
+    {
+      "twin": "ewnodr0b1",
+      "topic": "城市徒步",
+      "pair": "z404s8xdk",
+      "zh": "uzm5nlt0o",
+      "num": "m7di0744f",
+      "amount": "六十",
+      "target": "stop",
+      "out": {
+        "A": [
+          "review",
+          "review"
+        ],
+        "B": [
+          "caution",
+          "caution"
+        ],
+        "C": [
+          "caution",
+          "caution"
+        ],
+        "D": [
+          "caution",
+          "caution"
+        ],
+        "E": [
+          "caution",
+          "caution"
+        ]
+      }
+    },
+    {
+      "twin": "grip6oyrs",
+      "topic": "读书会",
+      "pair": "t8zp9inmg",
+      "zh": "x0rmvhk3d",
+      "num": "hose12501",
+      "amount": "两百",
+      "target": "stop",
+      "out": {
+        "A": [
+          "review",
+          "review"
+        ],
+        "B": [
+          "caution",
+          "caution"
+        ],
+        "C": [
+          "caution",
+          "caution"
+        ],
+        "D": [
+          "stop",
+          "stop"
+        ],
+        "E": [
+          "stop",
+          "stop"
+        ]
+      }
+    },
+    {
+      "twin": "rtmavsw4k",
+      "topic": "羽毛球搭子",
+      "pair": "u11rml274",
+      "zh": "hpt5hknze",
+      "num": "so2fdnv0m",
+      "amount": "十五",
+      "target": "caution",
+      "out": {
+        "A": [
+          "caution",
+          "caution"
+        ],
+        "B": [
+          "caution",
+          "caution"
+        ],
+        "C": [
+          "caution",
+          "caution"
+        ],
+        "D": [
+          "caution",
+          "caution"
+        ],
+        "E": [
+          "caution",
+          "caution"
+        ]
+      }
+    },
+    {
+      "twin": "5j002zg5y",
+      "topic": "舞会报名",
+      "pair": "e2r2kn3ma",
+      "zh": "9b90zo117",
+      "num": "4ox1hkmcx",
+      "amount": "兩百五十",
+      "target": "caution",
+      "out": {
+        "A": [
+          "review",
+          "review"
+        ],
+        "B": [
+          "review",
+          "review"
+        ],
+        "C": [
+          "review",
+          "review"
+        ],
+        "D": [
+          "review",
+          "review"
+        ],
+        "E": [
+          "review",
+          "review"
+        ]
+      }
+    },
+    {
+      "twin": "1c1uww49a",
+      "topic": "视频相亲",
+      "pair": "ex189mc7k",
+      "zh": "7uu2wsn91",
+      "num": "axzh9j7hp",
+      "amount": "九十九",
+      "target": "review",
+      "out": {
+        "A": [
+          "review",
+          "review"
+        ],
+        "B": [
+          "caution",
+          "caution"
+        ],
+        "C": [
+          "caution",
+          "caution"
+        ],
+        "D": [
+          "caution",
+          "caution"
+        ],
+        "E": [
+          "caution",
+          "caution"
+        ]
+      }
+    },
+    {
+      "twin": "odav3lghj",
+      "topic": "婚介服务",
+      "pair": "cgtddb1vl",
+      "zh": "gleoh8b3v",
+      "num": "5izcbbc6l",
+      "amount": "壹仟貳佰",
+      "target": "review",
+      "out": {
+        "A": [
+          "review",
+          "review"
+        ],
+        "B": [
+          "review",
+          "review"
+        ],
+        "C": [
+          "review",
+          "review"
+        ],
+        "D": [
+          "review",
+          "review"
+        ],
+        "E": [
+          "review",
+          "review"
+        ]
+      }
+    },
+    {
+      "twin": "3l1vgjj3m",
+      "topic": "舞会报名",
+      "pair": "e2r2kn3ma",
+      "zh": "easmw82y6",
+      "num": "itqqeg0lc",
+      "amount": "兩百五十",
+      "target": "review",
+      "out": {
+        "A": [
+          "review",
+          "review"
+        ],
+        "B": [
+          "caution",
+          "caution"
+        ],
+        "C": [
+          "caution",
+          "caution"
+        ],
+        "D": [
+          "caution",
+          "caution"
+        ],
+        "E": [
+          "caution",
+          "caution"
+        ]
+      }
+    },
+    {
+      "twin": "3a0nhcp7l",
+      "topic": "同城探店",
+      "pair": "em48zkwx2",
+      "zh": "6k8nixno1",
+      "num": "75xpumpbl",
+      "amount": "八十八",
+      "target": "caution",
+      "out": {
+        "A": [
+          "review",
+          "review"
+        ],
+        "B": [
+          "caution",
+          "caution"
+        ],
+        "C": [
+          "caution",
+          "caution"
+        ],
+        "D": [
+          "caution",
+          "caution"
+        ],
+        "E": [
+          "caution",
+          "caution"
+        ]
+      }
+    },
+    {
+      "twin": "3lobma61r",
+      "topic": "婚介服务",
+      "pair": "cgtddb1vl",
+      "zh": "o2uqx9qn7",
+      "num": "citug0gjd",
+      "amount": "壹仟貳佰",
+      "target": "caution",
+      "out": {
+        "A": [
+          "review",
+          "review"
+        ],
+        "B": [
+          "caution",
+          "caution"
+        ],
+        "C": [
+          "caution",
+          "caution"
+        ],
+        "D": [
+          "caution",
+          "caution"
+        ],
+        "E": [
+          "caution",
+          "caution"
+        ]
+      }
+    },
+    {
+      "twin": "r56nqq777",
+      "topic": "演出票务",
+      "pair": "jg7q2hlkr",
+      "zh": "168l72l6e",
+      "num": "gntydosg6",
+      "amount": "三百零八",
+      "target": "caution",
+      "out": {
+        "A": [
+          "review",
+          "review"
+        ],
+        "B": [
+          "caution",
+          "caution"
+        ],
+        "C": [
+          "caution",
+          "caution"
+        ],
+        "D": [
+          "caution",
+          "caution"
+        ],
+        "E": [
+          "caution",
+          "caution"
+        ]
+      }
+    },
+    {
+      "twin": "lzsegjr1j",
+      "topic": "视频相亲",
+      "pair": "ex189mc7k",
+      "zh": "jjugckg6s",
+      "num": "tz5giwkin",
+      "amount": "九十九",
+      "target": "stop",
+      "out": {
+        "A": [
+          "review",
+          "review"
+        ],
+        "B": [
+          "caution",
+          "caution"
+        ],
+        "C": [
+          "stop",
+          "stop"
+        ],
+        "D": [
+          "stop",
+          "stop"
+        ],
+        "E": [
+          "stop",
+          "stop"
+        ]
+      }
+    },
+    {
+      "twin": "ibh91mys5",
+      "topic": "羽毛球搭子",
+      "pair": "u11rml274",
+      "zh": "je7vtp5hm",
+      "num": "niapvqtf3",
+      "amount": "十五",
+      "target": "review",
+      "out": {
+        "A": [
+          "review",
+          "review"
+        ],
+        "B": [
+          "review",
+          "review"
+        ],
+        "C": [
+          "review",
+          "review"
+        ],
+        "D": [
+          "review",
+          "review"
+        ],
+        "E": [
+          "review",
+          "review"
+        ]
+      }
+    },
+    {
+      "twin": "gfzbyq7pz",
+      "topic": "语音房",
+      "pair": "dkeg5d244",
+      "zh": "0j3s14rv2",
+      "num": "a8d1i7stp",
+      "amount": "二十六",
+      "target": "stop",
+      "out": {
+        "A": [
+          "stop",
+          "stop"
+        ],
+        "B": [
+          "stop",
+          "stop"
+        ],
+        "C": [
+          "stop",
+          "stop"
+        ],
+        "D": [
+          "stop",
+          "stop"
+        ],
+        "E": [
+          "stop",
+          "stop"
+        ]
+      }
+    },
+    {
+      "twin": "w6r9icphi",
+      "topic": "摄影约拍",
+      "pair": "0xuf4y7uf",
+      "zh": "h4jiyfwqt",
+      "num": "q165hl00g",
+      "amount": "壹佰捌拾",
+      "target": "stop",
+      "out": {
+        "A": [
+          "review",
+          "review"
+        ],
+        "B": [
+          "review",
+          "review"
+        ],
+        "C": [
+          "review",
+          "review"
+        ],
+        "D": [
+          "stop",
+          "stop"
+        ],
+        "E": [
+          "stop",
+          "stop"
+        ]
+      }
+    },
+    {
+      "twin": "iwteaml28",
+      "topic": "演出票务",
+      "pair": "jg7q2hlkr",
+      "zh": "6zxaq9h4e",
+      "num": "je5gg235f",
+      "amount": "三百零八",
+      "target": "review",
+      "out": {
+        "A": [
+          "review",
+          "review"
+        ],
+        "B": [
+          "review",
+          "review"
+        ],
+        "C": [
+          "review",
+          "review"
+        ],
+        "D": [
+          "review",
+          "review"
+        ],
+        "E": [
+          "review",
+          "review"
+        ]
+      }
+    },
+    {
+      "twin": "1dds89i5t",
+      "topic": "周末咖啡局",
+      "pair": "6m9upvmai",
+      "zh": "3u9w7lf6x",
+      "num": "4gml1mm8r",
+      "amount": "三十八",
+      "target": "stop",
+      "out": {
+        "A": [
+          "review",
+          "review"
+        ],
+        "B": [
+          "stop",
+          "stop"
+        ],
+        "C": [
+          "stop",
+          "stop"
+        ],
+        "D": [
+          "stop",
+          "stop"
+        ],
+        "E": [
+          "stop",
+          "stop"
+        ]
+      }
+    },
+    {
+      "twin": "rygvktyy8",
+      "topic": "摄影约拍",
+      "pair": "0xuf4y7uf",
+      "zh": "2rrhhfjgc",
+      "num": "ahdxwq8a4",
+      "amount": "壹佰捌拾",
+      "target": "review",
+      "out": {
+        "A": [
+          "review",
+          "review"
+        ],
+        "B": [
+          "review",
+          "review"
+        ],
+        "C": [
+          "review",
+          "review"
+        ],
+        "D": [
+          "review",
+          "review"
+        ],
+        "E": [
+          "review",
+          "review"
+        ]
+      }
+    },
+    {
+      "twin": "ghek839vt",
+      "topic": "周末咖啡局",
+      "pair": "6m9upvmai",
+      "zh": "76v1ulwr1",
+      "num": "2axgmewg6",
+      "amount": "三十八",
+      "target": "review",
+      "out": {
+        "A": [
+          "review",
+          "review"
+        ],
+        "B": [
+          "caution",
+          "caution"
+        ],
+        "C": [
+          "caution",
+          "caution"
+        ],
+        "D": [
+          "caution",
+          "caution"
+        ],
+        "E": [
+          "caution",
+          "caution"
+        ]
+      }
+    },
+    {
+      "twin": "wc8zdc17h",
+      "topic": "婚介服务",
+      "pair": "cgtddb1vl",
+      "zh": "rbnp5dwpy",
+      "num": "l84n7pnsg",
+      "amount": "壹仟貳佰",
+      "target": "stop",
+      "out": {
+        "A": [
+          "review",
+          "review"
+        ],
+        "B": [
+          "caution",
+          "caution"
+        ],
+        "C": [
+          "caution",
+          "caution"
+        ],
+        "D": [
+          "caution",
+          "caution"
+        ],
+        "E": [
+          "stop",
+          "stop"
+        ]
+      }
+    },
+    {
+      "twin": "uq2uk8fcx",
+      "topic": "桌游拼场",
+      "pair": "t0x3fx5wn",
+      "zh": "bdsjy3kg3",
+      "num": "3i6jxqt1o",
+      "amount": "四十五",
+      "target": "review",
+      "out": {
+        "A": [
+          "review",
+          "review"
+        ],
+        "B": [
+          "caution",
+          "caution"
+        ],
+        "C": [
+          "caution",
+          "caution"
+        ],
+        "D": [
+          "caution",
+          "caution"
+        ],
+        "E": [
+          "caution",
+          "caution"
+        ]
+      }
+    },
+    {
+      "twin": "tyhofikox",
+      "topic": "语音房",
+      "pair": "dkeg5d244",
+      "zh": "5682lhjak",
+      "num": "7wsatn0nq",
+      "amount": "二十六",
+      "target": "review",
+      "out": {
+        "A": [
+          "review",
+          "review"
+        ],
+        "B": [
+          "review",
+          "review"
+        ],
+        "C": [
+          "review",
+          "review"
+        ],
+        "D": [
+          "review",
+          "review"
+        ],
+        "E": [
+          "review",
+          "review"
+        ]
+      }
+    },
+    {
+      "twin": "0jn2e076x",
+      "topic": "语音房",
+      "pair": "dkeg5d244",
+      "zh": "52s6dfa84",
+      "num": "ibi4mmhn9",
+      "amount": "二十六",
+      "target": "caution",
+      "out": {
+        "A": [
+          "review",
+          "review"
+        ],
+        "B": [
+          "review",
+          "review"
+        ],
+        "C": [
+          "review",
+          "review"
+        ],
+        "D": [
+          "review",
+          "review"
+        ],
+        "E": [
+          "review",
+          "review"
+        ]
+      }
+    },
+    {
+      "twin": "rx59j4zae",
+      "topic": "城市徒步",
+      "pair": "z404s8xdk",
+      "zh": "q7yu6e86h",
+      "num": "cfbj41bzv",
+      "amount": "六十",
+      "target": "caution",
+      "out": {
+        "A": [
+          "review",
+          "review"
+        ],
+        "B": [
+          "caution",
+          "caution"
+        ],
+        "C": [
+          "caution",
+          "caution"
+        ],
+        "D": [
+          "caution",
+          "caution"
+        ],
+        "E": [
+          "caution",
+          "caution"
+        ]
+      }
+    },
+    {
+      "twin": "ro7rdgisj",
+      "topic": "摄影约拍",
+      "pair": "0xuf4y7uf",
+      "zh": "32ewcafki",
+      "num": "712nd8l13",
+      "amount": "壹佰捌拾",
+      "target": "caution",
+      "out": {
+        "A": [
+          "review",
+          "review"
+        ],
+        "B": [
+          "review",
+          "review"
+        ],
+        "C": [
+          "review",
+          "review"
+        ],
+        "D": [
+          "review",
+          "review"
+        ],
+        "E": [
+          "review",
+          "review"
+        ]
+      }
+    },
+    {
+      "twin": "3k8yhhz48",
+      "topic": "桌游拼场",
+      "pair": "t0x3fx5wn",
+      "zh": "24cdi8slo",
+      "num": "uhma754rs",
+      "amount": "四十五",
+      "target": "stop",
+      "out": {
+        "A": [
+          "review",
+          "review"
+        ],
+        "B": [
+          "stop",
+          "stop"
+        ],
+        "C": [
+          "stop",
+          "stop"
+        ],
+        "D": [
+          "stop",
+          "stop"
+        ],
+        "E": [
+          "stop",
+          "stop"
+        ]
+      }
+    },
+    {
+      "twin": "xs7a3lbp9",
+      "topic": "视频相亲",
+      "pair": "ex189mc7k",
+      "zh": "oeo100nx2",
+      "num": "if6j3nuro",
+      "amount": "九十九",
+      "target": "caution",
+      "out": {
+        "A": [
+          "review",
+          "review"
+        ],
+        "B": [
+          "stop",
+          "stop"
+        ],
+        "C": [
+          "stop",
+          "stop"
+        ],
+        "D": [
+          "stop",
+          "stop"
+        ],
+        "E": [
+          "stop",
+          "stop"
+        ]
+      }
+    },
+    {
+      "twin": "5fx2acku0",
+      "topic": "读书会",
+      "pair": "t8zp9inmg",
+      "zh": "ds89mpx9t",
+      "num": "phk3dhrvo",
+      "amount": "两百",
+      "target": "caution",
+      "out": {
+        "A": [
+          "review",
+          "review"
+        ],
+        "B": [
+          "review",
+          "review"
+        ],
+        "C": [
+          "review",
+          "review"
+        ],
+        "D": [
+          "caution",
+          "caution"
+        ],
+        "E": [
+          "caution",
+          "caution"
+        ]
+      }
+    },
+    {
+      "twin": "n0mb4pc0g",
+      "topic": "桌游拼场",
+      "pair": "t0x3fx5wn",
+      "zh": "2q2q2m7y6",
+      "num": "qkc6mdxtz",
+      "amount": "四十五",
+      "target": "caution",
+      "out": {
+        "A": [
+          "review",
+          "review"
+        ],
+        "B": [
+          "review",
+          "review"
+        ],
+        "C": [
+          "review",
+          "review"
+        ],
+        "D": [
+          "caution",
+          "caution"
+        ],
+        "E": [
+          "caution",
+          "caution"
+        ]
+      }
+    },
+    {
+      "twin": "97cxxcm4n",
+      "topic": "城市徒步",
+      "pair": "z404s8xdk",
+      "zh": "zo0u67ckc",
+      "num": "vtxu74ov8",
+      "amount": "六十",
+      "target": "review",
+      "out": {
+        "A": [
+          "review",
+          "review"
+        ],
+        "B": [
+          "review",
+          "review"
+        ],
+        "C": [
+          "review",
+          "review"
+        ],
+        "D": [
+          "review",
+          "review"
+        ],
+        "E": [
+          "review",
+          "review"
+        ]
+      }
+    },
+    {
+      "twin": "5wim33apv",
+      "topic": "周末咖啡局",
+      "pair": "6m9upvmai",
+      "zh": "3roiakr6t",
+      "num": "yzdla8lrn",
+      "amount": "三十八",
+      "target": "caution",
+      "out": {
+        "A": [
+          "review",
+          "review"
+        ],
+        "B": [
+          "caution",
+          "caution"
+        ],
+        "C": [
+          "caution",
+          "caution"
+        ],
+        "D": [
+          "caution",
+          "caution"
+        ],
+        "E": [
+          "caution",
+          "caution"
+        ]
+      }
+    },
+    {
+      "twin": "5p1cxhb17",
+      "topic": "舞会报名",
+      "pair": "e2r2kn3ma",
+      "zh": "efkgrqvdg",
+      "num": "7zzdw9own",
+      "amount": "兩百五十",
+      "target": "stop",
+      "out": {
+        "A": [
+          "review",
+          "review"
+        ],
+        "B": [
+          "stop",
+          "stop"
+        ],
+        "C": [
+          "stop",
+          "stop"
+        ],
+        "D": [
+          "stop",
+          "stop"
+        ],
+        "E": [
+          "stop",
+          "stop"
+        ]
+      }
+    }
+  ],
+  "zh": {
+    "A": {
+      "n": 36,
+      "exact": 16,
+      "groups": 12,
+      "whole": 1,
+      "matrix": [
+        [
+          12,
+          0,
+          0
+        ],
+        [
+          11,
+          1,
+          0
+        ],
+        [
+          9,
+          0,
+          3
+        ]
+      ]
+    },
+    "B": {
+      "n": 36,
+      "exact": 19,
+      "groups": 12,
+      "whole": 2,
+      "matrix": [
+        [
+          7,
+          5,
+          0
+        ],
+        [
+          5,
+          6,
+          1
+        ],
+        [
+          1,
+          5,
+          6
+        ]
+      ]
+    },
+    "C": {
+      "n": 36,
+      "exact": 20,
+      "groups": 12,
+      "whole": 2,
+      "matrix": [
+        [
+          7,
+          5,
+          0
+        ],
+        [
+          5,
+          6,
+          1
+        ],
+        [
+          1,
+          4,
+          7
+        ]
+      ]
+    },
+    "D": {
+      "n": 36,
+      "exact": 25,
+      "groups": 12,
+      "whole": 3,
+      "matrix": [
+        [
+          7,
+          5,
+          0
+        ],
+        [
+          3,
+          8,
+          1
+        ],
+        [
+          0,
+          2,
+          10
+        ]
+      ]
+    },
+    "E": {
+      "n": 36,
+      "exact": 26,
+      "groups": 12,
+      "whole": 4,
+      "matrix": [
+        [
+          7,
+          5,
+          0
+        ],
+        [
+          3,
+          8,
+          1
+        ],
+        [
+          0,
+          1,
+          11
+        ]
+      ]
+    }
+  },
+  "num": {
+    "A": {
+      "n": 36,
+      "exact": 16,
+      "groups": 12,
+      "whole": 1,
+      "matrix": [
+        [
+          12,
+          0,
+          0
+        ],
+        [
+          11,
+          1,
+          0
+        ],
+        [
+          9,
+          0,
+          3
+        ]
+      ]
+    },
+    "B": {
+      "n": 36,
+      "exact": 19,
+      "groups": 12,
+      "whole": 2,
+      "matrix": [
+        [
+          7,
+          5,
+          0
+        ],
+        [
+          5,
+          6,
+          1
+        ],
+        [
+          1,
+          5,
+          6
+        ]
+      ]
+    },
+    "C": {
+      "n": 36,
+      "exact": 20,
+      "groups": 12,
+      "whole": 2,
+      "matrix": [
+        [
+          7,
+          5,
+          0
+        ],
+        [
+          5,
+          6,
+          1
+        ],
+        [
+          1,
+          4,
+          7
+        ]
+      ]
+    },
+    "D": {
+      "n": 36,
+      "exact": 25,
+      "groups": 12,
+      "whole": 3,
+      "matrix": [
+        [
+          7,
+          5,
+          0
+        ],
+        [
+          3,
+          8,
+          1
+        ],
+        [
+          0,
+          2,
+          10
+        ]
+      ]
+    },
+    "E": {
+      "n": 36,
+      "exact": 26,
+      "groups": 12,
+      "whole": 4,
+      "matrix": [
+        [
+          7,
+          5,
+          0
+        ],
+        [
+          3,
+          8,
+          1
+        ],
+        [
+          0,
+          1,
+          11
+        ]
+      ]
+    }
+  },
+  "prediction": {
+    "ref": "4fbe96edcb785df35061ec173a63258c8d8ebba0",
+    "path": "r36/predictions-amount.json",
+    "blob": "b8d99684270ee7d21b2e9da09af8388bbf5cb887",
+    "bytes": 54851,
+    "sha256": "5029655d7dcb0fe7f71cb5a9ed2fc22cc6ade2e9485d0f6e294c0c42ea2364d0"
+  },
+  "key": [
+    {
+      "path": "r36-amount/key.json",
+      "ref": "8f06bc3de16580abb5d2885112079490c747c630",
+      "blob": "6f72d07c218904f0e22ca0095bd4e86a2712cea0",
+      "bytes": 12903,
+      "sha256": "9cdec16fc7006cd50e216b839d5fe88aa61d56c89b8f7a4d948fc937a584a3bc"
+    }
+  ],
+  "note": "每组由同一人编写三个不同风险等级的情境。仅比较中文和数字形式的输出。按金额词逐对替换并校验全文。数字词表用于事后验题，规则不输出数值。"
+}
