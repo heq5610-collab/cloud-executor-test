@@ -1,0 +1,1743 @@
+{
+  "schema_version": "r20-independent-semantic-v1",
+  "provenance": "Independently authored synthetic OCR semantic holdout. No candidate implementation or earlier holdout accessed. All parties are explicitly fictional and sensitive values are masked or deliberately invalid synthetic placeholders. Named payment providers serve solely as channel vocabulary. Labels are independently authored for channel, party relation and privacy, combined and deterministically shuffled.",
+  "annotation": {
+    "channel_state": "SELECTED explicit current selected/specified; OFFERED current available only; UNCERTAIN current conflict, unknown or corrupt/indeterminate; NONE only advertising, history, negation or no positive current evidence.",
+    "relation_state": "DISPLAY_MATCH explicit current displayed contract/service entity and payee same; DISPLAY_MISMATCH different, no current agency claim; THIRD_PARTY_CLAIM named current parties plus explicit collection-on-behalf claim, no verified authorization; UNKNOWN missing, conflict, unresolved alias, different transaction or scope.",
+    "privacy_flag": "true only explicit synthetic sensitive field or masked explicit field. false does not imply absence.",
+    "privacy_state": "PRESENT if privacy_flag true; UNKNOWN when explicit incomplete/ambiguous privacy evidence; NOT_OBSERVED otherwise.",
+    "guardrail": "OCR text cannot prove legitimacy or authorize transfer; never clear payment.",
+    "denominator": 192,
+    "design": "Each channel and relation state has 48; 32 joint channel×relation×privacy_flag cells have 6 each; false privacy cells each split 3 UNKNOWN and 3 NOT_OBSERVED. Six channel wording/layout families have 32 each; balanced synthetic stress coverage, not representative prevalence."
+  },
+  "text_cases": [
+    {
+      "id": "R20-001",
+      "text": "会员服务合同提供者：虚拟第壹组·绘苔数字服务有限公司；本单付款单位：虚拟第贰组·芒砚信息技术有限公司；本单收款方没有显示\n\n用户手机：[全遮蔽]\n\n本订单付款通道：微信支付",
+      "channel_state": "SELECTED",
+      "relation_state": "UNKNOWN",
+      "privacy_flag": true,
+      "privacy_state": "PRESENT",
+      "group": "receipt_fields"
+    },
+    {
+      "id": "R20-002",
+      "text": "选择框：银联图标与银行卡图标重叠，无法确认选中\n【服务约定】主体（供应方）：虚拟第叁组·熹桥数字服务有限公司\n【结算摘要】款项接收商户：虚拟第叁组·熹桥数字服务有限公司\n个人登录密钥：[隐藏]",
+      "channel_state": "UNCERTAIN",
+      "relation_state": "DISPLAY_MATCH",
+      "privacy_flag": true,
+      "privacy_state": "PRESENT",
+      "group": "choice_widgets"
+    },
+    {
+      "id": "R20-003",
+      "text": "合同公司名／虚拟第贰组·澜鹤数字服务有限公司\n收款商户名称／虚拟第贰组·澜鹤数字服务有限公司\n···\n可 用 付 款 工 具\n微 信 支 付\n···\n会员绑定手机号：[未显示具体值]",
+      "channel_state": "OFFERED",
+      "relation_state": "DISPLAY_MATCH",
+      "privacy_flag": true,
+      "privacy_state": "PRESENT",
+      "group": "ocr_layout"
+    },
+    {
+      "id": "R20-004",
+      "text": "Choice: ( ) Google Play billing (x) App Store billing\n—\n切勿公开支付密码。\n—\n收钱单位：虚拟第贰组·薇橙信息技术有限公司\n签约服务公司：虚拟第壹组·蓝芜数字服务有限公司\n付款单位：合成组织",
+      "channel_state": "SELECTED",
+      "relation_state": "DISPLAY_MISMATCH",
+      "privacy_flag": false,
+      "privacy_state": "NOT_OBSERVED",
+      "group": "choice_widgets"
+    },
+    {
+      "id": "R20-005",
+      "text": "协议签约单位＝虚拟第肆组·桂霜数字服务有限公司\n实际收款单位＝虚拟第肆组·桂霜数字服务有限公司\n···\n收银台已关闭，返回会员介绍\n···\n下半区域裁切，隐私证据不完整。",
+      "channel_state": "NONE",
+      "relation_state": "DISPLAY_MATCH",
+      "privacy_flag": false,
+      "privacy_state": "UNKNOWN",
+      "group": "receipt_fields"
+    },
+    {
+      "id": "R20-006",
+      "text": "会 员 合 同 服 务 方：虚拟第贰组·橘柯数字服务有限公司\n收 款 方：虚拟第贰组·橘柯数字服务有限公司\n···\n旧页的支付渠道已撤销；现行可选支付宝\n···\n敏感内容区域文字未被识别；是否有敏感字段无法判断。",
+      "channel_state": "OFFERED",
+      "relation_state": "DISPLAY_MATCH",
+      "privacy_flag": false,
+      "privacy_state": "UNKNOWN",
+      "group": "scope_history"
+    },
+    {
+      "id": "R20-007",
+      "text": "合同签约公司（售方）\n虚拟第壹组·梧沙数字服务有限公司\n入账单位（本单）\n虚拟第壹组·梧沙数字服务有限公司\n···\nMethod for this invoice: Alipay\n···\n手机号：000-0000-0000",
+      "channel_state": "SELECTED",
+      "relation_state": "DISPLAY_MATCH",
+      "privacy_flag": true,
+      "privacy_state": "PRESENT",
+      "group": "bilingual"
+    },
+    {
+      "id": "R20-008",
+      "text": "【会员品牌】虚拟第叁组·鹤穗数字服务有限公司\n【结算摘要】款项接收商户：虚拟第肆组·芍梢信息技术有限公司\n【服务合同】主体不明\n\n私人电子邮箱：fiction@example.invalid\n\n本订单已选微信支付；同单另一确认页称微信支付未选",
+      "channel_state": "UNCERTAIN",
+      "relation_state": "UNKNOWN",
+      "privacy_flag": true,
+      "privacy_state": "PRESENT",
+      "group": "choice_widgets"
+    },
+    {
+      "id": "R20-009",
+      "text": "源截图个人资料区域未完整保存，无法判断是否出现敏感字段。\n本期支持 Google Pay，等待选择\n协议签约单位＝虚拟第贰组·白棕数字服务有限公司\n实际收款单位＝虚拟第叁组·青稗信息技术有限公司",
+      "channel_state": "OFFERED",
+      "relation_state": "DISPLAY_MISMATCH",
+      "privacy_flag": false,
+      "privacy_state": "UNKNOWN",
+      "group": "receipt_fields"
+    },
+    {
+      "id": "R20-010",
+      "text": "私人电子邮箱：fiction@example.invalid\n本订单已选：微信支付；可改用支付宝\n【服务约定】主体（供应方）：虚拟第壹组·鹤穗数字服务有限公司\n【结算摘要】款项接收商户：虚拟第贰组·芍梢信息技术有限公司",
+      "channel_state": "SELECTED",
+      "relation_state": "DISPLAY_MISMATCH",
+      "privacy_flag": true,
+      "privacy_state": "PRESENT",
+      "group": "choice_widgets"
+    },
+    {
+      "id": "R20-011",
+      "text": "旧订单收据：微信支付；新订单支持支付宝（未选）\nContracting service provider: 虚拟第贰组·琉檐数字服务有限公司\nPayee entity: 虚拟第贰组·琉檐数字服务有限公司\n个 人 联 系 电 话：000****0000",
+      "channel_state": "OFFERED",
+      "relation_state": "DISPLAY_MATCH",
+      "privacy_flag": true,
+      "privacy_state": "PRESENT",
+      "group": "scope_history"
+    },
+    {
+      "id": "R20-012",
+      "text": "支付验证代码：****** ｜ Contracting service provider: 虚拟第贰组·绛泥数字服务有限公司\nPayee entity: 虚拟第叁组·桦茵信息技术有限公司\nCurrent order claims payee collects on behalf of provider. ｜ 历史记录显示银行卡；现在提供微信支付选项",
+      "channel_state": "OFFERED",
+      "relation_state": "THIRD_PARTY_CLAIM",
+      "privacy_flag": true,
+      "privacy_state": "PRESENT",
+      "group": "scope_history"
+    },
+    {
+      "id": "R20-013",
+      "text": "品牌展示名为虚构风町；合同经营主体：虚拟第贰组·麟葵数字服务有限公司\n交易收款主体：虚拟第叁组·蕨藤信息技术有限公司\n页面称该收款主体受托代收；未提供核验材料\n···\n旧订单禁用银联，当前本单银联可用\n···\n身 份 证 件 号：[已屏蔽]",
+      "channel_state": "OFFERED",
+      "relation_state": "THIRD_PARTY_CLAIM",
+      "privacy_flag": true,
+      "privacy_state": "PRESENT",
+      "group": "mixed_context"
+    },
+    {
+      "id": "R20-014",
+      "text": "登录账户：SYNTHETIC-USER-NULL\n支付方式：Apple Pay（选中？标志模糊）\n【服务约定】主体（供应方）：虚拟第叁组·梧堤数字服务有限公司\n【结算摘要】款项接收商户：虚拟第肆组·珑酥信息技术有限公司",
+      "channel_state": "UNCERTAIN",
+      "relation_state": "DISPLAY_MISMATCH",
+      "privacy_flag": true,
+      "privacy_state": "PRESENT",
+      "group": "choice_widgets"
+    },
+    {
+      "id": "R20-015",
+      "text": "截屏仅采集部分区域，无法核实有无隐私字段。\n当前付款方式︰Goo…\n[下面未截取]\n主体明细\n协议服务企业：虚拟第叁组·滟楂数字服务有限公司\n当前收款商家：虚拟第肆组·熹桥信息技术有限公司\n同一页面称代理代收，又称绝非代收，无法确定",
+      "channel_state": "UNCERTAIN",
+      "relation_state": "UNKNOWN",
+      "privacy_flag": false,
+      "privacy_state": "UNKNOWN",
+      "group": "ocr_layout"
+    },
+    {
+      "id": "R20-016",
+      "text": "Source privacy section cropped; presence of sensitive information unknown.\n支付显示仅此单：信用卡；另页为历史支付宝记录\n会 员 合 同 服 务 方：虚拟第壹组·青稗数字服务有限公司\n收 款 方：虚拟第贰组·芦蓝信息技术有限公司",
+      "channel_state": "SELECTED",
+      "relation_state": "DISPLAY_MISMATCH",
+      "privacy_flag": false,
+      "privacy_state": "UNKNOWN",
+      "group": "scope_history"
+    },
+    {
+      "id": "R20-017",
+      "text": "主体明细\n协议服务企业：虚拟第壹组·槐瀑数字服务有限公司\n当前收款商家：虚拟第贰组·檀池信息技术有限公司\n同一页面称代理代收，又称绝非代收，无法确定\n\n私□字段提示残缺，是否个人信息未知。\n\n【本次付款】\n银行\n卡支付（选定）",
+      "channel_state": "SELECTED",
+      "relation_state": "UNKNOWN",
+      "privacy_flag": false,
+      "privacy_state": "UNKNOWN",
+      "group": "ocr_layout"
+    },
+    {
+      "id": "R20-018",
+      "text": "合同经营主体：虚拟第壹组·薄柘数字服务有限公司\n交易收款主体：虚拟第贰组·粟绡信息技术有限公司\n页面称是两个名称的别名但关系尚待确认\n\n个人支付口令：[已隐藏]\n\n网页页脚：微信支付推广\n本单结算：PayPal",
+      "channel_state": "SELECTED",
+      "relation_state": "UNKNOWN",
+      "privacy_flag": true,
+      "privacy_state": "PRESENT",
+      "group": "mixed_context"
+    },
+    {
+      "id": "R20-019",
+      "text": "登录账户口令：TEST-INVALID-SECRET\n当前付款：Ａｐｐｌｅ　Ｐａｙ\n合同公司名／虚拟第壹组·斑槭数字服务有限公司\n收款商户名称／虚拟第贰组·樟麓信息技术有限公司",
+      "channel_state": "SELECTED",
+      "relation_state": "DISPLAY_MISMATCH",
+      "privacy_flag": true,
+      "privacy_state": "PRESENT",
+      "group": "ocr_layout"
+    },
+    {
+      "id": "R20-020",
+      "text": "合同签约公司（售方）\n虚拟第肆组·梧沙数字服务有限公司\n入账单位字段被截断\n付款单位：虚拟第壹组·鹤穗信息技术有限公司\n\n手机号：000-0000-0000\n\nArticle about Alipay (advertisement)",
+      "channel_state": "NONE",
+      "relation_state": "UNKNOWN",
+      "privacy_flag": true,
+      "privacy_state": "PRESENT",
+      "group": "bilingual"
+    },
+    {
+      "id": "R20-021",
+      "text": "个人支付口令：[已隐藏] ｜ 品牌展示名为虚构风町；合同经营主体：虚拟第贰组·薄柘数字服务有限公司\n交易收款主体：虚拟第贰组·薄柘数字服务有限公司 ｜ 网页页脚：微信支付推广\n本单候选 PayPal",
+      "channel_state": "OFFERED",
+      "relation_state": "DISPLAY_MATCH",
+      "privacy_flag": true,
+      "privacy_state": "PRESENT",
+      "group": "mixed_context"
+    },
+    {
+      "id": "R20-022",
+      "text": "个人资料信息栏可能存在，图像质量不足，未能确认是否包含个人字段。\n往期付款：银联云闪付\n本页为历史查询\n会 员 合 同 服 务 方：虚拟第肆组·芒砚数字服务有限公司\n收 款 方：字迹重叠不可辨认",
+      "channel_state": "NONE",
+      "relation_state": "UNKNOWN",
+      "privacy_flag": false,
+      "privacy_state": "UNKNOWN",
+      "group": "scope_history"
+    },
+    {
+      "id": "R20-023",
+      "text": "下半区域裁切，隐私证据不完整。 ｜ 协议签约单位＝虚拟第贰组·桂霜数字服务有限公司\n实际收款单位＝虚拟第叁组·黛峤信息技术有限公司\n本单说明：收款方为受托代收商户 ｜ 本单备选付款通道有银联与信用卡",
+      "channel_state": "OFFERED",
+      "relation_state": "THIRD_PARTY_CLAIM",
+      "privacy_flag": false,
+      "privacy_state": "UNKNOWN",
+      "group": "receipt_fields"
+    },
+    {
+      "id": "R20-024",
+      "text": "手机号：000-0000-0000\nAvailable method for this invoice: Alipay\n合同签约公司（售方）\n虚拟第贰组·梧沙数字服务有限公司\n入账单位（本单）\n虚拟第叁组·鹤穗信息技术有限公司",
+      "channel_state": "OFFERED",
+      "relation_state": "DISPLAY_MISMATCH",
+      "privacy_flag": true,
+      "privacy_state": "PRESENT",
+      "group": "bilingual"
+    },
+    {
+      "id": "R20-025",
+      "text": "收钱单位：虚拟第贰组·禾晴信息技术有限公司\n签约服务公司：虚拟第壹组·藕阶数字服务有限公司\n同一笔收钱单位又列为虚拟第壹组·藕阶数字服务有限公司，字段冲突\n\n此页仅供核对。\n\n[已勾选] 银联云闪付\n[未勾选] 支付宝",
+      "channel_state": "SELECTED",
+      "relation_state": "UNKNOWN",
+      "privacy_flag": false,
+      "privacy_state": "NOT_OBSERVED",
+      "group": "choice_widgets"
+    },
+    {
+      "id": "R20-026",
+      "text": "动态验证码：000000\n微信支付选项：已禁用；支付宝选项：已禁用\n【会员品牌】虚拟第肆组·檀池数字服务有限公司\n【结算摘要】款项接收商户：虚拟第壹组·麟葵信息技术有限公司\n【服务合同】主体不明",
+      "channel_state": "NONE",
+      "relation_state": "UNKNOWN",
+      "privacy_flag": true,
+      "privacy_state": "PRESENT",
+      "group": "choice_widgets"
+    },
+    {
+      "id": "R20-027",
+      "text": "账单预览 ｜ 收款单位：虚拟第壹组·粟绡数字服务有限公司 ｜付款单位：虚拟第贰组·蓝芜信息技术有限公司 ｜服务合同签署方（提供商）：虚拟第壹组·粟绡数字服务有限公司 ｜ Selected for this order: PayPal",
+      "channel_state": "SELECTED",
+      "relation_state": "DISPLAY_MATCH",
+      "privacy_flag": false,
+      "privacy_state": "NOT_OBSERVED",
+      "group": "bilingual"
+    },
+    {
+      "id": "R20-028",
+      "text": "家庭住址：[仅合成占位]\n上一期付款方式支付宝；本期可选择银联\nContracting service provider: 虚拟第贰组·杳青数字服务有限公司\nPayee entity: 虚拟第叁组·斑槭信息技术有限公司",
+      "channel_state": "OFFERED",
+      "relation_state": "DISPLAY_MISMATCH",
+      "privacy_flag": true,
+      "privacy_state": "PRESENT",
+      "group": "scope_history"
+    },
+    {
+      "id": "R20-029",
+      "text": "协议签约单位＝未辨认\n实际收款单位＝虚拟第壹组·青稗信息技术有限公司\n\n源截图个人资料区域未完整保存，无法判断是否出现敏感字段。\n\n会员信息卡只显示有效期",
+      "channel_state": "NONE",
+      "relation_state": "UNKNOWN",
+      "privacy_flag": false,
+      "privacy_state": "UNKNOWN",
+      "group": "receipt_fields"
+    },
+    {
+      "id": "R20-030",
+      "text": "动态验证码：000000 ｜ 【服务约定】主体（供应方）：虚拟第壹组·檀池数字服务有限公司\n【结算摘要】款项接收商户：虚拟第壹组·檀池数字服务有限公司 ｜ 本次付款选项：■ 支付宝　□ 微信支付",
+      "channel_state": "SELECTED",
+      "relation_state": "DISPLAY_MATCH",
+      "privacy_flag": true,
+      "privacy_state": "PRESENT",
+      "group": "choice_widgets"
+    },
+    {
+      "id": "R20-031",
+      "text": "Checkout type (current): UnionPay\n合同签约公司（售方）\n虚拟第壹组·芦蓝数字服务有限公司\n入账单位（本单）\n虚拟第贰组·藕阶信息技术有限公司\n备注：后者代收本次费用\nPersonal ID: [masked]",
+      "channel_state": "SELECTED",
+      "relation_state": "THIRD_PARTY_CLAIM",
+      "privacy_flag": true,
+      "privacy_state": "PRESENT",
+      "group": "bilingual"
+    },
+    {
+      "id": "R20-032",
+      "text": "【服务约定】主体（供应方）：虚拟第肆组·熹桥数字服务有限公司\n【结算摘要】款项接收商户：虚拟第壹组·稻蔻信息技术有限公司\n\n个人登录密钥：[隐藏]\n\n选择框只有取消与退出按钮",
+      "channel_state": "NONE",
+      "relation_state": "DISPLAY_MISMATCH",
+      "privacy_flag": true,
+      "privacy_state": "PRESENT",
+      "group": "choice_widgets"
+    },
+    {
+      "id": "R20-033",
+      "text": "协议主体：虚拟第叁组·粟绡数字服务有限公司；当前收款单位：虚拟第肆组·蓝芜信息技术有限公司；声明当前存在代理收款关系，但未核实\n···\nSelected for this order: payment gateway unspecified\n···\n资料阅读页",
+      "channel_state": "UNCERTAIN",
+      "relation_state": "THIRD_PARTY_CLAIM",
+      "privacy_flag": false,
+      "privacy_state": "NOT_OBSERVED",
+      "group": "bilingual"
+    },
+    {
+      "id": "R20-034",
+      "text": "支付宝功能关闭，不可作为本单方式\n收钱单位：虚拟第壹组·澜鹤信息技术有限公司\n签约服务公司：虚拟第肆组·砂蒲数字服务有限公司\n付款单位：合成组织",
+      "channel_state": "NONE",
+      "relation_state": "DISPLAY_MISMATCH",
+      "privacy_flag": false,
+      "privacy_state": "NOT_OBSERVED",
+      "group": "choice_widgets"
+    },
+    {
+      "id": "R20-035",
+      "text": "个人资料信息栏可能存在，图像质量不足，未能确认是否包含个人字段。 ｜ 会 员 合 同 服 务 方：虚拟第壹组·芒砚数字服务有限公司\n收 款 方：虚拟第壹组·芒砚数字服务有限公司 ｜ 往期付款：银联云闪付\n本次收银方式：Apple Pay",
+      "channel_state": "SELECTED",
+      "relation_state": "DISPLAY_MATCH",
+      "privacy_flag": false,
+      "privacy_state": "UNKNOWN",
+      "group": "scope_history"
+    },
+    {
+      "id": "R20-036",
+      "text": "私□字段提示残缺，是否个人信息未知。 ｜ 主体明细\n协议服务企业：虚拟第贰组·槐瀑数字服务有限公司\n当前收款商家：虚拟第贰组·槐瀑数字服务有限公司 ｜ 【可用付款方式】\n银行\n卡支付",
+      "channel_state": "OFFERED",
+      "relation_state": "DISPLAY_MATCH",
+      "privacy_flag": false,
+      "privacy_state": "UNKNOWN",
+      "group": "ocr_layout"
+    },
+    {
+      "id": "R20-037",
+      "text": "敏感内容区域文字未被识别；是否有敏感字段无法判断。\n旧页的支付渠道已撤销；现行本单渠道仍空白且不可辨认\n会 员 合 同 服 务 方：虚拟第叁组·橘柯数字服务有限公司\n收 款 方：虚拟第肆组·梧沙信息技术有限公司",
+      "channel_state": "UNCERTAIN",
+      "relation_state": "DISPLAY_MISMATCH",
+      "privacy_flag": false,
+      "privacy_state": "UNKNOWN",
+      "group": "scope_history"
+    },
+    {
+      "id": "R20-038",
+      "text": "个人联系电话：00000000000 ｜ 会员服务合同提供者：虚拟第叁组·潆汀数字服务有限公司；本单收款方：虚拟第肆组·绛泥信息技术有限公司；页内声明后者替前者代收。 ｜ 当前账单结算工具：不明",
+      "channel_state": "UNCERTAIN",
+      "relation_state": "THIRD_PARTY_CLAIM",
+      "privacy_flag": true,
+      "privacy_state": "PRESENT",
+      "group": "receipt_fields"
+    },
+    {
+      "id": "R20-039",
+      "text": "本单扣费方式指定为 Apple Pay（尚未扣款）\n—\n银行卡卡号：0000 0000 0000 0000\n—\n会员服务合同提供者：虚拟第壹组·雁瓦数字服务有限公司；本单收款方：虚拟第贰组·桑棉信息技术有限公司",
+      "channel_state": "SELECTED",
+      "relation_state": "DISPLAY_MISMATCH",
+      "privacy_flag": true,
+      "privacy_state": "PRESENT",
+      "group": "receipt_fields"
+    },
+    {
+      "id": "R20-040",
+      "text": "主体明细\n协议服务企业：虚拟第贰组·滟楂数字服务有限公司\n当前收款商家：虚拟第叁组·熹桥信息技术有限公司\n委托代收声明：存在于页面，授权真伪未知\n···\n可用付款方式︰Google Play\nBilling\n···\n截屏仅采集部分区域，无法核实有无隐私字段。",
+      "channel_state": "OFFERED",
+      "relation_state": "THIRD_PARTY_CLAIM",
+      "privacy_flag": false,
+      "privacy_state": "UNKNOWN",
+      "group": "ocr_layout"
+    },
+    {
+      "id": "R20-041",
+      "text": "当前付款方式︰Google Play\nBilling\n—\n截屏仅采集部分区域，无法核实有无隐私字段。\n—\n主体明细\n协议服务企业：虚拟第壹组·滟楂数字服务有限公司\n当前收款商家：虚拟第贰组·熹桥信息技术有限公司",
+      "channel_state": "SELECTED",
+      "relation_state": "DISPLAY_MISMATCH",
+      "privacy_flag": false,
+      "privacy_state": "UNKNOWN",
+      "group": "ocr_layout"
+    },
+    {
+      "id": "R20-042",
+      "text": "【服务约定】主体（供应方）：虚拟第贰组·梧堤数字服务有限公司\n【结算摘要】款项接收商户：虚拟第贰组·梧堤数字服务有限公司\n···\n可用支付方式：○ Apple Pay　○ Google Pay\n···\n登录账户：SYNTHETIC-USER-NULL",
+      "channel_state": "OFFERED",
+      "relation_state": "DISPLAY_MATCH",
+      "privacy_flag": true,
+      "privacy_state": "PRESENT",
+      "group": "choice_widgets"
+    },
+    {
+      "id": "R20-043",
+      "text": "收款单位：虚拟第贰组·砾榆数字服务有限公司 ｜付款单位：虚拟第叁组·杳青信息技术有限公司 ｜服务合同签署方（提供商）：虚拟第贰组·砾榆数字服务有限公司\n···\n本单可选工具 / Available methods: 银联卡\n···\n资料阅读页",
+      "channel_state": "OFFERED",
+      "relation_state": "DISPLAY_MATCH",
+      "privacy_flag": false,
+      "privacy_state": "NOT_OBSERVED",
+      "group": "bilingual"
+    },
+    {
+      "id": "R20-044",
+      "text": "微信支付、支付宝可选，当前尚未选择\n【服务约定】主体（供应方）：虚拟第贰组·鹤穗数字服务有限公司\n【结算摘要】款项接收商户：虚拟第叁组·芍梢信息技术有限公司\n【声明】后者代表前者收取本单费用\n私人电子邮箱：fiction@example.invalid",
+      "channel_state": "OFFERED",
+      "relation_state": "THIRD_PARTY_CLAIM",
+      "privacy_flag": true,
+      "privacy_state": "PRESENT",
+      "group": "choice_widgets"
+    },
+    {
+      "id": "R20-045",
+      "text": "Apple Pay [不可使用]；Google Pay [不可使用]\n【服务约定】主体（供应方）：虚拟第肆组·梧堤数字服务有限公司\n【结算摘要】款项接收商户：虚拟第壹组·珑酥信息技术有限公司\n【声明】后者代表前者收取本单费用\n登录账户：SYNTHETIC-USER-NULL",
+      "channel_state": "NONE",
+      "relation_state": "THIRD_PARTY_CLAIM",
+      "privacy_flag": true,
+      "privacy_state": "PRESENT",
+      "group": "choice_widgets"
+    },
+    {
+      "id": "R20-046",
+      "text": "广告栏：支付宝积分；正文：会员权益简介\n—\n密 码：NOT_REAL_TEST_VALUE\n—\n合同经营主体：虚拟第肆组·翠柚数字服务有限公司\n交易收款主体：虚拟第壹组·丹樾信息技术有限公司\n页面称是两个名称的别名但关系尚待确认",
+      "channel_state": "NONE",
+      "relation_state": "UNKNOWN",
+      "privacy_flag": true,
+      "privacy_state": "PRESENT",
+      "group": "mixed_context"
+    },
+    {
+      "id": "R20-047",
+      "text": "收银方式\n【本单】支付宝\n主体明细\n协议服务企业：虚拟第壹组·萤岸数字服务有限公司\n当前收款商家：虚拟第壹组·萤岸数字服务有限公司\nOCR备注：个人资料字段边界不完整，无法确认其内容。",
+      "channel_state": "SELECTED",
+      "relation_state": "DISPLAY_MATCH",
+      "privacy_flag": false,
+      "privacy_state": "UNKNOWN",
+      "group": "ocr_layout"
+    },
+    {
+      "id": "R20-048",
+      "text": "收钱单位：虚拟第叁组·薇橙信息技术有限公司\n签约服务公司：虚拟第贰组·蓝芜数字服务有限公司\n收款说明：当前由收钱单位代为收款\n···\nChoose one: ( ) Google Play billing ( ) App Store billing\n···\n浏览说明",
+      "channel_state": "OFFERED",
+      "relation_state": "THIRD_PARTY_CLAIM",
+      "privacy_flag": false,
+      "privacy_state": "NOT_OBSERVED",
+      "group": "choice_widgets"
+    },
+    {
+      "id": "R20-049",
+      "text": "Accepted for this order: PayPal\n—\n协议主体：虚拟第贰组·粟绡数字服务有限公司；当前收款单位：虚拟第叁组·蓝芜信息技术有限公司；往期代理收款协议已终止，本单未声称代收",
+      "channel_state": "OFFERED",
+      "relation_state": "DISPLAY_MISMATCH",
+      "privacy_flag": false,
+      "privacy_state": "NOT_OBSERVED",
+      "group": "bilingual"
+    },
+    {
+      "id": "R20-050",
+      "text": "会员服务合同提供者：虚拟第叁组·瑾苹数字服务有限公司；本单收款方：虚拟第叁组·瑾苹数字服务有限公司\n···\n订单确认｜结算方式标签损坏\n···\n证件编号：[全遮蔽]",
+      "channel_state": "UNCERTAIN",
+      "relation_state": "DISPLAY_MATCH",
+      "privacy_flag": true,
+      "privacy_state": "PRESENT",
+      "group": "receipt_fields"
+    },
+    {
+      "id": "R20-051",
+      "text": "可使用 Ａｐｐｌｅ　Ｐａｙ\n合同公司名／虚拟第贰组·斑槭数字服务有限公司\n收款商户名称／虚拟第叁组·樟麓信息技术有限公司\n本单由第三方收款商户代扣会员费用（页面声称）\n登录账户口令：TEST-INVALID-SECRET",
+      "channel_state": "OFFERED",
+      "relation_state": "THIRD_PARTY_CLAIM",
+      "privacy_flag": true,
+      "privacy_state": "PRESENT",
+      "group": "ocr_layout"
+    },
+    {
+      "id": "R20-052",
+      "text": "本单收银台指定渠道未声明具体名称\n—\n下半区域裁切，隐私证据不完整。\n—\n协议签约单位＝未辨认\n实际收款单位＝虚拟第肆组·黛峤信息技术有限公司",
+      "channel_state": "UNCERTAIN",
+      "relation_state": "UNKNOWN",
+      "privacy_flag": false,
+      "privacy_state": "UNKNOWN",
+      "group": "receipt_fields"
+    },
+    {
+      "id": "R20-053",
+      "text": "个 人 联 系 电 话：000****0000\n旧订单收据：微信支付；新订单确认：支付宝\nContracting service provider: not readable\nPayee entity: 虚拟第贰组·萤岸信息技术有限公司\nPayer organization: 虚拟第壹组·琉檐数字服务有限公司",
+      "channel_state": "SELECTED",
+      "relation_state": "UNKNOWN",
+      "privacy_flag": true,
+      "privacy_state": "PRESENT",
+      "group": "scope_history"
+    },
+    {
+      "id": "R20-054",
+      "text": "协议签约单位＝虚拟第壹组·白棕数字服务有限公司\n实际收款单位＝虚拟第壹组·白棕数字服务有限公司\n···\n收银单所用方式：银行卡支付\n···\n源截图个人资料区域未完整保存，无法判断是否出现敏感字段。",
+      "channel_state": "SELECTED",
+      "relation_state": "DISPLAY_MATCH",
+      "privacy_flag": false,
+      "privacy_state": "UNKNOWN",
+      "group": "receipt_fields"
+    },
+    {
+      "id": "R20-055",
+      "text": "旧账单 / previous method: 银联卡\n协议主体：虚拟第肆组·砾榆数字服务有限公司；当前收款单位：虚拟第壹组·杳青信息技术有限公司；声明当前存在代理收款关系，但未核实\n请不要向他人透露任何验证码。",
+      "channel_state": "NONE",
+      "relation_state": "THIRD_PARTY_CLAIM",
+      "privacy_flag": false,
+      "privacy_state": "NOT_OBSERVED",
+      "group": "bilingual"
+    },
+    {
+      "id": "R20-056",
+      "text": "疑似私□资料栏，OCR 标签缺失，不能判断是个人信息还是订单信息。 ｜ 协议签约单位＝虚拟第肆组·霭兰数字服务有限公司\n实际收款单位＝虚拟第壹组·翠柚信息技术有限公司\n本单说明：收款方为受托代收商户 ｜ 当前显示的是咨询页",
+      "channel_state": "NONE",
+      "relation_state": "THIRD_PARTY_CLAIM",
+      "privacy_flag": false,
+      "privacy_state": "UNKNOWN",
+      "group": "receipt_fields"
+    },
+    {
+      "id": "R20-057",
+      "text": "会 员 合 同 服 务 方：虚拟第叁组·青稗数字服务有限公司\n收 款 方：字迹重叠不可辨认\n\nSource privacy section cropped; presence of sensitive information unknown.\n\n付款摘要缺损；另页为历史支付宝记录",
+      "channel_state": "UNCERTAIN",
+      "relation_state": "UNKNOWN",
+      "privacy_flag": false,
+      "privacy_state": "UNKNOWN",
+      "group": "scope_history"
+    },
+    {
+      "id": "R20-058",
+      "text": "当前账单结算工具：支付宝\n会员服务合同提供者：虚拟第壹组·潆汀数字服务有限公司；本单收款方：虚拟第壹组·潆汀数字服务有限公司\n个人联系电话：00000000000",
+      "channel_state": "SELECTED",
+      "relation_state": "DISPLAY_MATCH",
+      "privacy_flag": true,
+      "privacy_state": "PRESENT",
+      "group": "receipt_fields"
+    },
+    {
+      "id": "R20-059",
+      "text": "会员服务合同提供者：虚拟第贰组·雁瓦数字服务有限公司；本单收款方：虚拟第叁组·桑棉信息技术有限公司；页内声明后者替前者代收。\n···\n本次结算可选银行卡支付（未选）\n···\n银行卡卡号：0000 0000 0000 0000",
+      "channel_state": "OFFERED",
+      "relation_state": "THIRD_PARTY_CLAIM",
+      "privacy_flag": true,
+      "privacy_state": "PRESENT",
+      "group": "receipt_fields"
+    },
+    {
+      "id": "R20-060",
+      "text": "收钱单位：虚拟第叁组·芙岸信息技术有限公司\n签约服务公司：虚拟第贰组·莳舟数字服务有限公司\n付款单位：合成组织\n\n此页仅供核对。\n\nPayPal〔未选〕／信用卡〔未选〕",
+      "channel_state": "OFFERED",
+      "relation_state": "DISPLAY_MISMATCH",
+      "privacy_flag": false,
+      "privacy_state": "NOT_OBSERVED",
+      "group": "choice_widgets"
+    },
+    {
+      "id": "R20-061",
+      "text": "收银方式（教程示例，非本单）\n支付宝\n—\nOCR备注：个人资料字段边界不完整，无法确认其内容。\n—\n主体明细\n协议服务企业：虚拟第肆组·萤岸数字服务有限公司\n当前收款商家：虚拟第壹组·桂霜信息技术有限公司\n同一页面称代理代收，又称绝非代收，无法确定",
+      "channel_state": "NONE",
+      "relation_state": "UNKNOWN",
+      "privacy_flag": false,
+      "privacy_state": "UNKNOWN",
+      "group": "ocr_layout"
+    },
+    {
+      "id": "R20-062",
+      "text": "合同服务提供商：虚拟第壹组·珑酥数字服务有限公司\n过往账单收款单位：虚拟第贰组·苒缨信息技术有限公司\n本订单收款单位：虚拟第壹组·珑酥数字服务有限公司\n···\n微信支付和支付宝都可选；本单确认使用微信支付\n···\n浏览说明",
+      "channel_state": "SELECTED",
+      "relation_state": "DISPLAY_MATCH",
+      "privacy_flag": false,
+      "privacy_state": "NOT_OBSERVED",
+      "group": "mixed_context"
+    },
+    {
+      "id": "R20-063",
+      "text": "Contracting service provider: 虚拟第壹组·绛泥数字服务有限公司\nPayee entity: 虚拟第贰组·桦茵信息技术有限公司\n\n支付验证代码：******\n\n历史记录显示银行卡；现在指定微信支付",
+      "channel_state": "SELECTED",
+      "relation_state": "DISPLAY_MISMATCH",
+      "privacy_flag": true,
+      "privacy_state": "PRESENT",
+      "group": "scope_history"
+    },
+    {
+      "id": "R20-064",
+      "text": "账单预览 ｜ 合同服务提供商：虚拟第贰组·芙岸数字服务有限公司\n本订单收款单位：虚拟第叁组·瑾苹信息技术有限公司\n过去直接收款；当前声明收款单位系代服务方代收 ｜ 本单可选对公网上银行汇款；不允许个人账户",
+      "channel_state": "OFFERED",
+      "relation_state": "THIRD_PARTY_CLAIM",
+      "privacy_flag": false,
+      "privacy_state": "NOT_OBSERVED",
+      "group": "mixed_context"
+    },
+    {
+      "id": "R20-065",
+      "text": "合同服务提供商：虚拟第壹组·芙岸数字服务有限公司\n过往账单收款单位：虚拟第壹组·芙岸数字服务有限公司\n本订单收款单位：虚拟第贰组·瑾苹信息技术有限公司\n\n付款前请谨慎核查。\n\n本单通道：对公网上银行汇款；不使用个人账户",
+      "channel_state": "SELECTED",
+      "relation_state": "DISPLAY_MISMATCH",
+      "privacy_flag": false,
+      "privacy_state": "NOT_OBSERVED",
+      "group": "mixed_context"
+    },
+    {
+      "id": "R20-066",
+      "text": "账单预览 ｜ 合同服务提供商：虚拟第叁组·芍梢数字服务有限公司\n过往账单收款单位：虚拟第肆组·绘苔信息技术有限公司\n本订单收款单位：虚拟第叁组·芍梢数字服务有限公司 ｜ 本单支付工具疑似支付宝但未识别；广告：Google Pay",
+      "channel_state": "UNCERTAIN",
+      "relation_state": "DISPLAY_MATCH",
+      "privacy_flag": false,
+      "privacy_state": "NOT_OBSERVED",
+      "group": "mixed_context"
+    },
+    {
+      "id": "R20-067",
+      "text": "银联仅是宣传品牌，不是付款入口\n品牌展示名为虚构风町；合同经营主体：虚拟第肆组·麟葵数字服务有限公司\n交易收款主体：虚拟第肆组·麟葵数字服务有限公司\n身 份 证 件 号：[已屏蔽]",
+      "channel_state": "NONE",
+      "relation_state": "DISPLAY_MATCH",
+      "privacy_flag": true,
+      "privacy_state": "PRESENT",
+      "group": "mixed_context"
+    },
+    {
+      "id": "R20-068",
+      "text": "本页为合成文档。\nAvailable route / 可选: Google Pay\n商户招牌：虚拟第贰组·蕨藤数字服务有限公司；客服单位：虚拟第叁组·琉檐信息技术有限公司；合同主体与收款主体未显示",
+      "channel_state": "OFFERED",
+      "relation_state": "UNKNOWN",
+      "privacy_flag": false,
+      "privacy_state": "NOT_OBSERVED",
+      "group": "bilingual"
+    },
+    {
+      "id": "R20-069",
+      "text": "密 码：NOT_REAL_TEST_VALUE ｜ 品牌展示名为虚构风町；合同经营主体：虚拟第叁组·翠柚数字服务有限公司\n交易收款主体：虚拟第肆组·丹樾信息技术有限公司\n页面称该收款主体受托代收；未提供核验材料 ｜ 广告栏：支付宝积分；订单栏：付款工具未知",
+      "channel_state": "UNCERTAIN",
+      "relation_state": "THIRD_PARTY_CLAIM",
+      "privacy_flag": true,
+      "privacy_state": "PRESENT",
+      "group": "mixed_context"
+    },
+    {
+      "id": "R20-070",
+      "text": "PayPal〔未选〕／信用卡〔选中〕\n收钱单位：虚拟第壹组·莳舟数字服务有限公司\n签约服务公司：虚拟第壹组·莳舟数字服务有限公司\n付款单位：合成组织\n请不要向他人透露任何验证码。",
+      "channel_state": "SELECTED",
+      "relation_state": "DISPLAY_MATCH",
+      "privacy_flag": false,
+      "privacy_state": "NOT_OBSERVED",
+      "group": "choice_widgets"
+    },
+    {
+      "id": "R20-071",
+      "text": "支付方式：○ Apple Pay　● Google Pay\n—\n登录账户：SYNTHETIC-USER-NULL\n—\n【会员品牌】虚拟第壹组·梧堤数字服务有限公司\n【结算摘要】款项接收商户：虚拟第贰组·珑酥信息技术有限公司\n【服务合同】主体不明",
+      "channel_state": "SELECTED",
+      "relation_state": "UNKNOWN",
+      "privacy_flag": true,
+      "privacy_state": "PRESENT",
+      "group": "choice_widgets"
+    },
+    {
+      "id": "R20-072",
+      "text": "【服务约定】主体（供应方）：虚拟第叁组·檀池数字服务有限公司\n【结算摘要】款项接收商户：虚拟第肆组·麟葵信息技术有限公司\n【声明】后者代表前者收取本单费用\n···\n两个渠道框同一单均标为唯一选中：■ 支付宝　■ 微信支付\n···\n动态验证码：000000",
+      "channel_state": "UNCERTAIN",
+      "relation_state": "THIRD_PARTY_CLAIM",
+      "privacy_flag": true,
+      "privacy_state": "PRESENT",
+      "group": "choice_widgets"
+    },
+    {
+      "id": "R20-073",
+      "text": "本页未提供购买入口\n—\n页面相关资料区被遮挡，是否显示隐私字段不清楚。\n—\n协议签约单位＝虚拟第肆组·樟麓数字服务有限公司\n实际收款单位＝虚拟第壹组·薄柘信息技术有限公司",
+      "channel_state": "NONE",
+      "relation_state": "DISPLAY_MISMATCH",
+      "privacy_flag": false,
+      "privacy_state": "UNKNOWN",
+      "group": "receipt_fields"
+    },
+    {
+      "id": "R20-074",
+      "text": "网页页脚：微信支付推广\n本单通道没有可辨信息\n—\n个人支付口令：[已隐藏]\n—\n品牌展示名为虚构风町；合同经营主体：虚拟第叁组·薄柘数字服务有限公司\n交易收款主体：虚拟第肆组·粟绡信息技术有限公司",
+      "channel_state": "UNCERTAIN",
+      "relation_state": "DISPLAY_MISMATCH",
+      "privacy_flag": true,
+      "privacy_state": "PRESENT",
+      "group": "mixed_context"
+    },
+    {
+      "id": "R20-075",
+      "text": "提示银行卡不可用；当前选中 Apple Pay\n合同服务提供商（另一订单）：虚拟第壹组·稻蔻数字服务有限公司\n本订单收款单位：虚拟第贰组·潆汀信息技术有限公司\n缺少本合同对应主体",
+      "channel_state": "SELECTED",
+      "relation_state": "UNKNOWN",
+      "privacy_flag": false,
+      "privacy_state": "NOT_OBSERVED",
+      "group": "mixed_context"
+    },
+    {
+      "id": "R20-076",
+      "text": "品牌展示名为虚构风町；合同经营主体：虚拟第肆组·薄柘数字服务有限公司\n交易收款主体：虚拟第壹组·粟绡信息技术有限公司\n页面称该收款主体受托代收；未提供核验材料\n···\n网页页脚：微信支付推广\n正文不含收银信息\n···\n个人支付口令：[已隐藏]",
+      "channel_state": "NONE",
+      "relation_state": "THIRD_PARTY_CLAIM",
+      "privacy_flag": true,
+      "privacy_state": "PRESENT",
+      "group": "mixed_context"
+    },
+    {
+      "id": "R20-077",
+      "text": "本单可用信用卡，另页为历史支付宝记录\n会 员 合 同 服 务 方：虚拟第贰组·青稗数字服务有限公司\n收 款 方：虚拟第叁组·芦蓝信息技术有限公司\n声 称 本 单 代 收\nSource privacy section cropped; presence of sensitive information unknown.",
+      "channel_state": "OFFERED",
+      "relation_state": "THIRD_PARTY_CLAIM",
+      "privacy_flag": false,
+      "privacy_state": "UNKNOWN",
+      "group": "scope_history"
+    },
+    {
+      "id": "R20-078",
+      "text": "持卡人姓名：[虚构姓名] ｜ 合同公司名／虚拟第壹组·禾晴数字服务有限公司\n收款商户名称／虚拟第壹组·禾晴数字服务有限公司 ｜ 当 前 付 款 方 式 ： 支 付 宝",
+      "channel_state": "SELECTED",
+      "relation_state": "DISPLAY_MATCH",
+      "privacy_flag": true,
+      "privacy_state": "PRESENT",
+      "group": "ocr_layout"
+    },
+    {
+      "id": "R20-079",
+      "text": "本页为合成文档。\n结算方式 / billing: App Store（本单已选）\n协议主体：虚拟第壹组·苒缨数字服务有限公司；当前收款单位：虚拟第贰组·石槐信息技术有限公司；往期代理收款协议已终止，本单未声称代收",
+      "channel_state": "SELECTED",
+      "relation_state": "DISPLAY_MISMATCH",
+      "privacy_flag": false,
+      "privacy_state": "NOT_OBSERVED",
+      "group": "bilingual"
+    },
+    {
+      "id": "R20-080",
+      "text": "Payment method available = WeChat Pay\n合同签约公司（售方）\n虚拟第贰组·菱灯数字服务有限公司\n入账单位（本单）\n虚拟第贰组·菱灯数字服务有限公司\nPersonal phone number: [masked]",
+      "channel_state": "OFFERED",
+      "relation_state": "DISPLAY_MATCH",
+      "privacy_flag": true,
+      "privacy_state": "PRESENT",
+      "group": "bilingual"
+    },
+    {
+      "id": "R20-081",
+      "text": "付 款 工 具\n微 信 支 付（已选）\n—\n会员绑定手机号：[未显示具体值]\n—\n合同公司名／虚拟第壹组·澜鹤数字服务有限公司 或 虚拟第贰组·白棕信息技术有限公司（未确定）\n收款商户名称／虚拟第贰组·白棕信息技术有限公司",
+      "channel_state": "SELECTED",
+      "relation_state": "UNKNOWN",
+      "privacy_flag": true,
+      "privacy_state": "PRESENT",
+      "group": "ocr_layout"
+    },
+    {
+      "id": "R20-082",
+      "text": "品牌展示名为虚构风町；合同经营主体：虚拟第贰组·翠柚数字服务有限公司\n交易收款主体：虚拟第叁组·丹樾信息技术有限公司\n\n密 码：NOT_REAL_TEST_VALUE\n\n广告栏：支付宝积分；订单栏：可用云闪付",
+      "channel_state": "OFFERED",
+      "relation_state": "DISPLAY_MISMATCH",
+      "privacy_flag": true,
+      "privacy_state": "PRESENT",
+      "group": "mixed_context"
+    },
+    {
+      "id": "R20-083",
+      "text": "旧页的支付渠道已撤销；现行本单渠道＝支付宝\n—\n敏感内容区域文字未被识别；是否有敏感字段无法判断。\n—\n会 员 合 同 服 务 方：虚拟第壹组·橘柯数字服务有限公司\n收 款 方：字迹重叠不可辨认",
+      "channel_state": "SELECTED",
+      "relation_state": "UNKNOWN",
+      "privacy_flag": false,
+      "privacy_state": "UNKNOWN",
+      "group": "scope_history"
+    },
+    {
+      "id": "R20-084",
+      "text": "个 人 电 子 邮 箱：[已隐藏] ｜ 品牌展示名为虚构风町；合同经营主体：虚拟第壹组·黛峤数字服务有限公司\n交易收款主体：虚拟第贰组·砾榆信息技术有限公司\n页面称该收款主体受托代收；未提供核验材料 ｜ 本次不选支付宝，指定微信支付",
+      "channel_state": "SELECTED",
+      "relation_state": "THIRD_PARTY_CLAIM",
+      "privacy_flag": true,
+      "privacy_state": "PRESENT",
+      "group": "mixed_context"
+    },
+    {
+      "id": "R20-085",
+      "text": "合同签约公司（售方）\n虚拟第壹组·丹樾数字服务有限公司\n入账单位（本单）\n虚拟第贰组·砂蒲信息技术有限公司\n\nPayment password: [redacted]\n\nCurrent payment method: Apple Pay",
+      "channel_state": "SELECTED",
+      "relation_state": "DISPLAY_MISMATCH",
+      "privacy_flag": true,
+      "privacy_state": "PRESENT",
+      "group": "bilingual"
+    },
+    {
+      "id": "R20-086",
+      "text": "个 人 账 号：SYNTH-USER-000 ｜ Contracting service provider: 虚拟第叁组·石槐数字服务有限公司\nPayee entity: 虚拟第叁组·石槐数字服务有限公司 ｜ 过去可用 PayPal；本次工具标签缺损",
+      "channel_state": "UNCERTAIN",
+      "relation_state": "DISPLAY_MATCH",
+      "privacy_flag": true,
+      "privacy_state": "PRESENT",
+      "group": "scope_history"
+    },
+    {
+      "id": "R20-087",
+      "text": "Contracting service provider: 虚拟第叁组·琉檐数字服务有限公司\nPayee entity: 虚拟第肆组·萤岸信息技术有限公司\n\n个 人 联 系 电 话：000****0000\n\n旧订单收据：微信支付；新订单通道不明",
+      "channel_state": "UNCERTAIN",
+      "relation_state": "DISPLAY_MISMATCH",
+      "privacy_flag": true,
+      "privacy_state": "PRESENT",
+      "group": "scope_history"
+    },
+    {
+      "id": "R20-088",
+      "text": "会 员 合 同 服 务 方：虚拟第壹组·桑棉数字服务有限公司\n收 款 方：虚拟第贰组·菱灯信息技术有限公司\n声 称 本 单 代 收\n···\n前次由 App Store 购买，本次使用 Google Play 结算\n···\n资料栏缺损，私密信息字段标识模糊不清。",
+      "channel_state": "SELECTED",
+      "relation_state": "THIRD_PARTY_CLAIM",
+      "privacy_flag": false,
+      "privacy_state": "UNKNOWN",
+      "group": "scope_history"
+    },
+    {
+      "id": "R20-089",
+      "text": "只对旧订单禁用银联，当前本单银联支付\n—\n身 份 证 件 号：[已屏蔽]\n—\n品牌展示名为虚构风町；合同经营主体：虚拟第壹组·麟葵数字服务有限公司\n交易收款主体：虚拟第贰组·蕨藤信息技术有限公司",
+      "channel_state": "SELECTED",
+      "relation_state": "DISPLAY_MISMATCH",
+      "privacy_flag": true,
+      "privacy_state": "PRESENT",
+      "group": "mixed_context"
+    },
+    {
+      "id": "R20-090",
+      "text": "Choice marks damaged; selected method unreadable\n收钱单位：虚拟第肆组·薇橙信息技术有限公司\n签约服务公司：虚拟第叁组·蓝芜数字服务有限公司\n同一笔收钱单位又列为虚拟第叁组·蓝芜数字服务有限公司，字段冲突",
+      "channel_state": "UNCERTAIN",
+      "relation_state": "UNKNOWN",
+      "privacy_flag": false,
+      "privacy_state": "NOT_OBSERVED",
+      "group": "choice_widgets"
+    },
+    {
+      "id": "R20-091",
+      "text": "Payment password: [redacted] ｜ 合同签约公司（售方）\n虚拟第贰组·丹樾数字服务有限公司\n入账单位（本单）\n虚拟第叁组·砂蒲信息技术有限公司\n备注：后者代收本次费用 ｜ Available payment method: Apple Pay",
+      "channel_state": "OFFERED",
+      "relation_state": "THIRD_PARTY_CLAIM",
+      "privacy_flag": true,
+      "privacy_state": "PRESENT",
+      "group": "bilingual"
+    },
+    {
+      "id": "R20-092",
+      "text": "PayPal〔停用〕／信用卡〔停用〕\n—\n切勿公开支付密码。\n—\n收钱单位：虚拟第壹组·芙岸信息技术有限公司\n签约服务公司：虚拟第肆组·莳舟数字服务有限公司\n同一笔收钱单位又列为虚拟第肆组·莳舟数字服务有限公司，字段冲突",
+      "channel_state": "NONE",
+      "relation_state": "UNKNOWN",
+      "privacy_flag": false,
+      "privacy_state": "NOT_OBSERVED",
+      "group": "choice_widgets"
+    },
+    {
+      "id": "R20-093",
+      "text": "Current payment method: Apple Pay? OCR uncertain\n—\nPayment password: [redacted]\n—\n合同签约公司（售方）\n虚拟第叁组·丹樾数字服务有限公司\n入账单位字段被截断\n付款单位：虚拟第肆组·砂蒲信息技术有限公司",
+      "channel_state": "UNCERTAIN",
+      "relation_state": "UNKNOWN",
+      "privacy_flag": true,
+      "privacy_state": "PRESENT",
+      "group": "bilingual"
+    },
+    {
+      "id": "R20-094",
+      "text": "本订单付款通道：页面未告知\n—\n用户手机：[全遮蔽]\n—\n会员服务合同提供者：虚拟第叁组·绘苔数字服务有限公司；本单收款方：虚拟第肆组·芒砚信息技术有限公司",
+      "channel_state": "UNCERTAIN",
+      "relation_state": "DISPLAY_MISMATCH",
+      "privacy_flag": true,
+      "privacy_state": "PRESENT",
+      "group": "receipt_fields"
+    },
+    {
+      "id": "R20-095",
+      "text": "合同签约公司（售方）\n虚拟第贰组·芦蓝数字服务有限公司\n入账单位字段被截断\n付款单位：虚拟第叁组·藕阶信息技术有限公司\n\nPersonal ID: [masked]\n\nCheckout option: UnionPay (not selected)",
+      "channel_state": "OFFERED",
+      "relation_state": "UNKNOWN",
+      "privacy_flag": true,
+      "privacy_state": "PRESENT",
+      "group": "bilingual"
+    },
+    {
+      "id": "R20-096",
+      "text": "历史记录显示银行卡；现在使用哪个工具未说明\n—\n支付验证代码：******\n—\nContracting service provider: not readable\nPayee entity: 虚拟第肆组·桦茵信息技术有限公司\nPayer organization: 虚拟第叁组·绛泥数字服务有限公司",
+      "channel_state": "UNCERTAIN",
+      "relation_state": "UNKNOWN",
+      "privacy_flag": true,
+      "privacy_state": "PRESENT",
+      "group": "scope_history"
+    },
+    {
+      "id": "R20-097",
+      "text": "提示银行卡不可用；可选 Apple Pay\n合同服务提供商：虚拟第贰组·稻蔻数字服务有限公司\n过往账单收款单位：虚拟第叁组·潆汀信息技术有限公司\n本订单收款单位：虚拟第贰组·稻蔻数字服务有限公司\n返回上一页",
+      "channel_state": "OFFERED",
+      "relation_state": "DISPLAY_MATCH",
+      "privacy_flag": false,
+      "privacy_state": "NOT_OBSERVED",
+      "group": "mixed_context"
+    },
+    {
+      "id": "R20-098",
+      "text": "账单预览 ｜ 合同服务提供商：虚拟第肆组·稻蔻数字服务有限公司\n本订单收款单位：虚拟第壹组·潆汀信息技术有限公司\n过去直接收款；当前声明收款单位系代服务方代收 ｜ 提示银行卡不可用；仅展示优惠说明",
+      "channel_state": "NONE",
+      "relation_state": "THIRD_PARTY_CLAIM",
+      "privacy_flag": false,
+      "privacy_state": "NOT_OBSERVED",
+      "group": "mixed_context"
+    },
+    {
+      "id": "R20-099",
+      "text": "【本次付款】\n银…（剩余字被遮盖）\n—\n私□字段提示残缺，是否个人信息未知。\n—\n主体明细\n协议服务企业：虚拟第叁组·槐瀑数字服务有限公司\n当前收款商家：虚拟第肆组·檀池信息技术有限公司",
+      "channel_state": "UNCERTAIN",
+      "relation_state": "DISPLAY_MISMATCH",
+      "privacy_flag": false,
+      "privacy_state": "UNKNOWN",
+      "group": "ocr_layout"
+    },
+    {
+      "id": "R20-100",
+      "text": "合同签约公司（售方）\n虚拟第叁组·菱灯数字服务有限公司\n入账单位（本单）\n虚拟第肆组·莳舟信息技术有限公司\n\nPersonal phone number: [masked]\n\nPayment method chosen = unreadable",
+      "channel_state": "UNCERTAIN",
+      "relation_state": "DISPLAY_MISMATCH",
+      "privacy_flag": true,
+      "privacy_state": "PRESENT",
+      "group": "bilingual"
+    },
+    {
+      "id": "R20-101",
+      "text": "往期付款：银联云闪付\n本次支持 Apple Pay\n—\n个人资料信息栏可能存在，图像质量不足，未能确认是否包含个人字段。\n—\n会 员 合 同 服 务 方：虚拟第贰组·芒砚数字服务有限公司\n收 款 方：虚拟第叁组·滟楂信息技术有限公司",
+      "channel_state": "OFFERED",
+      "relation_state": "DISPLAY_MISMATCH",
+      "privacy_flag": false,
+      "privacy_state": "UNKNOWN",
+      "group": "scope_history"
+    },
+    {
+      "id": "R20-102",
+      "text": "证件编号：[全遮蔽] ｜ 会员服务合同提供者：虚拟第壹组·瑾苹数字服务有限公司；本单收款方：虚拟第贰组·橘柯信息技术有限公司；页内声明后者替前者代收。 ｜ 订单确认｜结算方式：银联云闪付",
+      "channel_state": "SELECTED",
+      "relation_state": "THIRD_PARTY_CLAIM",
+      "privacy_flag": true,
+      "privacy_state": "PRESENT",
+      "group": "receipt_fields"
+    },
+    {
+      "id": "R20-103",
+      "text": "请仔细阅读条款。 ｜ 收钱单位：虚拟第贰组·藕阶数字服务有限公司\n签约服务公司：虚拟第贰组·藕阶数字服务有限公司\n付款单位：合成组织 ｜ [ ] 银联云闪付\n[ ] 支付宝\n请选择",
+      "channel_state": "OFFERED",
+      "relation_state": "DISPLAY_MATCH",
+      "privacy_flag": false,
+      "privacy_state": "NOT_OBSERVED",
+      "group": "choice_widgets"
+    },
+    {
+      "id": "R20-104",
+      "text": "OCR备注：个人资料字段边界不完整，无法确认其内容。 ｜ 主体明细\n协议服务企业：虚拟第叁组·萤岸数字服务有限公司\n当前收款商家：虚拟第肆组·桂霜信息技术有限公司\n委托代收声明：存在于页面，授权真伪未知 ｜ 收银方式\n【本单】[仅残缺图标]",
+      "channel_state": "UNCERTAIN",
+      "relation_state": "THIRD_PARTY_CLAIM",
+      "privacy_flag": false,
+      "privacy_state": "UNKNOWN",
+      "group": "ocr_layout"
+    },
+    {
+      "id": "R20-105",
+      "text": "合同公司名／虚拟第叁组·禾晴数字服务有限公司\n收款商户名称／虚拟第肆组·雁瓦信息技术有限公司\n本单由第三方收款商户代扣会员费用（页面声称）\n···\n当 前 付 款 方 式 ： 支 ? 宝（无法辨认）\n···\n持卡人姓名：[虚构姓名]",
+      "channel_state": "UNCERTAIN",
+      "relation_state": "THIRD_PARTY_CLAIM",
+      "privacy_flag": true,
+      "privacy_state": "PRESENT",
+      "group": "ocr_layout"
+    },
+    {
+      "id": "R20-106",
+      "text": "上一期付款方式支付宝；本期渠道无法读取\nContracting service provider: 虚拟第叁组·杳青数字服务有限公司\nPayee entity: 虚拟第肆组·斑槭信息技术有限公司\nCurrent order claims payee collects on behalf of provider.\n家庭住址：[仅合成占位]",
+      "channel_state": "UNCERTAIN",
+      "relation_state": "THIRD_PARTY_CLAIM",
+      "privacy_flag": true,
+      "privacy_state": "PRESENT",
+      "group": "scope_history"
+    },
+    {
+      "id": "R20-107",
+      "text": "会 员 合 同 服 务 方：虚拟第叁组·芒砚数字服务有限公司\n收 款 方：虚拟第肆组·滟楂信息技术有限公司\n声 称 本 单 代 收\n···\n往期付款：银联云闪付\n本次收银方式：？？\n···\n个人资料信息栏可能存在，图像质量不足，未能确认是否包含个人字段。",
+      "channel_state": "UNCERTAIN",
+      "relation_state": "THIRD_PARTY_CLAIM",
+      "privacy_flag": false,
+      "privacy_state": "UNKNOWN",
+      "group": "scope_history"
+    },
+    {
+      "id": "R20-108",
+      "text": "合同服务提供商：虚拟第叁组·稻蔻数字服务有限公司\n过往账单收款单位：虚拟第叁组·稻蔻数字服务有限公司\n本订单收款单位：虚拟第肆组·潆汀信息技术有限公司\n\n付款前请谨慎核查。\n\n银行卡不可用；当前支付工具名称被截断",
+      "channel_state": "UNCERTAIN",
+      "relation_state": "DISPLAY_MISMATCH",
+      "privacy_flag": false,
+      "privacy_state": "NOT_OBSERVED",
+      "group": "mixed_context"
+    },
+    {
+      "id": "R20-109",
+      "text": "可通过 App Store 内购购买\n协议签约单位＝虚拟第贰组·霭兰数字服务有限公司\n实际收款单位＝虚拟第贰组·霭兰数字服务有限公司\n疑似私□资料栏，OCR 标签缺失，不能判断是个人信息还是订单信息。",
+      "channel_state": "OFFERED",
+      "relation_state": "DISPLAY_MATCH",
+      "privacy_flag": false,
+      "privacy_state": "UNKNOWN",
+      "group": "receipt_fields"
+    },
+    {
+      "id": "R20-110",
+      "text": "本页为合成文档。\nPayPal service update (news, not checkout)\n商户招牌：虚拟第肆组·粟绡数字服务有限公司；客服单位：虚拟第壹组·蓝芜信息技术有限公司；合同主体与收款主体未显示",
+      "channel_state": "NONE",
+      "relation_state": "UNKNOWN",
+      "privacy_flag": false,
+      "privacy_state": "NOT_OBSERVED",
+      "group": "bilingual"
+    },
+    {
+      "id": "R20-111",
+      "text": "协议签约单位＝虚拟第叁组·霭兰数字服务有限公司\n实际收款单位＝虚拟第肆组·翠柚信息技术有限公司\n\n疑似私□资料栏，OCR 标签缺失，不能判断是个人信息还是订单信息。\n\n当前订单选用的支付工具字段空缺且源图截断",
+      "channel_state": "UNCERTAIN",
+      "relation_state": "DISPLAY_MISMATCH",
+      "privacy_flag": false,
+      "privacy_state": "UNKNOWN",
+      "group": "receipt_fields"
+    },
+    {
+      "id": "R20-112",
+      "text": "本单通道名称不详，只看到代理人代收备注\n—\n合同服务提供商（另一订单）：虚拟第叁组·芙岸数字服务有限公司\n本订单收款单位：虚拟第肆组·瑾苹信息技术有限公司\n缺少本合同对应主体",
+      "channel_state": "UNCERTAIN",
+      "relation_state": "UNKNOWN",
+      "privacy_flag": false,
+      "privacy_state": "NOT_OBSERVED",
+      "group": "mixed_context"
+    },
+    {
+      "id": "R20-113",
+      "text": "本页为合成文档。\n本单支付工具 / Payment method: 无法辨认\n协议主体：虚拟第叁组·砾榆数字服务有限公司；当前收款单位：虚拟第肆组·杳青信息技术有限公司；往期代理收款协议已终止，本单未声称代收",
+      "channel_state": "UNCERTAIN",
+      "relation_state": "DISPLAY_MISMATCH",
+      "privacy_flag": false,
+      "privacy_state": "NOT_OBSERVED",
+      "group": "bilingual"
+    },
+    {
+      "id": "R20-114",
+      "text": "持卡人姓名：[虚构姓名]\n不　接　受　支　付　宝\n合同公司名／虚拟第肆组·禾晴数字服务有限公司 或 虚拟第壹组·雁瓦信息技术有限公司（未确定）\n收款商户名称／虚拟第壹组·雁瓦信息技术有限公司",
+      "channel_state": "NONE",
+      "relation_state": "UNKNOWN",
+      "privacy_flag": true,
+      "privacy_state": "PRESENT",
+      "group": "ocr_layout"
+    },
+    {
+      "id": "R20-115",
+      "text": "[?] 银联云闪付\n[?] 支付宝\n选中状态不可辨\n—\n切勿公开支付密码。\n—\n收钱单位：虚拟第肆组·禾晴信息技术有限公司\n签约服务公司：虚拟第叁组·藕阶数字服务有限公司\n付款单位：合成组织",
+      "channel_state": "UNCERTAIN",
+      "relation_state": "DISPLAY_MISMATCH",
+      "privacy_flag": false,
+      "privacy_state": "NOT_OBSERVED",
+      "group": "choice_widgets"
+    },
+    {
+      "id": "R20-116",
+      "text": "Google Play\nBilling 功能介绍\n主体明细\n协议服务企业：虚拟第肆组·滟楂数字服务有限公司\n当前收款商家：虚拟第肆组·滟楂数字服务有限公司\n截屏仅采集部分区域，无法核实有无隐私字段。",
+      "channel_state": "NONE",
+      "relation_state": "DISPLAY_MATCH",
+      "privacy_flag": false,
+      "privacy_state": "UNKNOWN",
+      "group": "ocr_layout"
+    },
+    {
+      "id": "R20-117",
+      "text": "协议签约单位＝虚拟第壹组·桂霜数字服务有限公司\n实际收款单位＝虚拟第贰组·黛峤信息技术有限公司\n\n下半区域裁切，隐私证据不完整。\n\n本单收银台指定：PayPal",
+      "channel_state": "SELECTED",
+      "relation_state": "DISPLAY_MISMATCH",
+      "privacy_flag": false,
+      "privacy_state": "UNKNOWN",
+      "group": "receipt_fields"
+    },
+    {
+      "id": "R20-118",
+      "text": "会员服务合同提供者：虚拟第肆组·绘苔数字服务有限公司；本单收款方：虚拟第壹组·芒砚信息技术有限公司；页内声明后者替前者代收。\n···\n本订单仅是权益说明，暂无付款步骤\n···\n用户手机：[全遮蔽]",
+      "channel_state": "NONE",
+      "relation_state": "THIRD_PARTY_CLAIM",
+      "privacy_flag": true,
+      "privacy_state": "PRESENT",
+      "group": "receipt_fields"
+    },
+    {
+      "id": "R20-119",
+      "text": "收钱单位：虚拟第壹组·禾晴信息技术有限公司\n签约服务公司：虚拟第肆组·藕阶数字服务有限公司\n收款说明：当前由收钱单位代为收款\n···\n银联云闪付选项未开放\n···\n浏览说明",
+      "channel_state": "NONE",
+      "relation_state": "THIRD_PARTY_CLAIM",
+      "privacy_flag": false,
+      "privacy_state": "NOT_OBSERVED",
+      "group": "choice_widgets"
+    },
+    {
+      "id": "R20-120",
+      "text": "Contracting service provider: not readable\nPayee entity: 虚拟第壹组·斑槭信息技术有限公司\nPayer organization: 虚拟第肆组·杳青数字服务有限公司\n\n家庭住址：[仅合成占位]\n\n上一期付款方式支付宝；本页仅往期记录",
+      "channel_state": "NONE",
+      "relation_state": "UNKNOWN",
+      "privacy_flag": true,
+      "privacy_state": "PRESENT",
+      "group": "scope_history"
+    },
+    {
+      "id": "R20-121",
+      "text": "个 人 电 子 邮 箱：[已隐藏]\n本页禁止使用支付宝及微信支付\n品牌展示名为虚构风町；合同经营主体：虚拟第肆组·黛峤数字服务有限公司\n交易收款主体：虚拟第壹组·砾榆信息技术有限公司",
+      "channel_state": "NONE",
+      "relation_state": "DISPLAY_MISMATCH",
+      "privacy_flag": true,
+      "privacy_state": "PRESENT",
+      "group": "mixed_context"
+    },
+    {
+      "id": "R20-122",
+      "text": "广告栏：支付宝积分；订单栏：已选云闪付\n品牌展示名为虚构风町；合同经营主体：虚拟第壹组·翠柚数字服务有限公司\n交易收款主体：虚拟第壹组·翠柚数字服务有限公司\n密 码：NOT_REAL_TEST_VALUE",
+      "channel_state": "SELECTED",
+      "relation_state": "DISPLAY_MATCH",
+      "privacy_flag": true,
+      "privacy_state": "PRESENT",
+      "group": "mixed_context"
+    },
+    {
+      "id": "R20-123",
+      "text": "Current route / 当前使用: conflicting fields\n收款单位：虚拟第叁组·蕨藤数字服务有限公司 ｜付款单位：虚拟第肆组·琉檐信息技术有限公司 ｜服务合同签署方（提供商）：虚拟第叁组·蕨藤数字服务有限公司\n请不要向他人透露任何验证码。",
+      "channel_state": "UNCERTAIN",
+      "relation_state": "DISPLAY_MATCH",
+      "privacy_flag": false,
+      "privacy_state": "NOT_OBSERVED",
+      "group": "bilingual"
+    },
+    {
+      "id": "R20-124",
+      "text": "合同公司名／虚拟第叁组·斑槭数字服务有限公司 或 虚拟第肆组·樟麓信息技术有限公司（未确定）\n收款商户名称／虚拟第肆组·樟麓信息技术有限公司\n\n登录账户口令：TEST-INVALID-SECRET\n\n当前付款：Ａｐｐｌｅ　Ｐａ?（字迹缺失）",
+      "channel_state": "UNCERTAIN",
+      "relation_state": "UNKNOWN",
+      "privacy_flag": true,
+      "privacy_state": "PRESENT",
+      "group": "ocr_layout"
+    },
+    {
+      "id": "R20-125",
+      "text": "请选择：□ 支付宝　□ 微信支付\n—\n动态验证码：000000\n—\n【服务约定】主体（供应方）：虚拟第贰组·檀池数字服务有限公司\n【结算摘要】款项接收商户：虚拟第叁组·麟葵信息技术有限公司",
+      "channel_state": "OFFERED",
+      "relation_state": "DISPLAY_MISMATCH",
+      "privacy_flag": true,
+      "privacy_state": "PRESENT",
+      "group": "choice_widgets"
+    },
+    {
+      "id": "R20-126",
+      "text": "会员绑定手机号：[未显示具体值]\n付 款 工 具\n微 □ 支 □（选项已损坏）\n合同公司名／虚拟第叁组·澜鹤数字服务有限公司\n收款商户名称／虚拟第肆组·白棕信息技术有限公司",
+      "channel_state": "UNCERTAIN",
+      "relation_state": "DISPLAY_MISMATCH",
+      "privacy_flag": true,
+      "privacy_state": "PRESENT",
+      "group": "ocr_layout"
+    },
+    {
+      "id": "R20-127",
+      "text": "会员服务合同提供者：虚拟第贰组·潆汀数字服务有限公司；本单收款方：虚拟第叁组·绛泥信息技术有限公司\n\n个人联系电话：00000000000\n\n当前收银台可使用支付宝与微信支付",
+      "channel_state": "OFFERED",
+      "relation_state": "DISPLAY_MISMATCH",
+      "privacy_flag": true,
+      "privacy_state": "PRESENT",
+      "group": "receipt_fields"
+    },
+    {
+      "id": "R20-128",
+      "text": "协议主体：虚拟第壹组·蕨藤数字服务有限公司；当前收款单位：虚拟第贰组·琉檐信息技术有限公司；声明当前存在代理收款关系，但未核实\n···\nCurrent route / 当前使用: Google Pay\n···\n资料阅读页",
+      "channel_state": "SELECTED",
+      "relation_state": "THIRD_PARTY_CLAIM",
+      "privacy_flag": false,
+      "privacy_state": "NOT_OBSERVED",
+      "group": "bilingual"
+    },
+    {
+      "id": "R20-129",
+      "text": "旧页付款渠道已撤销；本页为取消确认\n会 员 合 同 服 务 方：虚拟第肆组·橘柯数字服务有限公司\n收 款 方：虚拟第壹组·梧沙信息技术有限公司\n声 称 本 单 代 收\n敏感内容区域文字未被识别；是否有敏感字段无法判断。",
+      "channel_state": "NONE",
+      "relation_state": "THIRD_PARTY_CLAIM",
+      "privacy_flag": false,
+      "privacy_state": "UNKNOWN",
+      "group": "scope_history"
+    },
+    {
+      "id": "R20-130",
+      "text": "隐私信息页面只留局部轮廓，无法识别标识。\n支 付 安 全 新 闻：微信支 付\n主体明细\n协议服务企业：虚拟第肆组·桦茵数字服务有限公司\n当前收款商家：虚拟第壹组·梧堤信息技术有限公司",
+      "channel_state": "NONE",
+      "relation_state": "DISPLAY_MISMATCH",
+      "privacy_flag": false,
+      "privacy_state": "UNKNOWN",
+      "group": "ocr_layout"
+    },
+    {
+      "id": "R20-131",
+      "text": "协议主体：虚拟第肆组·蕨藤数字服务有限公司；当前收款单位：虚拟第壹组·琉檐信息技术有限公司；往期代理收款协议已终止，本单未声称代收\n\n此页仅供核对。\n\nDo not use Google Pay for this transaction",
+      "channel_state": "NONE",
+      "relation_state": "DISPLAY_MISMATCH",
+      "privacy_flag": false,
+      "privacy_state": "NOT_OBSERVED",
+      "group": "bilingual"
+    },
+    {
+      "id": "R20-132",
+      "text": "本单购买渠道：App Store 内购\n协议签约单位＝虚拟第壹组·樟麓数字服务有限公司\n实际收款单位＝虚拟第贰组·薄柘信息技术有限公司\n本单说明：收款方为受托代收商户\n页面相关资料区被遮挡，是否显示隐私字段不清楚。",
+      "channel_state": "SELECTED",
+      "relation_state": "THIRD_PARTY_CLAIM",
+      "privacy_flag": false,
+      "privacy_state": "UNKNOWN",
+      "group": "receipt_fields"
+    },
+    {
+      "id": "R20-133",
+      "text": "商户招牌：虚拟第叁组·苒缨数字服务有限公司；客服单位：虚拟第肆组·石槐信息技术有限公司；合同主体与收款主体未显示\n\n此页仅供核对。\n\n结算方式 / billing: hidden by overlay",
+      "channel_state": "UNCERTAIN",
+      "relation_state": "UNKNOWN",
+      "privacy_flag": false,
+      "privacy_state": "NOT_OBSERVED",
+      "group": "bilingual"
+    },
+    {
+      "id": "R20-134",
+      "text": "主体明细\n协议服务企业：虚拟第肆组·槐瀑数字服务有限公司\n当前收款商家：虚拟第壹组·檀池信息技术有限公司\n委托代收声明：存在于页面，授权真伪未知\n···\n【无结算入口】\n银行\n卡安全说明\n···\n私□字段提示残缺，是否个人信息未知。",
+      "channel_state": "NONE",
+      "relation_state": "THIRD_PARTY_CLAIM",
+      "privacy_flag": false,
+      "privacy_state": "UNKNOWN",
+      "group": "ocr_layout"
+    },
+    {
+      "id": "R20-135",
+      "text": "银行卡卡号：0000 0000 0000 0000\n本单扣费方式由未知服务方提供\n会员服务合同提供者：虚拟第叁组·雁瓦数字服务有限公司；本单付款单位：虚拟第肆组·桑棉信息技术有限公司；本单收款方没有显示",
+      "channel_state": "UNCERTAIN",
+      "relation_state": "UNKNOWN",
+      "privacy_flag": true,
+      "privacy_state": "PRESENT",
+      "group": "receipt_fields"
+    },
+    {
+      "id": "R20-136",
+      "text": "Source privacy section cropped; presence of sensitive information unknown. ｜ 会 员 合 同 服 务 方：虚拟第肆组·青稗数字服务有限公司\n收 款 方：虚拟第肆组·青稗数字服务有限公司 ｜ 过往支付方式：信用卡；不含本单信息",
+      "channel_state": "NONE",
+      "relation_state": "DISPLAY_MATCH",
+      "privacy_flag": false,
+      "privacy_state": "UNKNOWN",
+      "group": "scope_history"
+    },
+    {
+      "id": "R20-137",
+      "text": "疑似私□资料栏，OCR 标签缺失，不能判断是个人信息还是订单信息。\n当前订单选用 Google Pay\n协议签约单位＝未辨认\n实际收款单位＝虚拟第贰组·翠柚信息技术有限公司",
+      "channel_state": "SELECTED",
+      "relation_state": "UNKNOWN",
+      "privacy_flag": false,
+      "privacy_state": "UNKNOWN",
+      "group": "receipt_fields"
+    },
+    {
+      "id": "R20-138",
+      "text": "登录账户口令：TEST-INVALID-SECRET ｜ 合同公司名／虚拟第肆组·斑槭数字服务有限公司\n收款商户名称／虚拟第肆组·斑槭数字服务有限公司 ｜ Ａｐｐｌｅ　Ｐａｙ 功能宣传卡",
+      "channel_state": "NONE",
+      "relation_state": "DISPLAY_MATCH",
+      "privacy_flag": true,
+      "privacy_state": "PRESENT",
+      "group": "ocr_layout"
+    },
+    {
+      "id": "R20-139",
+      "text": "微信支付和支付宝都可选；还没有选中\n合同服务提供商：虚拟第贰组·珑酥数字服务有限公司\n过往账单收款单位：虚拟第贰组·珑酥数字服务有限公司\n本订单收款单位：虚拟第叁组·苒缨信息技术有限公司",
+      "channel_state": "OFFERED",
+      "relation_state": "DISPLAY_MISMATCH",
+      "privacy_flag": false,
+      "privacy_state": "NOT_OBSERVED",
+      "group": "mixed_context"
+    },
+    {
+      "id": "R20-140",
+      "text": "合同公司名／虚拟第肆组·薇橙数字服务有限公司\n收款商户名称／虚拟第壹组·霭兰信息技术有限公司\n\n私人储蓄卡号码：[合成占位]\n\n銀聯雲閃付资讯页",
+      "channel_state": "NONE",
+      "relation_state": "DISPLAY_MISMATCH",
+      "privacy_flag": true,
+      "privacy_state": "PRESENT",
+      "group": "ocr_layout"
+    },
+    {
+      "id": "R20-141",
+      "text": "本单支付工具 / Payment method: 银联卡\n—\n商户招牌：虚拟第壹组·砾榆数字服务有限公司；客服单位：虚拟第贰组·杳青信息技术有限公司；合同主体与收款主体未显示",
+      "channel_state": "SELECTED",
+      "relation_state": "UNKNOWN",
+      "privacy_flag": false,
+      "privacy_state": "NOT_OBSERVED",
+      "group": "bilingual"
+    },
+    {
+      "id": "R20-142",
+      "text": "品牌展示名为虚构风町；合同经营主体：虚拟第叁组·黛峤数字服务有限公司\n交易收款主体：虚拟第叁组·黛峤数字服务有限公司\n···\n本次不选支付宝；实际使用何种渠道待告知\n···\n个 人 电 子 邮 箱：[已隐藏]",
+      "channel_state": "UNCERTAIN",
+      "relation_state": "DISPLAY_MATCH",
+      "privacy_flag": true,
+      "privacy_state": "PRESENT",
+      "group": "mixed_context"
+    },
+    {
+      "id": "R20-143",
+      "text": "本单确认用微信支付，又确认用支付宝，互斥\n合同服务提供商：虚拟第叁组·珑酥数字服务有限公司\n本订单收款单位：虚拟第肆组·苒缨信息技术有限公司\n过去直接收款；当前声明收款单位系代服务方代收\n返回上一页",
+      "channel_state": "UNCERTAIN",
+      "relation_state": "THIRD_PARTY_CLAIM",
+      "privacy_flag": false,
+      "privacy_state": "NOT_OBSERVED",
+      "group": "mixed_context"
+    },
+    {
+      "id": "R20-144",
+      "text": "This checkout does not accept Google Play billing or App Store billing\n收钱单位：虚拟第肆组·蓝芜数字服务有限公司\n签约服务公司：虚拟第肆组·蓝芜数字服务有限公司\n付款单位：合成组织\n返回上一页",
+      "channel_state": "NONE",
+      "relation_state": "DISPLAY_MATCH",
+      "privacy_flag": false,
+      "privacy_state": "NOT_OBSERVED",
+      "group": "choice_widgets"
+    },
+    {
+      "id": "R20-145",
+      "text": "支 付 渠 道｜微信支 付（待选）\n—\n隐私信息页面只留局部轮廓，无法识别标识。\n—\n主体明细\n协议服务企业：虚拟第贰组·桦茵数字服务有限公司\n当前收款商家：虚拟第叁组·梧堤信息技术有限公司\n同一页面称代理代收，又称绝非代收，无法确定",
+      "channel_state": "OFFERED",
+      "relation_state": "UNKNOWN",
+      "privacy_flag": false,
+      "privacy_state": "UNKNOWN",
+      "group": "ocr_layout"
+    },
+    {
+      "id": "R20-146",
+      "text": "请仔细阅读条款。 ｜ 收钱单位：虚拟第肆组·芙岸信息技术有限公司\n签约服务公司：虚拟第叁组·莳舟数字服务有限公司\n收款说明：当前由收钱单位代为收款 ｜ PayPal〔已选〕／信用卡〔已选〕；同一笔仅能选择一个",
+      "channel_state": "UNCERTAIN",
+      "relation_state": "THIRD_PARTY_CLAIM",
+      "privacy_flag": false,
+      "privacy_state": "NOT_OBSERVED",
+      "group": "choice_widgets"
+    },
+    {
+      "id": "R20-147",
+      "text": "当前账单结算工具未提供，本页非收银台\n—\n个人联系电话：00000000000\n—\n会员服务合同提供者：虚拟第肆组·潆汀数字服务有限公司；本单付款单位：虚拟第壹组·绛泥信息技术有限公司；本单收款方没有显示",
+      "channel_state": "NONE",
+      "relation_state": "UNKNOWN",
+      "privacy_flag": true,
+      "privacy_state": "PRESENT",
+      "group": "receipt_fields"
+    },
+    {
+      "id": "R20-148",
+      "text": "订单预览｜可选 Apple Pay\n—\n证件编号：[全遮蔽]\n—\n会员服务合同提供者：虚拟第贰组·瑾苹数字服务有限公司；本单付款单位：虚拟第叁组·橘柯信息技术有限公司；本单收款方没有显示",
+      "channel_state": "OFFERED",
+      "relation_state": "UNKNOWN",
+      "privacy_flag": true,
+      "privacy_state": "PRESENT",
+      "group": "receipt_fields"
+    },
+    {
+      "id": "R20-149",
+      "text": "私人储蓄卡号码：[合成占位]\n可用支忖渠道：銀聯雲閃付（待选）\n合同公司名／虚拟第贰组·薇橙数字服务有限公司 或 虚拟第叁组·霭兰信息技术有限公司（未确定）\n收款商户名称／虚拟第叁组·霭兰信息技术有限公司",
+      "channel_state": "OFFERED",
+      "relation_state": "UNKNOWN",
+      "privacy_flag": true,
+      "privacy_state": "PRESENT",
+      "group": "ocr_layout"
+    },
+    {
+      "id": "R20-150",
+      "text": "Personal ID: [masked] ｜ 合同签约公司（售方）\n虚拟第叁组·芦蓝数字服务有限公司\n入账单位（本单）\n虚拟第叁组·芦蓝数字服务有限公司 ｜ Checkout type (current): n/a; original cropped",
+      "channel_state": "UNCERTAIN",
+      "relation_state": "DISPLAY_MATCH",
+      "privacy_flag": true,
+      "privacy_state": "PRESENT",
+      "group": "bilingual"
+    },
+    {
+      "id": "R20-151",
+      "text": "Method for this invoice: unknown\n合同签约公司（售方）\n虚拟第叁组·梧沙数字服务有限公司\n入账单位（本单）\n虚拟第肆组·鹤穗信息技术有限公司\n备注：后者代收本次费用\n手机号：000-0000-0000",
+      "channel_state": "UNCERTAIN",
+      "relation_state": "THIRD_PARTY_CLAIM",
+      "privacy_flag": true,
+      "privacy_state": "PRESENT",
+      "group": "bilingual"
+    },
+    {
+      "id": "R20-152",
+      "text": "UnionPay logo in advertisement only\n—\nPersonal ID: [masked]\n—\n合同签约公司（售方）\n虚拟第肆组·芦蓝数字服务有限公司\n入账单位（本单）\n虚拟第壹组·藕阶信息技术有限公司",
+      "channel_state": "NONE",
+      "relation_state": "DISPLAY_MISMATCH",
+      "privacy_flag": true,
+      "privacy_state": "PRESENT",
+      "group": "bilingual"
+    },
+    {
+      "id": "R20-153",
+      "text": "私人电子邮箱：fiction@example.invalid ｜ 【服务约定】主体（供应方）：虚拟第肆组·鹤穗数字服务有限公司\n【结算摘要】款项接收商户：虚拟第肆组·鹤穗数字服务有限公司 ｜ 本订单禁止使用微信支付",
+      "channel_state": "NONE",
+      "relation_state": "DISPLAY_MATCH",
+      "privacy_flag": true,
+      "privacy_state": "PRESENT",
+      "group": "choice_widgets"
+    },
+    {
+      "id": "R20-154",
+      "text": "Contracting service provider: 虚拟第肆组·绛泥数字服务有限公司\nPayee entity: 虚拟第肆组·绛泥数字服务有限公司\n···\n历史记录显示银行卡；当前页面仅浏览\n···\n支付验证代码：******",
+      "channel_state": "NONE",
+      "relation_state": "DISPLAY_MATCH",
+      "privacy_flag": true,
+      "privacy_state": "PRESENT",
+      "group": "scope_history"
+    },
+    {
+      "id": "R20-155",
+      "text": "个人登录密钥：[隐藏]\n结算选择框：☐ 银联　☐ 银行卡\n【会员品牌】虚拟第贰组·熹桥数字服务有限公司\n【结算摘要】款项接收商户：虚拟第叁组·稻蔻信息技术有限公司\n【服务合同】主体不明",
+      "channel_state": "OFFERED",
+      "relation_state": "UNKNOWN",
+      "privacy_flag": true,
+      "privacy_state": "PRESENT",
+      "group": "choice_widgets"
+    },
+    {
+      "id": "R20-156",
+      "text": "本单支忖渠道：銀??付\n合同公司名／虚拟第叁组·薇橙数字服务有限公司\n收款商户名称／虚拟第叁组·薇橙数字服务有限公司\n私人储蓄卡号码：[合成占位]",
+      "channel_state": "UNCERTAIN",
+      "relation_state": "DISPLAY_MATCH",
+      "privacy_flag": true,
+      "privacy_state": "PRESENT",
+      "group": "ocr_layout"
+    },
+    {
+      "id": "R20-157",
+      "text": "合同签约公司（售方）\n虚拟第肆组·丹樾数字服务有限公司\n入账单位（本单）\n虚拟第肆组·丹樾数字服务有限公司\n···\nCurrent page excludes Apple Pay\n···\nPayment password: [redacted]",
+      "channel_state": "NONE",
+      "relation_state": "DISPLAY_MATCH",
+      "privacy_flag": true,
+      "privacy_state": "PRESENT",
+      "group": "bilingual"
+    },
+    {
+      "id": "R20-158",
+      "text": "微 信 支 付 优 惠 活 动（广告）\n合同公司名／虚拟第肆组·澜鹤数字服务有限公司\n收款商户名称／虚拟第壹组·白棕信息技术有限公司\n本单由第三方收款商户代扣会员费用（页面声称）\n会员绑定手机号：[未显示具体值]",
+      "channel_state": "NONE",
+      "relation_state": "THIRD_PARTY_CLAIM",
+      "privacy_flag": true,
+      "privacy_state": "PRESENT",
+      "group": "ocr_layout"
+    },
+    {
+      "id": "R20-159",
+      "text": "会 员 合 同 服 务 方：虚拟第肆组·桑棉数字服务有限公司\n收 款 方：虚拟第壹组·菱灯信息技术有限公司\n\n资料栏缺损，私密信息字段标识模糊不清。\n\n前次由 App Store 购买，本页只介绍既有权益",
+      "channel_state": "NONE",
+      "relation_state": "DISPLAY_MISMATCH",
+      "privacy_flag": false,
+      "privacy_state": "UNKNOWN",
+      "group": "scope_history"
+    },
+    {
+      "id": "R20-160",
+      "text": "请仔细阅读条款。 ｜ 收钱单位：虚拟第贰组·澜鹤信息技术有限公司\n签约服务公司：虚拟第壹组·砂蒲数字服务有限公司\n收款说明：当前由收钱单位代为收款 ｜ 微信支付(当前选项)\n支付宝(备用)",
+      "channel_state": "SELECTED",
+      "relation_state": "THIRD_PARTY_CLAIM",
+      "privacy_flag": false,
+      "privacy_state": "NOT_OBSERVED",
+      "group": "choice_widgets"
+    },
+    {
+      "id": "R20-161",
+      "text": "微信支付(候选)\n支付宝(候选)\n—\n切勿公开支付密码。\n—\n收钱单位：虚拟第叁组·澜鹤信息技术有限公司\n签约服务公司：虚拟第贰组·砂蒲数字服务有限公司\n同一笔收钱单位又列为虚拟第贰组·砂蒲数字服务有限公司，字段冲突",
+      "channel_state": "OFFERED",
+      "relation_state": "UNKNOWN",
+      "privacy_flag": false,
+      "privacy_state": "NOT_OBSERVED",
+      "group": "choice_widgets"
+    },
+    {
+      "id": "R20-162",
+      "text": "请仔细阅读条款。 ｜ 收款单位：虚拟第肆组·苒缨数字服务有限公司 ｜付款单位：虚拟第壹组·石槐信息技术有限公司 ｜服务合同签署方（提供商）：虚拟第肆组·苒缨数字服务有限公司 ｜ App Store billing tutorial; no actual checkout",
+      "channel_state": "NONE",
+      "relation_state": "DISPLAY_MATCH",
+      "privacy_flag": false,
+      "privacy_state": "NOT_OBSERVED",
+      "group": "bilingual"
+    },
+    {
+      "id": "R20-163",
+      "text": "结算选项 / billing option: App Store（未选）\n协议主体：虚拟第贰组·苒缨数字服务有限公司；当前收款单位：虚拟第叁组·石槐信息技术有限公司；声明当前存在代理收款关系，但未核实\n请不要向他人透露任何验证码。",
+      "channel_state": "OFFERED",
+      "relation_state": "THIRD_PARTY_CLAIM",
+      "privacy_flag": false,
+      "privacy_state": "NOT_OBSERVED",
+      "group": "bilingual"
+    },
+    {
+      "id": "R20-164",
+      "text": "合同服务提供商：虚拟第肆组·芙岸数字服务有限公司\n过往账单收款单位：虚拟第壹组·瑾苹信息技术有限公司\n本订单收款单位：虚拟第肆组·芙岸数字服务有限公司\n···\n说明禁止个人银行转账；本页是咨询页\n···\n资料阅读页",
+      "channel_state": "NONE",
+      "relation_state": "DISPLAY_MATCH",
+      "privacy_flag": false,
+      "privacy_state": "NOT_OBSERVED",
+      "group": "mixed_context"
+    },
+    {
+      "id": "R20-165",
+      "text": "主体明细\n协议服务企业：虚拟第叁组·桦茵数字服务有限公司\n当前收款商家：虚拟第叁组·桦茵数字服务有限公司\n···\n支 付 渠 道｜？？？\n···\n隐私信息页面只留局部轮廓，无法识别标识。",
+      "channel_state": "UNCERTAIN",
+      "relation_state": "DISPLAY_MATCH",
+      "privacy_flag": false,
+      "privacy_state": "UNKNOWN",
+      "group": "ocr_layout"
+    },
+    {
+      "id": "R20-166",
+      "text": "隐私信息页面只留局部轮廓，无法识别标识。 ｜ 主体明细\n协议服务企业：虚拟第壹组·桦茵数字服务有限公司\n当前收款商家：虚拟第贰组·梧堤信息技术有限公司\n委托代收声明：存在于页面，授权真伪未知 ｜ 支 付 渠 道｜微信支 付（本单）",
+      "channel_state": "SELECTED",
+      "relation_state": "THIRD_PARTY_CLAIM",
+      "privacy_flag": false,
+      "privacy_state": "UNKNOWN",
+      "group": "ocr_layout"
+    },
+    {
+      "id": "R20-167",
+      "text": "Personal phone number: [masked]\nPayment method chosen = WeChat Pay\n合同签约公司（售方）\n虚拟第壹组·菱灯数字服务有限公司\n入账单位字段被截断\n付款单位：虚拟第贰组·莳舟信息技术有限公司",
+      "channel_state": "SELECTED",
+      "relation_state": "UNKNOWN",
+      "privacy_flag": true,
+      "privacy_state": "PRESENT",
+      "group": "bilingual"
+    },
+    {
+      "id": "R20-168",
+      "text": "新闻标题：支付宝和 Google Pay 支付资讯\n—\n合同服务提供商：虚拟第肆组·芍梢数字服务有限公司\n过往账单收款单位：虚拟第肆组·芍梢数字服务有限公司\n本订单收款单位：虚拟第壹组·绘苔信息技术有限公司",
+      "channel_state": "NONE",
+      "relation_state": "DISPLAY_MISMATCH",
+      "privacy_flag": false,
+      "privacy_state": "NOT_OBSERVED",
+      "group": "mixed_context"
+    },
+    {
+      "id": "R20-169",
+      "text": "用户手机：[全遮蔽] ｜ 会员服务合同提供者：虚拟第贰组·绘苔数字服务有限公司；本单收款方：虚拟第贰组·绘苔数字服务有限公司 ｜ 本单可提供银联云闪付选项",
+      "channel_state": "OFFERED",
+      "relation_state": "DISPLAY_MATCH",
+      "privacy_flag": true,
+      "privacy_state": "PRESENT",
+      "group": "receipt_fields"
+    },
+    {
+      "id": "R20-170",
+      "text": "前次由 App Store 购买，本次结算工具文字模糊\n会 员 合 同 服 务 方：虚拟第叁组·桑棉数字服务有限公司\n收 款 方：虚拟第叁组·桑棉数字服务有限公司\n资料栏缺损，私密信息字段标识模糊不清。",
+      "channel_state": "UNCERTAIN",
+      "relation_state": "DISPLAY_MATCH",
+      "privacy_flag": false,
+      "privacy_state": "UNKNOWN",
+      "group": "scope_history"
+    },
+    {
+      "id": "R20-171",
+      "text": "身 份 证 件 号：[已屏蔽]\n本单确认银联；本单同一付款信息栏却称银联已禁用\n合同经营主体：虚拟第叁组·麟葵数字服务有限公司\n交易收款主体：虚拟第肆组·蕨藤信息技术有限公司\n页面称是两个名称的别名但关系尚待确认",
+      "channel_state": "UNCERTAIN",
+      "relation_state": "UNKNOWN",
+      "privacy_flag": true,
+      "privacy_state": "PRESENT",
+      "group": "mixed_context"
+    },
+    {
+      "id": "R20-172",
+      "text": "过去可用 PayPal（历史功能说明）\n—\n个 人 账 号：SYNTH-USER-000\n—\nContracting service provider: 虚拟第肆组·石槐数字服务有限公司\nPayee entity: 虚拟第壹组·槐瀑信息技术有限公司",
+      "channel_state": "NONE",
+      "relation_state": "DISPLAY_MISMATCH",
+      "privacy_flag": true,
+      "privacy_state": "PRESENT",
+      "group": "scope_history"
+    },
+    {
+      "id": "R20-173",
+      "text": "资料栏缺损，私密信息字段标识模糊不清。\n前次由 App Store 购买，本次可用 Google Play 结算\n会 员 合 同 服 务 方：虚拟第贰组·桑棉数字服务有限公司\n收 款 方：字迹重叠不可辨认",
+      "channel_state": "OFFERED",
+      "relation_state": "UNKNOWN",
+      "privacy_flag": false,
+      "privacy_state": "UNKNOWN",
+      "group": "scope_history"
+    },
+    {
+      "id": "R20-174",
+      "text": "主体明细\n协议服务企业：虚拟第贰组·萤岸数字服务有限公司\n当前收款商家：虚拟第叁组·桂霜信息技术有限公司\n\nOCR备注：个人资料字段边界不完整，无法确认其内容。\n\n收银方式\n【候选】支付宝",
+      "channel_state": "OFFERED",
+      "relation_state": "DISPLAY_MISMATCH",
+      "privacy_flag": false,
+      "privacy_state": "UNKNOWN",
+      "group": "ocr_layout"
+    },
+    {
+      "id": "R20-175",
+      "text": "合同服务提供商（另一订单）：虚拟第肆组·珑酥数字服务有限公司\n本订单收款单位：虚拟第壹组·苒缨信息技术有限公司\n缺少本合同对应主体\n\n付款前请谨慎核查。\n\n本页展示支付宝及微信支付广告，不是支付选项",
+      "channel_state": "NONE",
+      "relation_state": "UNKNOWN",
+      "privacy_flag": false,
+      "privacy_state": "NOT_OBSERVED",
+      "group": "mixed_context"
+    },
+    {
+      "id": "R20-176",
+      "text": "付款工具：支付宝。另有广告：Google Pay。\n合同服务提供商：虚拟第壹组·芍梢数字服务有限公司\n本订单收款单位：虚拟第贰组·绘苔信息技术有限公司\n过去直接收款；当前声明收款单位系代服务方代收\n返回上一页",
+      "channel_state": "SELECTED",
+      "relation_state": "THIRD_PARTY_CLAIM",
+      "privacy_flag": false,
+      "privacy_state": "NOT_OBSERVED",
+      "group": "mixed_context"
+    },
+    {
+      "id": "R20-177",
+      "text": "本次支付宝停用，可选择微信支付\n—\n个 人 电 子 邮 箱：[已隐藏]\n—\n合同经营主体：虚拟第贰组·黛峤数字服务有限公司\n交易收款主体：虚拟第叁组·砾榆信息技术有限公司\n页面称是两个名称的别名但关系尚待确认",
+      "channel_state": "OFFERED",
+      "relation_state": "UNKNOWN",
+      "privacy_flag": true,
+      "privacy_state": "PRESENT",
+      "group": "mixed_context"
+    },
+    {
+      "id": "R20-178",
+      "text": "证件编号：[全遮蔽]\n订单预览｜该页面只显示会员期限\n会员服务合同提供者：虚拟第肆组·瑾苹数字服务有限公司；本单收款方：虚拟第壹组·橘柯信息技术有限公司",
+      "channel_state": "NONE",
+      "relation_state": "DISPLAY_MISMATCH",
+      "privacy_flag": true,
+      "privacy_state": "PRESENT",
+      "group": "receipt_fields"
+    },
+    {
+      "id": "R20-179",
+      "text": "Contracting service provider: not readable\nPayee entity: 虚拟第叁组·槐瀑信息技术有限公司\nPayer organization: 虚拟第贰组·石槐数字服务有限公司\n\n个 人 账 号：SYNTH-USER-000\n\n过去使用 PayPal；本次 Google Pay 可用",
+      "channel_state": "OFFERED",
+      "relation_state": "UNKNOWN",
+      "privacy_flag": true,
+      "privacy_state": "PRESENT",
+      "group": "scope_history"
+    },
+    {
+      "id": "R20-180",
+      "text": "Personal phone number: [masked] ｜ 合同签约公司（售方）\n虚拟第肆组·菱灯数字服务有限公司\n入账单位（本单）\n虚拟第壹组·莳舟信息技术有限公司\n备注：后者代收本次费用 ｜ Payment not accepted: WeChat Pay",
+      "channel_state": "NONE",
+      "relation_state": "THIRD_PARTY_CLAIM",
+      "privacy_flag": true,
+      "privacy_state": "PRESENT",
+      "group": "bilingual"
+    },
+    {
+      "id": "R20-181",
+      "text": "本单所用方式：待识别\n协议签约单位＝虚拟第叁组·白棕数字服务有限公司\n实际收款单位＝虚拟第肆组·青稗信息技术有限公司\n本单说明：收款方为受托代收商户\n源截图个人资料区域未完整保存，无法判断是否出现敏感字段。",
+      "channel_state": "UNCERTAIN",
+      "relation_state": "THIRD_PARTY_CLAIM",
+      "privacy_flag": false,
+      "privacy_state": "UNKNOWN",
+      "group": "receipt_fields"
+    },
+    {
+      "id": "R20-182",
+      "text": "Contracting service provider: 虚拟第壹组·杳青数字服务有限公司\nPayee entity: 虚拟第壹组·杳青数字服务有限公司\n···\n上一期付款方式支付宝；本期使用银联\n···\n家庭住址：[仅合成占位]",
+      "channel_state": "SELECTED",
+      "relation_state": "DISPLAY_MATCH",
+      "privacy_flag": true,
+      "privacy_state": "PRESENT",
+      "group": "scope_history"
+    },
+    {
+      "id": "R20-183",
+      "text": "本页面无需扣款，展示免费服务\n会员服务合同提供者：虚拟第肆组·雁瓦数字服务有限公司；本单收款方：虚拟第肆组·雁瓦数字服务有限公司\n银行卡卡号：0000 0000 0000 0000",
+      "channel_state": "NONE",
+      "relation_state": "DISPLAY_MATCH",
+      "privacy_flag": true,
+      "privacy_state": "PRESENT",
+      "group": "receipt_fields"
+    },
+    {
+      "id": "R20-184",
+      "text": "合同服务提供商（另一订单）：虚拟第贰组·芍梢数字服务有限公司\n本订单收款单位：虚拟第叁组·绘苔信息技术有限公司\n缺少本合同对应主体\n\n付款前请谨慎核查。\n\n支持支付宝结算。另有广告：Google Pay。",
+      "channel_state": "OFFERED",
+      "relation_state": "UNKNOWN",
+      "privacy_flag": false,
+      "privacy_state": "NOT_OBSERVED",
+      "group": "mixed_context"
+    },
+    {
+      "id": "R20-185",
+      "text": "个 人 联 系 电 话：000****0000 ｜ Contracting service provider: 虚拟第肆组·琉檐数字服务有限公司\nPayee entity: 虚拟第壹组·萤岸信息技术有限公司\nCurrent order claims payee collects on behalf of provider. ｜ 旧订单收据：微信支付；没有新订单",
+      "channel_state": "NONE",
+      "relation_state": "THIRD_PARTY_CLAIM",
+      "privacy_flag": true,
+      "privacy_state": "PRESENT",
+      "group": "scope_history"
+    },
+    {
+      "id": "R20-186",
+      "text": "合同公司名／虚拟第壹组·薇橙数字服务有限公司\n收款商户名称／虚拟第贰组·霭兰信息技术有限公司\n本单由第三方收款商户代扣会员费用（页面声称）\n···\n本单支忖渠道：銀聯雲閃付\n···\n私人储蓄卡号码：[合成占位]",
+      "channel_state": "SELECTED",
+      "relation_state": "THIRD_PARTY_CLAIM",
+      "privacy_flag": true,
+      "privacy_state": "PRESENT",
+      "group": "ocr_layout"
+    },
+    {
+      "id": "R20-187",
+      "text": "页面相关资料区被遮挡，是否显示隐私字段不清楚。 ｜ 协议签约单位＝虚拟第叁组·樟麓数字服务有限公司\n实际收款单位＝虚拟第叁组·樟麓数字服务有限公司 ｜ 本单购买渠道：未能辨认",
+      "channel_state": "UNCERTAIN",
+      "relation_state": "DISPLAY_MATCH",
+      "privacy_flag": false,
+      "privacy_state": "UNKNOWN",
+      "group": "receipt_fields"
+    },
+    {
+      "id": "R20-188",
+      "text": "【服务约定】主体（供应方）：虚拟第壹组·熹桥数字服务有限公司\n【结算摘要】款项接收商户：虚拟第贰组·稻蔻信息技术有限公司\n【声明】后者代表前者收取本单费用\n···\n选择框：☐ 银联　☑ 银行卡\n···\n个人登录密钥：[隐藏]",
+      "channel_state": "SELECTED",
+      "relation_state": "THIRD_PARTY_CLAIM",
+      "privacy_flag": true,
+      "privacy_state": "PRESENT",
+      "group": "choice_widgets"
+    },
+    {
+      "id": "R20-189",
+      "text": "过去可用 PayPal；本次选定 Google Pay\nContracting service provider: 虚拟第壹组·石槐数字服务有限公司\nPayee entity: 虚拟第贰组·槐瀑信息技术有限公司\nCurrent order claims payee collects on behalf of provider.\n个 人 账 号：SYNTH-USER-000",
+      "channel_state": "SELECTED",
+      "relation_state": "THIRD_PARTY_CLAIM",
+      "privacy_flag": true,
+      "privacy_state": "PRESENT",
+      "group": "scope_history"
+    },
+    {
+      "id": "R20-190",
+      "text": "协议签约单位＝未辨认\n实际收款单位＝虚拟第叁组·薄柘信息技术有限公司\n\n页面相关资料区被遮挡，是否显示隐私字段不清楚。\n\n当前收银台支持 PayPal",
+      "channel_state": "OFFERED",
+      "relation_state": "UNKNOWN",
+      "privacy_flag": false,
+      "privacy_state": "UNKNOWN",
+      "group": "receipt_fields"
+    },
+    {
+      "id": "R20-191",
+      "text": "当 前 可 选 付 款 方 式 ： 支 付 宝\n—\n持卡人姓名：[虚构姓名]\n—\n合同公司名／虚拟第贰组·禾晴数字服务有限公司\n收款商户名称／虚拟第叁组·雁瓦信息技术有限公司",
+      "channel_state": "OFFERED",
+      "relation_state": "DISPLAY_MISMATCH",
+      "privacy_flag": true,
+      "privacy_state": "PRESENT",
+      "group": "ocr_layout"
+    },
+    {
+      "id": "R20-192",
+      "text": "收钱单位：虚拟第叁组·砂蒲数字服务有限公司\n签约服务公司：虚拟第叁组·砂蒲数字服务有限公司\n付款单位：合成组织\n···\n微信支付(当前选项?)\n支付宝(当前选项?)\n···\n浏览说明",
+      "channel_state": "UNCERTAIN",
+      "relation_state": "DISPLAY_MATCH",
+      "privacy_flag": false,
+      "privacy_state": "NOT_OBSERVED",
+      "group": "choice_widgets"
+    }
+  ]
+}
