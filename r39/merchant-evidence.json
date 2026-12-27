@@ -1,0 +1,259 @@
+{
+  "dateCN": "2026-12-27",
+  "purpose": "被动核对。以下为可追溯数据索引，不转载投诉原文，不保存账号、订单或个人资料。涉诉额为页面字段，金额不得累加为实付。",
+  "parent": "../r38/merchant-evidence.json",
+  "profile": "https://tousu.sina.com.cn/company/view/?couid=1005231",
+  "profileMeaning": "本轮逐一点击四个投诉对象，均到达此档案。3月两单起初未匹配，3月18日同时分配，归档平台可事后指定处理对象。",
+  "targets": [
+    {
+      "id": "17402534798",
+      "url": "https://tousu.sina.com.cn/complaint/view/17402534798?sld=ed2c1ed108ffe429f14bb8e53948e857",
+      "posted": "2026-10-28 06:39:30",
+      "assigned": "2026-10-28 09:39:55",
+      "grade": "C",
+      "claimCNY": 67,
+      "scope": "约6时为用户自述场景，付费送礼、联系方式和见面承诺。未见渠道和逐笔收款。",
+      "profile": "1005231",
+      "merchant": "UNKNOWN",
+      "paidOn": null,
+      "verifiedChannel": null
+    },
+    {
+      "id": "17403544812",
+      "url": "https://gd.tousu.sina.com.cn/complaint/view/17403544812/?sld=7fdde2e12d36495a058287717256eb61",
+      "posted": "2026-12-15 22:44:58",
+      "assigned": "2026-12-15 22:58:48",
+      "grade": "C",
+      "claimCNY": 475,
+      "scope": "标题指聊天诱导充值，发起节点之后直接进入声明。不能用搜索摘要填补时间或承诺。",
+      "profile": "1005231",
+      "merchant": "UNKNOWN",
+      "paidOn": null,
+      "verifiedChannel": null
+    }
+  ],
+  "sameEvent": {
+    "personal": "17403544812",
+    "group": "G17403544812",
+    "url": "https://gd.tousu.sina.com.cn/grp_comp/view/G17403544812",
+    "posted": "2026-12-15 22:44:58",
+    "basis": "同一详情页给出的集体入口、同题同秒、量1。个人处理中，集体已关闭。不可推断退款。",
+    "increment": 0
+  },
+  "additionalHistorical": [
+    {
+      "id": "17394437469",
+      "posted": "2026-03-12 16:04:50",
+      "assigned": "2026-03-18 14:24:02",
+      "claimCNY": 165,
+      "limit": "标题及正文指宿迁时讯，平台起初未匹配",
+      "url": "https://tousu.sina.com.cn/complaint/view/17394437469?sld=8d4819b123375cbd525c81a4ebc39836",
+      "profile": "1005231",
+      "grade": "C",
+      "assessment": {
+        "merchant": "UNKNOWN",
+        "inWindow": null,
+        "contract": "UNKNOWN",
+        "entrustedCollection": "UNKNOWN",
+        "billingHost": "UNKNOWN",
+        "ultimateBeneficiary": "UNKNOWN",
+        "fraudVerdict": "UNKNOWN",
+        "paymentClearance": false,
+        "missing": [
+          "source",
+          "samePayment",
+          "successfulPayment",
+          "paymentDay",
+          "channel",
+          "singlePaidAmount",
+          "product",
+          "merchantLegalName",
+          "merchantRole",
+          "conflictCheck"
+        ]
+      }
+    },
+    {
+      "id": "17394505723",
+      "posted": "2026-03-14 11:42:42",
+      "assigned": "2026-03-18 14:24:02",
+      "claimCNY": 327,
+      "limit": "标题指宿迁时讯，平台起初未匹配",
+      "url": "https://tousu.sina.com.cn/complaint/view/17394505723?sld=1415960d4b235a3470d9a067a8ba0cb0",
+      "profile": "1005231",
+      "grade": "C",
+      "assessment": {
+        "merchant": "UNKNOWN",
+        "inWindow": null,
+        "contract": "UNKNOWN",
+        "entrustedCollection": "UNKNOWN",
+        "billingHost": "UNKNOWN",
+        "ultimateBeneficiary": "UNKNOWN",
+        "fraudVerdict": "UNKNOWN",
+        "paymentClearance": false,
+        "missing": [
+          "source",
+          "samePayment",
+          "successfulPayment",
+          "paymentDay",
+          "channel",
+          "singlePaidAmount",
+          "product",
+          "merchantLegalName",
+          "merchantRole",
+          "conflictCheck"
+        ]
+      }
+    },
+    {
+      "id": "17396750519",
+      "posted": "2026-05-03 18:35:24",
+      "assigned": "2026-05-03 20:08:17",
+      "claimCNY": 66,
+      "limit": "标题涉及宿迁齐悦",
+      "url": "https://tousu.sina.com.cn/complaint/view/17396750519?sld=8448b2178cbb8b43fa062594043f28d2",
+      "profile": "1005231",
+      "grade": "C",
+      "assessment": {
+        "merchant": "UNKNOWN",
+        "inWindow": null,
+        "contract": "UNKNOWN",
+        "entrustedCollection": "UNKNOWN",
+        "billingHost": "UNKNOWN",
+        "ultimateBeneficiary": "UNKNOWN",
+        "fraudVerdict": "UNKNOWN",
+        "paymentClearance": false,
+        "missing": [
+          "source",
+          "samePayment",
+          "successfulPayment",
+          "paymentDay",
+          "channel",
+          "singlePaidAmount",
+          "product",
+          "merchantLegalName",
+          "merchantRole",
+          "conflictCheck"
+        ]
+      }
+    },
+    {
+      "id": "17399662865",
+      "posted": "2026-07-11 17:42:35",
+      "assigned": "2026-07-11 18:08:24",
+      "claimCNY": 1847,
+      "limit": "投诉人将甜甜派对和甜丸并列，不能由此合并两应用",
+      "url": "https://hb.tousu.sina.com.cn/complaint/view/17399662865/?sld=3bd0c34456ed89cb9b27b9de7bafdf0c",
+      "profile": "1005231",
+      "grade": "C",
+      "assessment": {
+        "merchant": "UNKNOWN",
+        "inWindow": null,
+        "contract": "UNKNOWN",
+        "entrustedCollection": "UNKNOWN",
+        "billingHost": "UNKNOWN",
+        "ultimateBeneficiary": "UNKNOWN",
+        "fraudVerdict": "UNKNOWN",
+        "paymentClearance": false,
+        "missing": [
+          "source",
+          "samePayment",
+          "successfulPayment",
+          "paymentDay",
+          "channel",
+          "singlePaidAmount",
+          "product",
+          "merchantLegalName",
+          "merchantRole",
+          "conflictCheck"
+        ]
+      }
+    }
+  ],
+  "gateInputs": {
+    "sourceKind": "COMPLAINT",
+    "samePayment": null,
+    "event": "COMPLAINT",
+    "paidOn": null,
+    "channel": "UNKNOWN",
+    "amountBasis": "CLAIM_TOTAL",
+    "productBound": null,
+    "role": "COMPLAINT_PROFILE",
+    "hasMerchantName": null,
+    "subMerchantBound": null,
+    "contractBound": null,
+    "agencyMandateBound": null,
+    "checkoutHostBound": null,
+    "conflict": null
+  },
+  "stores": [
+    {
+      "store": "小米",
+      "url": "https://app.mi.com/details?id=com.shihao.sweet",
+      "title": "甜丸",
+      "appId": 1620019,
+      "package": "com.shihao.sweet",
+      "version": "3.0.1",
+      "updated": "2026-11-20",
+      "developer": "源飞网络科技（广州）有限公司",
+      "operator": null,
+      "visiblePolicyHost": "h5[.]sqqy168[.]com"
+    },
+    {
+      "store": "应用宝",
+      "url": "https://sj.qq.com/appdetail/com.shihao.sweet",
+      "title": "甜丸",
+      "package": "com.shihao.sweet",
+      "version": "3.0.2",
+      "updated": "2026-12-04",
+      "developer": "宿迁泽迈科技有限公司",
+      "operator": "宿迁泽迈科技有限公司",
+      "visiblePolicyHost": "h5[.]sqqy168[.]com"
+    },
+    {
+      "store": "小米",
+      "url": "https://app.mi.com/details?id=com.qiyue.mimi",
+      "title": "甜甜派对",
+      "appId": 1618746,
+      "package": "com.qiyue.mimi",
+      "version": "3.0.1",
+      "updated": "2026-11-17",
+      "developer": "宿迁齐悦网络科技有限公司",
+      "operator": null,
+      "visiblePolicyHost": "h5[.]sqqy168[.]com"
+    },
+    {
+      "store": "应用宝",
+      "url": "https://sj.qq.com/appdetail/com.qiyue.mimi",
+      "title": "甜甜派对",
+      "package": "com.qiyue.mimi",
+      "version": "2.9.0",
+      "updated": "2026-08-26",
+      "developer": "宿迁齐悦网络科技有限公司",
+      "operator": "宿迁齐悦网络科技有限公司",
+      "visiblePolicyHost": "cftweb[.]3g[.]qq[.]com",
+      "note": "较早商店快照，仅显示跳转入口，未跟进。"
+    }
+  ],
+  "quality": "优先使用直读应用商店详情。搜索摘要中两个小米条目仍显示9月22日2.9.5和8月26日2.9.0，不能混成同一日观察。两条小米详情均标维护中，未实测可下载、可注册或仍收费。仅记录不同包的隐私政策链接主机文字，不访问目标，未核同一路径、控制权或收银台。",
+  "search": "检索付款方、账单商户、支付回单、会员合同、工商与备案、政府部门通告、应用商店和公开投诉。无同笔公开结算证据。R37/R38 备案、许可背景保留。",
+  "finding": "同档案、多种投诉人归因；不同包、相同政策链接主机；同包、不同渠道主体字段。只支持关联线索 C，无法确定更名、变更、代收、冒用或同一控制。A/B级涉诈结论均未建立。",
+  "unresolved": {
+    "legalMerchant": "UNKNOWN",
+    "subMerchant": "UNKNOWN",
+    "paymentDate": "UNKNOWN",
+    "amountPaid": "UNKNOWN",
+    "channel": "UNKNOWN",
+    "beneficiary": "UNKNOWN",
+    "productBoundToComplaint": "UNKNOWN",
+    "billingDomain": "UNKNOWN",
+    "contractAtTime": "UNKNOWN",
+    "agency": "UNKNOWN",
+    "control": "UNKNOWN",
+    "registrationChange": "UNKNOWN",
+    "fraudVerdict": "UNKNOWN",
+    "recentPayments": "UNKNOWN",
+    "continuedBilling": "UNKNOWN"
+  },
+  "safety": "未访问产品站、隐私政策或支付地址，未主动查询订单。不得将名单缺席当作安全。"
+}

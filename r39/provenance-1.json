@@ -1,0 +1,27 @@
+{
+  "external": {
+    "r391-pairs/input.json": {
+      "ref": "71328b0655b376010446ec62eed6bcfb402f94f0",
+      "sha256": "f5f244b9ec7d04f5aa195d8a4187b9fd9b5d9c024419ba17fa4e786687b2bc49",
+      "blob": "1be3eca3ba7f796da097edeb313030ae36982d40"
+    },
+    "r391-pairs/key.json": {
+      "ref": "da681ed1fefc44bf334f725224a3d6d06eff58fa",
+      "sha256": "85a7bf5d46675b8d1186ad51691f9de0b5d1983e042c2dbc235c7f064c16095f",
+      "blob": "6e6ad2f2a8f4bb6905213ea539ca0c36ae6ff096"
+    }
+  },
+  "branch": "research/r391-pairs-20261227",
+  "freeze": "394dd96a95e57ce4e6125aa081e2af0ac58cff1a",
+  "predictions": "840eb23b749a8e0446257194f0554537d3375127",
+  "schema": [
+    "id",
+    "label",
+    "pair",
+    "date",
+    "url",
+    "topic",
+    "limits"
+  ],
+  "source": "均为中文公开材料人工转述，含香港和台湾的地区专项流程，不等同内地支付流程。"
+}
