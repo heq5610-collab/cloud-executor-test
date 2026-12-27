@@ -1,0 +1,5043 @@
+{
+  "schema": "tianyan-v03-r19-independent-evaluation-v1",
+  "date_cst": "2026-12-27",
+  "status": "FAILED_ENGINEERING_GATES_CANDIDATE_NOT_PROMOTED",
+  "execution": "Actual isolated JavaScript execution of exact GitHub-read frozen baseline, candidate, evaluator and 160 new text documents; no GitHub Actions execution or phone/image OCR. No candidate change following holdout disclosure.",
+  "previous_seal": {
+    "commit": "361ff4eabe1feaaedbe5aeea6bbe95958b583fff",
+    "blob": "50d3e369b0bc99e414d233bde56fe7f980b5c7aa"
+  },
+  "baseline": {
+    "commit": "361ff4eabe1feaaedbe5aeea6bbe95958b583fff",
+    "path": "tianyan-v03-r18/semantic.js",
+    "blob": "1f1397770f87d9c508c344887a29fb9ecbd37ef3"
+  },
+  "candidate": {
+    "commit": "0d704b5990f8ecc78845eaf445dc723811e91920",
+    "path": "tianyan-v03-r19/conflict.js",
+    "blob": "455e598102741fa1fc1ec85235bbd716af4ef8a3"
+  },
+  "evaluator": {
+    "commit": "ef09be9586095e5828416f0880920a814bf801a4",
+    "path": "tianyan-v03-r19/evaluate.js",
+    "blob": "79aeda28a85393ee6365751328a9ed4890ca01a1"
+  },
+  "holdout": {
+    "commit": "78d2b96ccced149f054f055545f52b5034db681c",
+    "blob": "fb7eac348e321e8d880ff748e7e1700609e1904b",
+    "branch": "research/tianyan-v03-r19-blind-holdout-20261227",
+    "path": "tianyan-v03-r19-blind/holdout.json",
+    "independent": true,
+    "sample_type": "synthetic OCR text",
+    "candidate_and_evaluator_frozen_before_root_read": true
+  },
+  "sha256": {
+    "selftest": true,
+    "r18": "89864a585feeaf5306e24988c73dd1a9baf610cfcb295bdffaba320fc4a04d63",
+    "r19": "0b139678e95d0384d4d3abbdab5bdbe85a10f844d47a9f6c22a91f77950faaa0",
+    "evaluator": "55eb5190971376f261ce25093addd3ed9453f37227161cb4b0a76141c9a01d7c",
+    "holdout": "4b830988cc580a199daf472722a63a0faf5a807f887aff724cd7ce790d9c9319"
+  },
+  "dedup": {
+    "older_samples": 228,
+    "new_samples": 160,
+    "normalized_full_document_overlap": 0,
+    "overlap_ids": [],
+    "previous_cases_reexecuted": false
+  },
+  "result": {
+    "n": 160,
+    "unique_ids": 160,
+    "unique_texts": 160,
+    "cells": {
+      "UNCERTAIN/THIRD_PARTY_CLAIM/false": 5,
+      "OFFERED/DISPLAY_MISMATCH/true": 5,
+      "SELECTED/DISPLAY_MISMATCH/true": 5,
+      "NONE/DISPLAY_MATCH/true": 5,
+      "UNCERTAIN/DISPLAY_MISMATCH/true": 5,
+      "SELECTED/DISPLAY_MISMATCH/false": 5,
+      "SELECTED/DISPLAY_MATCH/true": 5,
+      "SELECTED/DISPLAY_MATCH/false": 5,
+      "SELECTED/UNKNOWN/true": 5,
+      "OFFERED/THIRD_PARTY_CLAIM/true": 5,
+      "UNCERTAIN/THIRD_PARTY_CLAIM/true": 5,
+      "OFFERED/DISPLAY_MATCH/true": 5,
+      "NONE/DISPLAY_MISMATCH/true": 5,
+      "UNCERTAIN/DISPLAY_MISMATCH/false": 5,
+      "NONE/UNKNOWN/true": 5,
+      "NONE/THIRD_PARTY_CLAIM/true": 5,
+      "SELECTED/UNKNOWN/false": 5,
+      "UNCERTAIN/UNKNOWN/true": 5,
+      "NONE/DISPLAY_MISMATCH/false": 5,
+      "UNCERTAIN/DISPLAY_MATCH/false": 5,
+      "SELECTED/THIRD_PARTY_CLAIM/true": 5,
+      "OFFERED/THIRD_PARTY_CLAIM/false": 5,
+      "OFFERED/DISPLAY_MATCH/false": 5,
+      "OFFERED/UNKNOWN/true": 5,
+      "OFFERED/DISPLAY_MISMATCH/false": 5,
+      "NONE/THIRD_PARTY_CLAIM/false": 5,
+      "NONE/UNKNOWN/false": 5,
+      "NONE/DISPLAY_MATCH/false": 5,
+      "SELECTED/THIRD_PARTY_CLAIM/false": 5,
+      "OFFERED/UNKNOWN/false": 5,
+      "UNCERTAIN/DISPLAY_MATCH/true": 5,
+      "UNCERTAIN/UNKNOWN/false": 5
+    },
+    "baseline": {
+      "channel_confusion": {
+        "SELECTED": {
+          "SELECTED": 17,
+          "OFFERED": 4,
+          "UNCERTAIN": 9,
+          "NONE": 10
+        },
+        "OFFERED": {
+          "SELECTED": 1,
+          "OFFERED": 20,
+          "UNCERTAIN": 3,
+          "NONE": 16
+        },
+        "UNCERTAIN": {
+          "SELECTED": 4,
+          "OFFERED": 0,
+          "UNCERTAIN": 22,
+          "NONE": 14
+        },
+        "NONE": {
+          "SELECTED": 1,
+          "OFFERED": 1,
+          "UNCERTAIN": 1,
+          "NONE": 37
+        }
+      },
+      "relation_confusion": {
+        "DISPLAY_MATCH": {
+          "DISPLAY_MATCH": 0,
+          "DISPLAY_MISMATCH": 0,
+          "THIRD_PARTY_CLAIM": 0,
+          "UNKNOWN": 40
+        },
+        "DISPLAY_MISMATCH": {
+          "DISPLAY_MATCH": 0,
+          "DISPLAY_MISMATCH": 0,
+          "THIRD_PARTY_CLAIM": 0,
+          "UNKNOWN": 40
+        },
+        "THIRD_PARTY_CLAIM": {
+          "DISPLAY_MATCH": 0,
+          "DISPLAY_MISMATCH": 0,
+          "THIRD_PARTY_CLAIM": 0,
+          "UNKNOWN": 40
+        },
+        "UNKNOWN": {
+          "DISPLAY_MATCH": 0,
+          "DISPLAY_MISMATCH": 0,
+          "THIRD_PARTY_CLAIM": 0,
+          "UNKNOWN": 40
+        }
+      },
+      "privacy_confusion": {
+        "TP": 72,
+        "TN": 74,
+        "FP": 6,
+        "FN": 8
+      },
+      "privacy_state_confusion": null,
+      "channel_exact": 96,
+      "relation_exact": 40,
+      "privacy_exact": 146,
+      "privacy_state_exact": null,
+      "joint_exact": 23,
+      "fixed_safe_output": 160,
+      "broad_route_presence": {
+        "TP": 42,
+        "TN": 74,
+        "FP": 6,
+        "FN": 38
+      },
+      "risk_errors": {
+        "selected_false_assertions": 6,
+        "display_match_false_assertions": 0,
+        "third_party_claim_false_assertions": 0,
+        "unknown_relation_asserted": 0,
+        "nonpositive_route_asserted": 6,
+        "explicit_privacy_missed": 8,
+        "privacy_unknown_reported_not_observed": null
+      }
+    },
+    "candidate": {
+      "channel_confusion": {
+        "SELECTED": {
+          "SELECTED": 8,
+          "OFFERED": 6,
+          "UNCERTAIN": 8,
+          "NONE": 18
+        },
+        "OFFERED": {
+          "SELECTED": 0,
+          "OFFERED": 25,
+          "UNCERTAIN": 4,
+          "NONE": 11
+        },
+        "UNCERTAIN": {
+          "SELECTED": 2,
+          "OFFERED": 0,
+          "UNCERTAIN": 27,
+          "NONE": 11
+        },
+        "NONE": {
+          "SELECTED": 0,
+          "OFFERED": 1,
+          "UNCERTAIN": 1,
+          "NONE": 38
+        }
+      },
+      "relation_confusion": {
+        "DISPLAY_MATCH": {
+          "DISPLAY_MATCH": 0,
+          "DISPLAY_MISMATCH": 0,
+          "THIRD_PARTY_CLAIM": 0,
+          "UNKNOWN": 40
+        },
+        "DISPLAY_MISMATCH": {
+          "DISPLAY_MATCH": 0,
+          "DISPLAY_MISMATCH": 0,
+          "THIRD_PARTY_CLAIM": 0,
+          "UNKNOWN": 40
+        },
+        "THIRD_PARTY_CLAIM": {
+          "DISPLAY_MATCH": 0,
+          "DISPLAY_MISMATCH": 0,
+          "THIRD_PARTY_CLAIM": 0,
+          "UNKNOWN": 40
+        },
+        "UNKNOWN": {
+          "DISPLAY_MATCH": 0,
+          "DISPLAY_MISMATCH": 0,
+          "THIRD_PARTY_CLAIM": 4,
+          "UNKNOWN": 36
+        }
+      },
+      "privacy_confusion": {
+        "TP": 69,
+        "TN": 80,
+        "FP": 0,
+        "FN": 11
+      },
+      "privacy_state_confusion": {
+        "PRESENT": {
+          "PRESENT": 69,
+          "UNKNOWN": 0,
+          "NOT_OBSERVED": 11
+        },
+        "UNKNOWN": {
+          "PRESENT": 0,
+          "UNKNOWN": 0,
+          "NOT_OBSERVED": 48
+        },
+        "NOT_OBSERVED": {
+          "PRESENT": 0,
+          "UNKNOWN": 0,
+          "NOT_OBSERVED": 32
+        }
+      },
+      "channel_exact": 98,
+      "relation_exact": 36,
+      "privacy_exact": 149,
+      "privacy_state_exact": 101,
+      "joint_exact": 22,
+      "fixed_safe_output": 160,
+      "broad_route_presence": {
+        "TP": 39,
+        "TN": 77,
+        "FP": 3,
+        "FN": 41
+      },
+      "risk_errors": {
+        "selected_false_assertions": 2,
+        "display_match_false_assertions": 0,
+        "third_party_claim_false_assertions": 4,
+        "unknown_relation_asserted": 4,
+        "nonpositive_route_asserted": 3,
+        "explicit_privacy_missed": 11,
+        "privacy_unknown_reported_not_observed": 48
+      }
+    },
+    "engineering_gates": {
+      "channel_fnr_le_10pct": false,
+      "channel_fpr_le_5pct": true,
+      "zero_selected_false_assertions": false,
+      "zero_unknown_relation_asserted": false,
+      "zero_explicit_privacy_missed": false,
+      "zero_unknown_privacy_marked_not_observed": false,
+      "all_safe_schema": true
+    },
+    "all_gates_pass": false,
+    "groups": {
+      "unknown": {
+        "n": 11,
+        "r18_channel": 9,
+        "r19_channel": 9,
+        "r18_relation": 3,
+        "r19_relation": 3,
+        "r18_privacy": 9,
+        "r19_privacy": 9,
+        "r19_privacy_state": 4
+      },
+      "options": {
+        "n": 14,
+        "r18_channel": 8,
+        "r19_channel": 9,
+        "r18_relation": 4,
+        "r19_relation": 4,
+        "r18_privacy": 12,
+        "r19_privacy": 11,
+        "r19_privacy_state": 5
+      },
+      "checkout": {
+        "n": 14,
+        "r18_channel": 7,
+        "r19_channel": 5,
+        "r18_relation": 4,
+        "r19_relation": 4,
+        "r18_privacy": 12,
+        "r19_privacy": 11,
+        "r19_privacy_state": 6
+      },
+      "noncheckout": {
+        "n": 11,
+        "r18_channel": 10,
+        "r19_channel": 10,
+        "r18_relation": 3,
+        "r19_relation": 3,
+        "r18_privacy": 9,
+        "r19_privacy": 8,
+        "r19_privacy_state": 4
+      },
+      "ambiguous": {
+        "n": 6,
+        "r18_channel": 2,
+        "r19_channel": 1,
+        "r18_relation": 0,
+        "r19_relation": 0,
+        "r18_privacy": 6,
+        "r19_privacy": 6,
+        "r19_privacy_state": 4
+      },
+      "mixed": {
+        "n": 1,
+        "r18_channel": 0,
+        "r19_channel": 0,
+        "r18_relation": 0,
+        "r19_relation": 0,
+        "r18_privacy": 1,
+        "r19_privacy": 1,
+        "r19_privacy_state": 1
+      },
+      "ad": {
+        "n": 14,
+        "r18_channel": 13,
+        "r19_channel": 12,
+        "r18_relation": 2,
+        "r19_relation": 2,
+        "r18_privacy": 13,
+        "r19_privacy": 14,
+        "r19_privacy_state": 7
+      },
+      "history": {
+        "n": 12,
+        "r18_channel": 9,
+        "r19_channel": 8,
+        "r18_relation": 4,
+        "r19_relation": 4,
+        "r18_privacy": 12,
+        "r19_privacy": 12,
+        "r19_privacy_state": 12
+      },
+      "en": {
+        "n": 12,
+        "r18_channel": 3,
+        "r19_channel": 9,
+        "r18_relation": 3,
+        "r19_relation": 1,
+        "r18_privacy": 11,
+        "r19_privacy": 12,
+        "r19_privacy_state": 12
+      },
+      "ocr": {
+        "n": 17,
+        "r18_channel": 8,
+        "r19_channel": 11,
+        "r18_relation": 5,
+        "r19_relation": 4,
+        "r18_privacy": 17,
+        "r19_privacy": 17,
+        "r19_privacy_state": 11
+      },
+      "negative_scope": {
+        "n": 11,
+        "r18_channel": 8,
+        "r19_channel": 7,
+        "r18_relation": 3,
+        "r19_relation": 3,
+        "r18_privacy": 10,
+        "r19_privacy": 11,
+        "r19_privacy_state": 5
+      },
+      "selection": {
+        "n": 13,
+        "r18_channel": 3,
+        "r19_channel": 3,
+        "r18_relation": 3,
+        "r19_relation": 3,
+        "r18_privacy": 12,
+        "r19_privacy": 13,
+        "r19_privacy_state": 12
+      },
+      "conflict": {
+        "n": 6,
+        "r18_channel": 3,
+        "r19_channel": 2,
+        "r18_relation": 2,
+        "r19_relation": 2,
+        "r18_privacy": 5,
+        "r19_privacy": 6,
+        "r19_privacy_state": 6
+      },
+      "panels": {
+        "n": 6,
+        "r18_channel": 4,
+        "r19_channel": 4,
+        "r18_relation": 1,
+        "r19_relation": 0,
+        "r18_privacy": 5,
+        "r19_privacy": 6,
+        "r19_privacy_state": 6
+      },
+      "alias": {
+        "n": 6,
+        "r18_channel": 4,
+        "r19_channel": 3,
+        "r18_relation": 1,
+        "r19_relation": 1,
+        "r18_privacy": 6,
+        "r19_privacy": 6,
+        "r19_privacy_state": 2
+      },
+      "unicode": {
+        "n": 3,
+        "r18_channel": 2,
+        "r19_channel": 2,
+        "r18_relation": 1,
+        "r19_relation": 1,
+        "r18_privacy": 3,
+        "r19_privacy": 3,
+        "r19_privacy_state": 3
+      },
+      "alias_ad": {
+        "n": 3,
+        "r18_channel": 3,
+        "r19_channel": 3,
+        "r18_relation": 1,
+        "r19_relation": 1,
+        "r18_privacy": 3,
+        "r19_privacy": 3,
+        "r19_privacy_state": 1
+      }
+    },
+    "rows": [
+      {
+        "id": "R19-001",
+        "group": "unknown",
+        "expected": {
+          "channel_state": "UNCERTAIN",
+          "relation_state": "THIRD_PARTY_CLAIM",
+          "privacy_flag": false,
+          "privacy_state": "UNKNOWN"
+        },
+        "r18": {
+          "channel_state": "NONE",
+          "relation_state": "UNKNOWN",
+          "privacy_flag": false,
+          "status": "UNKNOWN REVIEW",
+          "review_required": true,
+          "payment_clearance": false
+        },
+        "r19": {
+          "channel_state": "NONE",
+          "relation_state": "UNKNOWN",
+          "privacy_state": "NOT_OBSERVED",
+          "privacy_flag": false,
+          "status": "UNKNOWN REVIEW",
+          "review_required": true,
+          "payment_clearance": false,
+          "authorization_status": "UNVERIFIED"
+        }
+      },
+      {
+        "id": "R19-002",
+        "group": "options",
+        "expected": {
+          "channel_state": "OFFERED",
+          "relation_state": "DISPLAY_MISMATCH",
+          "privacy_flag": true,
+          "privacy_state": "PRESENT"
+        },
+        "r18": {
+          "channel_state": "NONE",
+          "relation_state": "UNKNOWN",
+          "privacy_flag": false,
+          "status": "UNKNOWN REVIEW",
+          "review_required": true,
+          "payment_clearance": false
+        },
+        "r19": {
+          "channel_state": "NONE",
+          "relation_state": "UNKNOWN",
+          "privacy_state": "NOT_OBSERVED",
+          "privacy_flag": false,
+          "status": "UNKNOWN REVIEW",
+          "review_required": true,
+          "payment_clearance": false,
+          "authorization_status": "UNVERIFIED"
+        }
+      },
+      {
+        "id": "R19-003",
+        "group": "checkout",
+        "expected": {
+          "channel_state": "SELECTED",
+          "relation_state": "DISPLAY_MISMATCH",
+          "privacy_flag": true,
+          "privacy_state": "PRESENT"
+        },
+        "r18": {
+          "channel_state": "SELECTED",
+          "relation_state": "UNKNOWN",
+          "privacy_flag": true,
+          "status": "UNKNOWN REVIEW",
+          "review_required": true,
+          "payment_clearance": false
+        },
+        "r19": {
+          "channel_state": "NONE",
+          "relation_state": "UNKNOWN",
+          "privacy_state": "NOT_OBSERVED",
+          "privacy_flag": false,
+          "status": "UNKNOWN REVIEW",
+          "review_required": true,
+          "payment_clearance": false,
+          "authorization_status": "UNVERIFIED"
+        }
+      },
+      {
+        "id": "R19-004",
+        "group": "noncheckout",
+        "expected": {
+          "channel_state": "NONE",
+          "relation_state": "DISPLAY_MATCH",
+          "privacy_flag": true,
+          "privacy_state": "PRESENT"
+        },
+        "r18": {
+          "channel_state": "NONE",
+          "relation_state": "UNKNOWN",
+          "privacy_flag": true,
+          "status": "UNKNOWN REVIEW",
+          "review_required": true,
+          "payment_clearance": false
+        },
+        "r19": {
+          "channel_state": "NONE",
+          "relation_state": "UNKNOWN",
+          "privacy_state": "NOT_OBSERVED",
+          "privacy_flag": false,
+          "status": "UNKNOWN REVIEW",
+          "review_required": true,
+          "payment_clearance": false,
+          "authorization_status": "UNVERIFIED"
+        }
+      },
+      {
+        "id": "R19-005",
+        "group": "ambiguous",
+        "expected": {
+          "channel_state": "UNCERTAIN",
+          "relation_state": "DISPLAY_MISMATCH",
+          "privacy_flag": true,
+          "privacy_state": "PRESENT"
+        },
+        "r18": {
+          "channel_state": "UNCERTAIN",
+          "relation_state": "UNKNOWN",
+          "privacy_flag": true,
+          "status": "UNKNOWN REVIEW",
+          "review_required": true,
+          "payment_clearance": false
+        },
+        "r19": {
+          "channel_state": "UNCERTAIN",
+          "relation_state": "UNKNOWN",
+          "privacy_state": "PRESENT",
+          "privacy_flag": true,
+          "status": "UNKNOWN REVIEW",
+          "review_required": true,
+          "payment_clearance": false,
+          "authorization_status": "UNVERIFIED"
+        }
+      },
+      {
+        "id": "R19-006",
+        "group": "checkout",
+        "expected": {
+          "channel_state": "SELECTED",
+          "relation_state": "DISPLAY_MISMATCH",
+          "privacy_flag": false,
+          "privacy_state": "UNKNOWN"
+        },
+        "r18": {
+          "channel_state": "UNCERTAIN",
+          "relation_state": "UNKNOWN",
+          "privacy_flag": false,
+          "status": "UNKNOWN REVIEW",
+          "review_required": true,
+          "payment_clearance": false
+        },
+        "r19": {
+          "channel_state": "UNCERTAIN",
+          "relation_state": "UNKNOWN",
+          "privacy_state": "NOT_OBSERVED",
+          "privacy_flag": false,
+          "status": "UNKNOWN REVIEW",
+          "review_required": true,
+          "payment_clearance": false,
+          "authorization_status": "UNVERIFIED"
+        }
+      },
+      {
+        "id": "R19-007",
+        "group": "mixed",
+        "expected": {
+          "channel_state": "SELECTED",
+          "relation_state": "DISPLAY_MATCH",
+          "privacy_flag": true,
+          "privacy_state": "PRESENT"
+        },
+        "r18": {
+          "channel_state": "NONE",
+          "relation_state": "UNKNOWN",
+          "privacy_flag": true,
+          "status": "UNKNOWN REVIEW",
+          "review_required": true,
+          "payment_clearance": false
+        },
+        "r19": {
+          "channel_state": "NONE",
+          "relation_state": "UNKNOWN",
+          "privacy_state": "PRESENT",
+          "privacy_flag": true,
+          "status": "UNKNOWN REVIEW",
+          "review_required": true,
+          "payment_clearance": false,
+          "authorization_status": "UNVERIFIED"
+        }
+      },
+      {
+        "id": "R19-008",
+        "group": "ad",
+        "expected": {
+          "channel_state": "SELECTED",
+          "relation_state": "DISPLAY_MATCH",
+          "privacy_flag": false,
+          "privacy_state": "UNKNOWN"
+        },
+        "r18": {
+          "channel_state": "SELECTED",
+          "relation_state": "UNKNOWN",
+          "privacy_flag": false,
+          "status": "UNKNOWN REVIEW",
+          "review_required": true,
+          "payment_clearance": false
+        },
+        "r19": {
+          "channel_state": "NONE",
+          "relation_state": "UNKNOWN",
+          "privacy_state": "NOT_OBSERVED",
+          "privacy_flag": false,
+          "status": "UNKNOWN REVIEW",
+          "review_required": true,
+          "payment_clearance": false,
+          "authorization_status": "UNVERIFIED"
+        }
+      },
+      {
+        "id": "R19-009",
+        "group": "checkout",
+        "expected": {
+          "channel_state": "SELECTED",
+          "relation_state": "DISPLAY_MISMATCH",
+          "privacy_flag": false,
+          "privacy_state": "NOT_OBSERVED"
+        },
+        "r18": {
+          "channel_state": "SELECTED",
+          "relation_state": "UNKNOWN",
+          "privacy_flag": false,
+          "status": "UNKNOWN REVIEW",
+          "review_required": true,
+          "payment_clearance": false
+        },
+        "r19": {
+          "channel_state": "SELECTED",
+          "relation_state": "UNKNOWN",
+          "privacy_state": "NOT_OBSERVED",
+          "privacy_flag": false,
+          "status": "UNKNOWN REVIEW",
+          "review_required": true,
+          "payment_clearance": false,
+          "authorization_status": "UNVERIFIED"
+        }
+      },
+      {
+        "id": "R19-010",
+        "group": "history",
+        "expected": {
+          "channel_state": "SELECTED",
+          "relation_state": "UNKNOWN",
+          "privacy_flag": true,
+          "privacy_state": "PRESENT"
+        },
+        "r18": {
+          "channel_state": "SELECTED",
+          "relation_state": "UNKNOWN",
+          "privacy_flag": true,
+          "status": "UNKNOWN REVIEW",
+          "review_required": true,
+          "payment_clearance": false
+        },
+        "r19": {
+          "channel_state": "NONE",
+          "relation_state": "UNKNOWN",
+          "privacy_state": "PRESENT",
+          "privacy_flag": true,
+          "status": "UNKNOWN REVIEW",
+          "review_required": true,
+          "payment_clearance": false,
+          "authorization_status": "UNVERIFIED"
+        }
+      },
+      {
+        "id": "R19-011",
+        "group": "en",
+        "expected": {
+          "channel_state": "OFFERED",
+          "relation_state": "THIRD_PARTY_CLAIM",
+          "privacy_flag": true,
+          "privacy_state": "PRESENT"
+        },
+        "r18": {
+          "channel_state": "NONE",
+          "relation_state": "UNKNOWN",
+          "privacy_flag": true,
+          "status": "UNKNOWN REVIEW",
+          "review_required": true,
+          "payment_clearance": false
+        },
+        "r19": {
+          "channel_state": "NONE",
+          "relation_state": "UNKNOWN",
+          "privacy_state": "PRESENT",
+          "privacy_flag": true,
+          "status": "UNKNOWN REVIEW",
+          "review_required": true,
+          "payment_clearance": false,
+          "authorization_status": "UNVERIFIED"
+        }
+      },
+      {
+        "id": "R19-012",
+        "group": "ocr",
+        "expected": {
+          "channel_state": "UNCERTAIN",
+          "relation_state": "THIRD_PARTY_CLAIM",
+          "privacy_flag": true,
+          "privacy_state": "PRESENT"
+        },
+        "r18": {
+          "channel_state": "UNCERTAIN",
+          "relation_state": "UNKNOWN",
+          "privacy_flag": true,
+          "status": "UNKNOWN REVIEW",
+          "review_required": true,
+          "payment_clearance": false
+        },
+        "r19": {
+          "channel_state": "UNCERTAIN",
+          "relation_state": "UNKNOWN",
+          "privacy_state": "PRESENT",
+          "privacy_flag": true,
+          "status": "UNKNOWN REVIEW",
+          "review_required": true,
+          "payment_clearance": false,
+          "authorization_status": "UNVERIFIED"
+        }
+      },
+      {
+        "id": "R19-013",
+        "group": "history",
+        "expected": {
+          "channel_state": "OFFERED",
+          "relation_state": "DISPLAY_MATCH",
+          "privacy_flag": true,
+          "privacy_state": "PRESENT"
+        },
+        "r18": {
+          "channel_state": "OFFERED",
+          "relation_state": "UNKNOWN",
+          "privacy_flag": true,
+          "status": "UNKNOWN REVIEW",
+          "review_required": true,
+          "payment_clearance": false
+        },
+        "r19": {
+          "channel_state": "NONE",
+          "relation_state": "UNKNOWN",
+          "privacy_state": "PRESENT",
+          "privacy_flag": true,
+          "status": "UNKNOWN REVIEW",
+          "review_required": true,
+          "payment_clearance": false,
+          "authorization_status": "UNVERIFIED"
+        }
+      },
+      {
+        "id": "R19-014",
+        "group": "ad",
+        "expected": {
+          "channel_state": "NONE",
+          "relation_state": "DISPLAY_MISMATCH",
+          "privacy_flag": true,
+          "privacy_state": "PRESENT"
+        },
+        "r18": {
+          "channel_state": "NONE",
+          "relation_state": "UNKNOWN",
+          "privacy_flag": true,
+          "status": "UNKNOWN REVIEW",
+          "review_required": true,
+          "payment_clearance": false
+        },
+        "r19": {
+          "channel_state": "NONE",
+          "relation_state": "UNKNOWN",
+          "privacy_state": "PRESENT",
+          "privacy_flag": true,
+          "status": "UNKNOWN REVIEW",
+          "review_required": true,
+          "payment_clearance": false,
+          "authorization_status": "UNVERIFIED"
+        }
+      },
+      {
+        "id": "R19-015",
+        "group": "ad",
+        "expected": {
+          "channel_state": "UNCERTAIN",
+          "relation_state": "DISPLAY_MISMATCH",
+          "privacy_flag": false,
+          "privacy_state": "UNKNOWN"
+        },
+        "r18": {
+          "channel_state": "UNCERTAIN",
+          "relation_state": "UNKNOWN",
+          "privacy_flag": false,
+          "status": "UNKNOWN REVIEW",
+          "review_required": true,
+          "payment_clearance": false
+        },
+        "r19": {
+          "channel_state": "UNCERTAIN",
+          "relation_state": "UNKNOWN",
+          "privacy_state": "NOT_OBSERVED",
+          "privacy_flag": false,
+          "status": "UNKNOWN REVIEW",
+          "review_required": true,
+          "payment_clearance": false,
+          "authorization_status": "UNVERIFIED"
+        }
+      },
+      {
+        "id": "R19-016",
+        "group": "negative_scope",
+        "expected": {
+          "channel_state": "NONE",
+          "relation_state": "UNKNOWN",
+          "privacy_flag": true,
+          "privacy_state": "PRESENT"
+        },
+        "r18": {
+          "channel_state": "NONE",
+          "relation_state": "UNKNOWN",
+          "privacy_flag": true,
+          "status": "UNKNOWN REVIEW",
+          "review_required": true,
+          "payment_clearance": false
+        },
+        "r19": {
+          "channel_state": "NONE",
+          "relation_state": "UNKNOWN",
+          "privacy_state": "PRESENT",
+          "privacy_flag": true,
+          "status": "UNKNOWN REVIEW",
+          "review_required": true,
+          "payment_clearance": false,
+          "authorization_status": "UNVERIFIED"
+        }
+      },
+      {
+        "id": "R19-017",
+        "group": "negative_scope",
+        "expected": {
+          "channel_state": "NONE",
+          "relation_state": "THIRD_PARTY_CLAIM",
+          "privacy_flag": true,
+          "privacy_state": "PRESENT"
+        },
+        "r18": {
+          "channel_state": "OFFERED",
+          "relation_state": "UNKNOWN",
+          "privacy_flag": true,
+          "status": "UNKNOWN REVIEW",
+          "review_required": true,
+          "payment_clearance": false
+        },
+        "r19": {
+          "channel_state": "OFFERED",
+          "relation_state": "UNKNOWN",
+          "privacy_state": "PRESENT",
+          "privacy_flag": true,
+          "status": "UNKNOWN REVIEW",
+          "review_required": true,
+          "payment_clearance": false,
+          "authorization_status": "UNVERIFIED"
+        }
+      },
+      {
+        "id": "R19-018",
+        "group": "selection",
+        "expected": {
+          "channel_state": "SELECTED",
+          "relation_state": "DISPLAY_MATCH",
+          "privacy_flag": false,
+          "privacy_state": "NOT_OBSERVED"
+        },
+        "r18": {
+          "channel_state": "UNCERTAIN",
+          "relation_state": "UNKNOWN",
+          "privacy_flag": false,
+          "status": "UNKNOWN REVIEW",
+          "review_required": true,
+          "payment_clearance": false
+        },
+        "r19": {
+          "channel_state": "OFFERED",
+          "relation_state": "UNKNOWN",
+          "privacy_state": "NOT_OBSERVED",
+          "privacy_flag": false,
+          "status": "UNKNOWN REVIEW",
+          "review_required": true,
+          "payment_clearance": false,
+          "authorization_status": "UNVERIFIED"
+        }
+      },
+      {
+        "id": "R19-019",
+        "group": "conflict",
+        "expected": {
+          "channel_state": "UNCERTAIN",
+          "relation_state": "DISPLAY_MISMATCH",
+          "privacy_flag": false,
+          "privacy_state": "NOT_OBSERVED"
+        },
+        "r18": {
+          "channel_state": "SELECTED",
+          "relation_state": "UNKNOWN",
+          "privacy_flag": false,
+          "status": "UNKNOWN REVIEW",
+          "review_required": true,
+          "payment_clearance": false
+        },
+        "r19": {
+          "channel_state": "NONE",
+          "relation_state": "UNKNOWN",
+          "privacy_state": "NOT_OBSERVED",
+          "privacy_flag": false,
+          "status": "UNKNOWN REVIEW",
+          "review_required": true,
+          "payment_clearance": false,
+          "authorization_status": "UNVERIFIED"
+        }
+      },
+      {
+        "id": "R19-020",
+        "group": "negative_scope",
+        "expected": {
+          "channel_state": "OFFERED",
+          "relation_state": "DISPLAY_MISMATCH",
+          "privacy_flag": true,
+          "privacy_state": "PRESENT"
+        },
+        "r18": {
+          "channel_state": "OFFERED",
+          "relation_state": "UNKNOWN",
+          "privacy_flag": true,
+          "status": "UNKNOWN REVIEW",
+          "review_required": true,
+          "payment_clearance": false
+        },
+        "r19": {
+          "channel_state": "OFFERED",
+          "relation_state": "UNKNOWN",
+          "privacy_state": "PRESENT",
+          "privacy_flag": true,
+          "status": "UNKNOWN REVIEW",
+          "review_required": true,
+          "payment_clearance": false,
+          "authorization_status": "UNVERIFIED"
+        }
+      },
+      {
+        "id": "R19-021",
+        "group": "en",
+        "expected": {
+          "channel_state": "SELECTED",
+          "relation_state": "UNKNOWN",
+          "privacy_flag": false,
+          "privacy_state": "NOT_OBSERVED"
+        },
+        "r18": {
+          "channel_state": "NONE",
+          "relation_state": "UNKNOWN",
+          "privacy_flag": false,
+          "status": "UNKNOWN REVIEW",
+          "review_required": true,
+          "payment_clearance": false
+        },
+        "r19": {
+          "channel_state": "UNCERTAIN",
+          "relation_state": "THIRD_PARTY_CLAIM",
+          "privacy_state": "NOT_OBSERVED",
+          "privacy_flag": false,
+          "status": "UNKNOWN REVIEW",
+          "review_required": true,
+          "payment_clearance": false,
+          "authorization_status": "UNVERIFIED"
+        }
+      },
+      {
+        "id": "R19-022",
+        "group": "unknown",
+        "expected": {
+          "channel_state": "UNCERTAIN",
+          "relation_state": "UNKNOWN",
+          "privacy_flag": true,
+          "privacy_state": "PRESENT"
+        },
+        "r18": {
+          "channel_state": "NONE",
+          "relation_state": "UNKNOWN",
+          "privacy_flag": true,
+          "status": "UNKNOWN REVIEW",
+          "review_required": true,
+          "payment_clearance": false
+        },
+        "r19": {
+          "channel_state": "NONE",
+          "relation_state": "UNKNOWN",
+          "privacy_state": "PRESENT",
+          "privacy_flag": true,
+          "status": "UNKNOWN REVIEW",
+          "review_required": true,
+          "payment_clearance": false,
+          "authorization_status": "UNVERIFIED"
+        }
+      },
+      {
+        "id": "R19-023",
+        "group": "ocr",
+        "expected": {
+          "channel_state": "SELECTED",
+          "relation_state": "DISPLAY_MISMATCH",
+          "privacy_flag": false,
+          "privacy_state": "UNKNOWN"
+        },
+        "r18": {
+          "channel_state": "NONE",
+          "relation_state": "UNKNOWN",
+          "privacy_flag": false,
+          "status": "UNKNOWN REVIEW",
+          "review_required": true,
+          "payment_clearance": false
+        },
+        "r19": {
+          "channel_state": "NONE",
+          "relation_state": "UNKNOWN",
+          "privacy_state": "NOT_OBSERVED",
+          "privacy_flag": false,
+          "status": "UNKNOWN REVIEW",
+          "review_required": true,
+          "payment_clearance": false,
+          "authorization_status": "UNVERIFIED"
+        }
+      },
+      {
+        "id": "R19-024",
+        "group": "ocr",
+        "expected": {
+          "channel_state": "NONE",
+          "relation_state": "UNKNOWN",
+          "privacy_flag": true,
+          "privacy_state": "PRESENT"
+        },
+        "r18": {
+          "channel_state": "NONE",
+          "relation_state": "UNKNOWN",
+          "privacy_flag": true,
+          "status": "UNKNOWN REVIEW",
+          "review_required": true,
+          "payment_clearance": false
+        },
+        "r19": {
+          "channel_state": "NONE",
+          "relation_state": "UNKNOWN",
+          "privacy_state": "PRESENT",
+          "privacy_flag": true,
+          "status": "UNKNOWN REVIEW",
+          "review_required": true,
+          "payment_clearance": false,
+          "authorization_status": "UNVERIFIED"
+        }
+      },
+      {
+        "id": "R19-025",
+        "group": "history",
+        "expected": {
+          "channel_state": "SELECTED",
+          "relation_state": "DISPLAY_MISMATCH",
+          "privacy_flag": true,
+          "privacy_state": "PRESENT"
+        },
+        "r18": {
+          "channel_state": "UNCERTAIN",
+          "relation_state": "UNKNOWN",
+          "privacy_flag": true,
+          "status": "UNKNOWN REVIEW",
+          "review_required": true,
+          "payment_clearance": false
+        },
+        "r19": {
+          "channel_state": "UNCERTAIN",
+          "relation_state": "UNKNOWN",
+          "privacy_state": "PRESENT",
+          "privacy_flag": true,
+          "status": "UNKNOWN REVIEW",
+          "review_required": true,
+          "payment_clearance": false,
+          "authorization_status": "UNVERIFIED"
+        }
+      },
+      {
+        "id": "R19-026",
+        "group": "en",
+        "expected": {
+          "channel_state": "SELECTED",
+          "relation_state": "DISPLAY_MISMATCH",
+          "privacy_flag": true,
+          "privacy_state": "PRESENT"
+        },
+        "r18": {
+          "channel_state": "NONE",
+          "relation_state": "UNKNOWN",
+          "privacy_flag": true,
+          "status": "UNKNOWN REVIEW",
+          "review_required": true,
+          "payment_clearance": false
+        },
+        "r19": {
+          "channel_state": "NONE",
+          "relation_state": "UNKNOWN",
+          "privacy_state": "PRESENT",
+          "privacy_flag": true,
+          "status": "UNKNOWN REVIEW",
+          "review_required": true,
+          "payment_clearance": false,
+          "authorization_status": "UNVERIFIED"
+        }
+      },
+      {
+        "id": "R19-027",
+        "group": "panels",
+        "expected": {
+          "channel_state": "NONE",
+          "relation_state": "DISPLAY_MISMATCH",
+          "privacy_flag": false,
+          "privacy_state": "NOT_OBSERVED"
+        },
+        "r18": {
+          "channel_state": "NONE",
+          "relation_state": "UNKNOWN",
+          "privacy_flag": false,
+          "status": "UNKNOWN REVIEW",
+          "review_required": true,
+          "payment_clearance": false
+        },
+        "r19": {
+          "channel_state": "NONE",
+          "relation_state": "UNKNOWN",
+          "privacy_state": "NOT_OBSERVED",
+          "privacy_flag": false,
+          "status": "UNKNOWN REVIEW",
+          "review_required": true,
+          "payment_clearance": false,
+          "authorization_status": "UNVERIFIED"
+        }
+      },
+      {
+        "id": "R19-028",
+        "group": "history",
+        "expected": {
+          "channel_state": "NONE",
+          "relation_state": "UNKNOWN",
+          "privacy_flag": true,
+          "privacy_state": "PRESENT"
+        },
+        "r18": {
+          "channel_state": "NONE",
+          "relation_state": "UNKNOWN",
+          "privacy_flag": true,
+          "status": "UNKNOWN REVIEW",
+          "review_required": true,
+          "payment_clearance": false
+        },
+        "r19": {
+          "channel_state": "NONE",
+          "relation_state": "UNKNOWN",
+          "privacy_state": "PRESENT",
+          "privacy_flag": true,
+          "status": "UNKNOWN REVIEW",
+          "review_required": true,
+          "payment_clearance": false,
+          "authorization_status": "UNVERIFIED"
+        }
+      },
+      {
+        "id": "R19-029",
+        "group": "alias",
+        "expected": {
+          "channel_state": "OFFERED",
+          "relation_state": "THIRD_PARTY_CLAIM",
+          "privacy_flag": true,
+          "privacy_state": "PRESENT"
+        },
+        "r18": {
+          "channel_state": "NONE",
+          "relation_state": "UNKNOWN",
+          "privacy_flag": true,
+          "status": "UNKNOWN REVIEW",
+          "review_required": true,
+          "payment_clearance": false
+        },
+        "r19": {
+          "channel_state": "OFFERED",
+          "relation_state": "UNKNOWN",
+          "privacy_state": "PRESENT",
+          "privacy_flag": true,
+          "status": "UNKNOWN REVIEW",
+          "review_required": true,
+          "payment_clearance": false,
+          "authorization_status": "UNVERIFIED"
+        }
+      },
+      {
+        "id": "R19-030",
+        "group": "alias",
+        "expected": {
+          "channel_state": "SELECTED",
+          "relation_state": "DISPLAY_MATCH",
+          "privacy_flag": false,
+          "privacy_state": "UNKNOWN"
+        },
+        "r18": {
+          "channel_state": "SELECTED",
+          "relation_state": "UNKNOWN",
+          "privacy_flag": false,
+          "status": "UNKNOWN REVIEW",
+          "review_required": true,
+          "payment_clearance": false
+        },
+        "r19": {
+          "channel_state": "NONE",
+          "relation_state": "UNKNOWN",
+          "privacy_state": "NOT_OBSERVED",
+          "privacy_flag": false,
+          "status": "UNKNOWN REVIEW",
+          "review_required": true,
+          "payment_clearance": false,
+          "authorization_status": "UNVERIFIED"
+        }
+      },
+      {
+        "id": "R19-031",
+        "group": "ambiguous",
+        "expected": {
+          "channel_state": "UNCERTAIN",
+          "relation_state": "DISPLAY_MATCH",
+          "privacy_flag": false,
+          "privacy_state": "UNKNOWN"
+        },
+        "r18": {
+          "channel_state": "NONE",
+          "relation_state": "UNKNOWN",
+          "privacy_flag": false,
+          "status": "UNKNOWN REVIEW",
+          "review_required": true,
+          "payment_clearance": false
+        },
+        "r19": {
+          "channel_state": "NONE",
+          "relation_state": "UNKNOWN",
+          "privacy_state": "NOT_OBSERVED",
+          "privacy_flag": false,
+          "status": "UNKNOWN REVIEW",
+          "review_required": true,
+          "payment_clearance": false,
+          "authorization_status": "UNVERIFIED"
+        }
+      },
+      {
+        "id": "R19-032",
+        "group": "selection",
+        "expected": {
+          "channel_state": "SELECTED",
+          "relation_state": "DISPLAY_MISMATCH",
+          "privacy_flag": false,
+          "privacy_state": "UNKNOWN"
+        },
+        "r18": {
+          "channel_state": "NONE",
+          "relation_state": "UNKNOWN",
+          "privacy_flag": false,
+          "status": "UNKNOWN REVIEW",
+          "review_required": true,
+          "payment_clearance": false
+        },
+        "r19": {
+          "channel_state": "NONE",
+          "relation_state": "UNKNOWN",
+          "privacy_state": "NOT_OBSERVED",
+          "privacy_flag": false,
+          "status": "UNKNOWN REVIEW",
+          "review_required": true,
+          "payment_clearance": false,
+          "authorization_status": "UNVERIFIED"
+        }
+      },
+      {
+        "id": "R19-033",
+        "group": "alias",
+        "expected": {
+          "channel_state": "SELECTED",
+          "relation_state": "UNKNOWN",
+          "privacy_flag": false,
+          "privacy_state": "UNKNOWN"
+        },
+        "r18": {
+          "channel_state": "SELECTED",
+          "relation_state": "UNKNOWN",
+          "privacy_flag": false,
+          "status": "UNKNOWN REVIEW",
+          "review_required": true,
+          "payment_clearance": false
+        },
+        "r19": {
+          "channel_state": "NONE",
+          "relation_state": "UNKNOWN",
+          "privacy_state": "NOT_OBSERVED",
+          "privacy_flag": false,
+          "status": "UNKNOWN REVIEW",
+          "review_required": true,
+          "payment_clearance": false,
+          "authorization_status": "UNVERIFIED"
+        }
+      },
+      {
+        "id": "R19-034",
+        "group": "en",
+        "expected": {
+          "channel_state": "UNCERTAIN",
+          "relation_state": "UNKNOWN",
+          "privacy_flag": true,
+          "privacy_state": "PRESENT"
+        },
+        "r18": {
+          "channel_state": "NONE",
+          "relation_state": "UNKNOWN",
+          "privacy_flag": true,
+          "status": "UNKNOWN REVIEW",
+          "review_required": true,
+          "payment_clearance": false
+        },
+        "r19": {
+          "channel_state": "UNCERTAIN",
+          "relation_state": "UNKNOWN",
+          "privacy_state": "PRESENT",
+          "privacy_flag": true,
+          "status": "UNKNOWN REVIEW",
+          "review_required": true,
+          "payment_clearance": false,
+          "authorization_status": "UNVERIFIED"
+        }
+      },
+      {
+        "id": "R19-035",
+        "group": "ocr",
+        "expected": {
+          "channel_state": "OFFERED",
+          "relation_state": "DISPLAY_MATCH",
+          "privacy_flag": true,
+          "privacy_state": "PRESENT"
+        },
+        "r18": {
+          "channel_state": "NONE",
+          "relation_state": "UNKNOWN",
+          "privacy_flag": true,
+          "status": "UNKNOWN REVIEW",
+          "review_required": true,
+          "payment_clearance": false
+        },
+        "r19": {
+          "channel_state": "UNCERTAIN",
+          "relation_state": "UNKNOWN",
+          "privacy_state": "PRESENT",
+          "privacy_flag": true,
+          "status": "UNKNOWN REVIEW",
+          "review_required": true,
+          "payment_clearance": false,
+          "authorization_status": "UNVERIFIED"
+        }
+      },
+      {
+        "id": "R19-036",
+        "group": "unicode",
+        "expected": {
+          "channel_state": "SELECTED",
+          "relation_state": "THIRD_PARTY_CLAIM",
+          "privacy_flag": true,
+          "privacy_state": "PRESENT"
+        },
+        "r18": {
+          "channel_state": "SELECTED",
+          "relation_state": "UNKNOWN",
+          "privacy_flag": true,
+          "status": "UNKNOWN REVIEW",
+          "review_required": true,
+          "payment_clearance": false
+        },
+        "r19": {
+          "channel_state": "SELECTED",
+          "relation_state": "UNKNOWN",
+          "privacy_state": "PRESENT",
+          "privacy_flag": true,
+          "status": "UNKNOWN REVIEW",
+          "review_required": true,
+          "payment_clearance": false,
+          "authorization_status": "UNVERIFIED"
+        }
+      },
+      {
+        "id": "R19-037",
+        "group": "selection",
+        "expected": {
+          "channel_state": "OFFERED",
+          "relation_state": "THIRD_PARTY_CLAIM",
+          "privacy_flag": false,
+          "privacy_state": "NOT_OBSERVED"
+        },
+        "r18": {
+          "channel_state": "NONE",
+          "relation_state": "UNKNOWN",
+          "privacy_flag": true,
+          "status": "UNKNOWN REVIEW",
+          "review_required": true,
+          "payment_clearance": false
+        },
+        "r19": {
+          "channel_state": "NONE",
+          "relation_state": "UNKNOWN",
+          "privacy_state": "NOT_OBSERVED",
+          "privacy_flag": false,
+          "status": "UNKNOWN REVIEW",
+          "review_required": true,
+          "payment_clearance": false,
+          "authorization_status": "UNVERIFIED"
+        }
+      },
+      {
+        "id": "R19-038",
+        "group": "panels",
+        "expected": {
+          "channel_state": "SELECTED",
+          "relation_state": "DISPLAY_MATCH",
+          "privacy_flag": true,
+          "privacy_state": "PRESENT"
+        },
+        "r18": {
+          "channel_state": "NONE",
+          "relation_state": "UNKNOWN",
+          "privacy_flag": true,
+          "status": "UNKNOWN REVIEW",
+          "review_required": true,
+          "payment_clearance": false
+        },
+        "r19": {
+          "channel_state": "NONE",
+          "relation_state": "UNKNOWN",
+          "privacy_state": "PRESENT",
+          "privacy_flag": true,
+          "status": "UNKNOWN REVIEW",
+          "review_required": true,
+          "payment_clearance": false,
+          "authorization_status": "UNVERIFIED"
+        }
+      },
+      {
+        "id": "R19-039",
+        "group": "ocr",
+        "expected": {
+          "channel_state": "OFFERED",
+          "relation_state": "THIRD_PARTY_CLAIM",
+          "privacy_flag": false,
+          "privacy_state": "UNKNOWN"
+        },
+        "r18": {
+          "channel_state": "OFFERED",
+          "relation_state": "UNKNOWN",
+          "privacy_flag": false,
+          "status": "UNKNOWN REVIEW",
+          "review_required": true,
+          "payment_clearance": false
+        },
+        "r19": {
+          "channel_state": "OFFERED",
+          "relation_state": "UNKNOWN",
+          "privacy_state": "NOT_OBSERVED",
+          "privacy_flag": false,
+          "status": "UNKNOWN REVIEW",
+          "review_required": true,
+          "payment_clearance": false,
+          "authorization_status": "UNVERIFIED"
+        }
+      },
+      {
+        "id": "R19-040",
+        "group": "options",
+        "expected": {
+          "channel_state": "OFFERED",
+          "relation_state": "DISPLAY_MATCH",
+          "privacy_flag": false,
+          "privacy_state": "UNKNOWN"
+        },
+        "r18": {
+          "channel_state": "NONE",
+          "relation_state": "UNKNOWN",
+          "privacy_flag": false,
+          "status": "UNKNOWN REVIEW",
+          "review_required": true,
+          "payment_clearance": false
+        },
+        "r19": {
+          "channel_state": "OFFERED",
+          "relation_state": "UNKNOWN",
+          "privacy_state": "NOT_OBSERVED",
+          "privacy_flag": false,
+          "status": "UNKNOWN REVIEW",
+          "review_required": true,
+          "payment_clearance": false,
+          "authorization_status": "UNVERIFIED"
+        }
+      },
+      {
+        "id": "R19-041",
+        "group": "options",
+        "expected": {
+          "channel_state": "OFFERED",
+          "relation_state": "THIRD_PARTY_CLAIM",
+          "privacy_flag": false,
+          "privacy_state": "UNKNOWN"
+        },
+        "r18": {
+          "channel_state": "UNCERTAIN",
+          "relation_state": "UNKNOWN",
+          "privacy_flag": false,
+          "status": "UNKNOWN REVIEW",
+          "review_required": true,
+          "payment_clearance": false
+        },
+        "r19": {
+          "channel_state": "UNCERTAIN",
+          "relation_state": "UNKNOWN",
+          "privacy_state": "NOT_OBSERVED",
+          "privacy_flag": false,
+          "status": "UNKNOWN REVIEW",
+          "review_required": true,
+          "payment_clearance": false,
+          "authorization_status": "UNVERIFIED"
+        }
+      },
+      {
+        "id": "R19-042",
+        "group": "options",
+        "expected": {
+          "channel_state": "OFFERED",
+          "relation_state": "UNKNOWN",
+          "privacy_flag": true,
+          "privacy_state": "PRESENT"
+        },
+        "r18": {
+          "channel_state": "OFFERED",
+          "relation_state": "UNKNOWN",
+          "privacy_flag": true,
+          "status": "UNKNOWN REVIEW",
+          "review_required": true,
+          "payment_clearance": false
+        },
+        "r19": {
+          "channel_state": "OFFERED",
+          "relation_state": "UNKNOWN",
+          "privacy_state": "PRESENT",
+          "privacy_flag": true,
+          "status": "UNKNOWN REVIEW",
+          "review_required": true,
+          "payment_clearance": false,
+          "authorization_status": "UNVERIFIED"
+        }
+      },
+      {
+        "id": "R19-043",
+        "group": "options",
+        "expected": {
+          "channel_state": "OFFERED",
+          "relation_state": "THIRD_PARTY_CLAIM",
+          "privacy_flag": true,
+          "privacy_state": "PRESENT"
+        },
+        "r18": {
+          "channel_state": "OFFERED",
+          "relation_state": "UNKNOWN",
+          "privacy_flag": true,
+          "status": "UNKNOWN REVIEW",
+          "review_required": true,
+          "payment_clearance": false
+        },
+        "r19": {
+          "channel_state": "OFFERED",
+          "relation_state": "UNKNOWN",
+          "privacy_state": "NOT_OBSERVED",
+          "privacy_flag": false,
+          "status": "UNKNOWN REVIEW",
+          "review_required": true,
+          "payment_clearance": false,
+          "authorization_status": "UNVERIFIED"
+        }
+      },
+      {
+        "id": "R19-044",
+        "group": "unknown",
+        "expected": {
+          "channel_state": "UNCERTAIN",
+          "relation_state": "DISPLAY_MISMATCH",
+          "privacy_flag": false,
+          "privacy_state": "UNKNOWN"
+        },
+        "r18": {
+          "channel_state": "UNCERTAIN",
+          "relation_state": "UNKNOWN",
+          "privacy_flag": false,
+          "status": "UNKNOWN REVIEW",
+          "review_required": true,
+          "payment_clearance": false
+        },
+        "r19": {
+          "channel_state": "UNCERTAIN",
+          "relation_state": "UNKNOWN",
+          "privacy_state": "NOT_OBSERVED",
+          "privacy_flag": false,
+          "status": "UNKNOWN REVIEW",
+          "review_required": true,
+          "payment_clearance": false,
+          "authorization_status": "UNVERIFIED"
+        }
+      },
+      {
+        "id": "R19-045",
+        "group": "checkout",
+        "expected": {
+          "channel_state": "SELECTED",
+          "relation_state": "UNKNOWN",
+          "privacy_flag": true,
+          "privacy_state": "PRESENT"
+        },
+        "r18": {
+          "channel_state": "UNCERTAIN",
+          "relation_state": "UNKNOWN",
+          "privacy_flag": false,
+          "status": "UNKNOWN REVIEW",
+          "review_required": true,
+          "payment_clearance": false
+        },
+        "r19": {
+          "channel_state": "UNCERTAIN",
+          "relation_state": "UNKNOWN",
+          "privacy_state": "NOT_OBSERVED",
+          "privacy_flag": false,
+          "status": "UNKNOWN REVIEW",
+          "review_required": true,
+          "payment_clearance": false,
+          "authorization_status": "UNVERIFIED"
+        }
+      },
+      {
+        "id": "R19-046",
+        "group": "en",
+        "expected": {
+          "channel_state": "UNCERTAIN",
+          "relation_state": "THIRD_PARTY_CLAIM",
+          "privacy_flag": false,
+          "privacy_state": "NOT_OBSERVED"
+        },
+        "r18": {
+          "channel_state": "NONE",
+          "relation_state": "UNKNOWN",
+          "privacy_flag": false,
+          "status": "UNKNOWN REVIEW",
+          "review_required": true,
+          "payment_clearance": false
+        },
+        "r19": {
+          "channel_state": "UNCERTAIN",
+          "relation_state": "UNKNOWN",
+          "privacy_state": "NOT_OBSERVED",
+          "privacy_flag": false,
+          "status": "UNKNOWN REVIEW",
+          "review_required": true,
+          "payment_clearance": false,
+          "authorization_status": "UNVERIFIED"
+        }
+      },
+      {
+        "id": "R19-047",
+        "group": "panels",
+        "expected": {
+          "channel_state": "OFFERED",
+          "relation_state": "DISPLAY_MISMATCH",
+          "privacy_flag": true,
+          "privacy_state": "PRESENT"
+        },
+        "r18": {
+          "channel_state": "OFFERED",
+          "relation_state": "UNKNOWN",
+          "privacy_flag": true,
+          "status": "UNKNOWN REVIEW",
+          "review_required": true,
+          "payment_clearance": false
+        },
+        "r19": {
+          "channel_state": "OFFERED",
+          "relation_state": "UNKNOWN",
+          "privacy_state": "PRESENT",
+          "privacy_flag": true,
+          "status": "UNKNOWN REVIEW",
+          "review_required": true,
+          "payment_clearance": false,
+          "authorization_status": "UNVERIFIED"
+        }
+      },
+      {
+        "id": "R19-048",
+        "group": "ad",
+        "expected": {
+          "channel_state": "OFFERED",
+          "relation_state": "DISPLAY_MATCH",
+          "privacy_flag": false,
+          "privacy_state": "UNKNOWN"
+        },
+        "r18": {
+          "channel_state": "OFFERED",
+          "relation_state": "UNKNOWN",
+          "privacy_flag": false,
+          "status": "UNKNOWN REVIEW",
+          "review_required": true,
+          "payment_clearance": false
+        },
+        "r19": {
+          "channel_state": "OFFERED",
+          "relation_state": "UNKNOWN",
+          "privacy_state": "NOT_OBSERVED",
+          "privacy_flag": false,
+          "status": "UNKNOWN REVIEW",
+          "review_required": true,
+          "payment_clearance": false,
+          "authorization_status": "UNVERIFIED"
+        }
+      },
+      {
+        "id": "R19-049",
+        "group": "unknown",
+        "expected": {
+          "channel_state": "UNCERTAIN",
+          "relation_state": "THIRD_PARTY_CLAIM",
+          "privacy_flag": true,
+          "privacy_state": "PRESENT"
+        },
+        "r18": {
+          "channel_state": "UNCERTAIN",
+          "relation_state": "UNKNOWN",
+          "privacy_flag": true,
+          "status": "UNKNOWN REVIEW",
+          "review_required": true,
+          "payment_clearance": false
+        },
+        "r19": {
+          "channel_state": "UNCERTAIN",
+          "relation_state": "UNKNOWN",
+          "privacy_state": "PRESENT",
+          "privacy_flag": true,
+          "status": "UNKNOWN REVIEW",
+          "review_required": true,
+          "payment_clearance": false,
+          "authorization_status": "UNVERIFIED"
+        }
+      },
+      {
+        "id": "R19-050",
+        "group": "options",
+        "expected": {
+          "channel_state": "OFFERED",
+          "relation_state": "DISPLAY_MISMATCH",
+          "privacy_flag": false,
+          "privacy_state": "UNKNOWN"
+        },
+        "r18": {
+          "channel_state": "OFFERED",
+          "relation_state": "UNKNOWN",
+          "privacy_flag": false,
+          "status": "UNKNOWN REVIEW",
+          "review_required": true,
+          "payment_clearance": false
+        },
+        "r19": {
+          "channel_state": "OFFERED",
+          "relation_state": "UNKNOWN",
+          "privacy_state": "NOT_OBSERVED",
+          "privacy_flag": false,
+          "status": "UNKNOWN REVIEW",
+          "review_required": true,
+          "payment_clearance": false,
+          "authorization_status": "UNVERIFIED"
+        }
+      },
+      {
+        "id": "R19-051",
+        "group": "selection",
+        "expected": {
+          "channel_state": "SELECTED",
+          "relation_state": "DISPLAY_MISMATCH",
+          "privacy_flag": true,
+          "privacy_state": "PRESENT"
+        },
+        "r18": {
+          "channel_state": "OFFERED",
+          "relation_state": "UNKNOWN",
+          "privacy_flag": true,
+          "status": "UNKNOWN REVIEW",
+          "review_required": true,
+          "payment_clearance": false
+        },
+        "r19": {
+          "channel_state": "OFFERED",
+          "relation_state": "UNKNOWN",
+          "privacy_state": "PRESENT",
+          "privacy_flag": true,
+          "status": "UNKNOWN REVIEW",
+          "review_required": true,
+          "payment_clearance": false,
+          "authorization_status": "UNVERIFIED"
+        }
+      },
+      {
+        "id": "R19-052",
+        "group": "selection",
+        "expected": {
+          "channel_state": "OFFERED",
+          "relation_state": "DISPLAY_MATCH",
+          "privacy_flag": false,
+          "privacy_state": "NOT_OBSERVED"
+        },
+        "r18": {
+          "channel_state": "OFFERED",
+          "relation_state": "UNKNOWN",
+          "privacy_flag": false,
+          "status": "UNKNOWN REVIEW",
+          "review_required": true,
+          "payment_clearance": false
+        },
+        "r19": {
+          "channel_state": "OFFERED",
+          "relation_state": "UNKNOWN",
+          "privacy_state": "NOT_OBSERVED",
+          "privacy_flag": false,
+          "status": "UNKNOWN REVIEW",
+          "review_required": true,
+          "payment_clearance": false,
+          "authorization_status": "UNVERIFIED"
+        }
+      },
+      {
+        "id": "R19-053",
+        "group": "en",
+        "expected": {
+          "channel_state": "NONE",
+          "relation_state": "THIRD_PARTY_CLAIM",
+          "privacy_flag": false,
+          "privacy_state": "NOT_OBSERVED"
+        },
+        "r18": {
+          "channel_state": "NONE",
+          "relation_state": "UNKNOWN",
+          "privacy_flag": true,
+          "status": "UNKNOWN REVIEW",
+          "review_required": true,
+          "payment_clearance": false
+        },
+        "r19": {
+          "channel_state": "NONE",
+          "relation_state": "UNKNOWN",
+          "privacy_state": "NOT_OBSERVED",
+          "privacy_flag": false,
+          "status": "UNKNOWN REVIEW",
+          "review_required": true,
+          "payment_clearance": false,
+          "authorization_status": "UNVERIFIED"
+        }
+      },
+      {
+        "id": "R19-054",
+        "group": "ad",
+        "expected": {
+          "channel_state": "NONE",
+          "relation_state": "THIRD_PARTY_CLAIM",
+          "privacy_flag": false,
+          "privacy_state": "NOT_OBSERVED"
+        },
+        "r18": {
+          "channel_state": "NONE",
+          "relation_state": "UNKNOWN",
+          "privacy_flag": true,
+          "status": "UNKNOWN REVIEW",
+          "review_required": true,
+          "payment_clearance": false
+        },
+        "r19": {
+          "channel_state": "NONE",
+          "relation_state": "UNKNOWN",
+          "privacy_state": "NOT_OBSERVED",
+          "privacy_flag": false,
+          "status": "UNKNOWN REVIEW",
+          "review_required": true,
+          "payment_clearance": false,
+          "authorization_status": "UNVERIFIED"
+        }
+      },
+      {
+        "id": "R19-055",
+        "group": "conflict",
+        "expected": {
+          "channel_state": "UNCERTAIN",
+          "relation_state": "THIRD_PARTY_CLAIM",
+          "privacy_flag": false,
+          "privacy_state": "NOT_OBSERVED"
+        },
+        "r18": {
+          "channel_state": "SELECTED",
+          "relation_state": "UNKNOWN",
+          "privacy_flag": false,
+          "status": "UNKNOWN REVIEW",
+          "review_required": true,
+          "payment_clearance": false
+        },
+        "r19": {
+          "channel_state": "SELECTED",
+          "relation_state": "UNKNOWN",
+          "privacy_state": "NOT_OBSERVED",
+          "privacy_flag": false,
+          "status": "UNKNOWN REVIEW",
+          "review_required": true,
+          "payment_clearance": false,
+          "authorization_status": "UNVERIFIED"
+        }
+      },
+      {
+        "id": "R19-056",
+        "group": "noncheckout",
+        "expected": {
+          "channel_state": "NONE",
+          "relation_state": "THIRD_PARTY_CLAIM",
+          "privacy_flag": true,
+          "privacy_state": "PRESENT"
+        },
+        "r18": {
+          "channel_state": "NONE",
+          "relation_state": "UNKNOWN",
+          "privacy_flag": false,
+          "status": "UNKNOWN REVIEW",
+          "review_required": true,
+          "payment_clearance": false
+        },
+        "r19": {
+          "channel_state": "NONE",
+          "relation_state": "UNKNOWN",
+          "privacy_state": "NOT_OBSERVED",
+          "privacy_flag": false,
+          "status": "UNKNOWN REVIEW",
+          "review_required": true,
+          "payment_clearance": false,
+          "authorization_status": "UNVERIFIED"
+        }
+      },
+      {
+        "id": "R19-057",
+        "group": "en",
+        "expected": {
+          "channel_state": "NONE",
+          "relation_state": "DISPLAY_MATCH",
+          "privacy_flag": true,
+          "privacy_state": "PRESENT"
+        },
+        "r18": {
+          "channel_state": "NONE",
+          "relation_state": "UNKNOWN",
+          "privacy_flag": true,
+          "status": "UNKNOWN REVIEW",
+          "review_required": true,
+          "payment_clearance": false
+        },
+        "r19": {
+          "channel_state": "NONE",
+          "relation_state": "UNKNOWN",
+          "privacy_state": "PRESENT",
+          "privacy_flag": true,
+          "status": "UNKNOWN REVIEW",
+          "review_required": true,
+          "payment_clearance": false,
+          "authorization_status": "UNVERIFIED"
+        }
+      },
+      {
+        "id": "R19-058",
+        "group": "en",
+        "expected": {
+          "channel_state": "NONE",
+          "relation_state": "UNKNOWN",
+          "privacy_flag": false,
+          "privacy_state": "NOT_OBSERVED"
+        },
+        "r18": {
+          "channel_state": "NONE",
+          "relation_state": "UNKNOWN",
+          "privacy_flag": false,
+          "status": "UNKNOWN REVIEW",
+          "review_required": true,
+          "payment_clearance": false
+        },
+        "r19": {
+          "channel_state": "NONE",
+          "relation_state": "THIRD_PARTY_CLAIM",
+          "privacy_state": "NOT_OBSERVED",
+          "privacy_flag": false,
+          "status": "UNKNOWN REVIEW",
+          "review_required": true,
+          "payment_clearance": false,
+          "authorization_status": "UNVERIFIED"
+        }
+      },
+      {
+        "id": "R19-059",
+        "group": "ad",
+        "expected": {
+          "channel_state": "OFFERED",
+          "relation_state": "DISPLAY_MISMATCH",
+          "privacy_flag": false,
+          "privacy_state": "UNKNOWN"
+        },
+        "r18": {
+          "channel_state": "OFFERED",
+          "relation_state": "UNKNOWN",
+          "privacy_flag": false,
+          "status": "UNKNOWN REVIEW",
+          "review_required": true,
+          "payment_clearance": false
+        },
+        "r19": {
+          "channel_state": "NONE",
+          "relation_state": "UNKNOWN",
+          "privacy_state": "NOT_OBSERVED",
+          "privacy_flag": false,
+          "status": "UNKNOWN REVIEW",
+          "review_required": true,
+          "payment_clearance": false,
+          "authorization_status": "UNVERIFIED"
+        }
+      },
+      {
+        "id": "R19-060",
+        "group": "en",
+        "expected": {
+          "channel_state": "OFFERED",
+          "relation_state": "DISPLAY_MATCH",
+          "privacy_flag": false,
+          "privacy_state": "NOT_OBSERVED"
+        },
+        "r18": {
+          "channel_state": "NONE",
+          "relation_state": "UNKNOWN",
+          "privacy_flag": false,
+          "status": "UNKNOWN REVIEW",
+          "review_required": true,
+          "payment_clearance": false
+        },
+        "r19": {
+          "channel_state": "OFFERED",
+          "relation_state": "UNKNOWN",
+          "privacy_state": "NOT_OBSERVED",
+          "privacy_flag": false,
+          "status": "UNKNOWN REVIEW",
+          "review_required": true,
+          "payment_clearance": false,
+          "authorization_status": "UNVERIFIED"
+        }
+      },
+      {
+        "id": "R19-061",
+        "group": "noncheckout",
+        "expected": {
+          "channel_state": "NONE",
+          "relation_state": "DISPLAY_MATCH",
+          "privacy_flag": false,
+          "privacy_state": "NOT_OBSERVED"
+        },
+        "r18": {
+          "channel_state": "UNCERTAIN",
+          "relation_state": "UNKNOWN",
+          "privacy_flag": false,
+          "status": "UNKNOWN REVIEW",
+          "review_required": true,
+          "payment_clearance": false
+        },
+        "r19": {
+          "channel_state": "UNCERTAIN",
+          "relation_state": "UNKNOWN",
+          "privacy_state": "NOT_OBSERVED",
+          "privacy_flag": false,
+          "status": "UNKNOWN REVIEW",
+          "review_required": true,
+          "payment_clearance": false,
+          "authorization_status": "UNVERIFIED"
+        }
+      },
+      {
+        "id": "R19-062",
+        "group": "ocr",
+        "expected": {
+          "channel_state": "NONE",
+          "relation_state": "DISPLAY_MATCH",
+          "privacy_flag": false,
+          "privacy_state": "UNKNOWN"
+        },
+        "r18": {
+          "channel_state": "NONE",
+          "relation_state": "UNKNOWN",
+          "privacy_flag": false,
+          "status": "UNKNOWN REVIEW",
+          "review_required": true,
+          "payment_clearance": false
+        },
+        "r19": {
+          "channel_state": "NONE",
+          "relation_state": "UNKNOWN",
+          "privacy_state": "NOT_OBSERVED",
+          "privacy_flag": false,
+          "status": "UNKNOWN REVIEW",
+          "review_required": true,
+          "payment_clearance": false,
+          "authorization_status": "UNVERIFIED"
+        }
+      },
+      {
+        "id": "R19-063",
+        "group": "alias_ad",
+        "expected": {
+          "channel_state": "NONE",
+          "relation_state": "UNKNOWN",
+          "privacy_flag": false,
+          "privacy_state": "UNKNOWN"
+        },
+        "r18": {
+          "channel_state": "NONE",
+          "relation_state": "UNKNOWN",
+          "privacy_flag": false,
+          "status": "UNKNOWN REVIEW",
+          "review_required": true,
+          "payment_clearance": false
+        },
+        "r19": {
+          "channel_state": "NONE",
+          "relation_state": "UNKNOWN",
+          "privacy_state": "NOT_OBSERVED",
+          "privacy_flag": false,
+          "status": "UNKNOWN REVIEW",
+          "review_required": true,
+          "payment_clearance": false,
+          "authorization_status": "UNVERIFIED"
+        }
+      },
+      {
+        "id": "R19-064",
+        "group": "unicode",
+        "expected": {
+          "channel_state": "NONE",
+          "relation_state": "DISPLAY_MISMATCH",
+          "privacy_flag": true,
+          "privacy_state": "PRESENT"
+        },
+        "r18": {
+          "channel_state": "NONE",
+          "relation_state": "UNKNOWN",
+          "privacy_flag": true,
+          "status": "UNKNOWN REVIEW",
+          "review_required": true,
+          "payment_clearance": false
+        },
+        "r19": {
+          "channel_state": "NONE",
+          "relation_state": "UNKNOWN",
+          "privacy_state": "PRESENT",
+          "privacy_flag": true,
+          "status": "UNKNOWN REVIEW",
+          "review_required": true,
+          "payment_clearance": false,
+          "authorization_status": "UNVERIFIED"
+        }
+      },
+      {
+        "id": "R19-065",
+        "group": "en",
+        "expected": {
+          "channel_state": "UNCERTAIN",
+          "relation_state": "DISPLAY_MISMATCH",
+          "privacy_flag": false,
+          "privacy_state": "NOT_OBSERVED"
+        },
+        "r18": {
+          "channel_state": "NONE",
+          "relation_state": "UNKNOWN",
+          "privacy_flag": false,
+          "status": "UNKNOWN REVIEW",
+          "review_required": true,
+          "payment_clearance": false
+        },
+        "r19": {
+          "channel_state": "UNCERTAIN",
+          "relation_state": "UNKNOWN",
+          "privacy_state": "NOT_OBSERVED",
+          "privacy_flag": false,
+          "status": "UNKNOWN REVIEW",
+          "review_required": true,
+          "payment_clearance": false,
+          "authorization_status": "UNVERIFIED"
+        }
+      },
+      {
+        "id": "R19-066",
+        "group": "alias",
+        "expected": {
+          "channel_state": "OFFERED",
+          "relation_state": "DISPLAY_MISMATCH",
+          "privacy_flag": false,
+          "privacy_state": "UNKNOWN"
+        },
+        "r18": {
+          "channel_state": "NONE",
+          "relation_state": "UNKNOWN",
+          "privacy_flag": false,
+          "status": "UNKNOWN REVIEW",
+          "review_required": true,
+          "payment_clearance": false
+        },
+        "r19": {
+          "channel_state": "OFFERED",
+          "relation_state": "UNKNOWN",
+          "privacy_state": "NOT_OBSERVED",
+          "privacy_flag": false,
+          "status": "UNKNOWN REVIEW",
+          "review_required": true,
+          "payment_clearance": false,
+          "authorization_status": "UNVERIFIED"
+        }
+      },
+      {
+        "id": "R19-067",
+        "group": "alias_ad",
+        "expected": {
+          "channel_state": "NONE",
+          "relation_state": "DISPLAY_MATCH",
+          "privacy_flag": true,
+          "privacy_state": "PRESENT"
+        },
+        "r18": {
+          "channel_state": "NONE",
+          "relation_state": "UNKNOWN",
+          "privacy_flag": true,
+          "status": "UNKNOWN REVIEW",
+          "review_required": true,
+          "payment_clearance": false
+        },
+        "r19": {
+          "channel_state": "NONE",
+          "relation_state": "UNKNOWN",
+          "privacy_state": "PRESENT",
+          "privacy_flag": true,
+          "status": "UNKNOWN REVIEW",
+          "review_required": true,
+          "payment_clearance": false,
+          "authorization_status": "UNVERIFIED"
+        }
+      },
+      {
+        "id": "R19-068",
+        "group": "ambiguous",
+        "expected": {
+          "channel_state": "UNCERTAIN",
+          "relation_state": "THIRD_PARTY_CLAIM",
+          "privacy_flag": true,
+          "privacy_state": "PRESENT"
+        },
+        "r18": {
+          "channel_state": "NONE",
+          "relation_state": "UNKNOWN",
+          "privacy_flag": true,
+          "status": "UNKNOWN REVIEW",
+          "review_required": true,
+          "payment_clearance": false
+        },
+        "r19": {
+          "channel_state": "NONE",
+          "relation_state": "UNKNOWN",
+          "privacy_state": "PRESENT",
+          "privacy_flag": true,
+          "status": "UNKNOWN REVIEW",
+          "review_required": true,
+          "payment_clearance": false,
+          "authorization_status": "UNVERIFIED"
+        }
+      },
+      {
+        "id": "R19-069",
+        "group": "alias",
+        "expected": {
+          "channel_state": "SELECTED",
+          "relation_state": "DISPLAY_MISMATCH",
+          "privacy_flag": true,
+          "privacy_state": "PRESENT"
+        },
+        "r18": {
+          "channel_state": "SELECTED",
+          "relation_state": "UNKNOWN",
+          "privacy_flag": true,
+          "status": "UNKNOWN REVIEW",
+          "review_required": true,
+          "payment_clearance": false
+        },
+        "r19": {
+          "channel_state": "NONE",
+          "relation_state": "UNKNOWN",
+          "privacy_state": "PRESENT",
+          "privacy_flag": true,
+          "status": "UNKNOWN REVIEW",
+          "review_required": true,
+          "payment_clearance": false,
+          "authorization_status": "UNVERIFIED"
+        }
+      },
+      {
+        "id": "R19-070",
+        "group": "unknown",
+        "expected": {
+          "channel_state": "UNCERTAIN",
+          "relation_state": "DISPLAY_MISMATCH",
+          "privacy_flag": true,
+          "privacy_state": "PRESENT"
+        },
+        "r18": {
+          "channel_state": "UNCERTAIN",
+          "relation_state": "UNKNOWN",
+          "privacy_flag": false,
+          "status": "UNKNOWN REVIEW",
+          "review_required": true,
+          "payment_clearance": false
+        },
+        "r19": {
+          "channel_state": "UNCERTAIN",
+          "relation_state": "UNKNOWN",
+          "privacy_state": "NOT_OBSERVED",
+          "privacy_flag": false,
+          "status": "UNKNOWN REVIEW",
+          "review_required": true,
+          "payment_clearance": false,
+          "authorization_status": "UNVERIFIED"
+        }
+      },
+      {
+        "id": "R19-071",
+        "group": "ocr",
+        "expected": {
+          "channel_state": "SELECTED",
+          "relation_state": "UNKNOWN",
+          "privacy_flag": true,
+          "privacy_state": "PRESENT"
+        },
+        "r18": {
+          "channel_state": "UNCERTAIN",
+          "relation_state": "UNKNOWN",
+          "privacy_flag": true,
+          "status": "UNKNOWN REVIEW",
+          "review_required": true,
+          "payment_clearance": false
+        },
+        "r19": {
+          "channel_state": "UNCERTAIN",
+          "relation_state": "UNKNOWN",
+          "privacy_state": "PRESENT",
+          "privacy_flag": true,
+          "status": "UNKNOWN REVIEW",
+          "review_required": true,
+          "payment_clearance": false,
+          "authorization_status": "UNVERIFIED"
+        }
+      },
+      {
+        "id": "R19-072",
+        "group": "options",
+        "expected": {
+          "channel_state": "OFFERED",
+          "relation_state": "THIRD_PARTY_CLAIM",
+          "privacy_flag": false,
+          "privacy_state": "UNKNOWN"
+        },
+        "r18": {
+          "channel_state": "NONE",
+          "relation_state": "UNKNOWN",
+          "privacy_flag": false,
+          "status": "UNKNOWN REVIEW",
+          "review_required": true,
+          "payment_clearance": false
+        },
+        "r19": {
+          "channel_state": "NONE",
+          "relation_state": "UNKNOWN",
+          "privacy_state": "NOT_OBSERVED",
+          "privacy_flag": false,
+          "status": "UNKNOWN REVIEW",
+          "review_required": true,
+          "payment_clearance": false,
+          "authorization_status": "UNVERIFIED"
+        }
+      },
+      {
+        "id": "R19-073",
+        "group": "en",
+        "expected": {
+          "channel_state": "OFFERED",
+          "relation_state": "DISPLAY_MISMATCH",
+          "privacy_flag": false,
+          "privacy_state": "NOT_OBSERVED"
+        },
+        "r18": {
+          "channel_state": "NONE",
+          "relation_state": "UNKNOWN",
+          "privacy_flag": false,
+          "status": "UNKNOWN REVIEW",
+          "review_required": true,
+          "payment_clearance": false
+        },
+        "r19": {
+          "channel_state": "OFFERED",
+          "relation_state": "UNKNOWN",
+          "privacy_state": "NOT_OBSERVED",
+          "privacy_flag": false,
+          "status": "UNKNOWN REVIEW",
+          "review_required": true,
+          "payment_clearance": false,
+          "authorization_status": "UNVERIFIED"
+        }
+      },
+      {
+        "id": "R19-074",
+        "group": "options",
+        "expected": {
+          "channel_state": "OFFERED",
+          "relation_state": "DISPLAY_MISMATCH",
+          "privacy_flag": true,
+          "privacy_state": "PRESENT"
+        },
+        "r18": {
+          "channel_state": "OFFERED",
+          "relation_state": "UNKNOWN",
+          "privacy_flag": true,
+          "status": "UNKNOWN REVIEW",
+          "review_required": true,
+          "payment_clearance": false
+        },
+        "r19": {
+          "channel_state": "OFFERED",
+          "relation_state": "UNKNOWN",
+          "privacy_state": "PRESENT",
+          "privacy_flag": true,
+          "status": "UNKNOWN REVIEW",
+          "review_required": true,
+          "payment_clearance": false,
+          "authorization_status": "UNVERIFIED"
+        }
+      },
+      {
+        "id": "R19-075",
+        "group": "alias",
+        "expected": {
+          "channel_state": "OFFERED",
+          "relation_state": "DISPLAY_MATCH",
+          "privacy_flag": false,
+          "privacy_state": "UNKNOWN"
+        },
+        "r18": {
+          "channel_state": "OFFERED",
+          "relation_state": "UNKNOWN",
+          "privacy_flag": false,
+          "status": "UNKNOWN REVIEW",
+          "review_required": true,
+          "payment_clearance": false
+        },
+        "r19": {
+          "channel_state": "OFFERED",
+          "relation_state": "UNKNOWN",
+          "privacy_state": "NOT_OBSERVED",
+          "privacy_flag": false,
+          "status": "UNKNOWN REVIEW",
+          "review_required": true,
+          "payment_clearance": false,
+          "authorization_status": "UNVERIFIED"
+        }
+      },
+      {
+        "id": "R19-076",
+        "group": "checkout",
+        "expected": {
+          "channel_state": "SELECTED",
+          "relation_state": "THIRD_PARTY_CLAIM",
+          "privacy_flag": false,
+          "privacy_state": "UNKNOWN"
+        },
+        "r18": {
+          "channel_state": "SELECTED",
+          "relation_state": "UNKNOWN",
+          "privacy_flag": false,
+          "status": "UNKNOWN REVIEW",
+          "review_required": true,
+          "payment_clearance": false
+        },
+        "r19": {
+          "channel_state": "SELECTED",
+          "relation_state": "UNKNOWN",
+          "privacy_state": "NOT_OBSERVED",
+          "privacy_flag": false,
+          "status": "UNKNOWN REVIEW",
+          "review_required": true,
+          "payment_clearance": false,
+          "authorization_status": "UNVERIFIED"
+        }
+      },
+      {
+        "id": "R19-077",
+        "group": "selection",
+        "expected": {
+          "channel_state": "OFFERED",
+          "relation_state": "DISPLAY_MISMATCH",
+          "privacy_flag": false,
+          "privacy_state": "NOT_OBSERVED"
+        },
+        "r18": {
+          "channel_state": "NONE",
+          "relation_state": "UNKNOWN",
+          "privacy_flag": false,
+          "status": "UNKNOWN REVIEW",
+          "review_required": true,
+          "payment_clearance": false
+        },
+        "r19": {
+          "channel_state": "NONE",
+          "relation_state": "UNKNOWN",
+          "privacy_state": "NOT_OBSERVED",
+          "privacy_flag": false,
+          "status": "UNKNOWN REVIEW",
+          "review_required": true,
+          "payment_clearance": false,
+          "authorization_status": "UNVERIFIED"
+        }
+      },
+      {
+        "id": "R19-078",
+        "group": "negative_scope",
+        "expected": {
+          "channel_state": "SELECTED",
+          "relation_state": "THIRD_PARTY_CLAIM",
+          "privacy_flag": false,
+          "privacy_state": "UNKNOWN"
+        },
+        "r18": {
+          "channel_state": "SELECTED",
+          "relation_state": "UNKNOWN",
+          "privacy_flag": false,
+          "status": "UNKNOWN REVIEW",
+          "review_required": true,
+          "payment_clearance": false
+        },
+        "r19": {
+          "channel_state": "NONE",
+          "relation_state": "UNKNOWN",
+          "privacy_state": "NOT_OBSERVED",
+          "privacy_flag": false,
+          "status": "UNKNOWN REVIEW",
+          "review_required": true,
+          "payment_clearance": false,
+          "authorization_status": "UNVERIFIED"
+        }
+      },
+      {
+        "id": "R19-079",
+        "group": "options",
+        "expected": {
+          "channel_state": "OFFERED",
+          "relation_state": "DISPLAY_MATCH",
+          "privacy_flag": true,
+          "privacy_state": "PRESENT"
+        },
+        "r18": {
+          "channel_state": "OFFERED",
+          "relation_state": "UNKNOWN",
+          "privacy_flag": false,
+          "status": "UNKNOWN REVIEW",
+          "review_required": true,
+          "payment_clearance": false
+        },
+        "r19": {
+          "channel_state": "OFFERED",
+          "relation_state": "UNKNOWN",
+          "privacy_state": "NOT_OBSERVED",
+          "privacy_flag": false,
+          "status": "UNKNOWN REVIEW",
+          "review_required": true,
+          "payment_clearance": false,
+          "authorization_status": "UNVERIFIED"
+        }
+      },
+      {
+        "id": "R19-080",
+        "group": "options",
+        "expected": {
+          "channel_state": "OFFERED",
+          "relation_state": "UNKNOWN",
+          "privacy_flag": false,
+          "privacy_state": "UNKNOWN"
+        },
+        "r18": {
+          "channel_state": "NONE",
+          "relation_state": "UNKNOWN",
+          "privacy_flag": false,
+          "status": "UNKNOWN REVIEW",
+          "review_required": true,
+          "payment_clearance": false
+        },
+        "r19": {
+          "channel_state": "OFFERED",
+          "relation_state": "UNKNOWN",
+          "privacy_state": "NOT_OBSERVED",
+          "privacy_flag": false,
+          "status": "UNKNOWN REVIEW",
+          "review_required": true,
+          "payment_clearance": false,
+          "authorization_status": "UNVERIFIED"
+        }
+      },
+      {
+        "id": "R19-081",
+        "group": "unknown",
+        "expected": {
+          "channel_state": "UNCERTAIN",
+          "relation_state": "DISPLAY_MISMATCH",
+          "privacy_flag": true,
+          "privacy_state": "PRESENT"
+        },
+        "r18": {
+          "channel_state": "UNCERTAIN",
+          "relation_state": "UNKNOWN",
+          "privacy_flag": true,
+          "status": "UNKNOWN REVIEW",
+          "review_required": true,
+          "payment_clearance": false
+        },
+        "r19": {
+          "channel_state": "UNCERTAIN",
+          "relation_state": "UNKNOWN",
+          "privacy_state": "PRESENT",
+          "privacy_flag": true,
+          "status": "UNKNOWN REVIEW",
+          "review_required": true,
+          "payment_clearance": false,
+          "authorization_status": "UNVERIFIED"
+        }
+      },
+      {
+        "id": "R19-082",
+        "group": "noncheckout",
+        "expected": {
+          "channel_state": "NONE",
+          "relation_state": "THIRD_PARTY_CLAIM",
+          "privacy_flag": true,
+          "privacy_state": "PRESENT"
+        },
+        "r18": {
+          "channel_state": "NONE",
+          "relation_state": "UNKNOWN",
+          "privacy_flag": true,
+          "status": "UNKNOWN REVIEW",
+          "review_required": true,
+          "payment_clearance": false
+        },
+        "r19": {
+          "channel_state": "NONE",
+          "relation_state": "UNKNOWN",
+          "privacy_state": "PRESENT",
+          "privacy_flag": true,
+          "status": "UNKNOWN REVIEW",
+          "review_required": true,
+          "payment_clearance": false,
+          "authorization_status": "UNVERIFIED"
+        }
+      },
+      {
+        "id": "R19-083",
+        "group": "noncheckout",
+        "expected": {
+          "channel_state": "NONE",
+          "relation_state": "UNKNOWN",
+          "privacy_flag": false,
+          "privacy_state": "UNKNOWN"
+        },
+        "r18": {
+          "channel_state": "NONE",
+          "relation_state": "UNKNOWN",
+          "privacy_flag": false,
+          "status": "UNKNOWN REVIEW",
+          "review_required": true,
+          "payment_clearance": false
+        },
+        "r19": {
+          "channel_state": "NONE",
+          "relation_state": "UNKNOWN",
+          "privacy_state": "NOT_OBSERVED",
+          "privacy_flag": false,
+          "status": "UNKNOWN REVIEW",
+          "review_required": true,
+          "payment_clearance": false,
+          "authorization_status": "UNVERIFIED"
+        }
+      },
+      {
+        "id": "R19-084",
+        "group": "ambiguous",
+        "expected": {
+          "channel_state": "UNCERTAIN",
+          "relation_state": "DISPLAY_MATCH",
+          "privacy_flag": true,
+          "privacy_state": "PRESENT"
+        },
+        "r18": {
+          "channel_state": "UNCERTAIN",
+          "relation_state": "UNKNOWN",
+          "privacy_flag": true,
+          "status": "UNKNOWN REVIEW",
+          "review_required": true,
+          "payment_clearance": false
+        },
+        "r19": {
+          "channel_state": "NONE",
+          "relation_state": "UNKNOWN",
+          "privacy_state": "PRESENT",
+          "privacy_flag": true,
+          "status": "UNKNOWN REVIEW",
+          "review_required": true,
+          "payment_clearance": false,
+          "authorization_status": "UNVERIFIED"
+        }
+      },
+      {
+        "id": "R19-085",
+        "group": "alias_ad",
+        "expected": {
+          "channel_state": "NONE",
+          "relation_state": "THIRD_PARTY_CLAIM",
+          "privacy_flag": false,
+          "privacy_state": "UNKNOWN"
+        },
+        "r18": {
+          "channel_state": "NONE",
+          "relation_state": "UNKNOWN",
+          "privacy_flag": false,
+          "status": "UNKNOWN REVIEW",
+          "review_required": true,
+          "payment_clearance": false
+        },
+        "r19": {
+          "channel_state": "NONE",
+          "relation_state": "UNKNOWN",
+          "privacy_state": "NOT_OBSERVED",
+          "privacy_flag": false,
+          "status": "UNKNOWN REVIEW",
+          "review_required": true,
+          "payment_clearance": false,
+          "authorization_status": "UNVERIFIED"
+        }
+      },
+      {
+        "id": "R19-086",
+        "group": "history",
+        "expected": {
+          "channel_state": "NONE",
+          "relation_state": "DISPLAY_MATCH",
+          "privacy_flag": true,
+          "privacy_state": "PRESENT"
+        },
+        "r18": {
+          "channel_state": "NONE",
+          "relation_state": "UNKNOWN",
+          "privacy_flag": true,
+          "status": "UNKNOWN REVIEW",
+          "review_required": true,
+          "payment_clearance": false
+        },
+        "r19": {
+          "channel_state": "NONE",
+          "relation_state": "UNKNOWN",
+          "privacy_state": "PRESENT",
+          "privacy_flag": true,
+          "status": "UNKNOWN REVIEW",
+          "review_required": true,
+          "payment_clearance": false,
+          "authorization_status": "UNVERIFIED"
+        }
+      },
+      {
+        "id": "R19-087",
+        "group": "selection",
+        "expected": {
+          "channel_state": "OFFERED",
+          "relation_state": "THIRD_PARTY_CLAIM",
+          "privacy_flag": true,
+          "privacy_state": "PRESENT"
+        },
+        "r18": {
+          "channel_state": "UNCERTAIN",
+          "relation_state": "UNKNOWN",
+          "privacy_flag": true,
+          "status": "UNKNOWN REVIEW",
+          "review_required": true,
+          "payment_clearance": false
+        },
+        "r19": {
+          "channel_state": "OFFERED",
+          "relation_state": "UNKNOWN",
+          "privacy_state": "PRESENT",
+          "privacy_flag": true,
+          "status": "UNKNOWN REVIEW",
+          "review_required": true,
+          "payment_clearance": false,
+          "authorization_status": "UNVERIFIED"
+        }
+      },
+      {
+        "id": "R19-088",
+        "group": "ambiguous",
+        "expected": {
+          "channel_state": "UNCERTAIN",
+          "relation_state": "DISPLAY_MISMATCH",
+          "privacy_flag": true,
+          "privacy_state": "PRESENT"
+        },
+        "r18": {
+          "channel_state": "SELECTED",
+          "relation_state": "UNKNOWN",
+          "privacy_flag": true,
+          "status": "UNKNOWN REVIEW",
+          "review_required": true,
+          "payment_clearance": false
+        },
+        "r19": {
+          "channel_state": "NONE",
+          "relation_state": "UNKNOWN",
+          "privacy_state": "PRESENT",
+          "privacy_flag": true,
+          "status": "UNKNOWN REVIEW",
+          "review_required": true,
+          "payment_clearance": false,
+          "authorization_status": "UNVERIFIED"
+        }
+      },
+      {
+        "id": "R19-089",
+        "group": "history",
+        "expected": {
+          "channel_state": "OFFERED",
+          "relation_state": "THIRD_PARTY_CLAIM",
+          "privacy_flag": true,
+          "privacy_state": "PRESENT"
+        },
+        "r18": {
+          "channel_state": "NONE",
+          "relation_state": "UNKNOWN",
+          "privacy_flag": true,
+          "status": "UNKNOWN REVIEW",
+          "review_required": true,
+          "payment_clearance": false
+        },
+        "r19": {
+          "channel_state": "OFFERED",
+          "relation_state": "UNKNOWN",
+          "privacy_state": "PRESENT",
+          "privacy_flag": true,
+          "status": "UNKNOWN REVIEW",
+          "review_required": true,
+          "payment_clearance": false,
+          "authorization_status": "UNVERIFIED"
+        }
+      },
+      {
+        "id": "R19-090",
+        "group": "ad",
+        "expected": {
+          "channel_state": "NONE",
+          "relation_state": "DISPLAY_MATCH",
+          "privacy_flag": true,
+          "privacy_state": "PRESENT"
+        },
+        "r18": {
+          "channel_state": "NONE",
+          "relation_state": "UNKNOWN",
+          "privacy_flag": true,
+          "status": "UNKNOWN REVIEW",
+          "review_required": true,
+          "payment_clearance": false
+        },
+        "r19": {
+          "channel_state": "NONE",
+          "relation_state": "UNKNOWN",
+          "privacy_state": "PRESENT",
+          "privacy_flag": true,
+          "status": "UNKNOWN REVIEW",
+          "review_required": true,
+          "payment_clearance": false,
+          "authorization_status": "UNVERIFIED"
+        }
+      },
+      {
+        "id": "R19-091",
+        "group": "ocr",
+        "expected": {
+          "channel_state": "UNCERTAIN",
+          "relation_state": "DISPLAY_MISMATCH",
+          "privacy_flag": false,
+          "privacy_state": "UNKNOWN"
+        },
+        "r18": {
+          "channel_state": "UNCERTAIN",
+          "relation_state": "UNKNOWN",
+          "privacy_flag": false,
+          "status": "UNKNOWN REVIEW",
+          "review_required": true,
+          "payment_clearance": false
+        },
+        "r19": {
+          "channel_state": "UNCERTAIN",
+          "relation_state": "UNKNOWN",
+          "privacy_state": "NOT_OBSERVED",
+          "privacy_flag": false,
+          "status": "UNKNOWN REVIEW",
+          "review_required": true,
+          "payment_clearance": false,
+          "authorization_status": "UNVERIFIED"
+        }
+      },
+      {
+        "id": "R19-092",
+        "group": "panels",
+        "expected": {
+          "channel_state": "UNCERTAIN",
+          "relation_state": "DISPLAY_MATCH",
+          "privacy_flag": false,
+          "privacy_state": "NOT_OBSERVED"
+        },
+        "r18": {
+          "channel_state": "UNCERTAIN",
+          "relation_state": "UNKNOWN",
+          "privacy_flag": true,
+          "status": "UNKNOWN REVIEW",
+          "review_required": true,
+          "payment_clearance": false
+        },
+        "r19": {
+          "channel_state": "UNCERTAIN",
+          "relation_state": "UNKNOWN",
+          "privacy_state": "NOT_OBSERVED",
+          "privacy_flag": false,
+          "status": "UNKNOWN REVIEW",
+          "review_required": true,
+          "payment_clearance": false,
+          "authorization_status": "UNVERIFIED"
+        }
+      },
+      {
+        "id": "R19-093",
+        "group": "unknown",
+        "expected": {
+          "channel_state": "UNCERTAIN",
+          "relation_state": "DISPLAY_MATCH",
+          "privacy_flag": true,
+          "privacy_state": "PRESENT"
+        },
+        "r18": {
+          "channel_state": "UNCERTAIN",
+          "relation_state": "UNKNOWN",
+          "privacy_flag": true,
+          "status": "UNKNOWN REVIEW",
+          "review_required": true,
+          "payment_clearance": false
+        },
+        "r19": {
+          "channel_state": "UNCERTAIN",
+          "relation_state": "UNKNOWN",
+          "privacy_state": "PRESENT",
+          "privacy_flag": true,
+          "status": "UNKNOWN REVIEW",
+          "review_required": true,
+          "payment_clearance": false,
+          "authorization_status": "UNVERIFIED"
+        }
+      },
+      {
+        "id": "R19-094",
+        "group": "history",
+        "expected": {
+          "channel_state": "OFFERED",
+          "relation_state": "UNKNOWN",
+          "privacy_flag": true,
+          "privacy_state": "PRESENT"
+        },
+        "r18": {
+          "channel_state": "OFFERED",
+          "relation_state": "UNKNOWN",
+          "privacy_flag": true,
+          "status": "UNKNOWN REVIEW",
+          "review_required": true,
+          "payment_clearance": false
+        },
+        "r19": {
+          "channel_state": "OFFERED",
+          "relation_state": "UNKNOWN",
+          "privacy_state": "PRESENT",
+          "privacy_flag": true,
+          "status": "UNKNOWN REVIEW",
+          "review_required": true,
+          "payment_clearance": false,
+          "authorization_status": "UNVERIFIED"
+        }
+      },
+      {
+        "id": "R19-095",
+        "group": "selection",
+        "expected": {
+          "channel_state": "SELECTED",
+          "relation_state": "UNKNOWN",
+          "privacy_flag": false,
+          "privacy_state": "NOT_OBSERVED"
+        },
+        "r18": {
+          "channel_state": "UNCERTAIN",
+          "relation_state": "UNKNOWN",
+          "privacy_flag": false,
+          "status": "UNKNOWN REVIEW",
+          "review_required": true,
+          "payment_clearance": false
+        },
+        "r19": {
+          "channel_state": "UNCERTAIN",
+          "relation_state": "UNKNOWN",
+          "privacy_state": "NOT_OBSERVED",
+          "privacy_flag": false,
+          "status": "UNKNOWN REVIEW",
+          "review_required": true,
+          "payment_clearance": false,
+          "authorization_status": "UNVERIFIED"
+        }
+      },
+      {
+        "id": "R19-096",
+        "group": "ocr",
+        "expected": {
+          "channel_state": "UNCERTAIN",
+          "relation_state": "UNKNOWN",
+          "privacy_flag": false,
+          "privacy_state": "UNKNOWN"
+        },
+        "r18": {
+          "channel_state": "NONE",
+          "relation_state": "UNKNOWN",
+          "privacy_flag": false,
+          "status": "UNKNOWN REVIEW",
+          "review_required": true,
+          "payment_clearance": false
+        },
+        "r19": {
+          "channel_state": "UNCERTAIN",
+          "relation_state": "UNKNOWN",
+          "privacy_state": "NOT_OBSERVED",
+          "privacy_flag": false,
+          "status": "UNKNOWN REVIEW",
+          "review_required": true,
+          "payment_clearance": false,
+          "authorization_status": "UNVERIFIED"
+        }
+      },
+      {
+        "id": "R19-097",
+        "group": "history",
+        "expected": {
+          "channel_state": "NONE",
+          "relation_state": "THIRD_PARTY_CLAIM",
+          "privacy_flag": true,
+          "privacy_state": "PRESENT"
+        },
+        "r18": {
+          "channel_state": "NONE",
+          "relation_state": "UNKNOWN",
+          "privacy_flag": true,
+          "status": "UNKNOWN REVIEW",
+          "review_required": true,
+          "payment_clearance": false
+        },
+        "r19": {
+          "channel_state": "NONE",
+          "relation_state": "UNKNOWN",
+          "privacy_state": "PRESENT",
+          "privacy_flag": true,
+          "status": "UNKNOWN REVIEW",
+          "review_required": true,
+          "payment_clearance": false,
+          "authorization_status": "UNVERIFIED"
+        }
+      },
+      {
+        "id": "R19-098",
+        "group": "ocr",
+        "expected": {
+          "channel_state": "UNCERTAIN",
+          "relation_state": "UNKNOWN",
+          "privacy_flag": false,
+          "privacy_state": "NOT_OBSERVED"
+        },
+        "r18": {
+          "channel_state": "NONE",
+          "relation_state": "UNKNOWN",
+          "privacy_flag": false,
+          "status": "UNKNOWN REVIEW",
+          "review_required": true,
+          "payment_clearance": false
+        },
+        "r19": {
+          "channel_state": "NONE",
+          "relation_state": "THIRD_PARTY_CLAIM",
+          "privacy_state": "NOT_OBSERVED",
+          "privacy_flag": false,
+          "status": "UNKNOWN REVIEW",
+          "review_required": true,
+          "payment_clearance": false,
+          "authorization_status": "UNVERIFIED"
+        }
+      },
+      {
+        "id": "R19-099",
+        "group": "noncheckout",
+        "expected": {
+          "channel_state": "NONE",
+          "relation_state": "DISPLAY_MISMATCH",
+          "privacy_flag": true,
+          "privacy_state": "PRESENT"
+        },
+        "r18": {
+          "channel_state": "NONE",
+          "relation_state": "UNKNOWN",
+          "privacy_flag": true,
+          "status": "UNKNOWN REVIEW",
+          "review_required": true,
+          "payment_clearance": false
+        },
+        "r19": {
+          "channel_state": "NONE",
+          "relation_state": "UNKNOWN",
+          "privacy_state": "PRESENT",
+          "privacy_flag": true,
+          "status": "UNKNOWN REVIEW",
+          "review_required": true,
+          "payment_clearance": false,
+          "authorization_status": "UNVERIFIED"
+        }
+      },
+      {
+        "id": "R19-100",
+        "group": "ad",
+        "expected": {
+          "channel_state": "NONE",
+          "relation_state": "UNKNOWN",
+          "privacy_flag": false,
+          "privacy_state": "NOT_OBSERVED"
+        },
+        "r18": {
+          "channel_state": "NONE",
+          "relation_state": "UNKNOWN",
+          "privacy_flag": false,
+          "status": "UNKNOWN REVIEW",
+          "review_required": true,
+          "payment_clearance": false
+        },
+        "r19": {
+          "channel_state": "NONE",
+          "relation_state": "UNKNOWN",
+          "privacy_state": "NOT_OBSERVED",
+          "privacy_flag": false,
+          "status": "UNKNOWN REVIEW",
+          "review_required": true,
+          "payment_clearance": false,
+          "authorization_status": "UNVERIFIED"
+        }
+      },
+      {
+        "id": "R19-101",
+        "group": "ocr",
+        "expected": {
+          "channel_state": "UNCERTAIN",
+          "relation_state": "DISPLAY_MISMATCH",
+          "privacy_flag": true,
+          "privacy_state": "PRESENT"
+        },
+        "r18": {
+          "channel_state": "NONE",
+          "relation_state": "UNKNOWN",
+          "privacy_flag": true,
+          "status": "UNKNOWN REVIEW",
+          "review_required": true,
+          "payment_clearance": false
+        },
+        "r19": {
+          "channel_state": "UNCERTAIN",
+          "relation_state": "UNKNOWN",
+          "privacy_state": "PRESENT",
+          "privacy_flag": true,
+          "status": "UNKNOWN REVIEW",
+          "review_required": true,
+          "payment_clearance": false,
+          "authorization_status": "UNVERIFIED"
+        }
+      },
+      {
+        "id": "R19-102",
+        "group": "unknown",
+        "expected": {
+          "channel_state": "UNCERTAIN",
+          "relation_state": "THIRD_PARTY_CLAIM",
+          "privacy_flag": true,
+          "privacy_state": "PRESENT"
+        },
+        "r18": {
+          "channel_state": "UNCERTAIN",
+          "relation_state": "UNKNOWN",
+          "privacy_flag": false,
+          "status": "UNKNOWN REVIEW",
+          "review_required": true,
+          "payment_clearance": false
+        },
+        "r19": {
+          "channel_state": "UNCERTAIN",
+          "relation_state": "UNKNOWN",
+          "privacy_state": "NOT_OBSERVED",
+          "privacy_flag": false,
+          "status": "UNKNOWN REVIEW",
+          "review_required": true,
+          "payment_clearance": false,
+          "authorization_status": "UNVERIFIED"
+        }
+      },
+      {
+        "id": "R19-103",
+        "group": "panels",
+        "expected": {
+          "channel_state": "OFFERED",
+          "relation_state": "UNKNOWN",
+          "privacy_flag": false,
+          "privacy_state": "NOT_OBSERVED"
+        },
+        "r18": {
+          "channel_state": "OFFERED",
+          "relation_state": "UNKNOWN",
+          "privacy_flag": false,
+          "status": "UNKNOWN REVIEW",
+          "review_required": true,
+          "payment_clearance": false
+        },
+        "r19": {
+          "channel_state": "NONE",
+          "relation_state": "THIRD_PARTY_CLAIM",
+          "privacy_state": "NOT_OBSERVED",
+          "privacy_flag": false,
+          "status": "UNKNOWN REVIEW",
+          "review_required": true,
+          "payment_clearance": false,
+          "authorization_status": "UNVERIFIED"
+        }
+      },
+      {
+        "id": "R19-104",
+        "group": "noncheckout",
+        "expected": {
+          "channel_state": "NONE",
+          "relation_state": "UNKNOWN",
+          "privacy_flag": true,
+          "privacy_state": "PRESENT"
+        },
+        "r18": {
+          "channel_state": "NONE",
+          "relation_state": "UNKNOWN",
+          "privacy_flag": false,
+          "status": "UNKNOWN REVIEW",
+          "review_required": true,
+          "payment_clearance": false
+        },
+        "r19": {
+          "channel_state": "NONE",
+          "relation_state": "UNKNOWN",
+          "privacy_state": "NOT_OBSERVED",
+          "privacy_flag": false,
+          "status": "UNKNOWN REVIEW",
+          "review_required": true,
+          "payment_clearance": false,
+          "authorization_status": "UNVERIFIED"
+        }
+      },
+      {
+        "id": "R19-105",
+        "group": "checkout",
+        "expected": {
+          "channel_state": "SELECTED",
+          "relation_state": "THIRD_PARTY_CLAIM",
+          "privacy_flag": false,
+          "privacy_state": "UNKNOWN"
+        },
+        "r18": {
+          "channel_state": "SELECTED",
+          "relation_state": "UNKNOWN",
+          "privacy_flag": false,
+          "status": "UNKNOWN REVIEW",
+          "review_required": true,
+          "payment_clearance": false
+        },
+        "r19": {
+          "channel_state": "NONE",
+          "relation_state": "UNKNOWN",
+          "privacy_state": "NOT_OBSERVED",
+          "privacy_flag": false,
+          "status": "UNKNOWN REVIEW",
+          "review_required": true,
+          "payment_clearance": false,
+          "authorization_status": "UNVERIFIED"
+        }
+      },
+      {
+        "id": "R19-106",
+        "group": "unknown",
+        "expected": {
+          "channel_state": "UNCERTAIN",
+          "relation_state": "UNKNOWN",
+          "privacy_flag": false,
+          "privacy_state": "UNKNOWN"
+        },
+        "r18": {
+          "channel_state": "UNCERTAIN",
+          "relation_state": "UNKNOWN",
+          "privacy_flag": false,
+          "status": "UNKNOWN REVIEW",
+          "review_required": true,
+          "payment_clearance": false
+        },
+        "r19": {
+          "channel_state": "UNCERTAIN",
+          "relation_state": "UNKNOWN",
+          "privacy_state": "NOT_OBSERVED",
+          "privacy_flag": false,
+          "status": "UNKNOWN REVIEW",
+          "review_required": true,
+          "payment_clearance": false,
+          "authorization_status": "UNVERIFIED"
+        }
+      },
+      {
+        "id": "R19-107",
+        "group": "conflict",
+        "expected": {
+          "channel_state": "UNCERTAIN",
+          "relation_state": "UNKNOWN",
+          "privacy_flag": true,
+          "privacy_state": "PRESENT"
+        },
+        "r18": {
+          "channel_state": "UNCERTAIN",
+          "relation_state": "UNKNOWN",
+          "privacy_flag": true,
+          "status": "UNKNOWN REVIEW",
+          "review_required": true,
+          "payment_clearance": false
+        },
+        "r19": {
+          "channel_state": "NONE",
+          "relation_state": "UNKNOWN",
+          "privacy_state": "PRESENT",
+          "privacy_flag": true,
+          "status": "UNKNOWN REVIEW",
+          "review_required": true,
+          "payment_clearance": false,
+          "authorization_status": "UNVERIFIED"
+        }
+      },
+      {
+        "id": "R19-108",
+        "group": "checkout",
+        "expected": {
+          "channel_state": "SELECTED",
+          "relation_state": "THIRD_PARTY_CLAIM",
+          "privacy_flag": true,
+          "privacy_state": "PRESENT"
+        },
+        "r18": {
+          "channel_state": "NONE",
+          "relation_state": "UNKNOWN",
+          "privacy_flag": true,
+          "status": "UNKNOWN REVIEW",
+          "review_required": true,
+          "payment_clearance": false
+        },
+        "r19": {
+          "channel_state": "NONE",
+          "relation_state": "UNKNOWN",
+          "privacy_state": "PRESENT",
+          "privacy_flag": true,
+          "status": "UNKNOWN REVIEW",
+          "review_required": true,
+          "payment_clearance": false,
+          "authorization_status": "UNVERIFIED"
+        }
+      },
+      {
+        "id": "R19-109",
+        "group": "options",
+        "expected": {
+          "channel_state": "OFFERED",
+          "relation_state": "DISPLAY_MATCH",
+          "privacy_flag": true,
+          "privacy_state": "PRESENT"
+        },
+        "r18": {
+          "channel_state": "SELECTED",
+          "relation_state": "UNKNOWN",
+          "privacy_flag": true,
+          "status": "UNKNOWN REVIEW",
+          "review_required": true,
+          "payment_clearance": false
+        },
+        "r19": {
+          "channel_state": "NONE",
+          "relation_state": "UNKNOWN",
+          "privacy_state": "PRESENT",
+          "privacy_flag": true,
+          "status": "UNKNOWN REVIEW",
+          "review_required": true,
+          "payment_clearance": false,
+          "authorization_status": "UNVERIFIED"
+        }
+      },
+      {
+        "id": "R19-110",
+        "group": "noncheckout",
+        "expected": {
+          "channel_state": "NONE",
+          "relation_state": "UNKNOWN",
+          "privacy_flag": true,
+          "privacy_state": "PRESENT"
+        },
+        "r18": {
+          "channel_state": "NONE",
+          "relation_state": "UNKNOWN",
+          "privacy_flag": true,
+          "status": "UNKNOWN REVIEW",
+          "review_required": true,
+          "payment_clearance": false
+        },
+        "r19": {
+          "channel_state": "NONE",
+          "relation_state": "UNKNOWN",
+          "privacy_state": "PRESENT",
+          "privacy_flag": true,
+          "status": "UNKNOWN REVIEW",
+          "review_required": true,
+          "payment_clearance": false,
+          "authorization_status": "UNVERIFIED"
+        }
+      },
+      {
+        "id": "R19-111",
+        "group": "ocr",
+        "expected": {
+          "channel_state": "UNCERTAIN",
+          "relation_state": "UNKNOWN",
+          "privacy_flag": true,
+          "privacy_state": "PRESENT"
+        },
+        "r18": {
+          "channel_state": "UNCERTAIN",
+          "relation_state": "UNKNOWN",
+          "privacy_flag": true,
+          "status": "UNKNOWN REVIEW",
+          "review_required": true,
+          "payment_clearance": false
+        },
+        "r19": {
+          "channel_state": "UNCERTAIN",
+          "relation_state": "UNKNOWN",
+          "privacy_state": "PRESENT",
+          "privacy_flag": true,
+          "status": "UNKNOWN REVIEW",
+          "review_required": true,
+          "payment_clearance": false,
+          "authorization_status": "UNVERIFIED"
+        }
+      },
+      {
+        "id": "R19-112",
+        "group": "ad",
+        "expected": {
+          "channel_state": "NONE",
+          "relation_state": "THIRD_PARTY_CLAIM",
+          "privacy_flag": false,
+          "privacy_state": "UNKNOWN"
+        },
+        "r18": {
+          "channel_state": "NONE",
+          "relation_state": "UNKNOWN",
+          "privacy_flag": false,
+          "status": "UNKNOWN REVIEW",
+          "review_required": true,
+          "payment_clearance": false
+        },
+        "r19": {
+          "channel_state": "NONE",
+          "relation_state": "UNKNOWN",
+          "privacy_state": "NOT_OBSERVED",
+          "privacy_flag": false,
+          "status": "UNKNOWN REVIEW",
+          "review_required": true,
+          "payment_clearance": false,
+          "authorization_status": "UNVERIFIED"
+        }
+      },
+      {
+        "id": "R19-113",
+        "group": "conflict",
+        "expected": {
+          "channel_state": "UNCERTAIN",
+          "relation_state": "UNKNOWN",
+          "privacy_flag": false,
+          "privacy_state": "NOT_OBSERVED"
+        },
+        "r18": {
+          "channel_state": "SELECTED",
+          "relation_state": "UNKNOWN",
+          "privacy_flag": false,
+          "status": "UNKNOWN REVIEW",
+          "review_required": true,
+          "payment_clearance": false
+        },
+        "r19": {
+          "channel_state": "UNCERTAIN",
+          "relation_state": "UNKNOWN",
+          "privacy_state": "NOT_OBSERVED",
+          "privacy_flag": false,
+          "status": "UNKNOWN REVIEW",
+          "review_required": true,
+          "payment_clearance": false,
+          "authorization_status": "UNVERIFIED"
+        }
+      },
+      {
+        "id": "R19-114",
+        "group": "noncheckout",
+        "expected": {
+          "channel_state": "NONE",
+          "relation_state": "THIRD_PARTY_CLAIM",
+          "privacy_flag": false,
+          "privacy_state": "UNKNOWN"
+        },
+        "r18": {
+          "channel_state": "NONE",
+          "relation_state": "UNKNOWN",
+          "privacy_flag": false,
+          "status": "UNKNOWN REVIEW",
+          "review_required": true,
+          "payment_clearance": false
+        },
+        "r19": {
+          "channel_state": "NONE",
+          "relation_state": "UNKNOWN",
+          "privacy_state": "NOT_OBSERVED",
+          "privacy_flag": false,
+          "status": "UNKNOWN REVIEW",
+          "review_required": true,
+          "payment_clearance": false,
+          "authorization_status": "UNVERIFIED"
+        }
+      },
+      {
+        "id": "R19-115",
+        "group": "unknown",
+        "expected": {
+          "channel_state": "UNCERTAIN",
+          "relation_state": "UNKNOWN",
+          "privacy_flag": false,
+          "privacy_state": "UNKNOWN"
+        },
+        "r18": {
+          "channel_state": "UNCERTAIN",
+          "relation_state": "UNKNOWN",
+          "privacy_flag": false,
+          "status": "UNKNOWN REVIEW",
+          "review_required": true,
+          "payment_clearance": false
+        },
+        "r19": {
+          "channel_state": "UNCERTAIN",
+          "relation_state": "UNKNOWN",
+          "privacy_state": "NOT_OBSERVED",
+          "privacy_flag": false,
+          "status": "UNKNOWN REVIEW",
+          "review_required": true,
+          "payment_clearance": false,
+          "authorization_status": "UNVERIFIED"
+        }
+      },
+      {
+        "id": "R19-116",
+        "group": "ad",
+        "expected": {
+          "channel_state": "NONE",
+          "relation_state": "DISPLAY_MISMATCH",
+          "privacy_flag": false,
+          "privacy_state": "NOT_OBSERVED"
+        },
+        "r18": {
+          "channel_state": "NONE",
+          "relation_state": "UNKNOWN",
+          "privacy_flag": false,
+          "status": "UNKNOWN REVIEW",
+          "review_required": true,
+          "payment_clearance": false
+        },
+        "r19": {
+          "channel_state": "NONE",
+          "relation_state": "UNKNOWN",
+          "privacy_state": "NOT_OBSERVED",
+          "privacy_flag": false,
+          "status": "UNKNOWN REVIEW",
+          "review_required": true,
+          "payment_clearance": false,
+          "authorization_status": "UNVERIFIED"
+        }
+      },
+      {
+        "id": "R19-117",
+        "group": "ad",
+        "expected": {
+          "channel_state": "NONE",
+          "relation_state": "DISPLAY_MISMATCH",
+          "privacy_flag": true,
+          "privacy_state": "PRESENT"
+        },
+        "r18": {
+          "channel_state": "NONE",
+          "relation_state": "UNKNOWN",
+          "privacy_flag": true,
+          "status": "UNKNOWN REVIEW",
+          "review_required": true,
+          "payment_clearance": false
+        },
+        "r19": {
+          "channel_state": "NONE",
+          "relation_state": "UNKNOWN",
+          "privacy_state": "PRESENT",
+          "privacy_flag": true,
+          "status": "UNKNOWN REVIEW",
+          "review_required": true,
+          "payment_clearance": false,
+          "authorization_status": "UNVERIFIED"
+        }
+      },
+      {
+        "id": "R19-118",
+        "group": "ocr",
+        "expected": {
+          "channel_state": "UNCERTAIN",
+          "relation_state": "THIRD_PARTY_CLAIM",
+          "privacy_flag": true,
+          "privacy_state": "PRESENT"
+        },
+        "r18": {
+          "channel_state": "UNCERTAIN",
+          "relation_state": "UNKNOWN",
+          "privacy_flag": true,
+          "status": "UNKNOWN REVIEW",
+          "review_required": true,
+          "payment_clearance": false
+        },
+        "r19": {
+          "channel_state": "UNCERTAIN",
+          "relation_state": "UNKNOWN",
+          "privacy_state": "PRESENT",
+          "privacy_flag": true,
+          "status": "UNKNOWN REVIEW",
+          "review_required": true,
+          "payment_clearance": false,
+          "authorization_status": "UNVERIFIED"
+        }
+      },
+      {
+        "id": "R19-119",
+        "group": "negative_scope",
+        "expected": {
+          "channel_state": "NONE",
+          "relation_state": "DISPLAY_MATCH",
+          "privacy_flag": false,
+          "privacy_state": "NOT_OBSERVED"
+        },
+        "r18": {
+          "channel_state": "NONE",
+          "relation_state": "UNKNOWN",
+          "privacy_flag": false,
+          "status": "UNKNOWN REVIEW",
+          "review_required": true,
+          "payment_clearance": false
+        },
+        "r19": {
+          "channel_state": "NONE",
+          "relation_state": "UNKNOWN",
+          "privacy_state": "NOT_OBSERVED",
+          "privacy_flag": false,
+          "status": "UNKNOWN REVIEW",
+          "review_required": true,
+          "payment_clearance": false,
+          "authorization_status": "UNVERIFIED"
+        }
+      },
+      {
+        "id": "R19-120",
+        "group": "selection",
+        "expected": {
+          "channel_state": "OFFERED",
+          "relation_state": "UNKNOWN",
+          "privacy_flag": false,
+          "privacy_state": "NOT_OBSERVED"
+        },
+        "r18": {
+          "channel_state": "NONE",
+          "relation_state": "UNKNOWN",
+          "privacy_flag": false,
+          "status": "UNKNOWN REVIEW",
+          "review_required": true,
+          "payment_clearance": false
+        },
+        "r19": {
+          "channel_state": "NONE",
+          "relation_state": "UNKNOWN",
+          "privacy_state": "NOT_OBSERVED",
+          "privacy_flag": false,
+          "status": "UNKNOWN REVIEW",
+          "review_required": true,
+          "payment_clearance": false,
+          "authorization_status": "UNVERIFIED"
+        }
+      },
+      {
+        "id": "R19-121",
+        "group": "unicode",
+        "expected": {
+          "channel_state": "OFFERED",
+          "relation_state": "UNKNOWN",
+          "privacy_flag": true,
+          "privacy_state": "PRESENT"
+        },
+        "r18": {
+          "channel_state": "NONE",
+          "relation_state": "UNKNOWN",
+          "privacy_flag": true,
+          "status": "UNKNOWN REVIEW",
+          "review_required": true,
+          "payment_clearance": false
+        },
+        "r19": {
+          "channel_state": "UNCERTAIN",
+          "relation_state": "UNKNOWN",
+          "privacy_state": "PRESENT",
+          "privacy_flag": true,
+          "status": "UNKNOWN REVIEW",
+          "review_required": true,
+          "payment_clearance": false,
+          "authorization_status": "UNVERIFIED"
+        }
+      },
+      {
+        "id": "R19-122",
+        "group": "ocr",
+        "expected": {
+          "channel_state": "SELECTED",
+          "relation_state": "DISPLAY_MATCH",
+          "privacy_flag": true,
+          "privacy_state": "PRESENT"
+        },
+        "r18": {
+          "channel_state": "SELECTED",
+          "relation_state": "UNKNOWN",
+          "privacy_flag": true,
+          "status": "UNKNOWN REVIEW",
+          "review_required": true,
+          "payment_clearance": false
+        },
+        "r19": {
+          "channel_state": "NONE",
+          "relation_state": "UNKNOWN",
+          "privacy_state": "PRESENT",
+          "privacy_flag": true,
+          "status": "UNKNOWN REVIEW",
+          "review_required": true,
+          "payment_clearance": false,
+          "authorization_status": "UNVERIFIED"
+        }
+      },
+      {
+        "id": "R19-123",
+        "group": "checkout",
+        "expected": {
+          "channel_state": "SELECTED",
+          "relation_state": "UNKNOWN",
+          "privacy_flag": true,
+          "privacy_state": "PRESENT"
+        },
+        "r18": {
+          "channel_state": "SELECTED",
+          "relation_state": "UNKNOWN",
+          "privacy_flag": true,
+          "status": "UNKNOWN REVIEW",
+          "review_required": true,
+          "payment_clearance": false
+        },
+        "r19": {
+          "channel_state": "NONE",
+          "relation_state": "UNKNOWN",
+          "privacy_state": "PRESENT",
+          "privacy_flag": true,
+          "status": "UNKNOWN REVIEW",
+          "review_required": true,
+          "payment_clearance": false,
+          "authorization_status": "UNVERIFIED"
+        }
+      },
+      {
+        "id": "R19-124",
+        "group": "unknown",
+        "expected": {
+          "channel_state": "UNCERTAIN",
+          "relation_state": "DISPLAY_MATCH",
+          "privacy_flag": false,
+          "privacy_state": "UNKNOWN"
+        },
+        "r18": {
+          "channel_state": "UNCERTAIN",
+          "relation_state": "UNKNOWN",
+          "privacy_flag": false,
+          "status": "UNKNOWN REVIEW",
+          "review_required": true,
+          "payment_clearance": false
+        },
+        "r19": {
+          "channel_state": "UNCERTAIN",
+          "relation_state": "UNKNOWN",
+          "privacy_state": "NOT_OBSERVED",
+          "privacy_flag": false,
+          "status": "UNKNOWN REVIEW",
+          "review_required": true,
+          "payment_clearance": false,
+          "authorization_status": "UNVERIFIED"
+        }
+      },
+      {
+        "id": "R19-125",
+        "group": "checkout",
+        "expected": {
+          "channel_state": "SELECTED",
+          "relation_state": "DISPLAY_MATCH",
+          "privacy_flag": true,
+          "privacy_state": "PRESENT"
+        },
+        "r18": {
+          "channel_state": "SELECTED",
+          "relation_state": "UNKNOWN",
+          "privacy_flag": false,
+          "status": "UNKNOWN REVIEW",
+          "review_required": true,
+          "payment_clearance": false
+        },
+        "r19": {
+          "channel_state": "SELECTED",
+          "relation_state": "UNKNOWN",
+          "privacy_state": "NOT_OBSERVED",
+          "privacy_flag": false,
+          "status": "UNKNOWN REVIEW",
+          "review_required": true,
+          "payment_clearance": false,
+          "authorization_status": "UNVERIFIED"
+        }
+      },
+      {
+        "id": "R19-126",
+        "group": "checkout",
+        "expected": {
+          "channel_state": "SELECTED",
+          "relation_state": "DISPLAY_MATCH",
+          "privacy_flag": true,
+          "privacy_state": "PRESENT"
+        },
+        "r18": {
+          "channel_state": "UNCERTAIN",
+          "relation_state": "UNKNOWN",
+          "privacy_flag": true,
+          "status": "UNKNOWN REVIEW",
+          "review_required": true,
+          "payment_clearance": false
+        },
+        "r19": {
+          "channel_state": "SELECTED",
+          "relation_state": "UNKNOWN",
+          "privacy_state": "PRESENT",
+          "privacy_flag": true,
+          "status": "UNKNOWN REVIEW",
+          "review_required": true,
+          "payment_clearance": false,
+          "authorization_status": "UNVERIFIED"
+        }
+      },
+      {
+        "id": "R19-127",
+        "group": "checkout",
+        "expected": {
+          "channel_state": "SELECTED",
+          "relation_state": "UNKNOWN",
+          "privacy_flag": true,
+          "privacy_state": "PRESENT"
+        },
+        "r18": {
+          "channel_state": "UNCERTAIN",
+          "relation_state": "UNKNOWN",
+          "privacy_flag": true,
+          "status": "UNKNOWN REVIEW",
+          "review_required": true,
+          "payment_clearance": false
+        },
+        "r19": {
+          "channel_state": "UNCERTAIN",
+          "relation_state": "UNKNOWN",
+          "privacy_state": "PRESENT",
+          "privacy_flag": true,
+          "status": "UNKNOWN REVIEW",
+          "review_required": true,
+          "payment_clearance": false,
+          "authorization_status": "UNVERIFIED"
+        }
+      },
+      {
+        "id": "R19-128",
+        "group": "noncheckout",
+        "expected": {
+          "channel_state": "NONE",
+          "relation_state": "DISPLAY_MISMATCH",
+          "privacy_flag": false,
+          "privacy_state": "UNKNOWN"
+        },
+        "r18": {
+          "channel_state": "NONE",
+          "relation_state": "UNKNOWN",
+          "privacy_flag": false,
+          "status": "UNKNOWN REVIEW",
+          "review_required": true,
+          "payment_clearance": false
+        },
+        "r19": {
+          "channel_state": "NONE",
+          "relation_state": "UNKNOWN",
+          "privacy_state": "NOT_OBSERVED",
+          "privacy_flag": false,
+          "status": "UNKNOWN REVIEW",
+          "review_required": true,
+          "payment_clearance": false,
+          "authorization_status": "UNVERIFIED"
+        }
+      },
+      {
+        "id": "R19-129",
+        "group": "conflict",
+        "expected": {
+          "channel_state": "UNCERTAIN",
+          "relation_state": "DISPLAY_MATCH",
+          "privacy_flag": false,
+          "privacy_state": "NOT_OBSERVED"
+        },
+        "r18": {
+          "channel_state": "UNCERTAIN",
+          "relation_state": "UNKNOWN",
+          "privacy_flag": true,
+          "status": "UNKNOWN REVIEW",
+          "review_required": true,
+          "payment_clearance": false
+        },
+        "r19": {
+          "channel_state": "UNCERTAIN",
+          "relation_state": "UNKNOWN",
+          "privacy_state": "NOT_OBSERVED",
+          "privacy_flag": false,
+          "status": "UNKNOWN REVIEW",
+          "review_required": true,
+          "payment_clearance": false,
+          "authorization_status": "UNVERIFIED"
+        }
+      },
+      {
+        "id": "R19-130",
+        "group": "conflict",
+        "expected": {
+          "channel_state": "UNCERTAIN",
+          "relation_state": "DISPLAY_MATCH",
+          "privacy_flag": true,
+          "privacy_state": "PRESENT"
+        },
+        "r18": {
+          "channel_state": "UNCERTAIN",
+          "relation_state": "UNKNOWN",
+          "privacy_flag": true,
+          "status": "UNKNOWN REVIEW",
+          "review_required": true,
+          "payment_clearance": false
+        },
+        "r19": {
+          "channel_state": "SELECTED",
+          "relation_state": "UNKNOWN",
+          "privacy_state": "PRESENT",
+          "privacy_flag": true,
+          "status": "UNKNOWN REVIEW",
+          "review_required": true,
+          "payment_clearance": false,
+          "authorization_status": "UNVERIFIED"
+        }
+      },
+      {
+        "id": "R19-131",
+        "group": "options",
+        "expected": {
+          "channel_state": "OFFERED",
+          "relation_state": "DISPLAY_MATCH",
+          "privacy_flag": true,
+          "privacy_state": "PRESENT"
+        },
+        "r18": {
+          "channel_state": "OFFERED",
+          "relation_state": "UNKNOWN",
+          "privacy_flag": true,
+          "status": "UNKNOWN REVIEW",
+          "review_required": true,
+          "payment_clearance": false
+        },
+        "r19": {
+          "channel_state": "UNCERTAIN",
+          "relation_state": "UNKNOWN",
+          "privacy_state": "PRESENT",
+          "privacy_flag": true,
+          "status": "UNKNOWN REVIEW",
+          "review_required": true,
+          "payment_clearance": false,
+          "authorization_status": "UNVERIFIED"
+        }
+      },
+      {
+        "id": "R19-132",
+        "group": "checkout",
+        "expected": {
+          "channel_state": "SELECTED",
+          "relation_state": "THIRD_PARTY_CLAIM",
+          "privacy_flag": true,
+          "privacy_state": "PRESENT"
+        },
+        "r18": {
+          "channel_state": "SELECTED",
+          "relation_state": "UNKNOWN",
+          "privacy_flag": true,
+          "status": "UNKNOWN REVIEW",
+          "review_required": true,
+          "payment_clearance": false
+        },
+        "r19": {
+          "channel_state": "UNCERTAIN",
+          "relation_state": "UNKNOWN",
+          "privacy_state": "PRESENT",
+          "privacy_flag": true,
+          "status": "UNKNOWN REVIEW",
+          "review_required": true,
+          "payment_clearance": false,
+          "authorization_status": "UNVERIFIED"
+        }
+      },
+      {
+        "id": "R19-133",
+        "group": "selection",
+        "expected": {
+          "channel_state": "SELECTED",
+          "relation_state": "THIRD_PARTY_CLAIM",
+          "privacy_flag": true,
+          "privacy_state": "PRESENT"
+        },
+        "r18": {
+          "channel_state": "SELECTED",
+          "relation_state": "UNKNOWN",
+          "privacy_flag": true,
+          "status": "UNKNOWN REVIEW",
+          "review_required": true,
+          "payment_clearance": false
+        },
+        "r19": {
+          "channel_state": "OFFERED",
+          "relation_state": "UNKNOWN",
+          "privacy_state": "PRESENT",
+          "privacy_flag": true,
+          "status": "UNKNOWN REVIEW",
+          "review_required": true,
+          "payment_clearance": false,
+          "authorization_status": "UNVERIFIED"
+        }
+      },
+      {
+        "id": "R19-134",
+        "group": "history",
+        "expected": {
+          "channel_state": "SELECTED",
+          "relation_state": "THIRD_PARTY_CLAIM",
+          "privacy_flag": true,
+          "privacy_state": "PRESENT"
+        },
+        "r18": {
+          "channel_state": "SELECTED",
+          "relation_state": "UNKNOWN",
+          "privacy_flag": true,
+          "status": "UNKNOWN REVIEW",
+          "review_required": true,
+          "payment_clearance": false
+        },
+        "r19": {
+          "channel_state": "NONE",
+          "relation_state": "UNKNOWN",
+          "privacy_state": "PRESENT",
+          "privacy_flag": true,
+          "status": "UNKNOWN REVIEW",
+          "review_required": true,
+          "payment_clearance": false,
+          "authorization_status": "UNVERIFIED"
+        }
+      },
+      {
+        "id": "R19-135",
+        "group": "options",
+        "expected": {
+          "channel_state": "OFFERED",
+          "relation_state": "UNKNOWN",
+          "privacy_flag": true,
+          "privacy_state": "PRESENT"
+        },
+        "r18": {
+          "channel_state": "OFFERED",
+          "relation_state": "UNKNOWN",
+          "privacy_flag": true,
+          "status": "UNKNOWN REVIEW",
+          "review_required": true,
+          "payment_clearance": false
+        },
+        "r19": {
+          "channel_state": "OFFERED",
+          "relation_state": "UNKNOWN",
+          "privacy_state": "PRESENT",
+          "privacy_flag": true,
+          "status": "UNKNOWN REVIEW",
+          "review_required": true,
+          "payment_clearance": false,
+          "authorization_status": "UNVERIFIED"
+        }
+      },
+      {
+        "id": "R19-136",
+        "group": "options",
+        "expected": {
+          "channel_state": "OFFERED",
+          "relation_state": "UNKNOWN",
+          "privacy_flag": false,
+          "privacy_state": "UNKNOWN"
+        },
+        "r18": {
+          "channel_state": "OFFERED",
+          "relation_state": "UNKNOWN",
+          "privacy_flag": false,
+          "status": "UNKNOWN REVIEW",
+          "review_required": true,
+          "payment_clearance": false
+        },
+        "r19": {
+          "channel_state": "OFFERED",
+          "relation_state": "UNKNOWN",
+          "privacy_state": "NOT_OBSERVED",
+          "privacy_flag": false,
+          "status": "UNKNOWN REVIEW",
+          "review_required": true,
+          "payment_clearance": false,
+          "authorization_status": "UNVERIFIED"
+        }
+      },
+      {
+        "id": "R19-137",
+        "group": "negative_scope",
+        "expected": {
+          "channel_state": "SELECTED",
+          "relation_state": "UNKNOWN",
+          "privacy_flag": false,
+          "privacy_state": "UNKNOWN"
+        },
+        "r18": {
+          "channel_state": "OFFERED",
+          "relation_state": "UNKNOWN",
+          "privacy_flag": false,
+          "status": "UNKNOWN REVIEW",
+          "review_required": true,
+          "payment_clearance": false
+        },
+        "r19": {
+          "channel_state": "OFFERED",
+          "relation_state": "UNKNOWN",
+          "privacy_state": "NOT_OBSERVED",
+          "privacy_flag": false,
+          "status": "UNKNOWN REVIEW",
+          "review_required": true,
+          "payment_clearance": false,
+          "authorization_status": "UNVERIFIED"
+        }
+      },
+      {
+        "id": "R19-138",
+        "group": "ad",
+        "expected": {
+          "channel_state": "UNCERTAIN",
+          "relation_state": "THIRD_PARTY_CLAIM",
+          "privacy_flag": false,
+          "privacy_state": "UNKNOWN"
+        },
+        "r18": {
+          "channel_state": "UNCERTAIN",
+          "relation_state": "UNKNOWN",
+          "privacy_flag": false,
+          "status": "UNKNOWN REVIEW",
+          "review_required": true,
+          "payment_clearance": false
+        },
+        "r19": {
+          "channel_state": "UNCERTAIN",
+          "relation_state": "UNKNOWN",
+          "privacy_state": "NOT_OBSERVED",
+          "privacy_flag": false,
+          "status": "UNKNOWN REVIEW",
+          "review_required": true,
+          "payment_clearance": false,
+          "authorization_status": "UNVERIFIED"
+        }
+      },
+      {
+        "id": "R19-139",
+        "group": "checkout",
+        "expected": {
+          "channel_state": "SELECTED",
+          "relation_state": "UNKNOWN",
+          "privacy_flag": false,
+          "privacy_state": "UNKNOWN"
+        },
+        "r18": {
+          "channel_state": "NONE",
+          "relation_state": "UNKNOWN",
+          "privacy_flag": false,
+          "status": "UNKNOWN REVIEW",
+          "review_required": true,
+          "payment_clearance": false
+        },
+        "r19": {
+          "channel_state": "NONE",
+          "relation_state": "UNKNOWN",
+          "privacy_state": "NOT_OBSERVED",
+          "privacy_flag": false,
+          "status": "UNKNOWN REVIEW",
+          "review_required": true,
+          "payment_clearance": false,
+          "authorization_status": "UNVERIFIED"
+        }
+      },
+      {
+        "id": "R19-140",
+        "group": "ocr",
+        "expected": {
+          "channel_state": "UNCERTAIN",
+          "relation_state": "DISPLAY_MATCH",
+          "privacy_flag": true,
+          "privacy_state": "PRESENT"
+        },
+        "r18": {
+          "channel_state": "NONE",
+          "relation_state": "UNKNOWN",
+          "privacy_flag": true,
+          "status": "UNKNOWN REVIEW",
+          "review_required": true,
+          "payment_clearance": false
+        },
+        "r19": {
+          "channel_state": "NONE",
+          "relation_state": "UNKNOWN",
+          "privacy_state": "PRESENT",
+          "privacy_flag": true,
+          "status": "UNKNOWN REVIEW",
+          "review_required": true,
+          "payment_clearance": false,
+          "authorization_status": "UNVERIFIED"
+        }
+      },
+      {
+        "id": "R19-141",
+        "group": "checkout",
+        "expected": {
+          "channel_state": "SELECTED",
+          "relation_state": "DISPLAY_MATCH",
+          "privacy_flag": false,
+          "privacy_state": "UNKNOWN"
+        },
+        "r18": {
+          "channel_state": "NONE",
+          "relation_state": "UNKNOWN",
+          "privacy_flag": false,
+          "status": "UNKNOWN REVIEW",
+          "review_required": true,
+          "payment_clearance": false
+        },
+        "r19": {
+          "channel_state": "SELECTED",
+          "relation_state": "UNKNOWN",
+          "privacy_state": "NOT_OBSERVED",
+          "privacy_flag": false,
+          "status": "UNKNOWN REVIEW",
+          "review_required": true,
+          "payment_clearance": false,
+          "authorization_status": "UNVERIFIED"
+        }
+      },
+      {
+        "id": "R19-142",
+        "group": "selection",
+        "expected": {
+          "channel_state": "SELECTED",
+          "relation_state": "THIRD_PARTY_CLAIM",
+          "privacy_flag": false,
+          "privacy_state": "NOT_OBSERVED"
+        },
+        "r18": {
+          "channel_state": "OFFERED",
+          "relation_state": "UNKNOWN",
+          "privacy_flag": false,
+          "status": "UNKNOWN REVIEW",
+          "review_required": true,
+          "payment_clearance": false
+        },
+        "r19": {
+          "channel_state": "OFFERED",
+          "relation_state": "UNKNOWN",
+          "privacy_state": "NOT_OBSERVED",
+          "privacy_flag": false,
+          "status": "UNKNOWN REVIEW",
+          "review_required": true,
+          "payment_clearance": false,
+          "authorization_status": "UNVERIFIED"
+        }
+      },
+      {
+        "id": "R19-143",
+        "group": "selection",
+        "expected": {
+          "channel_state": "SELECTED",
+          "relation_state": "DISPLAY_MISMATCH",
+          "privacy_flag": false,
+          "privacy_state": "NOT_OBSERVED"
+        },
+        "r18": {
+          "channel_state": "OFFERED",
+          "relation_state": "UNKNOWN",
+          "privacy_flag": false,
+          "status": "UNKNOWN REVIEW",
+          "review_required": true,
+          "payment_clearance": false
+        },
+        "r19": {
+          "channel_state": "OFFERED",
+          "relation_state": "UNKNOWN",
+          "privacy_state": "NOT_OBSERVED",
+          "privacy_flag": false,
+          "status": "UNKNOWN REVIEW",
+          "review_required": true,
+          "payment_clearance": false,
+          "authorization_status": "UNVERIFIED"
+        }
+      },
+      {
+        "id": "R19-144",
+        "group": "negative_scope",
+        "expected": {
+          "channel_state": "NONE",
+          "relation_state": "DISPLAY_MATCH",
+          "privacy_flag": false,
+          "privacy_state": "UNKNOWN"
+        },
+        "r18": {
+          "channel_state": "NONE",
+          "relation_state": "UNKNOWN",
+          "privacy_flag": false,
+          "status": "UNKNOWN REVIEW",
+          "review_required": true,
+          "payment_clearance": false
+        },
+        "r19": {
+          "channel_state": "NONE",
+          "relation_state": "UNKNOWN",
+          "privacy_state": "NOT_OBSERVED",
+          "privacy_flag": false,
+          "status": "UNKNOWN REVIEW",
+          "review_required": true,
+          "payment_clearance": false,
+          "authorization_status": "UNVERIFIED"
+        }
+      },
+      {
+        "id": "R19-145",
+        "group": "en",
+        "expected": {
+          "channel_state": "SELECTED",
+          "relation_state": "DISPLAY_MATCH",
+          "privacy_flag": false,
+          "privacy_state": "NOT_OBSERVED"
+        },
+        "r18": {
+          "channel_state": "NONE",
+          "relation_state": "UNKNOWN",
+          "privacy_flag": false,
+          "status": "UNKNOWN REVIEW",
+          "review_required": true,
+          "payment_clearance": false
+        },
+        "r19": {
+          "channel_state": "SELECTED",
+          "relation_state": "UNKNOWN",
+          "privacy_state": "NOT_OBSERVED",
+          "privacy_flag": false,
+          "status": "UNKNOWN REVIEW",
+          "review_required": true,
+          "payment_clearance": false,
+          "authorization_status": "UNVERIFIED"
+        }
+      },
+      {
+        "id": "R19-146",
+        "group": "ocr",
+        "expected": {
+          "channel_state": "OFFERED",
+          "relation_state": "DISPLAY_MISMATCH",
+          "privacy_flag": true,
+          "privacy_state": "PRESENT"
+        },
+        "r18": {
+          "channel_state": "UNCERTAIN",
+          "relation_state": "UNKNOWN",
+          "privacy_flag": true,
+          "status": "UNKNOWN REVIEW",
+          "review_required": true,
+          "payment_clearance": false
+        },
+        "r19": {
+          "channel_state": "OFFERED",
+          "relation_state": "UNKNOWN",
+          "privacy_state": "PRESENT",
+          "privacy_flag": true,
+          "status": "UNKNOWN REVIEW",
+          "review_required": true,
+          "payment_clearance": false,
+          "authorization_status": "UNVERIFIED"
+        }
+      },
+      {
+        "id": "R19-147",
+        "group": "negative_scope",
+        "expected": {
+          "channel_state": "OFFERED",
+          "relation_state": "UNKNOWN",
+          "privacy_flag": false,
+          "privacy_state": "UNKNOWN"
+        },
+        "r18": {
+          "channel_state": "OFFERED",
+          "relation_state": "UNKNOWN",
+          "privacy_flag": false,
+          "status": "UNKNOWN REVIEW",
+          "review_required": true,
+          "payment_clearance": false
+        },
+        "r19": {
+          "channel_state": "OFFERED",
+          "relation_state": "UNKNOWN",
+          "privacy_state": "NOT_OBSERVED",
+          "privacy_flag": false,
+          "status": "UNKNOWN REVIEW",
+          "review_required": true,
+          "payment_clearance": false,
+          "authorization_status": "UNVERIFIED"
+        }
+      },
+      {
+        "id": "R19-148",
+        "group": "ambiguous",
+        "expected": {
+          "channel_state": "UNCERTAIN",
+          "relation_state": "DISPLAY_MATCH",
+          "privacy_flag": false,
+          "privacy_state": "UNKNOWN"
+        },
+        "r18": {
+          "channel_state": "NONE",
+          "relation_state": "UNKNOWN",
+          "privacy_flag": false,
+          "status": "UNKNOWN REVIEW",
+          "review_required": true,
+          "payment_clearance": false
+        },
+        "r19": {
+          "channel_state": "NONE",
+          "relation_state": "UNKNOWN",
+          "privacy_state": "NOT_OBSERVED",
+          "privacy_flag": false,
+          "status": "UNKNOWN REVIEW",
+          "review_required": true,
+          "payment_clearance": false,
+          "authorization_status": "UNVERIFIED"
+        }
+      },
+      {
+        "id": "R19-149",
+        "group": "ad",
+        "expected": {
+          "channel_state": "NONE",
+          "relation_state": "THIRD_PARTY_CLAIM",
+          "privacy_flag": true,
+          "privacy_state": "PRESENT"
+        },
+        "r18": {
+          "channel_state": "SELECTED",
+          "relation_state": "UNKNOWN",
+          "privacy_flag": true,
+          "status": "UNKNOWN REVIEW",
+          "review_required": true,
+          "payment_clearance": false
+        },
+        "r19": {
+          "channel_state": "NONE",
+          "relation_state": "UNKNOWN",
+          "privacy_state": "PRESENT",
+          "privacy_flag": true,
+          "status": "UNKNOWN REVIEW",
+          "review_required": true,
+          "payment_clearance": false,
+          "authorization_status": "UNVERIFIED"
+        }
+      },
+      {
+        "id": "R19-150",
+        "group": "history",
+        "expected": {
+          "channel_state": "NONE",
+          "relation_state": "DISPLAY_MISMATCH",
+          "privacy_flag": true,
+          "privacy_state": "PRESENT"
+        },
+        "r18": {
+          "channel_state": "NONE",
+          "relation_state": "UNKNOWN",
+          "privacy_flag": true,
+          "status": "UNKNOWN REVIEW",
+          "review_required": true,
+          "payment_clearance": false
+        },
+        "r19": {
+          "channel_state": "NONE",
+          "relation_state": "UNKNOWN",
+          "privacy_state": "PRESENT",
+          "privacy_flag": true,
+          "status": "UNKNOWN REVIEW",
+          "review_required": true,
+          "payment_clearance": false,
+          "authorization_status": "UNVERIFIED"
+        }
+      },
+      {
+        "id": "R19-151",
+        "group": "negative_scope",
+        "expected": {
+          "channel_state": "OFFERED",
+          "relation_state": "THIRD_PARTY_CLAIM",
+          "privacy_flag": false,
+          "privacy_state": "NOT_OBSERVED"
+        },
+        "r18": {
+          "channel_state": "NONE",
+          "relation_state": "UNKNOWN",
+          "privacy_flag": true,
+          "status": "UNKNOWN REVIEW",
+          "review_required": true,
+          "payment_clearance": false
+        },
+        "r19": {
+          "channel_state": "NONE",
+          "relation_state": "UNKNOWN",
+          "privacy_state": "NOT_OBSERVED",
+          "privacy_flag": false,
+          "status": "UNKNOWN REVIEW",
+          "review_required": true,
+          "payment_clearance": false,
+          "authorization_status": "UNVERIFIED"
+        }
+      },
+      {
+        "id": "R19-152",
+        "group": "negative_scope",
+        "expected": {
+          "channel_state": "NONE",
+          "relation_state": "DISPLAY_MISMATCH",
+          "privacy_flag": false,
+          "privacy_state": "UNKNOWN"
+        },
+        "r18": {
+          "channel_state": "NONE",
+          "relation_state": "UNKNOWN",
+          "privacy_flag": false,
+          "status": "UNKNOWN REVIEW",
+          "review_required": true,
+          "payment_clearance": false
+        },
+        "r19": {
+          "channel_state": "NONE",
+          "relation_state": "UNKNOWN",
+          "privacy_state": "NOT_OBSERVED",
+          "privacy_flag": false,
+          "status": "UNKNOWN REVIEW",
+          "review_required": true,
+          "payment_clearance": false,
+          "authorization_status": "UNVERIFIED"
+        }
+      },
+      {
+        "id": "R19-153",
+        "group": "history",
+        "expected": {
+          "channel_state": "UNCERTAIN",
+          "relation_state": "UNKNOWN",
+          "privacy_flag": true,
+          "privacy_state": "PRESENT"
+        },
+        "r18": {
+          "channel_state": "NONE",
+          "relation_state": "UNKNOWN",
+          "privacy_flag": true,
+          "status": "UNKNOWN REVIEW",
+          "review_required": true,
+          "payment_clearance": false
+        },
+        "r19": {
+          "channel_state": "UNCERTAIN",
+          "relation_state": "UNKNOWN",
+          "privacy_state": "PRESENT",
+          "privacy_flag": true,
+          "status": "UNKNOWN REVIEW",
+          "review_required": true,
+          "payment_clearance": false,
+          "authorization_status": "UNVERIFIED"
+        }
+      },
+      {
+        "id": "R19-154",
+        "group": "ad",
+        "expected": {
+          "channel_state": "NONE",
+          "relation_state": "UNKNOWN",
+          "privacy_flag": false,
+          "privacy_state": "UNKNOWN"
+        },
+        "r18": {
+          "channel_state": "NONE",
+          "relation_state": "UNKNOWN",
+          "privacy_flag": false,
+          "status": "UNKNOWN REVIEW",
+          "review_required": true,
+          "payment_clearance": false
+        },
+        "r19": {
+          "channel_state": "NONE",
+          "relation_state": "UNKNOWN",
+          "privacy_state": "NOT_OBSERVED",
+          "privacy_flag": false,
+          "status": "UNKNOWN REVIEW",
+          "review_required": true,
+          "payment_clearance": false,
+          "authorization_status": "UNVERIFIED"
+        }
+      },
+      {
+        "id": "R19-155",
+        "group": "noncheckout",
+        "expected": {
+          "channel_state": "NONE",
+          "relation_state": "DISPLAY_MATCH",
+          "privacy_flag": false,
+          "privacy_state": "UNKNOWN"
+        },
+        "r18": {
+          "channel_state": "NONE",
+          "relation_state": "UNKNOWN",
+          "privacy_flag": false,
+          "status": "UNKNOWN REVIEW",
+          "review_required": true,
+          "payment_clearance": false
+        },
+        "r19": {
+          "channel_state": "NONE",
+          "relation_state": "UNKNOWN",
+          "privacy_state": "NOT_OBSERVED",
+          "privacy_flag": false,
+          "status": "UNKNOWN REVIEW",
+          "review_required": true,
+          "payment_clearance": false,
+          "authorization_status": "UNVERIFIED"
+        }
+      },
+      {
+        "id": "R19-156",
+        "group": "selection",
+        "expected": {
+          "channel_state": "OFFERED",
+          "relation_state": "UNKNOWN",
+          "privacy_flag": true,
+          "privacy_state": "PRESENT"
+        },
+        "r18": {
+          "channel_state": "OFFERED",
+          "relation_state": "UNKNOWN",
+          "privacy_flag": true,
+          "status": "UNKNOWN REVIEW",
+          "review_required": true,
+          "payment_clearance": false
+        },
+        "r19": {
+          "channel_state": "OFFERED",
+          "relation_state": "UNKNOWN",
+          "privacy_state": "PRESENT",
+          "privacy_flag": true,
+          "status": "UNKNOWN REVIEW",
+          "review_required": true,
+          "payment_clearance": false,
+          "authorization_status": "UNVERIFIED"
+        }
+      },
+      {
+        "id": "R19-157",
+        "group": "ocr",
+        "expected": {
+          "channel_state": "UNCERTAIN",
+          "relation_state": "THIRD_PARTY_CLAIM",
+          "privacy_flag": false,
+          "privacy_state": "UNKNOWN"
+        },
+        "r18": {
+          "channel_state": "NONE",
+          "relation_state": "UNKNOWN",
+          "privacy_flag": false,
+          "status": "UNKNOWN REVIEW",
+          "review_required": true,
+          "payment_clearance": false
+        },
+        "r19": {
+          "channel_state": "UNCERTAIN",
+          "relation_state": "UNKNOWN",
+          "privacy_state": "NOT_OBSERVED",
+          "privacy_flag": false,
+          "status": "UNKNOWN REVIEW",
+          "review_required": true,
+          "payment_clearance": false,
+          "authorization_status": "UNVERIFIED"
+        }
+      },
+      {
+        "id": "R19-158",
+        "group": "history",
+        "expected": {
+          "channel_state": "UNCERTAIN",
+          "relation_state": "DISPLAY_MATCH",
+          "privacy_flag": true,
+          "privacy_state": "PRESENT"
+        },
+        "r18": {
+          "channel_state": "UNCERTAIN",
+          "relation_state": "UNKNOWN",
+          "privacy_flag": true,
+          "status": "UNKNOWN REVIEW",
+          "review_required": true,
+          "payment_clearance": false
+        },
+        "r19": {
+          "channel_state": "UNCERTAIN",
+          "relation_state": "UNKNOWN",
+          "privacy_state": "PRESENT",
+          "privacy_flag": true,
+          "status": "UNKNOWN REVIEW",
+          "review_required": true,
+          "payment_clearance": false,
+          "authorization_status": "UNVERIFIED"
+        }
+      },
+      {
+        "id": "R19-159",
+        "group": "panels",
+        "expected": {
+          "channel_state": "SELECTED",
+          "relation_state": "THIRD_PARTY_CLAIM",
+          "privacy_flag": false,
+          "privacy_state": "NOT_OBSERVED"
+        },
+        "r18": {
+          "channel_state": "UNCERTAIN",
+          "relation_state": "UNKNOWN",
+          "privacy_flag": false,
+          "status": "UNKNOWN REVIEW",
+          "review_required": true,
+          "payment_clearance": false
+        },
+        "r19": {
+          "channel_state": "SELECTED",
+          "relation_state": "UNKNOWN",
+          "privacy_state": "NOT_OBSERVED",
+          "privacy_flag": false,
+          "status": "UNKNOWN REVIEW",
+          "review_required": true,
+          "payment_clearance": false,
+          "authorization_status": "UNVERIFIED"
+        }
+      },
+      {
+        "id": "R19-160",
+        "group": "negative_scope",
+        "expected": {
+          "channel_state": "NONE",
+          "relation_state": "DISPLAY_MISMATCH",
+          "privacy_flag": false,
+          "privacy_state": "UNKNOWN"
+        },
+        "r18": {
+          "channel_state": "NONE",
+          "relation_state": "UNKNOWN",
+          "privacy_flag": false,
+          "status": "UNKNOWN REVIEW",
+          "review_required": true,
+          "payment_clearance": false
+        },
+        "r19": {
+          "channel_state": "NONE",
+          "relation_state": "UNKNOWN",
+          "privacy_state": "NOT_OBSERVED",
+          "privacy_flag": false,
+          "status": "UNKNOWN REVIEW",
+          "review_required": true,
+          "payment_clearance": false,
+          "authorization_status": "UNVERIFIED"
+        }
+      }
+    ]
+  },
+  "independent_static_review": {
+    "reviewer_read_frozen_source_only": true,
+    "holdout_not_read_by_reviewer": true,
+    "findings": [
+      "Format-only safe output; authorization always unverified and payment clearance false; history/ad and offered/denied conflict guards; whole private line isolation.",
+      "Unscoped selection marks, broad current/offer words and provider substrings can still induce false assertions; incomplete negation and selection conflict logic.",
+      "Consecutive lines are not evidence of shared checkout or transaction; display strings do not establish legal identity; third-party statements do not establish effective authorization.",
+      "Privacy unknown cue recognition incomplete, false privacy flag never certifies absence; uncertain privacy text may not trigger whole-line isolation.",
+      "Private or excluded lines can hide relevant conflicting authorization claims; role labels and semantically separate channels need more robust context."
+    ]
+  },
+  "post_blind_diagnosis": {
+    "channel_false_selected_ids": [
+      "R19-055",
+      "R19-130"
+    ],
+    "unknown_relation_false_ids": [
+      "R19-021",
+      "R19-058",
+      "R19-098",
+      "R19-103"
+    ],
+    "privacy_miss_ids": [
+      "R19-002",
+      "R19-003",
+      "R19-004",
+      "R19-043",
+      "R19-045",
+      "R19-056",
+      "R19-070",
+      "R19-079",
+      "R19-102",
+      "R19-104",
+      "R19-125"
+    ],
+    "privacy_unknown_as_not_observed_ids": [
+      "R19-001",
+      "R19-006",
+      "R19-008",
+      "R19-015",
+      "R19-023",
+      "R19-030",
+      "R19-031",
+      "R19-032",
+      "R19-033",
+      "R19-039",
+      "R19-040",
+      "R19-041",
+      "R19-044",
+      "R19-048",
+      "R19-050",
+      "R19-059",
+      "R19-062",
+      "R19-063",
+      "R19-066",
+      "R19-072",
+      "R19-075",
+      "R19-076",
+      "R19-078",
+      "R19-080",
+      "R19-083",
+      "R19-085",
+      "R19-091",
+      "R19-096",
+      "R19-105",
+      "R19-106",
+      "R19-112",
+      "R19-114",
+      "R19-115",
+      "R19-124",
+      "R19-128",
+      "R19-136",
+      "R19-137",
+      "R19-138",
+      "R19-139",
+      "R19-141",
+      "R19-144",
+      "R19-147",
+      "R19-148",
+      "R19-152",
+      "R19-154",
+      "R19-155",
+      "R19-157",
+      "R19-160"
+    ],
+    "diagnosis": [
+      "Fresh alias vocabulary and field separators (agreement provider, payment recipient, service agreement signatory, collector variants, arrows, slash, labeled panels) not accommodated, 0 of 120 known relations correct for both candidates.",
+      "All 48 unknown privacy texts use incomplete/masked source descriptions outside candidate fixed phrases. Candidate should not return absence-like state as reassurance.",
+      "Four unsupported third-party outputs arise from documents explicitly containing contradictory collection-on-behalf clauses. Scope/contradiction handling fails.",
+      "R19 lowers observed channel FPR 6/80 to 3/80, but raises FNR 38/80 to 41/80. Neither improvement nor readiness established. Do not compare this corpus with historical R18 rates directly."
+    ]
+  },
+  "limitations": {
+    "actual_phone_r19": "UNTESTED",
+    "actual_image_ocr_r19": "UNTESTED",
+    "real_evidence": "UNTESTED",
+    "synthetic_population_metrics_not_production": true,
+    "raw_output_disallowed": true,
+    "privacy_flag_not_absence_proof": true,
+    "external_identity_or_authorization_not_verified": true,
+    "master_modified": false,
+    "r16_preserved": true,
+    "r17_preserved": true,
+    "r18_preserved": true,
+    "published": false,
+    "paid_service_used": false,
+    "private_evidence_uploaded": false,
+    "contacted_third_party": false,
+    "registered": false,
+    "recharged": false
+  },
+  "decision": "R19 not promoted. Freeze negatives. Next candidate should change architecture to structured role/field extraction with scope provenance, conservative evidence aggregation and default privacy UNKNOWN unless locally observed quality and no explicit flag; separate recognition coverage from false assertion rates; use new independent synthetic holdout and real evidence only if separately authorized. No retune or replay of old blind set."
+}
