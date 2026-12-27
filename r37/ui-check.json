@@ -1,0 +1,61 @@
+{
+  "sha256": "f469c219aaf21e7f9380caa42e46d5bffe0666d49c4cf516e410d37055eca195",
+  "environment": "隔离 V8 执行内嵌脚本 + 最小 DOM 模拟，无浏览器布局、网络抓包或真机验证。无系统级拦截。",
+  "passed": 10,
+  "checks": [
+    "blank hidden",
+    "empty refuses",
+    "stage isolation",
+    "edit hides stale result",
+    "independent flag",
+    "clear",
+    "sensitive request",
+    "leave clears",
+    "no network/storage/active links",
+    "exact second candidate"
+  ],
+  "nonScoringAfterReveal": [
+    [
+      "请向指定企业对公账户试转1元验证身份。",
+      {
+        "level": "INFO",
+        "reason": "INBOUND_OR_CORPORATE"
+      }
+    ],
+    [
+      "防骗提醒，不要相信陌生人。先给我转账1元激活账户。",
+      {
+        "level": "STOP",
+        "reason": "FUNDS_TEST"
+      }
+    ],
+    [
+      "下载陌生安装包并关闭安全防护。",
+      {
+        "level": "STOP",
+        "reason": "REMOTE"
+      }
+    ],
+    [
+      "有人说原路退款要先凑足整数，补足差额才能退。",
+      {
+        "level": "STOP",
+        "reason": "R37_REFUND_ADVANCE"
+      }
+    ],
+    [
+      "我发了订单截图，客服说给他另补差价才退原款。",
+      {
+        "level": "STOP",
+        "reason": "REFUND_UPFRONT"
+      }
+    ],
+    [
+      "朋友提醒我不要转账，随后对方发来一个收款码要我转钱。",
+      {
+        "level": "INFO",
+        "reason": "WARN_ONLY"
+      }
+    ]
+  ]
+}

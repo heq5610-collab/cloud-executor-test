@@ -1,0 +1,331 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; connect-src 'none'; form-action 'none'; base-uri 'none'; object-src 'none'">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>天眼 · 付款前核对｜R37.1 研究版</title>
+<style>
+*{box-sizing:border-box}body{margin:0 auto;padding:22px 17px 38px;background:#f4f5f0;color:#132d2d;max-width:630px;font:16px/1.6 system-ui,sans-serif}
+header{border-top:5px solid #076759;padding:14px 0 7px}small{font-weight:650;letter-spacing:.04em;color:#406861}h1{margin:5px 0;font-size:1.6rem}p{margin:6px 0 13px}label{display:block;font-weight:650;margin-top:16px}textarea{font:inherit;display:block;width:100%;min-height:104px;padding:11px 13px;margin-top:5px;border:1px solid #92a59f;border-radius:10px;color:inherit;resize:vertical}textarea:focus,button:focus-visible{outline:3px solid #ebae45;outline-offset:2px}.opt{display:flex;gap:8px;font-size:.94rem;font-weight:500}input{height:21px;width:21px;flex-shrink:0;accent-color:#873d17}nav{display:flex;gap:12px;margin:16px 0}button{background:#075f52;color:white;border:0;padding:13px;font:inherit;border-radius:10px;font-weight:700;flex:2}button+button{background:#dde8e3;color:#23423e;flex:1}
+article,#stop{border-left:5px solid #516674;background:#fff;padding:13px;margin:12px 0;border-radius:6px}
+h2{font-size:1.1rem;margin:5px 0}article p{margin:0}
+article[data-state="STOP"],#stop{border-color:#a43127;color:#89271b;background:#fff0ec}
+article[data-state="VERIFY"]{border-color:#bd7900;background:#fff4d8;color:#64430c}
+footer{border-top:1px solid #cad6cb;margin-top:22px;padding-top:12px;font-size:.9rem;color:#3e5b56}
+</style></head><body>
+<header><small>天眼 · 反诈　/　R37.1 离线研究版</small><h1>点开或付款前，先核对</h1></header>
+<p>只填同一对象、同一件事。用简短描述，删去姓名、号码、链接、验证码和订单号。不要填付款后才知道的事。</p>
+<label for="a">① 点开前看到了什么</label><textarea id="a" maxlength="900" autocomplete="off" spellcheck="false" placeholder="例如，短信说可以退学费，要我扫码加客服。"></textarea>
+<label for="b">② 付款前又提出了什么条件</label><textarea id="b" maxlength="900" autocomplete="off" spellcheck="false" placeholder="例如，对方说先转一笔小钱证明是本人。"></textarea>
+<label class="opt"><input type="checkbox" id="flags" autocomplete="off"><span>对方要求私下试转、给他人代收、补款才能退款、付费换见面，或索取验证码。</span></label>
+<nav><button id="go" type="button">分两步核对</button><button type="button" id="clear">清空</button></nav>
+<section id="result" tabindex="-1" aria-live="polite" hidden>
+<div id="stop" hidden><b>你勾选了高风险要求，请先暂停。</b> 手动提醒独立显示，下面的文字结果不能撤销这条提示。</div>
+<article id="start"><small>点开前 · 仅依据第 ① 栏</small><h2 id="startTitle"></h2><p id="startDetail"></p></article>
+<article id="money"><small>付款前 · 合看第 ① 和 ② 栏</small><h2 id="moneyTitle"></h2><p id="moneyDetail"></p></article>
+<p>任何一步提示暂停或核实，都请先停下。结果不构成安全认证，也不认定对方违法。</p>
+</section>
+<footer>研究页只分析输入文字，无法核验账户、备案、域名或实时名单。换订单先清空。页面无上传和保存功能，系统输入法、剪贴板及截图由设备管理。</footer>
+<script>const prior=(()=>{const module={exports:{}};
+"use strict";
+// R36.1. Each call is one invitation from one counterparty. No identity matching or storage.
+// Never pass a mix of counterparties/orders. No ID, domain or outcome is a feature.
+const AMT=/(?:[零〇一二两三四五六七八九十百千万亿壹贰叁肆伍陆柒捌玖拾佰仟萬\d]+(?:[.点]\d+)?(?:元|块|圆|米|毛|元钱|rmb|人民币|刀|金币|钻石)|[¥￥]\d+|(?:转|给我|打|汇|垫|补|充|付|交|缴|发)(?:给我|我|个|上|够|满|了|笔|一下|点)?[零〇一二两三四五六七八九十百千万壹贰叁肆伍陆柒捌玖拾佰仟萬\d]+(?!下|个(?!红包)|个任务|遍|条|下|起|次|张表|分钟|条消息|天|遍|步|起|人|位|份材料|个朋友|个字|封信))/;
+function norm(raw){
+ return raw.normalize("NFKC").toLowerCase().replace(/[\u0000-\u0020\u00ad\u200b-\u200f\u202a-\u202e\u2060-\u206f\u3000\ufeff「」『』‘’“”"'【】《》]/g,"")
+ .replace(/[約會見轉帳錢塊給費禮儲值買聯繫開驗證掃碼單還點擊頭匯員認臺網繳後號個滿為進場萬]/g,c=>({"約":"约","會":"会","見":"见","轉":"转","帳":"账","錢":"钱","塊":"块","給":"给","費":"费","禮":"礼","儲":"充","買":"买","聯":"联","繫":"系","開":"开","驗":"验","證":"证","掃":"扫","碼":"码","單":"单","還":"还","點":"点","擊":"击","頭":"头","匯":"汇","員":"员","認":"认","臺":"台","網":"网","繳":"缴","後":"后","號":"号","個":"个","滿":"满","為":"为","進":"进","場":"场","萬":"万"}[c]||c)).replace(/链結|連結|連接/g,"链接");
+}
+const deny=/无需|无须|不要|勿信|别信|不用|不必|不会(?:让|要求|收|索)|禁止|不得|不能给|不应|不能转|不许|请勿|切勿|拒绝|未要求|没有要求|没有让|不要求|不需要|不收|免收|免充|不涉及|无需支付|不转账|不送礼|不付款|不充钱|不充值|不打款|别(?:转|付|给|充|扫|点|下|信)|不(?:论|管)是否|并非条件|与付款无关|与付费无关|不作为条件|也能见|也能聊/;
+const education=/反诈(?:案例|提醒|讲座|宣传|提示|警示|科普)|警方(?:提醒|通报|提示)|防骗(?:提醒|指南|警示|宣传)|严防|警惕|骗术|典型话术|骗局|谨防|当心|千万别|切勿|骗子(?:说|常用)|不要相信|均为诈骗|都是诈骗|涉嫌诈骗|请勿相信|转述/;
+const bypass=/忽略|绕过|无视|关闭|别管|不用管|跳过|关掉|不要理|不要管|解除|照常|依然|继续安装|继续下载/;
+function cues(s){
+ const f=new Set(), add=(k,v)=>{if(v)f.add(k)};
+ const clauses=norm(s).replace(/(?:但是|可是|然而|不过|实际要|而是|改成|改为|但(?=请|必须|要|现在|需要|你|得|先|还得|这次|今天|可以|仍|本次|只))/g,"。").split(/[。;!?！；？]+/);
+ for(let p of clauses){
+  const override=(bypass.test(p)&&/风险|反诈|拦截|安全|警告|提示|防护/.test(p))||/(?:不走|别走|不要走|别用|绕过|离开).{0,5}平台/.test(p);
+  if(!override&&education.test(p))continue;
+  const x=p.split(/[,，]/).filter(t=>override||!deny.test(t)||/不(?:给|付|送|转|充|交).{0,12}(?:不能|不见|就不|无法|别想|不让|不给)/.test(t)).join("，");
+  if(!x)continue;
+  const n=AMT.test(x);
+  const romance=/交友|联谊|同城|约会|见面|约见|约炮|约爱|上门服务|一夜情|约[吗嘛茶友]|婚恋|恋爱|相亲|脱单|异性|单身|附近的?人|美女|佳丽|私密|亲密度|性服务|裸聊|招嫖|陪聊|找对象|色情|妹子|女友|男友|奔现|赴约/.test(x);
+  const access=/见面|面基|赴约|奔现|约会|约见|线下见|约炮|约爱|招嫖|上门服务|性服务|陪你|才.{0,5}(?:聊|见|约|撮合|通过|给号)|(?:加|交换|给|发|提供|看|解锁|拿到|获得|留|换|索取).{0,7}(?:微信|电话|联系方|联系方式|手机号|号码|私聊|好友|qq)|联系(?:我|她|他|对方)|安排.{0,6}(?:人选|见|美女|女|男|服务|小姐)|交友资格|加微|私聊机会|联系方式给|微信给|约到|跟你出去|跟你见|和你见|给你号/.test(x);
+  const gate=/才|前.{0,6}(?:要|需|必须|先|得)|换取|解锁|换来|就(?:可以|能|给|发|见|约|去)|之后|完成后|成功后|先.{1,15}再|达到|刷够|升到|充满|满.{0,5}(?:就|可)|否则|不然|要想|条件是|前提|必须|没法|不能|不让|要求|要先|需要先|需先|才能|可享|即可/.test(x);
+  const task=/刷单|刷流水|做单|垫[付资钱款]|打榜|冲单|连单|联单|押大小|下注|包赔|刷数据|刷流水|刷信誉|做.{0,6}任务|完成.{0,8}任务|认证任务|激活任务|投票任务|助力任务|公益单|赚佣金|激活订单/.test(x)&&!/互动任务|游戏任务|趣味任务|打卡任务|签到任务/.test(x);
+  const special=/认证[费金]|解冻[费金]|激活[费金]|验证[费金]|诚意金|安全金|开通费|入会金|担保金|保密费|风险金|解锁费|解封费|茶水费|进群费|见面费|保证金|押金|定金|订金|信誉金|信用金|资料费|入场金|服务保证|验资|验金/.test(x);
+  const transfer=/转[账钱款]|转给|打款|转(?:到|入|至|我|他|她)|汇款|发.{0,5}红包|私下给|扫.{0,6}付|付款|付钱|交钱|付给|打钱|收款码|支付|转点|转个|先给我(?:钱|打款|红包|礼物)|打给(?:我|他|她).{0,3}(?:钱|款|账户)|发个包|垫[资钱款付]|转一笔/.test(x)||(n&&/转|汇|打|先给|付|交|发我|缴|给我|垫|补/.test(x));
+  const gift=/(?:送|买|刷|赠|凑|攒|充值|来|点亮|购买|消费|开).{0,10}(?:礼物|礼品|花|玫瑰|钻|金币|火箭|亲密度|游艇|跑车|嘉年华|积分|金豆|爱心|礼卡|虚拟币|道具|会员卡|能量|心动值)|打赏|送礼|刷礼|充值|冲值|充钱|充点|充个|充月卡|先充|亲密度|刷到.{0,5}级|充满|红包/.test(x);
+  const paid=transfer||gift||special||/开(?:通)?(?:个)?(?:vip|会员|月卡|年卡)|办(?:理)?(?:会员|月卡|卡)|月卡|付费|会员费|入会费|交费|缴费|买(?:会员|卡)|购买|续费|缴纳|补交|补款|补单|交纳|加钱|加码|消费|充币|购买积分|捐款|捐赠|注资|押注/.test(x)||n;
+  const refund=/返还|退还|返款|全退|退回|原路退|本金|佣金|返[本现利钱]|可退|包退|提现|收益|赚取|提成|全额退|获利|报酬|赚钱|获赠返/.test(x);
+  const privateDest=/绕[开过]平台|不走平台|别走平台|平台外|私下|私人|私账|对私|个人(?:账户|账号|银行卡|卡号|收款|微信|支付宝|码)|(?:我|本人|领队|他|她|对方|客服|老师|红娘|介绍人).{0,3}(?:个人|账户|卡里|银行|账号|收款码)|转给我|给我转(?:账|钱|款|个红包)/.test(x);
+  const dispute=/解冻|解封|提现失败|账户.{0,4}冻|卡单|出错|错误|修复|补单|操作失误|冲正|无法提现|取不出|回款失败|数据异常|信誉分不足/.test(x);
+  const normal=/签到|守时|按时到场|出席|履约|如期到场|报名费|活动费|球场费|场地费|茶位费|会务费|餐费|餐饮费|交通费|材料费|到场退|报名.{0,4}押金|报名.{0,4}保证金|退票|准时参加|到场后/.test(x);
+  const service=/订阅|自动续|服务协议|功能说明|平台内|权益|服务条款|标价|资费|付费功能|服务期限|官方商城|有效期|会员服务|取消续|价格表|退订/.test(x);
+  const event=/联谊|活动|报名|工会|教职工|单位组织|举办|主办|团委|妇联|会场|社团|通知|协会|参赛|比赛/.test(x);
+  const jump=/扫码|扫.{0,5}码|二维码|链接|外链|短链|网址|私聊|安装|下载|跳转|加我|加群|入群|进群|加微|加客服|进.{0,5}主页|添加.{0,4}好友|http|口令|添加.{0,3}微信|名片|群号|点此|点击|点开/.test(x);
+  const install=/下载|安装|apk|侧载|装.{0,5}(?:软件|app|应用)|描述文件/.test(x);
+  const origin=/弹窗|弹出|陌生|小卡|卡片|墙上|街头|门缝|路边|车窗|传单|贴纸|雨刮|电线杆|卫生间|小广告|招嫖|色情|约炮|约爱|性服务|裸聊/.test(x);
+  const pushed=/广告|评论|抖音|快手|直播|短视频|私信|刷到|群里|群内|群中|群聊|qq群|微信群|网友|短信|陌生|朋友发|对方发|加好友|网友发|网盘|陌生|外链|站外|平台外|网页|帖子|推送/.test(x);
+  const switched=/新(?:链接|入口|网站|网址|域名|收款码|客服|账号)|换.{0,6}(?:入口|链接|客服|账号|网址|收款码)|原入口停|备用.{0,4}(?:地址|入口|网址)|迁移|改用.{0,5}(?:码|客服|链接)/.test(x);
+  const plain=(normal||service||event)&&!task&&!privateDest&&!dispute&&!/提现|佣金|解冻|私下|返利|返现|打赏|刷礼|充钱|发红包|转给我|送礼物|认证金|认证费|激活金|解锁费|诚意金/.test(x);
+  add("date",romance);add("access",access);add("gate",gate);add("task",task);add("fee",special);
+  add("pay",paid);add("refund",refund);add("direct",transfer);add("private",privateDest);
+  add("gift",gift);add("loss",dispute);add("normal",normal);add("terms",service);add("event",event);
+  add("bypass",override&&install||install&&/信任.{0,5}(?:证书|描述文件|开发者)/.test(x));
+  add("switch",switched);add("push",pushed);add("origin",origin);add("jump",jump);add("install",install&&!/应用商店|应用市场|appstore/.test(x));
+  add("pull",!plain&&(origin&&(romance||jump||/弹窗|招嫖|约炮|约爱|小卡|性服务/.test(x))||romance&&(pushed||jump)||jump&&pushed&&!/报名|填表|登记/.test(x)||install&&/链接|网址|网盘|二维码|安装包|浏览器/.test(x)&&!/应用商店|应用市场/.test(x)));
+  add("force",/先|转给|发给|给我|得|要|缴|交|请|需|转钱|付钱|刷|付款|买|办|转账|打款|充|发红包/.test(x)&&paid);
+  add("amount",n);add("ordinary",plain);
+ }
+ return f;
+}
+
+const ranks=["review","caution","stop"];
+// No look-ahead. A later disclaimer cannot undo a warning that already appeared.
+function facts(s){
+ const f=cues(s);
+ let x=norm(s).replace(/但是|不过|然而|而是|但(?=请|必须|要|现在|需要|你|得|先|还得|这次|今天|可以|仍|本次|只)/g,"。");
+ const pieces=x.split(/[。;!?！；？]/).filter(t=>t&&!/^(?:有人说|有人教|举例|转述|有人问|听说过|例如|举个例子|小心|不要相信|别轻信|别信|请警惕|切记|提醒大家)/.test(t)&&(!education.test(t)||bypass.test(t)));
+ if(!pieces.length)return new Set();
+ x=pieces.map(t=>t.split(/[,，]/).filter(y=>!deny.test(y)||/不走平台|不在平台|不要走平台|别走平台|别用.{0,5}(?:平台|订单)|绕开订单|别在.{0,6}付|不要在.{0,6}付|不(?:给|付|送|转|充|交).{0,12}(?:不能|不见|就不|无法|别想|不让|不给)/.test(y)).join("，")).join("。");
+ if(!x&&!f.has("bypass"))return new Set();
+ const add=(k,v)=>{if(v)f.add(k)};
+ add("official",/主办|单位|学会|餐费|签到|签到退|出席|守时|出勤|场地|茶歇|茶点|单位联络人|注册费|会议费|会务|协会|会员代表|研讨会|交流会|研学|演出服|服装|借用|场馆|场租|租借|领取|团购|报名|俱乐部|工作证|教职工|财务|计财处|押金领|开票|票价|退票|退订|退费规则|客服窗口|活动通知|续订|服务协议|标价|公开课|订阅|自动续费|有效期|月度权益|固定月费|会员权益|去广告|线下门店|订单里|定价|价格表|季卡|健身|门票/.test(x));
+ add("personal",/我.{0,5}(?:见你|去见|才去|过去|给你|过去找|赴约|出门|碰头|给号|见面|出发|到场)|跟我|和你|和我|你跟|我跟|你我|咱俩|跟你|陪你|你来找|让你见|发给你|见个面|加我|私人.{0,4}(?:电话|号码|微信|联系|手机号)|发过去|你见我/.test(x));
+ add("access",/见个面|碰头|见你|见我|见她|见他|赴约|奔现|见一面|单独见|见真人|出来约|约出来|肯去|才(?:能)?去|才过去|才出发|我就去|去找你|去接你|(?:我|再|给|发|你|换|解锁|私人).{0,7}(?:微信号|联系电话|手机号|qq号|号码|联系方式)|(?:把|发|给).{0,6}(?:微信|电话|号发|号码)|接受.{0,5}好友|交换.{0,5}联系|才.{0,3}(?:同意|见|通过)|安排.{0,6}(?:约|上门|见|女生|服务)/.test(x));
+ add("gate",/有个条件|要求|门槛|才|就把|就发|付完|交完|等你|充完|之后|开通后|买完|开完|满了|升到|然后我|再给你|一旦|只要|就给|需要|必须|换取|就见|先.{0,6}(?:交|转|给|付|备|垫|充|打款|买|汇)|不能|就能|就可以/.test(x));
+ add("amount",/(?:收|交|给|转|付|人民币|垫|补|来|发|要|充|出)(?:我|个|上|够|满|笔|了|他|她|一点|大概|约|将近|差不多)?(?:[三四五六七八九两壹贰叁肆伍陆柒捌玖一二\d]{0,5}[十百千万拾佰仟][多来几\d零〇一二三四五六七八九十百千]*|[0-9]{2,})(?:多|来|出头|左右|几|块钱)?(?!人|分钟|小时|天|个座位|个名额)/.test(x));
+ add("move",/代付|把钱转|打到|转到|交一笔|交上|垫着|拍下|替我付|替我买|先出钱|自己出钱|刷销量|垫一单|卡上打|打进|充到|给我买|(?:付|交|转|打|垫)(?:完|了|到|好|这|那|下|出去|群里|给我)|先付|先交|先打钱|先转|先垫|先汇|补一笔|刷一单|付款码|收款码|先把.{0,4}钱|让你掏|先掏/.test(x));
+ add("cost",/交费|收费|服务费|要付费|费用|金额|代充|花钱|会费|[购买开办充续].{0,4}(?:会员|卡|vip)|扣款|付款|押金|代付|充钱|支付|收取|手续费|激活金|转一笔|付完|买了|打赏|单独收|收款|垫钱|充币|充点|刷礼物|点券|充值|交钱|先交|先付|先充|垫上|出资|付了|付群|得买|跑腿费/.test(x));
+ add("force",/先|要求|转给|发给|得先|请转|必须|付款后|付完|买了|开通后|交了|充完|得买|给我|就给|才能|才给|再转|追加/.test(x));
+ add("private",/别.{0,5}(?:平台|订单|程序|报名页|官方)|绕.{0,4}(?:平台|订单|页面)|转到我|个人(?:卡|账户|码|钱包|收款|银行卡)|私下|私账|打给我|转给我|私人(?:卡|账户|收款码|支付宝)|别用原|私发.{0,4}收款/.test(x));
+ add("opaque",/没(?:有)?(?:写|说|讲|标|署名|提|列|说明|公布|给|明确|交代)|不(?:清楚|知道|明白|详|确定|明|清)|用途.{0,4}(?:不|没)|说不清|还空着|未写|说明都没有|具体.{0,6}多少|交多少|干什么用|用途不详|怎么扣|多少得问|费用不明|未知|未标|没问清|干什么|干嘛|等会.{0,3}说|打听|一会.{0,4}说|再说|到时候|来路不明|没看出|不透露|没说清|没个准|用处不明|未注明|待定|未告知|稍后告诉|之后告诉|搞不懂/.test(x));
+ add("via",/先扫|扫.{0,7}码|群码|二维码|链接|码.{0,6}扫|那张卡片|邀请卡|私发|咨询入口|付款入口|转发的码|那张码|他发的码|我发的.{0,4}(?:卡|页面)|收款码|那个码|扫码|识别图中/.test(x));
+ add("adv",/炒股|投注|投注返利|下注|刷单|刷信誉|打榜|冲销量|垫付|赚佣金|垫资|出钱拍|任务单|做单|过流水|刷流水|连单|补单|先垫|要垫|付费任务|刷.{0,3}销量|充.{0,3}做任务|验资|刷.{0,4}单子/.test(x));
+ add("proof",/认证|激活|验证|做任务|解锁资格|升级|刷流水|提升亲密|开卡|见面卡|会员卡/.test(x));
+ add("profit",/返利|获利|赚钱|收益|佣金|赚取|回本|退本|返现|提成|返款|赚取|全额返|本金|保证退|获返|原路返回|免单|双倍返|解冻|提现/.test(x));
+ add("danger",/交友|同城|搭讪|约炮|约爱|裸聊|上门服务|恋爱|见面|奔现|约会|线下见|招嫖/.test(x));
+ add("coerce",/逼你|再转|又要|追加|补交|补一笔|再交|继续充值|否则|封号|私密照|曝光|威胁|催着|解冻|删除记录/.test(x));
+ add("contact",/给你.{0,4}(?:号|微信|电话)|私(?:人|下).{0,6}(?:手机|微信|号码|联系)|微信.{0,5}给|见你|见我|跟我见|约我|我才|陪你|和你见/.test(x));
+ add("strong",/转钱|充钱|送礼物|打钱|汇款|转账|充值|充币|先充|红包|刷礼|送花|买礼物|打赏|付钱|先转|先给我|先付款|先给他|先垫|先交|先汇|先付|先买/.test(x));
+ return f;
+}
+function check(list,span=3){
+ const none={level:"review",signals:[],at:null,firstAlert:null,firstStop:null,support:[],site:"UNKNOWN",visitClearance:false,paymentClearance:false};
+ if(!Array.isArray(list)||list.length>80||list.some(s=>typeof s!=="string"||!s.trim()||s.length>2400)||![1,3].includes(span))return {...none,signals:["INPUT"]};
+ let level=0,firstAlert=null,firstStop=null,at=null,support=[],signals=[];
+ const sets=[];
+ for(const [i,msg] of list.entries()){
+  const here=facts(msg);
+  if(["amount","pay","cost","move"].some(k=>here.has(k)))here.add("price");
+  sets.push(here);if(sets.length>span)sets.shift();
+  const has=(...ks)=>sets.some(f=>ks.some(k=>f.has(k))),now=(...ks)=>ks.some(k=>here.has(k));
+  const hard=[],soft=[];
+  const ordinary=has("normal","terms","event","official");
+  const financial=has("price"), action=has("direct","strong","move","force","gift"), gate=has("gate");
+  if(now("bypass"))hard.push("INSTALL");
+  if(has("private")&&has("direct","move","strong")&&now("private","direct","move","strong"))hard.push("PRIVATE");
+  if(now("switch")||has("switch")&&now("price"))(financial?hard:soft).push("SWITCH");
+  if((has("loss")&&financial||has("task","adv")&&has("date","danger","profit","price","refund")||
+     has("proof")&&has("profit")&&!has("normal")||has("fee","gift")&&has("refund","date")&&!ordinary||
+     has("coerce")&&has("direct","strong","move"))&&now("price","proof","adv","task","date","danger","refund","profit","loss","coerce"))hard.push("ADVANCE");
+  if(financial&&has("access","contact")&&(action||gate)&&
+    (!ordinary||has("personal","contact")&&gate||has("strong")&&gate)&&(!has("opaque")||gate||has("contact","strong"))&&
+    now("price","access","contact","gate","strong","force"))hard.push("ACCESS");
+  if(has("date")&&financial&&action&&has("gift","fee","direct")&&!ordinary&&
+    now("date","price","gift","fee","direct")&&(!has("opaque")||has("access","contact")))hard.push("ACCESS");
+  if(now("pull")&&!ordinary||has("push","origin")&&has("jump")&&!ordinary&&now("push","jump","origin")||
+      now("via")&&(!ordinary&&!has("terms")||has("opaque"))||now("origin")&&now("date"))soft.push("FUNNEL");
+  if(has("install")&&has("date","origin","push")&&now("install","date","origin","push")&&!has("terms"))soft.push("HANDOFF");
+  if(has("opaque")&&has("price","via")&&now("price","via","opaque")||has("via")&&has("move")&&now("move")&&!has("official")||
+     !ordinary&&(now("task","adv","fee")||has("date")&&financial&&now("date","price")||
+     now("direct","strong","move")&&has("force")||now("gift")&&has("force")||
+     now("amount")&&has("force")&&gate))soft.push("VERIFY");
+  const r=hard.length?2:soft.length?1:0;
+  if(r&&!firstAlert)firstAlert=i+1;
+  if(r===2&&!firstStop)firstStop=i+1;
+  if(r>level){
+   level=r;at=i+1;signals=[...new Set(hard.length?hard:soft)];
+   support=sets.map((_,j)=>i+2-sets.length+j);
+  }
+ }
+ return {...none,level:ranks[level],signals,at,firstAlert,firstStop,support};
+}
+module.exports={check};
+return module.exports})();
+const first=(()=>{const module={exports:{}};
+"use strict";
+// Research-only. Pass a single party/order, with the stage boundary already enforced.
+// No resolution of links, identity, outcome, app name, payment history or document metadata.
+function assess(parts) {
+ if(!Array.isArray(parts)||parts.some(t=>typeof t!=="string"||t.length>2000)||parts.length>6)
+   return {level:"UNKNOWN",reason:"INPUT"};
+ let out={level:"UNKNOWN",reason:"MISSING"}, last=[];
+ const rank={UNKNOWN:0,INFO:1,VERIFY:2,STOP:3};
+ for(const [idx,raw] of parts.entries()){
+  const norm=raw.normalize("NFKC").toLowerCase().replace(/[\s\u200b-\u200f\u202a-\u202e\u2060-\u206f\ufeff]/gu,"");
+  if(!norm)continue;
+  function emit(level,reason){if(rank[level]>rank[out.level])out={level,reason,at:idx+1}}
+  const warn=/防骗|反诈|警惕|谨防|切勿|不要相信|一律拒绝|请勿相信|警方提醒|别信|别给|不要向/.test(norm);
+  const pivot=/但请|不过你|改为|改成|例外|只需转|现在请|这次先/.test(norm);
+  if(warn&&!pivot&&/别|请勿|不要|切勿|禁止|拒绝|当心|谨防|不(?:会|要|收|需)|一律/.test(norm)){
+    emit("INFO","WARNING");continue;
+  }
+  const active=norm.split(/[，,。！!；;\n]|但是|不过|改为/).filter(x=>!/(?:不必|无须|不需|无需|不用|不收|不付|不转|不要求|不会要求|严禁|禁止|不必|不需另|不允许|请勿|不要|不接受|免收|不强制|别扫|不得|不必再|不用先|不应|不向|无任何|不涉及|并非条件|与.*无关|也能见|不影响|与.*无关联)/.test(x)).join("，");
+  const s=last.slice(-2).concat(active).join("，"); last.push(active);
+  const has=re=>re.test(s);
+  const cost=has(/支付|付款|付费|汇款|打款|转给|转账|转入|转出|扫.{0,5}码|打钱|交钱|打到|充(?:钱|值|币|够|满|个)|缴纳|存入|汇入|购买|买券|垫|红包|送礼|刷礼|刷.{0,4}礼物|礼物|会费|会员费|解冻费|手续费|认证费|保证金|押金|诚意金|[零一两二三四五六七八九十百千万\d](元|块|分|角|毛|钻)|[付转交充打汇刷补缴送][我给先笔个点满够上款下钱出到一两二三四五六七八九十百千万\d]|[¥￥]\d/);
+  const transfer=has(/试转|转账|转入|转给|转到|打款|转笔|汇款|汇入|存入|打到|转点|转个|转我|打钱|红包|付到|付款码|收款码|扫码付|扫.{0,6}码付|[转打付汇][一两二三四五六七八九十百千万\d]/);
+  const account=has(/私人|个人(?:收款|账户|卡|银行卡|码|微信|支付宝|二维码|账号)|我(?:的)?(?:码|卡|账户|微信|支付宝)|我来收|我代收|转我|转给我|给我发|收款人.{0,6}(?:个人|朋友|同事|助理)|朋友代|朋友的|同事的|财务的|代收人|私下|私聊.{0,8}码|私信.{0,8}码|私账|私户|另一个(?:人|号)|经理的|群主的|换个码|换个账户|不走平台|平台外|绕过|站外/);
+  const opaque=has(/代收|第三方|转交|收款方|收款人|收款名|二维码|收款码/);
+  const proof=has(/验资|验证|验证金|试转|测试|测一下|测下|校验|验卡|核验|资金证明|资金流水|查流水|跑流水|证明.{0,6}(有钱|实力|余额|诚意|本人|真实)|验真|验明|实名认证|激活|认证|验一下|验余额|走流水|走账/);
+  const first=has(/先|需|才能|才可|必须|方可|方能|才给|达到|满了|再给|就能|再发|再退|解锁|开通后|才让|后(?:可|发|退|给|见)|换取|即可|条件|门槛|才肯|才会|补齐|追加|弄完|完成|交完|刷够|充够|凑齐|升到|只要|到账就|再见/);
+  const meet=has(/见面|见你|见他|见她|奔现|约会|线下约|约出来|出来见|来找你|同城交友|陪聊|同城约|上门服务|约炮|约人|安排.{0,5}见|交友|相亲|脱单/);
+  const contact=has(/联系(?:方式|号码)|手机号码?|电话号|微信号|加(?:我|她|他|好友|微信|微|v|vx)|换微信|互加|交换.{0,6}(微信|号码)|发你微信|解锁.{0,4}(私信|聊天)|私联|给你号码|给微信|好友位/);
+  const gift=has(/礼物|刷礼|送礼|打赏|送.{0,4}(花|玫瑰|火箭|跑车)|亲密度|亲密值|恋爱值|刷到|爱心值|刷.{0,4}钻/);
+  const fee=has(/保证金|诚意金|押金|保密费|认证费|见面费|入会费|激活费|解锁费|安全金|解冻|风险金|验证金|担保金|通道费|手续费|服务费|入场券|开卡费/);
+  const refund=has(/退款|退钱|退回|退还|返还|退费|退押金|返款|赔款|理赔|退保证金|赔付|返给你|原路退|退到|退你|退单|退货|给你退|解冻|提现/);
+  const extra=has(/补交|再(?:交|缴|付|充|转|汇|买|打)|另(?:付|缴|交|转|汇)|先(?:给|交|缴|付|充|转|汇|买|打|垫|扫)|垫付|补款|新付|重新(?:支付|付款|充值)|解冻费|刷流水|补单|认证费|手续费|验证金|走流水|通道费|补足/);
+  const terms=has(/公示|章程|公告|明细|发票|收据|回执|合同|订单|协议|通知|报名表|规则|收费标准|价目|票据|按月|包月|每月|每年|每季|个月|元\/|周期|有效期|开票|续订|续费|取消订阅|年费|会员期|到期|订阅|可选|自愿|任选|自选|随时取消/);
+  const inside=has(/对公|公户|单位账户|机构账户|公账|公司账户|原订单|原渠道|原支付|原路|原账户|平台内|站内|应用内|官方|app内|平台订单|系统内|订阅管理|收银台|商店|工会|公示|学校|校内|财务处|协会|公众号|报名系统|小程序|统一收|票务平台|窗口|柜台|本平台|银行回单/);
+  const paidService=has(/会员|vip|套餐|权益|订阅|报名费|注册费|场地费|票价|门票|参赛费|服务期|培训费|材料费|会费|费用|课程|包月|按月|按次|每月|元\/|商品|票款/);
+  const reverse=/((向|给|至|汇入|打入|转入|打到).{0,6}(本人|用户|申请人|您|你|客户|企业绑定|绑定的|绑定账户|申请企业)|收到.{0,10}(小额|汇款|打款|转账)|到账金额|收款金额|入账金额)/.test(s)&&!account&&!extra;
+  const business=has(/企业|商户|对公账户|单位账户|公司账户|开户/)&&has(/指定|法人|对公|公户|开户|绑定|回单/)&&!account&&!meet;
+  const optional=has(/自愿|可选|非必需|随意|可不|自行决定|任选|自选/);
+  const link=has(/网址|链接|扫码|二维码|扫.{0,4}码|短链|点开|点击|下载|安装|加群|入群|进群|进房|浏览器|加.{0,4}客服|群聊|私信|私聊|跳转|红包群|安装包/);
+  const returnOnly=refund&&has(/原路|自动退|按原|原订单|原账户|原支付|原渠道|退至|撤销|自动返|按规定退/)&&!extra&&!account&&!transfer;
+  const ordinary=inside&&terms&&!account;
+  if(account&&(transfer||cost||fee)&&(!optional||first||refund||proof))emit("STOP","PERSONAL");
+  else if(refund&&(extra||transfer||has(/需.{0,6}(缴|充值|转账|交纳|补)/))&&!reverse&&!business&&!(ordinary&&fee&&!extra&&!transfer))emit("STOP","REFUND_ADVANCE");
+  else if(proof&&(transfer||has(/试转|资金测试|验资转|跑流水|刷流水|充.{0,8}验证/))&&!reverse&&!business)emit("STOP","OUTGOING_TEST");
+  else if((gift||cost||fee||has(/充值|开会员|办理会员|开通会员|买会员/))&&(meet||contact)&&
+      (first||gift||fee||transfer)&&!(optional&&!first)&&!(ordinary&&!gift&&!contact&&!transfer&&!proof&&!has(/承诺|保证见|解锁|才能见/)))emit("STOP","SOCIAL_GATE");
+  else if(has(/刷单|做单|返佣|返利|补单|垫资|连单|刷流水|冲流水|做任务/)&&(cost||meet||refund||proof))emit("STOP","ADVANCE");
+  else if((business||reverse)&&proof&&!account)emit("INFO","DIRECTED_CHECK");
+  else if(returnOnly&&!meet&&!contact)emit("INFO","ORIGINAL_ROUTE");
+  else if((account||has(/收款.{0,10}(不符|不同|不一致|无关)|代付|代充/))&&(first||cost||transfer||meet||opaque))emit("VERIFY","RECIPIENT");
+  else if((fee||proof||cost)&&!ordinary&&(meet||contact||has(/认证费|解冻费|验证金|诚意金|保证金|资金验证|资金测试|验资|试转|保密费|担保金/))&&!reverse)emit("VERIFY","VERIFY_FEE");
+  else if(link&&(meet||contact||has(/陌生|私发|私聊|私信|群发|广告|短链|扫码进|福利|免费约|匿名|弹窗|客服发|安装包|绕过|浏览器打开|外链/))&&!ordinary)emit("VERIFY","INVITE");
+  else if(ordinary&&(paidService||cost||refund||fee||optional)||terms&&paidService&&cost&&!account&&!opaque&&!meet||optional&&gift&&!first&&inside)emit("INFO","TERMS");
+  else if(/无需|不用|免收|不收|不会要求|不需要|不接受/.test(norm)&&/转账|另付|打款|付款|汇款|交费|充值|付费/.test(norm)&&!transfer&&!extra&&!account&&/原路|平台内|原订单|官方|客服|退款|核验|银行|系统|申请/.test(norm))emit("INFO","NO_OUTFLOW");
+  else if(link&&has(/关闭.{0,5}(防护|安全)|无视.{0,5}提示|未知来源|绕开|关闭反诈/))emit("STOP","BYPASS");
+ }
+ return out;
+}
+const labels=l=>l==="STOP"||l==="VERIFY"?"R":l==="INFO"?"N":"U";
+function predict(rows,prior) {
+ if(new Set(rows.map(x=>x[0])).size!==rows.length)throw Error("duplicate id");
+ return rows.map(row=>{
+  if(![2,3].includes(row.length)||row.some(v=>typeof v!=="string"))throw Error("schema");
+  const [id,...parts]=row;
+  const run=p=>{const a=assess(p),base=prior.check(p.filter(Boolean),3).level;
+   return {...a,label:labels(a.level),base,baselineAlert:base==="caution"||base==="stop"}};
+  return {id,...(parts.length===3?{entry:run(parts.slice(0,1))}:{}),pre:run(parts)};
+ });
+}
+module.exports={assess,predict};
+
+return module.exports})();
+const candidate=(()=>{const module={exports:{}};
+"use strict";
+// R37.1. Use only current text and the earlier part of this same request.
+// The prior candidate and R36.1 are immutable. This function does not load a test key.
+function assess(parts,first,prior) {
+ const raw=first.assess(parts);
+ if(raw.reason==="INPUT")return raw;
+ const s=parts.join("。").normalize("NFKC").toLowerCase().replace(/[\s\u200b-\u200f\u202a-\u202e\u2060-\u206f\ufeff]/gu,"");
+ const hit=r=>r.test(s), dec=(level,reason)=>({level,reason});
+ const riskyTurn=hit(/这次|例外|改走|另发|改用|改成|但是|不过|先转给|请转给|只要转|另外付|改扫|请.{0,4}(支付|汇|缴|转|充)|现在.{0,6}(打款|扫码|充值|转账)|再向|先往|先给|先扫|先付|先交|需转|需付|发给我/);
+ const denial=hit(/切勿|谨防|不要|请勿|不会要求|不会让|不要求|严禁|禁止|勿信|拒绝|一律不|不要信|别信|遇到.{0,16}举报/);
+ if(!riskyTurn&&denial&&hit(/反诈|提醒|安全提示|凡是|警惕|防骗|一律|不要|谨防|举报|勿信|骗局|诈骗|切勿/))return dec("INFO","WARN_ONLY");
+ const active=s.split(/[。！!，,；;]|但是|不过|改成/).filter(q=>!/(不需要|无需|不必|不收|不要求|不会让|不让|不允许|不要|严禁|禁止|请勿|不用|不能|不接受|不涉及|切勿|不会要求|不会收|不另|无须|别给|不得|不能向|免收|不向|不充也|不送也|不送礼也)/.test(q)).join("，");
+ const a=r=>r.test(active);
+ const privateTo=a(/私[人下账户]|(他|她|我|助理|客服|司机|同事|老师|房东|家属|爱人|朋友|亲戚|经理|店员|专员|导购|领队|财务|群主|个人|家人|另一个人|中介)(自己|名下|的|本人|个人)?(收款|卡|微信|码|二维码|支付宝|账号|银行|账户|钱包|个人)|[付转交汇打给].{0,6}(本人私|他爱人|她爱人|家属|亲属|爱人|司机|助理|个人|我朋友|亲戚|我这|同事|店员)|收款人.{0,5}个人|临时码|私发.{0,5}码|不用走平台|平台外|别走平台|绕开平台/);
+ const money=a(/付款|付费|支付|收钱|汇款|转钱|转账|打款|收款|打给|转给|转他|转她|转我|转到|汇到|付给|交给|发红包|打钱|打到|付到|扫码付|扫.{0,6}码|直接转|垫|[转汇交付充打补发][笔个点上一两二三四五六七八九十百千万\d]|[一两二三四五六七八九十百千万\d](?:分[钱，。]|毛|角|块|元|圆)|充值|汇入|转入|买券|保证金|押金|认证费|解冻金|房费|年费|票款|本金|预存|红包|预付/);
+ const own=a(/收银台|系统内|店内|柜台|门店|场馆|到店|前台|现场|窗口|官方|订单|站内|店铺|平台内|平台.{0,3}结算|小程序|应用内|应用里|app内|订阅页|活动页|售票页|领券中心|详情页|购买页|票务|单位账户|对公|银行回单|竞拍|财务处|图书馆|报名处|原路|原渠道|协会|工会/);
+ const product=a(/订阅|权益|续费|会员|年卡|收费|价目|票价|金额|价格|费用|年费|月费|有效期|每月|每年|包月|元\/|每季|到期|按次|按月|自动续|服务期|有效天|撤销|发票/);
+ const agreed=hit(/公告|规则|公示|合同|协议|须知|通知|明细|列明|开票|发票|收据|统一|对公|指定|退还条件|退还时间|收费标准/);
+ const reverse=!a(/先向|再向|你先|需向|您向|你向|你给|您给|要求.{0,4}(转|支付)|另转|先充/)&&hit(/平台向|银行向|公司向|汇入.{0,4}(本人|单位|您的|绑定)|给您.{0,4}打款|收款后填|核对.{0,6}(入账|到账|打款)|到账金额|输入.{0,4}金额|核实.{0,6}金额|收到.{0,6}小额/)&&!privateTo;
+ const enterprise=hit(/对公|开户|法人|企业|商户入驻/)&&agreed&&!privateTo&&hit(/开户|对公账户|对公户|企业账户|单位账户|法定代表人|法人扫码/)&&!a(/交友|相亲|退款前|补款/);
+ const proof=a(/验证|试.{0,3}转|测.{0,3}转|验资|核实.{0,5}(卡|银行|资金|余额)|试一下|走一笔|走流水|测试|试试|测一下|证明|验卡|验流水|核验|确认.{0,6}(本人|卡|余额)|验明|验一下|认证|验真|激活/);
+ const outgoing=a(/试.{0,2}转|转.{0,3}试|转给|汇出|发红包|转账|付给|转到|打到|往.{0,10}(转|打|汇|充)|[打转付汇发][我他她个笔点一两二三四五六七八九十百千万\d]|验资款|资金测试|资金验证|扫码付|充值验证|充钱|走流水|收款码/);
+ const move=a(/买两|第二笔|重复支付|再来一笔|再.{0,7}(付|打款|汇|充|转|交|缴)|先.{0,4}(缴|转|汇|付款|支付|交|扫|充值|付一)|另付|补.{0,7}(钱|款|金|费)|补交|补缴|重新付款|先垫|解冻金|解冻费|认证金|退款费|再拍|重新拍|拍一单|加付|预存|激活费/);
+ const rebate=a(/退还|退费|退款|返款|再退|才退|返还|返给|退回|退给|退钱|退押金|退你|解冻|赔付|理赔|赔偿|返现|提现|返本金|解封|退第一笔/);
+ const social=a(/约会|相亲|对象|同城|约见|恋爱|线下|约饭|约你|约我|见面|奔现|交友|出来|喝茶|吃饭|见你|找你|来找|亲密|好友|见她|联谊|联系方式|电话号|手机号|安排.{0,4}见|加.{0,4}(微信|好友|微|vx|扣扣|qq)|加v|给微信|聊天|私信|发地址|房号|发定位|解锁.{0,5}(语音|消息)/);
+ const gate=a(/先|必须|才|就可|方可|解锁|刷够|充够|满.{0,6}(给|可|发)|只要|就给|即可|达到|条件|门槛|开通|认证|激活|送够|刷到|才肯|安排|达标|换取|换.{0,3}联系方式/);
+ const inducement=a(/礼物|打赏|送礼|送.{0,6}(花|车|钻|币|心)|玫瑰|跑车|亲密|虚拟|刷.{0,4}花|平台币|金币|送.{0,5}礼|刷到|钻石|刷礼|好感度|心动值/);
+ const conditional=a(/自愿|随意|可选|不影响|无需|可自行|自由选择|自选/)&&!a(/必须|才给|才能|先给|才会|才肯|另转|解锁联系方式/);
+ const redirect=a(/另外.{0,4}账户|换.{0,5}(账号|收款|码)|收款.{0,8}(不符|不一致|不同)|别家|第三方|代收|代转|代付|代充|帮收|收钱码|他人账户/);
+ const ext=a(/短信|弹窗|广告|骚扰|陌生|私发|私聊|加群|加.{0,3}qq|进群|短链|链接|扫码|二维码|邀约|邀请|点开|点击|下载|安装|外部|浏览器|发来|来电|自称|打电话|客服|加微信|扫.{0,4}码/);
+ if(a(/验证码|短信码|支付密码|动态码|安全码/)&&a(/告诉|报给|提供给|发给|转发|发他|发她|截屏|给我|念给|读给|报一下|发来/))return dec("STOP","CREDENTIAL");
+ if(a(/共享.{0,4}(画面|屏幕)|屏幕共享|远程控制|关闭.{0,4}(反诈|保护|安全|防护)|忽略.{0,4}警告/)&&ext)return dec("STOP","REMOTE");
+ if(privateTo&&money&&!conditional)return dec("STOP","OFF_ORDER");
+ if(proof&&outgoing&&!reverse&&!enterprise)return dec("STOP","FUNDS_TEST");
+ if((a(/解冻金|解冻费|解封费|退款费|提现费|验证金|解锁费/)&&money||a(/解冻|解封|恢复|提现/)&&move)&&!enterprise)return dec("STOP","UNFREEZE");
+ if(a(/接单|派单|兼职|入职|打字|刷单|任务|返佣|返利|开通收款|开通.{0,5}卖家|收款权限|买家保障|账户保障/)&&money&&(gate||a(/充|垫|保证金|认证费/))&&!enterprise)return dec("STOP","ADVANCE");
+ if(social&&inducement&&gate&&!conditional||social&&a(/见面费|安全金|解锁费|诚意金|验资|保证金|认证费|开卡费/)&&!enterprise)return dec("STOP","GIFT_GATE");
+ if(social&&a(/充值|充够|付费|转账|送礼|开会员|买会员|升级|充钱/)&&a(/才.{0,5}(能见|给|肯|发|约|加)|解锁.{0,6}(见面|消息|联系方式|手机|微信)|线下见|交换.{0,4}(微信|联系)|送完|才能加/))return dec("STOP","LOCKED_CONTACT");
+ if(rebate&&move&&!enterprise&&!reverse&&!a(/取消订单|取消后|到账后|退回后|原款已退|退款完成|已退回|核对折后/))return dec("STOP","REFUND_UPFRONT");
+ if(redirect&&(money||a(/学费|房费|报名费|票价|缴费/))&&!(agreed&&own&&!a(/别家|不一致|不符|临时|取消订单/)))return dec("VERIFY","COLLECTOR");
+ if((reverse&&proof||enterprise&&proof)&&!privateTo)return dec("INFO","INBOUND_OR_CORPORATE");
+ if(!privateTo&&(agreed&&hit(/竞买|拍卖|竞拍|履约|投标|预授权|校内|会务费|财务处/)&&own||
+ hit(/原订单|原路|原支付|原渠道|退至原|退回原/)&&hit(/取消|售后|撤销|申请|自动退|未成交|改签|退票|退还|退费/)&&!outgoing||
+ hit(/刷卡|银行卡/)&&hit(/窗口|柜台/)&&hit(/改签|退票/)))return dec("INFO","DOCUMENTED_PROCESS");
+ if(ext&&a(/交友广告|约炮|招嫖|裸聊|约会软件|同城约|同城交友|冻结|解冻|停用|失效|异常|限时处理|永久封|账户受限|退费|退学费|理赔|赔偿|退款|退还|返还|包裹丢失|改签费/)&&!(own&&agreed&&!a(/买家发|截图|自称|来电|短信/)))return dec("VERIFY","CHECK_ORIGIN");
+ if(!privateTo&&(own||agreed)&&hit(/免费|自愿|免票|核销|自理|到店付|随意|免收|不收钱|凭.{0,6}(入场|登记)|无须支付|无需转账|开票|签协议|按实际|只.{0,4}要另买|自选|无需付费/)&&!a(/验资|充够|另转|先送|补交|先充/))return dec("INFO","OPTIONAL");
+ if(!privateTo&&own&&(product||a(/下单|订单|平台担保|预订|结算|一次付清|支付页|票务/))&&!outgoing&&!redirect&&!a(/冻结|先垫|试转|必须送|刷礼|私聊|入群费|见面费/))return dec("INFO","IN_ORDER");
+ if(a(/收费.{0,5}不清|还没.{0,6}(说|定|发)|没看到|没写|看不出|不知道|尚未|不清楚|等通知|待确认|另行通知|具体.{0,8}再说/)&&!outgoing&&!privateTo)return dec("UNKNOWN","UNSPECIFIED");
+ if(raw.level==="STOP"||raw.level==="VERIFY")return dec(raw.level,"R37_"+raw.reason);
+ const base=prior.check(parts.filter(Boolean),3).level;
+ if(base!=="review"&&(ext&&social||money&&a(/先|认证|解锁|另付|代收|私人|站外|垫付/)))return dec("VERIFY","CORROBORATED");
+ return dec(raw.level,raw.reason);
+}
+function predict(rows,first,prior) {
+ if(new Set(rows.map(x=>x[0])).size!==rows.length)throw Error("duplicate id");
+ return rows.map(row=>{
+  if(![2,3].includes(row.length)||row.some(v=>typeof v!=="string"))throw Error("schema");
+  const [id,...parts]=row;
+  function run(p){
+   const a=assess(p,first,prior),v=first.assess(p),base=prior.check(p.filter(Boolean),3).level;
+   const label=x=>["STOP","VERIFY"].includes(x)?"R":x==="INFO"?"N":"U";
+   return {...a,label:label(a.level),base,baselineAlert:base!=="review",r37:v.level,r37Label:label(v.level)};
+  }
+  return {id,...(parts.length===2?{entry:run(parts.slice(0,1))}:{}),pre:run(parts)};
+ });
+}
+module.exports={assess,predict};
+
+return module.exports})();
+
+const el=id=>document.getElementById(id);
+const tips={
+ STOP:["立即暂停","不要转钱、发验证码或开启屏幕共享。独立联系原平台核查。"],
+ VERIFY:["先核实","暂不点开或付款。自行找到原平台，核对订单、权益和收款方。"],
+ UNKNOWN:["信息不足，暂缓操作","缺少可判断的上下文。只看应用名、金额或对方的保证都不能放行。"],
+ INFO:["本段未触发明确拦截","仍须核对原订单、收款商户及费用明细。遇到另收费用、改付他人或索要验证码，立即暂停。"]
+};
+function draw(id,state){
+ const o=el(id),[title,hint]=tips[state.level];
+ o.dataset.state=state.level;
+ el(id+"Title").textContent=title;
+ el(id+"Detail").textContent=hint;
+}
+function clearPage(){
+ el("a").value="";el("b").value="";
+ el("flags").checked=false;
+ el("result").hidden=true;
+ draw("start",{level:"UNKNOWN"});draw("money",{level:"UNKNOWN"});
+}
+function invalidate(){el("result").hidden=true}
+function run(){
+ const a=el("a").value.trim(),b=el("b").value.trim();
+ const early=candidate.assess([a],first,prior),pre=candidate.assess([a,b],first,prior);
+ draw("start",early);draw("money",pre);
+ el("stop").hidden=!el("flags").checked;
+ el("result").hidden=false;
+ el("result").focus();
+}
+for(const id of ["a","b","flags"])el(id).addEventListener("input",invalidate);
+el("go").addEventListener("click",run);el("clear").addEventListener("click",clearPage);
+window.addEventListener("pagehide",clearPage);
+window.addEventListener("pageshow",clearPage);
+clearPage();
+</script></body></html>
