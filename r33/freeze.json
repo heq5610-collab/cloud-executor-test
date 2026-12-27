@@ -1,0 +1,32 @@
+{
+  "base": {
+    "ref": "57ad4df956c8bd9b1001147599fbb2f00c8bfa18",
+    "blob": "24a93c1fba08fdda835a2676b186acd91c4f71f2",
+    "bytes": 21203,
+    "sha256": "b3e827d59f8ea41b6aeb0dc2e0d5bceb28212f03d336b7b89d1b012c2e274876"
+  },
+  "date": "2026-12-27",
+  "branch": "research/r33-passive-20261227",
+  "unopened": {
+    "ref": "44541040780d2f25fcbb8b06b6940bc2fa8b5291",
+    "path": "r33-blind/holdout.json",
+    "blob": "f19cf88aa939c274e3bbaad17701672577b1c788"
+  },
+  "code": [
+    {
+      "ref": "bd135745f8b985b940ea9854dbf6fcf5ac70b931",
+      "path": "r33/engine.js",
+      "blob": "2fdd198d693475bb0f771d1622c6064e4e3be101"
+    },
+    {
+      "ref": "dca67bf560f4cd234f538c98727f30e4b21cabc5",
+      "path": "r33/score.js",
+      "blob": "d424b5c2771120a6af955fe34383623aef3b66fd"
+    }
+  ],
+  "protocol": [
+    "Text and evidence supplied separately. Before-visit screening, exact ASCII host only, no live target request. Agency stop-resolution or named regulator action confirms only a historical entry. No inference of present operation or fraud.",
+    "SUSPECTED = two attributable, distinct complaints at different source families about romantic top-up pressure tied to exact host. No duplicate events, no app-only migration. These are allegations only. Adverse billing or a single report cannot establish fraud. Comparator requires named terms and operator plus a distinct corroborator; evidence scope must match. Others unknown.",
+    "Synthetic case author independent of implementation but shares schema/rules. Class and paired exact match, separate confusion matrix, no grant/visit clearance. Only {id,input} enter prediction wrapper; engine sees input only; commit predictions before scoring. No tuning. Do not pool with publicly sourced demonstrations. Days are inclusive (end of day); never use a later publication at an earlier snapshot. No real fraud accuracy inference."
+  ]
+}
