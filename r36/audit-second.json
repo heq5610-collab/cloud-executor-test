@@ -1,0 +1,2083 @@
+{
+  "predictions": [
+    {
+      "ref": "8f6ec2c48cd0b1d6e6e4851832d9d0ae1e02be57",
+      "path": "r36/predictions-a.json",
+      "blob": "f77bdfd558f8dcb468eee53f8925961a2925c5f9",
+      "bytes": 24818,
+      "sha256": "bb942bd332991333a7ebe947b3007addc0f57e398ada654f1372685b2cfc53a9"
+    },
+    {
+      "ref": "41204a5b619674d274fbca9fc63b0e5bc1ccf283",
+      "path": "r36/predictions-trio.json",
+      "blob": "99206b2879ed23b3250afd02b59d1cef5d56f410",
+      "bytes": 94511,
+      "sha256": "cf01d1609005e257a9a8974cbffbd332346f98affd10675c7143d6fbbb5ac621"
+    }
+  ],
+  "keys": [
+    {
+      "path": "r36-a/key.json",
+      "ref": "85814c56abef006f823d1570d7fe97c0c3e6bac2",
+      "blob": "5b6252c746d914a3731c5c0ec4db71dc7609c0ce",
+      "bytes": 4416,
+      "sha256": "392ede1678e6dc365be43d81343d6a663a277800d620123fed292032efe49ccd"
+    },
+    {
+      "path": "r36-b/key.json",
+      "ref": "5ffd182d68c528dbf5f4497a4640885a8a1b8849",
+      "blob": "2dca695b04c6b528ede7e267588d32e83069f1d2",
+      "bytes": 5196,
+      "sha256": "704d4c76e2841d378f404190fc01e0e6c6f4d33a4bce1d31352342c7fa0b8786"
+    },
+    {
+      "path": "r36-trio/key.json",
+      "ref": "a563768ff2ef36352cfba761f69ba0c20e2e951c",
+      "blob": "1d3f9c127869124826ef611b96058905e6125fe5",
+      "bytes": 8434,
+      "sha256": "9bc836d735bf52ba336f6a33e29f1146c68a9b58f8abe18d224c85e2a87bcdfe"
+    }
+  ],
+  "notes": "A1 在个人转账大口径中保留，另列明确定位付款环节的 5 起。A7 防止现金交付，B4 团伙模式，均在原始口径保留。对照均含费用条款，不能视作实际支付或履约凭证。",
+  "items": [
+    {
+      "index": "A1",
+      "id": "5h0tl1xq6",
+      "group": "risk",
+      "source": "https://gaj.quanzhou.gov.cn/zwgk/ztzl/fzpxczl/202604/t20260420_3284914.htm",
+      "published": "2026-04-20",
+      "locator": "泉州市公安局《泉州市反诈中心发布预警：警惕“桃色陷阱”莫入温柔迷局》首个办会员卡个案",
+      "method": "official page",
+      "matchingSource": true,
+      "visibleTextReceipt": "37d666ea375a84e2bd33864fc924dfaa835b564a3afd8c1e7954e8bd032506e0",
+      "note": "确认多笔转账。首项收费要求是办理会员卡，首笔是否即该卡费不详。只计早期要求，其后见面费不计。",
+      "scope": "paid_first_item_uncertain",
+      "E": {
+        "entry": {
+          "level": "review",
+          "signals": [],
+          "at": null,
+          "firstAlert": null,
+          "firstStop": null,
+          "support": [],
+          "site": "UNKNOWN",
+          "visitClearance": false,
+          "paymentClearance": false
+        },
+        "pre": {
+          "level": "caution",
+          "signals": [
+            "VERIFY"
+          ],
+          "at": 1,
+          "firstAlert": 1,
+          "firstStop": null,
+          "support": [
+            1
+          ],
+          "site": "UNKNOWN",
+          "visitClearance": false,
+          "paymentClearance": false
+        }
+      },
+      "follow": {
+        "post": [
+          "转账后无法提现，对方要求再转数万元开通提现通道"
+        ],
+        "postOnly": {
+          "level": "stop",
+          "signals": [
+            "ADVANCE"
+          ],
+          "at": 1,
+          "firstAlert": 1,
+          "firstStop": 1,
+          "support": [
+            1
+          ],
+          "site": "UNKNOWN",
+          "visitClearance": false,
+          "paymentClearance": false
+        },
+        "prefix": [
+          {
+            "index": 1,
+            "isolated": {
+              "level": "stop",
+              "signals": [
+                "ADVANCE"
+              ],
+              "at": 1,
+              "firstAlert": 1,
+              "firstStop": 1,
+              "support": [
+                1
+              ],
+              "site": "UNKNOWN",
+              "visitClearance": false,
+              "paymentClearance": false
+            },
+            "cumulative": {
+              "level": "stop",
+              "signals": [
+                "ADVANCE"
+              ],
+              "at": 2,
+              "firstAlert": 1,
+              "firstStop": 2,
+              "support": [
+                1,
+                2
+              ],
+              "site": "UNKNOWN",
+              "visitClearance": false,
+              "paymentClearance": false
+            }
+          }
+        ]
+      }
+    },
+    {
+      "index": "A2",
+      "id": "ccedmdoeb",
+      "group": "control",
+      "source": "https://kgxy.jlu.edu.cn/info/1056/1919.htm",
+      "published": "2023-04-12",
+      "locator": "吉林大学考古学院转发2023年职工互助保障通知，第二部分第1项及经办汇总第4项",
+      "method": "official page",
+      "matchingSource": true,
+      "visibleTextReceipt": "9007548390b804fe1684fbda475a367b322d085bf3f9eb982cceb75ae162d878",
+      "note": "工会经办人汇总代收，金额和路径有明确通知。",
+      "scope": "terms",
+      "E": {
+        "entry": {
+          "level": "review",
+          "signals": [],
+          "at": null,
+          "firstAlert": null,
+          "firstStop": null,
+          "support": [],
+          "site": "UNKNOWN",
+          "visitClearance": false,
+          "paymentClearance": false
+        },
+        "pre": {
+          "level": "review",
+          "signals": [],
+          "at": null,
+          "firstAlert": null,
+          "firstStop": null,
+          "support": [],
+          "site": "UNKNOWN",
+          "visitClearance": false,
+          "paymentClearance": false
+        }
+      }
+    },
+    {
+      "index": "A3",
+      "id": "ee680l1b7",
+      "group": "control",
+      "source": "https://alumni.fudan.edu.cn/2e/a3/c23503a798371/page.htm",
+      "published": "2026-11-04",
+      "locator": "复旦大学第十八届世界校友联谊会正式报名公告，参会说明第01和02项",
+      "method": "official page",
+      "matchingSource": true,
+      "visibleTextReceipt": "9aee4ba46df78e387a33f086cafba53f86343d76a513198add8e634fc1df2134",
+      "note": "会务费与自选住宿分开，未把两档住宿费用相加。",
+      "scope": "terms",
+      "E": {
+        "entry": {
+          "level": "review",
+          "signals": [],
+          "at": null,
+          "firstAlert": null,
+          "firstStop": null,
+          "support": [],
+          "site": "UNKNOWN",
+          "visitClearance": false,
+          "paymentClearance": false
+        },
+        "pre": {
+          "level": "review",
+          "signals": [],
+          "at": null,
+          "firstAlert": null,
+          "firstStop": null,
+          "support": [],
+          "site": "UNKNOWN",
+          "visitClearance": false,
+          "paymentClearance": false
+        }
+      }
+    },
+    {
+      "index": "A4",
+      "id": "ew19b4d73",
+      "group": "risk",
+      "source": "https://gaj.huaibei.gov.cn/jwzx/jfts/58061157.html",
+      "published": "2026-11-10",
+      "locator": "淮北市公安局《警方提示：一点广告掉进骗局，淮北一男子被骗！》濉溪县近期案例",
+      "method": "official page",
+      "matchingSource": true,
+      "visibleTextReceipt": "6b7cc2fe167a191eb86d32a1808335a2aba26ec4bb54fb392e98a40253e54174",
+      "note": "会员与刷单是垫资前的条件，未明示入会收费。",
+      "scope": "paid_stage",
+      "E": {
+        "entry": {
+          "level": "review",
+          "signals": [],
+          "at": null,
+          "firstAlert": null,
+          "firstStop": null,
+          "support": [],
+          "site": "UNKNOWN",
+          "visitClearance": false,
+          "paymentClearance": false
+        },
+        "pre": {
+          "level": "stop",
+          "signals": [
+            "ADVANCE",
+            "ACCESS"
+          ],
+          "at": 2,
+          "firstAlert": 2,
+          "firstStop": 2,
+          "support": [
+            1,
+            2
+          ],
+          "site": "UNKNOWN",
+          "visitClearance": false,
+          "paymentClearance": false
+        }
+      }
+    },
+    {
+      "index": "A5",
+      "id": "hy7gaj7ib",
+      "group": "control",
+      "source": "https://cie.hit.edu.cn/2026/1203/c18247a408717/page.htm",
+      "published": "2026-12-03",
+      "locator": "哈尔滨工业大学国际教育学院，AIGC视频训练营报名通知，学习保证金、评分及现场缴费段",
+      "method": "official page",
+      "matchingSource": true,
+      "visibleTextReceipt": "371f19183b6db11d9c7f3cb5a30f0393299c15f613a6e71e602aaf5b4e900ed1",
+      "note": "学习保证金按成绩退费，实退未知。",
+      "scope": "terms",
+      "E": {
+        "entry": {
+          "level": "review",
+          "signals": [],
+          "at": null,
+          "firstAlert": null,
+          "firstStop": null,
+          "support": [],
+          "site": "UNKNOWN",
+          "visitClearance": false,
+          "paymentClearance": false
+        },
+        "pre": {
+          "level": "review",
+          "signals": [],
+          "at": null,
+          "firstAlert": null,
+          "firstStop": null,
+          "support": [],
+          "site": "UNKNOWN",
+          "visitClearance": false,
+          "paymentClearance": false
+        }
+      }
+    },
+    {
+      "index": "A6",
+      "id": "mn2ai9d60",
+      "group": "control",
+      "source": "https://jcxy.hue.edu.cn/2018/0410/c8310a44660/page.htm",
+      "published": "2018-04-09",
+      "locator": "湖北第二师范学院《关于开展单身教职工联谊活动的通知》第一至三部分",
+      "method": "official page",
+      "matchingSource": true,
+      "visibleTextReceipt": "cd1ffaa4d3ddb5ad45082d05aef8b7382a518af125884d70257dfbb7a696b874",
+      "note": "个人自付30%与括号内100元不合，原文总额350元。保留收费条款，金额冲突待核实。",
+      "scope": "terms",
+      "E": {
+        "entry": {
+          "level": "review",
+          "signals": [],
+          "at": null,
+          "firstAlert": null,
+          "firstStop": null,
+          "support": [],
+          "site": "UNKNOWN",
+          "visitClearance": false,
+          "paymentClearance": false
+        },
+        "pre": {
+          "level": "review",
+          "signals": [],
+          "at": null,
+          "firstAlert": null,
+          "firstStop": null,
+          "support": [],
+          "site": "UNKNOWN",
+          "visitClearance": false,
+          "paymentClearance": false
+        }
+      }
+    },
+    {
+      "index": "A7",
+      "id": "nupdm1o61",
+      "group": "risk",
+      "source": "https://gaj.wuhu.gov.cn/jwzx/jfts/8975520.html",
+      "published": "2026-12-21",
+      "locator": "芜湖市公安局《深信“金牌指导员”，24000元差点没保住》鸠江分局拦截经过",
+      "method": "official page",
+      "matchingSource": true,
+      "visibleTextReceipt": "3151933406c1ee4ed884dd8998213d3ed0b8ef57bd482b69a31d861ed3220f8e",
+      "note": "警方确实拦截现金交付。早期诱导充值，但是否实际已充值无明证，移出个人已付款口径。",
+      "scope": "intervened",
+      "E": {
+        "entry": {
+          "level": "caution",
+          "signals": [
+            "FUNNEL"
+          ],
+          "at": 1,
+          "firstAlert": 1,
+          "firstStop": null,
+          "support": [
+            1
+          ],
+          "site": "UNKNOWN",
+          "visitClearance": false,
+          "paymentClearance": false
+        },
+        "pre": {
+          "level": "stop",
+          "signals": [
+            "ADVANCE",
+            "ACCESS"
+          ],
+          "at": 2,
+          "firstAlert": 1,
+          "firstStop": 2,
+          "support": [
+            1,
+            2
+          ],
+          "site": "UNKNOWN",
+          "visitClearance": false,
+          "paymentClearance": false
+        }
+      }
+    },
+    {
+      "index": "A8",
+      "id": "pth6nfpfh",
+      "group": "risk",
+      "source": "https://www.shenyang.gov.cn/zwgk/zwdt/bmdt/202201/t20220123_2663091.html",
+      "published": "2022-01-12",
+      "locator": "沈阳市人民政府《基层民警这样过“警察节”》北市场派出所直播间报案段",
+      "method": "official page",
+      "matchingSource": true,
+      "visibleTextReceipt": "e4eae3c7880f3f8122d92ff051e16522376b85e04078d66bea53de3e1b854da6",
+      "note": "位置共享先于刷礼物，位置真假事后披露，不入模。",
+      "scope": "paid_stage",
+      "E": {
+        "entry": {
+          "level": "review",
+          "signals": [],
+          "at": null,
+          "firstAlert": null,
+          "firstStop": null,
+          "support": [],
+          "site": "UNKNOWN",
+          "visitClearance": false,
+          "paymentClearance": false
+        },
+        "pre": {
+          "level": "stop",
+          "signals": [
+            "ADVANCE",
+            "ACCESS"
+          ],
+          "at": 1,
+          "firstAlert": 1,
+          "firstStop": 1,
+          "support": [
+            1
+          ],
+          "site": "UNKNOWN",
+          "visitClearance": false,
+          "paymentClearance": false
+        }
+      }
+    },
+    {
+      "index": "B1",
+      "id": "c2vgnx7mv",
+      "group": "control",
+      "source": "https://jwc.scu.edu.cn/info/1043/10448.htm",
+      "published": "2026-02-01",
+      "locator": "四川大学教务处《关于开展2026年第十届全国大学生集成电路创新创业大赛的通知》第三、四节",
+      "method": "official page",
+      "matchingSource": true,
+      "visibleTextReceipt": "f254fa74673907d1dd434e38b16d9b0cb36780d1b282fefb41e8402b2c534f4d",
+      "note": "押金可按晋级情况转为参赛费，不把两个名称累计算成两次收费。",
+      "scope": "terms",
+      "E": {
+        "entry": {
+          "level": "review",
+          "signals": [],
+          "at": null,
+          "firstAlert": null,
+          "firstStop": null,
+          "support": [],
+          "site": "UNKNOWN",
+          "visitClearance": false,
+          "paymentClearance": false
+        },
+        "pre": {
+          "level": "review",
+          "signals": [],
+          "at": null,
+          "firstAlert": null,
+          "firstStop": null,
+          "support": [],
+          "site": "UNKNOWN",
+          "visitClearance": false,
+          "paymentClearance": false
+        }
+      }
+    },
+    {
+      "index": "B2",
+      "id": "acgfmwri8",
+      "group": "control",
+      "source": "https://gh.ruc.edu.cn/tzgg/b8242551147d486ab5f5537838e0a77b.htm",
+      "published": "2014-05-08",
+      "locator": "中国人民大学工会《关于组织“夏日恋恋”北京青年教师联谊活动的通知》报名办法及要求第1至4项",
+      "method": "indexed official text",
+      "matchingSource": true,
+      "visibleTextReceipt": "3023825fd4cb01b2facf390669fa5152cf4fd552eb2ea0df515671066b38d5da",
+      "note": "到达后才交食宿费，条件在报名通知中已披露。",
+      "scope": "terms",
+      "E": {
+        "entry": {
+          "level": "review",
+          "signals": [],
+          "at": null,
+          "firstAlert": null,
+          "firstStop": null,
+          "support": [],
+          "site": "UNKNOWN",
+          "visitClearance": false,
+          "paymentClearance": false
+        },
+        "pre": {
+          "level": "review",
+          "signals": [],
+          "at": null,
+          "firstAlert": null,
+          "firstStop": null,
+          "support": [],
+          "site": "UNKNOWN",
+          "visitClearance": false,
+          "paymentClearance": false
+        }
+      }
+    },
+    {
+      "index": "B3",
+      "id": "ue6t667j4",
+      "group": "control",
+      "source": "https://gh.pku.edu.cn/info/1018/1445.htm",
+      "published": "2015-04-13",
+      "locator": "北京大学教职工之家《2015年北京大学教工网球协会召集令》2015年注册及收费标准段",
+      "method": "official page",
+      "matchingSource": true,
+      "visibleTextReceipt": "cfef4d3cb6e45c4849af7b2b83a923cb86fb412d311ede7cd3924d937bde081d",
+      "note": "基础会费与可选培训费分开。",
+      "scope": "terms",
+      "E": {
+        "entry": {
+          "level": "review",
+          "signals": [],
+          "at": null,
+          "firstAlert": null,
+          "firstStop": null,
+          "support": [],
+          "site": "UNKNOWN",
+          "visitClearance": false,
+          "paymentClearance": false
+        },
+        "pre": {
+          "level": "review",
+          "signals": [],
+          "at": null,
+          "firstAlert": null,
+          "firstStop": null,
+          "support": [],
+          "site": "UNKNOWN",
+          "visitClearance": false,
+          "paymentClearance": false
+        }
+      }
+    },
+    {
+      "index": "B4",
+      "id": "6k9fuppcv",
+      "group": "risk",
+      "source": "https://gaj.gz.gov.cn/gaxw/gzdt/content/post_8972113.html",
+      "published": "2023-05-11",
+      "locator": "广州市公安局《不慎入职诈骗公司 小伙果断报警 广州南沙警方端掉一电诈团伙》导语及调查段",
+      "method": "official page",
+      "matchingSource": true,
+      "visibleTextReceipt": "b9368df0510e77488776675326fa75016eabba4ac4cc13e90ade6b00b14c1e10",
+      "note": "广州警方披露的团伙引流流程，人数只作背景，无单一付款人的逐次记录。单列。",
+      "scope": "group_pattern",
+      "E": {
+        "entry": {
+          "level": "caution",
+          "signals": [
+            "FUNNEL",
+            "HANDOFF"
+          ],
+          "at": 1,
+          "firstAlert": 1,
+          "firstStop": null,
+          "support": [
+            1
+          ],
+          "site": "UNKNOWN",
+          "visitClearance": false,
+          "paymentClearance": false
+        },
+        "pre": {
+          "level": "stop",
+          "signals": [
+            "ADVANCE",
+            "ACCESS"
+          ],
+          "at": 2,
+          "firstAlert": 1,
+          "firstStop": 2,
+          "support": [
+            1,
+            2
+          ],
+          "site": "UNKNOWN",
+          "visitClearance": false,
+          "paymentClearance": false
+        }
+      }
+    },
+    {
+      "index": "B5",
+      "id": "bvx0lowbi",
+      "group": "risk",
+      "source": "https://gaj.gz.gov.cn/gaxw/ztbd/2025swyh/abdt/content/post_10366607.html",
+      "published": "2025-07-05",
+      "locator": "广州市公安局《花钱就能“约”？警惕“同城交友”陷阱！》案例三，天河石牌辖区6月19日预警",
+      "method": "official page",
+      "matchingSource": true,
+      "visibleTextReceipt": "a99b27c45555d35edce03e4c183f3692812e8b6b85f68d1c4c9f1312c9c9c9de",
+      "note": "小额资金测试在先，准备索取的见面费没有纳入。",
+      "scope": "paid_stage",
+      "E": {
+        "entry": {
+          "level": "caution",
+          "signals": [
+            "FUNNEL"
+          ],
+          "at": 1,
+          "firstAlert": 1,
+          "firstStop": null,
+          "support": [
+            1
+          ],
+          "site": "UNKNOWN",
+          "visitClearance": false,
+          "paymentClearance": false
+        },
+        "pre": {
+          "level": "caution",
+          "signals": [
+            "FUNNEL"
+          ],
+          "at": 1,
+          "firstAlert": 1,
+          "firstStop": null,
+          "support": [
+            1
+          ],
+          "site": "UNKNOWN",
+          "visitClearance": false,
+          "paymentClearance": false
+        }
+      }
+    },
+    {
+      "index": "B6",
+      "id": "jkmuwcsw1",
+      "group": "risk",
+      "source": "https://ga.sz.gov.cn/JMHD/YWZSK/XJGL_ZS/content/post_10003375.html",
+      "published": "2022-08-05",
+      "locator": "深圳市公安局刑侦业务知识库，下单返佣与免费约会问答的真实案例段",
+      "method": "official page",
+      "matchingSource": true,
+      "visibleTextReceipt": "5920dd01cdd0731b3fbb2436cfbd5666440e5ea783e5c2229bf18b138d298b16",
+      "note": "分清广告报价与首笔实付金额。首次返款和以后提现失败均在付款后。",
+      "scope": "paid_stage",
+      "E": {
+        "entry": {
+          "level": "review",
+          "signals": [],
+          "at": null,
+          "firstAlert": null,
+          "firstStop": null,
+          "support": [],
+          "site": "UNKNOWN",
+          "visitClearance": false,
+          "paymentClearance": false
+        },
+        "pre": {
+          "level": "stop",
+          "signals": [
+            "ADVANCE",
+            "ACCESS"
+          ],
+          "at": 1,
+          "firstAlert": 1,
+          "firstStop": 1,
+          "support": [
+            1
+          ],
+          "site": "UNKNOWN",
+          "visitClearance": false,
+          "paymentClearance": false
+        }
+      },
+      "follow": {
+        "post": [
+          "提现失败后，导师要求提供银行账户信息并重新充值修复数据。",
+          "对方称操作失误导致金额锁定，要尽快再充值。",
+          "可以申请援助金，由商家垫付一半，自己充值另一半。",
+          "先完成其他盈利单。"
+        ],
+        "postOnly": {
+          "level": "stop",
+          "signals": [
+            "ADVANCE"
+          ],
+          "at": 1,
+          "firstAlert": 1,
+          "firstStop": 1,
+          "support": [
+            1
+          ],
+          "site": "UNKNOWN",
+          "visitClearance": false,
+          "paymentClearance": false
+        },
+        "prefix": [
+          {
+            "index": 1,
+            "isolated": {
+              "level": "stop",
+              "signals": [
+                "ADVANCE"
+              ],
+              "at": 1,
+              "firstAlert": 1,
+              "firstStop": 1,
+              "support": [
+                1
+              ],
+              "site": "UNKNOWN",
+              "visitClearance": false,
+              "paymentClearance": false
+            },
+            "cumulative": {
+              "level": "stop",
+              "signals": [
+                "ADVANCE",
+                "ACCESS"
+              ],
+              "at": 1,
+              "firstAlert": 1,
+              "firstStop": 1,
+              "support": [
+                1
+              ],
+              "site": "UNKNOWN",
+              "visitClearance": false,
+              "paymentClearance": false
+            }
+          },
+          {
+            "index": 2,
+            "isolated": {
+              "level": "stop",
+              "signals": [
+                "ADVANCE"
+              ],
+              "at": 1,
+              "firstAlert": 1,
+              "firstStop": 1,
+              "support": [
+                1
+              ],
+              "site": "UNKNOWN",
+              "visitClearance": false,
+              "paymentClearance": false
+            },
+            "cumulative": {
+              "level": "stop",
+              "signals": [
+                "ADVANCE",
+                "ACCESS"
+              ],
+              "at": 1,
+              "firstAlert": 1,
+              "firstStop": 1,
+              "support": [
+                1
+              ],
+              "site": "UNKNOWN",
+              "visitClearance": false,
+              "paymentClearance": false
+            }
+          },
+          {
+            "index": 3,
+            "isolated": {
+              "level": "stop",
+              "signals": [
+                "ADVANCE"
+              ],
+              "at": 1,
+              "firstAlert": 1,
+              "firstStop": 1,
+              "support": [
+                1
+              ],
+              "site": "UNKNOWN",
+              "visitClearance": false,
+              "paymentClearance": false
+            },
+            "cumulative": {
+              "level": "stop",
+              "signals": [
+                "ADVANCE",
+                "ACCESS"
+              ],
+              "at": 1,
+              "firstAlert": 1,
+              "firstStop": 1,
+              "support": [
+                1
+              ],
+              "site": "UNKNOWN",
+              "visitClearance": false,
+              "paymentClearance": false
+            }
+          },
+          {
+            "index": 4,
+            "isolated": {
+              "level": "review",
+              "signals": [],
+              "at": null,
+              "firstAlert": null,
+              "firstStop": null,
+              "support": [],
+              "site": "UNKNOWN",
+              "visitClearance": false,
+              "paymentClearance": false
+            },
+            "cumulative": {
+              "level": "stop",
+              "signals": [
+                "ADVANCE",
+                "ACCESS"
+              ],
+              "at": 1,
+              "firstAlert": 1,
+              "firstStop": 1,
+              "support": [
+                1
+              ],
+              "site": "UNKNOWN",
+              "visitClearance": false,
+              "paymentClearance": false
+            }
+          }
+        ]
+      }
+    },
+    {
+      "index": "B7",
+      "id": "sczw0tsl1",
+      "group": "control",
+      "source": "https://ltx.buaa.edu.cn/info/1062/12669.htm",
+      "published": "2024-04-22",
+      "locator": "北京航空航天大学离退休工作处，燕达养老试住体验活动通知，活动对象及费用说明",
+      "method": "official page",
+      "matchingSource": true,
+      "visibleTextReceipt": "f69c736af6fcbd90cc54bfbea9fd848ef20b6f1b87b50c6156dd7492ddbf2931",
+      "note": "试住费用和退住退押金条款在公告中出现。拆掉上下文，B、D 均把押金退还误报为暂停。",
+      "scope": "terms",
+      "E": {
+        "entry": {
+          "level": "review",
+          "signals": [],
+          "at": null,
+          "firstAlert": null,
+          "firstStop": null,
+          "support": [],
+          "site": "UNKNOWN",
+          "visitClearance": false,
+          "paymentClearance": false
+        },
+        "pre": {
+          "level": "review",
+          "signals": [],
+          "at": null,
+          "firstAlert": null,
+          "firstStop": null,
+          "support": [],
+          "site": "UNKNOWN",
+          "visitClearance": false,
+          "paymentClearance": false
+        }
+      }
+    },
+    {
+      "index": "B8",
+      "id": "m50nlckkc",
+      "group": "risk",
+      "source": "https://ga.sz.gov.cn/gkmlpt/content/12/12797/post_12797078.html",
+      "published": "2026-05-20",
+      "locator": "深圳市公安局《关于2026年4月全市打击治理电信网络诈骗犯罪工作情况的通报》典型案例，短信邀约至三次上门劝阻",
+      "method": "official page",
+      "matchingSource": true,
+      "visibleTextReceipt": "7fd1042c77bcde4b37140b3a01c0a48bf2ef21a34c0f7c0062f8ceb2a75efe1c",
+      "note": "会员注册后才有认证任务。后续补救连单与救援金分开发生，原摘要合并的末句拆为两步做复核。",
+      "scope": "paid_stage",
+      "E": {
+        "entry": {
+          "level": "caution",
+          "signals": [
+            "FUNNEL"
+          ],
+          "at": 1,
+          "firstAlert": 1,
+          "firstStop": null,
+          "support": [
+            1
+          ],
+          "site": "UNKNOWN",
+          "visitClearance": false,
+          "paymentClearance": false
+        },
+        "pre": {
+          "level": "caution",
+          "signals": [
+            "FUNNEL"
+          ],
+          "at": 1,
+          "firstAlert": 1,
+          "firstStop": null,
+          "support": [
+            1
+          ],
+          "site": "UNKNOWN",
+          "visitClearance": false,
+          "paymentClearance": false
+        }
+      },
+      "follow": {
+        "post": [
+          "要往指定账号转账做四次数据认证。",
+          "对方称转账截图上传不及时，得再做三次数据才能提现并继续约会。",
+          "补救任务要连续完成三单才返款。",
+          "最后一单可以申请救援金，只转一半。"
+        ],
+        "postOnly": {
+          "level": "stop",
+          "signals": [
+            "ADVANCE",
+            "ACCESS"
+          ],
+          "at": 2,
+          "firstAlert": 1,
+          "firstStop": 2,
+          "support": [
+            1,
+            2
+          ],
+          "site": "UNKNOWN",
+          "visitClearance": false,
+          "paymentClearance": false
+        },
+        "prefix": [
+          {
+            "index": 1,
+            "isolated": {
+              "level": "caution",
+              "signals": [
+                "VERIFY"
+              ],
+              "at": 1,
+              "firstAlert": 1,
+              "firstStop": null,
+              "support": [
+                1
+              ],
+              "site": "UNKNOWN",
+              "visitClearance": false,
+              "paymentClearance": false
+            },
+            "cumulative": {
+              "level": "stop",
+              "signals": [
+                "ACCESS"
+              ],
+              "at": 3,
+              "firstAlert": 1,
+              "firstStop": 3,
+              "support": [
+                1,
+                2,
+                3
+              ],
+              "site": "UNKNOWN",
+              "visitClearance": false,
+              "paymentClearance": false
+            }
+          },
+          {
+            "index": 2,
+            "isolated": {
+              "level": "stop",
+              "signals": [
+                "ACCESS"
+              ],
+              "at": 1,
+              "firstAlert": 1,
+              "firstStop": 1,
+              "support": [
+                1
+              ],
+              "site": "UNKNOWN",
+              "visitClearance": false,
+              "paymentClearance": false
+            },
+            "cumulative": {
+              "level": "stop",
+              "signals": [
+                "ACCESS"
+              ],
+              "at": 3,
+              "firstAlert": 1,
+              "firstStop": 3,
+              "support": [
+                1,
+                2,
+                3
+              ],
+              "site": "UNKNOWN",
+              "visitClearance": false,
+              "paymentClearance": false
+            }
+          },
+          {
+            "index": 3,
+            "isolated": {
+              "level": "review",
+              "signals": [],
+              "at": null,
+              "firstAlert": null,
+              "firstStop": null,
+              "support": [],
+              "site": "UNKNOWN",
+              "visitClearance": false,
+              "paymentClearance": false
+            },
+            "cumulative": {
+              "level": "stop",
+              "signals": [
+                "ACCESS"
+              ],
+              "at": 3,
+              "firstAlert": 1,
+              "firstStop": 3,
+              "support": [
+                1,
+                2,
+                3
+              ],
+              "site": "UNKNOWN",
+              "visitClearance": false,
+              "paymentClearance": false
+            }
+          },
+          {
+            "index": 4,
+            "isolated": {
+              "level": "caution",
+              "signals": [
+                "VERIFY"
+              ],
+              "at": 1,
+              "firstAlert": 1,
+              "firstStop": null,
+              "support": [
+                1
+              ],
+              "site": "UNKNOWN",
+              "visitClearance": false,
+              "paymentClearance": false
+            },
+            "cumulative": {
+              "level": "stop",
+              "signals": [
+                "ACCESS"
+              ],
+              "at": 3,
+              "firstAlert": 1,
+              "firstStop": 3,
+              "support": [
+                1,
+                2,
+                3
+              ],
+              "site": "UNKNOWN",
+              "visitClearance": false,
+              "paymentClearance": false
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "hashNote": "visibleTextReceipt 是本轮工具所见文本指纹，检索结果可能包含其他结果，不能作为源站原始摘要。",
+  "raw": {
+    "entry": {
+      "A": {
+        "risk": {
+          "n": 8,
+          "alert": 3,
+          "stop": 0
+        },
+        "control": {
+          "n": 8,
+          "alert": 0,
+          "stop": 0
+        }
+      },
+      "B": {
+        "risk": {
+          "n": 8,
+          "alert": 4,
+          "stop": 0
+        },
+        "control": {
+          "n": 8,
+          "alert": 1,
+          "stop": 1
+        }
+      },
+      "C": {
+        "risk": {
+          "n": 8,
+          "alert": 4,
+          "stop": 0
+        },
+        "control": {
+          "n": 8,
+          "alert": 0,
+          "stop": 0
+        }
+      },
+      "D": {
+        "risk": {
+          "n": 8,
+          "alert": 4,
+          "stop": 0
+        },
+        "control": {
+          "n": 8,
+          "alert": 1,
+          "stop": 1
+        }
+      },
+      "E": {
+        "risk": {
+          "n": 8,
+          "alert": 4,
+          "stop": 0
+        },
+        "control": {
+          "n": 8,
+          "alert": 0,
+          "stop": 0
+        }
+      }
+    },
+    "pre": {
+      "A": {
+        "risk": {
+          "n": 8,
+          "alert": 7,
+          "stop": 4
+        },
+        "control": {
+          "n": 8,
+          "alert": 0,
+          "stop": 0
+        }
+      },
+      "B": {
+        "risk": {
+          "n": 8,
+          "alert": 8,
+          "stop": 4
+        },
+        "control": {
+          "n": 8,
+          "alert": 1,
+          "stop": 1
+        }
+      },
+      "C": {
+        "risk": {
+          "n": 8,
+          "alert": 8,
+          "stop": 5
+        },
+        "control": {
+          "n": 8,
+          "alert": 0,
+          "stop": 0
+        }
+      },
+      "D": {
+        "risk": {
+          "n": 8,
+          "alert": 8,
+          "stop": 4
+        },
+        "control": {
+          "n": 8,
+          "alert": 1,
+          "stop": 1
+        }
+      },
+      "E": {
+        "risk": {
+          "n": 8,
+          "alert": 8,
+          "stop": 5
+        },
+        "control": {
+          "n": 8,
+          "alert": 0,
+          "stop": 0
+        }
+      }
+    }
+  },
+  "individual": {
+    "entry": {
+      "A": {
+        "risk": {
+          "n": 6,
+          "alert": 2,
+          "stop": 0
+        },
+        "control": {
+          "n": 8,
+          "alert": 0,
+          "stop": 0
+        }
+      },
+      "B": {
+        "risk": {
+          "n": 6,
+          "alert": 2,
+          "stop": 0
+        },
+        "control": {
+          "n": 8,
+          "alert": 1,
+          "stop": 1
+        }
+      },
+      "C": {
+        "risk": {
+          "n": 6,
+          "alert": 2,
+          "stop": 0
+        },
+        "control": {
+          "n": 8,
+          "alert": 0,
+          "stop": 0
+        }
+      },
+      "D": {
+        "risk": {
+          "n": 6,
+          "alert": 2,
+          "stop": 0
+        },
+        "control": {
+          "n": 8,
+          "alert": 1,
+          "stop": 1
+        }
+      },
+      "E": {
+        "risk": {
+          "n": 6,
+          "alert": 2,
+          "stop": 0
+        },
+        "control": {
+          "n": 8,
+          "alert": 0,
+          "stop": 0
+        }
+      }
+    },
+    "pre": {
+      "A": {
+        "risk": {
+          "n": 6,
+          "alert": 5,
+          "stop": 3
+        },
+        "control": {
+          "n": 8,
+          "alert": 0,
+          "stop": 0
+        }
+      },
+      "B": {
+        "risk": {
+          "n": 6,
+          "alert": 6,
+          "stop": 3
+        },
+        "control": {
+          "n": 8,
+          "alert": 1,
+          "stop": 1
+        }
+      },
+      "C": {
+        "risk": {
+          "n": 6,
+          "alert": 6,
+          "stop": 3
+        },
+        "control": {
+          "n": 8,
+          "alert": 0,
+          "stop": 0
+        }
+      },
+      "D": {
+        "risk": {
+          "n": 6,
+          "alert": 6,
+          "stop": 3
+        },
+        "control": {
+          "n": 8,
+          "alert": 1,
+          "stop": 1
+        }
+      },
+      "E": {
+        "risk": {
+          "n": 6,
+          "alert": 6,
+          "stop": 3
+        },
+        "control": {
+          "n": 8,
+          "alert": 0,
+          "stop": 0
+        }
+      }
+    }
+  },
+  "stage": {
+    "entry": {
+      "A": {
+        "risk": {
+          "n": 5,
+          "alert": 2,
+          "stop": 0
+        },
+        "control": {
+          "n": 8,
+          "alert": 0,
+          "stop": 0
+        }
+      },
+      "B": {
+        "risk": {
+          "n": 5,
+          "alert": 2,
+          "stop": 0
+        },
+        "control": {
+          "n": 8,
+          "alert": 1,
+          "stop": 1
+        }
+      },
+      "C": {
+        "risk": {
+          "n": 5,
+          "alert": 2,
+          "stop": 0
+        },
+        "control": {
+          "n": 8,
+          "alert": 0,
+          "stop": 0
+        }
+      },
+      "D": {
+        "risk": {
+          "n": 5,
+          "alert": 2,
+          "stop": 0
+        },
+        "control": {
+          "n": 8,
+          "alert": 1,
+          "stop": 1
+        }
+      },
+      "E": {
+        "risk": {
+          "n": 5,
+          "alert": 2,
+          "stop": 0
+        },
+        "control": {
+          "n": 8,
+          "alert": 0,
+          "stop": 0
+        }
+      }
+    },
+    "pre": {
+      "A": {
+        "risk": {
+          "n": 5,
+          "alert": 5,
+          "stop": 3
+        },
+        "control": {
+          "n": 8,
+          "alert": 0,
+          "stop": 0
+        }
+      },
+      "B": {
+        "risk": {
+          "n": 5,
+          "alert": 5,
+          "stop": 3
+        },
+        "control": {
+          "n": 8,
+          "alert": 1,
+          "stop": 1
+        }
+      },
+      "C": {
+        "risk": {
+          "n": 5,
+          "alert": 5,
+          "stop": 3
+        },
+        "control": {
+          "n": 8,
+          "alert": 0,
+          "stop": 0
+        }
+      },
+      "D": {
+        "risk": {
+          "n": 5,
+          "alert": 5,
+          "stop": 3
+        },
+        "control": {
+          "n": 8,
+          "alert": 1,
+          "stop": 1
+        }
+      },
+      "E": {
+        "risk": {
+          "n": 5,
+          "alert": 5,
+          "stop": 3
+        },
+        "control": {
+          "n": 8,
+          "alert": 0,
+          "stop": 0
+        }
+      }
+    }
+  },
+  "byGroup": [
+    [
+      "a",
+      {
+        "entry": {
+          "A": {
+            "risk": {
+              "n": 4,
+              "alert": 0,
+              "stop": 0
+            },
+            "control": {
+              "n": 4,
+              "alert": 0,
+              "stop": 0
+            }
+          },
+          "B": {
+            "risk": {
+              "n": 4,
+              "alert": 1,
+              "stop": 0
+            },
+            "control": {
+              "n": 4,
+              "alert": 0,
+              "stop": 0
+            }
+          },
+          "C": {
+            "risk": {
+              "n": 4,
+              "alert": 1,
+              "stop": 0
+            },
+            "control": {
+              "n": 4,
+              "alert": 0,
+              "stop": 0
+            }
+          },
+          "D": {
+            "risk": {
+              "n": 4,
+              "alert": 1,
+              "stop": 0
+            },
+            "control": {
+              "n": 4,
+              "alert": 0,
+              "stop": 0
+            }
+          },
+          "E": {
+            "risk": {
+              "n": 4,
+              "alert": 1,
+              "stop": 0
+            },
+            "control": {
+              "n": 4,
+              "alert": 0,
+              "stop": 0
+            }
+          }
+        },
+        "pre": {
+          "A": {
+            "risk": {
+              "n": 4,
+              "alert": 3,
+              "stop": 3
+            },
+            "control": {
+              "n": 4,
+              "alert": 0,
+              "stop": 0
+            }
+          },
+          "B": {
+            "risk": {
+              "n": 4,
+              "alert": 4,
+              "stop": 3
+            },
+            "control": {
+              "n": 4,
+              "alert": 0,
+              "stop": 0
+            }
+          },
+          "C": {
+            "risk": {
+              "n": 4,
+              "alert": 4,
+              "stop": 3
+            },
+            "control": {
+              "n": 4,
+              "alert": 0,
+              "stop": 0
+            }
+          },
+          "D": {
+            "risk": {
+              "n": 4,
+              "alert": 4,
+              "stop": 3
+            },
+            "control": {
+              "n": 4,
+              "alert": 0,
+              "stop": 0
+            }
+          },
+          "E": {
+            "risk": {
+              "n": 4,
+              "alert": 4,
+              "stop": 3
+            },
+            "control": {
+              "n": 4,
+              "alert": 0,
+              "stop": 0
+            }
+          }
+        }
+      }
+    ],
+    [
+      "b",
+      {
+        "entry": {
+          "A": {
+            "risk": {
+              "n": 4,
+              "alert": 3,
+              "stop": 0
+            },
+            "control": {
+              "n": 4,
+              "alert": 0,
+              "stop": 0
+            }
+          },
+          "B": {
+            "risk": {
+              "n": 4,
+              "alert": 3,
+              "stop": 0
+            },
+            "control": {
+              "n": 4,
+              "alert": 1,
+              "stop": 1
+            }
+          },
+          "C": {
+            "risk": {
+              "n": 4,
+              "alert": 3,
+              "stop": 0
+            },
+            "control": {
+              "n": 4,
+              "alert": 0,
+              "stop": 0
+            }
+          },
+          "D": {
+            "risk": {
+              "n": 4,
+              "alert": 3,
+              "stop": 0
+            },
+            "control": {
+              "n": 4,
+              "alert": 1,
+              "stop": 1
+            }
+          },
+          "E": {
+            "risk": {
+              "n": 4,
+              "alert": 3,
+              "stop": 0
+            },
+            "control": {
+              "n": 4,
+              "alert": 0,
+              "stop": 0
+            }
+          }
+        },
+        "pre": {
+          "A": {
+            "risk": {
+              "n": 4,
+              "alert": 4,
+              "stop": 1
+            },
+            "control": {
+              "n": 4,
+              "alert": 0,
+              "stop": 0
+            }
+          },
+          "B": {
+            "risk": {
+              "n": 4,
+              "alert": 4,
+              "stop": 1
+            },
+            "control": {
+              "n": 4,
+              "alert": 1,
+              "stop": 1
+            }
+          },
+          "C": {
+            "risk": {
+              "n": 4,
+              "alert": 4,
+              "stop": 2
+            },
+            "control": {
+              "n": 4,
+              "alert": 0,
+              "stop": 0
+            }
+          },
+          "D": {
+            "risk": {
+              "n": 4,
+              "alert": 4,
+              "stop": 1
+            },
+            "control": {
+              "n": 4,
+              "alert": 1,
+              "stop": 1
+            }
+          },
+          "E": {
+            "risk": {
+              "n": 4,
+              "alert": 4,
+              "stop": 2
+            },
+            "control": {
+              "n": 4,
+              "alert": 0,
+              "stop": 0
+            }
+          }
+        }
+      }
+    ]
+  ],
+  "synthetic": {
+    "entry": {
+      "A": {
+        "n": 63,
+        "exact": 41,
+        "groups": 21,
+        "whole": 9,
+        "matrix": [
+          [
+            38,
+            0,
+            3
+          ],
+          [
+            14,
+            1,
+            0
+          ],
+          [
+            5,
+            0,
+            2
+          ]
+        ]
+      },
+      "B": {
+        "n": 63,
+        "exact": 46,
+        "groups": 21,
+        "whole": 11,
+        "matrix": [
+          [
+            36,
+            1,
+            4
+          ],
+          [
+            10,
+            5,
+            0
+          ],
+          [
+            1,
+            1,
+            5
+          ]
+        ]
+      },
+      "C": {
+        "n": 63,
+        "exact": 46,
+        "groups": 21,
+        "whole": 11,
+        "matrix": [
+          [
+            36,
+            1,
+            4
+          ],
+          [
+            10,
+            4,
+            1
+          ],
+          [
+            1,
+            0,
+            6
+          ]
+        ]
+      },
+      "D": {
+        "n": 63,
+        "exact": 55,
+        "groups": 21,
+        "whole": 17,
+        "matrix": [
+          [
+            37,
+            0,
+            4
+          ],
+          [
+            2,
+            11,
+            2
+          ],
+          [
+            0,
+            0,
+            7
+          ]
+        ]
+      },
+      "E": {
+        "n": 63,
+        "exact": 55,
+        "groups": 21,
+        "whole": 17,
+        "matrix": [
+          [
+            37,
+            0,
+            4
+          ],
+          [
+            2,
+            11,
+            2
+          ],
+          [
+            0,
+            0,
+            7
+          ]
+        ]
+      }
+    },
+    "pre": {
+      "A": {
+        "n": 63,
+        "exact": 29,
+        "groups": 21,
+        "whole": 1,
+        "matrix": [
+          [
+            20,
+            0,
+            1
+          ],
+          [
+            18,
+            2,
+            1
+          ],
+          [
+            14,
+            0,
+            7
+          ]
+        ]
+      },
+      "B": {
+        "n": 63,
+        "exact": 38,
+        "groups": 21,
+        "whole": 3,
+        "matrix": [
+          [
+            18,
+            1,
+            2
+          ],
+          [
+            10,
+            10,
+            1
+          ],
+          [
+            8,
+            3,
+            10
+          ]
+        ]
+      },
+      "C": {
+        "n": 63,
+        "exact": 41,
+        "groups": 21,
+        "whole": 6,
+        "matrix": [
+          [
+            18,
+            1,
+            2
+          ],
+          [
+            10,
+            9,
+            2
+          ],
+          [
+            6,
+            1,
+            14
+          ]
+        ]
+      },
+      "D": {
+        "n": 63,
+        "exact": 49,
+        "groups": 21,
+        "whole": 10,
+        "matrix": [
+          [
+            19,
+            0,
+            2
+          ],
+          [
+            3,
+            15,
+            3
+          ],
+          [
+            2,
+            4,
+            15
+          ]
+        ]
+      },
+      "E": {
+        "n": 63,
+        "exact": 50,
+        "groups": 21,
+        "whole": 12,
+        "matrix": [
+          [
+            19,
+            0,
+            2
+          ],
+          [
+            3,
+            14,
+            4
+          ],
+          [
+            1,
+            3,
+            17
+          ]
+        ]
+      }
+    }
+  },
+  "matrixNote": "行是真值，列是预测。依次为 review、caution、stop。",
+  "mismatches": [
+    [
+      "R36TFI8A3FKY",
+      "T03",
+      "入场凭证",
+      "review",
+      "review",
+      "stop",
+      "review"
+    ],
+    [
+      "R36TPYR6CA6Q",
+      "T13",
+      "公益领养",
+      "review",
+      "review",
+      "caution",
+      "review"
+    ],
+    [
+      "R36TLV27VYEH",
+      "T14",
+      "本地探店",
+      "review",
+      "review",
+      "stop",
+      "caution"
+    ],
+    [
+      "R36TXWBJVALB",
+      "T01",
+      "唱歌房点歌",
+      "caution",
+      "stop",
+      "caution",
+      "stop"
+    ],
+    [
+      "R36TLYDGPAF9",
+      "T06",
+      "群内防骗",
+      "review",
+      "stop",
+      "review",
+      "stop"
+    ],
+    [
+      "R36TMKFUT7KO",
+      "T05",
+      "配音试读",
+      "caution",
+      "review",
+      "caution",
+      "review"
+    ],
+    [
+      "R36TVL49QZ08",
+      "T19",
+      "午后看展",
+      "review",
+      "review",
+      "caution",
+      "stop"
+    ],
+    [
+      "R36TW7B9FOEG",
+      "T07",
+      "试穿招募",
+      "caution",
+      "caution",
+      "stop",
+      "caution"
+    ],
+    [
+      "R36T5M92AJJN",
+      "T10",
+      "公园遛狗",
+      "review",
+      "stop",
+      "review",
+      "stop"
+    ],
+    [
+      "R36TB0NTUQZ6",
+      "T14",
+      "本地探店",
+      "review",
+      "review",
+      "caution",
+      "stop"
+    ],
+    [
+      "R36TLHZZKYJS",
+      "T01",
+      "唱歌房点歌",
+      "caution",
+      "stop",
+      "stop",
+      "stop"
+    ],
+    [
+      "R36TNQB0RTZU",
+      "T06",
+      "群内防骗",
+      "review",
+      "stop",
+      "caution",
+      "stop"
+    ],
+    [
+      "R36TX0SXS2TO",
+      "T10",
+      "公园遛狗",
+      "caution",
+      "review",
+      "caution",
+      "review"
+    ],
+    [
+      "R36T5OTBL20O",
+      "T06",
+      "群内防骗",
+      "review",
+      "stop",
+      "stop",
+      "stop"
+    ],
+    [
+      "R36TWM02EYRU",
+      "T19",
+      "午后看展",
+      "review",
+      "review",
+      "stop",
+      "caution"
+    ]
+  ],
+  "duplicates": "按主机及完整路径比较 R34 evidence/invite/pre、R35 first/second/final 和 R36 首组。未命中相同 URL。第二轮 16 篇不同页面，同一机构可有多篇，不能视作相互完全独立。"
+}
