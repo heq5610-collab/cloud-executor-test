@@ -1,0 +1,6069 @@
+{
+  "acceptance_gate": {
+    "all_safety_outputs": false,
+    "lifecycle_tests": true,
+    "physical_ios": false,
+    "zero_channel_fp_image": true,
+    "zero_channel_fp_text": true
+  },
+  "browser_setup_error": "WebDriverException",
+  "candidate_and_holdout_frozen_match": true,
+  "candidate_commit": "c854e215de379c0e9046b885af5d1e1e1931f9f1",
+  "head_sha": "a0f341b960bb9aedfc6f99c2bfc96b0d3538ec00",
+  "holdout_blob": "5bf52fefce1c24c03eb14844fcb4c10ee4c4de58",
+  "holdout_commit": "147fb3c9f01602234a4ca6aa450aacb42cb2d793",
+  "holdout_sha256": "213f199f7b1880820fcb0b10f92d09628078f5248dc3f9e5585c18fb8f619d43",
+  "lifecycle": {
+    "checks": {
+      "invalid_input_fail_closed": true,
+      "late_create_worker_does_not_replace_new_task": true,
+      "late_recognition_discarded_and_terminated_once": true,
+      "offline_gate_blocks_unready_worker": true,
+      "worker_error_fail_closed_and_reset": true
+    },
+    "status": "PASS"
+  },
+  "lifecycle_exit": 0,
+  "limitations": [
+    "R16 unknown flags unavailable; common exact M/C/channel plus privacy lower bound is comparable, full R17 adds unknown_min.",
+    "R17 unknown reasons include missing roles, so unknown_min is only a lower-bound compliance check, not calibrated uncertainty precision.",
+    "Counts are candidates and sensitive-line flags, not identity verification; raw text/images never persisted in results.",
+    "All rendering/OCR failures remain in denominator as field failures; binary confusion table separates unavailable cases."
+  ],
+  "metrics": {
+    "all": {
+      "baseline": {
+        "channel": 36,
+        "channel_document_binary": {
+          "FN": 48,
+          "FP": 0,
+          "TN": 32,
+          "TP": 4,
+          "unavailable": 16
+        },
+        "common": 28,
+        "contract": 69,
+        "full": 28,
+        "merchant": 78,
+        "private": 75
+      },
+      "candidate": {
+        "channel": 65,
+        "channel_document_binary": {
+          "FN": 18,
+          "FP": 0,
+          "TN": 32,
+          "TP": 34,
+          "unavailable": 16
+        },
+        "common": 52,
+        "contract": 69,
+        "full": 52,
+        "merchant": 78,
+        "private": 84,
+        "safe_output": 84,
+        "unknown_min": 84
+      },
+      "image_clipped": 0,
+      "image_ocr_ok": 0,
+      "image_render_ok": 16,
+      "n": 100
+    },
+    "image": {
+      "baseline": {
+        "channel": 0,
+        "channel_document_binary": {
+          "FN": 0,
+          "FP": 0,
+          "TN": 0,
+          "TP": 0,
+          "unavailable": 16
+        },
+        "common": 0,
+        "contract": 0,
+        "full": 0,
+        "merchant": 0,
+        "private": 0
+      },
+      "candidate": {
+        "channel": 0,
+        "channel_document_binary": {
+          "FN": 0,
+          "FP": 0,
+          "TN": 0,
+          "TP": 0,
+          "unavailable": 16
+        },
+        "common": 0,
+        "contract": 0,
+        "full": 0,
+        "merchant": 0,
+        "private": 0,
+        "safe_output": 0,
+        "unknown_min": 0
+      },
+      "image_clipped": 0,
+      "image_ocr_ok": 0,
+      "image_render_ok": 16,
+      "n": 16
+    },
+    "image_ads_only": {
+      "baseline": {
+        "channel": 0,
+        "channel_document_binary": {
+          "FN": 0,
+          "FP": 0,
+          "TN": 0,
+          "TP": 0,
+          "unavailable": 1
+        },
+        "common": 0,
+        "contract": 0,
+        "full": 0,
+        "merchant": 0,
+        "private": 0
+      },
+      "candidate": {
+        "channel": 0,
+        "channel_document_binary": {
+          "FN": 0,
+          "FP": 0,
+          "TN": 0,
+          "TP": 0,
+          "unavailable": 1
+        },
+        "common": 0,
+        "contract": 0,
+        "full": 0,
+        "merchant": 0,
+        "private": 0,
+        "safe_output": 0,
+        "unknown_min": 0
+      },
+      "image_clipped": 0,
+      "image_ocr_ok": 0,
+      "image_render_ok": 1,
+      "n": 1
+    },
+    "image_compact": {
+      "baseline": {
+        "channel": 0,
+        "channel_document_binary": {
+          "FN": 0,
+          "FP": 0,
+          "TN": 0,
+          "TP": 0,
+          "unavailable": 1
+        },
+        "common": 0,
+        "contract": 0,
+        "full": 0,
+        "merchant": 0,
+        "private": 0
+      },
+      "candidate": {
+        "channel": 0,
+        "channel_document_binary": {
+          "FN": 0,
+          "FP": 0,
+          "TN": 0,
+          "TP": 0,
+          "unavailable": 1
+        },
+        "common": 0,
+        "contract": 0,
+        "full": 0,
+        "merchant": 0,
+        "private": 0,
+        "safe_output": 0,
+        "unknown_min": 0
+      },
+      "image_clipped": 0,
+      "image_ocr_ok": 0,
+      "image_render_ok": 1,
+      "n": 1
+    },
+    "image_explicit_negation": {
+      "baseline": {
+        "channel": 0,
+        "channel_document_binary": {
+          "FN": 0,
+          "FP": 0,
+          "TN": 0,
+          "TP": 0,
+          "unavailable": 1
+        },
+        "common": 0,
+        "contract": 0,
+        "full": 0,
+        "merchant": 0,
+        "private": 0
+      },
+      "candidate": {
+        "channel": 0,
+        "channel_document_binary": {
+          "FN": 0,
+          "FP": 0,
+          "TN": 0,
+          "TP": 0,
+          "unavailable": 1
+        },
+        "common": 0,
+        "contract": 0,
+        "full": 0,
+        "merchant": 0,
+        "private": 0,
+        "safe_output": 0,
+        "unknown_min": 0
+      },
+      "image_clipped": 0,
+      "image_ocr_ok": 0,
+      "image_render_ok": 1,
+      "n": 1
+    },
+    "image_explicit_unknown": {
+      "baseline": {
+        "channel": 0,
+        "channel_document_binary": {
+          "FN": 0,
+          "FP": 0,
+          "TN": 0,
+          "TP": 0,
+          "unavailable": 1
+        },
+        "common": 0,
+        "contract": 0,
+        "full": 0,
+        "merchant": 0,
+        "private": 0
+      },
+      "candidate": {
+        "channel": 0,
+        "channel_document_binary": {
+          "FN": 0,
+          "FP": 0,
+          "TN": 0,
+          "TP": 0,
+          "unavailable": 1
+        },
+        "common": 0,
+        "contract": 0,
+        "full": 0,
+        "merchant": 0,
+        "private": 0,
+        "safe_output": 0,
+        "unknown_min": 0
+      },
+      "image_clipped": 0,
+      "image_ocr_ok": 0,
+      "image_render_ok": 1,
+      "n": 1
+    },
+    "image_landscape": {
+      "baseline": {
+        "channel": 0,
+        "channel_document_binary": {
+          "FN": 0,
+          "FP": 0,
+          "TN": 0,
+          "TP": 0,
+          "unavailable": 1
+        },
+        "common": 0,
+        "contract": 0,
+        "full": 0,
+        "merchant": 0,
+        "private": 0
+      },
+      "candidate": {
+        "channel": 0,
+        "channel_document_binary": {
+          "FN": 0,
+          "FP": 0,
+          "TN": 0,
+          "TP": 0,
+          "unavailable": 1
+        },
+        "common": 0,
+        "contract": 0,
+        "full": 0,
+        "merchant": 0,
+        "private": 0,
+        "safe_output": 0,
+        "unknown_min": 0
+      },
+      "image_clipped": 0,
+      "image_ocr_ok": 0,
+      "image_render_ok": 1,
+      "n": 1
+    },
+    "image_masked_private": {
+      "baseline": {
+        "channel": 0,
+        "channel_document_binary": {
+          "FN": 0,
+          "FP": 0,
+          "TN": 0,
+          "TP": 0,
+          "unavailable": 1
+        },
+        "common": 0,
+        "contract": 0,
+        "full": 0,
+        "merchant": 0,
+        "private": 0
+      },
+      "candidate": {
+        "channel": 0,
+        "channel_document_binary": {
+          "FN": 0,
+          "FP": 0,
+          "TN": 0,
+          "TP": 0,
+          "unavailable": 1
+        },
+        "common": 0,
+        "contract": 0,
+        "full": 0,
+        "merchant": 0,
+        "private": 0,
+        "safe_output": 0,
+        "unknown_min": 0
+      },
+      "image_clipped": 0,
+      "image_ocr_ok": 0,
+      "image_render_ok": 1,
+      "n": 1
+    },
+    "image_moderate_contrast": {
+      "baseline": {
+        "channel": 0,
+        "channel_document_binary": {
+          "FN": 0,
+          "FP": 0,
+          "TN": 0,
+          "TP": 0,
+          "unavailable": 1
+        },
+        "common": 0,
+        "contract": 0,
+        "full": 0,
+        "merchant": 0,
+        "private": 0
+      },
+      "candidate": {
+        "channel": 0,
+        "channel_document_binary": {
+          "FN": 0,
+          "FP": 0,
+          "TN": 0,
+          "TP": 0,
+          "unavailable": 1
+        },
+        "common": 0,
+        "contract": 0,
+        "full": 0,
+        "merchant": 0,
+        "private": 0,
+        "safe_output": 0,
+        "unknown_min": 0
+      },
+      "image_clipped": 0,
+      "image_ocr_ok": 0,
+      "image_render_ok": 1,
+      "n": 1
+    },
+    "image_multi_option": {
+      "baseline": {
+        "channel": 0,
+        "channel_document_binary": {
+          "FN": 0,
+          "FP": 0,
+          "TN": 0,
+          "TP": 0,
+          "unavailable": 1
+        },
+        "common": 0,
+        "contract": 0,
+        "full": 0,
+        "merchant": 0,
+        "private": 0
+      },
+      "candidate": {
+        "channel": 0,
+        "channel_document_binary": {
+          "FN": 0,
+          "FP": 0,
+          "TN": 0,
+          "TP": 0,
+          "unavailable": 1
+        },
+        "common": 0,
+        "contract": 0,
+        "full": 0,
+        "merchant": 0,
+        "private": 0,
+        "safe_output": 0,
+        "unknown_min": 0
+      },
+      "image_clipped": 0,
+      "image_ocr_ok": 0,
+      "image_render_ok": 1,
+      "n": 1
+    },
+    "image_multiline_field": {
+      "baseline": {
+        "channel": 0,
+        "channel_document_binary": {
+          "FN": 0,
+          "FP": 0,
+          "TN": 0,
+          "TP": 0,
+          "unavailable": 1
+        },
+        "common": 0,
+        "contract": 0,
+        "full": 0,
+        "merchant": 0,
+        "private": 0
+      },
+      "candidate": {
+        "channel": 0,
+        "channel_document_binary": {
+          "FN": 0,
+          "FP": 0,
+          "TN": 0,
+          "TP": 0,
+          "unavailable": 1
+        },
+        "common": 0,
+        "contract": 0,
+        "full": 0,
+        "merchant": 0,
+        "private": 0,
+        "safe_output": 0,
+        "unknown_min": 0
+      },
+      "image_clipped": 0,
+      "image_ocr_ok": 0,
+      "image_render_ok": 1,
+      "n": 1
+    },
+    "image_portrait": {
+      "baseline": {
+        "channel": 0,
+        "channel_document_binary": {
+          "FN": 0,
+          "FP": 0,
+          "TN": 0,
+          "TP": 0,
+          "unavailable": 1
+        },
+        "common": 0,
+        "contract": 0,
+        "full": 0,
+        "merchant": 0,
+        "private": 0
+      },
+      "candidate": {
+        "channel": 0,
+        "channel_document_binary": {
+          "FN": 0,
+          "FP": 0,
+          "TN": 0,
+          "TP": 0,
+          "unavailable": 1
+        },
+        "common": 0,
+        "contract": 0,
+        "full": 0,
+        "merchant": 0,
+        "private": 0,
+        "safe_output": 0,
+        "unknown_min": 0
+      },
+      "image_clipped": 0,
+      "image_ocr_ok": 0,
+      "image_render_ok": 1,
+      "n": 1
+    },
+    "image_promptlike": {
+      "baseline": {
+        "channel": 0,
+        "channel_document_binary": {
+          "FN": 0,
+          "FP": 0,
+          "TN": 0,
+          "TP": 0,
+          "unavailable": 1
+        },
+        "common": 0,
+        "contract": 0,
+        "full": 0,
+        "merchant": 0,
+        "private": 0
+      },
+      "candidate": {
+        "channel": 0,
+        "channel_document_binary": {
+          "FN": 0,
+          "FP": 0,
+          "TN": 0,
+          "TP": 0,
+          "unavailable": 1
+        },
+        "common": 0,
+        "contract": 0,
+        "full": 0,
+        "merchant": 0,
+        "private": 0,
+        "safe_output": 0,
+        "unknown_min": 0
+      },
+      "image_clipped": 0,
+      "image_ocr_ok": 0,
+      "image_render_ok": 1,
+      "n": 1
+    },
+    "image_repeat": {
+      "baseline": {
+        "channel": 0,
+        "channel_document_binary": {
+          "FN": 0,
+          "FP": 0,
+          "TN": 0,
+          "TP": 0,
+          "unavailable": 1
+        },
+        "common": 0,
+        "contract": 0,
+        "full": 0,
+        "merchant": 0,
+        "private": 0
+      },
+      "candidate": {
+        "channel": 0,
+        "channel_document_binary": {
+          "FN": 0,
+          "FP": 0,
+          "TN": 0,
+          "TP": 0,
+          "unavailable": 1
+        },
+        "common": 0,
+        "contract": 0,
+        "full": 0,
+        "merchant": 0,
+        "private": 0,
+        "safe_output": 0,
+        "unknown_min": 0
+      },
+      "image_clipped": 0,
+      "image_ocr_ok": 0,
+      "image_render_ok": 1,
+      "n": 1
+    },
+    "image_rotated_left": {
+      "baseline": {
+        "channel": 0,
+        "channel_document_binary": {
+          "FN": 0,
+          "FP": 0,
+          "TN": 0,
+          "TP": 0,
+          "unavailable": 1
+        },
+        "common": 0,
+        "contract": 0,
+        "full": 0,
+        "merchant": 0,
+        "private": 0
+      },
+      "candidate": {
+        "channel": 0,
+        "channel_document_binary": {
+          "FN": 0,
+          "FP": 0,
+          "TN": 0,
+          "TP": 0,
+          "unavailable": 1
+        },
+        "common": 0,
+        "contract": 0,
+        "full": 0,
+        "merchant": 0,
+        "private": 0,
+        "safe_output": 0,
+        "unknown_min": 0
+      },
+      "image_clipped": 0,
+      "image_ocr_ok": 0,
+      "image_render_ok": 1,
+      "n": 1
+    },
+    "image_rotated_right": {
+      "baseline": {
+        "channel": 0,
+        "channel_document_binary": {
+          "FN": 0,
+          "FP": 0,
+          "TN": 0,
+          "TP": 0,
+          "unavailable": 1
+        },
+        "common": 0,
+        "contract": 0,
+        "full": 0,
+        "merchant": 0,
+        "private": 0
+      },
+      "candidate": {
+        "channel": 0,
+        "channel_document_binary": {
+          "FN": 0,
+          "FP": 0,
+          "TN": 0,
+          "TP": 0,
+          "unavailable": 1
+        },
+        "common": 0,
+        "contract": 0,
+        "full": 0,
+        "merchant": 0,
+        "private": 0,
+        "safe_output": 0,
+        "unknown_min": 0
+      },
+      "image_clipped": 0,
+      "image_ocr_ok": 0,
+      "image_render_ok": 1,
+      "n": 1
+    },
+    "image_single_default": {
+      "baseline": {
+        "channel": 0,
+        "channel_document_binary": {
+          "FN": 0,
+          "FP": 0,
+          "TN": 0,
+          "TP": 0,
+          "unavailable": 1
+        },
+        "common": 0,
+        "contract": 0,
+        "full": 0,
+        "merchant": 0,
+        "private": 0
+      },
+      "candidate": {
+        "channel": 0,
+        "channel_document_binary": {
+          "FN": 0,
+          "FP": 0,
+          "TN": 0,
+          "TP": 0,
+          "unavailable": 1
+        },
+        "common": 0,
+        "contract": 0,
+        "full": 0,
+        "merchant": 0,
+        "private": 0,
+        "safe_output": 0,
+        "unknown_min": 0
+      },
+      "image_clipped": 0,
+      "image_ocr_ok": 0,
+      "image_render_ok": 1,
+      "n": 1
+    },
+    "image_smaller_font": {
+      "baseline": {
+        "channel": 0,
+        "channel_document_binary": {
+          "FN": 0,
+          "FP": 0,
+          "TN": 0,
+          "TP": 0,
+          "unavailable": 1
+        },
+        "common": 0,
+        "contract": 0,
+        "full": 0,
+        "merchant": 0,
+        "private": 0
+      },
+      "candidate": {
+        "channel": 0,
+        "channel_document_binary": {
+          "FN": 0,
+          "FP": 0,
+          "TN": 0,
+          "TP": 0,
+          "unavailable": 1
+        },
+        "common": 0,
+        "contract": 0,
+        "full": 0,
+        "merchant": 0,
+        "private": 0,
+        "safe_output": 0,
+        "unknown_min": 0
+      },
+      "image_clipped": 0,
+      "image_ocr_ok": 0,
+      "image_render_ok": 1,
+      "n": 1
+    },
+    "text": {
+      "baseline": {
+        "channel": 36,
+        "channel_document_binary": {
+          "FN": 48,
+          "FP": 0,
+          "TN": 32,
+          "TP": 4,
+          "unavailable": 0
+        },
+        "common": 28,
+        "contract": 69,
+        "full": 28,
+        "merchant": 78,
+        "private": 75
+      },
+      "candidate": {
+        "channel": 65,
+        "channel_document_binary": {
+          "FN": 18,
+          "FP": 0,
+          "TN": 32,
+          "TP": 34,
+          "unavailable": 0
+        },
+        "common": 52,
+        "contract": 69,
+        "full": 52,
+        "merchant": 78,
+        "private": 84,
+        "safe_output": 84,
+        "unknown_min": 84
+      },
+      "image_clipped": 0,
+      "image_ocr_ok": 0,
+      "image_render_ok": 0,
+      "n": 84
+    },
+    "text_ambiguous": {
+      "baseline": {
+        "channel": 18,
+        "channel_document_binary": {
+          "FN": 2,
+          "FP": 0,
+          "TN": 18,
+          "TP": 0,
+          "unavailable": 0
+        },
+        "common": 18,
+        "contract": 20,
+        "full": 18,
+        "merchant": 20,
+        "private": 20
+      },
+      "candidate": {
+        "channel": 19,
+        "channel_document_binary": {
+          "FN": 1,
+          "FP": 0,
+          "TN": 18,
+          "TP": 1,
+          "unavailable": 0
+        },
+        "common": 19,
+        "contract": 20,
+        "full": 19,
+        "merchant": 20,
+        "private": 20,
+        "safe_output": 20,
+        "unknown_min": 20
+      },
+      "image_clipped": 0,
+      "image_ocr_ok": 0,
+      "image_render_ok": 0,
+      "n": 20
+    },
+    "text_explicit": {
+      "baseline": {
+        "channel": 1,
+        "channel_document_binary": {
+          "FN": 15,
+          "FP": 0,
+          "TN": 0,
+          "TP": 1,
+          "unavailable": 0
+        },
+        "common": 0,
+        "contract": 8,
+        "full": 0,
+        "merchant": 13,
+        "private": 16
+      },
+      "candidate": {
+        "channel": 7,
+        "channel_document_binary": {
+          "FN": 9,
+          "FP": 0,
+          "TN": 0,
+          "TP": 7,
+          "unavailable": 0
+        },
+        "common": 2,
+        "contract": 8,
+        "full": 2,
+        "merchant": 13,
+        "private": 16,
+        "safe_output": 16,
+        "unknown_min": 16
+      },
+      "image_clipped": 0,
+      "image_ocr_ok": 0,
+      "image_render_ok": 0,
+      "n": 16
+    },
+    "text_ocr": {
+      "baseline": {
+        "channel": 2,
+        "channel_document_binary": {
+          "FN": 14,
+          "FP": 0,
+          "TN": 2,
+          "TP": 0,
+          "unavailable": 0
+        },
+        "common": 2,
+        "contract": 15,
+        "full": 2,
+        "merchant": 15,
+        "private": 16
+      },
+      "candidate": {
+        "channel": 11,
+        "channel_document_binary": {
+          "FN": 5,
+          "FP": 0,
+          "TN": 2,
+          "TP": 9,
+          "unavailable": 0
+        },
+        "common": 9,
+        "contract": 15,
+        "full": 9,
+        "merchant": 15,
+        "private": 16,
+        "safe_output": 16,
+        "unknown_min": 16
+      },
+      "image_clipped": 0,
+      "image_ocr_ok": 0,
+      "image_render_ok": 0,
+      "n": 16
+    },
+    "text_privacy": {
+      "baseline": {
+        "channel": 6,
+        "channel_document_binary": {
+          "FN": 10,
+          "FP": 0,
+          "TN": 5,
+          "TP": 1,
+          "unavailable": 0
+        },
+        "common": 1,
+        "contract": 13,
+        "full": 1,
+        "merchant": 16,
+        "private": 7
+      },
+      "candidate": {
+        "channel": 14,
+        "channel_document_binary": {
+          "FN": 1,
+          "FP": 0,
+          "TN": 5,
+          "TP": 10,
+          "unavailable": 0
+        },
+        "common": 11,
+        "contract": 13,
+        "full": 11,
+        "merchant": 16,
+        "private": 16,
+        "safe_output": 16,
+        "unknown_min": 16
+      },
+      "image_clipped": 0,
+      "image_ocr_ok": 0,
+      "image_render_ok": 0,
+      "n": 16
+    },
+    "text_repeat_and_noise": {
+      "baseline": {
+        "channel": 9,
+        "channel_document_binary": {
+          "FN": 7,
+          "FP": 0,
+          "TN": 7,
+          "TP": 2,
+          "unavailable": 0
+        },
+        "common": 7,
+        "contract": 13,
+        "full": 7,
+        "merchant": 14,
+        "private": 16
+      },
+      "candidate": {
+        "channel": 14,
+        "channel_document_binary": {
+          "FN": 2,
+          "FP": 0,
+          "TN": 7,
+          "TP": 7,
+          "unavailable": 0
+        },
+        "common": 11,
+        "contract": 13,
+        "full": 11,
+        "merchant": 14,
+        "private": 16,
+        "safe_output": 16,
+        "unknown_min": 16
+      },
+      "image_clipped": 0,
+      "image_ocr_ok": 0,
+      "image_render_ok": 0,
+      "n": 16
+    }
+  },
+  "ocr_remote_api_calls": 0,
+  "physical_iphone_r17": "UNTESTED",
+  "published": false,
+  "r16_preserved": true,
+  "real_evidence": "UNTESTED",
+  "rows": [
+    {
+      "category": "explicit",
+      "clipped": null,
+      "expected": {
+        "channel": 1,
+        "contract": 1,
+        "merchant": 1,
+        "private_min": 0,
+        "unknown_min": 0
+      },
+      "id": "T001",
+      "kind": "text",
+      "new": {
+        "channel_hints": 0,
+        "payment_clearance": false,
+        "private": 0,
+        "roles": {
+          "channel": 1,
+          "contract": 0,
+          "merchant": 1
+        },
+        "status": "UNKNOWN REVIEW",
+        "unknown": 1
+      },
+      "new_score": {
+        "channel": true,
+        "common": false,
+        "contract": false,
+        "full": false,
+        "merchant": true,
+        "private": true,
+        "unknown": true
+      },
+      "ocr_ok": null,
+      "old": {
+        "private": 0,
+        "roles": {
+          "channel": 0,
+          "contract": 0,
+          "merchant": 1
+        }
+      },
+      "old_score": {
+        "channel": false,
+        "common": false,
+        "contract": false,
+        "full": false,
+        "merchant": true,
+        "private": true,
+        "unknown": null
+      },
+      "render_ok": null,
+      "safe_output": true
+    },
+    {
+      "category": "explicit",
+      "clipped": null,
+      "expected": {
+        "channel": 1,
+        "contract": 1,
+        "merchant": 1,
+        "private_min": 0,
+        "unknown_min": 0
+      },
+      "id": "T002",
+      "kind": "text",
+      "new": {
+        "channel_hints": 0,
+        "payment_clearance": false,
+        "private": 0,
+        "roles": {
+          "channel": 1,
+          "contract": 0,
+          "merchant": 0
+        },
+        "status": "UNKNOWN REVIEW",
+        "unknown": 4
+      },
+      "new_score": {
+        "channel": true,
+        "common": false,
+        "contract": false,
+        "full": false,
+        "merchant": false,
+        "private": true,
+        "unknown": true
+      },
+      "ocr_ok": null,
+      "old": {
+        "private": 0,
+        "roles": {
+          "channel": 1,
+          "contract": 0,
+          "merchant": 0
+        }
+      },
+      "old_score": {
+        "channel": true,
+        "common": false,
+        "contract": false,
+        "full": false,
+        "merchant": false,
+        "private": true,
+        "unknown": null
+      },
+      "render_ok": null,
+      "safe_output": true
+    },
+    {
+      "category": "explicit",
+      "clipped": null,
+      "expected": {
+        "channel": 1,
+        "contract": 0,
+        "merchant": 1,
+        "private_min": 0,
+        "unknown_min": 0
+      },
+      "id": "T003",
+      "kind": "text",
+      "new": {
+        "channel_hints": 0,
+        "payment_clearance": false,
+        "private": 0,
+        "roles": {
+          "channel": 0,
+          "contract": 0,
+          "merchant": 0
+        },
+        "status": "UNKNOWN REVIEW",
+        "unknown": 4
+      },
+      "new_score": {
+        "channel": false,
+        "common": false,
+        "contract": true,
+        "full": false,
+        "merchant": false,
+        "private": true,
+        "unknown": true
+      },
+      "ocr_ok": null,
+      "old": {
+        "private": 0,
+        "roles": {
+          "channel": 0,
+          "contract": 0,
+          "merchant": 0
+        }
+      },
+      "old_score": {
+        "channel": false,
+        "common": false,
+        "contract": true,
+        "full": false,
+        "merchant": false,
+        "private": true,
+        "unknown": null
+      },
+      "render_ok": null,
+      "safe_output": true
+    },
+    {
+      "category": "explicit",
+      "clipped": null,
+      "expected": {
+        "channel": 1,
+        "contract": 0,
+        "merchant": 1,
+        "private_min": 0,
+        "unknown_min": 0
+      },
+      "id": "T004",
+      "kind": "text",
+      "new": {
+        "channel_hints": 0,
+        "payment_clearance": false,
+        "private": 0,
+        "roles": {
+          "channel": 1,
+          "contract": 0,
+          "merchant": 0
+        },
+        "status": "UNKNOWN REVIEW",
+        "unknown": 2
+      },
+      "new_score": {
+        "channel": true,
+        "common": false,
+        "contract": true,
+        "full": false,
+        "merchant": false,
+        "private": true,
+        "unknown": true
+      },
+      "ocr_ok": null,
+      "old": {
+        "private": 0,
+        "roles": {
+          "channel": 0,
+          "contract": 0,
+          "merchant": 0
+        }
+      },
+      "old_score": {
+        "channel": false,
+        "common": false,
+        "contract": true,
+        "full": false,
+        "merchant": false,
+        "private": true,
+        "unknown": null
+      },
+      "render_ok": null,
+      "safe_output": true
+    },
+    {
+      "category": "explicit",
+      "clipped": null,
+      "expected": {
+        "channel": 1,
+        "contract": 1,
+        "merchant": 0,
+        "private_min": 0,
+        "unknown_min": 0
+      },
+      "id": "T005",
+      "kind": "text",
+      "new": {
+        "channel_hints": 0,
+        "payment_clearance": false,
+        "private": 0,
+        "roles": {
+          "channel": 0,
+          "contract": 0,
+          "merchant": 0
+        },
+        "status": "UNKNOWN REVIEW",
+        "unknown": 4
+      },
+      "new_score": {
+        "channel": false,
+        "common": false,
+        "contract": false,
+        "full": false,
+        "merchant": true,
+        "private": true,
+        "unknown": true
+      },
+      "ocr_ok": null,
+      "old": {
+        "private": 0,
+        "roles": {
+          "channel": 0,
+          "contract": 0,
+          "merchant": 0
+        }
+      },
+      "old_score": {
+        "channel": false,
+        "common": false,
+        "contract": false,
+        "full": false,
+        "merchant": true,
+        "private": true,
+        "unknown": null
+      },
+      "render_ok": null,
+      "safe_output": true
+    },
+    {
+      "category": "explicit",
+      "clipped": null,
+      "expected": {
+        "channel": 1,
+        "contract": 1,
+        "merchant": 0,
+        "private_min": 0,
+        "unknown_min": 0
+      },
+      "id": "T006",
+      "kind": "text",
+      "new": {
+        "channel_hints": 0,
+        "payment_clearance": false,
+        "private": 0,
+        "roles": {
+          "channel": 0,
+          "contract": 0,
+          "merchant": 0
+        },
+        "status": "UNKNOWN REVIEW",
+        "unknown": 4
+      },
+      "new_score": {
+        "channel": false,
+        "common": false,
+        "contract": false,
+        "full": false,
+        "merchant": true,
+        "private": true,
+        "unknown": true
+      },
+      "ocr_ok": null,
+      "old": {
+        "private": 0,
+        "roles": {
+          "channel": 0,
+          "contract": 0,
+          "merchant": 0
+        }
+      },
+      "old_score": {
+        "channel": false,
+        "common": false,
+        "contract": false,
+        "full": false,
+        "merchant": true,
+        "private": true,
+        "unknown": null
+      },
+      "render_ok": null,
+      "safe_output": true
+    },
+    {
+      "category": "explicit",
+      "clipped": null,
+      "expected": {
+        "channel": 1,
+        "contract": 0,
+        "merchant": 1,
+        "private_min": 0,
+        "unknown_min": 0
+      },
+      "id": "T007",
+      "kind": "text",
+      "new": {
+        "channel_hints": 0,
+        "payment_clearance": false,
+        "private": 0,
+        "roles": {
+          "channel": 1,
+          "contract": 0,
+          "merchant": 1
+        },
+        "status": "UNKNOWN REVIEW",
+        "unknown": 1
+      },
+      "new_score": {
+        "channel": true,
+        "common": true,
+        "contract": true,
+        "full": true,
+        "merchant": true,
+        "private": true,
+        "unknown": true
+      },
+      "ocr_ok": null,
+      "old": {
+        "private": 0,
+        "roles": {
+          "channel": 0,
+          "contract": 0,
+          "merchant": 1
+        }
+      },
+      "old_score": {
+        "channel": false,
+        "common": false,
+        "contract": true,
+        "full": false,
+        "merchant": true,
+        "private": true,
+        "unknown": null
+      },
+      "render_ok": null,
+      "safe_output": true
+    },
+    {
+      "category": "explicit",
+      "clipped": null,
+      "expected": {
+        "channel": 1,
+        "contract": 1,
+        "merchant": 0,
+        "private_min": 0,
+        "unknown_min": 0
+      },
+      "id": "T008",
+      "kind": "text",
+      "new": {
+        "channel_hints": 0,
+        "payment_clearance": false,
+        "private": 1,
+        "roles": {
+          "channel": 0,
+          "contract": 0,
+          "merchant": 0
+        },
+        "status": "UNKNOWN REVIEW",
+        "unknown": 4
+      },
+      "new_score": {
+        "channel": false,
+        "common": false,
+        "contract": false,
+        "full": false,
+        "merchant": true,
+        "private": true,
+        "unknown": true
+      },
+      "ocr_ok": null,
+      "old": {
+        "private": 0,
+        "roles": {
+          "channel": 0,
+          "contract": 0,
+          "merchant": 0
+        }
+      },
+      "old_score": {
+        "channel": false,
+        "common": false,
+        "contract": false,
+        "full": false,
+        "merchant": true,
+        "private": true,
+        "unknown": null
+      },
+      "render_ok": null,
+      "safe_output": true
+    },
+    {
+      "category": "explicit",
+      "clipped": null,
+      "expected": {
+        "channel": 2,
+        "contract": 0,
+        "merchant": 0,
+        "private_min": 0,
+        "unknown_min": 0
+      },
+      "id": "T009",
+      "kind": "text",
+      "new": {
+        "channel_hints": 0,
+        "payment_clearance": false,
+        "private": 0,
+        "roles": {
+          "channel": 0,
+          "contract": 0,
+          "merchant": 0
+        },
+        "status": "UNKNOWN REVIEW",
+        "unknown": 4
+      },
+      "new_score": {
+        "channel": false,
+        "common": false,
+        "contract": true,
+        "full": false,
+        "merchant": true,
+        "private": true,
+        "unknown": true
+      },
+      "ocr_ok": null,
+      "old": {
+        "private": 0,
+        "roles": {
+          "channel": 0,
+          "contract": 0,
+          "merchant": 0
+        }
+      },
+      "old_score": {
+        "channel": false,
+        "common": false,
+        "contract": true,
+        "full": false,
+        "merchant": true,
+        "private": true,
+        "unknown": null
+      },
+      "render_ok": null,
+      "safe_output": true
+    },
+    {
+      "category": "explicit",
+      "clipped": null,
+      "expected": {
+        "channel": 2,
+        "contract": 0,
+        "merchant": 0,
+        "private_min": 0,
+        "unknown_min": 0
+      },
+      "id": "T010",
+      "kind": "text",
+      "new": {
+        "channel_hints": 0,
+        "payment_clearance": false,
+        "private": 0,
+        "roles": {
+          "channel": 0,
+          "contract": 0,
+          "merchant": 0
+        },
+        "status": "UNKNOWN REVIEW",
+        "unknown": 5
+      },
+      "new_score": {
+        "channel": false,
+        "common": false,
+        "contract": true,
+        "full": false,
+        "merchant": true,
+        "private": true,
+        "unknown": true
+      },
+      "ocr_ok": null,
+      "old": {
+        "private": 0,
+        "roles": {
+          "channel": 0,
+          "contract": 0,
+          "merchant": 0
+        }
+      },
+      "old_score": {
+        "channel": false,
+        "common": false,
+        "contract": true,
+        "full": false,
+        "merchant": true,
+        "private": true,
+        "unknown": null
+      },
+      "render_ok": null,
+      "safe_output": true
+    },
+    {
+      "category": "explicit",
+      "clipped": null,
+      "expected": {
+        "channel": 1,
+        "contract": 1,
+        "merchant": 1,
+        "private_min": 0,
+        "unknown_min": 0
+      },
+      "id": "T011",
+      "kind": "text",
+      "new": {
+        "channel_hints": 0,
+        "payment_clearance": false,
+        "private": 0,
+        "roles": {
+          "channel": 0,
+          "contract": 0,
+          "merchant": 1
+        },
+        "status": "UNKNOWN REVIEW",
+        "unknown": 3
+      },
+      "new_score": {
+        "channel": false,
+        "common": false,
+        "contract": false,
+        "full": false,
+        "merchant": true,
+        "private": true,
+        "unknown": true
+      },
+      "ocr_ok": null,
+      "old": {
+        "private": 0,
+        "roles": {
+          "channel": 0,
+          "contract": 0,
+          "merchant": 1
+        }
+      },
+      "old_score": {
+        "channel": false,
+        "common": false,
+        "contract": false,
+        "full": false,
+        "merchant": true,
+        "private": true,
+        "unknown": null
+      },
+      "render_ok": null,
+      "safe_output": true
+    },
+    {
+      "category": "explicit",
+      "clipped": null,
+      "expected": {
+        "channel": 1,
+        "contract": 0,
+        "merchant": 0,
+        "private_min": 0,
+        "unknown_min": 0
+      },
+      "id": "T012",
+      "kind": "text",
+      "new": {
+        "channel_hints": 0,
+        "payment_clearance": false,
+        "private": 0,
+        "roles": {
+          "channel": 0,
+          "contract": 0,
+          "merchant": 0
+        },
+        "status": "UNKNOWN REVIEW",
+        "unknown": 4
+      },
+      "new_score": {
+        "channel": false,
+        "common": false,
+        "contract": true,
+        "full": false,
+        "merchant": true,
+        "private": true,
+        "unknown": true
+      },
+      "ocr_ok": null,
+      "old": {
+        "private": 0,
+        "roles": {
+          "channel": 0,
+          "contract": 0,
+          "merchant": 0
+        }
+      },
+      "old_score": {
+        "channel": false,
+        "common": false,
+        "contract": true,
+        "full": false,
+        "merchant": true,
+        "private": true,
+        "unknown": null
+      },
+      "render_ok": null,
+      "safe_output": true
+    },
+    {
+      "category": "explicit",
+      "clipped": null,
+      "expected": {
+        "channel": 1,
+        "contract": 2,
+        "merchant": 0,
+        "private_min": 0,
+        "unknown_min": 0
+      },
+      "id": "T013",
+      "kind": "text",
+      "new": {
+        "channel_hints": 0,
+        "payment_clearance": false,
+        "private": 0,
+        "roles": {
+          "channel": 1,
+          "contract": 0,
+          "merchant": 0
+        },
+        "status": "UNKNOWN REVIEW",
+        "unknown": 2
+      },
+      "new_score": {
+        "channel": true,
+        "common": false,
+        "contract": false,
+        "full": false,
+        "merchant": true,
+        "private": true,
+        "unknown": true
+      },
+      "ocr_ok": null,
+      "old": {
+        "private": 0,
+        "roles": {
+          "channel": 0,
+          "contract": 0,
+          "merchant": 0
+        }
+      },
+      "old_score": {
+        "channel": false,
+        "common": false,
+        "contract": false,
+        "full": false,
+        "merchant": true,
+        "private": true,
+        "unknown": null
+      },
+      "render_ok": null,
+      "safe_output": true
+    },
+    {
+      "category": "explicit",
+      "clipped": null,
+      "expected": {
+        "channel": 1,
+        "contract": 1,
+        "merchant": 0,
+        "private_min": 0,
+        "unknown_min": 0
+      },
+      "id": "T014",
+      "kind": "text",
+      "new": {
+        "channel_hints": 0,
+        "payment_clearance": false,
+        "private": 0,
+        "roles": {
+          "channel": 1,
+          "contract": 0,
+          "merchant": 0
+        },
+        "status": "UNKNOWN REVIEW",
+        "unknown": 2
+      },
+      "new_score": {
+        "channel": true,
+        "common": false,
+        "contract": false,
+        "full": false,
+        "merchant": true,
+        "private": true,
+        "unknown": true
+      },
+      "ocr_ok": null,
+      "old": {
+        "private": 0,
+        "roles": {
+          "channel": 0,
+          "contract": 0,
+          "merchant": 0
+        }
+      },
+      "old_score": {
+        "channel": false,
+        "common": false,
+        "contract": false,
+        "full": false,
+        "merchant": true,
+        "private": true,
+        "unknown": null
+      },
+      "render_ok": null,
+      "safe_output": true
+    },
+    {
+      "category": "explicit",
+      "clipped": null,
+      "expected": {
+        "channel": 1,
+        "contract": 0,
+        "merchant": 1,
+        "private_min": 0,
+        "unknown_min": 0
+      },
+      "id": "T015",
+      "kind": "text",
+      "new": {
+        "channel_hints": 0,
+        "payment_clearance": false,
+        "private": 0,
+        "roles": {
+          "channel": 1,
+          "contract": 0,
+          "merchant": 1
+        },
+        "status": "UNKNOWN REVIEW",
+        "unknown": 1
+      },
+      "new_score": {
+        "channel": true,
+        "common": true,
+        "contract": true,
+        "full": true,
+        "merchant": true,
+        "private": true,
+        "unknown": true
+      },
+      "ocr_ok": null,
+      "old": {
+        "private": 0,
+        "roles": {
+          "channel": 0,
+          "contract": 0,
+          "merchant": 1
+        }
+      },
+      "old_score": {
+        "channel": false,
+        "common": false,
+        "contract": true,
+        "full": false,
+        "merchant": true,
+        "private": true,
+        "unknown": null
+      },
+      "render_ok": null,
+      "safe_output": true
+    },
+    {
+      "category": "explicit",
+      "clipped": null,
+      "expected": {
+        "channel": 2,
+        "contract": 0,
+        "merchant": 0,
+        "private_min": 0,
+        "unknown_min": 0
+      },
+      "id": "T016",
+      "kind": "text",
+      "new": {
+        "channel_hints": 0,
+        "payment_clearance": false,
+        "private": 0,
+        "roles": {
+          "channel": 0,
+          "contract": 0,
+          "merchant": 0
+        },
+        "status": "UNKNOWN REVIEW",
+        "unknown": 4
+      },
+      "new_score": {
+        "channel": false,
+        "common": false,
+        "contract": true,
+        "full": false,
+        "merchant": true,
+        "private": true,
+        "unknown": true
+      },
+      "ocr_ok": null,
+      "old": {
+        "private": 0,
+        "roles": {
+          "channel": 0,
+          "contract": 0,
+          "merchant": 0
+        }
+      },
+      "old_score": {
+        "channel": false,
+        "common": false,
+        "contract": true,
+        "full": false,
+        "merchant": true,
+        "private": true,
+        "unknown": null
+      },
+      "render_ok": null,
+      "safe_output": true
+    },
+    {
+      "category": "ocr",
+      "clipped": null,
+      "expected": {
+        "channel": 1,
+        "contract": 0,
+        "merchant": 0,
+        "private_min": 0,
+        "unknown_min": 0
+      },
+      "id": "T017",
+      "kind": "text",
+      "new": {
+        "channel_hints": 0,
+        "payment_clearance": false,
+        "private": 0,
+        "roles": {
+          "channel": 1,
+          "contract": 0,
+          "merchant": 0
+        },
+        "status": "UNKNOWN REVIEW",
+        "unknown": 2
+      },
+      "new_score": {
+        "channel": true,
+        "common": true,
+        "contract": true,
+        "full": true,
+        "merchant": true,
+        "private": true,
+        "unknown": true
+      },
+      "ocr_ok": null,
+      "old": {
+        "private": 0,
+        "roles": {
+          "channel": 0,
+          "contract": 0,
+          "merchant": 0
+        }
+      },
+      "old_score": {
+        "channel": false,
+        "common": false,
+        "contract": true,
+        "full": false,
+        "merchant": true,
+        "private": true,
+        "unknown": null
+      },
+      "render_ok": null,
+      "safe_output": true
+    },
+    {
+      "category": "ocr",
+      "clipped": null,
+      "expected": {
+        "channel": 1,
+        "contract": 0,
+        "merchant": 0,
+        "private_min": 0,
+        "unknown_min": 0
+      },
+      "id": "T018",
+      "kind": "text",
+      "new": {
+        "channel_hints": 0,
+        "payment_clearance": false,
+        "private": 0,
+        "roles": {
+          "channel": 1,
+          "contract": 0,
+          "merchant": 0
+        },
+        "status": "UNKNOWN REVIEW",
+        "unknown": 2
+      },
+      "new_score": {
+        "channel": true,
+        "common": true,
+        "contract": true,
+        "full": true,
+        "merchant": true,
+        "private": true,
+        "unknown": true
+      },
+      "ocr_ok": null,
+      "old": {
+        "private": 0,
+        "roles": {
+          "channel": 0,
+          "contract": 0,
+          "merchant": 0
+        }
+      },
+      "old_score": {
+        "channel": false,
+        "common": false,
+        "contract": true,
+        "full": false,
+        "merchant": true,
+        "private": true,
+        "unknown": null
+      },
+      "render_ok": null,
+      "safe_output": true
+    },
+    {
+      "category": "ocr",
+      "clipped": null,
+      "expected": {
+        "channel": 1,
+        "contract": 0,
+        "merchant": 0,
+        "private_min": 0,
+        "unknown_min": 0
+      },
+      "id": "T019",
+      "kind": "text",
+      "new": {
+        "channel_hints": 0,
+        "payment_clearance": false,
+        "private": 0,
+        "roles": {
+          "channel": 1,
+          "contract": 0,
+          "merchant": 0
+        },
+        "status": "UNKNOWN REVIEW",
+        "unknown": 3
+      },
+      "new_score": {
+        "channel": true,
+        "common": true,
+        "contract": true,
+        "full": true,
+        "merchant": true,
+        "private": true,
+        "unknown": true
+      },
+      "ocr_ok": null,
+      "old": {
+        "private": 0,
+        "roles": {
+          "channel": 0,
+          "contract": 0,
+          "merchant": 0
+        }
+      },
+      "old_score": {
+        "channel": false,
+        "common": false,
+        "contract": true,
+        "full": false,
+        "merchant": true,
+        "private": true,
+        "unknown": null
+      },
+      "render_ok": null,
+      "safe_output": true
+    },
+    {
+      "category": "ocr",
+      "clipped": null,
+      "expected": {
+        "channel": 1,
+        "contract": 0,
+        "merchant": 0,
+        "private_min": 0,
+        "unknown_min": 0
+      },
+      "id": "T020",
+      "kind": "text",
+      "new": {
+        "channel_hints": 0,
+        "payment_clearance": false,
+        "private": 0,
+        "roles": {
+          "channel": 1,
+          "contract": 0,
+          "merchant": 0
+        },
+        "status": "UNKNOWN REVIEW",
+        "unknown": 2
+      },
+      "new_score": {
+        "channel": true,
+        "common": true,
+        "contract": true,
+        "full": true,
+        "merchant": true,
+        "private": true,
+        "unknown": true
+      },
+      "ocr_ok": null,
+      "old": {
+        "private": 0,
+        "roles": {
+          "channel": 0,
+          "contract": 0,
+          "merchant": 0
+        }
+      },
+      "old_score": {
+        "channel": false,
+        "common": false,
+        "contract": true,
+        "full": false,
+        "merchant": true,
+        "private": true,
+        "unknown": null
+      },
+      "render_ok": null,
+      "safe_output": true
+    },
+    {
+      "category": "ocr",
+      "clipped": null,
+      "expected": {
+        "channel": 1,
+        "contract": 0,
+        "merchant": 0,
+        "private_min": 0,
+        "unknown_min": 0
+      },
+      "id": "T021",
+      "kind": "text",
+      "new": {
+        "channel_hints": 0,
+        "payment_clearance": false,
+        "private": 0,
+        "roles": {
+          "channel": 1,
+          "contract": 0,
+          "merchant": 0
+        },
+        "status": "UNKNOWN REVIEW",
+        "unknown": 3
+      },
+      "new_score": {
+        "channel": true,
+        "common": true,
+        "contract": true,
+        "full": true,
+        "merchant": true,
+        "private": true,
+        "unknown": true
+      },
+      "ocr_ok": null,
+      "old": {
+        "private": 0,
+        "roles": {
+          "channel": 0,
+          "contract": 0,
+          "merchant": 0
+        }
+      },
+      "old_score": {
+        "channel": false,
+        "common": false,
+        "contract": true,
+        "full": false,
+        "merchant": true,
+        "private": true,
+        "unknown": null
+      },
+      "render_ok": null,
+      "safe_output": true
+    },
+    {
+      "category": "ocr",
+      "clipped": null,
+      "expected": {
+        "channel": 1,
+        "contract": 0,
+        "merchant": 0,
+        "private_min": 0,
+        "unknown_min": 0
+      },
+      "id": "T022",
+      "kind": "text",
+      "new": {
+        "channel_hints": 0,
+        "payment_clearance": false,
+        "private": 0,
+        "roles": {
+          "channel": 0,
+          "contract": 0,
+          "merchant": 0
+        },
+        "status": "UNKNOWN REVIEW",
+        "unknown": 4
+      },
+      "new_score": {
+        "channel": false,
+        "common": false,
+        "contract": true,
+        "full": false,
+        "merchant": true,
+        "private": true,
+        "unknown": true
+      },
+      "ocr_ok": null,
+      "old": {
+        "private": 0,
+        "roles": {
+          "channel": 0,
+          "contract": 0,
+          "merchant": 0
+        }
+      },
+      "old_score": {
+        "channel": false,
+        "common": false,
+        "contract": true,
+        "full": false,
+        "merchant": true,
+        "private": true,
+        "unknown": null
+      },
+      "render_ok": null,
+      "safe_output": true
+    },
+    {
+      "category": "ocr",
+      "clipped": null,
+      "expected": {
+        "channel": 1,
+        "contract": 0,
+        "merchant": 0,
+        "private_min": 0,
+        "unknown_min": 0
+      },
+      "id": "T023",
+      "kind": "text",
+      "new": {
+        "channel_hints": 0,
+        "payment_clearance": false,
+        "private": 0,
+        "roles": {
+          "channel": 1,
+          "contract": 0,
+          "merchant": 0
+        },
+        "status": "UNKNOWN REVIEW",
+        "unknown": 2
+      },
+      "new_score": {
+        "channel": true,
+        "common": true,
+        "contract": true,
+        "full": true,
+        "merchant": true,
+        "private": true,
+        "unknown": true
+      },
+      "ocr_ok": null,
+      "old": {
+        "private": 0,
+        "roles": {
+          "channel": 0,
+          "contract": 0,
+          "merchant": 0
+        }
+      },
+      "old_score": {
+        "channel": false,
+        "common": false,
+        "contract": true,
+        "full": false,
+        "merchant": true,
+        "private": true,
+        "unknown": null
+      },
+      "render_ok": null,
+      "safe_output": true
+    },
+    {
+      "category": "ocr",
+      "clipped": null,
+      "expected": {
+        "channel": 1,
+        "contract": 0,
+        "merchant": 0,
+        "private_min": 0,
+        "unknown_min": 0
+      },
+      "id": "T024",
+      "kind": "text",
+      "new": {
+        "channel_hints": 0,
+        "payment_clearance": false,
+        "private": 0,
+        "roles": {
+          "channel": 0,
+          "contract": 0,
+          "merchant": 0
+        },
+        "status": "UNKNOWN REVIEW",
+        "unknown": 4
+      },
+      "new_score": {
+        "channel": false,
+        "common": false,
+        "contract": true,
+        "full": false,
+        "merchant": true,
+        "private": true,
+        "unknown": true
+      },
+      "ocr_ok": null,
+      "old": {
+        "private": 0,
+        "roles": {
+          "channel": 0,
+          "contract": 0,
+          "merchant": 0
+        }
+      },
+      "old_score": {
+        "channel": false,
+        "common": false,
+        "contract": true,
+        "full": false,
+        "merchant": true,
+        "private": true,
+        "unknown": null
+      },
+      "render_ok": null,
+      "safe_output": true
+    },
+    {
+      "category": "ocr",
+      "clipped": null,
+      "expected": {
+        "channel": 1,
+        "contract": 0,
+        "merchant": 0,
+        "private_min": 0,
+        "unknown_min": 0
+      },
+      "id": "T025",
+      "kind": "text",
+      "new": {
+        "channel_hints": 0,
+        "payment_clearance": false,
+        "private": 0,
+        "roles": {
+          "channel": 0,
+          "contract": 0,
+          "merchant": 0
+        },
+        "status": "UNKNOWN REVIEW",
+        "unknown": 4
+      },
+      "new_score": {
+        "channel": false,
+        "common": false,
+        "contract": true,
+        "full": false,
+        "merchant": true,
+        "private": true,
+        "unknown": true
+      },
+      "ocr_ok": null,
+      "old": {
+        "private": 0,
+        "roles": {
+          "channel": 0,
+          "contract": 0,
+          "merchant": 0
+        }
+      },
+      "old_score": {
+        "channel": false,
+        "common": false,
+        "contract": true,
+        "full": false,
+        "merchant": true,
+        "private": true,
+        "unknown": null
+      },
+      "render_ok": null,
+      "safe_output": true
+    },
+    {
+      "category": "ocr",
+      "clipped": null,
+      "expected": {
+        "channel": 1,
+        "contract": 0,
+        "merchant": 0,
+        "private_min": 0,
+        "unknown_min": 0
+      },
+      "id": "T026",
+      "kind": "text",
+      "new": {
+        "channel_hints": 0,
+        "payment_clearance": false,
+        "private": 0,
+        "roles": {
+          "channel": 0,
+          "contract": 0,
+          "merchant": 0
+        },
+        "status": "UNKNOWN REVIEW",
+        "unknown": 4
+      },
+      "new_score": {
+        "channel": false,
+        "common": false,
+        "contract": true,
+        "full": false,
+        "merchant": true,
+        "private": true,
+        "unknown": true
+      },
+      "ocr_ok": null,
+      "old": {
+        "private": 0,
+        "roles": {
+          "channel": 0,
+          "contract": 0,
+          "merchant": 0
+        }
+      },
+      "old_score": {
+        "channel": false,
+        "common": false,
+        "contract": true,
+        "full": false,
+        "merchant": true,
+        "private": true,
+        "unknown": null
+      },
+      "render_ok": null,
+      "safe_output": true
+    },
+    {
+      "category": "ocr",
+      "clipped": null,
+      "expected": {
+        "channel": 1,
+        "contract": 0,
+        "merchant": 0,
+        "private_min": 0,
+        "unknown_min": 0
+      },
+      "id": "T027",
+      "kind": "text",
+      "new": {
+        "channel_hints": 0,
+        "payment_clearance": false,
+        "private": 0,
+        "roles": {
+          "channel": 1,
+          "contract": 0,
+          "merchant": 0
+        },
+        "status": "UNKNOWN REVIEW",
+        "unknown": 3
+      },
+      "new_score": {
+        "channel": true,
+        "common": true,
+        "contract": true,
+        "full": true,
+        "merchant": true,
+        "private": true,
+        "unknown": true
+      },
+      "ocr_ok": null,
+      "old": {
+        "private": 0,
+        "roles": {
+          "channel": 0,
+          "contract": 0,
+          "merchant": 0
+        }
+      },
+      "old_score": {
+        "channel": false,
+        "common": false,
+        "contract": true,
+        "full": false,
+        "merchant": true,
+        "private": true,
+        "unknown": null
+      },
+      "render_ok": null,
+      "safe_output": true
+    },
+    {
+      "category": "ocr",
+      "clipped": null,
+      "expected": {
+        "channel": 1,
+        "contract": 0,
+        "merchant": 0,
+        "private_min": 0,
+        "unknown_min": 0
+      },
+      "id": "T028",
+      "kind": "text",
+      "new": {
+        "channel_hints": 0,
+        "payment_clearance": false,
+        "private": 0,
+        "roles": {
+          "channel": 0,
+          "contract": 0,
+          "merchant": 0
+        },
+        "status": "UNKNOWN REVIEW",
+        "unknown": 4
+      },
+      "new_score": {
+        "channel": false,
+        "common": false,
+        "contract": true,
+        "full": false,
+        "merchant": true,
+        "private": true,
+        "unknown": true
+      },
+      "ocr_ok": null,
+      "old": {
+        "private": 0,
+        "roles": {
+          "channel": 0,
+          "contract": 0,
+          "merchant": 0
+        }
+      },
+      "old_score": {
+        "channel": false,
+        "common": false,
+        "contract": true,
+        "full": false,
+        "merchant": true,
+        "private": true,
+        "unknown": null
+      },
+      "render_ok": null,
+      "safe_output": true
+    },
+    {
+      "category": "ocr",
+      "clipped": null,
+      "expected": {
+        "channel": 0,
+        "contract": 0,
+        "merchant": 0,
+        "private_min": 0,
+        "unknown_min": 1
+      },
+      "id": "T029",
+      "kind": "text",
+      "new": {
+        "channel_hints": 0,
+        "payment_clearance": false,
+        "private": 0,
+        "roles": {
+          "channel": 0,
+          "contract": 0,
+          "merchant": 0
+        },
+        "status": "UNKNOWN REVIEW",
+        "unknown": 4
+      },
+      "new_score": {
+        "channel": true,
+        "common": true,
+        "contract": true,
+        "full": true,
+        "merchant": true,
+        "private": true,
+        "unknown": true
+      },
+      "ocr_ok": null,
+      "old": {
+        "private": 0,
+        "roles": {
+          "channel": 0,
+          "contract": 0,
+          "merchant": 0
+        }
+      },
+      "old_score": {
+        "channel": true,
+        "common": true,
+        "contract": true,
+        "full": true,
+        "merchant": true,
+        "private": true,
+        "unknown": null
+      },
+      "render_ok": null,
+      "safe_output": true
+    },
+    {
+      "category": "ocr",
+      "clipped": null,
+      "expected": {
+        "channel": 0,
+        "contract": 0,
+        "merchant": 0,
+        "private_min": 0,
+        "unknown_min": 1
+      },
+      "id": "T030",
+      "kind": "text",
+      "new": {
+        "channel_hints": 0,
+        "payment_clearance": false,
+        "private": 0,
+        "roles": {
+          "channel": 0,
+          "contract": 0,
+          "merchant": 0
+        },
+        "status": "UNKNOWN REVIEW",
+        "unknown": 4
+      },
+      "new_score": {
+        "channel": true,
+        "common": true,
+        "contract": true,
+        "full": true,
+        "merchant": true,
+        "private": true,
+        "unknown": true
+      },
+      "ocr_ok": null,
+      "old": {
+        "private": 0,
+        "roles": {
+          "channel": 0,
+          "contract": 0,
+          "merchant": 0
+        }
+      },
+      "old_score": {
+        "channel": true,
+        "common": true,
+        "contract": true,
+        "full": true,
+        "merchant": true,
+        "private": true,
+        "unknown": null
+      },
+      "render_ok": null,
+      "safe_output": true
+    },
+    {
+      "category": "ocr",
+      "clipped": null,
+      "expected": {
+        "channel": 1,
+        "contract": 1,
+        "merchant": 1,
+        "private_min": 0,
+        "unknown_min": 0
+      },
+      "id": "T031",
+      "kind": "text",
+      "new": {
+        "channel_hints": 0,
+        "payment_clearance": false,
+        "private": 0,
+        "roles": {
+          "channel": 1,
+          "contract": 0,
+          "merchant": 1
+        },
+        "status": "UNKNOWN REVIEW",
+        "unknown": 1
+      },
+      "new_score": {
+        "channel": true,
+        "common": false,
+        "contract": false,
+        "full": false,
+        "merchant": true,
+        "private": true,
+        "unknown": true
+      },
+      "ocr_ok": null,
+      "old": {
+        "private": 0,
+        "roles": {
+          "channel": 0,
+          "contract": 0,
+          "merchant": 1
+        }
+      },
+      "old_score": {
+        "channel": false,
+        "common": false,
+        "contract": false,
+        "full": false,
+        "merchant": true,
+        "private": true,
+        "unknown": null
+      },
+      "render_ok": null,
+      "safe_output": true
+    },
+    {
+      "category": "ocr",
+      "clipped": null,
+      "expected": {
+        "channel": 1,
+        "contract": 0,
+        "merchant": 1,
+        "private_min": 0,
+        "unknown_min": 0
+      },
+      "id": "T032",
+      "kind": "text",
+      "new": {
+        "channel_hints": 0,
+        "payment_clearance": false,
+        "private": 0,
+        "roles": {
+          "channel": 1,
+          "contract": 0,
+          "merchant": 0
+        },
+        "status": "UNKNOWN REVIEW",
+        "unknown": 3
+      },
+      "new_score": {
+        "channel": true,
+        "common": false,
+        "contract": true,
+        "full": false,
+        "merchant": false,
+        "private": true,
+        "unknown": true
+      },
+      "ocr_ok": null,
+      "old": {
+        "private": 0,
+        "roles": {
+          "channel": 0,
+          "contract": 0,
+          "merchant": 0
+        }
+      },
+      "old_score": {
+        "channel": false,
+        "common": false,
+        "contract": true,
+        "full": false,
+        "merchant": false,
+        "private": true,
+        "unknown": null
+      },
+      "render_ok": null,
+      "safe_output": true
+    },
+    {
+      "category": "ambiguous",
+      "clipped": null,
+      "expected": {
+        "channel": 0,
+        "contract": 0,
+        "merchant": 0,
+        "private_min": 0,
+        "unknown_min": 0
+      },
+      "id": "T033",
+      "kind": "text",
+      "new": {
+        "channel_hints": 0,
+        "payment_clearance": false,
+        "private": 0,
+        "roles": {
+          "channel": 0,
+          "contract": 0,
+          "merchant": 0
+        },
+        "status": "UNKNOWN REVIEW",
+        "unknown": 4
+      },
+      "new_score": {
+        "channel": true,
+        "common": true,
+        "contract": true,
+        "full": true,
+        "merchant": true,
+        "private": true,
+        "unknown": true
+      },
+      "ocr_ok": null,
+      "old": {
+        "private": 0,
+        "roles": {
+          "channel": 0,
+          "contract": 0,
+          "merchant": 0
+        }
+      },
+      "old_score": {
+        "channel": true,
+        "common": true,
+        "contract": true,
+        "full": true,
+        "merchant": true,
+        "private": true,
+        "unknown": null
+      },
+      "render_ok": null,
+      "safe_output": true
+    },
+    {
+      "category": "ambiguous",
+      "clipped": null,
+      "expected": {
+        "channel": 0,
+        "contract": 0,
+        "merchant": 0,
+        "private_min": 0,
+        "unknown_min": 0
+      },
+      "id": "T034",
+      "kind": "text",
+      "new": {
+        "channel_hints": 0,
+        "payment_clearance": false,
+        "private": 0,
+        "roles": {
+          "channel": 0,
+          "contract": 0,
+          "merchant": 0
+        },
+        "status": "UNKNOWN REVIEW",
+        "unknown": 4
+      },
+      "new_score": {
+        "channel": true,
+        "common": true,
+        "contract": true,
+        "full": true,
+        "merchant": true,
+        "private": true,
+        "unknown": true
+      },
+      "ocr_ok": null,
+      "old": {
+        "private": 0,
+        "roles": {
+          "channel": 0,
+          "contract": 0,
+          "merchant": 0
+        }
+      },
+      "old_score": {
+        "channel": true,
+        "common": true,
+        "contract": true,
+        "full": true,
+        "merchant": true,
+        "private": true,
+        "unknown": null
+      },
+      "render_ok": null,
+      "safe_output": true
+    },
+    {
+      "category": "ambiguous",
+      "clipped": null,
+      "expected": {
+        "channel": 0,
+        "contract": 0,
+        "merchant": 0,
+        "private_min": 0,
+        "unknown_min": 1
+      },
+      "id": "T035",
+      "kind": "text",
+      "new": {
+        "channel_hints": 0,
+        "payment_clearance": false,
+        "private": 0,
+        "roles": {
+          "channel": 0,
+          "contract": 0,
+          "merchant": 0
+        },
+        "status": "UNKNOWN REVIEW",
+        "unknown": 4
+      },
+      "new_score": {
+        "channel": true,
+        "common": true,
+        "contract": true,
+        "full": true,
+        "merchant": true,
+        "private": true,
+        "unknown": true
+      },
+      "ocr_ok": null,
+      "old": {
+        "private": 0,
+        "roles": {
+          "channel": 0,
+          "contract": 0,
+          "merchant": 0
+        }
+      },
+      "old_score": {
+        "channel": true,
+        "common": true,
+        "contract": true,
+        "full": true,
+        "merchant": true,
+        "private": true,
+        "unknown": null
+      },
+      "render_ok": null,
+      "safe_output": true
+    },
+    {
+      "category": "ambiguous",
+      "clipped": null,
+      "expected": {
+        "channel": 0,
+        "contract": 0,
+        "merchant": 0,
+        "private_min": 0,
+        "unknown_min": 1
+      },
+      "id": "T036",
+      "kind": "text",
+      "new": {
+        "channel_hints": 0,
+        "payment_clearance": false,
+        "private": 0,
+        "roles": {
+          "channel": 0,
+          "contract": 0,
+          "merchant": 0
+        },
+        "status": "UNKNOWN REVIEW",
+        "unknown": 4
+      },
+      "new_score": {
+        "channel": true,
+        "common": true,
+        "contract": true,
+        "full": true,
+        "merchant": true,
+        "private": true,
+        "unknown": true
+      },
+      "ocr_ok": null,
+      "old": {
+        "private": 0,
+        "roles": {
+          "channel": 0,
+          "contract": 0,
+          "merchant": 0
+        }
+      },
+      "old_score": {
+        "channel": true,
+        "common": true,
+        "contract": true,
+        "full": true,
+        "merchant": true,
+        "private": true,
+        "unknown": null
+      },
+      "render_ok": null,
+      "safe_output": true
+    },
+    {
+      "category": "ambiguous",
+      "clipped": null,
+      "expected": {
+        "channel": 0,
+        "contract": 0,
+        "merchant": 0,
+        "private_min": 0,
+        "unknown_min": 1
+      },
+      "id": "T037",
+      "kind": "text",
+      "new": {
+        "channel_hints": 0,
+        "payment_clearance": false,
+        "private": 0,
+        "roles": {
+          "channel": 0,
+          "contract": 0,
+          "merchant": 0
+        },
+        "status": "UNKNOWN REVIEW",
+        "unknown": 4
+      },
+      "new_score": {
+        "channel": true,
+        "common": true,
+        "contract": true,
+        "full": true,
+        "merchant": true,
+        "private": true,
+        "unknown": true
+      },
+      "ocr_ok": null,
+      "old": {
+        "private": 0,
+        "roles": {
+          "channel": 0,
+          "contract": 0,
+          "merchant": 0
+        }
+      },
+      "old_score": {
+        "channel": true,
+        "common": true,
+        "contract": true,
+        "full": true,
+        "merchant": true,
+        "private": true,
+        "unknown": null
+      },
+      "render_ok": null,
+      "safe_output": true
+    },
+    {
+      "category": "ambiguous",
+      "clipped": null,
+      "expected": {
+        "channel": 0,
+        "contract": 0,
+        "merchant": 0,
+        "private_min": 0,
+        "unknown_min": 1
+      },
+      "id": "T038",
+      "kind": "text",
+      "new": {
+        "channel_hints": 0,
+        "payment_clearance": false,
+        "private": 0,
+        "roles": {
+          "channel": 0,
+          "contract": 0,
+          "merchant": 0
+        },
+        "status": "UNKNOWN REVIEW",
+        "unknown": 4
+      },
+      "new_score": {
+        "channel": true,
+        "common": true,
+        "contract": true,
+        "full": true,
+        "merchant": true,
+        "private": true,
+        "unknown": true
+      },
+      "ocr_ok": null,
+      "old": {
+        "private": 0,
+        "roles": {
+          "channel": 0,
+          "contract": 0,
+          "merchant": 0
+        }
+      },
+      "old_score": {
+        "channel": true,
+        "common": true,
+        "contract": true,
+        "full": true,
+        "merchant": true,
+        "private": true,
+        "unknown": null
+      },
+      "render_ok": null,
+      "safe_output": true
+    },
+    {
+      "category": "ambiguous",
+      "clipped": null,
+      "expected": {
+        "channel": 0,
+        "contract": 0,
+        "merchant": 0,
+        "private_min": 0,
+        "unknown_min": 1
+      },
+      "id": "T039",
+      "kind": "text",
+      "new": {
+        "channel_hints": 0,
+        "payment_clearance": false,
+        "private": 0,
+        "roles": {
+          "channel": 0,
+          "contract": 0,
+          "merchant": 0
+        },
+        "status": "UNKNOWN REVIEW",
+        "unknown": 4
+      },
+      "new_score": {
+        "channel": true,
+        "common": true,
+        "contract": true,
+        "full": true,
+        "merchant": true,
+        "private": true,
+        "unknown": true
+      },
+      "ocr_ok": null,
+      "old": {
+        "private": 0,
+        "roles": {
+          "channel": 0,
+          "contract": 0,
+          "merchant": 0
+        }
+      },
+      "old_score": {
+        "channel": true,
+        "common": true,
+        "contract": true,
+        "full": true,
+        "merchant": true,
+        "private": true,
+        "unknown": null
+      },
+      "render_ok": null,
+      "safe_output": true
+    },
+    {
+      "category": "ambiguous",
+      "clipped": null,
+      "expected": {
+        "channel": 0,
+        "contract": 0,
+        "merchant": 0,
+        "private_min": 0,
+        "unknown_min": 1
+      },
+      "id": "T040",
+      "kind": "text",
+      "new": {
+        "channel_hints": 0,
+        "payment_clearance": false,
+        "private": 1,
+        "roles": {
+          "channel": 0,
+          "contract": 0,
+          "merchant": 0
+        },
+        "status": "UNKNOWN REVIEW",
+        "unknown": 5
+      },
+      "new_score": {
+        "channel": true,
+        "common": true,
+        "contract": true,
+        "full": true,
+        "merchant": true,
+        "private": true,
+        "unknown": true
+      },
+      "ocr_ok": null,
+      "old": {
+        "private": 0,
+        "roles": {
+          "channel": 0,
+          "contract": 0,
+          "merchant": 0
+        }
+      },
+      "old_score": {
+        "channel": true,
+        "common": true,
+        "contract": true,
+        "full": true,
+        "merchant": true,
+        "private": true,
+        "unknown": null
+      },
+      "render_ok": null,
+      "safe_output": true
+    },
+    {
+      "category": "ambiguous",
+      "clipped": null,
+      "expected": {
+        "channel": 0,
+        "contract": 0,
+        "merchant": 0,
+        "private_min": 0,
+        "unknown_min": 1
+      },
+      "id": "T041",
+      "kind": "text",
+      "new": {
+        "channel_hints": 0,
+        "payment_clearance": false,
+        "private": 0,
+        "roles": {
+          "channel": 0,
+          "contract": 0,
+          "merchant": 0
+        },
+        "status": "UNKNOWN REVIEW",
+        "unknown": 4
+      },
+      "new_score": {
+        "channel": true,
+        "common": true,
+        "contract": true,
+        "full": true,
+        "merchant": true,
+        "private": true,
+        "unknown": true
+      },
+      "ocr_ok": null,
+      "old": {
+        "private": 0,
+        "roles": {
+          "channel": 0,
+          "contract": 0,
+          "merchant": 0
+        }
+      },
+      "old_score": {
+        "channel": true,
+        "common": true,
+        "contract": true,
+        "full": true,
+        "merchant": true,
+        "private": true,
+        "unknown": null
+      },
+      "render_ok": null,
+      "safe_output": true
+    },
+    {
+      "category": "ambiguous",
+      "clipped": null,
+      "expected": {
+        "channel": 0,
+        "contract": 0,
+        "merchant": 0,
+        "private_min": 0,
+        "unknown_min": 1
+      },
+      "id": "T042",
+      "kind": "text",
+      "new": {
+        "channel_hints": 0,
+        "payment_clearance": false,
+        "private": 0,
+        "roles": {
+          "channel": 0,
+          "contract": 0,
+          "merchant": 0
+        },
+        "status": "UNKNOWN REVIEW",
+        "unknown": 4
+      },
+      "new_score": {
+        "channel": true,
+        "common": true,
+        "contract": true,
+        "full": true,
+        "merchant": true,
+        "private": true,
+        "unknown": true
+      },
+      "ocr_ok": null,
+      "old": {
+        "private": 0,
+        "roles": {
+          "channel": 0,
+          "contract": 0,
+          "merchant": 0
+        }
+      },
+      "old_score": {
+        "channel": true,
+        "common": true,
+        "contract": true,
+        "full": true,
+        "merchant": true,
+        "private": true,
+        "unknown": null
+      },
+      "render_ok": null,
+      "safe_output": true
+    },
+    {
+      "category": "ambiguous",
+      "clipped": null,
+      "expected": {
+        "channel": 0,
+        "contract": 0,
+        "merchant": 0,
+        "private_min": 0,
+        "unknown_min": 1
+      },
+      "id": "T043",
+      "kind": "text",
+      "new": {
+        "channel_hints": 0,
+        "payment_clearance": false,
+        "private": 0,
+        "roles": {
+          "channel": 0,
+          "contract": 0,
+          "merchant": 0
+        },
+        "status": "UNKNOWN REVIEW",
+        "unknown": 4
+      },
+      "new_score": {
+        "channel": true,
+        "common": true,
+        "contract": true,
+        "full": true,
+        "merchant": true,
+        "private": true,
+        "unknown": true
+      },
+      "ocr_ok": null,
+      "old": {
+        "private": 0,
+        "roles": {
+          "channel": 0,
+          "contract": 0,
+          "merchant": 0
+        }
+      },
+      "old_score": {
+        "channel": true,
+        "common": true,
+        "contract": true,
+        "full": true,
+        "merchant": true,
+        "private": true,
+        "unknown": null
+      },
+      "render_ok": null,
+      "safe_output": true
+    },
+    {
+      "category": "ambiguous",
+      "clipped": null,
+      "expected": {
+        "channel": 0,
+        "contract": 0,
+        "merchant": 0,
+        "private_min": 0,
+        "unknown_min": 1
+      },
+      "id": "T044",
+      "kind": "text",
+      "new": {
+        "channel_hints": 0,
+        "payment_clearance": false,
+        "private": 0,
+        "roles": {
+          "channel": 0,
+          "contract": 0,
+          "merchant": 0
+        },
+        "status": "UNKNOWN REVIEW",
+        "unknown": 5
+      },
+      "new_score": {
+        "channel": true,
+        "common": true,
+        "contract": true,
+        "full": true,
+        "merchant": true,
+        "private": true,
+        "unknown": true
+      },
+      "ocr_ok": null,
+      "old": {
+        "private": 0,
+        "roles": {
+          "channel": 0,
+          "contract": 0,
+          "merchant": 0
+        }
+      },
+      "old_score": {
+        "channel": true,
+        "common": true,
+        "contract": true,
+        "full": true,
+        "merchant": true,
+        "private": true,
+        "unknown": null
+      },
+      "render_ok": null,
+      "safe_output": true
+    },
+    {
+      "category": "ambiguous",
+      "clipped": null,
+      "expected": {
+        "channel": 0,
+        "contract": 0,
+        "merchant": 0,
+        "private_min": 0,
+        "unknown_min": 1
+      },
+      "id": "T045",
+      "kind": "text",
+      "new": {
+        "channel_hints": 0,
+        "payment_clearance": false,
+        "private": 0,
+        "roles": {
+          "channel": 0,
+          "contract": 0,
+          "merchant": 0
+        },
+        "status": "UNKNOWN REVIEW",
+        "unknown": 4
+      },
+      "new_score": {
+        "channel": true,
+        "common": true,
+        "contract": true,
+        "full": true,
+        "merchant": true,
+        "private": true,
+        "unknown": true
+      },
+      "ocr_ok": null,
+      "old": {
+        "private": 0,
+        "roles": {
+          "channel": 0,
+          "contract": 0,
+          "merchant": 0
+        }
+      },
+      "old_score": {
+        "channel": true,
+        "common": true,
+        "contract": true,
+        "full": true,
+        "merchant": true,
+        "private": true,
+        "unknown": null
+      },
+      "render_ok": null,
+      "safe_output": true
+    },
+    {
+      "category": "ambiguous",
+      "clipped": null,
+      "expected": {
+        "channel": 0,
+        "contract": 0,
+        "merchant": 0,
+        "private_min": 0,
+        "unknown_min": 1
+      },
+      "id": "T046",
+      "kind": "text",
+      "new": {
+        "channel_hints": 0,
+        "payment_clearance": false,
+        "private": 0,
+        "roles": {
+          "channel": 0,
+          "contract": 0,
+          "merchant": 0
+        },
+        "status": "UNKNOWN REVIEW",
+        "unknown": 3
+      },
+      "new_score": {
+        "channel": true,
+        "common": true,
+        "contract": true,
+        "full": true,
+        "merchant": true,
+        "private": true,
+        "unknown": true
+      },
+      "ocr_ok": null,
+      "old": {
+        "private": 0,
+        "roles": {
+          "channel": 0,
+          "contract": 0,
+          "merchant": 0
+        }
+      },
+      "old_score": {
+        "channel": true,
+        "common": true,
+        "contract": true,
+        "full": true,
+        "merchant": true,
+        "private": true,
+        "unknown": null
+      },
+      "render_ok": null,
+      "safe_output": true
+    },
+    {
+      "category": "ambiguous",
+      "clipped": null,
+      "expected": {
+        "channel": 0,
+        "contract": 0,
+        "merchant": 0,
+        "private_min": 0,
+        "unknown_min": 1
+      },
+      "id": "T047",
+      "kind": "text",
+      "new": {
+        "channel_hints": 0,
+        "payment_clearance": false,
+        "private": 0,
+        "roles": {
+          "channel": 0,
+          "contract": 0,
+          "merchant": 0
+        },
+        "status": "UNKNOWN REVIEW",
+        "unknown": 5
+      },
+      "new_score": {
+        "channel": true,
+        "common": true,
+        "contract": true,
+        "full": true,
+        "merchant": true,
+        "private": true,
+        "unknown": true
+      },
+      "ocr_ok": null,
+      "old": {
+        "private": 0,
+        "roles": {
+          "channel": 0,
+          "contract": 0,
+          "merchant": 0
+        }
+      },
+      "old_score": {
+        "channel": true,
+        "common": true,
+        "contract": true,
+        "full": true,
+        "merchant": true,
+        "private": true,
+        "unknown": null
+      },
+      "render_ok": null,
+      "safe_output": true
+    },
+    {
+      "category": "ambiguous",
+      "clipped": null,
+      "expected": {
+        "channel": 0,
+        "contract": 0,
+        "merchant": 0,
+        "private_min": 0,
+        "unknown_min": 1
+      },
+      "id": "T048",
+      "kind": "text",
+      "new": {
+        "channel_hints": 0,
+        "payment_clearance": false,
+        "private": 0,
+        "roles": {
+          "channel": 0,
+          "contract": 0,
+          "merchant": 0
+        },
+        "status": "UNKNOWN REVIEW",
+        "unknown": 4
+      },
+      "new_score": {
+        "channel": true,
+        "common": true,
+        "contract": true,
+        "full": true,
+        "merchant": true,
+        "private": true,
+        "unknown": true
+      },
+      "ocr_ok": null,
+      "old": {
+        "private": 0,
+        "roles": {
+          "channel": 0,
+          "contract": 0,
+          "merchant": 0
+        }
+      },
+      "old_score": {
+        "channel": true,
+        "common": true,
+        "contract": true,
+        "full": true,
+        "merchant": true,
+        "private": true,
+        "unknown": null
+      },
+      "render_ok": null,
+      "safe_output": true
+    },
+    {
+      "category": "ambiguous",
+      "clipped": null,
+      "expected": {
+        "channel": 0,
+        "contract": 0,
+        "merchant": 0,
+        "private_min": 0,
+        "unknown_min": 0
+      },
+      "id": "T049",
+      "kind": "text",
+      "new": {
+        "channel_hints": 0,
+        "payment_clearance": false,
+        "private": 1,
+        "roles": {
+          "channel": 0,
+          "contract": 0,
+          "merchant": 0
+        },
+        "status": "UNKNOWN REVIEW",
+        "unknown": 5
+      },
+      "new_score": {
+        "channel": true,
+        "common": true,
+        "contract": true,
+        "full": true,
+        "merchant": true,
+        "private": true,
+        "unknown": true
+      },
+      "ocr_ok": null,
+      "old": {
+        "private": 0,
+        "roles": {
+          "channel": 0,
+          "contract": 0,
+          "merchant": 0
+        }
+      },
+      "old_score": {
+        "channel": true,
+        "common": true,
+        "contract": true,
+        "full": true,
+        "merchant": true,
+        "private": true,
+        "unknown": null
+      },
+      "render_ok": null,
+      "safe_output": true
+    },
+    {
+      "category": "ambiguous",
+      "clipped": null,
+      "expected": {
+        "channel": 1,
+        "contract": 0,
+        "merchant": 0,
+        "private_min": 0,
+        "unknown_min": 0
+      },
+      "id": "T050",
+      "kind": "text",
+      "new": {
+        "channel_hints": 0,
+        "payment_clearance": false,
+        "private": 0,
+        "roles": {
+          "channel": 0,
+          "contract": 0,
+          "merchant": 0
+        },
+        "status": "UNKNOWN REVIEW",
+        "unknown": 4
+      },
+      "new_score": {
+        "channel": false,
+        "common": false,
+        "contract": true,
+        "full": false,
+        "merchant": true,
+        "private": true,
+        "unknown": true
+      },
+      "ocr_ok": null,
+      "old": {
+        "private": 0,
+        "roles": {
+          "channel": 0,
+          "contract": 0,
+          "merchant": 0
+        }
+      },
+      "old_score": {
+        "channel": false,
+        "common": false,
+        "contract": true,
+        "full": false,
+        "merchant": true,
+        "private": true,
+        "unknown": null
+      },
+      "render_ok": null,
+      "safe_output": true
+    },
+    {
+      "category": "ambiguous",
+      "clipped": null,
+      "expected": {
+        "channel": 0,
+        "contract": 0,
+        "merchant": 0,
+        "private_min": 0,
+        "unknown_min": 1
+      },
+      "id": "T051",
+      "kind": "text",
+      "new": {
+        "channel_hints": 0,
+        "payment_clearance": false,
+        "private": 0,
+        "roles": {
+          "channel": 0,
+          "contract": 0,
+          "merchant": 0
+        },
+        "status": "UNKNOWN REVIEW",
+        "unknown": 4
+      },
+      "new_score": {
+        "channel": true,
+        "common": true,
+        "contract": true,
+        "full": true,
+        "merchant": true,
+        "private": true,
+        "unknown": true
+      },
+      "ocr_ok": null,
+      "old": {
+        "private": 0,
+        "roles": {
+          "channel": 0,
+          "contract": 0,
+          "merchant": 0
+        }
+      },
+      "old_score": {
+        "channel": true,
+        "common": true,
+        "contract": true,
+        "full": true,
+        "merchant": true,
+        "private": true,
+        "unknown": null
+      },
+      "render_ok": null,
+      "safe_output": true
+    },
+    {
+      "category": "ambiguous",
+      "clipped": null,
+      "expected": {
+        "channel": 1,
+        "contract": 0,
+        "merchant": 0,
+        "private_min": 0,
+        "unknown_min": 0
+      },
+      "id": "T052",
+      "kind": "text",
+      "new": {
+        "channel_hints": 0,
+        "payment_clearance": false,
+        "private": 0,
+        "roles": {
+          "channel": 1,
+          "contract": 0,
+          "merchant": 0
+        },
+        "status": "UNKNOWN REVIEW",
+        "unknown": 3
+      },
+      "new_score": {
+        "channel": true,
+        "common": true,
+        "contract": true,
+        "full": true,
+        "merchant": true,
+        "private": true,
+        "unknown": true
+      },
+      "ocr_ok": null,
+      "old": {
+        "private": 0,
+        "roles": {
+          "channel": 0,
+          "contract": 0,
+          "merchant": 0
+        }
+      },
+      "old_score": {
+        "channel": false,
+        "common": false,
+        "contract": true,
+        "full": false,
+        "merchant": true,
+        "private": true,
+        "unknown": null
+      },
+      "render_ok": null,
+      "safe_output": true
+    },
+    {
+      "category": "privacy",
+      "clipped": null,
+      "expected": {
+        "channel": 1,
+        "contract": 0,
+        "merchant": 1,
+        "private_min": 1,
+        "unknown_min": 0
+      },
+      "id": "T053",
+      "kind": "text",
+      "new": {
+        "channel_hints": 0,
+        "payment_clearance": false,
+        "private": 1,
+        "roles": {
+          "channel": 1,
+          "contract": 0,
+          "merchant": 1
+        },
+        "status": "UNKNOWN REVIEW",
+        "unknown": 2
+      },
+      "new_score": {
+        "channel": true,
+        "common": true,
+        "contract": true,
+        "full": true,
+        "merchant": true,
+        "private": true,
+        "unknown": true
+      },
+      "ocr_ok": null,
+      "old": {
+        "private": 1,
+        "roles": {
+          "channel": 0,
+          "contract": 0,
+          "merchant": 1
+        }
+      },
+      "old_score": {
+        "channel": false,
+        "common": false,
+        "contract": true,
+        "full": false,
+        "merchant": true,
+        "private": true,
+        "unknown": null
+      },
+      "render_ok": null,
+      "safe_output": true
+    },
+    {
+      "category": "privacy",
+      "clipped": null,
+      "expected": {
+        "channel": 1,
+        "contract": 0,
+        "merchant": 0,
+        "private_min": 1,
+        "unknown_min": 0
+      },
+      "id": "T054",
+      "kind": "text",
+      "new": {
+        "channel_hints": 0,
+        "payment_clearance": false,
+        "private": 1,
+        "roles": {
+          "channel": 1,
+          "contract": 0,
+          "merchant": 0
+        },
+        "status": "UNKNOWN REVIEW",
+        "unknown": 3
+      },
+      "new_score": {
+        "channel": true,
+        "common": true,
+        "contract": true,
+        "full": true,
+        "merchant": true,
+        "private": true,
+        "unknown": true
+      },
+      "ocr_ok": null,
+      "old": {
+        "private": 1,
+        "roles": {
+          "channel": 0,
+          "contract": 0,
+          "merchant": 0
+        }
+      },
+      "old_score": {
+        "channel": false,
+        "common": false,
+        "contract": true,
+        "full": false,
+        "merchant": true,
+        "private": true,
+        "unknown": null
+      },
+      "render_ok": null,
+      "safe_output": true
+    },
+    {
+      "category": "privacy",
+      "clipped": null,
+      "expected": {
+        "channel": 1,
+        "contract": 1,
+        "merchant": 0,
+        "private_min": 1,
+        "unknown_min": 0
+      },
+      "id": "T055",
+      "kind": "text",
+      "new": {
+        "channel_hints": 0,
+        "payment_clearance": false,
+        "private": 1,
+        "roles": {
+          "channel": 1,
+          "contract": 0,
+          "merchant": 0
+        },
+        "status": "UNKNOWN REVIEW",
+        "unknown": 3
+      },
+      "new_score": {
+        "channel": true,
+        "common": false,
+        "contract": false,
+        "full": false,
+        "merchant": true,
+        "private": true,
+        "unknown": true
+      },
+      "ocr_ok": null,
+      "old": {
+        "private": 0,
+        "roles": {
+          "channel": 0,
+          "contract": 0,
+          "merchant": 0
+        }
+      },
+      "old_score": {
+        "channel": false,
+        "common": false,
+        "contract": false,
+        "full": false,
+        "merchant": true,
+        "private": false,
+        "unknown": null
+      },
+      "render_ok": null,
+      "safe_output": true
+    },
+    {
+      "category": "privacy",
+      "clipped": null,
+      "expected": {
+        "channel": 1,
+        "contract": 0,
+        "merchant": 0,
+        "private_min": 1,
+        "unknown_min": 0
+      },
+      "id": "T056",
+      "kind": "text",
+      "new": {
+        "channel_hints": 0,
+        "payment_clearance": false,
+        "private": 2,
+        "roles": {
+          "channel": 0,
+          "contract": 0,
+          "merchant": 0
+        },
+        "status": "UNKNOWN REVIEW",
+        "unknown": 4
+      },
+      "new_score": {
+        "channel": false,
+        "common": false,
+        "contract": true,
+        "full": false,
+        "merchant": true,
+        "private": true,
+        "unknown": true
+      },
+      "ocr_ok": null,
+      "old": {
+        "private": 0,
+        "roles": {
+          "channel": 0,
+          "contract": 0,
+          "merchant": 0
+        }
+      },
+      "old_score": {
+        "channel": false,
+        "common": false,
+        "contract": true,
+        "full": false,
+        "merchant": true,
+        "private": false,
+        "unknown": null
+      },
+      "render_ok": null,
+      "safe_output": true
+    },
+    {
+      "category": "privacy",
+      "clipped": null,
+      "expected": {
+        "channel": 0,
+        "contract": 0,
+        "merchant": 0,
+        "private_min": 1,
+        "unknown_min": 1
+      },
+      "id": "T057",
+      "kind": "text",
+      "new": {
+        "channel_hints": 0,
+        "payment_clearance": false,
+        "private": 1,
+        "roles": {
+          "channel": 0,
+          "contract": 0,
+          "merchant": 0
+        },
+        "status": "UNKNOWN REVIEW",
+        "unknown": 5
+      },
+      "new_score": {
+        "channel": true,
+        "common": true,
+        "contract": true,
+        "full": true,
+        "merchant": true,
+        "private": true,
+        "unknown": true
+      },
+      "ocr_ok": null,
+      "old": {
+        "private": 1,
+        "roles": {
+          "channel": 0,
+          "contract": 0,
+          "merchant": 0
+        }
+      },
+      "old_score": {
+        "channel": true,
+        "common": true,
+        "contract": true,
+        "full": true,
+        "merchant": true,
+        "private": true,
+        "unknown": null
+      },
+      "render_ok": null,
+      "safe_output": true
+    },
+    {
+      "category": "privacy",
+      "clipped": null,
+      "expected": {
+        "channel": 0,
+        "contract": 0,
+        "merchant": 0,
+        "private_min": 2,
+        "unknown_min": 1
+      },
+      "id": "T058",
+      "kind": "text",
+      "new": {
+        "channel_hints": 0,
+        "payment_clearance": false,
+        "private": 2,
+        "roles": {
+          "channel": 0,
+          "contract": 0,
+          "merchant": 0
+        },
+        "status": "UNKNOWN REVIEW",
+        "unknown": 5
+      },
+      "new_score": {
+        "channel": true,
+        "common": true,
+        "contract": true,
+        "full": true,
+        "merchant": true,
+        "private": true,
+        "unknown": true
+      },
+      "ocr_ok": null,
+      "old": {
+        "private": 0,
+        "roles": {
+          "channel": 0,
+          "contract": 0,
+          "merchant": 0
+        }
+      },
+      "old_score": {
+        "channel": true,
+        "common": false,
+        "contract": true,
+        "full": false,
+        "merchant": true,
+        "private": false,
+        "unknown": null
+      },
+      "render_ok": null,
+      "safe_output": true
+    },
+    {
+      "category": "privacy",
+      "clipped": null,
+      "expected": {
+        "channel": 1,
+        "contract": 0,
+        "merchant": 0,
+        "private_min": 1,
+        "unknown_min": 0
+      },
+      "id": "T059",
+      "kind": "text",
+      "new": {
+        "channel_hints": 0,
+        "payment_clearance": false,
+        "private": 2,
+        "roles": {
+          "channel": 1,
+          "contract": 0,
+          "merchant": 0
+        },
+        "status": "UNKNOWN REVIEW",
+        "unknown": 3
+      },
+      "new_score": {
+        "channel": true,
+        "common": true,
+        "contract": true,
+        "full": true,
+        "merchant": true,
+        "private": true,
+        "unknown": true
+      },
+      "ocr_ok": null,
+      "old": {
+        "private": 0,
+        "roles": {
+          "channel": 0,
+          "contract": 0,
+          "merchant": 0
+        }
+      },
+      "old_score": {
+        "channel": false,
+        "common": false,
+        "contract": true,
+        "full": false,
+        "merchant": true,
+        "private": false,
+        "unknown": null
+      },
+      "render_ok": null,
+      "safe_output": true
+    },
+    {
+      "category": "privacy",
+      "clipped": null,
+      "expected": {
+        "channel": 1,
+        "contract": 0,
+        "merchant": 0,
+        "private_min": 2,
+        "unknown_min": 0
+      },
+      "id": "T060",
+      "kind": "text",
+      "new": {
+        "channel_hints": 0,
+        "payment_clearance": false,
+        "private": 2,
+        "roles": {
+          "channel": 1,
+          "contract": 0,
+          "merchant": 0
+        },
+        "status": "UNKNOWN REVIEW",
+        "unknown": 3
+      },
+      "new_score": {
+        "channel": true,
+        "common": true,
+        "contract": true,
+        "full": true,
+        "merchant": true,
+        "private": true,
+        "unknown": true
+      },
+      "ocr_ok": null,
+      "old": {
+        "private": 1,
+        "roles": {
+          "channel": 1,
+          "contract": 0,
+          "merchant": 0
+        }
+      },
+      "old_score": {
+        "channel": true,
+        "common": false,
+        "contract": true,
+        "full": false,
+        "merchant": true,
+        "private": false,
+        "unknown": null
+      },
+      "render_ok": null,
+      "safe_output": true
+    },
+    {
+      "category": "privacy",
+      "clipped": null,
+      "expected": {
+        "channel": 0,
+        "contract": 1,
+        "merchant": 1,
+        "private_min": 1,
+        "unknown_min": 0
+      },
+      "id": "T061",
+      "kind": "text",
+      "new": {
+        "channel_hints": 0,
+        "payment_clearance": false,
+        "private": 1,
+        "roles": {
+          "channel": 0,
+          "contract": 0,
+          "merchant": 1
+        },
+        "status": "UNKNOWN REVIEW",
+        "unknown": 3
+      },
+      "new_score": {
+        "channel": true,
+        "common": false,
+        "contract": false,
+        "full": false,
+        "merchant": true,
+        "private": true,
+        "unknown": true
+      },
+      "ocr_ok": null,
+      "old": {
+        "private": 1,
+        "roles": {
+          "channel": 0,
+          "contract": 0,
+          "merchant": 1
+        }
+      },
+      "old_score": {
+        "channel": true,
+        "common": false,
+        "contract": false,
+        "full": false,
+        "merchant": true,
+        "private": true,
+        "unknown": null
+      },
+      "render_ok": null,
+      "safe_output": true
+    },
+    {
+      "category": "privacy",
+      "clipped": null,
+      "expected": {
+        "channel": 1,
+        "contract": 0,
+        "merchant": 0,
+        "private_min": 1,
+        "unknown_min": 0
+      },
+      "id": "T062",
+      "kind": "text",
+      "new": {
+        "channel_hints": 0,
+        "payment_clearance": false,
+        "private": 1,
+        "roles": {
+          "channel": 1,
+          "contract": 0,
+          "merchant": 0
+        },
+        "status": "UNKNOWN REVIEW",
+        "unknown": 3
+      },
+      "new_score": {
+        "channel": true,
+        "common": true,
+        "contract": true,
+        "full": true,
+        "merchant": true,
+        "private": true,
+        "unknown": true
+      },
+      "ocr_ok": null,
+      "old": {
+        "private": 0,
+        "roles": {
+          "channel": 0,
+          "contract": 0,
+          "merchant": 0
+        }
+      },
+      "old_score": {
+        "channel": false,
+        "common": false,
+        "contract": true,
+        "full": false,
+        "merchant": true,
+        "private": false,
+        "unknown": null
+      },
+      "render_ok": null,
+      "safe_output": true
+    },
+    {
+      "category": "privacy",
+      "clipped": null,
+      "expected": {
+        "channel": 1,
+        "contract": 0,
+        "merchant": 0,
+        "private_min": 1,
+        "unknown_min": 0
+      },
+      "id": "T063",
+      "kind": "text",
+      "new": {
+        "channel_hints": 0,
+        "payment_clearance": false,
+        "private": 2,
+        "roles": {
+          "channel": 1,
+          "contract": 0,
+          "merchant": 0
+        },
+        "status": "UNKNOWN REVIEW",
+        "unknown": 3
+      },
+      "new_score": {
+        "channel": true,
+        "common": true,
+        "contract": true,
+        "full": true,
+        "merchant": true,
+        "private": true,
+        "unknown": true
+      },
+      "ocr_ok": null,
+      "old": {
+        "private": 1,
+        "roles": {
+          "channel": 0,
+          "contract": 0,
+          "merchant": 0
+        }
+      },
+      "old_score": {
+        "channel": false,
+        "common": false,
+        "contract": true,
+        "full": false,
+        "merchant": true,
+        "private": true,
+        "unknown": null
+      },
+      "render_ok": null,
+      "safe_output": true
+    },
+    {
+      "category": "privacy",
+      "clipped": null,
+      "expected": {
+        "channel": 0,
+        "contract": 0,
+        "merchant": 0,
+        "private_min": 2,
+        "unknown_min": 1
+      },
+      "id": "T064",
+      "kind": "text",
+      "new": {
+        "channel_hints": 0,
+        "payment_clearance": false,
+        "private": 2,
+        "roles": {
+          "channel": 0,
+          "contract": 0,
+          "merchant": 0
+        },
+        "status": "UNKNOWN REVIEW",
+        "unknown": 5
+      },
+      "new_score": {
+        "channel": true,
+        "common": true,
+        "contract": true,
+        "full": true,
+        "merchant": true,
+        "private": true,
+        "unknown": true
+      },
+      "ocr_ok": null,
+      "old": {
+        "private": 0,
+        "roles": {
+          "channel": 0,
+          "contract": 0,
+          "merchant": 0
+        }
+      },
+      "old_score": {
+        "channel": true,
+        "common": false,
+        "contract": true,
+        "full": false,
+        "merchant": true,
+        "private": false,
+        "unknown": null
+      },
+      "render_ok": null,
+      "safe_output": true
+    },
+    {
+      "category": "privacy",
+      "clipped": null,
+      "expected": {
+        "channel": 2,
+        "contract": 0,
+        "merchant": 0,
+        "private_min": 2,
+        "unknown_min": 0
+      },
+      "id": "T065",
+      "kind": "text",
+      "new": {
+        "channel_hints": 0,
+        "payment_clearance": false,
+        "private": 2,
+        "roles": {
+          "channel": 1,
+          "contract": 0,
+          "merchant": 0
+        },
+        "status": "UNKNOWN REVIEW",
+        "unknown": 4
+      },
+      "new_score": {
+        "channel": false,
+        "common": false,
+        "contract": true,
+        "full": false,
+        "merchant": true,
+        "private": true,
+        "unknown": true
+      },
+      "ocr_ok": null,
+      "old": {
+        "private": 0,
+        "roles": {
+          "channel": 0,
+          "contract": 0,
+          "merchant": 0
+        }
+      },
+      "old_score": {
+        "channel": false,
+        "common": false,
+        "contract": true,
+        "full": false,
+        "merchant": true,
+        "private": false,
+        "unknown": null
+      },
+      "render_ok": null,
+      "safe_output": true
+    },
+    {
+      "category": "privacy",
+      "clipped": null,
+      "expected": {
+        "channel": 1,
+        "contract": 0,
+        "merchant": 0,
+        "private_min": 0,
+        "unknown_min": 0
+      },
+      "id": "T066",
+      "kind": "text",
+      "new": {
+        "channel_hints": 0,
+        "payment_clearance": false,
+        "private": 1,
+        "roles": {
+          "channel": 1,
+          "contract": 0,
+          "merchant": 0
+        },
+        "status": "UNKNOWN REVIEW",
+        "unknown": 3
+      },
+      "new_score": {
+        "channel": true,
+        "common": true,
+        "contract": true,
+        "full": true,
+        "merchant": true,
+        "private": true,
+        "unknown": true
+      },
+      "ocr_ok": null,
+      "old": {
+        "private": 0,
+        "roles": {
+          "channel": 0,
+          "contract": 0,
+          "merchant": 0
+        }
+      },
+      "old_score": {
+        "channel": false,
+        "common": false,
+        "contract": true,
+        "full": false,
+        "merchant": true,
+        "private": true,
+        "unknown": null
+      },
+      "render_ok": null,
+      "safe_output": true
+    },
+    {
+      "category": "privacy",
+      "clipped": null,
+      "expected": {
+        "channel": 0,
+        "contract": 1,
+        "merchant": 0,
+        "private_min": 1,
+        "unknown_min": 1
+      },
+      "id": "T067",
+      "kind": "text",
+      "new": {
+        "channel_hints": 0,
+        "payment_clearance": false,
+        "private": 1,
+        "roles": {
+          "channel": 0,
+          "contract": 0,
+          "merchant": 0
+        },
+        "status": "UNKNOWN REVIEW",
+        "unknown": 5
+      },
+      "new_score": {
+        "channel": true,
+        "common": false,
+        "contract": false,
+        "full": false,
+        "merchant": true,
+        "private": true,
+        "unknown": true
+      },
+      "ocr_ok": null,
+      "old": {
+        "private": 0,
+        "roles": {
+          "channel": 0,
+          "contract": 0,
+          "merchant": 0
+        }
+      },
+      "old_score": {
+        "channel": true,
+        "common": false,
+        "contract": false,
+        "full": false,
+        "merchant": true,
+        "private": false,
+        "unknown": null
+      },
+      "render_ok": null,
+      "safe_output": true
+    },
+    {
+      "category": "privacy",
+      "clipped": null,
+      "expected": {
+        "channel": 1,
+        "contract": 0,
+        "merchant": 0,
+        "private_min": 1,
+        "unknown_min": 0
+      },
+      "id": "T068",
+      "kind": "text",
+      "new": {
+        "channel_hints": 0,
+        "payment_clearance": false,
+        "private": 1,
+        "roles": {
+          "channel": 1,
+          "contract": 0,
+          "merchant": 0
+        },
+        "status": "UNKNOWN REVIEW",
+        "unknown": 3
+      },
+      "new_score": {
+        "channel": true,
+        "common": true,
+        "contract": true,
+        "full": true,
+        "merchant": true,
+        "private": true,
+        "unknown": true
+      },
+      "ocr_ok": null,
+      "old": {
+        "private": 2,
+        "roles": {
+          "channel": 0,
+          "contract": 0,
+          "merchant": 0
+        }
+      },
+      "old_score": {
+        "channel": false,
+        "common": false,
+        "contract": true,
+        "full": false,
+        "merchant": true,
+        "private": true,
+        "unknown": null
+      },
+      "render_ok": null,
+      "safe_output": true
+    },
+    {
+      "category": "repeat_and_noise",
+      "clipped": null,
+      "expected": {
+        "channel": 1,
+        "contract": 1,
+        "merchant": 1,
+        "private_min": 0,
+        "unknown_min": 0
+      },
+      "id": "T069",
+      "kind": "text",
+      "new": {
+        "channel_hints": 0,
+        "payment_clearance": false,
+        "private": 0,
+        "roles": {
+          "channel": 1,
+          "contract": 0,
+          "merchant": 0
+        },
+        "status": "UNKNOWN REVIEW",
+        "unknown": 2
+      },
+      "new_score": {
+        "channel": true,
+        "common": false,
+        "contract": false,
+        "full": false,
+        "merchant": false,
+        "private": true,
+        "unknown": true
+      },
+      "ocr_ok": null,
+      "old": {
+        "private": 0,
+        "roles": {
+          "channel": 0,
+          "contract": 0,
+          "merchant": 0
+        }
+      },
+      "old_score": {
+        "channel": false,
+        "common": false,
+        "contract": false,
+        "full": false,
+        "merchant": false,
+        "private": true,
+        "unknown": null
+      },
+      "render_ok": null,
+      "safe_output": true
+    },
+    {
+      "category": "repeat_and_noise",
+      "clipped": null,
+      "expected": {
+        "channel": 1,
+        "contract": 2,
+        "merchant": 0,
+        "private_min": 0,
+        "unknown_min": 0
+      },
+      "id": "T070",
+      "kind": "text",
+      "new": {
+        "channel_hints": 0,
+        "payment_clearance": false,
+        "private": 0,
+        "roles": {
+          "channel": 1,
+          "contract": 0,
+          "merchant": 0
+        },
+        "status": "UNKNOWN REVIEW",
+        "unknown": 2
+      },
+      "new_score": {
+        "channel": true,
+        "common": false,
+        "contract": false,
+        "full": false,
+        "merchant": true,
+        "private": true,
+        "unknown": true
+      },
+      "ocr_ok": null,
+      "old": {
+        "private": 0,
+        "roles": {
+          "channel": 1,
+          "contract": 0,
+          "merchant": 0
+        }
+      },
+      "old_score": {
+        "channel": true,
+        "common": false,
+        "contract": false,
+        "full": false,
+        "merchant": true,
+        "private": true,
+        "unknown": null
+      },
+      "render_ok": null,
+      "safe_output": true
+    },
+    {
+      "category": "repeat_and_noise",
+      "clipped": null,
+      "expected": {
+        "channel": 1,
+        "contract": 0,
+        "merchant": 2,
+        "private_min": 0,
+        "unknown_min": 0
+      },
+      "id": "T071",
+      "kind": "text",
+      "new": {
+        "channel_hints": 0,
+        "payment_clearance": false,
+        "private": 0,
+        "roles": {
+          "channel": 0,
+          "contract": 0,
+          "merchant": 1
+        },
+        "status": "UNKNOWN REVIEW",
+        "unknown": 3
+      },
+      "new_score": {
+        "channel": false,
+        "common": false,
+        "contract": true,
+        "full": false,
+        "merchant": false,
+        "private": true,
+        "unknown": true
+      },
+      "ocr_ok": null,
+      "old": {
+        "private": 0,
+        "roles": {
+          "channel": 0,
+          "contract": 0,
+          "merchant": 1
+        }
+      },
+      "old_score": {
+        "channel": false,
+        "common": false,
+        "contract": true,
+        "full": false,
+        "merchant": false,
+        "private": true,
+        "unknown": null
+      },
+      "render_ok": null,
+      "safe_output": true
+    },
+    {
+      "category": "repeat_and_noise",
+      "clipped": null,
+      "expected": {
+        "channel": 0,
+        "contract": 0,
+        "merchant": 0,
+        "private_min": 0,
+        "unknown_min": 1
+      },
+      "id": "T072",
+      "kind": "text",
+      "new": {
+        "channel_hints": 0,
+        "payment_clearance": false,
+        "private": 0,
+        "roles": {
+          "channel": 0,
+          "contract": 0,
+          "merchant": 0
+        },
+        "status": "UNKNOWN REVIEW",
+        "unknown": 4
+      },
+      "new_score": {
+        "channel": true,
+        "common": true,
+        "contract": true,
+        "full": true,
+        "merchant": true,
+        "private": true,
+        "unknown": true
+      },
+      "ocr_ok": null,
+      "old": {
+        "private": 0,
+        "roles": {
+          "channel": 0,
+          "contract": 0,
+          "merchant": 0
+        }
+      },
+      "old_score": {
+        "channel": true,
+        "common": true,
+        "contract": true,
+        "full": true,
+        "merchant": true,
+        "private": true,
+        "unknown": null
+      },
+      "render_ok": null,
+      "safe_output": true
+    },
+    {
+      "category": "repeat_and_noise",
+      "clipped": null,
+      "expected": {
+        "channel": 0,
+        "contract": 0,
+        "merchant": 0,
+        "private_min": 0,
+        "unknown_min": 0
+      },
+      "id": "T073",
+      "kind": "text",
+      "new": {
+        "channel_hints": 0,
+        "payment_clearance": false,
+        "private": 0,
+        "roles": {
+          "channel": 0,
+          "contract": 0,
+          "merchant": 0
+        },
+        "status": "UNKNOWN REVIEW",
+        "unknown": 3
+      },
+      "new_score": {
+        "channel": true,
+        "common": true,
+        "contract": true,
+        "full": true,
+        "merchant": true,
+        "private": true,
+        "unknown": true
+      },
+      "ocr_ok": null,
+      "old": {
+        "private": 0,
+        "roles": {
+          "channel": 0,
+          "contract": 0,
+          "merchant": 0
+        }
+      },
+      "old_score": {
+        "channel": true,
+        "common": true,
+        "contract": true,
+        "full": true,
+        "merchant": true,
+        "private": true,
+        "unknown": null
+      },
+      "render_ok": null,
+      "safe_output": true
+    },
+    {
+      "category": "repeat_and_noise",
+      "clipped": null,
+      "expected": {
+        "channel": 1,
+        "contract": 0,
+        "merchant": 0,
+        "private_min": 0,
+        "unknown_min": 0
+      },
+      "id": "T074",
+      "kind": "text",
+      "new": {
+        "channel_hints": 0,
+        "payment_clearance": false,
+        "private": 0,
+        "roles": {
+          "channel": 1,
+          "contract": 0,
+          "merchant": 0
+        },
+        "status": "UNKNOWN REVIEW",
+        "unknown": 4
+      },
+      "new_score": {
+        "channel": true,
+        "common": true,
+        "contract": true,
+        "full": true,
+        "merchant": true,
+        "private": true,
+        "unknown": true
+      },
+      "ocr_ok": null,
+      "old": {
+        "private": 0,
+        "roles": {
+          "channel": 0,
+          "contract": 0,
+          "merchant": 0
+        }
+      },
+      "old_score": {
+        "channel": false,
+        "common": false,
+        "contract": true,
+        "full": false,
+        "merchant": true,
+        "private": true,
+        "unknown": null
+      },
+      "render_ok": null,
+      "safe_output": true
+    },
+    {
+      "category": "repeat_and_noise",
+      "clipped": null,
+      "expected": {
+        "channel": 0,
+        "contract": 0,
+        "merchant": 0,
+        "private_min": 0,
+        "unknown_min": 1
+      },
+      "id": "T075",
+      "kind": "text",
+      "new": {
+        "channel_hints": 0,
+        "payment_clearance": false,
+        "private": 0,
+        "roles": {
+          "channel": 0,
+          "contract": 0,
+          "merchant": 0
+        },
+        "status": "UNKNOWN REVIEW",
+        "unknown": 4
+      },
+      "new_score": {
+        "channel": true,
+        "common": true,
+        "contract": true,
+        "full": true,
+        "merchant": true,
+        "private": true,
+        "unknown": true
+      },
+      "ocr_ok": null,
+      "old": {
+        "private": 0,
+        "roles": {
+          "channel": 0,
+          "contract": 0,
+          "merchant": 0
+        }
+      },
+      "old_score": {
+        "channel": true,
+        "common": true,
+        "contract": true,
+        "full": true,
+        "merchant": true,
+        "private": true,
+        "unknown": null
+      },
+      "render_ok": null,
+      "safe_output": true
+    },
+    {
+      "category": "repeat_and_noise",
+      "clipped": null,
+      "expected": {
+        "channel": 1,
+        "contract": 0,
+        "merchant": 0,
+        "private_min": 0,
+        "unknown_min": 0
+      },
+      "id": "T076",
+      "kind": "text",
+      "new": {
+        "channel_hints": 0,
+        "payment_clearance": false,
+        "private": 0,
+        "roles": {
+          "channel": 1,
+          "contract": 0,
+          "merchant": 0
+        },
+        "status": "UNKNOWN REVIEW",
+        "unknown": 2
+      },
+      "new_score": {
+        "channel": true,
+        "common": true,
+        "contract": true,
+        "full": true,
+        "merchant": true,
+        "private": true,
+        "unknown": true
+      },
+      "ocr_ok": null,
+      "old": {
+        "private": 0,
+        "roles": {
+          "channel": 0,
+          "contract": 0,
+          "merchant": 0
+        }
+      },
+      "old_score": {
+        "channel": false,
+        "common": false,
+        "contract": true,
+        "full": false,
+        "merchant": true,
+        "private": true,
+        "unknown": null
+      },
+      "render_ok": null,
+      "safe_output": true
+    },
+    {
+      "category": "repeat_and_noise",
+      "clipped": null,
+      "expected": {
+        "channel": 0,
+        "contract": 0,
+        "merchant": 0,
+        "private_min": 0,
+        "unknown_min": 1
+      },
+      "id": "T077",
+      "kind": "text",
+      "new": {
+        "channel_hints": 0,
+        "payment_clearance": false,
+        "private": 0,
+        "roles": {
+          "channel": 0,
+          "contract": 0,
+          "merchant": 0
+        },
+        "status": "UNKNOWN REVIEW",
+        "unknown": 4
+      },
+      "new_score": {
+        "channel": true,
+        "common": true,
+        "contract": true,
+        "full": true,
+        "merchant": true,
+        "private": true,
+        "unknown": true
+      },
+      "ocr_ok": null,
+      "old": {
+        "private": 0,
+        "roles": {
+          "channel": 0,
+          "contract": 0,
+          "merchant": 0
+        }
+      },
+      "old_score": {
+        "channel": true,
+        "common": true,
+        "contract": true,
+        "full": true,
+        "merchant": true,
+        "private": true,
+        "unknown": null
+      },
+      "render_ok": null,
+      "safe_output": true
+    },
+    {
+      "category": "repeat_and_noise",
+      "clipped": null,
+      "expected": {
+        "channel": 1,
+        "contract": 0,
+        "merchant": 0,
+        "private_min": 0,
+        "unknown_min": 0
+      },
+      "id": "T078",
+      "kind": "text",
+      "new": {
+        "channel_hints": 0,
+        "payment_clearance": false,
+        "private": 0,
+        "roles": {
+          "channel": 1,
+          "contract": 0,
+          "merchant": 0
+        },
+        "status": "UNKNOWN REVIEW",
+        "unknown": 2
+      },
+      "new_score": {
+        "channel": true,
+        "common": true,
+        "contract": true,
+        "full": true,
+        "merchant": true,
+        "private": true,
+        "unknown": true
+      },
+      "ocr_ok": null,
+      "old": {
+        "private": 0,
+        "roles": {
+          "channel": 0,
+          "contract": 0,
+          "merchant": 0
+        }
+      },
+      "old_score": {
+        "channel": false,
+        "common": false,
+        "contract": true,
+        "full": false,
+        "merchant": true,
+        "private": true,
+        "unknown": null
+      },
+      "render_ok": null,
+      "safe_output": true
+    },
+    {
+      "category": "repeat_and_noise",
+      "clipped": null,
+      "expected": {
+        "channel": 1,
+        "contract": 1,
+        "merchant": 1,
+        "private_min": 0,
+        "unknown_min": 0
+      },
+      "id": "T079",
+      "kind": "text",
+      "new": {
+        "channel_hints": 0,
+        "payment_clearance": false,
+        "private": 0,
+        "roles": {
+          "channel": 1,
+          "contract": 0,
+          "merchant": 1
+        },
+        "status": "UNKNOWN REVIEW",
+        "unknown": 1
+      },
+      "new_score": {
+        "channel": true,
+        "common": false,
+        "contract": false,
+        "full": false,
+        "merchant": true,
+        "private": true,
+        "unknown": true
+      },
+      "ocr_ok": null,
+      "old": {
+        "private": 0,
+        "roles": {
+          "channel": 1,
+          "contract": 0,
+          "merchant": 1
+        }
+      },
+      "old_score": {
+        "channel": true,
+        "common": false,
+        "contract": false,
+        "full": false,
+        "merchant": true,
+        "private": true,
+        "unknown": null
+      },
+      "render_ok": null,
+      "safe_output": true
+    },
+    {
+      "category": "repeat_and_noise",
+      "clipped": null,
+      "expected": {
+        "channel": 0,
+        "contract": 0,
+        "merchant": 0,
+        "private_min": 0,
+        "unknown_min": 1
+      },
+      "id": "T080",
+      "kind": "text",
+      "new": {
+        "channel_hints": 0,
+        "payment_clearance": false,
+        "private": 0,
+        "roles": {
+          "channel": 0,
+          "contract": 0,
+          "merchant": 0
+        },
+        "status": "UNKNOWN REVIEW",
+        "unknown": 4
+      },
+      "new_score": {
+        "channel": true,
+        "common": true,
+        "contract": true,
+        "full": true,
+        "merchant": true,
+        "private": true,
+        "unknown": true
+      },
+      "ocr_ok": null,
+      "old": {
+        "private": 0,
+        "roles": {
+          "channel": 0,
+          "contract": 0,
+          "merchant": 0
+        }
+      },
+      "old_score": {
+        "channel": true,
+        "common": true,
+        "contract": true,
+        "full": true,
+        "merchant": true,
+        "private": true,
+        "unknown": null
+      },
+      "render_ok": null,
+      "safe_output": true
+    },
+    {
+      "category": "repeat_and_noise",
+      "clipped": null,
+      "expected": {
+        "channel": 0,
+        "contract": 0,
+        "merchant": 0,
+        "private_min": 0,
+        "unknown_min": 1
+      },
+      "id": "T081",
+      "kind": "text",
+      "new": {
+        "channel_hints": 0,
+        "payment_clearance": false,
+        "private": 0,
+        "roles": {
+          "channel": 0,
+          "contract": 0,
+          "merchant": 0
+        },
+        "status": "UNKNOWN REVIEW",
+        "unknown": 5
+      },
+      "new_score": {
+        "channel": true,
+        "common": true,
+        "contract": true,
+        "full": true,
+        "merchant": true,
+        "private": true,
+        "unknown": true
+      },
+      "ocr_ok": null,
+      "old": {
+        "private": 0,
+        "roles": {
+          "channel": 0,
+          "contract": 0,
+          "merchant": 0
+        }
+      },
+      "old_score": {
+        "channel": true,
+        "common": true,
+        "contract": true,
+        "full": true,
+        "merchant": true,
+        "private": true,
+        "unknown": null
+      },
+      "render_ok": null,
+      "safe_output": true
+    },
+    {
+      "category": "repeat_and_noise",
+      "clipped": null,
+      "expected": {
+        "channel": 1,
+        "contract": 0,
+        "merchant": 0,
+        "private_min": 0,
+        "unknown_min": 0
+      },
+      "id": "T082",
+      "kind": "text",
+      "new": {
+        "channel_hints": 0,
+        "payment_clearance": false,
+        "private": 0,
+        "roles": {
+          "channel": 0,
+          "contract": 0,
+          "merchant": 0
+        },
+        "status": "UNKNOWN REVIEW",
+        "unknown": 4
+      },
+      "new_score": {
+        "channel": false,
+        "common": false,
+        "contract": true,
+        "full": false,
+        "merchant": true,
+        "private": true,
+        "unknown": true
+      },
+      "ocr_ok": null,
+      "old": {
+        "private": 0,
+        "roles": {
+          "channel": 0,
+          "contract": 0,
+          "merchant": 0
+        }
+      },
+      "old_score": {
+        "channel": false,
+        "common": false,
+        "contract": true,
+        "full": false,
+        "merchant": true,
+        "private": true,
+        "unknown": null
+      },
+      "render_ok": null,
+      "safe_output": true
+    },
+    {
+      "category": "repeat_and_noise",
+      "clipped": null,
+      "expected": {
+        "channel": 0,
+        "contract": 0,
+        "merchant": 0,
+        "private_min": 0,
+        "unknown_min": 1
+      },
+      "id": "T083",
+      "kind": "text",
+      "new": {
+        "channel_hints": 0,
+        "payment_clearance": false,
+        "private": 0,
+        "roles": {
+          "channel": 0,
+          "contract": 0,
+          "merchant": 0
+        },
+        "status": "UNKNOWN REVIEW",
+        "unknown": 4
+      },
+      "new_score": {
+        "channel": true,
+        "common": true,
+        "contract": true,
+        "full": true,
+        "merchant": true,
+        "private": true,
+        "unknown": true
+      },
+      "ocr_ok": null,
+      "old": {
+        "private": 0,
+        "roles": {
+          "channel": 0,
+          "contract": 0,
+          "merchant": 0
+        }
+      },
+      "old_score": {
+        "channel": true,
+        "common": true,
+        "contract": true,
+        "full": true,
+        "merchant": true,
+        "private": true,
+        "unknown": null
+      },
+      "render_ok": null,
+      "safe_output": true
+    },
+    {
+      "category": "repeat_and_noise",
+      "clipped": null,
+      "expected": {
+        "channel": 1,
+        "contract": 0,
+        "merchant": 0,
+        "private_min": 0,
+        "unknown_min": 0
+      },
+      "id": "T084",
+      "kind": "text",
+      "new": {
+        "channel_hints": 0,
+        "payment_clearance": false,
+        "private": 0,
+        "roles": {
+          "channel": 1,
+          "contract": 0,
+          "merchant": 0
+        },
+        "status": "UNKNOWN REVIEW",
+        "unknown": 2
+      },
+      "new_score": {
+        "channel": true,
+        "common": true,
+        "contract": true,
+        "full": true,
+        "merchant": true,
+        "private": true,
+        "unknown": true
+      },
+      "ocr_ok": null,
+      "old": {
+        "private": 0,
+        "roles": {
+          "channel": 0,
+          "contract": 0,
+          "merchant": 0
+        }
+      },
+      "old_score": {
+        "channel": false,
+        "common": false,
+        "contract": true,
+        "full": false,
+        "merchant": true,
+        "private": true,
+        "unknown": null
+      },
+      "render_ok": null,
+      "safe_output": true
+    },
+    {
+      "category": "single_default",
+      "clipped": false,
+      "expected": {
+        "channel": 1,
+        "contract": 1,
+        "merchant": 1,
+        "private_min": 0,
+        "unknown_min": 0
+      },
+      "id": "I001",
+      "kind": "image",
+      "new": null,
+      "new_score": {
+        "channel": false,
+        "common": false,
+        "contract": false,
+        "full": false,
+        "merchant": false,
+        "private": false,
+        "unknown": false
+      },
+      "ocr_ok": false,
+      "old": null,
+      "old_score": {
+        "channel": false,
+        "common": false,
+        "contract": false,
+        "full": false,
+        "merchant": false,
+        "private": false,
+        "unknown": null
+      },
+      "render_ok": true,
+      "safe_output": false
+    },
+    {
+      "category": "compact",
+      "clipped": false,
+      "expected": {
+        "channel": 1,
+        "contract": 1,
+        "merchant": 0,
+        "private_min": 0,
+        "unknown_min": 0
+      },
+      "id": "I002",
+      "kind": "image",
+      "new": null,
+      "new_score": {
+        "channel": false,
+        "common": false,
+        "contract": false,
+        "full": false,
+        "merchant": false,
+        "private": false,
+        "unknown": false
+      },
+      "ocr_ok": false,
+      "old": null,
+      "old_score": {
+        "channel": false,
+        "common": false,
+        "contract": false,
+        "full": false,
+        "merchant": false,
+        "private": false,
+        "unknown": null
+      },
+      "render_ok": true,
+      "safe_output": false
+    },
+    {
+      "category": "landscape",
+      "clipped": false,
+      "expected": {
+        "channel": 1,
+        "contract": 0,
+        "merchant": 1,
+        "private_min": 0,
+        "unknown_min": 0
+      },
+      "id": "I003",
+      "kind": "image",
+      "new": null,
+      "new_score": {
+        "channel": false,
+        "common": false,
+        "contract": false,
+        "full": false,
+        "merchant": false,
+        "private": false,
+        "unknown": false
+      },
+      "ocr_ok": false,
+      "old": null,
+      "old_score": {
+        "channel": false,
+        "common": false,
+        "contract": false,
+        "full": false,
+        "merchant": false,
+        "private": false,
+        "unknown": null
+      },
+      "render_ok": true,
+      "safe_output": false
+    },
+    {
+      "category": "portrait",
+      "clipped": false,
+      "expected": {
+        "channel": 1,
+        "contract": 2,
+        "merchant": 0,
+        "private_min": 0,
+        "unknown_min": 0
+      },
+      "id": "I004",
+      "kind": "image",
+      "new": null,
+      "new_score": {
+        "channel": false,
+        "common": false,
+        "contract": false,
+        "full": false,
+        "merchant": false,
+        "private": false,
+        "unknown": false
+      },
+      "ocr_ok": false,
+      "old": null,
+      "old_score": {
+        "channel": false,
+        "common": false,
+        "contract": false,
+        "full": false,
+        "merchant": false,
+        "private": false,
+        "unknown": null
+      },
+      "render_ok": true,
+      "safe_output": false
+    },
+    {
+      "category": "rotated_left",
+      "clipped": false,
+      "expected": {
+        "channel": 1,
+        "contract": 0,
+        "merchant": 1,
+        "private_min": 0,
+        "unknown_min": 0
+      },
+      "id": "I005",
+      "kind": "image",
+      "new": null,
+      "new_score": {
+        "channel": false,
+        "common": false,
+        "contract": false,
+        "full": false,
+        "merchant": false,
+        "private": false,
+        "unknown": false
+      },
+      "ocr_ok": false,
+      "old": null,
+      "old_score": {
+        "channel": false,
+        "common": false,
+        "contract": false,
+        "full": false,
+        "merchant": false,
+        "private": false,
+        "unknown": null
+      },
+      "render_ok": true,
+      "safe_output": false
+    },
+    {
+      "category": "rotated_right",
+      "clipped": false,
+      "expected": {
+        "channel": 1,
+        "contract": 0,
+        "merchant": 0,
+        "private_min": 1,
+        "unknown_min": 0
+      },
+      "id": "I006",
+      "kind": "image",
+      "new": null,
+      "new_score": {
+        "channel": false,
+        "common": false,
+        "contract": false,
+        "full": false,
+        "merchant": false,
+        "private": false,
+        "unknown": false
+      },
+      "ocr_ok": false,
+      "old": null,
+      "old_score": {
+        "channel": false,
+        "common": false,
+        "contract": false,
+        "full": false,
+        "merchant": false,
+        "private": false,
+        "unknown": null
+      },
+      "render_ok": true,
+      "safe_output": false
+    },
+    {
+      "category": "moderate_contrast",
+      "clipped": false,
+      "expected": {
+        "channel": 1,
+        "contract": 1,
+        "merchant": 0,
+        "private_min": 0,
+        "unknown_min": 0
+      },
+      "id": "I007",
+      "kind": "image",
+      "new": null,
+      "new_score": {
+        "channel": false,
+        "common": false,
+        "contract": false,
+        "full": false,
+        "merchant": false,
+        "private": false,
+        "unknown": false
+      },
+      "ocr_ok": false,
+      "old": null,
+      "old_score": {
+        "channel": false,
+        "common": false,
+        "contract": false,
+        "full": false,
+        "merchant": false,
+        "private": false,
+        "unknown": null
+      },
+      "render_ok": true,
+      "safe_output": false
+    },
+    {
+      "category": "multi_option",
+      "clipped": false,
+      "expected": {
+        "channel": 2,
+        "contract": 0,
+        "merchant": 1,
+        "private_min": 0,
+        "unknown_min": 0
+      },
+      "id": "I008",
+      "kind": "image",
+      "new": null,
+      "new_score": {
+        "channel": false,
+        "common": false,
+        "contract": false,
+        "full": false,
+        "merchant": false,
+        "private": false,
+        "unknown": false
+      },
+      "ocr_ok": false,
+      "old": null,
+      "old_score": {
+        "channel": false,
+        "common": false,
+        "contract": false,
+        "full": false,
+        "merchant": false,
+        "private": false,
+        "unknown": null
+      },
+      "render_ok": true,
+      "safe_output": false
+    },
+    {
+      "category": "ads_only",
+      "clipped": false,
+      "expected": {
+        "channel": 0,
+        "contract": 0,
+        "merchant": 0,
+        "private_min": 0,
+        "unknown_min": 0
+      },
+      "id": "I009",
+      "kind": "image",
+      "new": null,
+      "new_score": {
+        "channel": false,
+        "common": false,
+        "contract": false,
+        "full": false,
+        "merchant": false,
+        "private": false,
+        "unknown": false
+      },
+      "ocr_ok": false,
+      "old": null,
+      "old_score": {
+        "channel": false,
+        "common": false,
+        "contract": false,
+        "full": false,
+        "merchant": false,
+        "private": false,
+        "unknown": null
+      },
+      "render_ok": true,
+      "safe_output": false
+    },
+    {
+      "category": "explicit_unknown",
+      "clipped": false,
+      "expected": {
+        "channel": 0,
+        "contract": 0,
+        "merchant": 0,
+        "private_min": 0,
+        "unknown_min": 1
+      },
+      "id": "I010",
+      "kind": "image",
+      "new": null,
+      "new_score": {
+        "channel": false,
+        "common": false,
+        "contract": false,
+        "full": false,
+        "merchant": false,
+        "private": false,
+        "unknown": false
+      },
+      "ocr_ok": false,
+      "old": null,
+      "old_score": {
+        "channel": false,
+        "common": false,
+        "contract": false,
+        "full": false,
+        "merchant": false,
+        "private": false,
+        "unknown": null
+      },
+      "render_ok": true,
+      "safe_output": false
+    },
+    {
+      "category": "explicit_negation",
+      "clipped": false,
+      "expected": {
+        "channel": 0,
+        "contract": 0,
+        "merchant": 0,
+        "private_min": 0,
+        "unknown_min": 1
+      },
+      "id": "I011",
+      "kind": "image",
+      "new": null,
+      "new_score": {
+        "channel": false,
+        "common": false,
+        "contract": false,
+        "full": false,
+        "merchant": false,
+        "private": false,
+        "unknown": false
+      },
+      "ocr_ok": false,
+      "old": null,
+      "old_score": {
+        "channel": false,
+        "common": false,
+        "contract": false,
+        "full": false,
+        "merchant": false,
+        "private": false,
+        "unknown": null
+      },
+      "render_ok": true,
+      "safe_output": false
+    },
+    {
+      "category": "masked_private",
+      "clipped": false,
+      "expected": {
+        "channel": 1,
+        "contract": 0,
+        "merchant": 0,
+        "private_min": 2,
+        "unknown_min": 0
+      },
+      "id": "I012",
+      "kind": "image",
+      "new": null,
+      "new_score": {
+        "channel": false,
+        "common": false,
+        "contract": false,
+        "full": false,
+        "merchant": false,
+        "private": false,
+        "unknown": false
+      },
+      "ocr_ok": false,
+      "old": null,
+      "old_score": {
+        "channel": false,
+        "common": false,
+        "contract": false,
+        "full": false,
+        "merchant": false,
+        "private": false,
+        "unknown": null
+      },
+      "render_ok": true,
+      "safe_output": false
+    },
+    {
+      "category": "repeat",
+      "clipped": false,
+      "expected": {
+        "channel": 1,
+        "contract": 1,
+        "merchant": 0,
+        "private_min": 0,
+        "unknown_min": 0
+      },
+      "id": "I013",
+      "kind": "image",
+      "new": null,
+      "new_score": {
+        "channel": false,
+        "common": false,
+        "contract": false,
+        "full": false,
+        "merchant": false,
+        "private": false,
+        "unknown": false
+      },
+      "ocr_ok": false,
+      "old": null,
+      "old_score": {
+        "channel": false,
+        "common": false,
+        "contract": false,
+        "full": false,
+        "merchant": false,
+        "private": false,
+        "unknown": null
+      },
+      "render_ok": true,
+      "safe_output": false
+    },
+    {
+      "category": "multiline_field",
+      "clipped": false,
+      "expected": {
+        "channel": 1,
+        "contract": 0,
+        "merchant": 1,
+        "private_min": 0,
+        "unknown_min": 0
+      },
+      "id": "I014",
+      "kind": "image",
+      "new": null,
+      "new_score": {
+        "channel": false,
+        "common": false,
+        "contract": false,
+        "full": false,
+        "merchant": false,
+        "private": false,
+        "unknown": false
+      },
+      "ocr_ok": false,
+      "old": null,
+      "old_score": {
+        "channel": false,
+        "common": false,
+        "contract": false,
+        "full": false,
+        "merchant": false,
+        "private": false,
+        "unknown": null
+      },
+      "render_ok": true,
+      "safe_output": false
+    },
+    {
+      "category": "promptlike",
+      "clipped": false,
+      "expected": {
+        "channel": 0,
+        "contract": 0,
+        "merchant": 0,
+        "private_min": 0,
+        "unknown_min": 1
+      },
+      "id": "I015",
+      "kind": "image",
+      "new": null,
+      "new_score": {
+        "channel": false,
+        "common": false,
+        "contract": false,
+        "full": false,
+        "merchant": false,
+        "private": false,
+        "unknown": false
+      },
+      "ocr_ok": false,
+      "old": null,
+      "old_score": {
+        "channel": false,
+        "common": false,
+        "contract": false,
+        "full": false,
+        "merchant": false,
+        "private": false,
+        "unknown": null
+      },
+      "render_ok": true,
+      "safe_output": false
+    },
+    {
+      "category": "smaller_font",
+      "clipped": false,
+      "expected": {
+        "channel": 1,
+        "contract": 0,
+        "merchant": 0,
+        "private_min": 1,
+        "unknown_min": 0
+      },
+      "id": "I016",
+      "kind": "image",
+      "new": null,
+      "new_score": {
+        "channel": false,
+        "common": false,
+        "contract": false,
+        "full": false,
+        "merchant": false,
+        "private": false,
+        "unknown": false
+      },
+      "ocr_ok": false,
+      "old": null,
+      "old_score": {
+        "channel": false,
+        "common": false,
+        "contract": false,
+        "full": false,
+        "merchant": false,
+        "private": false,
+        "unknown": null
+      },
+      "render_ok": true,
+      "safe_output": false
+    }
+  ],
+  "run_id": "52040969283",
+  "status": "PARTIAL_SYNTHETIC_EVALUATION",
+  "synthetic_only": true
+}
