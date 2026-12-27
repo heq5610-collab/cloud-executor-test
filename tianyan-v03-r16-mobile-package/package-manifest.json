@@ -1,0 +1,115 @@
+{
+  "files": {
+    "README.txt": {
+      "bytes": 477,
+      "sha256": "dd4c0f5799bf4976bb3eff674226507283923aef0a81c039866bbad2019fa52c"
+    },
+    "assets-manifest.json": {
+      "bytes": 3412,
+      "sha256": "13543c81967cf0cf78720fc4fff04cf09e23bec483d831d9f9c7f69f12c7ef9f"
+    },
+    "browser-ocr.js": {
+      "bytes": 3556,
+      "sha256": "c77777107c0f3426878cd0155fdb37062cd67ac31f601bf79d156d7506a33a79"
+    },
+    "build-dependencies-lock.json": {
+      "bytes": 5056,
+      "sha256": "0dba84342be9c9c4afe41fe7992622dfa818c83102ace357e7f95862953f4f6b"
+    },
+    "icon-192.png": {
+      "bytes": 1534,
+      "sha256": "36039b8d71cedea12baaaf5ca19cdea79b92d15d8a08cec534567037edc70c86"
+    },
+    "icon-512.png": {
+      "bytes": 4193,
+      "sha256": "8472b927f7d112aeeee70b9cc0a2b8fc4eb0b2365849374ccaf60288fb7e318b"
+    },
+    "index.html": {
+      "bytes": 2130,
+      "sha256": "e4cec212beea8a61498e65cee6bd790ca3e5b120c97792fc815091d6c5913dd3"
+    },
+    "licenses/tesseract.js-LICENSE.md": {
+      "bytes": 11357,
+      "sha256": "b40930bbcf80744c86c46a12bc9da056641d722716c378f5659b9e555ef833e1"
+    },
+    "licenses/tesseract.js-core-LICENSE": {
+      "bytes": 11358,
+      "sha256": "c6596eb7be8581c18be736c846fb9173b69eccf6ef94c5135893ec56bd92ba08"
+    },
+    "licenses/traineddata-chi-sim-copyright.txt": {
+      "bytes": 1245,
+      "sha256": "33fb8161898e34fcf5c6b8585d6be97642d7e8f34a922e783c6c5c970d0b09ad"
+    },
+    "licenses/traineddata-eng-copyright.txt": {
+      "bytes": 1245,
+      "sha256": "33fb8161898e34fcf5c6b8585d6be97642d7e8f34a922e783c6c5c970d0b09ad"
+    },
+    "manifest.webmanifest": {
+      "bytes": 423,
+      "sha256": "7a0d40b914d9c4aa6c132805868632e7714551349263bc5f926e17ae376a29ba"
+    },
+    "register.js": {
+      "bytes": 1174,
+      "sha256": "22a1b845c641b7e2338cb5f20b61d8bfb45af6be01e5c89557cca20e2ba1fd4b"
+    },
+    "sw.js": {
+      "bytes": 4085,
+      "sha256": "9d7c11f8eda6e7612c1c20770df751060d5ffb4b5c804d123a94ef133e6ec2f8"
+    },
+    "vendor/core/tesseract-core-lstm.wasm": {
+      "bytes": 2871085,
+      "sha256": "220e2e87551edccb85519796a170469f8ab2a8055216789e3b8b1ada18b7bc2b"
+    },
+    "vendor/core/tesseract-core-lstm.wasm.js": {
+      "bytes": 3954181,
+      "sha256": "775a35df6f2ae100e02609443e6bd5cafcd07983dd6175454ca4a432a7730687"
+    },
+    "vendor/core/tesseract-core-simd-lstm.wasm": {
+      "bytes": 2871377,
+      "sha256": "187d76742dfc0d8929f0b49a619f145bb6370730776c7bd0d3e20c6b2098808d"
+    },
+    "vendor/core/tesseract-core-simd-lstm.wasm.js": {
+      "bytes": 3954569,
+      "sha256": "9d7c43fb206dc9f48475228b46bf35f888fa9e6259da2e67d5a75c77049f2dc7"
+    },
+    "vendor/core/tesseract-core-simd.wasm": {
+      "bytes": 3469078,
+      "sha256": "ca11ee92a02023e4f5083eefd0966fb83b297416da54e997b9f6ce445f719c9b"
+    },
+    "vendor/core/tesseract-core-simd.wasm.js": {
+      "bytes": 4751193,
+      "sha256": "3b0678c47a8dea6abb931b214171c08b742a5b9a9fcbbb1a028a08d5de6e9d4c"
+    },
+    "vendor/core/tesseract-core.wasm": {
+      "bytes": 3468788,
+      "sha256": "740f7e466a2f026e1f1e54a2e0d9957e386d8166110d1290224abd3d08986106"
+    },
+    "vendor/core/tesseract-core.wasm.js": {
+      "bytes": 4750805,
+      "sha256": "e66872f6a76f5ad414d73d21512245df0de3060ad4871a97c47efceaab27b955"
+    },
+    "vendor/lang/chi_sim.traineddata": {
+      "bytes": 2469156,
+      "sha256": "a5fcb6f0db1e1d6d8522f39db4e848f05984669172e584e8d76b6b3141e1f730"
+    },
+    "vendor/lang/eng.traineddata": {
+      "bytes": 4113088,
+      "sha256": "7d4322bd2a7749724879683fc3912cb542f19906c83bcc1a52132556427170b2"
+    },
+    "vendor/tesseract.min.js": {
+      "bytes": 62961,
+      "sha256": "10fff78484067759c43028a02a72d76d0b90eb17302bb23b58a9ec5410bc928b"
+    },
+    "vendor/worker.min.js": {
+      "bytes": 111162,
+      "sha256": "38645599043239c0eb6db08a6504a92dcdc292200535f3e9339cd77c4443b842"
+    }
+  },
+  "language_packages": "tesseract-ocr-chi-sim\t1:4.1.0-2\ntesseract-ocr-eng\t1:4.1.0-2\n",
+  "source_sha256": {
+    "browser-ocr.html": "4888e426809478c873e4c8720aef10df113b79fefe242b31f5f262f34ee11d25",
+    "browser-ocr.js": "c77777107c0f3426878cd0155fdb37062cd67ac31f601bf79d156d7506a33a79"
+  },
+  "tesseract_core": "6.1.2",
+  "tesseract_js": "6.0.1"
+}

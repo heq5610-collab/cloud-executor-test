@@ -1,0 +1,33 @@
+{
+  "browser": "158.0.8127.88",
+  "cached_asset_count": 25,
+  "checks": {
+    "frozen_sources_sha256": true,
+    "offline_cold_reload_without_server": true,
+    "offline_field_detection": true,
+    "offline_input_digest": true,
+    "offline_ocr_actual": true,
+    "offline_redaction_no_raw_values": true,
+    "offline_reset": true,
+    "verified_service_worker_cache": true,
+    "zip_independent_unpack_all_sha256": true,
+    "zip_second_sha256_tool": true,
+    "zip_size_for_git": true
+  },
+  "head_sha": "d98a8084664c94a7c39e88653538e48906bc48fa",
+  "offline_ocr_status": "本地OCR已完成；仅待核实字段计数，未独立验真。",
+  "offline_ocr_summary": "R16 / UNKNOWN REVIEW\nMERCHANT CANDIDATES: 1\nCONTRACT CANDIDATES: 1\nCHANNEL CANDIDATES: 1\nPRIVATE / OTHER FLAGS: 1\nNO PAYMENT CLEARANCE",
+  "package_bytes": 15021630,
+  "package_file_count": 26,
+  "package_manifest_sha256": "7b0bd7555efbf940b6dc40d721d4c3bf3dde336b57c5b2c42757994ea56fdb37",
+  "package_sha256": "2d863fb31fd721140b25202ec875e1b4c4802391e84a1800f276d9b26b5a98d2",
+  "physical_iphone": "UNTESTED",
+  "real_checkout_evidence": "UNTESTED",
+  "run_id": "52034282487",
+  "status": "PASS",
+  "synthetic_only": true,
+  "viewport": {
+    "height": 844,
+    "width": 390
+  }
+}
