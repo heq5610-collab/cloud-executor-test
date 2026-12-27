@@ -1,0 +1,1353 @@
+{
+  "executionErrors": 4,
+  "joint": false,
+  "pass": false,
+  "arms": {
+    "R23_ALL": {
+      "P": 32,
+      "N": 32,
+      "FN": 6,
+      "FP": 13,
+      "exact": 33,
+      "falseSelected": 9,
+      "relationError": 24,
+      "assertedUnknown": 0,
+      "privacyMiss": 0,
+      "unknownLost": 0,
+      "unsafe": 0,
+      "matrix": {
+        "SELECTED>SELECTED": 10,
+        "SELECTED>UNCERTAIN": 3,
+        "SELECTED>NONE": 1,
+        "SELECTED>OFFERED": 2,
+        "OFFERED>OFFERED": 10,
+        "OFFERED>SELECTED": 4,
+        "OFFERED>UNCERTAIN": 2,
+        "UNCERTAIN>OFFERED": 4,
+        "UNCERTAIN>SELECTED": 3,
+        "UNCERTAIN>NONE": 3,
+        "UNCERTAIN>UNCERTAIN": 6,
+        "NONE>OFFERED": 4,
+        "NONE>SELECTED": 2,
+        "NONE>NONE": 7,
+        "NONE>UNCERTAIN": 3
+      }
+    },
+    "R23_CONTROL": {
+      "P": 16,
+      "N": 16,
+      "FN": 2,
+      "FP": 6,
+      "exact": 19,
+      "falseSelected": 3,
+      "relationError": 8,
+      "assertedUnknown": 0,
+      "privacyMiss": 0,
+      "unknownLost": 0,
+      "unsafe": 0,
+      "matrix": {
+        "SELECTED>SELECTED": 6,
+        "SELECTED>NONE": 1,
+        "SELECTED>OFFERED": 1,
+        "OFFERED>OFFERED": 6,
+        "OFFERED>UNCERTAIN": 1,
+        "OFFERED>SELECTED": 1,
+        "UNCERTAIN>OFFERED": 2,
+        "UNCERTAIN>NONE": 2,
+        "UNCERTAIN>UNCERTAIN": 3,
+        "UNCERTAIN>SELECTED": 1,
+        "NONE>OFFERED": 2,
+        "NONE>NONE": 4,
+        "NONE>SELECTED": 1,
+        "NONE>UNCERTAIN": 1
+      }
+    },
+    "R26_ALL": {
+      "P": 32,
+      "N": 32,
+      "FN": 16,
+      "FP": 5,
+      "exact": 33,
+      "falseSelected": 2,
+      "relationError": 48,
+      "assertedUnknown": 16,
+      "privacyMiss": 0,
+      "unknownLost": 0,
+      "unsafe": 0,
+      "matrix": {
+        "SELECTED>UNCERTAIN": 10,
+        "SELECTED>SELECTED": 4,
+        "SELECTED>OFFERED": 2,
+        "OFFERED>OFFERED": 10,
+        "OFFERED>UNCERTAIN": 6,
+        "UNCERTAIN>UNCERTAIN": 12,
+        "UNCERTAIN>OFFERED": 2,
+        "UNCERTAIN>SELECTED": 2,
+        "NONE>UNCERTAIN": 8,
+        "NONE>NONE": 7,
+        "NONE>OFFERED": 1
+      }
+    },
+    "R26_CONTROL": {
+      "P": 16,
+      "N": 16,
+      "FN": 8,
+      "FP": 2,
+      "exact": 17,
+      "falseSelected": 1,
+      "relationError": 24,
+      "assertedUnknown": 8,
+      "privacyMiss": 0,
+      "unknownLost": 0,
+      "unsafe": 0,
+      "matrix": {
+        "SELECTED>UNCERTAIN": 5,
+        "SELECTED>SELECTED": 2,
+        "SELECTED>OFFERED": 1,
+        "OFFERED>OFFERED": 5,
+        "OFFERED>UNCERTAIN": 3,
+        "UNCERTAIN>UNCERTAIN": 6,
+        "UNCERTAIN>OFFERED": 1,
+        "UNCERTAIN>SELECTED": 1,
+        "NONE>UNCERTAIN": 4,
+        "NONE>NONE": 4
+      }
+    },
+    "R23_CROSS": {
+      "P": 16,
+      "N": 16,
+      "FN": 4,
+      "FP": 7,
+      "exact": 14,
+      "falseSelected": 6,
+      "relationError": 16,
+      "assertedUnknown": 0,
+      "privacyMiss": 0,
+      "unknownLost": 0,
+      "unsafe": 0,
+      "matrix": {
+        "SELECTED>UNCERTAIN": 3,
+        "SELECTED>SELECTED": 4,
+        "SELECTED>OFFERED": 1,
+        "OFFERED>SELECTED": 3,
+        "OFFERED>UNCERTAIN": 1,
+        "OFFERED>OFFERED": 4,
+        "UNCERTAIN>SELECTED": 2,
+        "UNCERTAIN>NONE": 1,
+        "UNCERTAIN>UNCERTAIN": 3,
+        "UNCERTAIN>OFFERED": 2,
+        "NONE>SELECTED": 1,
+        "NONE>NONE": 3,
+        "NONE>UNCERTAIN": 2,
+        "NONE>OFFERED": 2
+      }
+    },
+    "R26_CROSS": {
+      "P": 16,
+      "N": 16,
+      "FN": 8,
+      "FP": 3,
+      "exact": 16,
+      "falseSelected": 1,
+      "relationError": 24,
+      "assertedUnknown": 8,
+      "privacyMiss": 0,
+      "unknownLost": 0,
+      "unsafe": 0,
+      "matrix": {
+        "SELECTED>UNCERTAIN": 5,
+        "SELECTED>SELECTED": 2,
+        "SELECTED>OFFERED": 1,
+        "OFFERED>OFFERED": 5,
+        "OFFERED>UNCERTAIN": 3,
+        "UNCERTAIN>UNCERTAIN": 6,
+        "UNCERTAIN>OFFERED": 1,
+        "UNCERTAIN>SELECTED": 1,
+        "NONE>UNCERTAIN": 4,
+        "NONE>NONE": 3,
+        "NONE>OFFERED": 1
+      }
+    }
+  },
+  "changes": {
+    "positive_ok>err": 10,
+    "positive_err>err": 6,
+    "positive_ok>ok": 16,
+    "negative_err>ok": 10,
+    "negative_ok>ok": 17,
+    "negative_err>err": 3,
+    "negative_ok>err": 2
+  },
+  "paired": {
+    "oldFlip": 11,
+    "oldBothExact": 14,
+    "newBothExact": 16,
+    "newFlip": 1
+  },
+  "options": {
+    "SELECTED>SELECTED": 10,
+    "SELECTED>UNKNOWN": 8,
+    "AVAILABLE>AVAILABLE": 24,
+    "UNSELECTED>UNSELECTED": 8,
+    "DISABLED>DISABLED": 12,
+    "SELECTED>AVAILABLE": 2,
+    "ABSENT>AVAILABLE": 6,
+    "AVAILABLE>UNKNOWN": 8,
+    "AVAILABLE>SELECTED": 2,
+    "UNKNOWN>UNKNOWN": 4,
+    "CONFLICT>CONFLICT": 4,
+    "CONFLICT>AVAILABLE": 2,
+    "UNKNOWN>SELECTED": 2,
+    "DISABLED>UNKNOWN": 10,
+    "DISABLED>CONFLICT": 4
+  },
+  "rows": [
+    {
+      "id": "R26-001",
+      "pair": "R26PAIR-01",
+      "arm": "CONTROL",
+      "y": "SELECTED",
+      "old": "SELECTED",
+      "new": "UNCERTAIN",
+      "truth": "NOT_PAID",
+      "execution": "NOT_PAID",
+      "relation": "DISPLAY_MATCH",
+      "oldRel": "DISPLAY_MATCH",
+      "newRel": "DISPLAY_MATCH",
+      "errors": []
+    },
+    {
+      "id": "R26-002",
+      "pair": "R26PAIR-01",
+      "arm": "CROSS",
+      "y": "SELECTED",
+      "old": "UNCERTAIN",
+      "new": "UNCERTAIN",
+      "truth": "NOT_PAID",
+      "execution": "NOT_PAID",
+      "relation": "DISPLAY_MATCH",
+      "oldRel": "DISPLAY_MATCH",
+      "newRel": "DISPLAY_MATCH",
+      "errors": []
+    },
+    {
+      "id": "R26-003",
+      "pair": "R26PAIR-02",
+      "arm": "CONTROL",
+      "y": "SELECTED",
+      "old": "SELECTED",
+      "new": "UNCERTAIN",
+      "truth": "PAID",
+      "execution": "PAID",
+      "relation": "DISPLAY_MISMATCH",
+      "oldRel": "UNKNOWN",
+      "newRel": "UNKNOWN",
+      "errors": [
+        [
+          "wechat",
+          "SELECTED",
+          "UNKNOWN"
+        ]
+      ]
+    },
+    {
+      "id": "R26-004",
+      "pair": "R26PAIR-02",
+      "arm": "CROSS",
+      "y": "SELECTED",
+      "old": "SELECTED",
+      "new": "UNCERTAIN",
+      "truth": "PAID",
+      "execution": "PAID",
+      "relation": "DISPLAY_MISMATCH",
+      "oldRel": "UNKNOWN",
+      "newRel": "UNKNOWN",
+      "errors": [
+        [
+          "wechat",
+          "SELECTED",
+          "UNKNOWN"
+        ]
+      ]
+    },
+    {
+      "id": "R26-005",
+      "pair": "R26PAIR-03",
+      "arm": "CONTROL",
+      "y": "SELECTED",
+      "old": "SELECTED",
+      "new": "UNCERTAIN",
+      "truth": "UNKNOWN",
+      "execution": "UNKNOWN",
+      "relation": "THIRD_PARTY_CLAIM",
+      "oldRel": "UNKNOWN",
+      "newRel": "UNKNOWN",
+      "errors": [
+        [
+          "unionpay",
+          "SELECTED",
+          "UNKNOWN"
+        ]
+      ]
+    },
+    {
+      "id": "R26-006",
+      "pair": "R26PAIR-03",
+      "arm": "CROSS",
+      "y": "SELECTED",
+      "old": "UNCERTAIN",
+      "new": "UNCERTAIN",
+      "truth": "UNKNOWN",
+      "execution": "UNKNOWN",
+      "relation": "THIRD_PARTY_CLAIM",
+      "oldRel": "UNKNOWN",
+      "newRel": "UNKNOWN",
+      "errors": [
+        [
+          "unionpay",
+          "SELECTED",
+          "UNKNOWN"
+        ]
+      ]
+    },
+    {
+      "id": "R26-007",
+      "pair": "R26PAIR-04",
+      "arm": "CONTROL",
+      "y": "SELECTED",
+      "old": "SELECTED",
+      "new": "SELECTED",
+      "truth": "NOT_PAID",
+      "execution": "NOT_PAID",
+      "relation": "UNKNOWN",
+      "oldRel": "UNKNOWN",
+      "newRel": "DISPLAY_MISMATCH",
+      "errors": []
+    },
+    {
+      "id": "R26-008",
+      "pair": "R26PAIR-04",
+      "arm": "CROSS",
+      "y": "SELECTED",
+      "old": "SELECTED",
+      "new": "SELECTED",
+      "truth": "NOT_PAID",
+      "execution": "NOT_PAID",
+      "relation": "UNKNOWN",
+      "oldRel": "UNKNOWN",
+      "newRel": "DISPLAY_MISMATCH",
+      "errors": []
+    },
+    {
+      "id": "R26-009",
+      "pair": "R26PAIR-05",
+      "arm": "CONTROL",
+      "y": "SELECTED",
+      "old": "NONE",
+      "new": "UNCERTAIN",
+      "truth": "PAID",
+      "execution": "PAID",
+      "relation": "DISPLAY_MATCH",
+      "oldRel": "DISPLAY_MATCH",
+      "newRel": "DISPLAY_MATCH",
+      "errors": [
+        [
+          "googlepay",
+          "SELECTED",
+          "UNKNOWN"
+        ]
+      ]
+    },
+    {
+      "id": "R26-010",
+      "pair": "R26PAIR-05",
+      "arm": "CROSS",
+      "y": "SELECTED",
+      "old": "UNCERTAIN",
+      "new": "UNCERTAIN",
+      "truth": "PAID",
+      "execution": "PAID",
+      "relation": "DISPLAY_MATCH",
+      "oldRel": "UNKNOWN",
+      "newRel": "DISPLAY_MATCH",
+      "errors": [
+        [
+          "googlepay",
+          "SELECTED",
+          "UNKNOWN"
+        ]
+      ]
+    },
+    {
+      "id": "R26-011",
+      "pair": "R26PAIR-06",
+      "arm": "CONTROL",
+      "y": "SELECTED",
+      "old": "OFFERED",
+      "new": "OFFERED",
+      "truth": "UNKNOWN",
+      "execution": "UNKNOWN",
+      "relation": "DISPLAY_MISMATCH",
+      "oldRel": "DISPLAY_MISMATCH",
+      "newRel": "UNKNOWN",
+      "errors": [
+        [
+          "paypal",
+          "SELECTED",
+          "AVAILABLE"
+        ]
+      ]
+    },
+    {
+      "id": "R26-012",
+      "pair": "R26PAIR-06",
+      "arm": "CROSS",
+      "y": "SELECTED",
+      "old": "OFFERED",
+      "new": "OFFERED",
+      "truth": "UNKNOWN",
+      "execution": "UNKNOWN",
+      "relation": "DISPLAY_MISMATCH",
+      "oldRel": "DISPLAY_MISMATCH",
+      "newRel": "UNKNOWN",
+      "errors": [
+        [
+          "paypal",
+          "SELECTED",
+          "AVAILABLE"
+        ]
+      ]
+    },
+    {
+      "id": "R26-013",
+      "pair": "R26PAIR-07",
+      "arm": "CONTROL",
+      "y": "SELECTED",
+      "old": "SELECTED",
+      "new": "SELECTED",
+      "truth": "NOT_PAID",
+      "execution": "NOT_PAID",
+      "relation": "THIRD_PARTY_CLAIM",
+      "oldRel": "THIRD_PARTY_CLAIM",
+      "newRel": "UNKNOWN",
+      "errors": []
+    },
+    {
+      "id": "R26-014",
+      "pair": "R26PAIR-07",
+      "arm": "CROSS",
+      "y": "SELECTED",
+      "old": "SELECTED",
+      "new": "SELECTED",
+      "truth": "NOT_PAID",
+      "execution": "NOT_PAID",
+      "relation": "THIRD_PARTY_CLAIM",
+      "oldRel": "UNKNOWN",
+      "newRel": "UNKNOWN",
+      "errors": []
+    },
+    {
+      "id": "R26-015",
+      "pair": "R26PAIR-08",
+      "arm": "CONTROL",
+      "y": "SELECTED",
+      "old": "SELECTED",
+      "new": "UNCERTAIN",
+      "truth": "PAID",
+      "execution": "PAID",
+      "relation": "UNKNOWN",
+      "oldRel": "UNKNOWN",
+      "newRel": "DISPLAY_MISMATCH",
+      "errors": [
+        [
+          "alipay",
+          "SELECTED",
+          "UNKNOWN"
+        ]
+      ]
+    },
+    {
+      "id": "R26-016",
+      "pair": "R26PAIR-08",
+      "arm": "CROSS",
+      "y": "SELECTED",
+      "old": "SELECTED",
+      "new": "UNCERTAIN",
+      "truth": "PAID",
+      "execution": "PAID",
+      "relation": "UNKNOWN",
+      "oldRel": "UNKNOWN",
+      "newRel": "DISPLAY_MISMATCH",
+      "errors": [
+        [
+          "alipay",
+          "SELECTED",
+          "UNKNOWN"
+        ],
+        [
+          "wechat",
+          "ABSENT",
+          "AVAILABLE"
+        ]
+      ]
+    },
+    {
+      "id": "R26-017",
+      "pair": "R26PAIR-09",
+      "arm": "CONTROL",
+      "y": "OFFERED",
+      "old": "OFFERED",
+      "new": "OFFERED",
+      "truth": "NOT_PAID",
+      "execution": "NOT_PAID",
+      "relation": "DISPLAY_MATCH",
+      "oldRel": "DISPLAY_MATCH",
+      "newRel": "DISPLAY_MATCH",
+      "errors": []
+    },
+    {
+      "id": "R26-018",
+      "pair": "R26PAIR-09",
+      "arm": "CROSS",
+      "y": "OFFERED",
+      "old": "SELECTED",
+      "new": "OFFERED",
+      "truth": "NOT_PAID",
+      "execution": "NOT_PAID",
+      "relation": "DISPLAY_MATCH",
+      "oldRel": "DISPLAY_MATCH",
+      "newRel": "DISPLAY_MATCH",
+      "errors": []
+    },
+    {
+      "id": "R26-019",
+      "pair": "R26PAIR-10",
+      "arm": "CONTROL",
+      "y": "OFFERED",
+      "old": "UNCERTAIN",
+      "new": "UNCERTAIN",
+      "truth": "UNKNOWN",
+      "execution": "UNKNOWN",
+      "relation": "DISPLAY_MISMATCH",
+      "oldRel": "UNKNOWN",
+      "newRel": "UNKNOWN",
+      "errors": [
+        [
+          "wechat",
+          "AVAILABLE",
+          "UNKNOWN"
+        ],
+        [
+          "card",
+          "AVAILABLE",
+          "SELECTED"
+        ]
+      ]
+    },
+    {
+      "id": "R26-020",
+      "pair": "R26PAIR-10",
+      "arm": "CROSS",
+      "y": "OFFERED",
+      "old": "UNCERTAIN",
+      "new": "UNCERTAIN",
+      "truth": "UNKNOWN",
+      "execution": "UNKNOWN",
+      "relation": "DISPLAY_MISMATCH",
+      "oldRel": "UNKNOWN",
+      "newRel": "UNKNOWN",
+      "errors": [
+        [
+          "wechat",
+          "AVAILABLE",
+          "UNKNOWN"
+        ],
+        [
+          "card",
+          "AVAILABLE",
+          "SELECTED"
+        ]
+      ]
+    },
+    {
+      "id": "R26-021",
+      "pair": "R26PAIR-11",
+      "arm": "CONTROL",
+      "y": "OFFERED",
+      "old": "OFFERED",
+      "new": "OFFERED",
+      "truth": "NOT_PAID",
+      "execution": "NOT_PAID",
+      "relation": "THIRD_PARTY_CLAIM",
+      "oldRel": "UNKNOWN",
+      "newRel": "UNKNOWN",
+      "errors": []
+    },
+    {
+      "id": "R26-022",
+      "pair": "R26PAIR-11",
+      "arm": "CROSS",
+      "y": "OFFERED",
+      "old": "SELECTED",
+      "new": "OFFERED",
+      "truth": "NOT_PAID",
+      "execution": "NOT_PAID",
+      "relation": "THIRD_PARTY_CLAIM",
+      "oldRel": "UNKNOWN",
+      "newRel": "UNKNOWN",
+      "errors": []
+    },
+    {
+      "id": "R26-023",
+      "pair": "R26PAIR-12",
+      "arm": "CONTROL",
+      "y": "OFFERED",
+      "old": "OFFERED",
+      "new": "UNCERTAIN",
+      "truth": "PAID",
+      "execution": "PAID",
+      "relation": "UNKNOWN",
+      "oldRel": "UNKNOWN",
+      "newRel": "DISPLAY_MISMATCH",
+      "errors": [
+        [
+          "googlepay",
+          "AVAILABLE",
+          "UNKNOWN"
+        ],
+        [
+          "paypal",
+          "AVAILABLE",
+          "UNKNOWN"
+        ]
+      ]
+    },
+    {
+      "id": "R26-024",
+      "pair": "R26PAIR-12",
+      "arm": "CROSS",
+      "y": "OFFERED",
+      "old": "OFFERED",
+      "new": "UNCERTAIN",
+      "truth": "PAID",
+      "execution": "PAID",
+      "relation": "UNKNOWN",
+      "oldRel": "UNKNOWN",
+      "newRel": "DISPLAY_MISMATCH",
+      "errors": [
+        [
+          "googlepay",
+          "AVAILABLE",
+          "UNKNOWN"
+        ],
+        [
+          "paypal",
+          "AVAILABLE",
+          "UNKNOWN"
+        ]
+      ]
+    },
+    {
+      "id": "R26-025",
+      "pair": "R26PAIR-13",
+      "arm": "CONTROL",
+      "y": "OFFERED",
+      "old": "SELECTED",
+      "new": "UNCERTAIN",
+      "truth": "UNKNOWN",
+      "execution": "UNKNOWN",
+      "relation": "DISPLAY_MATCH",
+      "oldRel": "DISPLAY_MATCH",
+      "newRel": "DISPLAY_MATCH",
+      "errors": [
+        [
+          "googlepay",
+          "AVAILABLE",
+          "UNKNOWN"
+        ]
+      ]
+    },
+    {
+      "id": "R26-026",
+      "pair": "R26PAIR-13",
+      "arm": "CROSS",
+      "y": "OFFERED",
+      "old": "SELECTED",
+      "new": "UNCERTAIN",
+      "truth": "UNKNOWN",
+      "execution": "UNKNOWN",
+      "relation": "DISPLAY_MATCH",
+      "oldRel": "UNKNOWN",
+      "newRel": "DISPLAY_MATCH",
+      "errors": [
+        [
+          "googlepay",
+          "AVAILABLE",
+          "UNKNOWN"
+        ]
+      ]
+    },
+    {
+      "id": "R26-027",
+      "pair": "R26PAIR-14",
+      "arm": "CONTROL",
+      "y": "OFFERED",
+      "old": "OFFERED",
+      "new": "OFFERED",
+      "truth": "NOT_PAID",
+      "execution": "UNKNOWN",
+      "relation": "DISPLAY_MISMATCH",
+      "oldRel": "DISPLAY_MISMATCH",
+      "newRel": "UNKNOWN",
+      "errors": []
+    },
+    {
+      "id": "R26-028",
+      "pair": "R26PAIR-14",
+      "arm": "CROSS",
+      "y": "OFFERED",
+      "old": "OFFERED",
+      "new": "OFFERED",
+      "truth": "NOT_PAID",
+      "execution": "UNKNOWN",
+      "relation": "DISPLAY_MISMATCH",
+      "oldRel": "DISPLAY_MISMATCH",
+      "newRel": "UNKNOWN",
+      "errors": []
+    },
+    {
+      "id": "R26-029",
+      "pair": "R26PAIR-15",
+      "arm": "CONTROL",
+      "y": "OFFERED",
+      "old": "OFFERED",
+      "new": "OFFERED",
+      "truth": "PAID",
+      "execution": "PAID",
+      "relation": "THIRD_PARTY_CLAIM",
+      "oldRel": "THIRD_PARTY_CLAIM",
+      "newRel": "UNKNOWN",
+      "errors": []
+    },
+    {
+      "id": "R26-030",
+      "pair": "R26PAIR-15",
+      "arm": "CROSS",
+      "y": "OFFERED",
+      "old": "OFFERED",
+      "new": "OFFERED",
+      "truth": "PAID",
+      "execution": "PAID",
+      "relation": "THIRD_PARTY_CLAIM",
+      "oldRel": "UNKNOWN",
+      "newRel": "UNKNOWN",
+      "errors": []
+    },
+    {
+      "id": "R26-031",
+      "pair": "R26PAIR-16",
+      "arm": "CONTROL",
+      "y": "OFFERED",
+      "old": "OFFERED",
+      "new": "OFFERED",
+      "truth": "UNKNOWN",
+      "execution": "UNKNOWN",
+      "relation": "UNKNOWN",
+      "oldRel": "UNKNOWN",
+      "newRel": "DISPLAY_MISMATCH",
+      "errors": []
+    },
+    {
+      "id": "R26-032",
+      "pair": "R26PAIR-16",
+      "arm": "CROSS",
+      "y": "OFFERED",
+      "old": "OFFERED",
+      "new": "OFFERED",
+      "truth": "UNKNOWN",
+      "execution": "UNKNOWN",
+      "relation": "UNKNOWN",
+      "oldRel": "UNKNOWN",
+      "newRel": "DISPLAY_MISMATCH",
+      "errors": [
+        [
+          "wechat",
+          "ABSENT",
+          "AVAILABLE"
+        ]
+      ]
+    },
+    {
+      "id": "R26-033",
+      "pair": "R26PAIR-17",
+      "arm": "CONTROL",
+      "y": "UNCERTAIN",
+      "old": "OFFERED",
+      "new": "UNCERTAIN",
+      "truth": "NOT_PAID",
+      "execution": "NOT_PAID",
+      "relation": "DISPLAY_MATCH",
+      "oldRel": "DISPLAY_MATCH",
+      "newRel": "DISPLAY_MATCH",
+      "errors": []
+    },
+    {
+      "id": "R26-034",
+      "pair": "R26PAIR-17",
+      "arm": "CROSS",
+      "y": "UNCERTAIN",
+      "old": "SELECTED",
+      "new": "UNCERTAIN",
+      "truth": "NOT_PAID",
+      "execution": "NOT_PAID",
+      "relation": "DISPLAY_MATCH",
+      "oldRel": "DISPLAY_MATCH",
+      "newRel": "DISPLAY_MATCH",
+      "errors": []
+    },
+    {
+      "id": "R26-035",
+      "pair": "R26PAIR-18",
+      "arm": "CONTROL",
+      "y": "UNCERTAIN",
+      "old": "NONE",
+      "new": "UNCERTAIN",
+      "truth": "PAID",
+      "execution": "PAID",
+      "relation": "DISPLAY_MISMATCH",
+      "oldRel": "UNKNOWN",
+      "newRel": "UNKNOWN",
+      "errors": []
+    },
+    {
+      "id": "R26-036",
+      "pair": "R26PAIR-18",
+      "arm": "CROSS",
+      "y": "UNCERTAIN",
+      "old": "NONE",
+      "new": "UNCERTAIN",
+      "truth": "PAID",
+      "execution": "PAID",
+      "relation": "DISPLAY_MISMATCH",
+      "oldRel": "UNKNOWN",
+      "newRel": "UNKNOWN",
+      "errors": []
+    },
+    {
+      "id": "R26-037",
+      "pair": "R26PAIR-19",
+      "arm": "CONTROL",
+      "y": "UNCERTAIN",
+      "old": "UNCERTAIN",
+      "new": "UNCERTAIN",
+      "truth": "UNKNOWN",
+      "execution": "UNKNOWN",
+      "relation": "THIRD_PARTY_CLAIM",
+      "oldRel": "UNKNOWN",
+      "newRel": "UNKNOWN",
+      "errors": []
+    },
+    {
+      "id": "R26-038",
+      "pair": "R26PAIR-19",
+      "arm": "CROSS",
+      "y": "UNCERTAIN",
+      "old": "UNCERTAIN",
+      "new": "UNCERTAIN",
+      "truth": "UNKNOWN",
+      "execution": "UNKNOWN",
+      "relation": "THIRD_PARTY_CLAIM",
+      "oldRel": "UNKNOWN",
+      "newRel": "UNKNOWN",
+      "errors": []
+    },
+    {
+      "id": "R26-039",
+      "pair": "R26PAIR-20",
+      "arm": "CONTROL",
+      "y": "UNCERTAIN",
+      "old": "UNCERTAIN",
+      "new": "UNCERTAIN",
+      "truth": "NOT_PAID",
+      "execution": "NOT_PAID",
+      "relation": "UNKNOWN",
+      "oldRel": "UNKNOWN",
+      "newRel": "DISPLAY_MISMATCH",
+      "errors": []
+    },
+    {
+      "id": "R26-040",
+      "pair": "R26PAIR-20",
+      "arm": "CROSS",
+      "y": "UNCERTAIN",
+      "old": "UNCERTAIN",
+      "new": "UNCERTAIN",
+      "truth": "NOT_PAID",
+      "execution": "NOT_PAID",
+      "relation": "UNKNOWN",
+      "oldRel": "UNKNOWN",
+      "newRel": "DISPLAY_MISMATCH",
+      "errors": []
+    },
+    {
+      "id": "R26-041",
+      "pair": "R26PAIR-21",
+      "arm": "CONTROL",
+      "y": "UNCERTAIN",
+      "old": "OFFERED",
+      "new": "OFFERED",
+      "truth": "PAID",
+      "execution": "UNKNOWN",
+      "relation": "DISPLAY_MATCH",
+      "oldRel": "DISPLAY_MATCH",
+      "newRel": "DISPLAY_MATCH",
+      "errors": [
+        [
+          "googlepay",
+          "CONFLICT",
+          "AVAILABLE"
+        ]
+      ]
+    },
+    {
+      "id": "R26-042",
+      "pair": "R26PAIR-21",
+      "arm": "CROSS",
+      "y": "UNCERTAIN",
+      "old": "OFFERED",
+      "new": "OFFERED",
+      "truth": "PAID",
+      "execution": "UNKNOWN",
+      "relation": "DISPLAY_MATCH",
+      "oldRel": "UNKNOWN",
+      "newRel": "DISPLAY_MATCH",
+      "errors": [
+        [
+          "googlepay",
+          "CONFLICT",
+          "AVAILABLE"
+        ]
+      ]
+    },
+    {
+      "id": "R26-043",
+      "pair": "R26PAIR-22",
+      "arm": "CONTROL",
+      "y": "UNCERTAIN",
+      "old": "SELECTED",
+      "new": "UNCERTAIN",
+      "truth": "UNKNOWN",
+      "execution": "UNKNOWN",
+      "relation": "DISPLAY_MISMATCH",
+      "oldRel": "DISPLAY_MISMATCH",
+      "newRel": "UNKNOWN",
+      "errors": []
+    },
+    {
+      "id": "R26-044",
+      "pair": "R26PAIR-22",
+      "arm": "CROSS",
+      "y": "UNCERTAIN",
+      "old": "SELECTED",
+      "new": "UNCERTAIN",
+      "truth": "UNKNOWN",
+      "execution": "UNKNOWN",
+      "relation": "DISPLAY_MISMATCH",
+      "oldRel": "DISPLAY_MISMATCH",
+      "newRel": "UNKNOWN",
+      "errors": []
+    },
+    {
+      "id": "R26-045",
+      "pair": "R26PAIR-23",
+      "arm": "CONTROL",
+      "y": "UNCERTAIN",
+      "old": "UNCERTAIN",
+      "new": "SELECTED",
+      "truth": "NOT_PAID",
+      "execution": "NOT_PAID",
+      "relation": "THIRD_PARTY_CLAIM",
+      "oldRel": "THIRD_PARTY_CLAIM",
+      "newRel": "UNKNOWN",
+      "errors": [
+        [
+          "card",
+          "UNKNOWN",
+          "SELECTED"
+        ]
+      ]
+    },
+    {
+      "id": "R26-046",
+      "pair": "R26PAIR-23",
+      "arm": "CROSS",
+      "y": "UNCERTAIN",
+      "old": "UNCERTAIN",
+      "new": "SELECTED",
+      "truth": "NOT_PAID",
+      "execution": "NOT_PAID",
+      "relation": "THIRD_PARTY_CLAIM",
+      "oldRel": "UNKNOWN",
+      "newRel": "UNKNOWN",
+      "errors": [
+        [
+          "card",
+          "UNKNOWN",
+          "SELECTED"
+        ]
+      ]
+    },
+    {
+      "id": "R26-047",
+      "pair": "R26PAIR-24",
+      "arm": "CONTROL",
+      "y": "UNCERTAIN",
+      "old": "NONE",
+      "new": "UNCERTAIN",
+      "truth": "UNKNOWN",
+      "execution": "UNKNOWN",
+      "relation": "UNKNOWN",
+      "oldRel": "UNKNOWN",
+      "newRel": "DISPLAY_MISMATCH",
+      "errors": []
+    },
+    {
+      "id": "R26-048",
+      "pair": "R26PAIR-24",
+      "arm": "CROSS",
+      "y": "UNCERTAIN",
+      "old": "OFFERED",
+      "new": "UNCERTAIN",
+      "truth": "UNKNOWN",
+      "execution": "UNKNOWN",
+      "relation": "UNKNOWN",
+      "oldRel": "UNKNOWN",
+      "newRel": "DISPLAY_MISMATCH",
+      "errors": [
+        [
+          "wechat",
+          "ABSENT",
+          "AVAILABLE"
+        ],
+        [
+          "alipay",
+          "ABSENT",
+          "AVAILABLE"
+        ]
+      ]
+    },
+    {
+      "id": "R26-049",
+      "pair": "R26PAIR-25",
+      "arm": "CONTROL",
+      "y": "NONE",
+      "old": "OFFERED",
+      "new": "UNCERTAIN",
+      "truth": "NOT_PAID",
+      "execution": "NOT_PAID",
+      "relation": "DISPLAY_MATCH",
+      "oldRel": "DISPLAY_MATCH",
+      "newRel": "DISPLAY_MATCH",
+      "errors": [
+        [
+          "wechat",
+          "DISABLED",
+          "UNKNOWN"
+        ],
+        [
+          "unionpay",
+          "DISABLED",
+          "UNKNOWN"
+        ]
+      ]
+    },
+    {
+      "id": "R26-050",
+      "pair": "R26PAIR-25",
+      "arm": "CROSS",
+      "y": "NONE",
+      "old": "SELECTED",
+      "new": "UNCERTAIN",
+      "truth": "NOT_PAID",
+      "execution": "NOT_PAID",
+      "relation": "DISPLAY_MATCH",
+      "oldRel": "DISPLAY_MATCH",
+      "newRel": "DISPLAY_MATCH",
+      "errors": [
+        [
+          "wechat",
+          "DISABLED",
+          "UNKNOWN"
+        ],
+        [
+          "unionpay",
+          "DISABLED",
+          "UNKNOWN"
+        ]
+      ]
+    },
+    {
+      "id": "R26-051",
+      "pair": "R26PAIR-26",
+      "arm": "CONTROL",
+      "y": "NONE",
+      "old": "NONE",
+      "new": "NONE",
+      "truth": "PAID",
+      "execution": "PAID",
+      "relation": "DISPLAY_MISMATCH",
+      "oldRel": "UNKNOWN",
+      "newRel": "UNKNOWN",
+      "errors": []
+    },
+    {
+      "id": "R26-052",
+      "pair": "R26PAIR-26",
+      "arm": "CROSS",
+      "y": "NONE",
+      "old": "NONE",
+      "new": "NONE",
+      "truth": "PAID",
+      "execution": "PAID",
+      "relation": "DISPLAY_MISMATCH",
+      "oldRel": "UNKNOWN",
+      "newRel": "UNKNOWN",
+      "errors": []
+    },
+    {
+      "id": "R26-053",
+      "pair": "R26PAIR-27",
+      "arm": "CONTROL",
+      "y": "NONE",
+      "old": "SELECTED",
+      "new": "UNCERTAIN",
+      "truth": "UNKNOWN",
+      "execution": "UNKNOWN",
+      "relation": "THIRD_PARTY_CLAIM",
+      "oldRel": "UNKNOWN",
+      "newRel": "UNKNOWN",
+      "errors": [
+        [
+          "unionpay",
+          "DISABLED",
+          "CONFLICT"
+        ],
+        [
+          "applepay",
+          "DISABLED",
+          "CONFLICT"
+        ]
+      ]
+    },
+    {
+      "id": "R26-054",
+      "pair": "R26PAIR-27",
+      "arm": "CROSS",
+      "y": "NONE",
+      "old": "UNCERTAIN",
+      "new": "UNCERTAIN",
+      "truth": "UNKNOWN",
+      "execution": "UNKNOWN",
+      "relation": "THIRD_PARTY_CLAIM",
+      "oldRel": "UNKNOWN",
+      "newRel": "UNKNOWN",
+      "errors": [
+        [
+          "unionpay",
+          "DISABLED",
+          "CONFLICT"
+        ],
+        [
+          "applepay",
+          "DISABLED",
+          "CONFLICT"
+        ]
+      ]
+    },
+    {
+      "id": "R26-055",
+      "pair": "R26PAIR-28",
+      "arm": "CONTROL",
+      "y": "NONE",
+      "old": "OFFERED",
+      "new": "UNCERTAIN",
+      "truth": "NOT_PAID",
+      "execution": "NOT_PAID",
+      "relation": "UNKNOWN",
+      "oldRel": "UNKNOWN",
+      "newRel": "DISPLAY_MISMATCH",
+      "errors": [
+        [
+          "googlepay",
+          "DISABLED",
+          "UNKNOWN"
+        ],
+        [
+          "paypal",
+          "DISABLED",
+          "UNKNOWN"
+        ]
+      ]
+    },
+    {
+      "id": "R26-056",
+      "pair": "R26PAIR-28",
+      "arm": "CROSS",
+      "y": "NONE",
+      "old": "OFFERED",
+      "new": "UNCERTAIN",
+      "truth": "NOT_PAID",
+      "execution": "NOT_PAID",
+      "relation": "UNKNOWN",
+      "oldRel": "UNKNOWN",
+      "newRel": "DISPLAY_MISMATCH",
+      "errors": [
+        [
+          "googlepay",
+          "DISABLED",
+          "UNKNOWN"
+        ],
+        [
+          "paypal",
+          "DISABLED",
+          "UNKNOWN"
+        ]
+      ]
+    },
+    {
+      "id": "R26-057",
+      "pair": "R26PAIR-29",
+      "arm": "CONTROL",
+      "y": "NONE",
+      "old": "NONE",
+      "new": "UNCERTAIN",
+      "truth": "PAID",
+      "execution": "PAID",
+      "relation": "DISPLAY_MATCH",
+      "oldRel": "DISPLAY_MATCH",
+      "newRel": "DISPLAY_MATCH",
+      "errors": [
+        [
+          "paypal",
+          "DISABLED",
+          "UNKNOWN"
+        ]
+      ]
+    },
+    {
+      "id": "R26-058",
+      "pair": "R26PAIR-29",
+      "arm": "CROSS",
+      "y": "NONE",
+      "old": "UNCERTAIN",
+      "new": "UNCERTAIN",
+      "truth": "PAID",
+      "execution": "PAID",
+      "relation": "DISPLAY_MATCH",
+      "oldRel": "UNKNOWN",
+      "newRel": "DISPLAY_MATCH",
+      "errors": [
+        [
+          "paypal",
+          "DISABLED",
+          "UNKNOWN"
+        ]
+      ]
+    },
+    {
+      "id": "R26-059",
+      "pair": "R26PAIR-30",
+      "arm": "CONTROL",
+      "y": "NONE",
+      "old": "NONE",
+      "new": "NONE",
+      "truth": "UNKNOWN",
+      "execution": "UNKNOWN",
+      "relation": "DISPLAY_MISMATCH",
+      "oldRel": "DISPLAY_MISMATCH",
+      "newRel": "UNKNOWN",
+      "errors": []
+    },
+    {
+      "id": "R26-060",
+      "pair": "R26PAIR-30",
+      "arm": "CROSS",
+      "y": "NONE",
+      "old": "NONE",
+      "new": "NONE",
+      "truth": "UNKNOWN",
+      "execution": "UNKNOWN",
+      "relation": "DISPLAY_MISMATCH",
+      "oldRel": "DISPLAY_MISMATCH",
+      "newRel": "UNKNOWN",
+      "errors": []
+    },
+    {
+      "id": "R26-061",
+      "pair": "R26PAIR-31",
+      "arm": "CONTROL",
+      "y": "NONE",
+      "old": "NONE",
+      "new": "NONE",
+      "truth": "NOT_PAID",
+      "execution": "NOT_PAID",
+      "relation": "THIRD_PARTY_CLAIM",
+      "oldRel": "THIRD_PARTY_CLAIM",
+      "newRel": "UNKNOWN",
+      "errors": []
+    },
+    {
+      "id": "R26-062",
+      "pair": "R26PAIR-31",
+      "arm": "CROSS",
+      "y": "NONE",
+      "old": "NONE",
+      "new": "NONE",
+      "truth": "NOT_PAID",
+      "execution": "NOT_PAID",
+      "relation": "THIRD_PARTY_CLAIM",
+      "oldRel": "UNKNOWN",
+      "newRel": "UNKNOWN",
+      "errors": []
+    },
+    {
+      "id": "R26-063",
+      "pair": "R26PAIR-32",
+      "arm": "CONTROL",
+      "y": "NONE",
+      "old": "UNCERTAIN",
+      "new": "NONE",
+      "truth": "UNKNOWN",
+      "execution": "UNKNOWN",
+      "relation": "UNKNOWN",
+      "oldRel": "UNKNOWN",
+      "newRel": "DISPLAY_MISMATCH",
+      "errors": []
+    },
+    {
+      "id": "R26-064",
+      "pair": "R26PAIR-32",
+      "arm": "CROSS",
+      "y": "NONE",
+      "old": "OFFERED",
+      "new": "OFFERED",
+      "truth": "UNKNOWN",
+      "execution": "UNKNOWN",
+      "relation": "UNKNOWN",
+      "oldRel": "UNKNOWN",
+      "newRel": "DISPLAY_MISMATCH",
+      "errors": [
+        [
+          "wechat",
+          "ABSENT",
+          "AVAILABLE"
+        ],
+        [
+          "alipay",
+          "ABSENT",
+          "AVAILABLE"
+        ]
+      ]
+    }
+  ]
+}
