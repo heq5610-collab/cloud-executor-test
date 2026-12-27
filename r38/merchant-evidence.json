@@ -1,0 +1,276 @@
+{
+  "scope": "2026-12-27 上海时间。投诉原文仅作去标识事实索引。金额为涉诉额。所有日期区分发布日期、投诉发起、档案分配和付款。缺失项一律不推定。",
+  "target": [
+    {
+      "id": "17402534798",
+      "url": "https://tousu.sina.com.cn/complaint/view/17402534798?sld=ed2c1ed108ffe429f14bb8e53948e857",
+      "grade": "C",
+      "posted": "2026-10-28 06:39:30",
+      "assigned": "2026-10-28 09:39:55",
+      "complaintProfile": "1005231",
+      "amountClaimCNY": 67,
+      "limit": "约6时为用户自述场景，付费送礼、联系方式和见面承诺。未见渠道和逐笔收款。",
+      "flags": {
+        "sourceKind": "COMPLAINT",
+        "samePayment": null,
+        "event": "COMPLAINT",
+        "paidOn": null,
+        "channel": "UNKNOWN",
+        "amountBasis": "CLAIM_TOTAL",
+        "productBound": null,
+        "role": "COMPLAINT_PROFILE",
+        "hasMerchantName": null,
+        "subMerchantBound": null,
+        "contractBound": null,
+        "agencyMandateBound": null,
+        "checkoutHostBound": null,
+        "conflict": null
+      },
+      "assessment": {
+        "merchant": "UNKNOWN",
+        "inWindow": null,
+        "contract": "UNKNOWN",
+        "entrustedCollection": "UNKNOWN",
+        "billingHost": "UNKNOWN",
+        "ultimateBeneficiary": "UNKNOWN",
+        "fraudVerdict": "UNKNOWN",
+        "paymentClearance": false,
+        "missing": [
+          "source",
+          "samePayment",
+          "successfulPayment",
+          "paymentDay",
+          "channel",
+          "singlePaidAmount",
+          "product",
+          "merchantLegalName",
+          "merchantRole",
+          "conflictCheck"
+        ]
+      }
+    },
+    {
+      "id": "17403544812",
+      "url": "https://gd.tousu.sina.com.cn/complaint/view/17403544812/?sld=7fdde2e12d36495a058287717256eb61",
+      "grade": "C",
+      "posted": "2026-12-15 22:44:58",
+      "assigned": "2026-12-15 22:58:48",
+      "complaintProfile": "1005231",
+      "amountClaimCNY": 475,
+      "limit": "标题指聊天诱导充值，发起节点之后直接进入声明。不能用搜索摘要填补时间或承诺。",
+      "flags": {
+        "sourceKind": "COMPLAINT",
+        "samePayment": null,
+        "event": "COMPLAINT",
+        "paidOn": null,
+        "channel": "UNKNOWN",
+        "amountBasis": "CLAIM_TOTAL",
+        "productBound": null,
+        "role": "COMPLAINT_PROFILE",
+        "hasMerchantName": null,
+        "subMerchantBound": null,
+        "contractBound": null,
+        "agencyMandateBound": null,
+        "checkoutHostBound": null,
+        "conflict": null
+      },
+      "assessment": {
+        "merchant": "UNKNOWN",
+        "inWindow": null,
+        "contract": "UNKNOWN",
+        "entrustedCollection": "UNKNOWN",
+        "billingHost": "UNKNOWN",
+        "ultimateBeneficiary": "UNKNOWN",
+        "fraudVerdict": "UNKNOWN",
+        "paymentClearance": false,
+        "missing": [
+          "source",
+          "samePayment",
+          "successfulPayment",
+          "paymentDay",
+          "channel",
+          "singlePaidAmount",
+          "product",
+          "merchantLegalName",
+          "merchantRole",
+          "conflictCheck"
+        ]
+      }
+    }
+  ],
+  "profile": {
+    "display": "甜丸APP",
+    "url": "https://gd.tousu.sina.com.cn/company/view/?couid=1005231",
+    "role": "黑猫站内分配档案",
+    "via": "从两投诉原页的投诉对象链接独立进入。当前原始页面的商家投诉统计字段未渲染，不采用全站页脚数据。该键不是支付商户号、企业信用代码或软件唯一标识。"
+  },
+  "historical": [
+    {
+      "id": "17398877190",
+      "url": "https://tousu.sina.com.cn/complaint/view/17398877190?sld=f1f6043e96fe2354bd967c435869c3c5",
+      "grade": "C",
+      "posted": "2026-06-22 18:12",
+      "assigned": null,
+      "complaintProfile": "UNKNOWN",
+      "amountClaimCNY": 351,
+      "limit": "题名指向源飞，投诉人称六笔共351元。未核实支付商户，不能视为六个已证交易。",
+      "flags": {
+        "sourceKind": "COMPLAINT",
+        "samePayment": null,
+        "event": "COMPLAINT",
+        "paidOn": null,
+        "channel": "UNKNOWN",
+        "amountBasis": "CLAIM_TOTAL",
+        "productBound": null,
+        "role": "COMPLAINT_PROFILE",
+        "hasMerchantName": null,
+        "subMerchantBound": null,
+        "contractBound": null,
+        "agencyMandateBound": null,
+        "checkoutHostBound": null,
+        "conflict": null
+      },
+      "assessment": {
+        "merchant": "UNKNOWN",
+        "inWindow": null,
+        "contract": "UNKNOWN",
+        "entrustedCollection": "UNKNOWN",
+        "billingHost": "UNKNOWN",
+        "ultimateBeneficiary": "UNKNOWN",
+        "fraudVerdict": "UNKNOWN",
+        "paymentClearance": false,
+        "missing": [
+          "source",
+          "samePayment",
+          "successfulPayment",
+          "paymentDay",
+          "channel",
+          "singlePaidAmount",
+          "product",
+          "merchantLegalName",
+          "merchantRole",
+          "conflictCheck"
+        ]
+      }
+    },
+    {
+      "id": "17399682201",
+      "url": "https://tousu.sina.com.cn/complaint/view/17399682201?sld=d605c8ad26e3bb4a80fa592269b6a0a1",
+      "grade": "C",
+      "posted": "2026-07-12 11:46",
+      "assigned": null,
+      "complaintProfile": "UNKNOWN",
+      "amountClaimCNY": 6463.42,
+      "limit": "投诉人称7月11日下载，称运营方为宿迁齐悦，称持有凭据，当前公开文字无法独立核对。",
+      "flags": {
+        "sourceKind": "COMPLAINT",
+        "samePayment": null,
+        "event": "COMPLAINT",
+        "paidOn": null,
+        "channel": "UNKNOWN",
+        "amountBasis": "CLAIM_TOTAL",
+        "productBound": null,
+        "role": "COMPLAINT_PROFILE",
+        "hasMerchantName": null,
+        "subMerchantBound": null,
+        "contractBound": null,
+        "agencyMandateBound": null,
+        "checkoutHostBound": null,
+        "conflict": null
+      },
+      "assessment": {
+        "merchant": "UNKNOWN",
+        "inWindow": null,
+        "contract": "UNKNOWN",
+        "entrustedCollection": "UNKNOWN",
+        "billingHost": "UNKNOWN",
+        "ultimateBeneficiary": "UNKNOWN",
+        "fraudVerdict": "UNKNOWN",
+        "paymentClearance": false,
+        "missing": [
+          "source",
+          "samePayment",
+          "successfulPayment",
+          "paymentDay",
+          "channel",
+          "singlePaidAmount",
+          "product",
+          "merchantLegalName",
+          "merchantRole",
+          "conflictCheck"
+        ]
+      }
+    }
+  ],
+  "entities": [
+    {
+      "name": "宿迁时讯网络科技有限公司",
+      "source": "https://jsca.miit.gov.cn/ztzl/xzzfhxzcfdxyxxgs/shgs/xzxkgs/art/2026/art_eaf5d52eff464dfc94a74f5c3d3cd67f.html",
+      "published": "2026-07-01",
+      "locator": "第4批第124项",
+      "fact": "苏B2-20251534，信息服务业务（仅限互联网信息服务），全国",
+      "grade": "A",
+      "linkToOrders": "UNKNOWN"
+    },
+    {
+      "name": "宿迁泽迈科技有限公司",
+      "source": "https://jsca.miit.gov.cn/ztzl/xzzfhxzcfdxyxxgs/shgs/xzxkgs/art/2026/art_98e8945d02f24df1900e6969e0bdbf27.html",
+      "published": "2026-07-01",
+      "locator": "第5批第203项",
+      "fact": "苏B2-20261720，信息服务业务（仅限互联网信息服务），全国",
+      "grade": "A",
+      "linkToOrders": "UNKNOWN"
+    }
+  ],
+  "sameInterview": {
+    "first": "https://www.ctdsb.net/c1716_202603/2686286.html",
+    "date": "2026-03-14",
+    "second": "https://news.e23.cn/guonei/2026-03-15/2026031500015.html",
+    "date2": "2026-03-15",
+    "oldRow": "R37 M1",
+    "fact": "同一采访稿提到2月同名App和宿迁时讯，未给投诉所涉订单。只算原有采访一条。"
+  },
+  "reference": [
+    {
+      "url": "https://pay.wechatpay.cn/doc/v3/merchant/4013071246",
+      "locator": "交易时间、商户号、特约商户号、交易状态字段",
+      "use": "区分付款成功与发起退款的时间，商户号与特约商户号分开。仅作微信支付字段对照。"
+    },
+    {
+      "url": "https://pay.wechatpay.cn/doc/v3/partner/4012760520",
+      "locator": "sp_mchid、sub_mchid",
+      "use": "服务商与子商户不得互换。本轮未查询任何订单，未将投诉渠道推定为微信。"
+    }
+  ],
+  "exclusions": {
+    "prefix": "https://tousu.sina.com.cn/complaint/view/",
+    "suffixes": [
+      "17403590380",
+      "17403635475",
+      "17403637144",
+      "17403637203",
+      "17403505038",
+      "17402808086",
+      "17402738568"
+    ],
+    "result": "七个滚动索引命中的无参数链接逐个打开均显示页面不存在，未算独立投诉。仅指本次可见页面，不能推断投诉被删除或从未存在。"
+  },
+  "links": {
+    "originalPackage": "com.shihao.sweet",
+    "oldStoreRows": "r37/evidence.json#S1,S2,S3",
+    "storeLabelOnly": "苏ICP备2026018280号-3A",
+    "privacyHostOnly": "h5[.]sqqy168[.]com",
+    "checkoutHost": "UNKNOWN",
+    "paymentChannel": "UNKNOWN",
+    "trueMerchant": "UNKNOWN",
+    "agreementParty": "UNKNOWN",
+    "agencyMandate": "UNKNOWN",
+    "beneficiary": "UNKNOWN",
+    "registeredNameChange": "UNKNOWN",
+    "officialFraudRuling": "UNKNOWN",
+    "listStatus": "UNKNOWN",
+    "currentPayments": "UNKNOWN",
+    "recurring": "UNKNOWN"
+  },
+  "limits": "两条C级不升级。未取得工商变更、APP备案变更原件、同版本会员合同或同笔公开支付凭据。未核到当前交易的独立官方定性。无新增可确认或可清除的主机。"
+}
