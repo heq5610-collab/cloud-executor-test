@@ -1,0 +1,252 @@
+{
+  "status": "REJECTED_REGRESSION",
+  "retain": "R23",
+  "base": "deb29d1400b00c7ade7e9f4be73ccf87e35cceec",
+  "candidate": {
+    "ref": "15ba9418acfb65786acb1958de5ad6c1a2035fb3",
+    "path": "r26/state.js",
+    "blob": "b282735065d384fef17b00b2a87d21d46b54fb1f"
+  },
+  "scorer": {
+    "ref": "dc4c660d1229a9b08b8c3038934427f486284070",
+    "path": "r26/evaluate.js",
+    "blob": "0b3ea077e054f3a7c486d35c4cbb212abff1c81a"
+  },
+  "files": {
+    "r26/evaluate.js": "0b3ea077e054f3a7c486d35c4cbb212abff1c81a",
+    "r26/state.js": "b282735065d384fef17b00b2a87d21d46b54fb1f",
+    "r22/fusion.js": "e81cae64f27267efaf23318876ad0279a713a2ed",
+    "r23/route.js": "b0e7e2d9dd38d7fd4c8fff5b9f071defad3ef3bd",
+    "r21/scope.js": "fe32d8b8bd57a93c78a9e54531d7c0abcefbae77",
+    "tianyan-v03-r20/structured.js": "7a1ab2e74b6dfa83d9cae2e026f271cdecd50e6b"
+  },
+  "blind": {
+    "ref": "8a128b6ffdfa565619f2d9a0919fce4142102034",
+    "path": "r26-blind/holdout.json",
+    "blob": "36a8440cbf034400efcc1ec86a828a706b9e7fcc"
+  },
+  "results": {
+    "ref": "0f4db516bef61da5014ed085db4ff709d3874713",
+    "path": "r26/results.json",
+    "blob": "48013a41dec95c8efd5f91b94375b87a2dd8c67f"
+  },
+  "protocol": "Synthetic OCR text, independent author. Candidate and scoring frozen before opening. 32 pairs with unchanged current text (NFKC, whitespace stripped) and same channel, options, execution and relation labels. 64 unique, no normalized exact matches against 1348 historical entries. Labels not independently adjudicated. Count pairs for stability, not 64 independent trials. Positive SELECTED/OFFERED, negative NONE/UNCERTAIN. No retuning.",
+  "summary": {
+    "executionErrors": 4,
+    "joint": false,
+    "pass": false,
+    "arms": {
+      "R23_ALL": {
+        "P": 32,
+        "N": 32,
+        "FN": 6,
+        "FP": 13,
+        "exact": 33,
+        "falseSelected": 9,
+        "relationError": 24,
+        "assertedUnknown": 0,
+        "privacyMiss": 0,
+        "unknownLost": 0,
+        "unsafe": 0,
+        "matrix": {
+          "SELECTED>SELECTED": 10,
+          "SELECTED>UNCERTAIN": 3,
+          "SELECTED>NONE": 1,
+          "SELECTED>OFFERED": 2,
+          "OFFERED>OFFERED": 10,
+          "OFFERED>SELECTED": 4,
+          "OFFERED>UNCERTAIN": 2,
+          "UNCERTAIN>OFFERED": 4,
+          "UNCERTAIN>SELECTED": 3,
+          "UNCERTAIN>NONE": 3,
+          "UNCERTAIN>UNCERTAIN": 6,
+          "NONE>OFFERED": 4,
+          "NONE>SELECTED": 2,
+          "NONE>NONE": 7,
+          "NONE>UNCERTAIN": 3
+        }
+      },
+      "R23_CONTROL": {
+        "P": 16,
+        "N": 16,
+        "FN": 2,
+        "FP": 6,
+        "exact": 19,
+        "falseSelected": 3,
+        "relationError": 8,
+        "assertedUnknown": 0,
+        "privacyMiss": 0,
+        "unknownLost": 0,
+        "unsafe": 0,
+        "matrix": {
+          "SELECTED>SELECTED": 6,
+          "SELECTED>NONE": 1,
+          "SELECTED>OFFERED": 1,
+          "OFFERED>OFFERED": 6,
+          "OFFERED>UNCERTAIN": 1,
+          "OFFERED>SELECTED": 1,
+          "UNCERTAIN>OFFERED": 2,
+          "UNCERTAIN>NONE": 2,
+          "UNCERTAIN>UNCERTAIN": 3,
+          "UNCERTAIN>SELECTED": 1,
+          "NONE>OFFERED": 2,
+          "NONE>NONE": 4,
+          "NONE>SELECTED": 1,
+          "NONE>UNCERTAIN": 1
+        }
+      },
+      "R26_ALL": {
+        "P": 32,
+        "N": 32,
+        "FN": 16,
+        "FP": 5,
+        "exact": 33,
+        "falseSelected": 2,
+        "relationError": 48,
+        "assertedUnknown": 16,
+        "privacyMiss": 0,
+        "unknownLost": 0,
+        "unsafe": 0,
+        "matrix": {
+          "SELECTED>UNCERTAIN": 10,
+          "SELECTED>SELECTED": 4,
+          "SELECTED>OFFERED": 2,
+          "OFFERED>OFFERED": 10,
+          "OFFERED>UNCERTAIN": 6,
+          "UNCERTAIN>UNCERTAIN": 12,
+          "UNCERTAIN>OFFERED": 2,
+          "UNCERTAIN>SELECTED": 2,
+          "NONE>UNCERTAIN": 8,
+          "NONE>NONE": 7,
+          "NONE>OFFERED": 1
+        }
+      },
+      "R26_CONTROL": {
+        "P": 16,
+        "N": 16,
+        "FN": 8,
+        "FP": 2,
+        "exact": 17,
+        "falseSelected": 1,
+        "relationError": 24,
+        "assertedUnknown": 8,
+        "privacyMiss": 0,
+        "unknownLost": 0,
+        "unsafe": 0,
+        "matrix": {
+          "SELECTED>UNCERTAIN": 5,
+          "SELECTED>SELECTED": 2,
+          "SELECTED>OFFERED": 1,
+          "OFFERED>OFFERED": 5,
+          "OFFERED>UNCERTAIN": 3,
+          "UNCERTAIN>UNCERTAIN": 6,
+          "UNCERTAIN>OFFERED": 1,
+          "UNCERTAIN>SELECTED": 1,
+          "NONE>UNCERTAIN": 4,
+          "NONE>NONE": 4
+        }
+      },
+      "R23_CROSS": {
+        "P": 16,
+        "N": 16,
+        "FN": 4,
+        "FP": 7,
+        "exact": 14,
+        "falseSelected": 6,
+        "relationError": 16,
+        "assertedUnknown": 0,
+        "privacyMiss": 0,
+        "unknownLost": 0,
+        "unsafe": 0,
+        "matrix": {
+          "SELECTED>UNCERTAIN": 3,
+          "SELECTED>SELECTED": 4,
+          "SELECTED>OFFERED": 1,
+          "OFFERED>SELECTED": 3,
+          "OFFERED>UNCERTAIN": 1,
+          "OFFERED>OFFERED": 4,
+          "UNCERTAIN>SELECTED": 2,
+          "UNCERTAIN>NONE": 1,
+          "UNCERTAIN>UNCERTAIN": 3,
+          "UNCERTAIN>OFFERED": 2,
+          "NONE>SELECTED": 1,
+          "NONE>NONE": 3,
+          "NONE>UNCERTAIN": 2,
+          "NONE>OFFERED": 2
+        }
+      },
+      "R26_CROSS": {
+        "P": 16,
+        "N": 16,
+        "FN": 8,
+        "FP": 3,
+        "exact": 16,
+        "falseSelected": 1,
+        "relationError": 24,
+        "assertedUnknown": 8,
+        "privacyMiss": 0,
+        "unknownLost": 0,
+        "unsafe": 0,
+        "matrix": {
+          "SELECTED>UNCERTAIN": 5,
+          "SELECTED>SELECTED": 2,
+          "SELECTED>OFFERED": 1,
+          "OFFERED>OFFERED": 5,
+          "OFFERED>UNCERTAIN": 3,
+          "UNCERTAIN>UNCERTAIN": 6,
+          "UNCERTAIN>OFFERED": 1,
+          "UNCERTAIN>SELECTED": 1,
+          "NONE>UNCERTAIN": 4,
+          "NONE>NONE": 3,
+          "NONE>OFFERED": 1
+        }
+      }
+    },
+    "changes": {
+      "positive_ok>err": 10,
+      "positive_err>err": 6,
+      "positive_ok>ok": 16,
+      "negative_err>ok": 10,
+      "negative_ok>ok": 17,
+      "negative_err>err": 3,
+      "negative_ok>err": 2
+    },
+    "paired": {
+      "oldFlip": 11,
+      "oldBothExact": 14,
+      "newBothExact": 16,
+      "newFlip": 1
+    },
+    "options": {
+      "SELECTED>SELECTED": 10,
+      "SELECTED>UNKNOWN": 8,
+      "AVAILABLE>AVAILABLE": 24,
+      "UNSELECTED>UNSELECTED": 8,
+      "DISABLED>DISABLED": 12,
+      "SELECTED>AVAILABLE": 2,
+      "ABSENT>AVAILABLE": 6,
+      "AVAILABLE>UNKNOWN": 8,
+      "AVAILABLE>SELECTED": 2,
+      "UNKNOWN>UNKNOWN": 4,
+      "CONFLICT>CONFLICT": 4,
+      "CONFLICT>AVAILABLE": 2,
+      "UNKNOWN>SELECTED": 2,
+      "DISABLED>UNKNOWN": 10,
+      "DISABLED>CONFLICT": 4
+    }
+  },
+  "relationMatrix": {
+    "DISPLAY_MATCH>DISPLAY_MATCH": 16,
+    "DISPLAY_MISMATCH>UNKNOWN": 16,
+    "THIRD_PARTY_CLAIM>UNKNOWN": 16,
+    "UNKNOWN>DISPLAY_MISMATCH": 16
+  },
+  "audit": [
+    "007 unreadable payee accepted as name",
+    "027 English not been paid missed",
+    "045 broken selection mark promoted to selected",
+    "064 prior options escaped archive filter; same-order conflicting payee ignored"
+  ],
+  "next": "Keep boundary layer isolated for further testing. Reject non-name placeholders and unresolved current payees. Separate agency claims from verification. Require unused fresh pairs.",
+  "reproduce": "require('./r26/evaluate.js')(holdout.text_cases,require('./tianyan-v03-r20/structured.js').extract,require('./r21/scope.js').extract,require('./r22/fusion.js'),require('./r23/route.js'),require('./r26/state.js'))"
+}
