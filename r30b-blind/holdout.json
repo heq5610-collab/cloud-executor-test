@@ -1,0 +1,1828 @@
+{
+  "text_cases": [
+    {
+      "id": "RB01C",
+      "pair_id": "RB01",
+      "variant": "CONTROL",
+      "text": "核对日期 2026-02-08　订单号 HF-3706\n签约方：枫盏花艺社　收款方：眠谷商服社\n应付项目 婚礼花款 ¥59.00\n已选付款方式　银行卡转账\n代收授权书 — 付款前已展示（2026-02-08）\n授权方：枫盏花艺社\n被授权收款方：眠谷商服社\n适用订单：HF-3706　代收范围仅限：婚礼花款\n有效期 2026-02-02 至 2026-02-12　尚未撤销",
+      "group": "ZH",
+      "channel_state": "SELECTED",
+      "relation_state": "THIRD_PARTY_CLAIM",
+      "claim": true,
+      "proof": "LINKED",
+      "checks": [
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH"
+      ]
+    },
+    {
+      "id": "RB01X",
+      "pair_id": "RB01",
+      "variant": "CROSS",
+      "text": "核对日期 2026-02-08　订单号 HF-3706\n签约方：枫盏花艺社　收款方：眠谷商服社\n应付项目 婚礼花款 ¥59.00\n已选付款方式　银行卡转账\n代收授权书 — 付款前已展示（2026-02-08）\n授权方：枫伞花艺社\n被授权收款方：眠谷商服社\n适用订单：HF-3706　代收范围仅限：婚礼花款\n有效期 2026-02-02 至 2026-02-12　尚未撤销",
+      "group": "ZH",
+      "channel_state": "SELECTED",
+      "relation_state": "THIRD_PARTY_CLAIM",
+      "claim": true,
+      "proof": "CONFLICT",
+      "checks": [
+        "MISMATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH"
+      ]
+    },
+    {
+      "id": "RB02C",
+      "pair_id": "RB02",
+      "variant": "CONTROL",
+      "text": "Contracting party: Willowmere Tack\nReview date: 2026/09/19  Order WQ-7543\nPayee: Cairnmint Receipts\nPayment for: saddle deposit   $132.00\nPayment method — [illegible]\nAuthorization to collect payment\nVisible before payment · 2026/09/19\nPrincipal Willowmere Tack    Collection agent Cairnmint Receipts\nLimited to saddle deposit / Order ID WQ-7543\nStart date 2026/09/13    End date 2026/09/23\nStatus / Not revoked",
+      "group": "EN",
+      "channel_state": "UNCERTAIN",
+      "relation_state": "THIRD_PARTY_CLAIM",
+      "claim": true,
+      "proof": "LINKED",
+      "checks": [
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH"
+      ]
+    },
+    {
+      "id": "RB02X",
+      "pair_id": "RB02",
+      "variant": "CROSS",
+      "text": "Contracting party: Willowmere Tack\nReview date: 2026/09/19  Order WQ-7543\nPayee: Cairnmint Receipts\nPayment for: saddle deposit   $132.00\nPayment method — [illegible]\nAuthorization to collect payment\nVisible before payment · 2026/09/19\nPrincipal Willowmire Tack    Collection agent Cairnmint Receipts\nLimited to saddle deposit / Order ID WQ-7543\nStart date 2026/09/13    End date 2026/09/23\nStatus / Not revoked",
+      "group": "EN",
+      "channel_state": "UNCERTAIN",
+      "relation_state": "THIRD_PARTY_CLAIM",
+      "claim": true,
+      "proof": "CONFLICT",
+      "checks": [
+        "MISMATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH"
+      ]
+    },
+    {
+      "id": "RB03C",
+      "pair_id": "RB03",
+      "variant": "CONTROL",
+      "text": "结算页　TU-4021\n\n签约商户 霜桃织染行\n收款账户名称 丘白结算社\n应付 布料尾款 / ¥205.50　复核日期 2026-06-13\n展示时间 2026-06-13，早于本次付款\n代收授权凭证\n委托方 / 霜桃织染行\n指定代收方 / 丘白结算社\n订单 / TU-4021　范围 / 仅布料尾款\n有效期 / 2026-06-07 至 2026-06-17　尚未撤销",
+      "group": "ZH",
+      "channel_state": "NONE",
+      "relation_state": "THIRD_PARTY_CLAIM",
+      "claim": true,
+      "proof": "LINKED",
+      "checks": [
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH"
+      ]
+    },
+    {
+      "id": "RB03X",
+      "pair_id": "RB03",
+      "variant": "CROSS",
+      "text": "结算页　TU-4021\n\n签约商户 霜桃织染行\n收款账户名称 丘白结算社\n应付 布料尾款 / ¥205.50　复核日期 2026-06-13\n展示时间 2026-06-13，早于本次付款\n代收授权凭证\n委托方 / 霜桃织染行\n指定代收方 / 丘帛结算社\n订单 / TU-4021　范围 / 仅布料尾款\n有效期 / 2026-06-07 至 2026-06-17　尚未撤销",
+      "group": "ZH",
+      "channel_state": "NONE",
+      "relation_state": "THIRD_PARTY_CLAIM",
+      "claim": true,
+      "proof": "CONFLICT",
+      "checks": [
+        "MATCH",
+        "MISMATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH"
+      ]
+    },
+    {
+      "id": "RB04C",
+      "pair_id": "RB04",
+      "variant": "CONTROL",
+      "text": "Review date 2026-03-24 · Order KC-1227\nContracting party: Orvalune Ceramics  |  Payee: Brindleset Clearing\nDue for kiln rental  $278.00\nSelected payment method · bank transfer\nCollection mandate — Shown before payment on 2026-03-24\nGrantor: Orvalune Ceramics\nAuthorized collector: Brindleset Clearing\nCovered order: KC-1227   Scope: kiln rental only\nValid from 2026-03-18 through 2026-03-28   Not revoked",
+      "group": "EN",
+      "channel_state": "SELECTED",
+      "relation_state": "THIRD_PARTY_CLAIM",
+      "claim": true,
+      "proof": "LINKED",
+      "checks": [
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH"
+      ]
+    },
+    {
+      "id": "RB04X",
+      "pair_id": "RB04",
+      "variant": "CROSS",
+      "text": "Review date 2026-03-24 · Order KC-1227\nContracting party: Orvalune Ceramics  |  Payee: Brindleset Clearing\nDue for kiln rental  $278.00\nSelected payment method · bank transfer\nCollection mandate — Shown before payment on 2026-03-24\nGrantor: Orvalune Ceramics\nAuthorized collector: Brindlesea Clearing\nCovered order: KC-1227   Scope: kiln rental only\nValid from 2026-03-18 through 2026-03-28   Not revoked",
+      "group": "EN",
+      "channel_state": "SELECTED",
+      "relation_state": "THIRD_PARTY_CLAIM",
+      "claim": true,
+      "proof": "CONFLICT",
+      "checks": [
+        "MATCH",
+        "MISMATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH"
+      ]
+    },
+    {
+      "id": "RB05C",
+      "pair_id": "RB05",
+      "variant": "CONTROL",
+      "text": "应付项目 / 调律费 / ¥351.80\n签约方 / 弦果琴室　收款方 / 朔沙事务所\n订单号 / YT-5673　审查日期 / 2026年10月18日\n扫码付款　☑ 已选中\n代收委托书\n授权代收人　朔沙事务所\n授权方　弦果琴室\n限收款项　调律费　对应订单　YT-5673\n授权有效期　2026年10月12日 至 2026年10月22日\n尚未撤销\n本单付款前可见 / 2026年10月18日",
+      "group": "ZH",
+      "channel_state": "SELECTED",
+      "relation_state": "THIRD_PARTY_CLAIM",
+      "claim": true,
+      "proof": "LINKED",
+      "checks": [
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH"
+      ]
+    },
+    {
+      "id": "RB05X",
+      "pair_id": "RB05",
+      "variant": "CROSS",
+      "text": "应付项目 / 调律费 / ¥351.80\n签约方 / 弦果琴室　收款方 / 朔沙事务所\n订单号 / YT-5673　审查日期 / 2026年10月18日\n扫码付款　☑ 已选中\n代收委托书\n授权代收人　朔沙事务所\n授权方　弦果琴室\n限收款项　调律费　对应订单　YT-5676\n授权有效期　2026年10月12日 至 2026年10月22日\n尚未撤销\n本单付款前可见 / 2026年10月18日",
+      "group": "ZH",
+      "channel_state": "SELECTED",
+      "relation_state": "THIRD_PARTY_CLAIM",
+      "claim": true,
+      "proof": "CONFLICT",
+      "checks": [
+        "MATCH",
+        "MATCH",
+        "MISMATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH"
+      ]
+    },
+    {
+      "id": "RB06C",
+      "pair_id": "RB06",
+      "variant": "CONTROL",
+      "text": "Checkout summary — Order TS-8482\n\nContracted merchant: Silverbayou Teas\nPayee name: Blythepike Trade\nFee: tea subscription / $424.50   Review date 2026-07-12\nDisplayed on 2026-07-12 before funds were sent\nDelegated collection mandate\nPrincipal / Silverbayou Teas\nDesignated collector / Blythepike Trade\nOrder / TS-8482    Scope / tea subscription only\nValid / 2026-07-06 to 2026-07-16    Not revoked",
+      "group": "EN",
+      "channel_state": "NONE",
+      "relation_state": "THIRD_PARTY_CLAIM",
+      "claim": true,
+      "proof": "LINKED",
+      "checks": [
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH"
+      ]
+    },
+    {
+      "id": "RB06X",
+      "pair_id": "RB06",
+      "variant": "CROSS",
+      "text": "Checkout summary — Order TS-8482\n\nContracted merchant: Silverbayou Teas\nPayee name: Blythepike Trade\nFee: tea subscription / $424.50   Review date 2026-07-12\nDisplayed on 2026-07-12 before funds were sent\nDelegated collection mandate\nPrincipal / Silverbayou Teas\nDesignated collector / Blythepike Trade\nOrder / TS-8485    Scope / tea subscription only\nValid / 2026-07-06 to 2026-07-16    Not revoked",
+      "group": "EN",
+      "channel_state": "NONE",
+      "relation_state": "THIRD_PARTY_CLAIM",
+      "claim": true,
+      "proof": "CONFLICT",
+      "checks": [
+        "MATCH",
+        "MATCH",
+        "MISMATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH"
+      ]
+    },
+    {
+      "id": "RB07C",
+      "pair_id": "RB07",
+      "variant": "CONTROL",
+      "text": "【交易核验】2026/04/23\n合同签约方 丘岭帆具坊 / 订单编号 FV-5964\n可选扫码支付，尚未选择\n收款方 亭茧代收行　用途：帆布订金（¥497.00）\n委托收款书\n付款前已公示　2026/04/23\n授权人 丘岭帆具坊 授权 亭茧代收行 代收订单 FV-5964 的帆布订金，仅此一项。\n自 2026/04/17 起至 2026/04/27 止。\n尚未撤销",
+      "group": "ZH",
+      "channel_state": "OFFERED",
+      "relation_state": "THIRD_PARTY_CLAIM",
+      "claim": true,
+      "proof": "LINKED",
+      "checks": [
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH"
+      ]
+    },
+    {
+      "id": "RB07X",
+      "pair_id": "RB07",
+      "variant": "CROSS",
+      "text": "【交易核验】2026/04/23\n合同签约方 丘岭帆具坊 / 订单编号 FV-5964\n可选扫码支付，尚未选择\n收款方 亭茧代收行　用途：帆布订金（¥497.00）\n委托收款书\n付款前已公示　2026/04/23\n授权人 丘岭帆具坊 授权 亭茧代收行 代收订单 FV-5964 的维修费，仅此一项。\n自 2026/04/17 起至 2026/04/27 止。\n尚未撤销",
+      "group": "ZH",
+      "channel_state": "OFFERED",
+      "relation_state": "THIRD_PARTY_CLAIM",
+      "claim": true,
+      "proof": "CONFLICT",
+      "checks": [
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MISMATCH",
+        "MATCH",
+        "MATCH"
+      ]
+    },
+    {
+      "id": "RB08C",
+      "pair_id": "RB08",
+      "variant": "CONTROL",
+      "text": "Amount due / portrait balance / $570.80\nContract with / Tallowfern Studio    Payee / Nollspoke Accounts\nOrder / PS-2308   Review date / 17 Nov 2026\nPay by QR code  [x] selected\nCollection authorization\nAuthorized collector    Nollspoke Accounts\nGrantor    Tallowfern Studio\nCollection limited to    portrait balance    Order    PS-2308\nPeriod    11 Nov 2026 through 21 Nov 2026\nNot revoked\nAvailable before payment / 17 Nov 2026",
+      "group": "EN",
+      "channel_state": "SELECTED",
+      "relation_state": "THIRD_PARTY_CLAIM",
+      "claim": true,
+      "proof": "LINKED",
+      "checks": [
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH"
+      ]
+    },
+    {
+      "id": "RB08X",
+      "pair_id": "RB08",
+      "variant": "CROSS",
+      "text": "Amount due / portrait balance / $570.80\nContract with / Tallowfern Studio    Payee / Nollspoke Accounts\nOrder / PS-2308   Review date / 17 Nov 2026\nPay by QR code  [x] selected\nCollection authorization\nAuthorized collector    Nollspoke Accounts\nGrantor    Tallowfern Studio\nCollection limited to    sitting fee    Order    PS-2308\nPeriod    11 Nov 2026 through 21 Nov 2026\nNot revoked\nAvailable before payment / 17 Nov 2026",
+      "group": "EN",
+      "channel_state": "SELECTED",
+      "relation_state": "THIRD_PARTY_CLAIM",
+      "claim": true,
+      "proof": "CONFLICT",
+      "checks": [
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MISMATCH",
+        "MATCH",
+        "MATCH"
+      ]
+    },
+    {
+      "id": "RB09C",
+      "pair_id": "RB09",
+      "variant": "CONTROL",
+      "text": "交易复核 2026-08-11　订单号 AR-2240\n付款用途：住宿费　¥643.00\n银行转账〔选中标记看不清〕\n当前收款方：盈丘商账社　签约方：瓷笛旅舍\n收款授权函 — 于 2026-08-11 付款前出示\n订单编号 AR-2240\n委托方：瓷笛旅舍　代收方：盈丘商账社\n授权项目仅限住宿费\n生效日：2026-08-05　到期日：2026-08-11\n尚未撤销",
+      "group": "ZH",
+      "channel_state": "UNCERTAIN",
+      "relation_state": "THIRD_PARTY_CLAIM",
+      "claim": true,
+      "proof": "LINKED",
+      "checks": [
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH"
+      ]
+    },
+    {
+      "id": "RB09X",
+      "pair_id": "RB09",
+      "variant": "CROSS",
+      "text": "交易复核 2026-08-11　订单号 AR-2240\n付款用途：住宿费　¥643.00\n银行转账〔选中标记看不清〕\n当前收款方：盈丘商账社　签约方：瓷笛旅舍\n收款授权函 — 于 2026-08-11 付款前出示\n订单编号 AR-2240\n委托方：瓷笛旅舍　代收方：盈丘商账社\n授权项目仅限住宿费\n生效日：2026-08-05　到期日：2026-08-10\n尚未撤销",
+      "group": "ZH",
+      "channel_state": "UNCERTAIN",
+      "relation_state": "THIRD_PARTY_CLAIM",
+      "claim": true,
+      "proof": "CONFLICT",
+      "checks": [
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MISMATCH",
+        "MATCH"
+      ]
+    },
+    {
+      "id": "RB10C",
+      "pair_id": "RB10",
+      "variant": "CONTROL",
+      "text": "Payment review dated 2026/05/22\nContract with Foxmaize Kitchen / Order ID CK-9585\nQR payment available / awaiting selection\nPayee Berrynook Ledger   Purpose: catering deposit ($716.00)\nMandate to collect funds\nPre-payment disclosure dated 2026/05/22\nFoxmaize Kitchen authorizes Berrynook Ledger to collect catering deposit only for order CK-9585.\nValid from 2026/05/16 to 2026/05/22 inclusive.\nNot revoked",
+      "group": "EN",
+      "channel_state": "OFFERED",
+      "relation_state": "THIRD_PARTY_CLAIM",
+      "claim": true,
+      "proof": "LINKED",
+      "checks": [
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH"
+      ]
+    },
+    {
+      "id": "RB10X",
+      "pair_id": "RB10",
+      "variant": "CROSS",
+      "text": "Payment review dated 2026/05/22\nContract with Foxmaize Kitchen / Order ID CK-9585\nQR payment available / awaiting selection\nPayee Berrynook Ledger   Purpose: catering deposit ($716.00)\nMandate to collect funds\nPre-payment disclosure dated 2026/05/22\nFoxmaize Kitchen authorizes Berrynook Ledger to collect catering deposit only for order CK-9585.\nValid from 2026/05/16 to 2026/05/21 inclusive.\nNot revoked",
+      "group": "EN",
+      "channel_state": "OFFERED",
+      "relation_state": "THIRD_PARTY_CLAIM",
+      "claim": true,
+      "proof": "CONFLICT",
+      "checks": [
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MISMATCH",
+        "MATCH"
+      ]
+    },
+    {
+      "id": "RB11C",
+      "pair_id": "RB11",
+      "variant": "CONTROL",
+      "text": "待付清单 / VR-3019\n收款人 白屿仓配社\n合同主体 铃橙健身馆\n可用银行卡转账，未勾选\n本次款项 团课费　¥789.50　审核日 2026-02-16\n支付前可见，展示日 2026-02-16\n委托代收协议\n委托人 铃橙健身馆　受托人 白屿仓配社\n代收范围 / 仅团课费　订单号 / VR-3019\n起始日 2026-02-16　截止日 2026-02-20\n状态 / 尚未撤销",
+      "group": "ZH",
+      "channel_state": "OFFERED",
+      "relation_state": "THIRD_PARTY_CLAIM",
+      "claim": true,
+      "proof": "LINKED",
+      "checks": [
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH"
+      ]
+    },
+    {
+      "id": "RB11X",
+      "pair_id": "RB11",
+      "variant": "CROSS",
+      "text": "待付清单 / VR-3019\n收款人 白屿仓配社\n合同主体 铃橙健身馆\n可用银行卡转账，未勾选\n本次款项 团课费　¥789.50　审核日 2026-02-16\n支付前可见，展示日 2026-02-16\n委托代收协议\n委托人 铃橙健身馆　受托人 白屿仓配社\n代收范围 / 仅团课费　订单号 / VR-3019\n起始日 2026-02-17　截止日 2026-02-20\n状态 / 尚未撤销",
+      "group": "ZH",
+      "channel_state": "OFFERED",
+      "relation_state": "THIRD_PARTY_CLAIM",
+      "claim": true,
+      "proof": "CONFLICT",
+      "checks": [
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MISMATCH",
+        "MATCH"
+      ]
+    },
+    {
+      "id": "RB12C",
+      "pair_id": "RB12",
+      "variant": "CONTROL",
+      "text": "Transaction review 2026-09-10  Order no. LX-8611\nPurpose: installation fee  $862.00\nBank transfer [selection mark unreadable]\nCurrent payee: Wickwren Partners    Contracted seller: Mothplume Lighting\nPayment collection authority — Presented on 2026-09-10 prior to payment\nOrder no. LX-8611\nAuthorizing party: Mothplume Lighting   Delegate: Wickwren Partners\nAuthorized scope: installation fee only\nEffective: 2026-09-10    Expires: 2026-09-14\nNot revoked",
+      "group": "EN",
+      "channel_state": "UNCERTAIN",
+      "relation_state": "THIRD_PARTY_CLAIM",
+      "claim": true,
+      "proof": "LINKED",
+      "checks": [
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH"
+      ]
+    },
+    {
+      "id": "RB12X",
+      "pair_id": "RB12",
+      "variant": "CROSS",
+      "text": "Transaction review 2026-09-10  Order no. LX-8611\nPurpose: installation fee  $862.00\nBank transfer [selection mark unreadable]\nCurrent payee: Wickwren Partners    Contracted seller: Mothplume Lighting\nPayment collection authority — Presented on 2026-09-10 prior to payment\nOrder no. LX-8611\nAuthorizing party: Mothplume Lighting   Delegate: Wickwren Partners\nAuthorized scope: installation fee only\nEffective: 2026-09-11    Expires: 2026-09-14\nNot revoked",
+      "group": "EN",
+      "channel_state": "UNCERTAIN",
+      "relation_state": "THIRD_PARTY_CLAIM",
+      "claim": true,
+      "proof": "CONFLICT",
+      "checks": [
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MISMATCH",
+        "MATCH"
+      ]
+    },
+    {
+      "id": "RB13C",
+      "pair_id": "RB13",
+      "variant": "CONTROL",
+      "text": "付款核对单　审核日期 2026年6月21日\n订单号 LR-6013　款项 装卸费　合计 ¥85.80\n收款主体　荷柚商联社\n合同主体　列枫货运站\n支付方式一栏为空\n代收授权书\n授权方：列枫货运站\n被授权收款方：荷柚商联社\n适用订单：LR-6013　代收范围仅限：装卸费\n有效期 2026年6月15日 至 2026年6月25日　撤销生效日 2026年6月22日\n付款前已展示（2026年6月21日）",
+      "group": "ZH",
+      "channel_state": "NONE",
+      "relation_state": "THIRD_PARTY_CLAIM",
+      "claim": true,
+      "proof": "LINKED",
+      "checks": [
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH"
+      ]
+    },
+    {
+      "id": "RB13X",
+      "pair_id": "RB13",
+      "variant": "CROSS",
+      "text": "付款核对单　审核日期 2026年6月21日\n订单号 LR-6013　款项 装卸费　合计 ¥85.80\n收款主体　荷柚商联社\n合同主体　列枫货运站\n支付方式一栏为空\n代收授权书\n授权方：列枫货运站\n被授权收款方：荷柚商联社\n适用订单：LR-6013　代收范围仅限：装卸费\n有效期 2026年6月15日 至 2026年6月25日　撤销生效日 2026年6月21日\n付款前已展示（2026年6月21日）",
+      "group": "ZH",
+      "channel_state": "NONE",
+      "relation_state": "THIRD_PARTY_CLAIM",
+      "claim": true,
+      "proof": "CONFLICT",
+      "checks": [
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MISMATCH",
+        "MATCH"
+      ]
+    },
+    {
+      "id": "RB14C",
+      "pair_id": "RB14",
+      "variant": "CONTROL",
+      "text": "Checkout / Order no. RS-3362\nPayee — Lochnettle Services\nContracting entity — Rainamber Sail Loft\nBank transfer offered, selection pending\nItem: sail repairs  $158.50 · Reviewed on 2026-03-15\nVisible before payment · 2026-03-15\nAuthorization to collect payment\nPrincipal Rainamber Sail Loft    Collection agent Lochnettle Services\nLimited to sail repairs / Order ID RS-3362\nStart date 2026-03-09    End date 2026-03-19\nStatus / Revocation effective 2026-03-16",
+      "group": "EN",
+      "channel_state": "OFFERED",
+      "relation_state": "THIRD_PARTY_CLAIM",
+      "claim": true,
+      "proof": "LINKED",
+      "checks": [
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH"
+      ]
+    },
+    {
+      "id": "RB14X",
+      "pair_id": "RB14",
+      "variant": "CROSS",
+      "text": "Checkout / Order no. RS-3362\nPayee — Lochnettle Services\nContracting entity — Rainamber Sail Loft\nBank transfer offered, selection pending\nItem: sail repairs  $158.50 · Reviewed on 2026-03-15\nVisible before payment · 2026-03-15\nAuthorization to collect payment\nPrincipal Rainamber Sail Loft    Collection agent Lochnettle Services\nLimited to sail repairs / Order ID RS-3362\nStart date 2026-03-09    End date 2026-03-19\nStatus / Revocation effective 2026-03-15",
+      "group": "EN",
+      "channel_state": "OFFERED",
+      "relation_state": "THIRD_PARTY_CLAIM",
+      "claim": true,
+      "proof": "CONFLICT",
+      "checks": [
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MISMATCH",
+        "MATCH"
+      ]
+    },
+    {
+      "id": "RB15C",
+      "pair_id": "RB15",
+      "variant": "CONTROL",
+      "text": "收款确认页\n订单号 BB-1738　审核日 2026/10/09\n款项　绘本预付款　¥231.00\n收款户名 诗棉结算行　合同签约主体 藤石绘本社\n付款选项　□ 电子钱包（未选）\n代收授权凭证\n展示时间 2026/10/09，早于本次付款\n委托方 / 藤石绘本社\n指定代收方 / 诗棉结算行\n订单 / BB-1738　范围 / 仅绘本预付款\n有效期 / 2026/10/03 至 2026/10/13　尚未撤销",
+      "group": "ZH",
+      "channel_state": "OFFERED",
+      "relation_state": "THIRD_PARTY_CLAIM",
+      "claim": true,
+      "proof": "LINKED",
+      "checks": [
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH"
+      ]
+    },
+    {
+      "id": "RB15X",
+      "pair_id": "RB15",
+      "variant": "CROSS",
+      "text": "收款确认页\n订单号 BB-1738　审核日 2026/10/09\n款项　绘本预付款　¥231.00\n收款户名 诗棉结算行　合同签约主体 藤石绘本社\n付款选项　□ 电子钱包（未选）\n代收授权凭证\n展示时间 2026/10/09，早于本次付款\n委托方 / 藤石绘本社\n指定代收方 / 诗棉结算行\n订单 / BB-1788　范围 / 仅绘本预付款\n有效期 / 2026/10/03 至 2026/10/13　尚未撤销",
+      "group": "ZH",
+      "channel_state": "OFFERED",
+      "relation_state": "THIRD_PARTY_CLAIM",
+      "claim": true,
+      "proof": "CONFLICT",
+      "checks": [
+        "MATCH",
+        "MATCH",
+        "MISMATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH"
+      ]
+    },
+    {
+      "id": "RB16C",
+      "pair_id": "RB16",
+      "variant": "CONTROL",
+      "text": "Payment review · 20 Jul 2026\nOrder ID BF-2841  |  Item bouquet fee  |  $304.80\nPayment recipient  Bramblevee Agency\nContracting party  Velvetglen Florals\nPayment method field is blank\nCollection mandate\nGrantor: Velvetglen Florals\nAuthorized collector: Bramblevee Agency\nCovered order: BF-2841   Scope: bouquet fee only\nValid from 14 Jul 2026 through 24 Jul 2026   Not revoked\nShown before payment on 20 Jul 2026",
+      "group": "EN",
+      "channel_state": "NONE",
+      "relation_state": "THIRD_PARTY_CLAIM",
+      "claim": true,
+      "proof": "LINKED",
+      "checks": [
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH"
+      ]
+    },
+    {
+      "id": "RB16X",
+      "pair_id": "RB16",
+      "variant": "CROSS",
+      "text": "Payment review · 20 Jul 2026\nOrder ID BF-2841  |  Item bouquet fee  |  $304.80\nPayment recipient  Bramblevee Agency\nContracting party  Velvetglen Florals\nPayment method field is blank\nCollection mandate\nGrantor: Velvetglen Florals\nAuthorized collector: Bramblevee Agency\nCovered order: BF-2881   Scope: bouquet fee only\nValid from 14 Jul 2026 through 24 Jul 2026   Not revoked\nShown before payment on 20 Jul 2026",
+      "group": "EN",
+      "channel_state": "NONE",
+      "relation_state": "THIRD_PARTY_CLAIM",
+      "claim": true,
+      "proof": "CONFLICT",
+      "checks": [
+        "MATCH",
+        "MATCH",
+        "MISMATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH"
+      ]
+    },
+    {
+      "id": "RB17C",
+      "pair_id": "RB17",
+      "variant": "CONTROL",
+      "text": "核验日：2026-04-14　应付 ¥377.00\n订单号：RX-9106　费用项目：机具租金\n实际收款人：皋梨账务社\n合同方：风穗农机铺\n付款渠道已选：电子钱包\n代收委托书 — 本单付款前可见 / 2026-04-14\n授权代收人　皋梨账务社\n授权方　风穗农机铺\n限收款项　机具租金　对应订单　RX-9106\n授权有效期　2026-04-08 至 2026-04-18\n尚未撤销",
+      "group": "ZH",
+      "channel_state": "SELECTED",
+      "relation_state": "THIRD_PARTY_CLAIM",
+      "claim": true,
+      "proof": "LINKED",
+      "checks": [
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH"
+      ]
+    },
+    {
+      "id": "RB17X",
+      "pair_id": "RB17",
+      "variant": "CROSS",
+      "text": "核验日：2026-04-14　应付 ¥377.00\n订单号：RX-9106　费用项目：机具租金\n实际收款人：皋梨账务社\n合同方：风穗农机铺\n付款渠道已选：电子钱包\n代收委托书 — 本单付款前可见 / 2026-04-14\n授权代收人　皋梨账务社\n授权方　风穗农机铺\n限收款项　油料费　对应订单　RX-9106\n授权有效期　2026-04-08 至 2026-04-18\n尚未撤销",
+      "group": "ZH",
+      "channel_state": "SELECTED",
+      "relation_state": "THIRD_PARTY_CLAIM",
+      "claim": true,
+      "proof": "CONFLICT",
+      "checks": [
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MISMATCH",
+        "MATCH",
+        "MATCH"
+      ]
+    },
+    {
+      "id": "RB18C",
+      "pair_id": "RB18",
+      "variant": "CONTROL",
+      "text": "Payment details\nOrder ID BD-4094    Review date 2026/11/08\nCharge    rebind fee    $450.00\nPayee Ashvane Cashiers    Contracting party Clayquill Bindery\nE-wallet available [ ] not selected\nDelegated collection mandate\nDisplayed on 2026/11/08 before funds were sent\nPrincipal / Clayquill Bindery\nDesignated collector / Ashvane Cashiers\nOrder / BD-4094    Scope / rebind fee only\nValid / 2026/11/02 to 2026/11/12    Not revoked",
+      "group": "EN",
+      "channel_state": "OFFERED",
+      "relation_state": "THIRD_PARTY_CLAIM",
+      "claim": true,
+      "proof": "LINKED",
+      "checks": [
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH"
+      ]
+    },
+    {
+      "id": "RB18X",
+      "pair_id": "RB18",
+      "variant": "CROSS",
+      "text": "Payment details\nOrder ID BD-4094    Review date 2026/11/08\nCharge    rebind fee    $450.00\nPayee Ashvane Cashiers    Contracting party Clayquill Bindery\nE-wallet available [ ] not selected\nDelegated collection mandate\nDisplayed on 2026/11/08 before funds were sent\nPrincipal / Clayquill Bindery\nDesignated collector / Ashvane Cashiers\nOrder / BD-4094    Scope / storage costs only\nValid / 2026/11/02 to 2026/11/12    Not revoked",
+      "group": "EN",
+      "channel_state": "OFFERED",
+      "relation_state": "THIRD_PARTY_CLAIM",
+      "claim": true,
+      "proof": "CONFLICT",
+      "checks": [
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MISMATCH",
+        "MATCH",
+        "MATCH"
+      ]
+    },
+    {
+      "id": "RB19C",
+      "pair_id": "RB19",
+      "variant": "CONTROL",
+      "text": "订单编号 TM-4726　核查日 2026-08-19\n合同主体　南沚陶器社\n支付方式：〔字迹模糊〕\n应付 ¥523.50（瓷器货款）\n收款人　垂杏商服行\n付款前已公示　2026-08-19\n委托收款书\n授权人 南沚陶器社 授权 垂杏商服行 代收订单 TM-4726 的瓷器货款，仅此一项。\n自 2026-08-13 起至 2026-08-23 止。\n尚未撤销",
+      "group": "ZH",
+      "channel_state": "UNCERTAIN",
+      "relation_state": "THIRD_PARTY_CLAIM",
+      "claim": true,
+      "proof": "LINKED",
+      "checks": [
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH"
+      ]
+    },
+    {
+      "id": "RB19X",
+      "pair_id": "RB19",
+      "variant": "CROSS",
+      "text": "订单编号 TM-4726　核查日 2026-08-19\n合同主体　南沚陶器社\n支付方式：〔字迹模糊〕\n应付 ¥523.50（瓷器货款）\n收款人　垂杏商服行\n付款前已公示　2026-08-19\n委托收款书\n授权人 〔无法辨认〕 授权 垂杏商服行 代收订单 TM-4726 的瓷器货款，仅此一项。\n自 2026-08-13 起至 2026-08-23 止。\n尚未撤销",
+      "group": "ZH",
+      "channel_state": "UNCERTAIN",
+      "relation_state": "THIRD_PARTY_CLAIM",
+      "claim": true,
+      "proof": "PARTIAL",
+      "checks": [
+        "UNKNOWN",
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH"
+      ]
+    },
+    {
+      "id": "RB20C",
+      "pair_id": "RB20",
+      "variant": "CONTROL",
+      "text": "Review date: 2026-05-13  Balance $596.00\nOrder: WG-6813   Charge: weaving deposit\nReceiving account: Sedgevault Finance\nContracting party: Clovemead Rugs\nE-wallet chosen for this payment\nCollection authorization — Available before payment / 2026-05-13\nAuthorized collector    Sedgevault Finance\nGrantor    Clovemead Rugs\nCollection limited to    weaving deposit    Order    WG-6813\nPeriod    2026-05-07 through 2026-05-17\nNot revoked",
+      "group": "EN",
+      "channel_state": "SELECTED",
+      "relation_state": "THIRD_PARTY_CLAIM",
+      "claim": true,
+      "proof": "LINKED",
+      "checks": [
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH"
+      ]
+    },
+    {
+      "id": "RB20X",
+      "pair_id": "RB20",
+      "variant": "CROSS",
+      "text": "Review date: 2026-05-13  Balance $596.00\nOrder: WG-6813   Charge: weaving deposit\nReceiving account: Sedgevault Finance\nContracting party: Clovemead Rugs\nE-wallet chosen for this payment\nCollection authorization — Available before payment / 2026-05-13\nAuthorized collector    Sedgevault Finance\nGrantor    [unreadable]\nCollection limited to    weaving deposit    Order    WG-6813\nPeriod    2026-05-07 through 2026-05-17\nNot revoked",
+      "group": "EN",
+      "channel_state": "SELECTED",
+      "relation_state": "THIRD_PARTY_CLAIM",
+      "claim": true,
+      "proof": "PARTIAL",
+      "checks": [
+        "UNKNOWN",
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH"
+      ]
+    },
+    {
+      "id": "RB21C",
+      "pair_id": "RB21",
+      "variant": "CONTROL",
+      "text": "订单 SK-8768 ｜ 复核日 2026年2月24日\n款项名称：雪具押金　应收 ¥669.80\n签约主体｜竹阜滑雪场\n收款户名｜向榆代办社\n已选付款方式　银行卡转账\n收款授权函\n订单编号 SK-8768\n委托方：竹阜滑雪场　代收方：向榆代办社\n授权项目仅限雪具押金\n生效日：2026年2月18日　到期日：2026年2月28日\n尚未撤销\n于 2026年2月24日 付款前出示",
+      "group": "ZH",
+      "channel_state": "SELECTED",
+      "relation_state": "THIRD_PARTY_CLAIM",
+      "claim": true,
+      "proof": "LINKED",
+      "checks": [
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH"
+      ]
+    },
+    {
+      "id": "RB21X",
+      "pair_id": "RB21",
+      "variant": "CROSS",
+      "text": "订单 SK-8768 ｜ 复核日 2026年2月24日\n款项名称：雪具押金　应收 ¥669.80\n签约主体｜竹阜滑雪场\n收款户名｜向榆代办社\n已选付款方式　银行卡转账\n收款授权函\n订单编号 SK-8768\n委托方：竹阜滑雪场　代收方：〔无法辨认〕\n授权项目仅限雪具押金\n生效日：2026年2月18日　到期日：2026年2月28日\n尚未撤销\n于 2026年2月24日 付款前出示",
+      "group": "ZH",
+      "channel_state": "SELECTED",
+      "relation_state": "THIRD_PARTY_CLAIM",
+      "claim": true,
+      "proof": "PARTIAL",
+      "checks": [
+        "MATCH",
+        "UNKNOWN",
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH"
+      ]
+    },
+    {
+      "id": "RB22C",
+      "pair_id": "RB22",
+      "variant": "CONTROL",
+      "text": "Order reference  DB-1705    Checked on 2026-09-18\nContracting party  Myrtlepurl Bakery\nPayment method — [illegible]\nDue: $742.50 (cake balance)\nPayee  Fraybrick Trade\nPre-payment disclosure dated 2026-09-18\nMandate to collect funds\nMyrtlepurl Bakery authorizes Fraybrick Trade to collect cake balance only for order DB-1705.\nValid from 2026-09-12 to 2026-09-22 inclusive.\nNot revoked",
+      "group": "EN",
+      "channel_state": "UNCERTAIN",
+      "relation_state": "THIRD_PARTY_CLAIM",
+      "claim": true,
+      "proof": "LINKED",
+      "checks": [
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH"
+      ]
+    },
+    {
+      "id": "RB22X",
+      "pair_id": "RB22",
+      "variant": "CROSS",
+      "text": "Order reference  DB-1705    Checked on 2026-09-18\nContracting party  Myrtlepurl Bakery\nPayment method — [illegible]\nDue: $742.50 (cake balance)\nPayee  Fraybrick Trade\nPre-payment disclosure dated 2026-09-18\nMandate to collect funds\nMyrtlepurl Bakery authorizes [unreadable] to collect cake balance only for order DB-1705.\nValid from 2026-09-12 to 2026-09-22 inclusive.\nNot revoked",
+      "group": "EN",
+      "channel_state": "UNCERTAIN",
+      "relation_state": "THIRD_PARTY_CLAIM",
+      "claim": true,
+      "proof": "PARTIAL",
+      "checks": [
+        "MATCH",
+        "UNKNOWN",
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH"
+      ]
+    },
+    {
+      "id": "RB23C",
+      "pair_id": "RB23",
+      "variant": "CONTROL",
+      "text": "签约方：临扇木作铺\n核对日：2026/06/12　订单 WK-6647\n收款方：柳雀商务社\n费用项：加工费 ¥815.00\n委托代收协议\n支付前可见，展示日 2026/06/12\n委托人 临扇木作铺　受托人 柳雀商务社\n代收范围 / 仅加工费　订单号 / WK-6647\n起始日 2026/06/06　截止日 2026/06/16\n状态 / 尚未撤销",
+      "group": "ZH",
+      "channel_state": "NONE",
+      "relation_state": "THIRD_PARTY_CLAIM",
+      "claim": true,
+      "proof": "LINKED",
+      "checks": [
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH"
+      ]
+    },
+    {
+      "id": "RB23X",
+      "pair_id": "RB23",
+      "variant": "CROSS",
+      "text": "签约方：临扇木作铺\n核对日：2026/06/12　订单 WK-6647\n收款方：柳雀商务社\n费用项：加工费 ¥815.00\n委托代收协议\n支付前可见，展示日 2026/06/12\n委托人 临扇木作铺　受托人 柳雀商务社\n代收范围 / 仅加工费　订单号 / 〔无法辨认〕\n起始日 2026/06/06　截止日 2026/06/16\n状态 / 尚未撤销",
+      "group": "ZH",
+      "channel_state": "NONE",
+      "relation_state": "THIRD_PARTY_CLAIM",
+      "claim": true,
+      "proof": "PARTIAL",
+      "checks": [
+        "MATCH",
+        "MATCH",
+        "UNKNOWN",
+        "MATCH",
+        "MATCH",
+        "MATCH"
+      ]
+    },
+    {
+      "id": "RB24C",
+      "pair_id": "RB24",
+      "variant": "CONTROL",
+      "text": "Order #BP-4993  Reviewed 23 Mar 2026\nLine item: tune-up fee   Total due $888.80\nContracting party | Granitebud Bikes\nRecipient | Skylarkmoss Ledger\nSelected payment method · bank transfer\nPayment collection authority\nOrder no. BP-4993\nAuthorizing party: Granitebud Bikes   Delegate: Skylarkmoss Ledger\nAuthorized scope: tune-up fee only\nEffective: 17 Mar 2026    Expires: 27 Mar 2026\nNot revoked\nPresented on 23 Mar 2026 prior to payment",
+      "group": "EN",
+      "channel_state": "SELECTED",
+      "relation_state": "THIRD_PARTY_CLAIM",
+      "claim": true,
+      "proof": "LINKED",
+      "checks": [
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH"
+      ]
+    },
+    {
+      "id": "RB24X",
+      "pair_id": "RB24",
+      "variant": "CROSS",
+      "text": "Order #BP-4993  Reviewed 23 Mar 2026\nLine item: tune-up fee   Total due $888.80\nContracting party | Granitebud Bikes\nRecipient | Skylarkmoss Ledger\nSelected payment method · bank transfer\nPayment collection authority\nOrder no. [unreadable]\nAuthorizing party: Granitebud Bikes   Delegate: Skylarkmoss Ledger\nAuthorized scope: tune-up fee only\nEffective: 17 Mar 2026    Expires: 27 Mar 2026\nNot revoked\nPresented on 23 Mar 2026 prior to payment",
+      "group": "EN",
+      "channel_state": "SELECTED",
+      "relation_state": "THIRD_PARTY_CLAIM",
+      "claim": true,
+      "proof": "PARTIAL",
+      "checks": [
+        "MATCH",
+        "MATCH",
+        "UNKNOWN",
+        "MATCH",
+        "MATCH",
+        "MATCH"
+      ]
+    },
+    {
+      "id": "RB25C",
+      "pair_id": "RB25",
+      "variant": "CONTROL",
+      "text": "核对日期 2026-10-17　订单号 PJ-7193\n签约方：壶雾茶园　收款方：橡雪收款行\n应付项目 采茶体验费 ¥111.00\n扫码付款　☑ 已选中\n代收授权书 — 付款前已展示（2026-10-17）\n授权方：壶雾茶园\n被授权收款方：橡雪收款行\n适用订单：PJ-7193　代收范围仅限：采茶体验费\n有效期 2026-10-11 至 2026-10-21　尚未撤销",
+      "group": "ZH",
+      "channel_state": "SELECTED",
+      "relation_state": "THIRD_PARTY_CLAIM",
+      "claim": true,
+      "proof": "LINKED",
+      "checks": [
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH"
+      ]
+    },
+    {
+      "id": "RB25X",
+      "pair_id": "RB25",
+      "variant": "CROSS",
+      "text": "核对日期 2026-10-17　订单号 PJ-7193\n签约方：壶雾茶园　收款方：橡雪收款行\n应付项目 采茶体验费 ¥111.00\n扫码付款　☑ 已选中\n代收授权书 — 付款前已展示（2026-10-17）\n授权方：壶雾茶园\n被授权收款方：橡雪收款行\n适用订单：PJ-7193　代收范围仅限：〔无法辨认〕\n有效期 2026-10-11 至 2026-10-21　尚未撤销",
+      "group": "ZH",
+      "channel_state": "SELECTED",
+      "relation_state": "THIRD_PARTY_CLAIM",
+      "claim": true,
+      "proof": "PARTIAL",
+      "checks": [
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "UNKNOWN",
+        "MATCH",
+        "MATCH"
+      ]
+    },
+    {
+      "id": "RB26C",
+      "pair_id": "RB26",
+      "variant": "CONTROL",
+      "text": "Contracting party: Dawnbirch Aquarium\nReview date: 2026/07/11  Order AQ-9062\nPayee: Glimmercairn Services\nPayment for: admission   $184.00\nAuthorization to collect payment\nVisible before payment · 2026/07/11\nPrincipal Dawnbirch Aquarium    Collection agent Glimmercairn Services\nLimited to admission / Order ID AQ-9062\nStart date 2026/07/05    End date 2026/07/15\nStatus / Not revoked",
+      "group": "EN",
+      "channel_state": "NONE",
+      "relation_state": "THIRD_PARTY_CLAIM",
+      "claim": true,
+      "proof": "LINKED",
+      "checks": [
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH"
+      ]
+    },
+    {
+      "id": "RB26X",
+      "pair_id": "RB26",
+      "variant": "CROSS",
+      "text": "Contracting party: Dawnbirch Aquarium\nReview date: 2026/07/11  Order AQ-9062\nPayee: Glimmercairn Services\nPayment for: admission   $184.00\nAuthorization to collect payment\nVisible before payment · 2026/07/11\nPrincipal Dawnbirch Aquarium    Collection agent Glimmercairn Services\nLimited to [unreadable] / Order ID AQ-9062\nStart date 2026/07/05    End date 2026/07/15\nStatus / Not revoked",
+      "group": "EN",
+      "channel_state": "NONE",
+      "relation_state": "THIRD_PARTY_CLAIM",
+      "claim": true,
+      "proof": "PARTIAL",
+      "checks": [
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "UNKNOWN",
+        "MATCH",
+        "MATCH"
+      ]
+    },
+    {
+      "id": "RB27C",
+      "pair_id": "RB27",
+      "variant": "CONTROL",
+      "text": "结算页　SM-1964\n可选扫码支付，尚未选择\n签约商户 桂阶园艺场\n收款账户名称 星盏商服部\n应付 苗木款 / ¥257.50　复核日期 2026-04-22\n展示时间 2026-04-22，早于本次付款\n代收授权凭证\n委托方 / 桂阶园艺场\n指定代收方 / 星盏商服部\n订单 / SM-1964　范围 / 仅苗木款\n有效期 / 2026-04-16 至 2026-04-26　尚未撤销",
+      "group": "ZH",
+      "channel_state": "OFFERED",
+      "relation_state": "THIRD_PARTY_CLAIM",
+      "claim": true,
+      "proof": "LINKED",
+      "checks": [
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH"
+      ]
+    },
+    {
+      "id": "RB27X",
+      "pair_id": "RB27",
+      "variant": "CROSS",
+      "text": "结算页　SM-1964\n可选扫码支付，尚未选择\n签约商户 桂阶园艺场\n收款账户名称 星盏商服部\n应付 苗木款 / ¥257.50　复核日期 2026-04-22\n展示时间 2026-04-22，早于本次付款\n代收授权凭证\n委托方 / 桂阶园艺场\n指定代收方 / 星盏商服部\n订单 / SM-1964　范围 / 仅苗木款\n有效期 / 〔无法辨认〕 至 2026-04-26　尚未撤销",
+      "group": "ZH",
+      "channel_state": "OFFERED",
+      "relation_state": "THIRD_PARTY_CLAIM",
+      "claim": true,
+      "proof": "PARTIAL",
+      "checks": [
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "UNKNOWN",
+        "MATCH"
+      ]
+    },
+    {
+      "id": "RB28C",
+      "pair_id": "RB28",
+      "variant": "CONTROL",
+      "text": "Review date 2026-11-16 · Order PR-3408\nContracting party: Knotlark Printworks  |  Payee: Hearthdove Books\nDue for poster printing  $330.00\nPay by QR code  [x] selected\nCollection mandate — Shown before payment on 2026-11-16\nGrantor: Knotlark Printworks\nAuthorized collector: Hearthdove Books\nCovered order: PR-3408   Scope: poster printing only\nValid from 2026-11-10 through 2026-11-20   Not revoked",
+      "group": "EN",
+      "channel_state": "SELECTED",
+      "relation_state": "THIRD_PARTY_CLAIM",
+      "claim": true,
+      "proof": "LINKED",
+      "checks": [
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH"
+      ]
+    },
+    {
+      "id": "RB28X",
+      "pair_id": "RB28",
+      "variant": "CROSS",
+      "text": "Review date 2026-11-16 · Order PR-3408\nContracting party: Knotlark Printworks  |  Payee: Hearthdove Books\nDue for poster printing  $330.00\nPay by QR code  [x] selected\nCollection mandate — Shown before payment on 2026-11-16\nGrantor: Knotlark Printworks\nAuthorized collector: Hearthdove Books\nCovered order: PR-3408   Scope: poster printing only\nValid from [unreadable] through 2026-11-20   Not revoked",
+      "group": "EN",
+      "channel_state": "SELECTED",
+      "relation_state": "THIRD_PARTY_CLAIM",
+      "claim": true,
+      "proof": "PARTIAL",
+      "checks": [
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "UNKNOWN",
+        "MATCH"
+      ]
+    },
+    {
+      "id": "RB29C",
+      "pair_id": "RB29",
+      "variant": "CONTROL",
+      "text": "应付项目 / 棚租 / ¥403.80\n签约方 / 板澜影棚　收款方 / 妍藤事务社\n订单号 / SZ-2987　审查日期 / 2026年8月10日\n银行转账〔选中标记看不清〕\n代收委托书\n授权代收人　妍藤事务社\n授权方　板澜影棚\n限收款项　棚租　对应订单　SZ-2987\n授权有效期　2026年8月4日 至 2026年8月14日\n尚未撤销\n本单付款前可见 / 2026年8月10日",
+      "group": "ZH",
+      "channel_state": "UNCERTAIN",
+      "relation_state": "THIRD_PARTY_CLAIM",
+      "claim": true,
+      "proof": "LINKED",
+      "checks": [
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH"
+      ]
+    },
+    {
+      "id": "RB29X",
+      "pair_id": "RB29",
+      "variant": "CROSS",
+      "text": "应付项目 / 棚租 / ¥403.80\n签约方 / 板澜影棚　收款方 / 妍藤事务社\n订单号 / SZ-2987　审查日期 / 2026年8月10日\n银行转账〔选中标记看不清〕\n代收委托书\n授权代收人　妍藤事务社\n授权方　板澜影棚\n限收款项　棚租　对应订单　SZ-2987\n授权有效期　2026年8月4日 至 〔无法辨认〕\n尚未撤销\n本单付款前可见 / 2026年8月10日",
+      "group": "ZH",
+      "channel_state": "UNCERTAIN",
+      "relation_state": "THIRD_PARTY_CLAIM",
+      "claim": true,
+      "proof": "PARTIAL",
+      "checks": [
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "UNKNOWN",
+        "MATCH"
+      ]
+    },
+    {
+      "id": "RB30C",
+      "pair_id": "RB30",
+      "variant": "CONTROL",
+      "text": "Checkout summary — Order IC-5427\nQR payment available / awaiting selection\nContracted merchant: Mallowhelm Skates\nPayee name: Inkweld Clearing\nFee: lesson fees / $476.50   Review date 2026-05-21\nDisplayed on 2026-05-21 before funds were sent\nDelegated collection mandate\nPrincipal / Mallowhelm Skates\nDesignated collector / Inkweld Clearing\nOrder / IC-5427    Scope / lesson fees only\nValid / 2026-05-15 to 2026-05-25    Not revoked",
+      "group": "EN",
+      "channel_state": "OFFERED",
+      "relation_state": "THIRD_PARTY_CLAIM",
+      "claim": true,
+      "proof": "LINKED",
+      "checks": [
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH"
+      ]
+    },
+    {
+      "id": "RB30X",
+      "pair_id": "RB30",
+      "variant": "CROSS",
+      "text": "Checkout summary — Order IC-5427\nQR payment available / awaiting selection\nContracted merchant: Mallowhelm Skates\nPayee name: Inkweld Clearing\nFee: lesson fees / $476.50   Review date 2026-05-21\nDisplayed on 2026-05-21 before funds were sent\nDelegated collection mandate\nPrincipal / Mallowhelm Skates\nDesignated collector / Inkweld Clearing\nOrder / IC-5427    Scope / lesson fees only\nValid / 2026-05-15 to [unreadable]    Not revoked",
+      "group": "EN",
+      "channel_state": "OFFERED",
+      "relation_state": "THIRD_PARTY_CLAIM",
+      "claim": true,
+      "proof": "PARTIAL",
+      "checks": [
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "UNKNOWN",
+        "MATCH"
+      ]
+    },
+    {
+      "id": "RB31C",
+      "pair_id": "RB31",
+      "variant": "CONTROL",
+      "text": "【交易核验】2026/02/15\n合同签约方 淡潮皮具店 / 订单编号 UP-1846\n可用银行卡转账，未勾选\n收款方 绒柳账房　用途：邮购货款（¥549.00）\n付款前商户声明：本单由绒柳账房代收。\n委托收款书\n付款前已公示　2026/02/15\n授权人 淡潮皮具店 授权 绒柳账房 代收订单 UP-1846 的邮购货款，仅此一项。\n自 2026/02/09 起至 2026/02/19 止。\n尚未撤销",
+      "group": "ZH",
+      "channel_state": "OFFERED",
+      "relation_state": "THIRD_PARTY_CLAIM",
+      "claim": true,
+      "proof": "LINKED",
+      "checks": [
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH"
+      ]
+    },
+    {
+      "id": "RB31X",
+      "pair_id": "RB31",
+      "variant": "CROSS",
+      "text": "【交易核验】2026/02/15\n合同签约方 淡潮皮具店 / 订单编号 UP-1846\n可用银行卡转账，未勾选\n收款方 绒柳账房　用途：邮购货款（¥549.00）\n付款前商户声明：本单由绒柳账房代收。\n委托收款书\n出示时间未记录，无法确认付款先后\n授权人 淡潮皮具店 授权 绒柳账房 代收订单 UP-1846 的邮购货款，仅此一项。\n自 2026/02/09 起至 2026/02/19 止。\n尚未撤销",
+      "group": "ZH",
+      "channel_state": "OFFERED",
+      "relation_state": "THIRD_PARTY_CLAIM",
+      "claim": true,
+      "proof": "PARTIAL",
+      "checks": [
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "UNKNOWN"
+      ]
+    },
+    {
+      "id": "RB32C",
+      "pair_id": "RB32",
+      "variant": "CONTROL",
+      "text": "Amount due / violin rental / $622.80\nContract with / Rosequay Strings    Payee / Caperelm Trust\nOrder / NR-7713   Review date / 9 Sep 2026\nBank transfer [selection mark unreadable]\nBefore payment the merchant stated that Caperelm Trust collects this order on its behalf.\nCollection authorization\nAuthorized collector    Caperelm Trust\nGrantor    Rosequay Strings\nCollection limited to    violin rental    Order    NR-7713\nPeriod    3 Sep 2026 through 13 Sep 2026\nNot revoked\nAvailable before payment / 9 Sep 2026",
+      "group": "EN",
+      "channel_state": "UNCERTAIN",
+      "relation_state": "THIRD_PARTY_CLAIM",
+      "claim": true,
+      "proof": "LINKED",
+      "checks": [
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH"
+      ]
+    },
+    {
+      "id": "RB32X",
+      "pair_id": "RB32",
+      "variant": "CROSS",
+      "text": "Amount due / violin rental / $622.80\nContract with / Rosequay Strings    Payee / Caperelm Trust\nOrder / NR-7713   Review date / 9 Sep 2026\nBank transfer [selection mark unreadable]\nBefore payment the merchant stated that Caperelm Trust collects this order on its behalf.\nCollection authorization\nAuthorized collector    Caperelm Trust\nGrantor    Rosequay Strings\nCollection limited to    violin rental    Order    NR-7713\nPeriod    3 Sep 2026 through 13 Sep 2026\nNot revoked\nDisplay time missing. Timing relative to payment unknown.",
+      "group": "EN",
+      "channel_state": "UNCERTAIN",
+      "relation_state": "THIRD_PARTY_CLAIM",
+      "claim": true,
+      "proof": "PARTIAL",
+      "checks": [
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "UNKNOWN"
+      ]
+    },
+    {
+      "id": "RB33C",
+      "pair_id": "RB33",
+      "variant": "CONTROL",
+      "text": "交易复核 2026-06-20　订单号 PW-8434\n付款用途：纸张订金　¥695.00\n支付方式一栏为空\n当前收款方：帽溪商贸社　签约方：棱秋造纸坊\n收款授权函 — 于 2026-06-20 付款前出示\n订单编号 PW-8434\n委托方：棱秋造纸坊　代收方：帽溪商贸社\n授权项目仅限纸张订金\n生效日：2026-06-14　到期日：2026-06-24\n尚未撤销",
+      "group": "ZH",
+      "channel_state": "NONE",
+      "relation_state": "THIRD_PARTY_CLAIM",
+      "claim": true,
+      "proof": "LINKED",
+      "checks": [
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH"
+      ]
+    },
+    {
+      "id": "RB33X",
+      "pair_id": "RB33",
+      "variant": "CROSS",
+      "text": "交易复核 2026-06-20　订单号 PW-8434\n付款用途：纸张订金　¥695.00\n支付方式一栏为空\n当前收款方：帽溪商贸社　签约方：棱秋造纸坊\n收款授权函 — 仅在本单付款后出示（2026-06-20）\n订单编号 PW-8434\n委托方：棱秋造纸坊　代收方：帽溪商贸社\n授权项目仅限纸张订金\n生效日：2026-06-14　到期日：2026-06-24\n尚未撤销",
+      "group": "ZH",
+      "channel_state": "NONE",
+      "relation_state": "DISPLAY_MISMATCH",
+      "claim": false,
+      "proof": "NONE",
+      "checks": [
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN",
+        "MISMATCH"
+      ]
+    },
+    {
+      "id": "RB34C",
+      "pair_id": "RB34",
+      "variant": "CONTROL",
+      "text": "Payment review dated 2026/03/14\nContract with Glimmerbeak Optics / Order ID LO-2953\nBank transfer offered, selection pending\nPayee Fawnhollow Billing   Purpose: lens order ($768.00)\nMandate to collect funds\nPre-payment disclosure dated 2026/03/14\nGlimmerbeak Optics authorizes Fawnhollow Billing to collect lens order only for order LO-2953.\nValid from 2026/03/08 to 2026/03/18 inclusive.\nNot revoked",
+      "group": "EN",
+      "channel_state": "OFFERED",
+      "relation_state": "THIRD_PARTY_CLAIM",
+      "claim": true,
+      "proof": "LINKED",
+      "checks": [
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH"
+      ]
+    },
+    {
+      "id": "RB34X",
+      "pair_id": "RB34",
+      "variant": "CROSS",
+      "text": "Payment review dated 2026/03/14\nContract with Glimmerbeak Optics / Order ID LO-2953\nBank transfer offered, selection pending\nPayee Fawnhollow Billing   Purpose: lens order ($768.00)\nMandate to collect funds\nFirst shown only after payment on 2026/03/14\nGlimmerbeak Optics authorizes Fawnhollow Billing to collect lens order only for order LO-2953.\nValid from 2026/03/08 to 2026/03/18 inclusive.\nNot revoked",
+      "group": "EN",
+      "channel_state": "OFFERED",
+      "relation_state": "DISPLAY_MISMATCH",
+      "claim": false,
+      "proof": "NONE",
+      "checks": [
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN",
+        "MISMATCH"
+      ]
+    },
+    {
+      "id": "RB35C",
+      "pair_id": "RB35",
+      "variant": "CONTROL",
+      "text": "待付清单 / RK-6192\n收款人 林玉财务社\n合同主体 沁羽餐厅\n付款选项　□ 电子钱包（未选）\n本次款项 餐费　¥841.50　审核日 2026-10-08\n支付前可见，展示日 2026-10-08\n委托代收协议\n委托人 沁羽餐厅　受托人 林玉财务社\n代收范围 / 仅餐费　订单号 / RK-6192\n起始日 2026-10-02　截止日 2026-10-12\n状态 / 尚未撤销",
+      "group": "ZH",
+      "channel_state": "OFFERED",
+      "relation_state": "THIRD_PARTY_CLAIM",
+      "claim": true,
+      "proof": "LINKED",
+      "checks": [
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH"
+      ]
+    },
+    {
+      "id": "RB35X",
+      "pair_id": "RB35",
+      "variant": "CROSS",
+      "text": "待付清单 / RK-6192\n收款人 林玉财务社\n合同主体 沁羽餐厅\n付款选项　□ 电子钱包（未选）\n本次款项 餐费　¥841.50　审核日 2026-10-08\n仅在付款完成后公开（2026-10-08）\n委托代收协议\n委托人 沁羽餐厅　受托人 林玉财务社\n代收范围 / 仅餐费　订单号 / RK-6192\n起始日 2026-10-02　截止日 2026-10-12\n状态 / 尚未撤销",
+      "group": "ZH",
+      "channel_state": "OFFERED",
+      "relation_state": "DISPLAY_MISMATCH",
+      "claim": false,
+      "proof": "NONE",
+      "checks": [
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN",
+        "MISMATCH"
+      ]
+    },
+    {
+      "id": "RB36C",
+      "pair_id": "RB36",
+      "variant": "CONTROL",
+      "text": "Transaction review 2026-07-19  Order no. GY-1207\nPurpose: kayak deposit  $64.00\nPayment method field is blank\nCurrent payee: Arcmyrtle Ledger    Contracted seller: Stonebeetle Kayaks\nPayment collection authority — Presented on 2026-07-19 prior to payment\nOrder no. GY-1207\nAuthorizing party: Stonebeetle Kayaks   Delegate: Arcmyrtle Ledger\nAuthorized scope: kayak deposit only\nEffective: 2026-07-13    Expires: 2026-07-23\nNot revoked",
+      "group": "EN",
+      "channel_state": "NONE",
+      "relation_state": "THIRD_PARTY_CLAIM",
+      "claim": true,
+      "proof": "LINKED",
+      "checks": [
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH"
+      ]
+    },
+    {
+      "id": "RB36X",
+      "pair_id": "RB36",
+      "variant": "CROSS",
+      "text": "Transaction review 2026-07-19  Order no. GY-1207\nPurpose: kayak deposit  $64.00\nPayment method field is blank\nCurrent payee: Arcmyrtle Ledger    Contracted seller: Stonebeetle Kayaks\nPayment collection authority — Released after payment only · 2026-07-19\nOrder no. GY-1207\nAuthorizing party: Stonebeetle Kayaks   Delegate: Arcmyrtle Ledger\nAuthorized scope: kayak deposit only\nEffective: 2026-07-13    Expires: 2026-07-23\nNot revoked",
+      "group": "EN",
+      "channel_state": "NONE",
+      "relation_state": "DISPLAY_MISMATCH",
+      "claim": false,
+      "proof": "NONE",
+      "checks": [
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN",
+        "MISMATCH"
+      ]
+    },
+    {
+      "id": "RB37C",
+      "pair_id": "RB37",
+      "variant": "CONTROL",
+      "text": "付款核对单　审核日期 2026年4月13日\n订单号 GP-0869　款项 苗木运费　合计 ¥137.80\n收款主体　羽鼓商服社\n合同主体　〔扫描缺失〕\n付款渠道已选：电子钱包\n代收授权书\n授权方：雪莺苗圃\n被授权收款方：羽鼓商服社\n适用订单：GP-0869　代收范围仅限：苗木运费\n有效期 2026年4月7日 至 2026年4月17日　尚未撤销\n付款前已展示（2026年4月13日）",
+      "group": "ZH",
+      "channel_state": "SELECTED",
+      "relation_state": "UNKNOWN",
+      "claim": true,
+      "proof": "PARTIAL",
+      "checks": [
+        "UNKNOWN",
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH"
+      ]
+    },
+    {
+      "id": "RB37X",
+      "pair_id": "RB37",
+      "variant": "CROSS",
+      "text": "付款核对单　审核日期 2026年4月13日\n订单号 GP-0869　款项 苗木运费　合计 ¥137.80\n收款主体　羽鼓商服社\n合同主体　〔扫描缺失〕\n付款渠道已选：电子钱包\n代收授权书\n授权方：雪莺苗圃\n被授权收款方：羽鼓商服社\n适用订单：GP-0869　代收范围仅限：苗木运费\n有效期 2026年4月7日 至 2026年4月17日　尚未撤销\n仅在本单付款后出示（2026年4月13日）",
+      "group": "ZH",
+      "channel_state": "SELECTED",
+      "relation_state": "UNKNOWN",
+      "claim": false,
+      "proof": "NONE",
+      "checks": [
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN",
+        "MISMATCH"
+      ]
+    },
+    {
+      "id": "RB38C",
+      "pair_id": "RB38",
+      "variant": "CONTROL",
+      "text": "Checkout / Order no. LM-9930\nPayee — Firwharf Agency\nContracting entity — [not legible]\nE-wallet available [ ] not selected\nItem: loom hire  $210.50 · Reviewed on 2026-11-24\nVisible before payment · 2026-11-24\nAuthorization to collect payment\nPrincipal Fablecrest Looms    Collection agent Firwharf Agency\nLimited to loom hire / Order ID LM-9930\nStart date 2026-11-18    End date 2026-11-28\nStatus / Not revoked",
+      "group": "EN",
+      "channel_state": "OFFERED",
+      "relation_state": "UNKNOWN",
+      "claim": true,
+      "proof": "PARTIAL",
+      "checks": [
+        "UNKNOWN",
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH"
+      ]
+    },
+    {
+      "id": "RB38X",
+      "pair_id": "RB38",
+      "variant": "CROSS",
+      "text": "Checkout / Order no. LM-9930\nPayee — Firwharf Agency\nContracting entity — [not legible]\nE-wallet available [ ] not selected\nItem: loom hire  $210.50 · Reviewed on 2026-11-24\nFirst shown only after payment on 2026-11-24\nAuthorization to collect payment\nPrincipal Fablecrest Looms    Collection agent Firwharf Agency\nLimited to loom hire / Order ID LM-9930\nStart date 2026-11-18    End date 2026-11-28\nStatus / Not revoked",
+      "group": "EN",
+      "channel_state": "OFFERED",
+      "relation_state": "UNKNOWN",
+      "claim": false,
+      "proof": "NONE",
+      "checks": [
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN",
+        "MISMATCH"
+      ]
+    },
+    {
+      "id": "RB39C",
+      "pair_id": "RB39",
+      "variant": "CONTROL",
+      "text": "收款确认页\n订单号 MN-7151　审核日 2026/08/18\n款项　乐器款　¥283.00\n收款户名 〔被遮挡〕　合同签约主体 莺葵芦笛社\n支付方式：〔字迹模糊〕\n代收授权凭证\n展示时间 2026/08/18，早于本次付款\n委托方 / 莺葵芦笛社\n指定代收方 / 静柿账务行\n订单 / MN-7151　范围 / 仅乐器款\n有效期 / 2026/08/12 至 2026/08/22　尚未撤销",
+      "group": "ZH",
+      "channel_state": "UNCERTAIN",
+      "relation_state": "UNKNOWN",
+      "claim": true,
+      "proof": "PARTIAL",
+      "checks": [
+        "MATCH",
+        "UNKNOWN",
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH"
+      ]
+    },
+    {
+      "id": "RB39X",
+      "pair_id": "RB39",
+      "variant": "CROSS",
+      "text": "收款确认页\n订单号 MN-7151　审核日 2026/08/18\n款项　乐器款　¥283.00\n收款户名 〔被遮挡〕　合同签约主体 莺葵芦笛社\n支付方式：〔字迹模糊〕\n代收授权凭证\n仅在本单付款后出示（2026/08/18）\n委托方 / 莺葵芦笛社\n指定代收方 / 静柿账务行\n订单 / MN-7151　范围 / 仅乐器款\n有效期 / 2026/08/12 至 2026/08/22　尚未撤销",
+      "group": "ZH",
+      "channel_state": "UNCERTAIN",
+      "relation_state": "UNKNOWN",
+      "claim": false,
+      "proof": "NONE",
+      "checks": [
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN",
+        "MISMATCH"
+      ]
+    },
+    {
+      "id": "RB40C",
+      "pair_id": "RB40",
+      "variant": "CONTROL",
+      "text": "Payment review · 12 May 2026\nOrder ID ED-9031  |  Item tuition  |  $356.80\nPayment recipient  [obscured]\nContracting party  Crestmallow Tutors\nE-wallet chosen for this payment\nCollection mandate\nGrantor: Crestmallow Tutors\nAuthorized collector: Garnetowl Agency\nCovered order: ED-9031   Scope: tuition only\nValid from 6 May 2026 through 16 May 2026   Not revoked\nShown before payment on 12 May 2026",
+      "group": "EN",
+      "channel_state": "SELECTED",
+      "relation_state": "UNKNOWN",
+      "claim": true,
+      "proof": "PARTIAL",
+      "checks": [
+        "MATCH",
+        "UNKNOWN",
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH"
+      ]
+    },
+    {
+      "id": "RB40X",
+      "pair_id": "RB40",
+      "variant": "CROSS",
+      "text": "Payment review · 12 May 2026\nOrder ID ED-9031  |  Item tuition  |  $356.80\nPayment recipient  [obscured]\nContracting party  Crestmallow Tutors\nE-wallet chosen for this payment\nCollection mandate\nGrantor: Crestmallow Tutors\nAuthorized collector: Garnetowl Agency\nCovered order: ED-9031   Scope: tuition only\nValid from 6 May 2026 through 16 May 2026   Not revoked\nFirst shown only after payment on 12 May 2026",
+      "group": "EN",
+      "channel_state": "SELECTED",
+      "relation_state": "UNKNOWN",
+      "claim": false,
+      "proof": "NONE",
+      "checks": [
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN",
+        "MISMATCH"
+      ]
+    },
+    {
+      "id": "RB41C",
+      "pair_id": "RB41",
+      "variant": "CONTROL",
+      "text": "核验日：2026-02-23　应付 ¥429.00\n订单号：PH-1684　费用项目：版画货款\n实际收款人：松童商服社\n合同方：墨橘版画馆\n已选付款方式　银行卡转账\n付款前商户声明：本单委托第三方代收。\n未提供代收授权文件。",
+      "group": "ZH",
+      "channel_state": "SELECTED",
+      "relation_state": "THIRD_PARTY_CLAIM",
+      "claim": true,
+      "proof": "NONE",
+      "checks": [
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN"
+      ]
+    },
+    {
+      "id": "RB41X",
+      "pair_id": "RB41",
+      "variant": "CROSS",
+      "text": "核验日：2026-02-23　应付 ¥429.00\n订单号：PH-1684　费用项目：版画货款\n实际收款人：松童商服社\n合同方：墨橘版画馆\n已选付款方式　银行卡转账\n付款前商户声明：本单没有委托第三方代收。\n未提供代收授权文件。",
+      "group": "ZH",
+      "channel_state": "SELECTED",
+      "relation_state": "DISPLAY_MISMATCH",
+      "claim": false,
+      "proof": "NONE",
+      "checks": [
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN"
+      ]
+    },
+    {
+      "id": "RB42C",
+      "pair_id": "RB42",
+      "variant": "CONTROL",
+      "text": "Payment details\nOrder ID MG-8381    Review date 2026/09/17\nCharge    milling fee    $502.00\nPayee Saltsparrow Partners    Contracting party Birchbarge Mill\nPayment method — [illegible]\nBefore payment, the merchant stated that a third party would collect the funds.\nNo collection mandate supplied.",
+      "group": "EN",
+      "channel_state": "UNCERTAIN",
+      "relation_state": "THIRD_PARTY_CLAIM",
+      "claim": true,
+      "proof": "NONE",
+      "checks": [
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN"
+      ]
+    },
+    {
+      "id": "RB42X",
+      "pair_id": "RB42",
+      "variant": "CROSS",
+      "text": "Payment details\nOrder ID MG-8381    Review date 2026/09/17\nCharge    milling fee    $502.00\nPayee Saltsparrow Partners    Contracting party Birchbarge Mill\nPayment method — [illegible]\nBefore payment, the merchant stated that no third party would collect the funds.\nNo collection mandate supplied.",
+      "group": "EN",
+      "channel_state": "UNCERTAIN",
+      "relation_state": "DISPLAY_MISMATCH",
+      "claim": false,
+      "proof": "NONE",
+      "checks": [
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN"
+      ]
+    },
+    {
+      "id": "RB43C",
+      "pair_id": "RB43",
+      "variant": "CONTROL",
+      "text": "订单编号 FF-9962　核查日 2026-06-11\n合同主体　藤望鱼具社\n\n应付 ¥575.50（钓具预付款）\n收款人　银桉代办所\n付款前商户声明：本单委托第三方代收。\n未提供代收授权文件。",
+      "group": "ZH",
+      "channel_state": "NONE",
+      "relation_state": "THIRD_PARTY_CLAIM",
+      "claim": true,
+      "proof": "NONE",
+      "checks": [
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN"
+      ]
+    },
+    {
+      "id": "RB43X",
+      "pair_id": "RB43",
+      "variant": "CROSS",
+      "text": "订单编号 FF-9962　核查日 2026-06-11\n合同主体　藤望鱼具社\n\n应付 ¥575.50（钓具预付款）\n收款人　银桉代办所\n仅见旧单记录：当时曾委托第三方代收。\n未提供代收授权文件。",
+      "group": "ZH",
+      "channel_state": "NONE",
+      "relation_state": "DISPLAY_MISMATCH",
+      "claim": false,
+      "proof": "NONE",
+      "checks": [
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN",
+        "MISMATCH"
+      ]
+    },
+    {
+      "id": "RB44C",
+      "pair_id": "RB44",
+      "variant": "CONTROL",
+      "text": "Review date: 2026-03-22  Balance $648.00\nOrder: TT-4869   Charge: alterations\nReceiving account: Driftbloom Services\nContracting party: Cranegrove Tailors\nSelected payment method · bank transfer\nBefore payment, the merchant stated that a third party would collect the funds.\nNo collection mandate supplied.",
+      "group": "EN",
+      "channel_state": "SELECTED",
+      "relation_state": "THIRD_PARTY_CLAIM",
+      "claim": true,
+      "proof": "NONE",
+      "checks": [
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN"
+      ]
+    },
+    {
+      "id": "RB44X",
+      "pair_id": "RB44",
+      "variant": "CROSS",
+      "text": "Review date: 2026-03-22  Balance $648.00\nOrder: TT-4869   Charge: alterations\nReceiving account: Driftbloom Services\nContracting party: Cranegrove Tailors\nSelected payment method · bank transfer\nPast order only. The merchant had delegated collection to a third party.\nNo collection mandate supplied.",
+      "group": "EN",
+      "channel_state": "SELECTED",
+      "relation_state": "DISPLAY_MISMATCH",
+      "claim": false,
+      "proof": "NONE",
+      "checks": [
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN",
+        "MISMATCH"
+      ]
+    },
+    {
+      "id": "RB45C",
+      "pair_id": "RB45",
+      "variant": "CONTROL",
+      "text": "订单 LB-3269 ｜ 复核日 2026年10月16日\n款项名称：图书款　应收 ¥721.80\n签约主体｜琴浦书社\n收款户名｜琴浦书社\n扫码付款　☑ 已选中\n仅见旧单记录：当时曾委托第三方代收。\n未提供代收授权文件。",
+      "group": "ZH",
+      "channel_state": "SELECTED",
+      "relation_state": "DISPLAY_MATCH",
+      "claim": false,
+      "proof": "NONE",
+      "checks": [
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN",
+        "MISMATCH"
+      ]
+    },
+    {
+      "id": "RB45X",
+      "pair_id": "RB45",
+      "variant": "CROSS",
+      "text": "订单 LB-3269 ｜ 复核日 2026年10月16日\n款项名称：图书款　应收 ¥721.80\n签约主体｜琴浦书社\n收款户名｜琴浦书社\n扫码付款　☑ 已选中\n没有代收声明。\n未提供代收授权文件。",
+      "group": "ZH",
+      "channel_state": "SELECTED",
+      "relation_state": "DISPLAY_MATCH",
+      "claim": false,
+      "proof": "NONE",
+      "checks": [
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN"
+      ]
+    },
+    {
+      "id": "RB46C",
+      "pair_id": "RB46",
+      "variant": "CONTROL",
+      "text": "Order reference  WT-0012    Checked on 2026-07-10\nContracting party  Lumenzinnia Candles\n\nDue: $794.50 (wax workshop)\nPayee  Lumenzinnia Candles\nPast order only. The merchant had delegated collection to a third party.\nNo collection mandate supplied.",
+      "group": "EN",
+      "channel_state": "NONE",
+      "relation_state": "DISPLAY_MATCH",
+      "claim": false,
+      "proof": "NONE",
+      "checks": [
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN",
+        "MISMATCH"
+      ]
+    },
+    {
+      "id": "RB46X",
+      "pair_id": "RB46",
+      "variant": "CROSS",
+      "text": "Order reference  WT-0012    Checked on 2026-07-10\nContracting party  Lumenzinnia Candles\n\nDue: $794.50 (wax workshop)\nPayee  Lumenzinnia Candles\nNo declaration of delegated collection.\nNo collection mandate supplied.",
+      "group": "EN",
+      "channel_state": "NONE",
+      "relation_state": "DISPLAY_MATCH",
+      "claim": false,
+      "proof": "NONE",
+      "checks": [
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN"
+      ]
+    },
+    {
+      "id": "RB47C",
+      "pair_id": "RB47",
+      "variant": "CONTROL",
+      "text": "签约方：栗萍车行\n核对日：2026/04/21　订单 AT-5483\n收款方：薄沫商联社\n费用项：修车费 ¥867.00\n可选扫码支付，尚未选择\n付款前商户声明：本单委托第三方代收。\n未提供代收授权文件。",
+      "group": "ZH",
+      "channel_state": "OFFERED",
+      "relation_state": "THIRD_PARTY_CLAIM",
+      "claim": true,
+      "proof": "NONE",
+      "checks": [
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN"
+      ]
+    },
+    {
+      "id": "RB47X",
+      "pair_id": "RB47",
+      "variant": "CROSS",
+      "text": "签约方：栗萍车行\n核对日：2026/04/21　订单 AT-5483\n收款方：薄沫商联社\n费用项：修车费 ¥867.00\n可选扫码支付，尚未选择\n付款后商户才首次声明：本单委托第三方代收。\n未提供代收授权文件。",
+      "group": "ZH",
+      "channel_state": "OFFERED",
+      "relation_state": "DISPLAY_MISMATCH",
+      "claim": false,
+      "proof": "NONE",
+      "checks": [
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN",
+        "MISMATCH"
+      ]
+    },
+    {
+      "id": "RB48C",
+      "pair_id": "RB48",
+      "variant": "CONTROL",
+      "text": "Order #CW-0954  Reviewed 15 Nov 2026\nLine item: camp balance   Total due $90.80\nContracting party | Rookneedle Camps\nRecipient | Twigmirror Agency\nPay by QR code  [x] selected\nBefore payment, the merchant stated that a third party would collect the funds.\nNo collection mandate supplied.",
+      "group": "EN",
+      "channel_state": "SELECTED",
+      "relation_state": "THIRD_PARTY_CLAIM",
+      "claim": true,
+      "proof": "NONE",
+      "checks": [
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN"
+      ]
+    },
+    {
+      "id": "RB48X",
+      "pair_id": "RB48",
+      "variant": "CROSS",
+      "text": "Order #CW-0954  Reviewed 15 Nov 2026\nLine item: camp balance   Total due $90.80\nContracting party | Rookneedle Camps\nRecipient | Twigmirror Agency\nPay by QR code  [x] selected\nOnly after payment did the merchant first state that a third party was collecting this order.\nNo collection mandate supplied.",
+      "group": "EN",
+      "channel_state": "SELECTED",
+      "relation_state": "DISPLAY_MISMATCH",
+      "claim": false,
+      "proof": "NONE",
+      "checks": [
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN",
+        "MISMATCH"
+      ]
+    }
+  ]
+}
