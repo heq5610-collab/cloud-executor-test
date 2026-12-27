@@ -1,0 +1,40 @@
+name: R17 independent synthetic blind OCR robustness
+on:
+  push:
+    branches: ["research/tianyan-v03-r17-ocr-robustness-20261227"]
+    paths: [".github/workflows/tianyan-r17-ocr-blind.yml"]
+permissions:
+  contents: write
+jobs:
+  r17-blind:
+    if: github.repository == 'heq5610-collab/cloud-executor-test' && github.event.repository.private == false
+    runs-on: ubuntu-24.04
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - name: Retrieve independent frozen holdout without changing candidate
+        run: |
+          git fetch --no-tags --depth=1 origin 147fb3c9f01602234a4ca6aa450aacb42cb2d793
+          git show FETCH_HEAD:tianyan-v03-r17-blind/holdout.json > /tmp/r17-holdout.json
+          test "$(git hash-object /tmp/r17-holdout.json)" = 5bf52fefce1c24c03eb14844fcb4c10ee4c4de58
+          test "$(git hash-object tianyan-v03-r17/parser.js)" = ecdb4e16879ed9005f3a12699f234853d8a4cf67
+          test "$(git hash-object tianyan-v03-r17/browser-r17.js)" = f3a3ccf35d7487b915fe223e3da87f672da0ba27
+      - name: Install public local browser test dependencies
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq fonts-noto-cjk
+          python -m pip install 'Pillow==11.3.0' 'selenium==4.34.2'
+      - name: Execute synthetic text, actual browser WASM images, and lifecycle tests
+        run: python tianyan-v03-r17/run.py
+      - name: Persist actual results only
+        if: always()
+        run: |
+          dir=tianyan-v03-r17
+          if [ ! -f "$dir/r17-result.json" ]; then
+            printf '{"status":"BLOCKED_SETUP","run_id":"%s","head_sha":"%s","synthetic_only":true,"physical_iphone_r17":"UNTESTED"}\n' "$GITHUB_RUN_ID" "$GITHUB_SHA" > "$dir/r17-result.json"
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add "$dir/r17-result.json"
+          git commit -m "Seal R17 actual independent synthetic results [skip ci]"
+          git push origin HEAD:refs/heads/research/tianyan-v03-r17-ocr-robustness-20261227
