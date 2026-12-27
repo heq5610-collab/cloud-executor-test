@@ -1,0 +1,301 @@
+{
+  "previous": {
+    "ref": "d76ba18d5bca757ff09ce2ade0062cbc40df36f0",
+    "path": "r32/freeze-b.json",
+    "blob": "65da81d594a958eb33a92f097f8d5d9c4265ebad"
+  },
+  "second_set": {
+    "ref": "7a5ba6bff01f92cf908a44d02309ab4c0bca21f7",
+    "path": "r32/confirm-b.json",
+    "blob": "493fbea7ab3a8b796f8c69c0e0968e5ada526dd7"
+  },
+  "new_models": [
+    {
+      "ref": "4f93ecd72e2000298099fe8c2add6a3d28a747a3",
+      "path": "r32/resolve-c.js",
+      "blob": "1c2f6adef99ae8411d3f2fdb89bd2f75a72998b4"
+    },
+    {
+      "ref": "291dc48274ed5cbc93f8a111a513b5afa258e250",
+      "path": "r32/ocr-c.js",
+      "blob": "32d2684ccba167a64f7bd0aa7e17964d05c7f830"
+    },
+    {
+      "ref": "bca82b6723675e9a5e1ed44db6863fcc80960013",
+      "path": "r32/probes-c.js",
+      "blob": "ff8e6306c09436053a238560344be51fc5f823f3"
+    }
+  ],
+  "historical": {
+    "ref": "e999f409431534227fead5a839f25fe2df3ea227",
+    "path": "r32/historical-four.json",
+    "blob": "1fcf33f49bd630160a5b8b8d2347e320cbbecdcb"
+  },
+  "development": {
+    "correctedKnownOnly": [
+      [
+        "HC19A",
+        "LINKED",
+        "REAUTHORIZED",
+        [],
+        [
+          "WITNESS",
+          "REVOKED"
+        ]
+      ],
+      [
+        "HC20B",
+        "LINKED",
+        "REAUTHORIZED",
+        [],
+        [
+          "REVOKED",
+          "WITNESS"
+        ]
+      ],
+      [
+        "HC21B",
+        "LINKED",
+        "REAUTHORIZED",
+        [],
+        [
+          "WITNESS",
+          "REVOKED"
+        ]
+      ],
+      [
+        "HC25B",
+        "LINKED",
+        "SINGLE",
+        [],
+        [
+          "OTHER_ORDER",
+          "WITNESS"
+        ]
+      ],
+      [
+        "HC26A",
+        "LINKED",
+        "SINGLE",
+        [],
+        [
+          "WITNESS",
+          "OTHER_FEE"
+        ]
+      ],
+      [
+        "HC27B",
+        "LINKED",
+        "SINGLE",
+        [],
+        [
+          "WITNESS",
+          "EXPIRED"
+        ]
+      ],
+      [
+        "HC28A",
+        "LINKED",
+        "SINGLE",
+        [],
+        [
+          "OTHER_FEE",
+          "WITNESS"
+        ]
+      ],
+      [
+        "HC29B",
+        "LINKED",
+        "SINGLE",
+        [],
+        [
+          "OTHER_ORDER",
+          "WITNESS"
+        ]
+      ],
+      [
+        "HC30A",
+        "LINKED",
+        "SINGLE",
+        [],
+        [
+          "WITNESS",
+          "EXPIRED"
+        ]
+      ],
+      [
+        "HC31A",
+        "LINKED",
+        "SINGLE",
+        [],
+        [
+          "WITNESS",
+          "OTHER_ORDER"
+        ]
+      ],
+      [
+        "HC32B",
+        "LINKED",
+        "SINGLE",
+        [],
+        [
+          "OTHER_FEE",
+          "WITNESS"
+        ]
+      ],
+      [
+        "HC33A",
+        "LINKED",
+        "SINGLE",
+        [],
+        [
+          "OTHER_FEE",
+          "WITNESS"
+        ]
+      ],
+      [
+        "HC34B",
+        "LINKED",
+        "SINGLE",
+        [],
+        [
+          "WITNESS",
+          "OTHER_ORDER"
+        ]
+      ],
+      [
+        "HC35A",
+        "LINKED",
+        "SINGLE",
+        [],
+        [
+          "WITNESS",
+          "OTHER_FEE"
+        ]
+      ],
+      [
+        "HC36B",
+        "LINKED",
+        "SINGLE",
+        [],
+        [
+          "OTHER_FEE",
+          "WITNESS"
+        ]
+      ]
+    ],
+    "newProbes": [
+      {
+        "name": "separate-fee",
+        "want": true,
+        "got": "LINKED",
+        "pass": true
+      },
+      {
+        "name": "same-id-other-fee",
+        "want": false,
+        "got": "CONFLICT",
+        "pass": true
+      },
+      {
+        "name": "overlapping-fee",
+        "want": false,
+        "got": "CONFLICT",
+        "pass": true
+      },
+      {
+        "name": "all-fees",
+        "want": false,
+        "got": "CONFLICT",
+        "pass": true
+      },
+      {
+        "name": "expired-different-id",
+        "want": true,
+        "got": "LINKED",
+        "pass": true
+      },
+      {
+        "name": "same-id-expired",
+        "want": false,
+        "got": "CONFLICT",
+        "pass": true
+      },
+      {
+        "name": "expiry-at-cutoff",
+        "want": false,
+        "got": "CONFLICT",
+        "pass": true
+      },
+      {
+        "name": "false-pre",
+        "want": false,
+        "got": "PARTIAL",
+        "pass": true
+      },
+      {
+        "name": "conflict-different-id",
+        "want": false,
+        "got": "CONFLICT",
+        "pass": true
+      },
+      {
+        "name": "unknown-order",
+        "want": false,
+        "got": "CONFLICT",
+        "pass": true
+      },
+      {
+        "name": "other-order",
+        "want": true,
+        "got": "LINKED",
+        "pass": true
+      },
+      {
+        "name": "other-order-referenced",
+        "want": false,
+        "got": "CONFLICT",
+        "pass": true
+      },
+      {
+        "name": "same-id-other-order",
+        "want": false,
+        "got": "CONFLICT",
+        "pass": true
+      },
+      {
+        "name": "unknown-id",
+        "want": false,
+        "got": "CONFLICT",
+        "pass": true
+      },
+      {
+        "name": "incomplete-anchor",
+        "want": false,
+        "got": "CONFLICT",
+        "pass": true
+      },
+      {
+        "name": "pre-missing",
+        "want": false,
+        "got": "PARTIAL",
+        "pass": true
+      },
+      {
+        "name": "review-before-visibility",
+        "want": false,
+        "got": "CONFLICT",
+        "pass": true
+      }
+    ]
+  },
+  "unopened": {
+    "branch": "research/r32-scope-20261227",
+    "path": "r32-scope/holdout.json"
+  },
+  "design": [
+    "Use unchanged binary stress mode of score.js. Compare frozen R31C1 and C on new paired explicit synthetic strings. Prior corrected records are development only. No post-hoc pooling or model selection. Guard checks unchanged.",
+    "Focus only on reauthorization wording, other order, different fee or expired distractor vs real competing recipient and anti-splicing. Distinct IDs and no references required for scope quarantine in the presence of a complete witness. No broad deployment conclusion or payment authorization.",
+    "Risk: text inequality need not mean disjoint service scope. References and aliases may be unrecognized. Missing order/ID/recipient or ambiguous chronology may yield manual review."
+  ]
+}
