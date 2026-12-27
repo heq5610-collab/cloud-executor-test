@@ -1,0 +1,30 @@
+"use strict";
+// Offline scope probes distinct from blind predictions. May be run with Node.
+module.exports=function probes(engine,snapshot,digest){
+ const {host,lookup}=engine,day=snapshot.asOf,tests=[];
+ const eq=(name,got,expected)=>tests.push({name,got,expected,pass:got===expected});
+ eq("hash empty",digest(""),"e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855");
+ eq("hash abc",digest("abc"),"ba7816bf8f01cfea414140de5dae2223b00361a396177a9cb410ff61f20015ad");
+ eq("ASCII lowercase + final dot",host("HTTPS://A.B.EXAMPLE.TEST./p?k=1"),"a.b.example.test");
+ eq("credential URL",host("https://safe.test@fake.test"),null);
+ eq("percent encoding",host("https://%61.test"),null);
+ eq("IDN withheld",host("xn--pple-43d.test"),null);
+ eq("path only",host("/path"),null);
+ eq("IP unsupported",host("127.0.0.1"),null);
+ eq("malformed",host("https://a..test"),null);
+ eq("ambiguous separators",host("https://safe.test\\anything"),null);
+ eq("empty",host(""),null);
+ const zero=lookup("absent-site.test",day,snapshot,digest);
+ eq("absence not safe",zero.decision,"UNKNOWN");
+ eq("no clearance",zero.visit_clearance||zero.payment_clearance,false);
+ const demo={entries:[{kind:"OFFICIAL",digest:digest("example.test"),event:"2025-11-04",published:"2026-06-03",source:"test",topic:"SCAM",withdrawn:"2026-12-26"}]};
+ const q=(s,t)=>lookup(s,t,demo,digest).decision;
+ eq("before publication",q("example.test","2026-06-02"),"UNKNOWN");
+ eq("time eligible",q("example.test","2026-06-04"),"CONFIRMED_HISTORY");
+ eq("after withdrawal",q("example.test","2026-12-27"),"UNKNOWN");
+ eq("no www inheritance",q("www.example.test","2026-06-04"),"UNKNOWN");
+ eq("suffix lookalike",q("example.test.evil.test","2026-06-04"),"UNKNOWN");
+ eq("no redirected query",q("https://outer.test/?u=example.test","2026-06-04"),"UNKNOWN");
+ eq("no invalid day",q("example.test","2026-06-31"),"UNKNOWN");
+ return tests;
+};
