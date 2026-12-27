@@ -1,0 +1,63 @@
+[
+  {
+    "id": "C1",
+    "digest": "f252d7f7e06a1dd4d26d306ed47efd33df69cf02f2b1ffecba5b538b97d78004",
+    "kind": "TERMS",
+    "source": "P1",
+    "event": "2026-12-27",
+    "published": "2026-12-27",
+    "subject": "SELF1"
+  },
+  {
+    "id": "C2",
+    "digest": "b0b6de5809190a201af4701e43fc4237953b44dcdac97dda59df8e12f8b3f314",
+    "kind": "TERMS",
+    "source": "P2",
+    "event": "2026-12-27",
+    "published": "2026-12-27",
+    "subject": "SELF2"
+  },
+  {
+    "id": "C3",
+    "digest": "997866c51d269afe09a8765648accf266238a1a8610a2da6007fcc8e76c165de",
+    "kind": "TERMS",
+    "source": "P3",
+    "event": "2026-12-27",
+    "published": "2026-12-27",
+    "subject": "SELF3"
+  },
+  {
+    "id": "C4",
+    "digest": "3646d0459145b308c5bbcd4a7553d34150b75ff76954f246b6618976bc9b69cb",
+    "kind": "TERMS",
+    "source": "P4",
+    "event": "2026-12-27",
+    "published": "2026-12-27",
+    "subject": "SELF4"
+  },
+  {
+    "id": "C5",
+    "digest": "7785321b1fb9b33d405b2eddb7ab9e07b0c7ae2ce399338c5711e23e82207fac",
+    "kind": "TERMS",
+    "source": "P5",
+    "event": "2026-12-27",
+    "published": "2026-12-27",
+    "subject": "SELF5"
+  },
+  {
+    "id": "C6",
+    "digest": "f5a92363a1a98b578673911eaf38371562c52841fa88f2a276117ad17725d875",
+    "kind": "TERMS",
+    "source": "P6",
+    "event": "2026-12-27",
+    "published": "2026-12-27",
+    "subject": "SELF6"
+  },
+  {
+    "id": "H1",
+    "digest": "fa1a9b62815c6ad7207fc54bda627ecb09fd9564327a3349676d1815982c3835",
+    "kind": "OLD_REPORT",
+    "published": "2016-07-22",
+    "event": null
+  }
+]
