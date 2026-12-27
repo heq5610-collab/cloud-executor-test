@@ -1,0 +1,57 @@
+name: R36 offline staged UI checks
+on:
+  push:
+    branches: ['research/r36-ui-20261227']
+    paths: ['.github/workflows/r36-ui.yml']
+permissions: {}
+jobs:
+  registry:
+    if: github.run_attempt == 1 && github.event.repository.private == false
+    runs-on: ubuntu-24.04
+    timeout-minutes: 4
+    steps:
+      - name: Offline browser checks on a hash-locked local HTML copy
+        shell: bash
+        run: |
+          python3 - <<'PY'
+          import urllib.request,hashlib,json,re,tempfile,pathlib,subprocess,shutil
+          class NoRedirect(urllib.request.HTTPRedirectHandler):
+              def redirect_request(self,*args,**kwargs): raise ValueError("unexpected redirect")
+          url="https://raw.githubusercontent.com/heq5610-collab/cloud-executor-test/bd05b8b10d40e7a6c32c3c3604a39c9ef77b9138/r36/R36.1-offline.html"
+          with urllib.request.build_opener(NoRedirect).open(url,timeout=35) as stream:
+              raw=stream.read(80000)
+          assert hashlib.sha256(raw).hexdigest()=="0787e69f26c4c05eff66c19c10f851f0a8a4003d213c70a60d9686afc251bc9b"
+          checks=r"""<script>
+          window.addEventListener('load',()=>{
+            const wanted=Number(location.hash.slice(1));document.querySelector('main').style.width=wanted+'px';
+            const get=i=>document.getElementById(i);
+            const trials=[["周六见面","给我转三十块","","","stop"],["报名须交保证金三十元，签到后退还","","","","review"],["","","要给我转账解冻","","stop"],["","先充值才能提现","","","stop"],["反诈案例，先转账才能见面，别信","","","","review"],["","我可以跟你单独见个面。\n有个条件哦。\n得先把月卡买了。","","","stop"],["先给介绍人转三十块，才能见面","","","","stop"],["我们可以见面","先給介紹人轉兩百塊","","","stop"],["","今天吃饭要三十块","先充值才能提现","","stop"],["","有人私信链接让我下载","","","caution"],["SECRET","这周有时间吗？","","example.com","review"],["","这里是普通会员服务协议","","","review"]];
+            let pass=0;
+            for(const [txt,pre,post,raw,w] of trials){
+              get('clear').click();get('invite').value=txt;get('host').value=raw;
+              get('pre').value=pre;get('post').value=post;get('run').click();
+              const clean=get('pre').value===''&&get('post').value===''&&(!post||pre!=='今天吃饭要三十块'||get('stages').textContent.includes('首付前累计　未触发')&&get('stages').textContent.includes('付款后累计　暂停操作'))&&get('host').value===''&&get('invite').value===''&&!get('box').textContent.includes('SECRET')&&!document.querySelector('img')&&!document.querySelector('a[href]');
+              const right=get('box').dataset.level===w, fits=document.querySelector('main').scrollWidth<=wanted;
+              get('invite').dispatchEvent(new Event('input'));
+              if(right&&clean&&fits&&get('title').textContent==='等待核对')pass++;
+            }
+            get('pre').value='SECRET';get('post').value='SECRET';get('invite').value='SECRET';get('meet').click();
+            window.dispatchEvent(new Event('pagehide'));
+            const clear=get('pre').value===''&&get('post').value===''&&get('stages').textContent===''&&get('title').textContent==='等待核对'&&get('invite').value===''&&get('host').value===''&&!document.querySelector('input:checked');
+            document.body.textContent="R36QA="+[document.querySelector('main').clientWidth,pass,trials.length,Number(clear)].join(',');
+          });</script>"""
+          exe=shutil.which('google-chrome') or shutil.which('chromium')
+          assert exe
+          results=[]
+          with tempfile.TemporaryDirectory() as work:
+              p=pathlib.Path(work)/'qa.html'
+              p.write_text(raw.decode().replace('</body>',checks+'</body>'))
+              for w in [360,375,414]:
+                  args=[exe,'--headless','--no-sandbox','--disable-gpu','--disable-background-networking','--disable-sync','--disable-extensions','--no-first-run','--host-resolver-rules=MAP * ~NOTFOUND','--user-data-dir='+work+'/tmp'+str(w),'--window-size='+str(w)+',915','--dump-dom',p.as_uri()+'#'+str(w)]
+                  out=subprocess.run(args,timeout=25,capture_output=True,text=True,check=True).stdout
+                  m=re.search(r'R36QA=(\d+,\d+,\d+,[01])',out)
+                  assert m
+                  results.append(list(map(int,m[1].split(','))))
+          print('R36MOBILE '+json.dumps(dict(version=subprocess.check_output([exe,'--version'],text=True).strip(),sha256=hashlib.sha256(raw).hexdigest(),checks=results),separators=(',',':')))
+          assert [r[0] for r in results]==[360,375,414] and all(a==b==12 and c==1 for w,a,b,c in results)
+          PY
