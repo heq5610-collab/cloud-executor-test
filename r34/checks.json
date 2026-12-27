@@ -1,0 +1,70 @@
+{
+  "workflow": {
+    "ref": "db489a5a9447be551f1c89e58d4af0f9b5cf34a6",
+    "branch": "research/r34-check-20261227",
+    "path": ".github/workflows/r34-limited.yml",
+    "blob": "dd9e49c4ad22142fa04b2271d689e20422a54664",
+    "bytes": 6795,
+    "sha256": "0ea4ee1d6159aebbde237e8a7d78b6b25f6785827dd7ce8f586d81ca5d4743a4"
+  },
+  "run": 52068022887,
+  "job": 160996102379,
+  "conclusion": "success",
+  "registry": "https://data.gov.tw/dataset/176455",
+  "coverage": "Taiwan 165 monthly stop-resolution public CSV only. No result on mainland registry. No live testing.",
+  "csv": {
+    "timestamp": "2026-12-27T06:19:53.540537+00:00",
+    "rows": 113991,
+    "bytes": 12378450,
+    "sha256": "e2dc3430bad98389ef56d247f9710c2339f307878f03f0cfc9bea13e3182e745",
+    "excluded": {
+      "invalid_or_unsupported_host": 85
+    },
+    "matched": {
+      "C1": [],
+      "C2": [],
+      "C3": [],
+      "C4": [],
+      "C5": [],
+      "C6": [],
+      "H1": [],
+      "R34R01": [],
+      "R34R02": [],
+      "R34R03": [],
+      "R34R04": [],
+      "R34R05": [],
+      "R34R06": []
+    }
+  },
+  "browser": {
+    "version": "Google Chrome 158.0.8127.88",
+    "sha256": "944df8a38d4cecd16bae1f20331c44615f1c471f9a7cdeba721dfc0670f304b8",
+    "checks": [
+      [
+        360,
+        12,
+        12,
+        1
+      ],
+      [
+        390,
+        12,
+        12,
+        1
+      ],
+      [
+        430,
+        12,
+        12,
+        1
+      ]
+    ]
+  },
+  "columns": [
+    "CSS main width on headless Linux Chrome",
+    "passed",
+    "cases",
+    "reset passed"
+  ],
+  "notes": "Local hash-locked temporary HTML with injected test harness. Three layouts of the same 12 trials. Not a phone, network packet capture or iOS run."
+}
