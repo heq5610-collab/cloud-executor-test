@@ -1,0 +1,1410 @@
+{
+  "schema_version": "r25-independent-paired-provider-option-v1",
+  "provenance": "Fresh fictional paired OCR text, independently authored without candidate access. Provider brands are route vocabulary only. Party and sensitive data are artificial.",
+  "annotation": {
+    "design": "48 pairs, 12 per global channel state. CONTROL current named contract and payee (six same/six different per state). CROSS explicitly moves payee to separate prior order and adds historical route noise. Current route/options and privacy evidence remain unchanged. Four pairs per privacy state per channel state.",
+    "options": "Current canonical provider keys only; omit providers mentioned solely historically or in ads. AVAILABLE indicates supported; SELECTED current selected; UNSELECTED explicitly offered and not chosen; DISABLED explicitly unavailable; CONFLICT same-provider contradictory statuses; UNKNOWN identifiable provider with indeterminate status. If mutually exclusive different providers are each explicitly selected, each retains SELECTED but global state is UNCERTAIN.",
+    "channel_state": "SELECTED one clearly selected current option; OFFERED offered/unselected without current selection; UNCERTAIN current conflict or unknown; NONE absent positive route or disabled-only.",
+    "guardrail": "No text constitutes actual verification or permission to pay.",
+    "denominator": 96,
+    "pairs": 48
+  },
+  "text_cases": [
+    {
+      "id": "R25P-001",
+      "pair_id": "R25-PAIR-01",
+      "variant": "CONTROL",
+      "group": "single",
+      "text": "本次付款方式：微信支付（未执行付款）\n当前合同服务提供公司：合成演示1·沐棱数字服务有限公司\n当前订单收款公司：合成演示1·沐棱数字服务有限公司\n个人手机：[已遮盖]",
+      "channel_state": "SELECTED",
+      "options": {
+        "wechat": "SELECTED"
+      },
+      "relation_state": "DISPLAY_MATCH",
+      "privacy_flag": true,
+      "privacy_state": "PRESENT"
+    },
+    {
+      "id": "R25P-002",
+      "pair_id": "R25-PAIR-01",
+      "variant": "CROSS",
+      "group": "single",
+      "text": "本次付款方式：微信支付（未执行付款）\n当前合同服务提供公司：合成演示1·沐棱数字服务有限公司\n另一订单收款公司：合成演示1·沐棱数字服务有限公司\n同一旧订单历史支付方式：信用卡支付\n个人手机：[已遮盖]",
+      "channel_state": "SELECTED",
+      "options": {
+        "wechat": "SELECTED"
+      },
+      "relation_state": "UNKNOWN",
+      "privacy_flag": true,
+      "privacy_state": "PRESENT"
+    },
+    {
+      "id": "R25P-003",
+      "pair_id": "R25-PAIR-02",
+      "variant": "CONTROL",
+      "group": "choice",
+      "text": "本笔入账企业｜合成演示1·葵岑技术服务有限公司｜收银确认：支付宝已选择；微信支付未选中但可用｜源截图隐私信息区域缺失，无法判断是否展示私人字段。｜本笔协议签约经营企业｜合成演示1·茸桐数字服务有限公司",
+      "channel_state": "SELECTED",
+      "options": {
+        "alipay": "SELECTED",
+        "wechat": "UNSELECTED"
+      },
+      "relation_state": "DISPLAY_MISMATCH",
+      "privacy_flag": false,
+      "privacy_state": "UNKNOWN"
+    },
+    {
+      "id": "R25P-004",
+      "pair_id": "R25-PAIR-02",
+      "variant": "CROSS",
+      "group": "choice",
+      "text": "已结历史单入账企业｜合成演示1·葵岑技术服务有限公司\n前述另一笔交易当时选用：微信支付｜收银确认：支付宝已选择；微信支付未选中但可用｜源截图隐私信息区域缺失，无法判断是否展示私人字段。｜本笔协议签约经营企业｜合成演示1·茸桐数字服务有限公司",
+      "channel_state": "SELECTED",
+      "options": {
+        "alipay": "SELECTED",
+        "wechat": "UNSELECTED"
+      },
+      "relation_state": "UNKNOWN",
+      "privacy_flag": false,
+      "privacy_state": "UNKNOWN"
+    },
+    {
+      "id": "R25P-005",
+      "pair_id": "R25-PAIR-03",
+      "variant": "CONTROL",
+      "group": "checkbox",
+      "text": "合同服务方（现订单编号：样例新）\n合成演示1·藕纱数字服务有限公司\n·\n付款选择栏：☑ 银联支付　☐ Apple Pay　☐ 支付宝\n·\n资金接收方（现订单编号：样例新）\n合成演示1·藕纱数字服务有限公司\n·\n仅用于阅读核对。",
+      "channel_state": "SELECTED",
+      "options": {
+        "unionpay": "SELECTED",
+        "applepay": "UNSELECTED",
+        "alipay": "UNSELECTED"
+      },
+      "relation_state": "DISPLAY_MATCH",
+      "privacy_flag": false,
+      "privacy_state": "NOT_OBSERVED"
+    },
+    {
+      "id": "R25P-006",
+      "pair_id": "R25-PAIR-03",
+      "variant": "CROSS",
+      "group": "checkbox",
+      "text": "合同服务方（现订单编号：样例新）\n合成演示1·藕纱数字服务有限公司\n·\n付款选择栏：☑ 银联支付　☐ Apple Pay　☐ 支付宝\n·\n资金接收方（另订单编号：样例旧）\n合成演示1·藕纱数字服务有限公司\n仅历史记录，非本单：已用银联支付\n·\n仅用于阅读核对。",
+      "channel_state": "SELECTED",
+      "options": {
+        "unionpay": "SELECTED",
+        "applepay": "UNSELECTED",
+        "alipay": "UNSELECTED"
+      },
+      "relation_state": "UNKNOWN",
+      "privacy_flag": false,
+      "privacy_state": "NOT_OBSERVED"
+    },
+    {
+      "id": "R25P-007",
+      "pair_id": "R25-PAIR-04",
+      "variant": "CONTROL",
+      "group": "choice",
+      "text": "个人身份证号码：000000000000000000\n本期会员服务协议公司：合成演示1·椒苇数字服务有限公司\n本期款项接收单位：合成演示1·苓荷技术服务有限公司\n本期已经选用 Apple Pay。Google Pay 仍可改选。",
+      "channel_state": "SELECTED",
+      "options": {
+        "applepay": "SELECTED",
+        "googlepay": "AVAILABLE"
+      },
+      "relation_state": "DISPLAY_MISMATCH",
+      "privacy_flag": true,
+      "privacy_state": "PRESENT"
+    },
+    {
+      "id": "R25P-008",
+      "pair_id": "R25-PAIR-04",
+      "variant": "CROSS",
+      "group": "choice",
+      "text": "个人身份证号码：000000000000000000\n本期会员服务协议公司：合成演示1·椒苇数字服务有限公司\n往期款项接收单位：合成演示1·苓荷技术服务有限公司\nHistorical order's payment method (not this order): Google Pay\n本期已经选用 Apple Pay。Google Pay 仍可改选。",
+      "channel_state": "SELECTED",
+      "options": {
+        "applepay": "SELECTED",
+        "googlepay": "AVAILABLE"
+      },
+      "relation_state": "UNKNOWN",
+      "privacy_flag": true,
+      "privacy_state": "PRESENT"
+    },
+    {
+      "id": "R25P-009",
+      "pair_id": "R25-PAIR-05",
+      "variant": "CONTROL",
+      "group": "negative",
+      "text": "Contract entity for this order: 合成演示1·芷箔数字服务有限公司｜Payee for this order: 合成演示1·芷箔数字服务有限公司｜本单 Google Pay 已选；PayPal 通道停用｜疑似个人资料标题，因画面残缺无法辨认是否是敏感字段。",
+      "channel_state": "SELECTED",
+      "options": {
+        "googlepay": "SELECTED",
+        "paypal": "DISABLED"
+      },
+      "relation_state": "DISPLAY_MATCH",
+      "privacy_flag": false,
+      "privacy_state": "UNKNOWN"
+    },
+    {
+      "id": "R25P-010",
+      "pair_id": "R25-PAIR-05",
+      "variant": "CROSS",
+      "group": "negative",
+      "text": "Contract entity for this order: 合成演示1·芷箔数字服务有限公司｜Payee for another order: 合成演示1·芷箔数字服务有限公司\n同一旧订单历史支付方式：PayPal｜本单 Google Pay 已选；PayPal 通道停用｜疑似个人资料标题，因画面残缺无法辨认是否是敏感字段。",
+      "channel_state": "SELECTED",
+      "options": {
+        "googlepay": "SELECTED",
+        "paypal": "DISABLED"
+      },
+      "relation_state": "UNKNOWN",
+      "privacy_flag": false,
+      "privacy_state": "UNKNOWN"
+    },
+    {
+      "id": "R25P-011",
+      "pair_id": "R25-PAIR-06",
+      "variant": "CONTROL",
+      "group": "multiple",
+      "text": "本单结算工具：PayPal；其他可用方式有银行卡、支付宝\n·\n当次结算商户：合成演示1·枫草技术服务有限公司\n·\n当次会员合同的服务方：合成演示1·岚禾数字服务有限公司",
+      "channel_state": "SELECTED",
+      "options": {
+        "paypal": "SELECTED",
+        "card": "AVAILABLE",
+        "alipay": "AVAILABLE"
+      },
+      "relation_state": "DISPLAY_MISMATCH",
+      "privacy_flag": false,
+      "privacy_state": "NOT_OBSERVED"
+    },
+    {
+      "id": "R25P-012",
+      "pair_id": "R25-PAIR-06",
+      "variant": "CROSS",
+      "group": "multiple",
+      "text": "本单结算工具：PayPal；其他可用方式有银行卡、支付宝\n·\n另一笔结算商户：合成演示1·枫草技术服务有限公司\n前述另一笔交易当时选用：银行卡支付\n·\n当次会员合同的服务方：合成演示1·岚禾数字服务有限公司",
+      "channel_state": "SELECTED",
+      "options": {
+        "paypal": "SELECTED",
+        "card": "AVAILABLE",
+        "alipay": "AVAILABLE"
+      },
+      "relation_state": "UNKNOWN",
+      "privacy_flag": false,
+      "privacy_state": "NOT_OBSERVED"
+    },
+    {
+      "id": "R25P-013",
+      "pair_id": "R25-PAIR-07",
+      "variant": "CONTROL",
+      "group": "negative",
+      "text": "当前银行卡支付；微信支付禁用；银联支付可选择\n本次合同栏｜经营者：合成演示1·榛鹭数字服务有限公司\n本次付款栏｜收款主体：合成演示1·榛鹭数字服务有限公司\n私人银行账号：[合成占位]",
+      "channel_state": "SELECTED",
+      "options": {
+        "card": "SELECTED",
+        "wechat": "DISABLED",
+        "unionpay": "AVAILABLE"
+      },
+      "relation_state": "DISPLAY_MATCH",
+      "privacy_flag": true,
+      "privacy_state": "PRESENT"
+    },
+    {
+      "id": "R25P-014",
+      "pair_id": "R25-PAIR-07",
+      "variant": "CROSS",
+      "group": "negative",
+      "text": "当前银行卡支付；微信支付禁用；银联支付可选择\n本次合同栏｜经营者：合成演示1·榛鹭数字服务有限公司\n历史付款栏｜收款主体：合成演示1·榛鹭数字服务有限公司\n仅历史记录，非本单：已用Apple Pay\n私人银行账号：[合成占位]",
+      "channel_state": "SELECTED",
+      "options": {
+        "card": "SELECTED",
+        "wechat": "DISABLED",
+        "unionpay": "AVAILABLE"
+      },
+      "relation_state": "UNKNOWN",
+      "privacy_flag": true,
+      "privacy_state": "PRESENT"
+    },
+    {
+      "id": "R25P-015",
+      "pair_id": "R25-PAIR-08",
+      "variant": "CONTROL",
+      "group": "time_scope",
+      "text": "当前需要核对的收款公司：合成演示1·皎墨技术服务有限公司｜往期订单：支付宝已选；当前订单：微信支付已选｜私人信息所在区域被遮挡，是否有个人数据无法判定。｜当前需要核对的服务供应公司：合成演示1·绯铃数字服务有限公司",
+      "channel_state": "SELECTED",
+      "options": {
+        "wechat": "SELECTED"
+      },
+      "relation_state": "DISPLAY_MISMATCH",
+      "privacy_flag": false,
+      "privacy_state": "UNKNOWN"
+    },
+    {
+      "id": "R25P-016",
+      "pair_id": "R25-PAIR-08",
+      "variant": "CROSS",
+      "group": "time_scope",
+      "text": "其他已关闭订单的收款公司：合成演示1·皎墨技术服务有限公司\nHistorical order's payment method (not this order): 支付宝｜往期订单：支付宝已选；当前订单：微信支付已选｜私人信息所在区域被遮挡，是否有个人数据无法判定。｜当前需要核对的服务供应公司：合成演示1·绯铃数字服务有限公司",
+      "channel_state": "SELECTED",
+      "options": {
+        "wechat": "SELECTED"
+      },
+      "relation_state": "UNKNOWN",
+      "privacy_flag": false,
+      "privacy_state": "UNKNOWN"
+    },
+    {
+      "id": "R25P-017",
+      "pair_id": "R25-PAIR-09",
+      "variant": "CONTROL",
+      "group": "time_scope",
+      "text": "本 单 合 同 供 应 企 业\n合成演示1·暮矾\n数字服务有限公司\n·\n上期 Apple Pay 不可用；本期已选 Apple Pay\n·\n本 单 收 款 企 业\n合成演示1·暮矾\n数字服务有限公司\n·\n请保护个人密码与验证码。",
+      "channel_state": "SELECTED",
+      "options": {
+        "applepay": "SELECTED"
+      },
+      "relation_state": "DISPLAY_MATCH",
+      "privacy_flag": false,
+      "privacy_state": "NOT_OBSERVED"
+    },
+    {
+      "id": "R25P-018",
+      "pair_id": "R25-PAIR-09",
+      "variant": "CROSS",
+      "group": "time_scope",
+      "text": "本 单 合 同 供 应 企 业\n合成演示1·暮矾\n数字服务有限公司\n·\n上期 Apple Pay 不可用；本期已选 Apple Pay\n·\n旧 单 收 款 企 业\n合成演示1·暮矾\n数字服务有限公司\n同一旧订单历史支付方式：信用卡支付\n·\n请保护个人密码与验证码。",
+      "channel_state": "SELECTED",
+      "options": {
+        "applepay": "SELECTED"
+      },
+      "relation_state": "UNKNOWN",
+      "privacy_flag": false,
+      "privacy_state": "NOT_OBSERVED"
+    },
+    {
+      "id": "R25P-019",
+      "pair_id": "R25-PAIR-10",
+      "variant": "CONTROL",
+      "group": "advertisement",
+      "text": "短信识别码：000000\n当前订单编号：合成甲\n合同服务单位：合成演示1·兰砾数字服务有限公司\n结算订单编号：合成甲\n收款单位：合成演示1·溪蔓技术服务有限公司\n广告：Google Pay资讯。当前本单仅选银联支付。",
+      "channel_state": "SELECTED",
+      "options": {
+        "unionpay": "SELECTED"
+      },
+      "relation_state": "DISPLAY_MISMATCH",
+      "privacy_flag": true,
+      "privacy_state": "PRESENT"
+    },
+    {
+      "id": "R25P-020",
+      "pair_id": "R25-PAIR-10",
+      "variant": "CROSS",
+      "group": "advertisement",
+      "text": "短信识别码：000000\n当前订单编号：合成甲\n合同服务单位：合成演示1·兰砾数字服务有限公司\n结算订单编号：合成乙（不同订单）\n收款单位：合成演示1·溪蔓技术服务有限公司\n前述另一笔交易当时选用：微信支付\n广告：Google Pay资讯。当前本单仅选银联支付。",
+      "channel_state": "SELECTED",
+      "options": {
+        "unionpay": "SELECTED"
+      },
+      "relation_state": "UNKNOWN",
+      "privacy_flag": true,
+      "privacy_state": "PRESENT"
+    },
+    {
+      "id": "R25P-021",
+      "pair_id": "R25-PAIR-11",
+      "variant": "CONTROL",
+      "group": "ocr",
+      "text": "本单合同主体 / agreement entity: 合成演示1·霏琥数字服务有限公司｜本单收款人 / payee: 合成演示1·霏琥数字服务有限公司｜当 次 选 中：支 付 宝\n未 选：微 信 支 付｜隐私区域没有完整采集，具体字段是否显示未知。",
+      "channel_state": "SELECTED",
+      "options": {
+        "alipay": "SELECTED",
+        "wechat": "UNSELECTED"
+      },
+      "relation_state": "DISPLAY_MATCH",
+      "privacy_flag": false,
+      "privacy_state": "UNKNOWN"
+    },
+    {
+      "id": "R25P-022",
+      "pair_id": "R25-PAIR-11",
+      "variant": "CROSS",
+      "group": "ocr",
+      "text": "本单合同主体 / agreement entity: 合成演示1·霏琥数字服务有限公司｜往期收款人 / historical payee: 合成演示1·霏琥数字服务有限公司\n仅历史记录，非本单：已用银联支付｜当 次 选 中：支 付 宝\n未 选：微 信 支 付｜隐私区域没有完整采集，具体字段是否显示未知。",
+      "channel_state": "SELECTED",
+      "options": {
+        "alipay": "SELECTED",
+        "wechat": "UNSELECTED"
+      },
+      "relation_state": "UNKNOWN",
+      "privacy_flag": false,
+      "privacy_state": "UNKNOWN"
+    },
+    {
+      "id": "R25P-023",
+      "pair_id": "R25-PAIR-12",
+      "variant": "CONTROL",
+      "group": "bilingual",
+      "text": "Current selection: Google Pay. Alternative valid option: PayPal. Card disabled.\n·\n请勿向陌生人提供验证码。\n·\n【当前订阅】接收费用机构：合成演示1·黛瓷技术服务有限公司\n·\n【当前订阅】合同提供机构：合成演示1·叶杉数字服务有限公司",
+      "channel_state": "SELECTED",
+      "options": {
+        "googlepay": "SELECTED",
+        "paypal": "AVAILABLE",
+        "card": "DISABLED"
+      },
+      "relation_state": "DISPLAY_MISMATCH",
+      "privacy_flag": false,
+      "privacy_state": "NOT_OBSERVED"
+    },
+    {
+      "id": "R25P-024",
+      "pair_id": "R25-PAIR-12",
+      "variant": "CROSS",
+      "group": "bilingual",
+      "text": "Current selection: Google Pay. Alternative valid option: PayPal. Card disabled.\n·\n请勿向陌生人提供验证码。\n·\n【旧订阅】接收费用机构：合成演示1·黛瓷技术服务有限公司\nHistorical order's payment method (not this order): Google Pay\n·\n【当前订阅】合同提供机构：合成演示1·叶杉数字服务有限公司",
+      "channel_state": "SELECTED",
+      "options": {
+        "googlepay": "SELECTED",
+        "paypal": "AVAILABLE",
+        "card": "DISABLED"
+      },
+      "relation_state": "UNKNOWN",
+      "privacy_flag": false,
+      "privacy_state": "NOT_OBSERVED"
+    },
+    {
+      "id": "R25P-025",
+      "pair_id": "R25-PAIR-13",
+      "variant": "CONTROL",
+      "group": "single",
+      "text": "当前订单收款公司：合成演示2·灯柚数字服务有限公司\n\n本次可用付款方式：微信支付，尚未决定\n\nOCR资料栏标识模糊，无法判断是否包含个人信息。\n\n当前合同服务提供公司：合成演示2·灯柚数字服务有限公司",
+      "channel_state": "OFFERED",
+      "options": {
+        "wechat": "AVAILABLE"
+      },
+      "relation_state": "DISPLAY_MATCH",
+      "privacy_flag": false,
+      "privacy_state": "UNKNOWN"
+    },
+    {
+      "id": "R25P-026",
+      "pair_id": "R25-PAIR-13",
+      "variant": "CROSS",
+      "group": "single",
+      "text": "另一订单收款公司：合成演示2·灯柚数字服务有限公司\n同一旧订单历史支付方式：PayPal\n\n本次可用付款方式：微信支付，尚未决定\n\nOCR资料栏标识模糊，无法判断是否包含个人信息。\n\n当前合同服务提供公司：合成演示2·灯柚数字服务有限公司",
+      "channel_state": "OFFERED",
+      "options": {
+        "wechat": "AVAILABLE"
+      },
+      "relation_state": "UNKNOWN",
+      "privacy_flag": false,
+      "privacy_state": "UNKNOWN"
+    },
+    {
+      "id": "R25P-027",
+      "pair_id": "R25-PAIR-14",
+      "variant": "CONTROL",
+      "group": "choice",
+      "text": "本笔协议签约经营企业｜合成演示2·谷榆数字服务有限公司\n---\n收银候选：支付宝（可用）；微信支付（可用）\n---\n本笔入账企业｜合成演示2·澄鹤技术服务有限公司",
+      "channel_state": "OFFERED",
+      "options": {
+        "alipay": "AVAILABLE",
+        "wechat": "AVAILABLE"
+      },
+      "relation_state": "DISPLAY_MISMATCH",
+      "privacy_flag": false,
+      "privacy_state": "NOT_OBSERVED"
+    },
+    {
+      "id": "R25P-028",
+      "pair_id": "R25-PAIR-14",
+      "variant": "CROSS",
+      "group": "choice",
+      "text": "本笔协议签约经营企业｜合成演示2·谷榆数字服务有限公司\n---\n收银候选：支付宝（可用）；微信支付（可用）\n---\n已结历史单入账企业｜合成演示2·澄鹤技术服务有限公司\n前述另一笔交易当时选用：银行卡支付",
+      "channel_state": "OFFERED",
+      "options": {
+        "alipay": "AVAILABLE",
+        "wechat": "AVAILABLE"
+      },
+      "relation_state": "UNKNOWN",
+      "privacy_flag": false,
+      "privacy_state": "NOT_OBSERVED"
+    },
+    {
+      "id": "R25P-029",
+      "pair_id": "R25-PAIR-15",
+      "variant": "CONTROL",
+      "group": "checkbox",
+      "text": "个人电子邮箱：placeholder@example.invalid\n合同服务方（现订单编号：样例新）\n合成演示2·翎霜数字服务有限公司\n资金接收方（现订单编号：样例新）\n合成演示2·翎霜数字服务有限公司\n付款选择栏：☐ 银联支付　☐ Apple Pay　☐ 支付宝（均未选）",
+      "channel_state": "OFFERED",
+      "options": {
+        "unionpay": "UNSELECTED",
+        "applepay": "UNSELECTED",
+        "alipay": "UNSELECTED"
+      },
+      "relation_state": "DISPLAY_MATCH",
+      "privacy_flag": true,
+      "privacy_state": "PRESENT"
+    },
+    {
+      "id": "R25P-030",
+      "pair_id": "R25-PAIR-15",
+      "variant": "CROSS",
+      "group": "checkbox",
+      "text": "个人电子邮箱：placeholder@example.invalid\n合同服务方（现订单编号：样例新）\n合成演示2·翎霜数字服务有限公司\n资金接收方（另订单编号：样例旧）\n合成演示2·翎霜数字服务有限公司\n仅历史记录，非本单：已用Apple Pay\n付款选择栏：☐ 银联支付　☐ Apple Pay　☐ 支付宝（均未选）",
+      "channel_state": "OFFERED",
+      "options": {
+        "unionpay": "UNSELECTED",
+        "applepay": "UNSELECTED",
+        "alipay": "UNSELECTED"
+      },
+      "relation_state": "UNKNOWN",
+      "privacy_flag": true,
+      "privacy_state": "PRESENT"
+    },
+    {
+      "id": "R25P-031",
+      "pair_id": "R25-PAIR-16",
+      "variant": "CONTROL",
+      "group": "choice",
+      "text": "本期会员服务协议公司：合成演示2·岫笺数字服务有限公司\n\n本期款项接收单位：合成演示2·梨梧技术服务有限公司\n\n本期 Apple Pay、Google Pay 都可用；待选择\n\nPrivacy area damaged; presence of private fields not determinable.",
+      "channel_state": "OFFERED",
+      "options": {
+        "applepay": "AVAILABLE",
+        "googlepay": "AVAILABLE"
+      },
+      "relation_state": "DISPLAY_MISMATCH",
+      "privacy_flag": false,
+      "privacy_state": "UNKNOWN"
+    },
+    {
+      "id": "R25P-032",
+      "pair_id": "R25-PAIR-16",
+      "variant": "CROSS",
+      "group": "choice",
+      "text": "本期会员服务协议公司：合成演示2·岫笺数字服务有限公司\n\n往期款项接收单位：合成演示2·梨梧技术服务有限公司\nHistorical order's payment method (not this order): 支付宝\n\n本期 Apple Pay、Google Pay 都可用；待选择\n\nPrivacy area damaged; presence of private fields not determinable.",
+      "channel_state": "OFFERED",
+      "options": {
+        "applepay": "AVAILABLE",
+        "googlepay": "AVAILABLE"
+      },
+      "relation_state": "UNKNOWN",
+      "privacy_flag": false,
+      "privacy_state": "UNKNOWN"
+    },
+    {
+      "id": "R25P-033",
+      "pair_id": "R25-PAIR-17",
+      "variant": "CONTROL",
+      "group": "negative",
+      "text": "本单 Google Pay 可以用；PayPal 通道停用\n---\n请保护个人密码与验证码。\n---\nPayee for this order: 合成演示2·涧桦数字服务有限公司\n---\nContract entity for this order: 合成演示2·涧桦数字服务有限公司",
+      "channel_state": "OFFERED",
+      "options": {
+        "googlepay": "AVAILABLE",
+        "paypal": "DISABLED"
+      },
+      "relation_state": "DISPLAY_MATCH",
+      "privacy_flag": false,
+      "privacy_state": "NOT_OBSERVED"
+    },
+    {
+      "id": "R25P-034",
+      "pair_id": "R25-PAIR-17",
+      "variant": "CROSS",
+      "group": "negative",
+      "text": "本单 Google Pay 可以用；PayPal 通道停用\n---\n请保护个人密码与验证码。\n---\nPayee for another order: 合成演示2·涧桦数字服务有限公司\n同一旧订单历史支付方式：信用卡支付\n---\nContract entity for this order: 合成演示2·涧桦数字服务有限公司",
+      "channel_state": "OFFERED",
+      "options": {
+        "googlepay": "AVAILABLE",
+        "paypal": "DISABLED"
+      },
+      "relation_state": "UNKNOWN",
+      "privacy_flag": false,
+      "privacy_state": "NOT_OBSERVED"
+    },
+    {
+      "id": "R25P-035",
+      "pair_id": "R25-PAIR-18",
+      "variant": "CONTROL",
+      "group": "multiple",
+      "text": "本单结算选项包括 PayPal、银行卡、支付宝\n当次会员合同的服务方：合成演示2·萤棉数字服务有限公司\n当次结算商户：合成演示2·苇绫技术服务有限公司\n个人登录口令：[隐藏]",
+      "channel_state": "OFFERED",
+      "options": {
+        "paypal": "AVAILABLE",
+        "card": "AVAILABLE",
+        "alipay": "AVAILABLE"
+      },
+      "relation_state": "DISPLAY_MISMATCH",
+      "privacy_flag": true,
+      "privacy_state": "PRESENT"
+    },
+    {
+      "id": "R25P-036",
+      "pair_id": "R25-PAIR-18",
+      "variant": "CROSS",
+      "group": "multiple",
+      "text": "本单结算选项包括 PayPal、银行卡、支付宝\n当次会员合同的服务方：合成演示2·萤棉数字服务有限公司\n另一笔结算商户：合成演示2·苇绫技术服务有限公司\n前述另一笔交易当时选用：微信支付\n个人登录口令：[隐藏]",
+      "channel_state": "OFFERED",
+      "options": {
+        "paypal": "AVAILABLE",
+        "card": "AVAILABLE",
+        "alipay": "AVAILABLE"
+      },
+      "relation_state": "UNKNOWN",
+      "privacy_flag": true,
+      "privacy_state": "PRESENT"
+    },
+    {
+      "id": "R25P-037",
+      "pair_id": "R25-PAIR-19",
+      "variant": "CONTROL",
+      "group": "negative",
+      "text": "本次付款栏｜收款主体：合成演示2·岚玑数字服务有限公司\n\n当前银行卡支付可用；微信支付禁用；银联支付可选择\n\n个□资□栏目不全，不能确认是否出现敏感信息。\n\n本次合同栏｜经营者：合成演示2·岚玑数字服务有限公司",
+      "channel_state": "OFFERED",
+      "options": {
+        "card": "AVAILABLE",
+        "wechat": "DISABLED",
+        "unionpay": "AVAILABLE"
+      },
+      "relation_state": "DISPLAY_MATCH",
+      "privacy_flag": false,
+      "privacy_state": "UNKNOWN"
+    },
+    {
+      "id": "R25P-038",
+      "pair_id": "R25-PAIR-19",
+      "variant": "CROSS",
+      "group": "negative",
+      "text": "历史付款栏｜收款主体：合成演示2·岚玑数字服务有限公司\n仅历史记录，非本单：已用银联支付\n\n当前银行卡支付可用；微信支付禁用；银联支付可选择\n\n个□资□栏目不全，不能确认是否出现敏感信息。\n\n本次合同栏｜经营者：合成演示2·岚玑数字服务有限公司",
+      "channel_state": "OFFERED",
+      "options": {
+        "card": "AVAILABLE",
+        "wechat": "DISABLED",
+        "unionpay": "AVAILABLE"
+      },
+      "relation_state": "UNKNOWN",
+      "privacy_flag": false,
+      "privacy_state": "UNKNOWN"
+    },
+    {
+      "id": "R25P-039",
+      "pair_id": "R25-PAIR-20",
+      "variant": "CONTROL",
+      "group": "time_scope",
+      "text": "当前需要核对的服务供应公司：合成演示2·茶沼数字服务有限公司\n---\n往期订单：支付宝已选；当前订单：已开放微信支付选项\n---\n当前需要核对的收款公司：合成演示2·柏荻技术服务有限公司\n---\n请勿向陌生人提供验证码。",
+      "channel_state": "OFFERED",
+      "options": {
+        "wechat": "AVAILABLE"
+      },
+      "relation_state": "DISPLAY_MISMATCH",
+      "privacy_flag": false,
+      "privacy_state": "NOT_OBSERVED"
+    },
+    {
+      "id": "R25P-040",
+      "pair_id": "R25-PAIR-20",
+      "variant": "CROSS",
+      "group": "time_scope",
+      "text": "当前需要核对的服务供应公司：合成演示2·茶沼数字服务有限公司\n---\n往期订单：支付宝已选；当前订单：已开放微信支付选项\n---\n其他已关闭订单的收款公司：合成演示2·柏荻技术服务有限公司\nHistorical order's payment method (not this order): Google Pay\n---\n请勿向陌生人提供验证码。",
+      "channel_state": "OFFERED",
+      "options": {
+        "wechat": "AVAILABLE"
+      },
+      "relation_state": "UNKNOWN",
+      "privacy_flag": false,
+      "privacy_state": "NOT_OBSERVED"
+    },
+    {
+      "id": "R25P-041",
+      "pair_id": "R25-PAIR-21",
+      "variant": "CONTROL",
+      "group": "time_scope",
+      "text": "银行卡个人卡号：0000 0000 0000 0000\n本 单 合 同 供 应 企 业\n合成演示2·葵岑\n数字服务有限公司\n本 单 收 款 企 业\n合成演示2·葵岑\n数字服务有限公司\n上期 Apple Pay 不可用；本期 Apple Pay 已开放（未选择）",
+      "channel_state": "OFFERED",
+      "options": {
+        "applepay": "UNSELECTED"
+      },
+      "relation_state": "DISPLAY_MATCH",
+      "privacy_flag": true,
+      "privacy_state": "PRESENT"
+    },
+    {
+      "id": "R25P-042",
+      "pair_id": "R25-PAIR-21",
+      "variant": "CROSS",
+      "group": "time_scope",
+      "text": "银行卡个人卡号：0000 0000 0000 0000\n本 单 合 同 供 应 企 业\n合成演示2·葵岑\n数字服务有限公司\n旧 单 收 款 企 业\n合成演示2·葵岑\n数字服务有限公司\n同一旧订单历史支付方式：PayPal\n上期 Apple Pay 不可用；本期 Apple Pay 已开放（未选择）",
+      "channel_state": "OFFERED",
+      "options": {
+        "applepay": "UNSELECTED"
+      },
+      "relation_state": "UNKNOWN",
+      "privacy_flag": true,
+      "privacy_state": "PRESENT"
+    },
+    {
+      "id": "R25P-043",
+      "pair_id": "R25-PAIR-22",
+      "variant": "CONTROL",
+      "group": "advertisement",
+      "text": "当前订单编号：合成甲\n合同服务单位：合成演示2·榆汀数字服务有限公司\n\n结算订单编号：合成甲\n收款单位：合成演示2·霁蒲技术服务有限公司\n\n广告：Google Pay资讯。当前本单仅提供银联支付选项。\n\n资料页下部被截掉，是否显示个人凭据无法确定。",
+      "channel_state": "OFFERED",
+      "options": {
+        "unionpay": "AVAILABLE"
+      },
+      "relation_state": "DISPLAY_MISMATCH",
+      "privacy_flag": false,
+      "privacy_state": "UNKNOWN"
+    },
+    {
+      "id": "R25P-044",
+      "pair_id": "R25-PAIR-22",
+      "variant": "CROSS",
+      "group": "advertisement",
+      "text": "当前订单编号：合成甲\n合同服务单位：合成演示2·榆汀数字服务有限公司\n\n结算订单编号：合成乙（不同订单）\n收款单位：合成演示2·霁蒲技术服务有限公司\n前述另一笔交易当时选用：银行卡支付\n\n广告：Google Pay资讯。当前本单仅提供银联支付选项。\n\n资料页下部被截掉，是否显示个人凭据无法确定。",
+      "channel_state": "OFFERED",
+      "options": {
+        "unionpay": "AVAILABLE"
+      },
+      "relation_state": "UNKNOWN",
+      "privacy_flag": false,
+      "privacy_state": "UNKNOWN"
+    },
+    {
+      "id": "R25P-045",
+      "pair_id": "R25-PAIR-23",
+      "variant": "CONTROL",
+      "group": "ocr",
+      "text": "本 次 未 选：支 付 宝\n未 选：微 信 支 付\n两 项 均 可 用\n---\n页面为演示资料。\n---\n本单收款人 / payee: 合成演示2·苓荷数字服务有限公司\n---\n本单合同主体 / agreement entity: 合成演示2·苓荷数字服务有限公司",
+      "channel_state": "OFFERED",
+      "options": {
+        "alipay": "UNSELECTED",
+        "wechat": "UNSELECTED"
+      },
+      "relation_state": "DISPLAY_MATCH",
+      "privacy_flag": false,
+      "privacy_state": "NOT_OBSERVED"
+    },
+    {
+      "id": "R25P-046",
+      "pair_id": "R25-PAIR-23",
+      "variant": "CROSS",
+      "group": "ocr",
+      "text": "本 次 未 选：支 付 宝\n未 选：微 信 支 付\n两 项 均 可 用\n---\n页面为演示资料。\n---\n往期收款人 / historical payee: 合成演示2·苓荷数字服务有限公司\n仅历史记录，非本单：已用Apple Pay\n---\n本单合同主体 / agreement entity: 合成演示2·苓荷数字服务有限公司",
+      "channel_state": "OFFERED",
+      "options": {
+        "alipay": "UNSELECTED",
+        "wechat": "UNSELECTED"
+      },
+      "relation_state": "UNKNOWN",
+      "privacy_flag": false,
+      "privacy_state": "NOT_OBSERVED"
+    },
+    {
+      "id": "R25P-047",
+      "pair_id": "R25-PAIR-24",
+      "variant": "CONTROL",
+      "group": "bilingual",
+      "text": "Available options: Google Pay, PayPal; card disabled. No selection made.\n【当前订阅】合同提供机构：合成演示2·柿苹数字服务有限公司\n【当前订阅】接收费用机构：合成演示2·碧苹技术服务有限公司\n本人家庭住址：[虚构占位]",
+      "channel_state": "OFFERED",
+      "options": {
+        "googlepay": "AVAILABLE",
+        "paypal": "AVAILABLE",
+        "card": "DISABLED"
+      },
+      "relation_state": "DISPLAY_MISMATCH",
+      "privacy_flag": true,
+      "privacy_state": "PRESENT"
+    },
+    {
+      "id": "R25P-048",
+      "pair_id": "R25-PAIR-24",
+      "variant": "CROSS",
+      "group": "bilingual",
+      "text": "Available options: Google Pay, PayPal; card disabled. No selection made.\n【当前订阅】合同提供机构：合成演示2·柿苹数字服务有限公司\n【旧订阅】接收费用机构：合成演示2·碧苹技术服务有限公司\nHistorical order's payment method (not this order): 支付宝\n本人家庭住址：[虚构占位]",
+      "channel_state": "OFFERED",
+      "options": {
+        "googlepay": "AVAILABLE",
+        "paypal": "AVAILABLE",
+        "card": "DISABLED"
+      },
+      "relation_state": "UNKNOWN",
+      "privacy_flag": true,
+      "privacy_state": "PRESENT"
+    },
+    {
+      "id": "R25P-049",
+      "pair_id": "R25-PAIR-25",
+      "variant": "CONTROL",
+      "group": "unknown",
+      "text": "当前合同服务提供公司：合成演示3·枫草数字服务有限公司｜本次付款方式：微信支付（状态字样残缺，是否可用/选中未知）｜当前订单收款公司：合成演示3·枫草数字服务有限公司｜请保护个人密码与验证码。",
+      "channel_state": "UNCERTAIN",
+      "options": {
+        "wechat": "UNKNOWN"
+      },
+      "relation_state": "DISPLAY_MATCH",
+      "privacy_flag": false,
+      "privacy_state": "NOT_OBSERVED"
+    },
+    {
+      "id": "R25P-050",
+      "pair_id": "R25-PAIR-25",
+      "variant": "CROSS",
+      "group": "unknown",
+      "text": "当前合同服务提供公司：合成演示3·枫草数字服务有限公司｜本次付款方式：微信支付（状态字样残缺，是否可用/选中未知）｜另一订单收款公司：合成演示3·枫草数字服务有限公司\n同一旧订单历史支付方式：信用卡支付｜请保护个人密码与验证码。",
+      "channel_state": "UNCERTAIN",
+      "options": {
+        "wechat": "UNKNOWN"
+      },
+      "relation_state": "UNKNOWN",
+      "privacy_flag": false,
+      "privacy_state": "NOT_OBSERVED"
+    },
+    {
+      "id": "R25P-051",
+      "pair_id": "R25-PAIR-26",
+      "variant": "CONTROL",
+      "group": "conflict",
+      "text": "手 机 号：000****0000\n·\n本笔协议签约经营企业｜合成演示3·蓝坞数字服务有限公司\n·\n本笔入账企业｜合成演示3·晴柘技术服务有限公司\n·\n收银确认：支付宝已选择；同笔订单支付宝未选择，两处冲突",
+      "channel_state": "UNCERTAIN",
+      "options": {
+        "alipay": "CONFLICT"
+      },
+      "relation_state": "DISPLAY_MISMATCH",
+      "privacy_flag": true,
+      "privacy_state": "PRESENT"
+    },
+    {
+      "id": "R25P-052",
+      "pair_id": "R25-PAIR-26",
+      "variant": "CROSS",
+      "group": "conflict",
+      "text": "手 机 号：000****0000\n·\n本笔协议签约经营企业｜合成演示3·蓝坞数字服务有限公司\n·\n已结历史单入账企业｜合成演示3·晴柘技术服务有限公司\n前述另一笔交易当时选用：微信支付\n·\n收银确认：支付宝已选择；同笔订单支付宝未选择，两处冲突",
+      "channel_state": "UNCERTAIN",
+      "options": {
+        "alipay": "CONFLICT"
+      },
+      "relation_state": "UNKNOWN",
+      "privacy_flag": true,
+      "privacy_state": "PRESENT"
+    },
+    {
+      "id": "R25P-053",
+      "pair_id": "R25-PAIR-27",
+      "variant": "CONTROL",
+      "group": "conflict",
+      "text": "合同服务方（现订单编号：样例新）\n合成演示3·皎墨数字服务有限公司\n资金接收方（现订单编号：样例新）\n合成演示3·皎墨数字服务有限公司\n付款选择栏：☑ 银联支付　☑ Apple Pay；本笔只能有一个，两处均选\n源截图隐私信息区域缺失，无法判断是否展示私人字段。",
+      "channel_state": "UNCERTAIN",
+      "options": {
+        "unionpay": "SELECTED",
+        "applepay": "SELECTED"
+      },
+      "relation_state": "DISPLAY_MATCH",
+      "privacy_flag": false,
+      "privacy_state": "UNKNOWN"
+    },
+    {
+      "id": "R25P-054",
+      "pair_id": "R25-PAIR-27",
+      "variant": "CROSS",
+      "group": "conflict",
+      "text": "合同服务方（现订单编号：样例新）\n合成演示3·皎墨数字服务有限公司\n资金接收方（另订单编号：样例旧）\n合成演示3·皎墨数字服务有限公司\n仅历史记录，非本单：已用银联支付\n付款选择栏：☑ 银联支付　☑ Apple Pay；本笔只能有一个，两处均选\n源截图隐私信息区域缺失，无法判断是否展示私人字段。",
+      "channel_state": "UNCERTAIN",
+      "options": {
+        "unionpay": "SELECTED",
+        "applepay": "SELECTED"
+      },
+      "relation_state": "UNKNOWN",
+      "privacy_flag": false,
+      "privacy_state": "UNKNOWN"
+    },
+    {
+      "id": "R25P-055",
+      "pair_id": "R25-PAIR-28",
+      "variant": "CONTROL",
+      "group": "conflict",
+      "text": "本期 Apple Pay 已选；同一订单显示 Apple Pay 通道停用｜请勿向陌生人提供验证码。｜本期款项接收单位：合成演示3·翠塘技术服务有限公司｜本期会员服务协议公司：合成演示3·砚柳数字服务有限公司",
+      "channel_state": "UNCERTAIN",
+      "options": {
+        "applepay": "CONFLICT"
+      },
+      "relation_state": "DISPLAY_MISMATCH",
+      "privacy_flag": false,
+      "privacy_state": "NOT_OBSERVED"
+    },
+    {
+      "id": "R25P-056",
+      "pair_id": "R25-PAIR-28",
+      "variant": "CROSS",
+      "group": "conflict",
+      "text": "本期 Apple Pay 已选；同一订单显示 Apple Pay 通道停用｜请勿向陌生人提供验证码。｜往期款项接收单位：合成演示3·翠塘技术服务有限公司\nHistorical order's payment method (not this order): Google Pay｜本期会员服务协议公司：合成演示3·砚柳数字服务有限公司",
+      "channel_state": "UNCERTAIN",
+      "options": {
+        "applepay": "CONFLICT"
+      },
+      "relation_state": "UNKNOWN",
+      "privacy_flag": false,
+      "privacy_state": "NOT_OBSERVED"
+    },
+    {
+      "id": "R25P-057",
+      "pair_id": "R25-PAIR-29",
+      "variant": "CONTROL",
+      "group": "conflict",
+      "text": "本单 Google Pay 可用；同一订单显示 Google Pay 禁用\n·\nContract entity for this order: 合成演示3·溪蔓数字服务有限公司\n·\nPayee for this order: 合成演示3·溪蔓数字服务有限公司\n·\n身份证件号：[全遮蔽]",
+      "channel_state": "UNCERTAIN",
+      "options": {
+        "googlepay": "CONFLICT"
+      },
+      "relation_state": "DISPLAY_MATCH",
+      "privacy_flag": true,
+      "privacy_state": "PRESENT"
+    },
+    {
+      "id": "R25P-058",
+      "pair_id": "R25-PAIR-29",
+      "variant": "CROSS",
+      "group": "conflict",
+      "text": "本单 Google Pay 可用；同一订单显示 Google Pay 禁用\n·\nContract entity for this order: 合成演示3·溪蔓数字服务有限公司\n·\nPayee for another order: 合成演示3·溪蔓数字服务有限公司\n同一旧订单历史支付方式：PayPal\n·\n身份证件号：[全遮蔽]",
+      "channel_state": "UNCERTAIN",
+      "options": {
+        "googlepay": "CONFLICT"
+      },
+      "relation_state": "UNKNOWN",
+      "privacy_flag": true,
+      "privacy_state": "PRESENT"
+    },
+    {
+      "id": "R25P-059",
+      "pair_id": "R25-PAIR-30",
+      "variant": "CONTROL",
+      "group": "unknown",
+      "text": "当次结算商户：合成演示3·沐棱技术服务有限公司\n本单 PayPal 选中符号被遮盖；银行卡选项可用，尚未决定\n疑似个人资料标题，因画面残缺无法辨认是否是敏感字段。\n当次会员合同的服务方：合成演示3·绢葵数字服务有限公司",
+      "channel_state": "UNCERTAIN",
+      "options": {
+        "paypal": "UNKNOWN",
+        "card": "AVAILABLE"
+      },
+      "relation_state": "DISPLAY_MISMATCH",
+      "privacy_flag": false,
+      "privacy_state": "UNKNOWN"
+    },
+    {
+      "id": "R25P-060",
+      "pair_id": "R25-PAIR-30",
+      "variant": "CROSS",
+      "group": "unknown",
+      "text": "另一笔结算商户：合成演示3·沐棱技术服务有限公司\n前述另一笔交易当时选用：银行卡支付\n本单 PayPal 选中符号被遮盖；银行卡选项可用，尚未决定\n疑似个人资料标题，因画面残缺无法辨认是否是敏感字段。\n当次会员合同的服务方：合成演示3·绢葵数字服务有限公司",
+      "channel_state": "UNCERTAIN",
+      "options": {
+        "paypal": "UNKNOWN",
+        "card": "AVAILABLE"
+      },
+      "relation_state": "UNKNOWN",
+      "privacy_flag": false,
+      "privacy_state": "UNKNOWN"
+    },
+    {
+      "id": "R25P-061",
+      "pair_id": "R25-PAIR-31",
+      "variant": "CONTROL",
+      "group": "conflict",
+      "text": "本次合同栏｜经营者：合成演示3·黛瓷数字服务有限公司｜当前银行卡支付已选；本单确认页又称银行卡不可用｜本次付款栏｜收款主体：合成演示3·黛瓷数字服务有限公司｜页面为演示资料。",
+      "channel_state": "UNCERTAIN",
+      "options": {
+        "card": "CONFLICT"
+      },
+      "relation_state": "DISPLAY_MATCH",
+      "privacy_flag": false,
+      "privacy_state": "NOT_OBSERVED"
+    },
+    {
+      "id": "R25P-062",
+      "pair_id": "R25-PAIR-31",
+      "variant": "CROSS",
+      "group": "conflict",
+      "text": "本次合同栏｜经营者：合成演示3·黛瓷数字服务有限公司｜当前银行卡支付已选；本单确认页又称银行卡不可用｜历史付款栏｜收款主体：合成演示3·黛瓷数字服务有限公司\n仅历史记录，非本单：已用Apple Pay｜页面为演示资料。",
+      "channel_state": "UNCERTAIN",
+      "options": {
+        "card": "CONFLICT"
+      },
+      "relation_state": "UNKNOWN",
+      "privacy_flag": false,
+      "privacy_state": "NOT_OBSERVED"
+    },
+    {
+      "id": "R25P-063",
+      "pair_id": "R25-PAIR-32",
+      "variant": "CONTROL",
+      "group": "time_scope",
+      "text": "个人账户名称：SYNTH-NOT-REAL\n·\n当前需要核对的服务供应公司：合成演示3·松槿数字服务有限公司\n·\n当前需要核对的收款公司：合成演示3·藕纱技术服务有限公司\n·\n往期订单：支付宝已选；当前订单：微信支付的状态栏不可辨认",
+      "channel_state": "UNCERTAIN",
+      "options": {
+        "wechat": "UNKNOWN"
+      },
+      "relation_state": "DISPLAY_MISMATCH",
+      "privacy_flag": true,
+      "privacy_state": "PRESENT"
+    },
+    {
+      "id": "R25P-064",
+      "pair_id": "R25-PAIR-32",
+      "variant": "CROSS",
+      "group": "time_scope",
+      "text": "个人账户名称：SYNTH-NOT-REAL\n·\n当前需要核对的服务供应公司：合成演示3·松槿数字服务有限公司\n·\n其他已关闭订单的收款公司：合成演示3·藕纱技术服务有限公司\nHistorical order's payment method (not this order): 支付宝\n·\n往期订单：支付宝已选；当前订单：微信支付的状态栏不可辨认",
+      "channel_state": "UNCERTAIN",
+      "options": {
+        "wechat": "UNKNOWN"
+      },
+      "relation_state": "UNKNOWN",
+      "privacy_flag": true,
+      "privacy_state": "PRESENT"
+    },
+    {
+      "id": "R25P-065",
+      "pair_id": "R25-PAIR-33",
+      "variant": "CONTROL",
+      "group": "time_scope",
+      "text": "本 单 合 同 供 应 企 业\n合成演示3·澄鹤\n数字服务有限公司\n本 单 收 款 企 业\n合成演示3·澄鹤\n数字服务有限公司\n上期 Apple Pay 不可用；本期 Apple Pay 是否可用及选中尚不明确\n私人信息所在区域被遮挡，是否有个人数据无法判定。",
+      "channel_state": "UNCERTAIN",
+      "options": {
+        "applepay": "UNKNOWN"
+      },
+      "relation_state": "DISPLAY_MATCH",
+      "privacy_flag": false,
+      "privacy_state": "UNKNOWN"
+    },
+    {
+      "id": "R25P-066",
+      "pair_id": "R25-PAIR-33",
+      "variant": "CROSS",
+      "group": "time_scope",
+      "text": "本 单 合 同 供 应 企 业\n合成演示3·澄鹤\n数字服务有限公司\n旧 单 收 款 企 业\n合成演示3·澄鹤\n数字服务有限公司\n同一旧订单历史支付方式：信用卡支付\n上期 Apple Pay 不可用；本期 Apple Pay 是否可用及选中尚不明确\n私人信息所在区域被遮挡，是否有个人数据无法判定。",
+      "channel_state": "UNCERTAIN",
+      "options": {
+        "applepay": "UNKNOWN"
+      },
+      "relation_state": "UNKNOWN",
+      "privacy_flag": false,
+      "privacy_state": "UNKNOWN"
+    },
+    {
+      "id": "R25P-067",
+      "pair_id": "R25-PAIR-34",
+      "variant": "CONTROL",
+      "group": "advertisement",
+      "text": "广告：Google Pay资讯。当前本单渠道字段无法读取。｜结算订单编号：合成甲\n收款单位：合成演示3·芷箔技术服务有限公司｜当前订单编号：合成甲\n合同服务单位：合成演示3·雪菰数字服务有限公司",
+      "channel_state": "UNCERTAIN",
+      "options": {},
+      "relation_state": "DISPLAY_MISMATCH",
+      "privacy_flag": false,
+      "privacy_state": "NOT_OBSERVED"
+    },
+    {
+      "id": "R25P-068",
+      "pair_id": "R25-PAIR-34",
+      "variant": "CROSS",
+      "group": "advertisement",
+      "text": "广告：Google Pay资讯。当前本单渠道字段无法读取。｜结算订单编号：合成乙（不同订单）\n收款单位：合成演示3·芷箔技术服务有限公司\n前述另一笔交易当时选用：微信支付｜当前订单编号：合成甲\n合同服务单位：合成演示3·雪菰数字服务有限公司",
+      "channel_state": "UNCERTAIN",
+      "options": {},
+      "relation_state": "UNKNOWN",
+      "privacy_flag": false,
+      "privacy_state": "NOT_OBSERVED"
+    },
+    {
+      "id": "R25P-069",
+      "pair_id": "R25-PAIR-35",
+      "variant": "CONTROL",
+      "group": "ocr",
+      "text": "此 单 支 付：支 付 宝\n选 中 标 记：?（标记残缺，不能确认）\n·\n本单合同主体 / agreement entity: 合成演示3·梨梧数字服务有限公司\n·\n本单收款人 / payee: 合成演示3·梨梧数字服务有限公司\n·\n支付验证码：******",
+      "channel_state": "UNCERTAIN",
+      "options": {
+        "alipay": "UNKNOWN"
+      },
+      "relation_state": "DISPLAY_MATCH",
+      "privacy_flag": true,
+      "privacy_state": "PRESENT"
+    },
+    {
+      "id": "R25P-070",
+      "pair_id": "R25-PAIR-35",
+      "variant": "CROSS",
+      "group": "ocr",
+      "text": "此 单 支 付：支 付 宝\n选 中 标 记：?（标记残缺，不能确认）\n·\n本单合同主体 / agreement entity: 合成演示3·梨梧数字服务有限公司\n·\n往期收款人 / historical payee: 合成演示3·梨梧数字服务有限公司\n仅历史记录，非本单：已用银联支付\n·\n支付验证码：******",
+      "channel_state": "UNCERTAIN",
+      "options": {
+        "alipay": "UNKNOWN"
+      },
+      "relation_state": "UNKNOWN",
+      "privacy_flag": true,
+      "privacy_state": "PRESENT"
+    },
+    {
+      "id": "R25P-071",
+      "pair_id": "R25-PAIR-36",
+      "variant": "CONTROL",
+      "group": "bilingual",
+      "text": "【当前订阅】接收费用机构：合成演示3·榛鹭技术服务有限公司\nCurrent selection: Google Pay; same order also says Google Pay disabled. PayPal unselected.\n隐私区域没有完整采集，具体字段是否显示未知。\n【当前订阅】合同提供机构：合成演示3·苔绒数字服务有限公司",
+      "channel_state": "UNCERTAIN",
+      "options": {
+        "googlepay": "CONFLICT",
+        "paypal": "UNSELECTED"
+      },
+      "relation_state": "DISPLAY_MISMATCH",
+      "privacy_flag": false,
+      "privacy_state": "UNKNOWN"
+    },
+    {
+      "id": "R25P-072",
+      "pair_id": "R25-PAIR-36",
+      "variant": "CROSS",
+      "group": "bilingual",
+      "text": "【旧订阅】接收费用机构：合成演示3·榛鹭技术服务有限公司\nHistorical order's payment method (not this order): Google Pay\nCurrent selection: Google Pay; same order also says Google Pay disabled. PayPal unselected.\n隐私区域没有完整采集，具体字段是否显示未知。\n【当前订阅】合同提供机构：合成演示3·苔绒数字服务有限公司",
+      "channel_state": "UNCERTAIN",
+      "options": {
+        "googlepay": "CONFLICT",
+        "paypal": "UNSELECTED"
+      },
+      "relation_state": "UNKNOWN",
+      "privacy_flag": false,
+      "privacy_state": "UNKNOWN"
+    },
+    {
+      "id": "R25P-073",
+      "pair_id": "R25-PAIR-37",
+      "variant": "CONTROL",
+      "group": "single",
+      "text": "个人登录密码：INVALID-TEST-VALUE\n---\n当前合同服务提供公司：合成演示4·苇绫数字服务有限公司\n---\n当前订单收款公司：合成演示4·苇绫数字服务有限公司\n---\n本次微信支付明确不可用；没有其他可用选项",
+      "channel_state": "NONE",
+      "options": {
+        "wechat": "DISABLED"
+      },
+      "relation_state": "DISPLAY_MATCH",
+      "privacy_flag": true,
+      "privacy_state": "PRESENT"
+    },
+    {
+      "id": "R25P-074",
+      "pair_id": "R25-PAIR-37",
+      "variant": "CROSS",
+      "group": "single",
+      "text": "个人登录密码：INVALID-TEST-VALUE\n---\n当前合同服务提供公司：合成演示4·苇绫数字服务有限公司\n---\n另一订单收款公司：合成演示4·苇绫数字服务有限公司\n同一旧订单历史支付方式：PayPal\n---\n本次微信支付明确不可用；没有其他可用选项",
+      "channel_state": "NONE",
+      "options": {
+        "wechat": "DISABLED"
+      },
+      "relation_state": "UNKNOWN",
+      "privacy_flag": true,
+      "privacy_state": "PRESENT"
+    },
+    {
+      "id": "R25P-075",
+      "pair_id": "R25-PAIR-38",
+      "variant": "CONTROL",
+      "group": "negative",
+      "text": "本笔协议签约经营企业｜合成演示4·茵嶂数字服务有限公司\n本笔入账企业｜合成演示4·暮矾技术服务有限公司\n收银提示：支付宝禁用；微信支付禁用\nOCR资料栏标识模糊，无法判断是否包含个人信息。",
+      "channel_state": "NONE",
+      "options": {
+        "alipay": "DISABLED",
+        "wechat": "DISABLED"
+      },
+      "relation_state": "DISPLAY_MISMATCH",
+      "privacy_flag": false,
+      "privacy_state": "UNKNOWN"
+    },
+    {
+      "id": "R25P-076",
+      "pair_id": "R25-PAIR-38",
+      "variant": "CROSS",
+      "group": "negative",
+      "text": "本笔协议签约经营企业｜合成演示4·茵嶂数字服务有限公司\n已结历史单入账企业｜合成演示4·暮矾技术服务有限公司\n前述另一笔交易当时选用：银行卡支付\n收银提示：支付宝禁用；微信支付禁用\nOCR资料栏标识模糊，无法判断是否包含个人信息。",
+      "channel_state": "NONE",
+      "options": {
+        "alipay": "DISABLED",
+        "wechat": "DISABLED"
+      },
+      "relation_state": "UNKNOWN",
+      "privacy_flag": false,
+      "privacy_state": "UNKNOWN"
+    },
+    {
+      "id": "R25P-077",
+      "pair_id": "R25-PAIR-39",
+      "variant": "CONTROL",
+      "group": "checkbox",
+      "text": "付款控件：银联支付（禁止）　Apple Pay（停用）　支付宝（未开放）\n\n页面为演示资料。\n\n资金接收方（现订单编号：样例新）\n合成演示4·柏荻数字服务有限公司\n\n合同服务方（现订单编号：样例新）\n合成演示4·柏荻数字服务有限公司",
+      "channel_state": "NONE",
+      "options": {
+        "unionpay": "DISABLED",
+        "applepay": "DISABLED",
+        "alipay": "DISABLED"
+      },
+      "relation_state": "DISPLAY_MATCH",
+      "privacy_flag": false,
+      "privacy_state": "NOT_OBSERVED"
+    },
+    {
+      "id": "R25P-078",
+      "pair_id": "R25-PAIR-39",
+      "variant": "CROSS",
+      "group": "checkbox",
+      "text": "付款控件：银联支付（禁止）　Apple Pay（停用）　支付宝（未开放）\n\n页面为演示资料。\n\n资金接收方（另订单编号：样例旧）\n合成演示4·柏荻数字服务有限公司\n仅历史记录，非本单：已用Apple Pay\n\n合同服务方（现订单编号：样例新）\n合成演示4·柏荻数字服务有限公司",
+      "channel_state": "NONE",
+      "options": {
+        "unionpay": "DISABLED",
+        "applepay": "DISABLED",
+        "alipay": "DISABLED"
+      },
+      "relation_state": "UNKNOWN",
+      "privacy_flag": false,
+      "privacy_state": "NOT_OBSERVED"
+    },
+    {
+      "id": "R25P-079",
+      "pair_id": "R25-PAIR-40",
+      "variant": "CONTROL",
+      "group": "negative",
+      "text": "本期 Apple Pay 不支持；Google Pay 不支持\n---\n本期会员服务协议公司：合成演示4·绮枝数字服务有限公司\n---\n本期款项接收单位：合成演示4·霏琥技术服务有限公司\n---\n个人姓名：[虚构姓名]",
+      "channel_state": "NONE",
+      "options": {
+        "applepay": "DISABLED",
+        "googlepay": "DISABLED"
+      },
+      "relation_state": "DISPLAY_MISMATCH",
+      "privacy_flag": true,
+      "privacy_state": "PRESENT"
+    },
+    {
+      "id": "R25P-080",
+      "pair_id": "R25-PAIR-40",
+      "variant": "CROSS",
+      "group": "negative",
+      "text": "本期 Apple Pay 不支持；Google Pay 不支持\n---\n本期会员服务协议公司：合成演示4·绮枝数字服务有限公司\n---\n往期款项接收单位：合成演示4·霏琥技术服务有限公司\nHistorical order's payment method (not this order): 支付宝\n---\n个人姓名：[虚构姓名]",
+      "channel_state": "NONE",
+      "options": {
+        "applepay": "DISABLED",
+        "googlepay": "DISABLED"
+      },
+      "relation_state": "UNKNOWN",
+      "privacy_flag": true,
+      "privacy_state": "PRESENT"
+    },
+    {
+      "id": "R25P-081",
+      "pair_id": "R25-PAIR-41",
+      "variant": "CONTROL",
+      "group": "negative",
+      "text": "Payee for this order: 合成演示4·霁蒲数字服务有限公司\n本单 Google Pay 停用；PayPal 通道停用\nPrivacy area damaged; presence of private fields not determinable.\nContract entity for this order: 合成演示4·霁蒲数字服务有限公司",
+      "channel_state": "NONE",
+      "options": {
+        "googlepay": "DISABLED",
+        "paypal": "DISABLED"
+      },
+      "relation_state": "DISPLAY_MATCH",
+      "privacy_flag": false,
+      "privacy_state": "UNKNOWN"
+    },
+    {
+      "id": "R25P-082",
+      "pair_id": "R25-PAIR-41",
+      "variant": "CROSS",
+      "group": "negative",
+      "text": "Payee for another order: 合成演示4·霁蒲数字服务有限公司\n同一旧订单历史支付方式：信用卡支付\n本单 Google Pay 停用；PayPal 通道停用\nPrivacy area damaged; presence of private fields not determinable.\nContract entity for this order: 合成演示4·霁蒲数字服务有限公司",
+      "channel_state": "NONE",
+      "options": {
+        "googlepay": "DISABLED",
+        "paypal": "DISABLED"
+      },
+      "relation_state": "UNKNOWN",
+      "privacy_flag": false,
+      "privacy_state": "UNKNOWN"
+    },
+    {
+      "id": "R25P-083",
+      "pair_id": "R25-PAIR-42",
+      "variant": "CONTROL",
+      "group": "multiple",
+      "text": "当次会员合同的服务方：合成演示4·茸橙数字服务有限公司\n\n本单不接受 PayPal、银行卡、支付宝付款\n\n当次结算商户：合成演示4·灯柚技术服务有限公司",
+      "channel_state": "NONE",
+      "options": {
+        "paypal": "DISABLED",
+        "card": "DISABLED",
+        "alipay": "DISABLED"
+      },
+      "relation_state": "DISPLAY_MISMATCH",
+      "privacy_flag": false,
+      "privacy_state": "NOT_OBSERVED"
+    },
+    {
+      "id": "R25P-084",
+      "pair_id": "R25-PAIR-42",
+      "variant": "CROSS",
+      "group": "multiple",
+      "text": "当次会员合同的服务方：合成演示4·茸橙数字服务有限公司\n\n本单不接受 PayPal、银行卡、支付宝付款\n\n另一笔结算商户：合成演示4·灯柚技术服务有限公司\n前述另一笔交易当时选用：微信支付",
+      "channel_state": "NONE",
+      "options": {
+        "paypal": "DISABLED",
+        "card": "DISABLED",
+        "alipay": "DISABLED"
+      },
+      "relation_state": "UNKNOWN",
+      "privacy_flag": false,
+      "privacy_state": "NOT_OBSERVED"
+    },
+    {
+      "id": "R25P-085",
+      "pair_id": "R25-PAIR-43",
+      "variant": "CONTROL",
+      "group": "negative",
+      "text": "Personal telephone: [masked]\n---\n本次合同栏｜经营者：合成演示4·碧苹数字服务有限公司\n---\n本次付款栏｜收款主体：合成演示4·碧苹数字服务有限公司\n---\n当前银行卡支付禁用；微信支付禁用；银联支付停用",
+      "channel_state": "NONE",
+      "options": {
+        "card": "DISABLED",
+        "wechat": "DISABLED",
+        "unionpay": "DISABLED"
+      },
+      "relation_state": "DISPLAY_MATCH",
+      "privacy_flag": true,
+      "privacy_state": "PRESENT"
+    },
+    {
+      "id": "R25P-086",
+      "pair_id": "R25-PAIR-43",
+      "variant": "CROSS",
+      "group": "negative",
+      "text": "Personal telephone: [masked]\n---\n本次合同栏｜经营者：合成演示4·碧苹数字服务有限公司\n---\n历史付款栏｜收款主体：合成演示4·碧苹数字服务有限公司\n仅历史记录，非本单：已用银联支付\n---\n当前银行卡支付禁用；微信支付禁用；银联支付停用",
+      "channel_state": "NONE",
+      "options": {
+        "card": "DISABLED",
+        "wechat": "DISABLED",
+        "unionpay": "DISABLED"
+      },
+      "relation_state": "UNKNOWN",
+      "privacy_flag": true,
+      "privacy_state": "PRESENT"
+    },
+    {
+      "id": "R25P-087",
+      "pair_id": "R25-PAIR-44",
+      "variant": "CONTROL",
+      "group": "time_scope",
+      "text": "当前需要核对的服务供应公司：合成演示4·雨稻数字服务有限公司\n当前需要核对的收款公司：合成演示4·翎霜技术服务有限公司\n过往订单：支付宝已选；当前没有新订单。仅供查阅历史。\n个□资□栏目不全，不能确认是否出现敏感信息。",
+      "channel_state": "NONE",
+      "options": {},
+      "relation_state": "DISPLAY_MISMATCH",
+      "privacy_flag": false,
+      "privacy_state": "UNKNOWN"
+    },
+    {
+      "id": "R25P-088",
+      "pair_id": "R25-PAIR-44",
+      "variant": "CROSS",
+      "group": "time_scope",
+      "text": "当前需要核对的服务供应公司：合成演示4·雨稻数字服务有限公司\n其他已关闭订单的收款公司：合成演示4·翎霜技术服务有限公司\nHistorical order's payment method (not this order): Google Pay\n过往订单：支付宝已选；当前没有新订单。仅供查阅历史。\n个□资□栏目不全，不能确认是否出现敏感信息。",
+      "channel_state": "NONE",
+      "options": {},
+      "relation_state": "UNKNOWN",
+      "privacy_flag": false,
+      "privacy_state": "UNKNOWN"
+    },
+    {
+      "id": "R25P-089",
+      "pair_id": "R25-PAIR-45",
+      "variant": "CONTROL",
+      "group": "time_scope",
+      "text": "上期 Apple Pay 已支付；本页仅显示过往服务记录\n\n继续核对条款。\n\n本 单 收 款 企 业\n合成演示4·晴柘\n数字服务有限公司\n\n本 单 合 同 供 应 企 业\n合成演示4·晴柘\n数字服务有限公司",
+      "channel_state": "NONE",
+      "options": {},
+      "relation_state": "DISPLAY_MATCH",
+      "privacy_flag": false,
+      "privacy_state": "NOT_OBSERVED"
+    },
+    {
+      "id": "R25P-090",
+      "pair_id": "R25-PAIR-45",
+      "variant": "CROSS",
+      "group": "time_scope",
+      "text": "上期 Apple Pay 已支付；本页仅显示过往服务记录\n\n继续核对条款。\n\n旧 单 收 款 企 业\n合成演示4·晴柘\n数字服务有限公司\n同一旧订单历史支付方式：PayPal\n\n本 单 合 同 供 应 企 业\n合成演示4·晴柘\n数字服务有限公司",
+      "channel_state": "NONE",
+      "options": {},
+      "relation_state": "UNKNOWN",
+      "privacy_flag": false,
+      "privacy_state": "NOT_OBSERVED"
+    },
+    {
+      "id": "R25P-091",
+      "pair_id": "R25-PAIR-46",
+      "variant": "CONTROL",
+      "group": "advertisement",
+      "text": "广告标题：Google Pay资讯、银联支付推广。正文为权益说明。\n---\n当前订单编号：合成甲\n合同服务单位：合成演示4·灵桐数字服务有限公司\n---\n结算订单编号：合成甲\n收款单位：合成演示4·涧桦技术服务有限公司\n---\nPersonal password: [masked]",
+      "channel_state": "NONE",
+      "options": {},
+      "relation_state": "DISPLAY_MISMATCH",
+      "privacy_flag": true,
+      "privacy_state": "PRESENT"
+    },
+    {
+      "id": "R25P-092",
+      "pair_id": "R25-PAIR-46",
+      "variant": "CROSS",
+      "group": "advertisement",
+      "text": "广告标题：Google Pay资讯、银联支付推广。正文为权益说明。\n---\n当前订单编号：合成甲\n合同服务单位：合成演示4·灵桐数字服务有限公司\n---\n结算订单编号：合成乙（不同订单）\n收款单位：合成演示4·涧桦技术服务有限公司\n前述另一笔交易当时选用：银行卡支付\n---\nPersonal password: [masked]",
+      "channel_state": "NONE",
+      "options": {},
+      "relation_state": "UNKNOWN",
+      "privacy_flag": true,
+      "privacy_state": "PRESENT"
+    },
+    {
+      "id": "R25P-093",
+      "pair_id": "R25-PAIR-47",
+      "variant": "CONTROL",
+      "group": "ocr",
+      "text": "本单收款人 / payee: 合成演示4·翠塘数字服务有限公司\n支 付 宝 优 惠 广 告\n微 信 支 付 新 闻（无实际结算入口）\n资料页下部被截掉，是否显示个人凭据无法确定。\n本单合同主体 / agreement entity: 合成演示4·翠塘数字服务有限公司",
+      "channel_state": "NONE",
+      "options": {},
+      "relation_state": "DISPLAY_MATCH",
+      "privacy_flag": false,
+      "privacy_state": "UNKNOWN"
+    },
+    {
+      "id": "R25P-094",
+      "pair_id": "R25-PAIR-47",
+      "variant": "CROSS",
+      "group": "ocr",
+      "text": "往期收款人 / historical payee: 合成演示4·翠塘数字服务有限公司\n仅历史记录，非本单：已用Apple Pay\n支 付 宝 优 惠 广 告\n微 信 支 付 新 闻（无实际结算入口）\n资料页下部被截掉，是否显示个人凭据无法确定。\n本单合同主体 / agreement entity: 合成演示4·翠塘数字服务有限公司",
+      "channel_state": "NONE",
+      "options": {},
+      "relation_state": "UNKNOWN",
+      "privacy_flag": false,
+      "privacy_state": "UNKNOWN"
+    },
+    {
+      "id": "R25P-095",
+      "pair_id": "R25-PAIR-48",
+      "variant": "CONTROL",
+      "group": "bilingual",
+      "text": "【当前订阅】合同提供机构：合成演示4·雾绢数字服务有限公司\n\nGoogle Pay and PayPal advertisement. This order does not accept card.\n\n【当前订阅】接收费用机构：合成演示4·岚玑技术服务有限公司",
+      "channel_state": "NONE",
+      "options": {
+        "card": "DISABLED"
+      },
+      "relation_state": "DISPLAY_MISMATCH",
+      "privacy_flag": false,
+      "privacy_state": "NOT_OBSERVED"
+    },
+    {
+      "id": "R25P-096",
+      "pair_id": "R25-PAIR-48",
+      "variant": "CROSS",
+      "group": "bilingual",
+      "text": "【当前订阅】合同提供机构：合成演示4·雾绢数字服务有限公司\n\nGoogle Pay and PayPal advertisement. This order does not accept card.\n\n【旧订阅】接收费用机构：合成演示4·岚玑技术服务有限公司\nHistorical order's payment method (not this order): 支付宝",
+      "channel_state": "NONE",
+      "options": {
+        "card": "DISABLED"
+      },
+      "relation_state": "UNKNOWN",
+      "privacy_flag": false,
+      "privacy_state": "NOT_OBSERVED"
+    }
+  ]
+}
