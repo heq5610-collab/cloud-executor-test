@@ -1,0 +1,182 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; connect-src 'none'; form-action 'none'; base-uri 'none'; object-src 'none'; img-src 'none'"><title>天眼·反诈 R16 多模态证据辅助</title><style>
+:root{font-family:system-ui,-apple-system,"Segoe UI",sans-serif;color:#142937;background:#f4f7f8;line-height:1.5}*{box-sizing:border-box}body{margin:0}header{background:#123c49;color:#fff;padding:24px max(16px,calc((100vw - 740px)/2));}header h1{font-size:25px;margin:0 0 4px}header p{margin:0;color:#dcecef;font-size:14px}main{margin:16px auto 36px;max-width:740px;padding:0 16px}.panel{background:white;border:1px solid #cedce0;border-radius:12px;padding:16px;margin-bottom:12px}h2{font-size:18px;margin:0 0 12px}label{display:block;margin:10px 0;font-weight:500;font-size:15px}input:not([type=checkbox]),select{display:block;width:100%;border:1px solid #b5c7ce;border-radius:6px;background:#fff;color:#142937;font:inherit;padding:10px;margin-top:4px;min-height:44px}input[type=file]{font-size:13px}input[type=checkbox]{width:18px;height:18px;flex:none;accent-color:#126f72}.check{display:flex;align-items:flex-start;gap:8px;font-weight:400}summary{cursor:pointer;color:#0c6165;font-weight:600;margin-top:16px;color:#126f72}button{min-height:44px;border:1px solid #126f72;border-radius:8px;background:white;color:#126f72;font-size:15px;font-weight:600;padding:10px 14px;cursor:pointer}button.primary{background:#126f72;color:#fff}button:disabled{opacity:.45;cursor:not-allowed}.buttons{display:flex;gap:8px;flex-wrap:wrap}p.notice{background:#fff5dc;border-left:4px solid #c68d13;border-radius:6px;padding:12px;font-size:14px}.digest,small{font-size:13px;color:#536a74;overflow-wrap:anywhere}pre{white-space:pre-wrap;overflow-wrap:anywhere;font:inherit;padding:12px;background:#f0f6f6;border-radius:6px;color:#193642}@media(max-width:480px){header{padding:20px 16px}main{padding:0 10px}.panel{padding:14px}button.primary{flex:1}}
+textarea{width:100%;padding:10px;border:1px solid #b5c7ce;border-radius:6px;background:#fff;color:#142937;font:inherit;display:block;resize:vertical;margin-top:4px} h3{font-size:15px;margin:12px 0 4px}</style></head><body><header><h1>天眼·反诈</h1><p>付款前证据辅助 · V0.3-R16 · 离线研究版（保留R15核查）</p></header><main><p class="notice">先不要付款。只使用你已经合法取得、脱敏的材料。此工具不连接网络、不上传、不自动存档，不会代替警方或支付机构独立验真。请勿输入个人姓名、手机号、账号、收款码或链接。</p><section class="panel" id="r16-panel"><h2>截图文字与字段提取（R16）</h2><p class="notice">仅使用已有、合法、人工预脱敏的材料。文字候选不等于已核实主体，不会自动填入下方核查表。不读取收款码或身份证照片，不保证识别全部隐私。</p>
+<label>系统已提取的文字（推荐）<textarea id="r16-text" rows="5" maxlength="16000" placeholder="例如：商户名称：某公司&#10;合同主体：某公司&#10;支付渠道：微信支付" autocomplete="off"></textarea></label><div class="buttons"><button type="button" id="r16-extract">提取字段并清除原文</button><button type="button" id="r16-clear">清空识别材料</button></div>
+<details><summary>可选的设备本地截图识别（未实机验证）</summary><p class="digest">只有浏览器支持文字检测及图片解码、已离线且你明确确认时，才尝试识别；不支持则不生成文本。建议先用手机系统的文字提取再粘贴。该设备接口是否完全离线尚未独立验证。</p><label class="check"><input type="checkbox" id="r16-offline">设备已断网，关闭移动数据和 Wi-Fi，并确认仅选预脱敏材料</label><label>本地图片（PNG/JPEG/WebP，不超过8MB）<input type="file" id="r16-image" accept="image/png,image/jpeg,image/webp"></label><button type="button" id="r16-ocr">尝试设备本地识别</button></details>
+<p id="r16-status" class="digest" aria-live="polite">尚未处理。</p><h3>脱敏摘要</h3><pre id="r16-summary" aria-live="polite">未取得候选</pre><details><summary>仅在本机查看公司及代码候选（需人工核对）</summary><pre id="r16-candidates">未取得候选</pre></details><button id="r16-copy" type="button" disabled>复制脱敏摘要（不含原始值）</button><p id="r16-copy-status" class="digest"></p><small>不保存原文、截图或账户名。识别及摘要不包含个人字段，但不能保证输入、浏览器缓存或系统内存安全擦除。</small></section><form id="audit-form"><section class="panel"><h2>本次核查</h2><label>匿名编号<input id="case-id" value="CASE-001" maxlength="17" autocomplete="off"></label><label>交易类型<select id="payment-kind"><option value="FIRST_ONE_TIME">首次逐笔付款</option><option value="OTHER">续费或其他（本版不确认）</option></select></label><label class="check"><input id="pending" type="checkbox">本次首次付款尚未确认或支付</label><label>核查截止时间（带时区、精确到秒）<input id="cutoff" placeholder="2026-12-27T09:10:00+08:00"></label><button id="now" type="button">填入当前时间（仍须确认未付款）</button></section><section class="panel"><h2>三方企业统一社会信用代码</h2><small>只填写合法公开的企业编号。简称须由材料人工关联；支付渠道不等于收款方。缺少编号则保持未知。</small><label>经营主体<input id="operator-code" maxlength="18" autocomplete="off"></label><label>会员合同主体<input id="contract-code" maxlength="18" autocomplete="off"></label><label>付款前预期收款主体<input id="payee-code" maxlength="18" autocomplete="off"></label><label class="check"><input id="alias-mapped" type="checkbox">已经用本次付款前材料核对商户简称对应的企业编号</label></section><section class="panel"><h2>1. 经营与合同主体</h2><label>目前证据状态<select id="operator-state"><option value="UNKNOWN">未知 / 未取得</option><option value="CHECKED">已人工核对</option><option value="CONFLICT">存在冲突</option><option value="STOP">存在明确付款警示</option></select></label><details><summary>证据与时间（取得后填写）</summary><label>来源类型<select id="operator-source"><option value="">未选择</option><option value="registry">企业登记公示</option><option value="public_filing">相关备案或监管公示</option></select></label><label>材料已可取得时间（带时区）<input id="operator-available" placeholder="2026-12-27T09:00:00+08:00"></label><label>实际看到时间（带时区）<input id="operator-observed" placeholder="2026-12-27T09:01:00+08:00"></label><label>选择本地已脱敏材料（图片、PDF或文本，最大12MB）<input id="operator-file" type="file" accept="image/png,image/jpeg,image/webp,application/pdf,text/plain"></label><p class="digest" id="operator-hash">尚未选择</p><label class="check"><input id="operator-scope" type="checkbox">确认材料指向本次交易，而非同名或其他交易</label><label class="check"><input id="operator-review" type="checkbox">我已人工核对内容（不表示系统独立验真）</label></details></section><section class="panel"><h2>2. 付款前商户</h2><label>目前证据状态<select id="payee-state"><option value="UNKNOWN">未知 / 未取得</option><option value="CHECKED">已人工核对</option><option value="CONFLICT">存在冲突</option><option value="STOP">存在明确付款警示</option></select></label><details><summary>证据与时间（取得后填写）</summary><label>来源类型<select id="payee-source"><option value="">未选择</option><option value="checkout_original">付款前确认页</option></select></label><label>材料已可取得时间（带时区）<input id="payee-available" placeholder="2026-12-27T09:00:00+08:00"></label><label>实际看到时间（带时区）<input id="payee-observed" placeholder="2026-12-27T09:01:00+08:00"></label><label>选择本地已脱敏材料（图片、PDF或文本，最大12MB）<input id="payee-file" type="file" accept="image/png,image/jpeg,image/webp,application/pdf,text/plain"></label><p class="digest" id="payee-hash">尚未选择</p><label class="check"><input id="payee-scope" type="checkbox">确认材料指向本次交易，而非同名或其他交易</label><label class="check"><input id="payee-review" type="checkbox">我已人工核对内容（不表示系统独立验真）</label></details></section><section class="panel"><h2>3. 会员购买承诺</h2><label>目前证据状态<select id="terms-state"><option value="UNKNOWN">未知 / 未取得</option><option value="CHECKED">已人工核对</option><option value="CONFLICT">存在冲突</option><option value="STOP">存在明确付款警示</option></select></label><details><summary>证据与时间（取得后填写）</summary><label>来源类型<select id="terms-source"><option value="">未选择</option><option value="offer_contract_original">同一交易的报价及协议</option></select></label><label>材料已可取得时间（带时区）<input id="terms-available" placeholder="2026-12-27T09:00:00+08:00"></label><label>实际看到时间（带时区）<input id="terms-observed" placeholder="2026-12-27T09:01:00+08:00"></label><label>选择本地已脱敏材料（图片、PDF或文本，最大12MB）<input id="terms-file" type="file" accept="image/png,image/jpeg,image/webp,application/pdf,text/plain"></label><p class="digest" id="terms-hash">尚未选择</p><label class="check"><input id="terms-scope" type="checkbox">确认材料指向本次交易，而非同名或其他交易</label><label class="check"><input id="terms-review" type="checkbox">我已人工核对内容（不表示系统独立验真）</label><label class="check"><input id="terms-complete" type="checkbox">服务、价格、期限、续费及取消、退款和额外费用均已核对</label></details></section><section class="panel"><h2>4. 权威风险记录</h2><label>目前证据状态<select id="authority-state"><option value="UNKNOWN">未知 / 未取得</option><option value="CHECKED">已人工核对</option><option value="CONFLICT">存在冲突</option><option value="STOP">存在明确付款警示</option></select></label><details><summary>证据与时间（取得后填写）</summary><label>来源类型<select id="authority-source"><option value="">未选择</option><option value="official_query">已完成的官方查询原始记录</option></select></label><label>材料已可取得时间（带时区）<input id="authority-available" placeholder="2026-12-27T09:00:00+08:00"></label><label>实际看到时间（带时区）<input id="authority-observed" placeholder="2026-12-27T09:01:00+08:00"></label><label>选择本地已脱敏材料（图片、PDF或文本，最大12MB）<input id="authority-file" type="file" accept="image/png,image/jpeg,image/webp,application/pdf,text/plain"></label><p class="digest" id="authority-hash">尚未选择</p><label class="check"><input id="authority-scope" type="checkbox">确认材料指向本次交易，而非同名或其他交易</label><label class="check"><input id="authority-review" type="checkbox">我已人工核对内容（不表示系统独立验真）</label><label class="check"><input id="authority-nohit" type="checkbox">按准确主体在相关权威渠道查核且覆盖相关风险，未发现具体命中</label></details></section><section class="panel"><h2>第三方代收（不同主体时）</h2><details><summary>授权材料核查</summary><label>授权类型<select id="auth-kind"><option value="">未知</option><option value="ONE_TIME_COLLECTION_AUTH">本次首付的代收授权</option><option value="RENEWAL">续费扣款授权（不能替代）</option><option value="TECHNICAL">技术接口授权（不能替代）</option></select></label><label>材料可取得时间<input id="auth-available" placeholder="带时区 ISO 时间"></label><label>已观察时间<input id="auth-observed" placeholder="带时区 ISO 时间"></label><label>授权生效时间<input id="auth-start" placeholder="带时区 ISO 时间"></label><label>授权到期时间<input id="auth-end" placeholder="带时区 ISO 时间"></label><label>本次已脱敏授权文件<input id="auth-file" type="file" accept="image/png,image/jpeg,image/webp,application/pdf,text/plain"></label><p class="digest" id="auth-hash">尚未选择</p><label class="check"><input id="auth-scope" type="checkbox">授权属于本次交易</label><label class="check"><input id="auth-review" type="checkbox">已人工核对授权原件</label><label class="check"><input id="auth-amount" type="checkbox">金额/币种/付款条件符合</label><label class="check"><input id="auth-service" type="checkbox">服务及支付渠道符合</label><label class="check"><input id="auth-ids" type="checkbox">签约方、代收方的身份明确</label><label class="check"><input id="auth-consent" type="checkbox">有本次付款人的授权/确认依据</label><label class="check"><input id="auth-active" type="checkbox">未见撤销且在有效期内</label></details></section><div class="buttons"><button type="button" id="run" class="primary">核查并生成提示</button><button type="button" id="reset">清空所有输入</button></div></form><section class="panel" style="margin-top:12px"><h2>核查结论</h2><pre id="result" tabindex="-1" aria-live="polite">尚未核查</pre><button id="copy" type="button" disabled>复制脱敏结论</button><p id="copy-status" class="digest" aria-live="polite"></p></section><small>设备文字识别只在有条件时尝试；不主动查询官方数据库，也无法确认实际资金结算。刷新或关闭页面即清除输入；复制属于用户主动操作。</small></main><script>const TianyanR15=(()=>{
+"use strict";
+const A="0123456789ABCDEFGHJKLMNPQRTUWXY";
+// GB32100 weights.
+const weights=[1,3,9,27,19,26,16,17,20,29,25,13,8,24,10,30,28];
+function uscc(x){return typeof x==="string"&&x.length===18&&[...x].every(c=>A.includes(c))&&A[(31-weights.reduce((n,w,i)=>n+w*A.indexOf(x[i]),0)%31)%31]===x[17];}
+function time(s){
+ if(typeof s!=="string")return null;
+ const m=/^(\d{4})-(\d\d)-(\d\d)T(\d\d):(\d\d):(\d\d)(Z|[+-]\d\d:\d\d)$/.exec(s);
+ if(!m)return null;const [y,mo,d,h,mi,se]=m.slice(1,7).map(Number);
+ if(y<2000||y>2099||mo<1||mo>12||d<1||h>23||mi>59||se>59)return null;
+ const day=new Date(Date.UTC(y,mo-1,d,h,mi,se));
+ if(day.getUTCFullYear()!==y||day.getUTCMonth()!==mo-1||day.getUTCDate()!==d)return null;
+ let off=0;if(m[7]!=="Z"){const oh=Number(m[7].slice(1,3)),om=Number(m[7].slice(4,6));if(oh>14||om>59||oh===14&&om!==0||m[7]==="-00:00")return null;off=(oh*60+om)*(m[7][0]==="-"?-1:1);}
+ return +day-off*60000;
+}
+const rules={operator:["registry","public_filing"],payee:["checkout_original"],terms:["offer_contract_original"],authority:["official_query"]};
+function evidence(p,cut,now,role,id){
+ if(!p||typeof p!=="object"||!rules[role]?.includes(p.sourceType)||p.event!==id||p.sameScope!==true||p.reviewed!==true)return false;
+ const av=time(p.available),ob=time(p.observed);
+ return av!==null&&ob!==null&&cut!==null&&av<=ob&&ob<cut&&cut<=now&&p.localHash===true&&typeof p.digest==="string"&&/^[0-9a-f]{64}$/.test(p.digest)&&Number.isSafeInteger(p.bytes)&&p.bytes>0;
+}
+function authValid(a,cut,now,id){
+ const av=time(a?.available),ob=time(a?.observed),from=time(a?.validFrom),until=time(a?.validUntil);
+ return !!a&&a.event===id&&a.kind==="ONE_TIME_COLLECTION_AUTH"&&a.sameScope===true&&a.reviewed===true&&a.scopeAmount===true&&a.scopeService===true&&a.scopeIdentities===true&&a.consent===true&&a.notRevoked===true&&a.localHash===true&&/^[0-9a-f]{64}$/.test(a.digest||"")&&Number.isSafeInteger(a.bytes)&&a.bytes>0&&av!==null&&ob!==null&&from!==null&&until!==null&&av<=ob&&from<=ob&&ob<cut&&cut<until&&cut<=now;
+}
+function assess(x,now=Date.now()){
+ const out={version:"V0.3-R15",route:"REVIEW_REJECT",label:"待人工复核",dimensions:{operator:"UNKNOWN",payee:"UNKNOWN",terms:"UNKNOWN",authority:"UNKNOWN"},missing:[],warnings:[],independent_verified:false,actual_settlement:"NOT_OBSERVED_PREPAYMENT",fraud_label:null,safety_clearance:false};
+ try{
+  if(!x||typeof x!=="object"||!x.dimensions||typeof x.dimensions!=="object"){out.missing.push("缺少核查输入");return out;}
+  const cut=time(x.cutoff),id=x.id,validCase=typeof id==="string"&&/^CASE-[A-Z0-9]{1,12}$/.test(id)&&x.firstPaymentPending===true&&x.paymentKind==="FIRST_ONE_TIME"&&cut!==null&&Number.isFinite(now)&&cut<=now;
+  if(!validCase)out.missing.push("核查事件、未付款确认或严格时间边界缺失");
+  const roles=x.roles||{},op=roles.operator,ct=roles.contract,pay=roles.intendedPayee,ids=[op,ct,pay].every(uscc);
+  for(const key of Object.keys(rules)){
+   const p=x.dimensions[key];if(!p||typeof p!=="object"){out.missing.push(key+"：无材料");continue;}
+   if(p.state==="STOP"){out.warnings.push(key+"：用户报告明确警示，建议暂停；未经独立认定");out.dimensions[key]="USER_REPORTED_STOP";continue;}
+   if(p.state==="CONFLICT"){out.warnings.push(key+"：用户报告冲突，需人工核实");out.dimensions[key]="USER_REPORTED_CONFLICT";continue;}
+   if(!validCase||p.state!=="CHECKED"||!evidence(p,cut,now,key,id)){out.missing.push(key+"：原始材料摘要、来源、范围、人工复核或时间不足");continue;}
+   if(key==="operator"&&(!ids||op!==ct)){out.missing.push("经营与合同主体须以有效代码核对；不同主体另行人工核实");continue;}
+   if(key==="payee"){
+     if(!ids||roles.aliasMapped!==true){out.missing.push("付款页简称未与预期收款主体编号绑定");continue;}
+     if(ct!==pay&&!authValid(x.authorization,cut,now,id)){out.dimensions.payee="UNEXPLAINED_MISMATCH";out.warnings.push("填报的合同和预期收款编号不同，缺少同交易有效授权，建议暂停");continue;}
+     if(ct!==pay){out.dimensions.payee="AUTHORIZED_DIFFERENCE_REVIEW";out.missing.push("不同收款主体即使填报授权仍须人工复核");continue;}
+   }
+   if(key==="terms"&&p.termsComplete!==true){out.missing.push("价格、服务、期限、续费、退款或额外费用未完整核对");continue;}
+   if(key==="authority"&&p.exactNoHit!==true){out.missing.push("未确认有覆盖范围的精确官方查核无具体命中");continue;}
+   out.dimensions[key]="MANUALLY_CHECKED";
+  }
+  if(out.warnings.some(w=>w.includes("暂停"))){out.route="PAUSE";out.label="建议暂停付款";}
+  else if(validCase&&Object.values(out.dimensions).every(v=>v==="MANUALLY_CHECKED")){out.route="MANUAL_SCOPE_NO_SPECIFIC_ALERT";out.label="人工填报范围未发现具体警示（非独立验真）";}
+  return out;
+ }catch(_){out.route="REVIEW_REJECT";out.label="输入异常，待人工复核";out.missing.push("格式异常；未作安全判断");return out;}
+}
+return {assess,time,uscc};
+})();
+
+const $=id=>document.getElementById(id),files={},ids=["operator","payee","terms","authority","auth"];let last=null,epoch=0;const generations={};
+const text=(id,value)=>{$(id).textContent=value};
+const invalidate=()=>{last=null;text("result","尚未核查，或输入已变更。");text("copy-status","");$("copy").disabled=true;};
+const val=id=>$(id).value.trim(),check=id=>$(id).checked;
+function nowISO(){return new Date().toISOString().replace(/\.\d{3}Z$/,"Z")}
+async function fileRead(id){const session=epoch,gen=(generations[id]||0)+1;generations[id]=gen;const f=$ (id+"-file").files[0];delete files[id];invalidate();
+ if(!f){text(id+"-hash","尚未选择");return;}
+ if(!["image/png","image/jpeg","image/webp","application/pdf","text/plain"].includes(f.type)||f.size<=0||f.size>12*1024*1024){text(id+"-hash","文件类型或大小不符合；未纳入证据");return;}
+ if(!globalThis.crypto?.subtle){text(id+"-hash","当前浏览器不支持本地 SHA-256；材料未核验");return;}
+ try{const bytes=await f.arrayBuffer(),hash=await crypto.subtle.digest("SHA-256",bytes);if(session!==epoch||gen!==generations[id]||$(id+"-file").files[0]!==f)return;const digest=Array.from(new Uint8Array(hash),x=>x.toString(16).padStart(2,"0")).join("");files[id]={digest,bytes:f.size,localHash:true};text(id+"-hash","SHA-256 "+digest.slice(0,16)+"…（仅验证材料字节，不验证内容真实性）");invalidate();}
+ catch(_){text(id+"-hash","读取失败，未纳入证据");}
+}
+for(const id of ids)$(id+"-file").addEventListener("change",()=>fileRead(id));
+$("audit-form").addEventListener("input",invalidate);
+$("now").addEventListener("click",()=>{$("cutoff").value=nowISO();invalidate();});
+function collect(){const event=val("case-id"),dimensions={};for(const k of ids.slice(0,4))dimensions[k]={state:val(k+"-state"),sourceType:val(k+"-source"),available:val(k+"-available"),observed:val(k+"-observed"),sameScope:check(k+"-scope"),reviewed:check(k+"-review"),event,...files[k],
+ termsComplete:k==="terms"&&check("terms-complete"),exactNoHit:k==="authority"&&check("authority-nohit")};
+ return {id:event,cutoff:val("cutoff"),firstPaymentPending:check("pending"),paymentKind:val("payment-kind"),dimensions,roles:{operator:val("operator-code").toUpperCase(),contract:val("contract-code").toUpperCase(),intendedPayee:val("payee-code").toUpperCase(),aliasMapped:check("alias-mapped")},
+ authorization:{event,kind:val("auth-kind"),available:val("auth-available"),observed:val("auth-observed"),validFrom:val("auth-start"),validUntil:val("auth-end"),sameScope:check("auth-scope"),reviewed:check("auth-review"),scopeAmount:check("auth-amount"),scopeService:check("auth-service"),scopeIdentities:check("auth-ids"),consent:check("auth-consent"),notRevoked:check("auth-active"),...files.auth}};
+}
+const cn={operator:"经营主体",payee:"付款主体",terms:"会员条款",authority:"权威风险"};
+const labels={UNKNOWN:"未知",USER_REPORTED_STOP:"用户报告警示",USER_REPORTED_CONFLICT:"用户报告冲突",UNEXPLAINED_MISMATCH:"未解释差异",AUTHORIZED_DIFFERENCE_REVIEW:"授权差异仍需复核",MANUALLY_CHECKED:"人工填报核对"};
+function render(r){let lines=[r.label,"此结果仅基于本地用户填报，不是诈骗认定或付款许可。",""];
+ for(const [k,v] of Object.entries(r.dimensions))lines.push(cn[k]+"："+labels[v]);
+ if(r.warnings.length)lines.push("","警示：",...r.warnings);
+ if(r.missing.length)lines.push("","待核实：",...r.missing.map(x=>x.replace(/^(operator|payee|terms|authority)：/,(_,k)=>cn[k]+"：")));
+ lines.push("","实际结算受益方：付款前不可确认；不以事后材料作为首次付款前信息。","未独立验证材料真实性；未查询外部风险库。");return lines.join("\n");}
+$("run").addEventListener("click",()=>{last=TianyanR15.assess(collect());text("result",render(last));$("copy").disabled=false;$("result").focus();});
+$("reset").addEventListener("click",()=>{++epoch;$("audit-form").reset();for(const k of ids){delete files[k];text(k+"-hash","尚未选择");}invalidate();});
+$("copy").addEventListener("click",async()=>{if(!last)return;try{await navigator.clipboard.writeText(render(last));text("copy-status","已复制脱敏结论（不含主体编号、文件名或原材料）");}catch(_){text("copy-status","复制权限不可用，请手动选择结果文字。");}});
+invalidate();
+</script><script>const TianyanR16=(()=>{
+"use strict";
+const roles={
+ "商户名称":"displayed_merchant","商家名称":"displayed_merchant","交易商户":"displayed_merchant",
+ "收款方":"intended_payee_candidate","收款人":"intended_payee_candidate","预期收款主体":"intended_payee_candidate",
+ "会员合同主体":"contract_candidate","合同主体":"contract_candidate","签约主体":"contract_candidate",
+ "经营主体":"operator_candidate","服务提供方":"service_candidate","企业名称":"unassigned_company"
+};
+const roleNames={displayed_merchant:"商户展示名",intended_payee_candidate:"拟收款主体",contract_candidate:"会员合同主体",operator_candidate:"经营主体",service_candidate:"服务提供方",unassigned_company:"未定角色企业"};
+const channels=["微信支付","支付宝","银联","Apple App Store","苹果内购"];
+const flags={phone:/\b1[3-9]\d{9}\b/,long_number:/(?:\d[ -]?){12,}/,email:/[A-Z0-9._%+-]+@[A-Z0-9.-]+\.[A-Z]{2,}/i,url:/https?:\/\/|www\.|(?:[a-z0-9-]+\.)+(?:com|cn|net|org|io)\b/i,private_label:/手机号|电话|身份证|银行卡|银行账号|账号|订单号|交易单号|收款码|二维码|地址|联系人|姓名|微信号|QQ号/i,masked:/[*＊]{2,}/};
+function classify(raw,validCode){
+ const result={version:"V0.3-R16",state:"UNKNOWN_REVIEW",fields:[],codes:[],channels:[],terms:{price:false,service:false,duration:false,renewal:false,refund:false,extra:false,authorization:false},privacyFlags:[],conflictRoles:[],source:"UNVERIFIED_TEXT_CANDIDATE",independentVerified:false,candidateOnly:true,actualPayment:false};
+ if(typeof raw!=="string"||raw.length>16000||raw.trim()===""){result.issue="EMPTY_OR_LIMIT";return result;}
+ // Only normalise character width, preserve line/scope boundaries. Control/zero-width corruption drops marked lines.
+ let source=raw.normalize("NFKC");if(source.length>16000){result.issue="EMPTY_OR_LIMIT";return result;}const lines=source.split(/\r\n?|\n/);
+ const pf=new Set();let ambiguous=0,invalidCodes=0;
+ const mark=s=>{for(const [k,re] of Object.entries(flags))if(re.test(s))pf.add(k);};
+ const company=s=>/^[\u3400-\u9fffa-zA-Z0-9（）()·]{2,60}(?:有限责任公司|股份有限公司|有限公司)$/.test(s)&&!/(?:及关联|或|以及|、|\/|@|http|身份证|联系电话|银行账号|订单号|姓名)/i.test(s)&&!Object.values(flags).some(r=>r.test(s));
+ const seen=new Set();
+ for(const line of lines){
+   mark(line);
+   if(/[\u0000-\u0008\u000b\u000c\u000e-\u001f\u007f-\u009f\u200b-\u200f\u202a-\u202e\u2060-\u206f\ufeff]/.test(line)){pf.add("control_character");ambiguous++;continue;}
+   const m=/^\s*([^:：]{1,20})\s*[:：]\s*(.*?)\s*$/.exec(line);
+   if(!m)continue;const key=m[1].trim(),value=m[2].trim();
+   if(Object.prototype.hasOwnProperty.call(roles,key)){
+      const role=roles[key];if(company(value)){const k=role+"\x1f"+value;if(!seen.has(k)){seen.add(k);result.fields.push({role,name:value,confidence:"LABELLED_TEXT_ONLY"});}}else{ambiguous++;pf.add("unresolved_name_or_private_value");}continue;
+   }
+   if(/^(统一社会信用代码|社会信用代码|企业统一社会信用代码)$/.test(key)){
+      const v=value.toUpperCase();if(typeof validCode==="function"&&validCode(v)){if(!result.codes.includes(v))result.codes.push(v);}else{invalidCodes++;pf.add("invalid_or_ambiguous_code");}continue;
+   }
+   if(/^(支付渠道|支付方式)$/.test(key)){if(channels.includes(value)){if(!result.channels.includes(value))result.channels.push(value);}else ambiguous++;continue;}
+   const termKeys={会员价格:"price",价格:"price",服务内容:"service",会员权益:"service",会员期限:"duration",有效期:"duration",自动续费:"renewal",续费规则:"renewal",退款规则:"refund",退款:"refund",额外费用:"extra",代收授权:"authorization",委托代收:"authorization"};
+   if(Object.prototype.hasOwnProperty.call(termKeys,key)&&value.length>0)result.terms[termKeys[key]]=true;
+ }
+ result.privacyFlags=[...pf];result.conflictRoles=Object.keys(roleNames).filter(k=>result.fields.filter(x=>x.role===k).length>1);
+ result.ambiguousLines=ambiguous;result.invalidCodeCount=invalidCodes;result.roleNames=roleNames;
+ if(result.fields.length||result.codes.length||result.channels.length||Object.values(result.terms).some(Boolean))result.state="CANDIDATES_REVIEW_ONLY";
+ return result;
+}
+function safeSummary(r){
+ if(!r||!Array.isArray(r.fields))return "未取得可核查候选。";
+ const counts={};for(const f of r.fields)counts[f.role]=(counts[f.role]||0)+1;
+ const labels={price:"价格",service:"服务",duration:"期限",renewal:"续费",refund:"退款",extra:"额外费用",authorization:"代收授权"};
+ return ["V0.3-R16｜候选线索（非真伪结论）","角色候选数："+(Object.keys(counts).map(k=>r.roleNames?.[k]+" "+counts[k]).join("；")||"0"),"有效格式企业代码数量："+r.codes.length+"（未与角色自动绑定）","支付渠道种类数量："+r.channels.length+"（不等于收款人）","条款字段出现："+(Object.entries(r.terms).filter(x=>x[1]).map(x=>labels[x[0]]).join("、")||"无"),"冲突角色数量："+(r.conflictRoles?.length||0),"疑似隐私/歧义类别数："+r.privacyFlags.length,"仍须人工核实：原件文档、交易归属、准确时间及实际授权。","未独立验真；未判断诈骗；不能据此付款。"].join("\n");
+}
+function capability(ctor,decoder,online,consent){if(!consent||online!==false)return "DISABLED_OFFLINE_NOT_CONFIRMED";if(typeof ctor!=="function"||typeof decoder!=="function")return "UNAVAILABLE";return "ATTEMPT_ONLY";}
+return {classify,safeSummary,capability};
+})();
+(()=>{
+const $=id=>document.getElementById(id);let candidate=null,generation=0;
+const set=(id,s)=>{$(id).textContent=s};
+function resetResult(msg){candidate=null;set("r16-status",msg);set("r16-summary","未取得候选");set("r16-candidates","未取得候选");set("r16-copy-status","");$("r16-copy").disabled=true}
+function clearAll(){generation++;$("r16-text").value="";$("r16-image").value="";$("r16-offline").checked=false;resetResult("已清空识别输入与结果。")}
+function present(raw,origin){const r=TianyanR16.classify(raw,TianyanR15.uscc);candidate=r;
+ set("r16-status",r.state==="CANDIDATES_REVIEW_ONLY"?origin+"：仅提取待复核候选。":origin+"：未取得可用候选，不作推断。");
+ set("r16-summary",TianyanR16.safeSummary(r));const local=r.fields.map(x=>(r.roleNames?.[x.role]||"角色")+"： "+x.name);
+ if(r.codes.length)local.push("未定角色企业代码："+r.codes.join("、"));
+ if(r.channels.length)local.push("支付渠道（非收款方）："+r.channels.join("、"));
+ if(r.conflictRoles?.length)local.push("存在同角色多个不同候选，不能合并。");
+ set("r16-candidates",local.join("\n")||"未取得候选");$("r16-copy").disabled=false;
+}
+$("r16-extract").addEventListener("click",()=>{generation++;const raw=$("r16-text").value;$("r16-text").value="";$("r16-image").value="";resetResult("正在提取…");try{present(raw,"系统文字或人工输入");}catch(_){resetResult("提取失败，未产生候选。");}});
+$("r16-clear").addEventListener("click",clearAll);
+$("r16-text").addEventListener("input",()=>{generation++;resetResult("文字已改变，旧结论已清除。")});
+$("r16-image").addEventListener("change",()=>{generation++;resetResult("图片已改变，旧结论已清除。")});
+$("r16-offline").addEventListener("change",()=>{generation++;resetResult("离线确认状态改变，旧结论已清除。")});
+$("r16-ocr").addEventListener("click",async()=>{
+ const g=++generation;resetResult("正在检查设备能力…");let bitmap=null;
+ try{
+  const status=TianyanR16.capability(globalThis.TextDetector,globalThis.createImageBitmap,globalThis.navigator?.onLine,$("r16-offline").checked);
+  if(status!=="ATTEMPT_ONLY"){resetResult(status==="UNAVAILABLE"?"此浏览器没有可用的本地文字检测入口；请使用系统提取文字。":"未确认断网，已拒绝图片识别。");return;}
+  const f=$("r16-image").files?.[0];if(!f||!["image/png","image/jpeg","image/webp"].includes(f.type)||f.size<=0||f.size>8*1024*1024){resetResult("图片缺失、类型不符或超限。");return;}
+  bitmap=await createImageBitmap(f);if(g!==generation)return;
+  if(bitmap.width<=0||bitmap.height<=0||bitmap.width*bitmap.height>12000000){resetResult("图片像素超限，未识别。");return;}
+  if(navigator.onLine!==false){resetResult("设备联网状态改变，已停止。");return;}
+  const detector=new TextDetector();if(typeof detector.detect!=="function"){resetResult("接口存在但能力不可用。");return;}
+  const found=await detector.detect(bitmap);if(g!==generation)return;
+  if(navigator.onLine!==false){resetResult("设备联网状态改变，未保留识别结果。");return;}
+  if(!Array.isArray(found)||found.length>2000){resetResult("识别输出格式异常或过多，未保留结果。");return;}
+  const raw=found.map(x=>typeof x?.rawValue==="string"?x.rawValue:"").filter(Boolean).join("\n");
+  if(!raw||raw.length>16000){resetResult("没有可用文字或超过上限；请改用系统文字提取。");return;}
+  present(raw,"设备文字检测（未验真）");
+ }catch(_){if(g===generation)resetResult("设备识别不可用或失败，未保留结果。");}
+ finally{try{bitmap?.close()}catch(_){}if(g===generation)$("r16-image").value="";}
+});
+$("r16-copy").addEventListener("click",async()=>{if(!candidate)return;try{await navigator.clipboard.writeText(TianyanR16.safeSummary(candidate));set("r16-copy-status","已复制不含原始值的摘要。");}catch(_){set("r16-copy-status","复制不可用，可手动选中脱敏摘要。");}});
+$("reset").addEventListener("click",clearAll);
+resetResult("尚未处理。");
+})();</script></body></html>
