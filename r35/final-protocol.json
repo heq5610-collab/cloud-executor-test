@@ -1,0 +1,28 @@
+{
+  "version": "R35 terminal external check",
+  "frozen": [
+    {
+      "path": "r35/R35-offline.html",
+      "ref": "8b015a15b7bccd2c2e8bdbbae092dab420d8ed3b",
+      "blob": "ba77fe5f937280cfd29bdf25343bfe278ff09e40",
+      "bytes": 42644,
+      "sha256": "a2a1f0748f4cffe2aed4307e0f867edd73b259e99d48c06607ad05ec845dca14"
+    },
+    {
+      "path": "r35/R35.1-offline.html",
+      "ref": "093a4ff971b1bd293097b08a0051c10c42dd974a",
+      "blob": "c3b1921d08c22c2f3ed5ec0d0742f50a902d4077",
+      "bytes": 44184,
+      "sha256": "78e66a1df6686dd7ea5c38ec32070867432f921fb4e8e777057af48d4c32e526"
+    },
+    {
+      "path": "r35/R35.2-offline.html",
+      "ref": "ef64d128e0744e4615c0bb4ed8b9546bb20406ef",
+      "blob": "b454e4a5d845fcc0eb0756f14b495cc5a93e3147",
+      "bytes": 46050,
+      "sha256": "02bc4244888336b2580ea183328a07b53c6ca617f63cf63abc2e3af4991b1805"
+    }
+  ],
+  "scope": "No further fitting. New regional holdout in Guangxi, Jiangxi (excluding Shangrao), Hainan, Chongqing, Guizhou and Anhui. Cases and ordinary activity notices use the same extraction style. Preserve all unknowns. Exclude duplicate/undated/unsupported cases only with an explicit audit. Never infer current fraud or safe visitation.",
+  "procedure": "Use exact JS embedded in three HTML files in an isolated DOM harness. Invitation text only, no URL queries or checkboxes. Capture UI levels before opening key. Verify sources independently, report prompts and stops by group, no mixing of cohorts. No promotion unless robust on both false positives and missed cases."
+}
