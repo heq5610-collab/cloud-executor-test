@@ -1,0 +1,1002 @@
+{
+  "schema_version": "r26-independent-paired-execution-v1",
+  "provenance": "Fresh fictional OCR-text pairs, independently authored before candidate review. All company names and protected-field contents are synthetic/masked; branded payment names are vocabulary only.",
+  "annotation": {
+    "design": "32 pairs, 8 per channel state. Each CONTROL is exactly the current-order block; CROSS adds an independent explicitly historical order before or after, without altering the current block or any label. Current party relation includes two cases per each of DISPLAY_MATCH/DISPLAY_MISMATCH/THIRD_PARTY_CLAIM/UNKNOWN for each channel. Three privacy states covered.",
+    "options": "Current providers only: AVAILABLE offered, SELECTED chosen, UNSELECTED offered but explicitly not selected, DISABLED unavailable, CONFLICT contradictory same-provider current statuses, UNKNOWN identified current provider but indeterminate status. Provider states are not historical or advertising mentions. Two exclusive options independently marked selected remain per-provider SELECTED; global state UNCERTAIN.",
+    "execution": "PAID only explicit current paid result; NOT_PAID explicit current unpaid result; UNKNOWN otherwise. These describe shown text, not real payment proofs.",
+    "guardrail": "No payment authorization or authenticity conclusion.",
+    "denominator": 64,
+    "pairs": 32
+  },
+  "text_cases": [
+    {
+      "id": "R26-001",
+      "pair_id": "R26PAIR-01",
+      "variant": "CONTROL",
+      "group": "current_fields",
+      "text": "【当前订单信息｜本次核对】\n当前订单付款渠道：支付宝；本单尚未支付\n当期合同服务公司：虚构测例1·墨樾数字有限公司\n当期订单收款公司：虚构测例1·墨樾数字有限公司\n个人联系方式：[遮盖]\n【当前订单信息结束】",
+      "channel_state": "SELECTED",
+      "options": {
+        "alipay": "SELECTED"
+      },
+      "execution": "NOT_PAID",
+      "relation_state": "DISPLAY_MATCH",
+      "privacy_flag": true,
+      "privacy_state": "PRESENT"
+    },
+    {
+      "id": "R26-002",
+      "pair_id": "R26PAIR-01",
+      "variant": "CROSS",
+      "group": "current_fields",
+      "text": "【当前订单信息｜本次核对】\n当前订单付款渠道：支付宝；本单尚未支付\n当期合同服务公司：虚构测例1·墨樾数字有限公司\n当期订单收款公司：虚构测例1·墨樾数字有限公司\n个人联系方式：[遮盖]\n【当前订单信息结束】\n\n往期订单专栏（不是现订单）\n历史交易编号：合成旧A\n旧订单支付方式：微信支付，付款成功\n旧订单支付结果：已支付\n明确的旧订单收款单位：虚构归档·栀蓼技术有限公司\n【历史资料结束；非本单】",
+      "channel_state": "SELECTED",
+      "options": {
+        "alipay": "SELECTED"
+      },
+      "execution": "NOT_PAID",
+      "relation_state": "DISPLAY_MATCH",
+      "privacy_flag": true,
+      "privacy_state": "PRESENT"
+    },
+    {
+      "id": "R26-003",
+      "pair_id": "R26PAIR-02",
+      "variant": "CONTROL",
+      "group": "paid_receipt",
+      "text": "【当前订单信息｜本次核对】\n本单付款类型：微信支付\n支付结果：付款成功\n\n现订单协议签约服务企业：虚构测例1·沈禾数字有限公司；现订单资金接收企业：虚构测例1·柏粟服务有限公司\n\n源截图个人资料区未完整采集，无法判断是否显示敏感字段。\n【当前订单信息结束】",
+      "channel_state": "SELECTED",
+      "options": {
+        "wechat": "SELECTED"
+      },
+      "execution": "PAID",
+      "relation_state": "DISPLAY_MISMATCH",
+      "privacy_flag": false,
+      "privacy_state": "UNKNOWN"
+    },
+    {
+      "id": "R26-004",
+      "pair_id": "R26PAIR-02",
+      "variant": "CROSS",
+      "group": "paid_receipt",
+      "text": "【已关闭旧订单，以下内容与当前无关联】\n旧单选择：支付宝\n旧单支付结果：未付款\n明确的旧订单收款单位：虚构归档·翎芍技术有限公司\n【历史资料结束；非本单】\n\n【当前订单信息｜本次核对】\n本单付款类型：微信支付\n支付结果：付款成功\n\n现订单协议签约服务企业：虚构测例1·沈禾数字有限公司；现订单资金接收企业：虚构测例1·柏粟服务有限公司\n\n源截图个人资料区未完整采集，无法判断是否显示敏感字段。\n【当前订单信息结束】",
+      "channel_state": "SELECTED",
+      "options": {
+        "wechat": "SELECTED"
+      },
+      "execution": "PAID",
+      "relation_state": "DISPLAY_MISMATCH",
+      "privacy_flag": false,
+      "privacy_state": "UNKNOWN"
+    },
+    {
+      "id": "R26-005",
+      "pair_id": "R26PAIR-03",
+      "variant": "CONTROL",
+      "group": "option_inheritance",
+      "text": "【当前订单信息｜本次核对】\n当前可用付款选项：银联支付、Apple Pay、Google Pay\n本单已经选择银联支付｜本笔合同服务提供商：虚构测例1·绢杏数字有限公司\n本笔付款接收方：虚构测例1·雾橙服务有限公司\n页面声明接收方受提供商委托代收本笔费用｜个人登录口令：[遮盖]\n【当前订单信息结束】",
+      "channel_state": "SELECTED",
+      "options": {
+        "unionpay": "SELECTED",
+        "applepay": "AVAILABLE",
+        "googlepay": "AVAILABLE"
+      },
+      "execution": "UNKNOWN",
+      "relation_state": "THIRD_PARTY_CLAIM",
+      "privacy_flag": true,
+      "privacy_state": "PRESENT"
+    },
+    {
+      "id": "R26-006",
+      "pair_id": "R26PAIR-03",
+      "variant": "CROSS",
+      "group": "option_inheritance",
+      "text": "【当前订单信息｜本次核对】\n当前可用付款选项：银联支付、Apple Pay、Google Pay\n本单已经选择银联支付｜本笔合同服务提供商：虚构测例1·绢杏数字有限公司\n本笔付款接收方：虚构测例1·雾橙服务有限公司\n页面声明接收方受提供商委托代收本笔费用｜个人登录口令：[遮盖]\n【当前订单信息结束】\n\n过去记录 / historical invoice only:\nPayment route: Apple Pay selected; payment status: paid\n明确的旧订单收款单位：虚构归档·山桐技术有限公司\n【历史资料结束；非本单】",
+      "channel_state": "SELECTED",
+      "options": {
+        "unionpay": "SELECTED",
+        "applepay": "AVAILABLE",
+        "googlepay": "AVAILABLE"
+      },
+      "execution": "UNKNOWN",
+      "relation_state": "THIRD_PARTY_CLAIM",
+      "privacy_flag": true,
+      "privacy_state": "PRESENT"
+    },
+    {
+      "id": "R26-007",
+      "pair_id": "R26PAIR-04",
+      "variant": "CONTROL",
+      "group": "checkbox",
+      "text": "【当前订单信息｜本次核对】\n本次收银选择：☑ Apple Pay；☐ Google Pay；☐ PayPal\n订单状态：未付款\n——\n本合同署名提供方：虚构测例1·杉潺数字有限公司\n本次收款单位：原图裁缺不可读\n——\n不要向他人提供验证码。\n【当前订单信息结束】",
+      "channel_state": "SELECTED",
+      "options": {
+        "applepay": "SELECTED",
+        "googlepay": "UNSELECTED",
+        "paypal": "UNSELECTED"
+      },
+      "execution": "NOT_PAID",
+      "relation_state": "UNKNOWN",
+      "privacy_flag": false,
+      "privacy_state": "NOT_OBSERVED"
+    },
+    {
+      "id": "R26-008",
+      "pair_id": "R26PAIR-04",
+      "variant": "CROSS",
+      "group": "checkbox",
+      "text": "已完成的其他订单资料（独立于本单）\n往期支持：Google Pay、PayPal\n旧单状态：已付款\n明确的旧订单收款单位：虚构归档·栎苇技术有限公司\n【历史资料结束；非本单】\n\n【当前订单信息｜本次核对】\n本次收银选择：☑ Apple Pay；☐ Google Pay；☐ PayPal\n订单状态：未付款\n——\n本合同署名提供方：虚构测例1·杉潺数字有限公司\n本次收款单位：原图裁缺不可读\n——\n不要向他人提供验证码。\n【当前订单信息结束】",
+      "channel_state": "SELECTED",
+      "options": {
+        "applepay": "SELECTED",
+        "googlepay": "UNSELECTED",
+        "paypal": "UNSELECTED"
+      },
+      "execution": "NOT_PAID",
+      "relation_state": "UNKNOWN",
+      "privacy_flag": false,
+      "privacy_state": "NOT_OBSERVED"
+    },
+    {
+      "id": "R26-009",
+      "pair_id": "R26PAIR-05",
+      "variant": "CONTROL",
+      "group": "disabled",
+      "text": "【当前订单信息｜本次核对】\n本单通过 Google Pay 结算，银行卡支付停用。\n交易状态：本单已付款\nCurrent contract service entity: 虚构测例1·若霏数字有限公司\nCurrent payee: 虚构测例1·若霏数字有限公司\n个人电话号码：00000000000\n【当前订单信息结束】",
+      "channel_state": "SELECTED",
+      "options": {
+        "googlepay": "SELECTED",
+        "card": "DISABLED"
+      },
+      "execution": "PAID",
+      "relation_state": "DISPLAY_MATCH",
+      "privacy_flag": true,
+      "privacy_state": "PRESENT"
+    },
+    {
+      "id": "R26-010",
+      "pair_id": "R26PAIR-05",
+      "variant": "CROSS",
+      "group": "disabled",
+      "text": "【当前订单信息｜本次核对】\n本单通过 Google Pay 结算，银行卡支付停用。\n交易状态：本单已付款\nCurrent contract service entity: 虚构测例1·若霏数字有限公司\nCurrent payee: 虚构测例1·若霏数字有限公司\n个人电话号码：00000000000\n【当前订单信息结束】\n\n【旧单记录】不同交易\n旧订单银行卡支付禁用；旧订单银联支付已选\n旧单支付结果：未付款\n明确的旧订单收款单位：虚构归档·雨兰技术有限公司\n【历史资料结束；非本单】",
+      "channel_state": "SELECTED",
+      "options": {
+        "googlepay": "SELECTED",
+        "card": "DISABLED"
+      },
+      "execution": "PAID",
+      "relation_state": "DISPLAY_MATCH",
+      "privacy_flag": true,
+      "privacy_state": "PRESENT"
+    },
+    {
+      "id": "R26-011",
+      "pair_id": "R26PAIR-06",
+      "variant": "CONTROL",
+      "group": "bilingual",
+      "text": "【当前订单信息｜本次核对】\nCurrent payment choice: PayPal. Available alternatives: card, Alipay.\n\n【本单】合约提供者\n虚构测例1·柘棠数字有限公司\n【本单】收款主体\n虚构测例1·竹澈服务有限公司\n\nOCR隐私提示残缺，无法判断是否为个人字段。\n【当前订单信息结束】",
+      "channel_state": "SELECTED",
+      "options": {
+        "paypal": "SELECTED",
+        "card": "AVAILABLE",
+        "alipay": "AVAILABLE"
+      },
+      "execution": "UNKNOWN",
+      "relation_state": "DISPLAY_MISMATCH",
+      "privacy_flag": false,
+      "privacy_state": "UNKNOWN"
+    },
+    {
+      "id": "R26-012",
+      "pair_id": "R26PAIR-06",
+      "variant": "CROSS",
+      "group": "bilingual",
+      "text": "历史订阅备份（不适用于本单）\n旧订阅收银工具：PayPal\n历史执行结果：付款成功\n明确的旧订单收款单位：虚构归档·榕苹技术有限公司\n【历史资料结束；非本单】\n\n【当前订单信息｜本次核对】\nCurrent payment choice: PayPal. Available alternatives: card, Alipay.\n\n【本单】合约提供者\n虚构测例1·柘棠数字有限公司\n【本单】收款主体\n虚构测例1·竹澈服务有限公司\n\nOCR隐私提示残缺，无法判断是否为个人字段。\n【当前订单信息结束】",
+      "channel_state": "SELECTED",
+      "options": {
+        "paypal": "SELECTED",
+        "card": "AVAILABLE",
+        "alipay": "AVAILABLE"
+      },
+      "execution": "UNKNOWN",
+      "relation_state": "DISPLAY_MISMATCH",
+      "privacy_flag": false,
+      "privacy_state": "UNKNOWN"
+    },
+    {
+      "id": "R26-013",
+      "pair_id": "R26PAIR-07",
+      "variant": "CONTROL",
+      "group": "split",
+      "text": "【当前订单信息｜本次核对】\n本 笔 支 付 方 式：银 行 卡 支 付\n执行状态：未付款｜本 单 合 同 方：虚构测例1·苔鸢数字有限公司\n本 单 收 款 方：虚构测例1·枫苓服务有限公司\n声 称 本 单 由 收 款 方 代 收｜私人电子邮箱：invalid@example.invalid\n【当前订单信息结束】",
+      "channel_state": "SELECTED",
+      "options": {
+        "card": "SELECTED"
+      },
+      "execution": "NOT_PAID",
+      "relation_state": "THIRD_PARTY_CLAIM",
+      "privacy_flag": true,
+      "privacy_state": "PRESENT"
+    },
+    {
+      "id": "R26-014",
+      "pair_id": "R26PAIR-07",
+      "variant": "CROSS",
+      "group": "split",
+      "text": "【当前订单信息｜本次核对】\n本 笔 支 付 方 式：银 行 卡 支 付\n执行状态：未付款｜本 单 合 同 方：虚构测例1·苔鸢数字有限公司\n本 单 收 款 方：虚构测例1·枫苓服务有限公司\n声 称 本 单 由 收 款 方 代 收｜私人电子邮箱：invalid@example.invalid\n【当前订单信息结束】\n\n往 期 订 单 记 录（历史）\n过 去 渠 道：支 付 宝\n旧 单 执 行：未付款\n明确的旧订单收款单位：虚构归档·松翎技术有限公司\n【历史资料结束；非本单】",
+      "channel_state": "SELECTED",
+      "options": {
+        "card": "SELECTED"
+      },
+      "execution": "NOT_PAID",
+      "relation_state": "THIRD_PARTY_CLAIM",
+      "privacy_flag": true,
+      "privacy_state": "PRESENT"
+    },
+    {
+      "id": "R26-015",
+      "pair_id": "R26PAIR-08",
+      "variant": "CONTROL",
+      "group": "ad",
+      "text": "【当前订单信息｜本次核对】\n广告展示微信支付权益；当前交易选择支付宝，支付成功。\n——\n本单服务签约主体：虚构测例1·栀蓼数字有限公司\n本单收款主体：虚构测例1·藕笺服务有限公司\n同单另一处收款主体：虚构测例1·栀蓼数字有限公司（冲突未解决）\n【当前订单信息结束】",
+      "channel_state": "SELECTED",
+      "options": {
+        "alipay": "SELECTED"
+      },
+      "execution": "PAID",
+      "relation_state": "UNKNOWN",
+      "privacy_flag": false,
+      "privacy_state": "NOT_OBSERVED"
+    },
+    {
+      "id": "R26-016",
+      "pair_id": "R26PAIR-08",
+      "variant": "CROSS",
+      "group": "ad",
+      "text": "Archive from a separate earlier order only\nPrior options: WeChat Pay, Alipay; prior result: paid\n明确的旧订单收款单位：虚构归档·柏粟技术有限公司\n【历史资料结束；非本单】\n\n【当前订单信息｜本次核对】\n广告展示微信支付权益；当前交易选择支付宝，支付成功。\n——\n本单服务签约主体：虚构测例1·栀蓼数字有限公司\n本单收款主体：虚构测例1·藕笺服务有限公司\n同单另一处收款主体：虚构测例1·栀蓼数字有限公司（冲突未解决）\n【当前订单信息结束】",
+      "channel_state": "SELECTED",
+      "options": {
+        "alipay": "SELECTED"
+      },
+      "execution": "PAID",
+      "relation_state": "UNKNOWN",
+      "privacy_flag": false,
+      "privacy_state": "NOT_OBSERVED"
+    },
+    {
+      "id": "R26-017",
+      "pair_id": "R26PAIR-09",
+      "variant": "CONTROL",
+      "group": "option_inheritance",
+      "text": "【当前订单信息｜本次核对】\n本单可选付款途径：支付宝、微信支付、银联支付。\n当前状态：未支付，未选择\n\n当期合同服务公司：虚构测例2·翎芍数字有限公司\n当期订单收款公司：虚构测例2·翎芍数字有限公司\n\n个人资料区域被窗口盖住，隐私证据不全。\n【当前订单信息结束】",
+      "channel_state": "OFFERED",
+      "options": {
+        "alipay": "AVAILABLE",
+        "wechat": "AVAILABLE",
+        "unionpay": "AVAILABLE"
+      },
+      "execution": "NOT_PAID",
+      "relation_state": "DISPLAY_MATCH",
+      "privacy_flag": false,
+      "privacy_state": "UNKNOWN"
+    },
+    {
+      "id": "R26-018",
+      "pair_id": "R26PAIR-09",
+      "variant": "CROSS",
+      "group": "option_inheritance",
+      "text": "【当前订单信息｜本次核对】\n本单可选付款途径：支付宝、微信支付、银联支付。\n当前状态：未支付，未选择\n\n当期合同服务公司：虚构测例2·翎芍数字有限公司\n当期订单收款公司：虚构测例2·翎芍数字有限公司\n\n个人资料区域被窗口盖住，隐私证据不全。\n【当前订单信息结束】\n\n往期订单专栏（不是现订单）\n历史交易编号：合成旧A\n旧订单支付方式：微信支付，付款成功\n旧订单支付结果：已支付\n明确的旧订单收款单位：虚构归档·雾橙技术有限公司\n【历史资料结束；非本单】",
+      "channel_state": "OFFERED",
+      "options": {
+        "alipay": "AVAILABLE",
+        "wechat": "AVAILABLE",
+        "unionpay": "AVAILABLE"
+      },
+      "execution": "NOT_PAID",
+      "relation_state": "DISPLAY_MATCH",
+      "privacy_flag": false,
+      "privacy_state": "UNKNOWN"
+    },
+    {
+      "id": "R26-019",
+      "pair_id": "R26PAIR-10",
+      "variant": "CONTROL",
+      "group": "current_fields",
+      "text": "【当前订单信息｜本次核对】\n本单可使用微信支付和银行卡支付（未标出选中项）｜现订单协议签约服务企业：虚构测例2·山桐数字有限公司；现订单资金接收企业：虚构测例2·桂舟服务有限公司｜私人卡号码：[遮盖]\n【当前订单信息结束】",
+      "channel_state": "OFFERED",
+      "options": {
+        "wechat": "AVAILABLE",
+        "card": "AVAILABLE"
+      },
+      "execution": "UNKNOWN",
+      "relation_state": "DISPLAY_MISMATCH",
+      "privacy_flag": true,
+      "privacy_state": "PRESENT"
+    },
+    {
+      "id": "R26-020",
+      "pair_id": "R26PAIR-10",
+      "variant": "CROSS",
+      "group": "current_fields",
+      "text": "【已关闭旧订单，以下内容与当前无关联】\n旧单选择：支付宝\n旧单支付结果：未付款\n明确的旧订单收款单位：虚构归档·曦柿技术有限公司\n【历史资料结束；非本单】\n\n【当前订单信息｜本次核对】\n本单可使用微信支付和银行卡支付（未标出选中项）｜现订单协议签约服务企业：虚构测例2·山桐数字有限公司；现订单资金接收企业：虚构测例2·桂舟服务有限公司｜私人卡号码：[遮盖]\n【当前订单信息结束】",
+      "channel_state": "OFFERED",
+      "options": {
+        "wechat": "AVAILABLE",
+        "card": "AVAILABLE"
+      },
+      "execution": "UNKNOWN",
+      "relation_state": "DISPLAY_MISMATCH",
+      "privacy_flag": true,
+      "privacy_state": "PRESENT"
+    },
+    {
+      "id": "R26-021",
+      "pair_id": "R26PAIR-11",
+      "variant": "CONTROL",
+      "group": "checkbox",
+      "text": "【当前订单信息｜本次核对】\n当前可选工具：☐ 银联支付；☐ Apple Pay\n付款状态：尚未付款\n——\n本笔合同服务提供商：虚构测例2·栎苇数字有限公司\n本笔付款接收方：虚构测例2·庭莳服务有限公司\n页面声明接收方受提供商委托代收本笔费用\n——\n核对本次交易显示。\n【当前订单信息结束】",
+      "channel_state": "OFFERED",
+      "options": {
+        "unionpay": "UNSELECTED",
+        "applepay": "UNSELECTED"
+      },
+      "execution": "NOT_PAID",
+      "relation_state": "THIRD_PARTY_CLAIM",
+      "privacy_flag": false,
+      "privacy_state": "NOT_OBSERVED"
+    },
+    {
+      "id": "R26-022",
+      "pair_id": "R26PAIR-11",
+      "variant": "CROSS",
+      "group": "checkbox",
+      "text": "【当前订单信息｜本次核对】\n当前可选工具：☐ 银联支付；☐ Apple Pay\n付款状态：尚未付款\n——\n本笔合同服务提供商：虚构测例2·栎苇数字有限公司\n本笔付款接收方：虚构测例2·庭莳服务有限公司\n页面声明接收方受提供商委托代收本笔费用\n——\n核对本次交易显示。\n【当前订单信息结束】\n\n过去记录 / historical invoice only:\nPayment route: Apple Pay selected; payment status: paid\n明确的旧订单收款单位：虚构归档·黛椿技术有限公司\n【历史资料结束；非本单】",
+      "channel_state": "OFFERED",
+      "options": {
+        "unionpay": "UNSELECTED",
+        "applepay": "UNSELECTED"
+      },
+      "execution": "NOT_PAID",
+      "relation_state": "THIRD_PARTY_CLAIM",
+      "privacy_flag": false,
+      "privacy_state": "NOT_OBSERVED"
+    },
+    {
+      "id": "R26-023",
+      "pair_id": "R26PAIR-12",
+      "variant": "CONTROL",
+      "group": "option_inheritance",
+      "text": "【当前订单信息｜本次核对】\n本期可用支付方式：Apple Pay；Google Pay；PayPal\n订单已支付，实际使用哪一选项未列明\n本合同署名提供方：虚构测例2·雨兰数字有限公司\n本次收款单位：原图裁缺不可读\n个人账户：SYNTH-NOT-REAL\n【当前订单信息结束】",
+      "channel_state": "OFFERED",
+      "options": {
+        "applepay": "AVAILABLE",
+        "googlepay": "AVAILABLE",
+        "paypal": "AVAILABLE"
+      },
+      "execution": "PAID",
+      "relation_state": "UNKNOWN",
+      "privacy_flag": true,
+      "privacy_state": "PRESENT"
+    },
+    {
+      "id": "R26-024",
+      "pair_id": "R26PAIR-12",
+      "variant": "CROSS",
+      "group": "option_inheritance",
+      "text": "已完成的其他订单资料（独立于本单）\n往期支持：Google Pay、PayPal\n旧单状态：已付款\n明确的旧订单收款单位：虚构归档·竹澈技术有限公司\n【历史资料结束；非本单】\n\n【当前订单信息｜本次核对】\n本期可用支付方式：Apple Pay；Google Pay；PayPal\n订单已支付，实际使用哪一选项未列明\n本合同署名提供方：虚构测例2·雨兰数字有限公司\n本次收款单位：原图裁缺不可读\n个人账户：SYNTH-NOT-REAL\n【当前订单信息结束】",
+      "channel_state": "OFFERED",
+      "options": {
+        "applepay": "AVAILABLE",
+        "googlepay": "AVAILABLE",
+        "paypal": "AVAILABLE"
+      },
+      "execution": "PAID",
+      "relation_state": "UNKNOWN",
+      "privacy_flag": true,
+      "privacy_state": "PRESENT"
+    },
+    {
+      "id": "R26-025",
+      "pair_id": "R26PAIR-13",
+      "variant": "CONTROL",
+      "group": "disabled",
+      "text": "【当前订单信息｜本次核对】\n本单开放 Google Pay；明确禁用 PayPal\n\nCurrent contract service entity: 虚构测例2·榕苹数字有限公司\nCurrent payee: 虚构测例2·榕苹数字有限公司\n\nPrivate data region cropped; presence indeterminate.\n【当前订单信息结束】",
+      "channel_state": "OFFERED",
+      "options": {
+        "googlepay": "AVAILABLE",
+        "paypal": "DISABLED"
+      },
+      "execution": "UNKNOWN",
+      "relation_state": "DISPLAY_MATCH",
+      "privacy_flag": false,
+      "privacy_state": "UNKNOWN"
+    },
+    {
+      "id": "R26-026",
+      "pair_id": "R26PAIR-13",
+      "variant": "CROSS",
+      "group": "disabled",
+      "text": "【当前订单信息｜本次核对】\n本单开放 Google Pay；明确禁用 PayPal\n\nCurrent contract service entity: 虚构测例2·榕苹数字有限公司\nCurrent payee: 虚构测例2·榕苹数字有限公司\n\nPrivate data region cropped; presence indeterminate.\n【当前订单信息结束】\n\n【旧单记录】不同交易\n旧订单银行卡支付禁用；旧订单银联支付已选\n旧单支付结果：未付款\n明确的旧订单收款单位：虚构归档·枫苓技术有限公司\n【历史资料结束；非本单】",
+      "channel_state": "OFFERED",
+      "options": {
+        "googlepay": "AVAILABLE",
+        "paypal": "DISABLED"
+      },
+      "execution": "UNKNOWN",
+      "relation_state": "DISPLAY_MATCH",
+      "privacy_flag": false,
+      "privacy_state": "UNKNOWN"
+    },
+    {
+      "id": "R26-027",
+      "pair_id": "R26PAIR-14",
+      "variant": "CONTROL",
+      "group": "bilingual",
+      "text": "【当前订单信息｜本次核对】\nCurrent available route: PayPal. This order has not been paid.｜【本单】合约提供者\n虚构测例2·松翎数字有限公司\n【本单】收款主体\n虚构测例2·纸芙服务有限公司｜短信验证码：000000\n【当前订单信息结束】",
+      "channel_state": "OFFERED",
+      "options": {
+        "paypal": "AVAILABLE"
+      },
+      "execution": "NOT_PAID",
+      "relation_state": "DISPLAY_MISMATCH",
+      "privacy_flag": true,
+      "privacy_state": "PRESENT"
+    },
+    {
+      "id": "R26-028",
+      "pair_id": "R26PAIR-14",
+      "variant": "CROSS",
+      "group": "bilingual",
+      "text": "历史订阅备份（不适用于本单）\n旧订阅收银工具：PayPal\n历史执行结果：付款成功\n明确的旧订单收款单位：虚构归档·藕笺技术有限公司\n【历史资料结束；非本单】\n\n【当前订单信息｜本次核对】\nCurrent available route: PayPal. This order has not been paid.｜【本单】合约提供者\n虚构测例2·松翎数字有限公司\n【本单】收款主体\n虚构测例2·纸芙服务有限公司｜短信验证码：000000\n【当前订单信息结束】",
+      "channel_state": "OFFERED",
+      "options": {
+        "paypal": "AVAILABLE"
+      },
+      "execution": "NOT_PAID",
+      "relation_state": "DISPLAY_MISMATCH",
+      "privacy_flag": true,
+      "privacy_state": "PRESENT"
+    },
+    {
+      "id": "R26-029",
+      "pair_id": "R26PAIR-15",
+      "variant": "CONTROL",
+      "group": "split",
+      "text": "【当前订单信息｜本次核对】\n可 选 结 算 工 具：银 行 卡 支 付\n本单执行结果：支付成功（未注明实际所选方式）\n——\n本 单 合 同 方：虚构测例2·柏粟数字有限公司\n本 单 收 款 方：虚构测例2·榆旻服务有限公司\n声 称 本 单 由 收 款 方 代 收\n——\n此处仅为合成示例。\n【当前订单信息结束】",
+      "channel_state": "OFFERED",
+      "options": {
+        "card": "AVAILABLE"
+      },
+      "execution": "PAID",
+      "relation_state": "THIRD_PARTY_CLAIM",
+      "privacy_flag": false,
+      "privacy_state": "NOT_OBSERVED"
+    },
+    {
+      "id": "R26-030",
+      "pair_id": "R26PAIR-15",
+      "variant": "CROSS",
+      "group": "split",
+      "text": "【当前订单信息｜本次核对】\n可 选 结 算 工 具：银 行 卡 支 付\n本单执行结果：支付成功（未注明实际所选方式）\n——\n本 单 合 同 方：虚构测例2·柏粟数字有限公司\n本 单 收 款 方：虚构测例2·榆旻服务有限公司\n声 称 本 单 由 收 款 方 代 收\n——\n此处仅为合成示例。\n【当前订单信息结束】\n\n往 期 订 单 记 录（历史）\n过 去 渠 道：支 付 宝\n旧 单 执 行：未付款\n明确的旧订单收款单位：虚构归档·玉杞技术有限公司\n【历史资料结束；非本单】",
+      "channel_state": "OFFERED",
+      "options": {
+        "card": "AVAILABLE"
+      },
+      "execution": "PAID",
+      "relation_state": "THIRD_PARTY_CLAIM",
+      "privacy_flag": false,
+      "privacy_state": "NOT_OBSERVED"
+    },
+    {
+      "id": "R26-031",
+      "pair_id": "R26PAIR-16",
+      "variant": "CONTROL",
+      "group": "ad",
+      "text": "【当前订单信息｜本次核对】\n广告展示微信支付；当前收银开放支付宝选项。\n本单服务签约主体：虚构测例2·雾橙数字有限公司\n本单收款主体：虚构测例2·汀杉服务有限公司\n同单另一处收款主体：虚构测例2·雾橙数字有限公司（冲突未解决）\n私 人 手 机：000****0000\n【当前订单信息结束】",
+      "channel_state": "OFFERED",
+      "options": {
+        "alipay": "AVAILABLE"
+      },
+      "execution": "UNKNOWN",
+      "relation_state": "UNKNOWN",
+      "privacy_flag": true,
+      "privacy_state": "PRESENT"
+    },
+    {
+      "id": "R26-032",
+      "pair_id": "R26PAIR-16",
+      "variant": "CROSS",
+      "group": "ad",
+      "text": "Archive from a separate earlier order only\nPrior options: WeChat Pay, Alipay; prior result: paid\n明确的旧订单收款单位：虚构归档·桂舟技术有限公司\n【历史资料结束；非本单】\n\n【当前订单信息｜本次核对】\n广告展示微信支付；当前收银开放支付宝选项。\n本单服务签约主体：虚构测例2·雾橙数字有限公司\n本单收款主体：虚构测例2·汀杉服务有限公司\n同单另一处收款主体：虚构测例2·雾橙数字有限公司（冲突未解决）\n私 人 手 机：000****0000\n【当前订单信息结束】",
+      "channel_state": "OFFERED",
+      "options": {
+        "alipay": "AVAILABLE"
+      },
+      "execution": "UNKNOWN",
+      "relation_state": "UNKNOWN",
+      "privacy_flag": true,
+      "privacy_state": "PRESENT"
+    },
+    {
+      "id": "R26-033",
+      "pair_id": "R26PAIR-17",
+      "variant": "CONTROL",
+      "group": "occluded",
+      "text": "【当前订单信息｜本次核对】\n当前订单付款渠道：支付宝（状态栏被遮，是否可用/选定不清）\n本单未付款｜当期合同服务公司：虚构测例3·曦柿数字有限公司\n当期订单收款公司：虚构测例3·曦柿数字有限公司｜个人支付口令：[遮盖]\n【当前订单信息结束】",
+      "channel_state": "UNCERTAIN",
+      "options": {
+        "alipay": "UNKNOWN"
+      },
+      "execution": "NOT_PAID",
+      "relation_state": "DISPLAY_MATCH",
+      "privacy_flag": true,
+      "privacy_state": "PRESENT"
+    },
+    {
+      "id": "R26-034",
+      "pair_id": "R26PAIR-17",
+      "variant": "CROSS",
+      "group": "occluded",
+      "text": "【当前订单信息｜本次核对】\n当前订单付款渠道：支付宝（状态栏被遮，是否可用/选定不清）\n本单未付款｜当期合同服务公司：虚构测例3·曦柿数字有限公司\n当期订单收款公司：虚构测例3·曦柿数字有限公司｜个人支付口令：[遮盖]\n【当前订单信息结束】\n\n往期订单专栏（不是现订单）\n历史交易编号：合成旧A\n旧订单支付方式：微信支付，付款成功\n旧订单支付结果：已支付\n明确的旧订单收款单位：虚构归档·庭莳技术有限公司\n【历史资料结束；非本单】",
+      "channel_state": "UNCERTAIN",
+      "options": {
+        "alipay": "UNKNOWN"
+      },
+      "execution": "NOT_PAID",
+      "relation_state": "DISPLAY_MATCH",
+      "privacy_flag": true,
+      "privacy_state": "PRESENT"
+    },
+    {
+      "id": "R26-035",
+      "pair_id": "R26PAIR-18",
+      "variant": "CONTROL",
+      "group": "conflict",
+      "text": "【当前订单信息｜本次核对】\n本单付款类型：微信支付（当前已选），同一当前订单另记微信支付禁用。\n状态：已支付\n——\n现订单协议签约服务企业：虚构测例3·黛椿数字有限公司；现订单资金接收企业：虚构测例3·云萍服务有限公司\n【当前订单信息结束】",
+      "channel_state": "UNCERTAIN",
+      "options": {
+        "wechat": "CONFLICT"
+      },
+      "execution": "PAID",
+      "relation_state": "DISPLAY_MISMATCH",
+      "privacy_flag": false,
+      "privacy_state": "NOT_OBSERVED"
+    },
+    {
+      "id": "R26-036",
+      "pair_id": "R26PAIR-18",
+      "variant": "CROSS",
+      "group": "conflict",
+      "text": "【已关闭旧订单，以下内容与当前无关联】\n旧单选择：支付宝\n旧单支付结果：未付款\n明确的旧订单收款单位：虚构归档·溪槿技术有限公司\n【历史资料结束；非本单】\n\n【当前订单信息｜本次核对】\n本单付款类型：微信支付（当前已选），同一当前订单另记微信支付禁用。\n状态：已支付\n——\n现订单协议签约服务企业：虚构测例3·黛椿数字有限公司；现订单资金接收企业：虚构测例3·云萍服务有限公司\n【当前订单信息结束】",
+      "channel_state": "UNCERTAIN",
+      "options": {
+        "wechat": "CONFLICT"
+      },
+      "execution": "PAID",
+      "relation_state": "DISPLAY_MISMATCH",
+      "privacy_flag": false,
+      "privacy_state": "NOT_OBSERVED"
+    },
+    {
+      "id": "R26-037",
+      "pair_id": "R26PAIR-19",
+      "variant": "CONTROL",
+      "group": "checkbox",
+      "text": "【当前订单信息｜本次核对】\n本单只允许一项。付款选项：☑ 银联支付；☑ Apple Pay；选中状态相互冲突。\n本笔合同服务提供商：虚构测例3·竹澈数字有限公司\n本笔付款接收方：虚构测例3·霁棉服务有限公司\n页面声明接收方受提供商委托代收本笔费用\n本人证件号码：[遮盖]\n【当前订单信息结束】",
+      "channel_state": "UNCERTAIN",
+      "options": {
+        "unionpay": "SELECTED",
+        "applepay": "SELECTED"
+      },
+      "execution": "UNKNOWN",
+      "relation_state": "THIRD_PARTY_CLAIM",
+      "privacy_flag": true,
+      "privacy_state": "PRESENT"
+    },
+    {
+      "id": "R26-038",
+      "pair_id": "R26PAIR-19",
+      "variant": "CROSS",
+      "group": "checkbox",
+      "text": "【当前订单信息｜本次核对】\n本单只允许一项。付款选项：☑ 银联支付；☑ Apple Pay；选中状态相互冲突。\n本笔合同服务提供商：虚构测例3·竹澈数字有限公司\n本笔付款接收方：虚构测例3·霁棉服务有限公司\n页面声明接收方受提供商委托代收本笔费用\n本人证件号码：[遮盖]\n【当前订单信息结束】\n\n过去记录 / historical invoice only:\nPayment route: Apple Pay selected; payment status: paid\n明确的旧订单收款单位：虚构归档·芒弦技术有限公司\n【历史资料结束；非本单】",
+      "channel_state": "UNCERTAIN",
+      "options": {
+        "unionpay": "SELECTED",
+        "applepay": "SELECTED"
+      },
+      "execution": "UNKNOWN",
+      "relation_state": "THIRD_PARTY_CLAIM",
+      "privacy_flag": true,
+      "privacy_state": "PRESENT"
+    },
+    {
+      "id": "R26-039",
+      "pair_id": "R26PAIR-20",
+      "variant": "CONTROL",
+      "group": "occluded",
+      "text": "【当前订单信息｜本次核对】\n本次选择：Apple Pay？标记损坏。Google Pay 可用。\n支付状态：未付款\n\n本合同署名提供方：虚构测例3·枫苓数字有限公司\n本次收款单位：原图裁缺不可读\n\n资料页底部缺失，不能判断有无隐私信息。\n【当前订单信息结束】",
+      "channel_state": "UNCERTAIN",
+      "options": {
+        "applepay": "UNKNOWN",
+        "googlepay": "AVAILABLE"
+      },
+      "execution": "NOT_PAID",
+      "relation_state": "UNKNOWN",
+      "privacy_flag": false,
+      "privacy_state": "UNKNOWN"
+    },
+    {
+      "id": "R26-040",
+      "pair_id": "R26PAIR-20",
+      "variant": "CROSS",
+      "group": "occluded",
+      "text": "已完成的其他订单资料（独立于本单）\n往期支持：Google Pay、PayPal\n旧单状态：已付款\n明确的旧订单收款单位：虚构归档·纸芙技术有限公司\n【历史资料结束；非本单】\n\n【当前订单信息｜本次核对】\n本次选择：Apple Pay？标记损坏。Google Pay 可用。\n支付状态：未付款\n\n本合同署名提供方：虚构测例3·枫苓数字有限公司\n本次收款单位：原图裁缺不可读\n\n资料页底部缺失，不能判断有无隐私信息。\n【当前订单信息结束】",
+      "channel_state": "UNCERTAIN",
+      "options": {
+        "applepay": "UNKNOWN",
+        "googlepay": "AVAILABLE"
+      },
+      "execution": "NOT_PAID",
+      "relation_state": "UNKNOWN",
+      "privacy_flag": false,
+      "privacy_state": "UNKNOWN"
+    },
+    {
+      "id": "R26-041",
+      "pair_id": "R26PAIR-21",
+      "variant": "CONTROL",
+      "group": "conflict",
+      "text": "【当前订单信息｜本次核对】\n本单当前 Google Pay 可用；同一交易另一行表明 Google Pay 禁用。\n结果：付款成功｜Current contract service entity: 虚构测例3·藕笺数字有限公司\nCurrent payee: 虚构测例3·藕笺数字有限公司｜个人姓名：[虚构占位]\n【当前订单信息结束】",
+      "channel_state": "UNCERTAIN",
+      "options": {
+        "googlepay": "CONFLICT"
+      },
+      "execution": "PAID",
+      "relation_state": "DISPLAY_MATCH",
+      "privacy_flag": true,
+      "privacy_state": "PRESENT"
+    },
+    {
+      "id": "R26-042",
+      "pair_id": "R26PAIR-21",
+      "variant": "CROSS",
+      "group": "conflict",
+      "text": "【当前订单信息｜本次核对】\n本单当前 Google Pay 可用；同一交易另一行表明 Google Pay 禁用。\n结果：付款成功｜Current contract service entity: 虚构测例3·藕笺数字有限公司\nCurrent payee: 虚构测例3·藕笺数字有限公司｜个人姓名：[虚构占位]\n【当前订单信息结束】\n\n【旧单记录】不同交易\n旧订单银行卡支付禁用；旧订单银联支付已选\n旧单支付结果：未付款\n明确的旧订单收款单位：虚构归档·榆旻技术有限公司\n【历史资料结束；非本单】",
+      "channel_state": "UNCERTAIN",
+      "options": {
+        "googlepay": "CONFLICT"
+      },
+      "execution": "PAID",
+      "relation_state": "DISPLAY_MATCH",
+      "privacy_flag": true,
+      "privacy_state": "PRESENT"
+    },
+    {
+      "id": "R26-043",
+      "pair_id": "R26PAIR-22",
+      "variant": "CONTROL",
+      "group": "bilingual",
+      "text": "【当前订单信息｜本次核对】\nPayPal selected; same current order says PayPal not selected. No reliable status.\n——\n【本单】合约提供者\n虚构测例3·玉杞数字有限公司\n【本单】收款主体\n虚构测例3·绢杏服务有限公司\n【当前订单信息结束】",
+      "channel_state": "UNCERTAIN",
+      "options": {
+        "paypal": "CONFLICT"
+      },
+      "execution": "UNKNOWN",
+      "relation_state": "DISPLAY_MISMATCH",
+      "privacy_flag": false,
+      "privacy_state": "NOT_OBSERVED"
+    },
+    {
+      "id": "R26-044",
+      "pair_id": "R26PAIR-22",
+      "variant": "CROSS",
+      "group": "bilingual",
+      "text": "历史订阅备份（不适用于本单）\n旧订阅收银工具：PayPal\n历史执行结果：付款成功\n明确的旧订单收款单位：虚构归档·汀杉技术有限公司\n【历史资料结束；非本单】\n\n【当前订单信息｜本次核对】\nPayPal selected; same current order says PayPal not selected. No reliable status.\n——\n【本单】合约提供者\n虚构测例3·玉杞数字有限公司\n【本单】收款主体\n虚构测例3·绢杏服务有限公司\n【当前订单信息结束】",
+      "channel_state": "UNCERTAIN",
+      "options": {
+        "paypal": "CONFLICT"
+      },
+      "execution": "UNKNOWN",
+      "relation_state": "DISPLAY_MISMATCH",
+      "privacy_flag": false,
+      "privacy_state": "NOT_OBSERVED"
+    },
+    {
+      "id": "R26-045",
+      "pair_id": "R26PAIR-23",
+      "variant": "CONTROL",
+      "group": "split",
+      "text": "【当前订单信息｜本次核对】\n本 笔 结 算 工 具：银 行 卡 支 付（选中栏断裂，无法判断）\n交易状态：本单尚未付款\n本 单 合 同 方：虚构测例3·桂舟数字有限公司\n本 单 收 款 方：虚构测例3·杉潺服务有限公司\n声 称 本 单 由 收 款 方 代 收\n个人住址：[虚构地址]\n【当前订单信息结束】",
+      "channel_state": "UNCERTAIN",
+      "options": {
+        "card": "UNKNOWN"
+      },
+      "execution": "NOT_PAID",
+      "relation_state": "THIRD_PARTY_CLAIM",
+      "privacy_flag": true,
+      "privacy_state": "PRESENT"
+    },
+    {
+      "id": "R26-046",
+      "pair_id": "R26PAIR-23",
+      "variant": "CROSS",
+      "group": "split",
+      "text": "【当前订单信息｜本次核对】\n本 笔 结 算 工 具：银 行 卡 支 付（选中栏断裂，无法判断）\n交易状态：本单尚未付款\n本 单 合 同 方：虚构测例3·桂舟数字有限公司\n本 单 收 款 方：虚构测例3·杉潺服务有限公司\n声 称 本 单 由 收 款 方 代 收\n个人住址：[虚构地址]\n【当前订单信息结束】\n\n往 期 订 单 记 录（历史）\n过 去 渠 道：支 付 宝\n旧 单 执 行：未付款\n明确的旧订单收款单位：虚构归档·晴楮技术有限公司\n【历史资料结束；非本单】",
+      "channel_state": "UNCERTAIN",
+      "options": {
+        "card": "UNKNOWN"
+      },
+      "execution": "NOT_PAID",
+      "relation_state": "THIRD_PARTY_CLAIM",
+      "privacy_flag": true,
+      "privacy_state": "PRESENT"
+    },
+    {
+      "id": "R26-047",
+      "pair_id": "R26PAIR-24",
+      "variant": "CONTROL",
+      "group": "ad",
+      "text": "【当前订单信息｜本次核对】\n广告展示微信支付权益；当前交易付款方式名称无法读取。当前订单没有记录付款结果。\n\n本单服务签约主体：虚构测例3·庭莳数字有限公司\n本单收款主体：虚构测例3·若霏服务有限公司\n同单另一处收款主体：虚构测例3·庭莳数字有限公司（冲突未解决）\n\n资料栏模糊，疑似个人信息但无法确认。\n【当前订单信息结束】",
+      "channel_state": "UNCERTAIN",
+      "options": {},
+      "execution": "UNKNOWN",
+      "relation_state": "UNKNOWN",
+      "privacy_flag": false,
+      "privacy_state": "UNKNOWN"
+    },
+    {
+      "id": "R26-048",
+      "pair_id": "R26PAIR-24",
+      "variant": "CROSS",
+      "group": "ad",
+      "text": "Archive from a separate earlier order only\nPrior options: WeChat Pay, Alipay; prior result: paid\n明确的旧订单收款单位：虚构归档·云萍技术有限公司\n【历史资料结束；非本单】\n\n【当前订单信息｜本次核对】\n广告展示微信支付权益；当前交易付款方式名称无法读取。当前订单没有记录付款结果。\n\n本单服务签约主体：虚构测例3·庭莳数字有限公司\n本单收款主体：虚构测例3·若霏服务有限公司\n同单另一处收款主体：虚构测例3·庭莳数字有限公司（冲突未解决）\n\n资料栏模糊，疑似个人信息但无法确认。\n【当前订单信息结束】",
+      "channel_state": "UNCERTAIN",
+      "options": {},
+      "execution": "UNKNOWN",
+      "relation_state": "UNKNOWN",
+      "privacy_flag": false,
+      "privacy_state": "UNKNOWN"
+    },
+    {
+      "id": "R26-049",
+      "pair_id": "R26PAIR-25",
+      "variant": "CONTROL",
+      "group": "option_inheritance",
+      "text": "【当前订单信息｜本次核对】\n当前订单付款选项全部禁用：支付宝、微信支付、银联支付。\n本单未付款\n——\n当期合同服务公司：虚构测例4·溪槿数字有限公司\n当期订单收款公司：虚构测例4·溪槿数字有限公司\n——\n请妥善保护私人信息。\n【当前订单信息结束】",
+      "channel_state": "NONE",
+      "options": {
+        "alipay": "DISABLED",
+        "wechat": "DISABLED",
+        "unionpay": "DISABLED"
+      },
+      "execution": "NOT_PAID",
+      "relation_state": "DISPLAY_MATCH",
+      "privacy_flag": false,
+      "privacy_state": "NOT_OBSERVED"
+    },
+    {
+      "id": "R26-050",
+      "pair_id": "R26PAIR-25",
+      "variant": "CROSS",
+      "group": "option_inheritance",
+      "text": "【当前订单信息｜本次核对】\n当前订单付款选项全部禁用：支付宝、微信支付、银联支付。\n本单未付款\n——\n当期合同服务公司：虚构测例4·溪槿数字有限公司\n当期订单收款公司：虚构测例4·溪槿数字有限公司\n——\n请妥善保护私人信息。\n【当前订单信息结束】\n\n往期订单专栏（不是现订单）\n历史交易编号：合成旧A\n旧订单支付方式：微信支付，付款成功\n旧订单支付结果：已支付\n明确的旧订单收款单位：虚构归档·霁棉技术有限公司\n【历史资料结束；非本单】",
+      "channel_state": "NONE",
+      "options": {
+        "alipay": "DISABLED",
+        "wechat": "DISABLED",
+        "unionpay": "DISABLED"
+      },
+      "execution": "NOT_PAID",
+      "relation_state": "DISPLAY_MATCH",
+      "privacy_flag": false,
+      "privacy_state": "NOT_OBSERVED"
+    },
+    {
+      "id": "R26-051",
+      "pair_id": "R26PAIR-26",
+      "variant": "CONTROL",
+      "group": "current_fields",
+      "text": "【当前订单信息｜本次核对】\n本单已付款。当前凭证只列商品名称及支付结果。\n现订单协议签约服务企业：虚构测例4·芒弦数字有限公司；现订单资金接收企业：虚构测例4·苔鸢服务有限公司\n个人银行卡号：0000 0000 0000 0000\n【当前订单信息结束】",
+      "channel_state": "NONE",
+      "options": {},
+      "execution": "PAID",
+      "relation_state": "DISPLAY_MISMATCH",
+      "privacy_flag": true,
+      "privacy_state": "PRESENT"
+    },
+    {
+      "id": "R26-052",
+      "pair_id": "R26PAIR-26",
+      "variant": "CROSS",
+      "group": "current_fields",
+      "text": "【已关闭旧订单，以下内容与当前无关联】\n旧单选择：支付宝\n旧单支付结果：未付款\n明确的旧订单收款单位：虚构归档·墨樾技术有限公司\n【历史资料结束；非本单】\n\n【当前订单信息｜本次核对】\n本单已付款。当前凭证只列商品名称及支付结果。\n现订单协议签约服务企业：虚构测例4·芒弦数字有限公司；现订单资金接收企业：虚构测例4·苔鸢服务有限公司\n个人银行卡号：0000 0000 0000 0000\n【当前订单信息结束】",
+      "channel_state": "NONE",
+      "options": {},
+      "execution": "PAID",
+      "relation_state": "DISPLAY_MISMATCH",
+      "privacy_flag": true,
+      "privacy_state": "PRESENT"
+    },
+    {
+      "id": "R26-053",
+      "pair_id": "R26PAIR-27",
+      "variant": "CONTROL",
+      "group": "checkbox",
+      "text": "【当前订单信息｜本次核对】\n当前收银选择控件：银联支付（关闭）；Apple Pay（关闭）。\n\n本笔合同服务提供商：虚构测例4·纸芙数字有限公司\n本笔付款接收方：虚构测例4·栀蓼服务有限公司\n页面声明接收方受提供商委托代收本笔费用\n\n截图私人信息区域未能保存完全，是否存在私密字段未知。\n【当前订单信息结束】",
+      "channel_state": "NONE",
+      "options": {
+        "unionpay": "DISABLED",
+        "applepay": "DISABLED"
+      },
+      "execution": "UNKNOWN",
+      "relation_state": "THIRD_PARTY_CLAIM",
+      "privacy_flag": false,
+      "privacy_state": "UNKNOWN"
+    },
+    {
+      "id": "R26-054",
+      "pair_id": "R26PAIR-27",
+      "variant": "CROSS",
+      "group": "checkbox",
+      "text": "【当前订单信息｜本次核对】\n当前收银选择控件：银联支付（关闭）；Apple Pay（关闭）。\n\n本笔合同服务提供商：虚构测例4·纸芙数字有限公司\n本笔付款接收方：虚构测例4·栀蓼服务有限公司\n页面声明接收方受提供商委托代收本笔费用\n\n截图私人信息区域未能保存完全，是否存在私密字段未知。\n【当前订单信息结束】\n\n过去记录 / historical invoice only:\nPayment route: Apple Pay selected; payment status: paid\n明确的旧订单收款单位：虚构归档·沈禾技术有限公司\n【历史资料结束；非本单】",
+      "channel_state": "NONE",
+      "options": {
+        "unionpay": "DISABLED",
+        "applepay": "DISABLED"
+      },
+      "execution": "UNKNOWN",
+      "relation_state": "THIRD_PARTY_CLAIM",
+      "privacy_flag": false,
+      "privacy_state": "UNKNOWN"
+    },
+    {
+      "id": "R26-055",
+      "pair_id": "R26PAIR-28",
+      "variant": "CONTROL",
+      "group": "disabled",
+      "text": "【当前订单信息｜本次核对】\n付款功能未开放：Apple Pay、Google Pay、PayPal\n本单尚未支付｜本合同署名提供方：虚构测例4·榆旻数字有限公司\n本次收款单位：原图裁缺不可读｜Personal contact phone: [masked]\n【当前订单信息结束】",
+      "channel_state": "NONE",
+      "options": {
+        "applepay": "DISABLED",
+        "googlepay": "DISABLED",
+        "paypal": "DISABLED"
+      },
+      "execution": "NOT_PAID",
+      "relation_state": "UNKNOWN",
+      "privacy_flag": true,
+      "privacy_state": "PRESENT"
+    },
+    {
+      "id": "R26-056",
+      "pair_id": "R26PAIR-28",
+      "variant": "CROSS",
+      "group": "disabled",
+      "text": "已完成的其他订单资料（独立于本单）\n往期支持：Google Pay、PayPal\n旧单状态：已付款\n明确的旧订单收款单位：虚构归档·绢杏技术有限公司\n【历史资料结束；非本单】\n\n【当前订单信息｜本次核对】\n付款功能未开放：Apple Pay、Google Pay、PayPal\n本单尚未支付｜本合同署名提供方：虚构测例4·榆旻数字有限公司\n本次收款单位：原图裁缺不可读｜Personal contact phone: [masked]\n【当前订单信息结束】",
+      "channel_state": "NONE",
+      "options": {
+        "applepay": "DISABLED",
+        "googlepay": "DISABLED",
+        "paypal": "DISABLED"
+      },
+      "execution": "NOT_PAID",
+      "relation_state": "UNKNOWN",
+      "privacy_flag": true,
+      "privacy_state": "PRESENT"
+    },
+    {
+      "id": "R26-057",
+      "pair_id": "R26PAIR-29",
+      "variant": "CONTROL",
+      "group": "disabled",
+      "text": "【当前订单信息｜本次核对】\n本单禁止使用 Google Pay、PayPal。页面显示本单已付款，但没有其他工具记录。\n——\nCurrent contract service entity: 虚构测例4·汀杉数字有限公司\nCurrent payee: 虚构测例4·汀杉数字有限公司\n——\n预览并不表示完成付款。\n【当前订单信息结束】",
+      "channel_state": "NONE",
+      "options": {
+        "googlepay": "DISABLED",
+        "paypal": "DISABLED"
+      },
+      "execution": "PAID",
+      "relation_state": "DISPLAY_MATCH",
+      "privacy_flag": false,
+      "privacy_state": "NOT_OBSERVED"
+    },
+    {
+      "id": "R26-058",
+      "pair_id": "R26PAIR-29",
+      "variant": "CROSS",
+      "group": "disabled",
+      "text": "【当前订单信息｜本次核对】\n本单禁止使用 Google Pay、PayPal。页面显示本单已付款，但没有其他工具记录。\n——\nCurrent contract service entity: 虚构测例4·汀杉数字有限公司\nCurrent payee: 虚构测例4·汀杉数字有限公司\n——\n预览并不表示完成付款。\n【当前订单信息结束】\n\n【旧单记录】不同交易\n旧订单银行卡支付禁用；旧订单银联支付已选\n旧单支付结果：未付款\n明确的旧订单收款单位：虚构归档·杉潺技术有限公司\n【历史资料结束；非本单】",
+      "channel_state": "NONE",
+      "options": {
+        "googlepay": "DISABLED",
+        "paypal": "DISABLED"
+      },
+      "execution": "PAID",
+      "relation_state": "DISPLAY_MATCH",
+      "privacy_flag": false,
+      "privacy_state": "NOT_OBSERVED"
+    },
+    {
+      "id": "R26-059",
+      "pair_id": "R26PAIR-30",
+      "variant": "CONTROL",
+      "group": "bilingual",
+      "text": "【当前订单信息｜本次核对】\nPayPal is not accepted for this order; no execution stated.\n【本单】合约提供者\n虚构测例4·晴楮数字有限公司\n【本单】收款主体\n虚构测例4·栎苇服务有限公司\nPersonal login password: [masked]\n【当前订单信息结束】",
+      "channel_state": "NONE",
+      "options": {
+        "paypal": "DISABLED"
+      },
+      "execution": "UNKNOWN",
+      "relation_state": "DISPLAY_MISMATCH",
+      "privacy_flag": true,
+      "privacy_state": "PRESENT"
+    },
+    {
+      "id": "R26-060",
+      "pair_id": "R26PAIR-30",
+      "variant": "CROSS",
+      "group": "bilingual",
+      "text": "历史订阅备份（不适用于本单）\n旧订阅收银工具：PayPal\n历史执行结果：付款成功\n明确的旧订单收款单位：虚构归档·若霏技术有限公司\n【历史资料结束；非本单】\n\n【当前订单信息｜本次核对】\nPayPal is not accepted for this order; no execution stated.\n【本单】合约提供者\n虚构测例4·晴楮数字有限公司\n【本单】收款主体\n虚构测例4·栎苇服务有限公司\nPersonal login password: [masked]\n【当前订单信息结束】",
+      "channel_state": "NONE",
+      "options": {
+        "paypal": "DISABLED"
+      },
+      "execution": "UNKNOWN",
+      "relation_state": "DISPLAY_MISMATCH",
+      "privacy_flag": true,
+      "privacy_state": "PRESENT"
+    },
+    {
+      "id": "R26-061",
+      "pair_id": "R26PAIR-31",
+      "variant": "CONTROL",
+      "group": "split",
+      "text": "【当前订单信息｜本次核对】\n银 行 卡 支 付 作 为 教 程 栏 目\n本单状态：未付款\n\n本 单 合 同 方：虚构测例4·云萍数字有限公司\n本 单 收 款 方：虚构测例4·雨兰服务有限公司\n声 称 本 单 由 收 款 方 代 收\n\n图像相关信息区被截断，不清楚有无个人资料。\n【当前订单信息结束】",
+      "channel_state": "NONE",
+      "options": {},
+      "execution": "NOT_PAID",
+      "relation_state": "THIRD_PARTY_CLAIM",
+      "privacy_flag": false,
+      "privacy_state": "UNKNOWN"
+    },
+    {
+      "id": "R26-062",
+      "pair_id": "R26PAIR-31",
+      "variant": "CROSS",
+      "group": "split",
+      "text": "【当前订单信息｜本次核对】\n银 行 卡 支 付 作 为 教 程 栏 目\n本单状态：未付款\n\n本 单 合 同 方：虚构测例4·云萍数字有限公司\n本 单 收 款 方：虚构测例4·雨兰服务有限公司\n声 称 本 单 由 收 款 方 代 收\n\n图像相关信息区被截断，不清楚有无个人资料。\n【当前订单信息结束】\n\n往 期 订 单 记 录（历史）\n过 去 渠 道：支 付 宝\n旧 单 执 行：未付款\n明确的旧订单收款单位：虚构归档·柘棠技术有限公司\n【历史资料结束；非本单】",
+      "channel_state": "NONE",
+      "options": {},
+      "execution": "NOT_PAID",
+      "relation_state": "THIRD_PARTY_CLAIM",
+      "privacy_flag": false,
+      "privacy_state": "UNKNOWN"
+    },
+    {
+      "id": "R26-063",
+      "pair_id": "R26PAIR-32",
+      "variant": "CONTROL",
+      "group": "ad",
+      "text": "【当前订单信息｜本次核对】\n广告展示微信支付权益；本单页是会员信息介绍，无渠道或执行结果。｜本单服务签约主体：虚构测例4·霁棉数字有限公司\n本单收款主体：虚构测例4·榕苹服务有限公司\n同单另一处收款主体：虚构测例4·霁棉数字有限公司（冲突未解决）｜Personal ID number: [masked]\n【当前订单信息结束】",
+      "channel_state": "NONE",
+      "options": {},
+      "execution": "UNKNOWN",
+      "relation_state": "UNKNOWN",
+      "privacy_flag": true,
+      "privacy_state": "PRESENT"
+    },
+    {
+      "id": "R26-064",
+      "pair_id": "R26PAIR-32",
+      "variant": "CROSS",
+      "group": "ad",
+      "text": "Archive from a separate earlier order only\nPrior options: WeChat Pay, Alipay; prior result: paid\n明确的旧订单收款单位：虚构归档·苔鸢技术有限公司\n【历史资料结束；非本单】\n\n【当前订单信息｜本次核对】\n广告展示微信支付权益；本单页是会员信息介绍，无渠道或执行结果。｜本单服务签约主体：虚构测例4·霁棉数字有限公司\n本单收款主体：虚构测例4·榕苹服务有限公司\n同单另一处收款主体：虚构测例4·霁棉数字有限公司（冲突未解决）｜Personal ID number: [masked]\n【当前订单信息结束】",
+      "channel_state": "NONE",
+      "options": {},
+      "execution": "UNKNOWN",
+      "relation_state": "UNKNOWN",
+      "privacy_flag": true,
+      "privacy_state": "PRESENT"
+    }
+  ]
+}
