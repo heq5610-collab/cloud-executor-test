@@ -1,0 +1,38 @@
+{
+  "case_id": "TY-V03-QR-01",
+  "as_of": "2026-12-27 Asia/Shanghai",
+  "state": "PARTIAL_SEALED_OPEN_LEAD",
+  "branch": "research/qr-01-passive-20261227",
+  "parent": "e1a4a24eead7a4a0f1541a92c105f8223b66f331",
+  "content_ref": "ab520ce9b93be814fb6f1de004d1eeb27e9c28b9",
+  "sha256_scope": "GitHub UTF-8 file contents. Excludes this seal itself. No source image hash.",
+  "files": {
+    "qr-01/offline.html": {
+      "ref": "02e5a287792c74c1c1f660be844e2f2715704be5",
+      "sha256": "416fb5c10fc4411d074cd63804a2e090b2c769ee5a9eb4db4c93a753c0e14caa",
+      "bytes": 10997,
+      "blob": "ec223cf4137ae53b7dbdad6e4b17f06abcdb5cd1"
+    },
+    "qr-01/test.cjs": {
+      "ref": "6ce7e2cb9a0cd8e096993277c3563d1ae6883e58",
+      "sha256": "b5daf15203762daf0d27412915e173eaf0be83b0f97382f41fe980ded9ffa5ee",
+      "bytes": 1763,
+      "blob": "b3b684ee28b9506af094e422b0a47892f6eb9262"
+    },
+    "qr-01/lead.json": {
+      "ref": "e9335de588da2f9fdf7378dd351cf3249f77ca49",
+      "sha256": "d303ebd2f5a451f420f49268644a6289d757338f46cde9e63c5cdb5b4b78d959",
+      "bytes": 3559,
+      "blob": "f7f2ed9b03ddd76f5b792829a7b9df03e83ced67"
+    },
+    "qr-01/README.md": {
+      "ref": "ab520ce9b93be814fb6f1de004d1eeb27e9c28b9",
+      "sha256": "50fdbe26b8086477e4e2535167b46888fe4ada807cb61067193102ea57cd8dfe",
+      "bytes": 2830,
+      "blob": "cf21fc0a641f4b23202c6aeb29a0b859a25e8821"
+    }
+  },
+  "bytes": 19149,
+  "synthetic_only": "V8 with in-memory Node test harness, one independent QR fixture. No phone or image acceptance.",
+  "next": "Decode locally from pixel data and record defanged host only. No browsing of QR destination. Preserve contract party and payment recipient as independent UNKNOWN values until confirmed."
+}
