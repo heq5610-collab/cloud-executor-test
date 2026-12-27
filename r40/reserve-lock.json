@@ -1,0 +1,33 @@
+{
+  "parent": "efefe2942c1c2aac399d34648ac5fde63dc4b30a",
+  "version": "R40.1",
+  "hashes": {
+    "r40/refine.cjs": "a885573d1109aad41f112b10f48adc8352016784bfbbe7fa3132cddda06e0d85",
+    "r40/predict-1.cjs": "c98e4a1a9967a442df063e0a13daed9b9e75a00e2a34558a094f5bb61fc780e7"
+  },
+  "spec": {
+    "reserve": {
+      "input": "c862aa5a6fb8afac8ef1ccee09139ee6524ad0304e9c1ad03d099e291de6f615",
+      "key": "f784c65e4400e72d8ccdf9c8685dbb7ccd3a2abe9af1f2c839d571b2101983b9",
+      "n": 32,
+      "pairs": "10RN+3RU+3NU"
+    },
+    "real": {
+      "input": "2a622af5368574db57c8be572653843132681954ca12008cc9c00c09a35b90b0",
+      "key": "30e000fc32e2e6c7f491bfdedc0c465590c748d069505b07f257967dd6bac7e6",
+      "n": 12,
+      "pairs": "6RN"
+    }
+  },
+  "refs": {
+    "reserve": "2f8399c599fef32c56b1d1b80734bd9f63fdb7dd",
+    "real": "d7f0052484a720d5be4a0495a8d9d02160dc1dcb"
+  },
+  "limits": "原版规则与旧题冻结不回跑。出题者提前保存两组无标题面到独立分支，作者在本修正版提交后才读取。保留公开组首次题面与原键哈希均保留，合成保留组同样因出题会话丢失随机顺序而重建，与主测同样限制，事前改用题面摘要前八位作ID再排序。",
+  "changes": [
+    "区分旧债还款与新借款、免密降限与加权、代收转交与仅收款",
+    "拦截假承诺不用还、恢复词索取、变换账户、以退订名义改扣款",
+    "补查本地自行输入及明确拒绝交密，缺少授权细节保留拒判。"
+  ],
+  "compare": "与R39.1及R40均在两组新题同题对比。按freeze.json判定，四组分报。保留原版指标，不回跑旧题。"
+}
