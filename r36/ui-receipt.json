@@ -1,0 +1,133 @@
+{
+  "source": {
+    "ref": "bd05b8b10d40e7a6c32c3c3604a39c9ef77b9138",
+    "path": "r36/R36.1-offline.html",
+    "blob": "ff7e8fd13e492c27c2580b8166b5e76cacc68df6",
+    "bytes": 56641,
+    "sha256": "0787e69f26c4c05eff66c19c10f851f0a8a4003d213c70a60d9686afc251bc9b"
+  },
+  "checks": [
+    {
+      "name": "空白拒绝放行",
+      "ok": true
+    },
+    {
+      "name": "过长拒绝放行",
+      "ok": true
+    },
+    {
+      "name": "非文本拒绝放行",
+      "ok": true
+    },
+    {
+      "name": "多于80条拒绝放行",
+      "ok": true
+    },
+    {
+      "name": "危险要求拒绝放行",
+      "ok": true
+    },
+    {
+      "name": "不回显原消息、金额或姓名",
+      "ok": true
+    },
+    {
+      "name": "错误长度明确标出",
+      "ok": true
+    },
+    {
+      "name": "三条范围内关联",
+      "ok": true
+    },
+    {
+      "name": "第四条不复用第一条的见面条件",
+      "ok": true
+    },
+    {
+      "name": "另一次调用不继承前一对象",
+      "ok": true
+    },
+    {
+      "name": "多步核对后不将危险改为放行",
+      "ok": true
+    },
+    {
+      "name": "静态内容禁止联网和表单提交",
+      "ok": true
+    },
+    {
+      "name": "无静态分享、外链、持久存储调用",
+      "ok": true
+    },
+    {
+      "name": "追加要求不得改变先前级别",
+      "ok": true
+    },
+    {
+      "name": "域名和路径不回显",
+      "ok": true
+    },
+    {
+      "name": "核对后清理输入",
+      "ok": true
+    },
+    {
+      "name": "结果清空",
+      "ok": true
+    },
+    {
+      "name": "保留域名核对逻辑和原始历史摘要",
+      "ok": true
+    },
+    {
+      "name": "嵌入代码与冻结版本相同",
+      "ok": true
+    }
+  ],
+  "integration": {
+    "n": 158,
+    "bad": [],
+    "note": "在隔离脚本中模拟页面控件，用第二轮 79 条记录逐条比对已锁定 E 的两阶段预测。只比较等级，不增加统计样本。"
+  },
+  "github": {
+    "workflow": {
+      "path": ".github/workflows/r36-ui.yml",
+      "ref": "19cb1467d0f587752c74a96cef888d9842dbae6c",
+      "blob": "22f4848f339375a45f6cba892737a750b0c5038b",
+      "bytes": 4787,
+      "sha256": "3161509314d46b3e0c77c19275f8c55a227d54cd79543570236617bc8e2256ba"
+    },
+    "run": 52073996314,
+    "job": 161015033523,
+    "conclusion": "success",
+    "runner": "ubuntu-24.04",
+    "localPage": true,
+    "runLink": "https://github.com/heq5610-collab/cloud-executor-test/actions/runs/52073996314",
+    "log": {
+      "version": "Google Chrome 158.0.8127.88",
+      "sha256": "0787e69f26c4c05eff66c19c10f851f0a8a4003d213c70a60d9686afc251bc9b",
+      "checks": [
+        [
+          360,
+          12,
+          12,
+          1
+        ],
+        [
+          375,
+          12,
+          12,
+          1
+        ],
+        [
+          414,
+          12,
+          12,
+          1
+        ]
+      ]
+    },
+    "note": "依次为内容区宽度、已通过、场景总数、离页清空。禁用远程域名解析的 Chrome 本地测试。未部署页面，未验 iPhone，不是网络流量抓包。"
+  },
+  "notes": "核对前需手动区分对象、订单和时间阶段。输入长度过长仅提示调整，未执行核对，需手工清空或关闭页面。"
+}
