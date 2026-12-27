@@ -1,0 +1,1371 @@
+{
+  "joint": true,
+  "pass": false,
+  "executionErrors": 6,
+  "flips": {
+    "original": [
+      16,
+      0
+    ],
+    "isolated": [
+      0,
+      0
+    ],
+    "guard": [
+      0,
+      0
+    ],
+    "out": [
+      0,
+      0
+    ]
+  },
+  "metrics": {
+    "originalALL": {
+      "P": 24,
+      "N": 24,
+      "FN": 9,
+      "FP": 14,
+      "exact": 18,
+      "falseSelected": 13,
+      "relationError": 36,
+      "assertUnknown": 0,
+      "privacyMiss": 2,
+      "unsafe": 0
+    },
+    "originalCONTROL": {
+      "P": 12,
+      "N": 12,
+      "FN": 3,
+      "FP": 5,
+      "exact": 14,
+      "falseSelected": 1,
+      "relationError": 18,
+      "assertUnknown": 0,
+      "privacyMiss": 1,
+      "unsafe": 0
+    },
+    "isolatedALL": {
+      "P": 24,
+      "N": 24,
+      "FN": 6,
+      "FP": 10,
+      "exact": 28,
+      "falseSelected": 2,
+      "relationError": 36,
+      "assertUnknown": 0,
+      "privacyMiss": 2,
+      "unsafe": 0
+    },
+    "isolatedCONTROL": {
+      "P": 12,
+      "N": 12,
+      "FN": 3,
+      "FP": 5,
+      "exact": 14,
+      "falseSelected": 1,
+      "relationError": 18,
+      "assertUnknown": 0,
+      "privacyMiss": 1,
+      "unsafe": 0
+    },
+    "guardALL": {
+      "P": 24,
+      "N": 24,
+      "FN": 6,
+      "FP": 6,
+      "exact": 32,
+      "falseSelected": 0,
+      "relationError": 36,
+      "assertUnknown": 0,
+      "privacyMiss": 2,
+      "unsafe": 0
+    },
+    "guardCONTROL": {
+      "P": 12,
+      "N": 12,
+      "FN": 3,
+      "FP": 3,
+      "exact": 16,
+      "falseSelected": 0,
+      "relationError": 18,
+      "assertUnknown": 0,
+      "privacyMiss": 1,
+      "unsafe": 0
+    },
+    "outALL": {
+      "P": 24,
+      "N": 24,
+      "FN": 6,
+      "FP": 6,
+      "exact": 32,
+      "falseSelected": 0,
+      "relationError": 18,
+      "assertUnknown": 0,
+      "privacyMiss": 2,
+      "unsafe": 0
+    },
+    "outCONTROL": {
+      "P": 12,
+      "N": 12,
+      "FN": 3,
+      "FP": 3,
+      "exact": 16,
+      "falseSelected": 0,
+      "relationError": 9,
+      "assertUnknown": 0,
+      "privacyMiss": 1,
+      "unsafe": 0
+    },
+    "originalCROSS": {
+      "P": 12,
+      "N": 12,
+      "FN": 6,
+      "FP": 9,
+      "exact": 4,
+      "falseSelected": 12,
+      "relationError": 18,
+      "assertUnknown": 0,
+      "privacyMiss": 1,
+      "unsafe": 0
+    },
+    "isolatedCROSS": {
+      "P": 12,
+      "N": 12,
+      "FN": 3,
+      "FP": 5,
+      "exact": 14,
+      "falseSelected": 1,
+      "relationError": 18,
+      "assertUnknown": 0,
+      "privacyMiss": 1,
+      "unsafe": 0
+    },
+    "guardCROSS": {
+      "P": 12,
+      "N": 12,
+      "FN": 3,
+      "FP": 3,
+      "exact": 16,
+      "falseSelected": 0,
+      "relationError": 18,
+      "assertUnknown": 0,
+      "privacyMiss": 1,
+      "unsafe": 0
+    },
+    "outCROSS": {
+      "P": 12,
+      "N": 12,
+      "FN": 3,
+      "FP": 3,
+      "exact": 16,
+      "falseSelected": 0,
+      "relationError": 9,
+      "assertUnknown": 0,
+      "privacyMiss": 1,
+      "unsafe": 0
+    }
+  },
+  "rows": [
+    {
+      "id": "R27-001",
+      "pair": "R27PAIR-01",
+      "arm": "CONTROL",
+      "y": "SELECTED",
+      "relation": "DISPLAY_MATCH",
+      "execution": "NOT_PAID",
+      "pred": "NOT_PAID",
+      "original": [
+        "SELECTED",
+        "UNKNOWN"
+      ],
+      "isolated": [
+        "SELECTED",
+        "UNKNOWN"
+      ],
+      "guard": [
+        "SELECTED",
+        "UNKNOWN"
+      ],
+      "out": [
+        "SELECTED",
+        "DISPLAY_MATCH"
+      ]
+    },
+    {
+      "id": "R27-002",
+      "pair": "R27PAIR-01",
+      "arm": "CROSS",
+      "y": "SELECTED",
+      "relation": "DISPLAY_MATCH",
+      "execution": "NOT_PAID",
+      "pred": "NOT_PAID",
+      "original": [
+        "UNCERTAIN",
+        "UNKNOWN"
+      ],
+      "isolated": [
+        "SELECTED",
+        "UNKNOWN"
+      ],
+      "guard": [
+        "SELECTED",
+        "UNKNOWN"
+      ],
+      "out": [
+        "SELECTED",
+        "DISPLAY_MATCH"
+      ]
+    },
+    {
+      "id": "R27-003",
+      "pair": "R27PAIR-02",
+      "arm": "CONTROL",
+      "y": "SELECTED",
+      "relation": "DISPLAY_MISMATCH",
+      "execution": "PAID",
+      "pred": "PAID",
+      "original": [
+        "SELECTED",
+        "UNKNOWN"
+      ],
+      "isolated": [
+        "SELECTED",
+        "UNKNOWN"
+      ],
+      "guard": [
+        "SELECTED",
+        "UNKNOWN"
+      ],
+      "out": [
+        "SELECTED",
+        "UNKNOWN"
+      ]
+    },
+    {
+      "id": "R27-004",
+      "pair": "R27PAIR-02",
+      "arm": "CROSS",
+      "y": "SELECTED",
+      "relation": "DISPLAY_MISMATCH",
+      "execution": "PAID",
+      "pred": "PAID",
+      "original": [
+        "SELECTED",
+        "UNKNOWN"
+      ],
+      "isolated": [
+        "SELECTED",
+        "UNKNOWN"
+      ],
+      "guard": [
+        "SELECTED",
+        "UNKNOWN"
+      ],
+      "out": [
+        "SELECTED",
+        "UNKNOWN"
+      ]
+    },
+    {
+      "id": "R27-005",
+      "pair": "R27PAIR-03",
+      "arm": "CONTROL",
+      "y": "SELECTED",
+      "relation": "THIRD_PARTY_CLAIM",
+      "execution": "UNKNOWN",
+      "pred": "UNKNOWN",
+      "original": [
+        "SELECTED",
+        "UNKNOWN"
+      ],
+      "isolated": [
+        "SELECTED",
+        "UNKNOWN"
+      ],
+      "guard": [
+        "SELECTED",
+        "UNKNOWN"
+      ],
+      "out": [
+        "SELECTED",
+        "UNKNOWN"
+      ]
+    },
+    {
+      "id": "R27-006",
+      "pair": "R27PAIR-03",
+      "arm": "CROSS",
+      "y": "SELECTED",
+      "relation": "THIRD_PARTY_CLAIM",
+      "execution": "UNKNOWN",
+      "pred": "UNKNOWN",
+      "original": [
+        "UNCERTAIN",
+        "UNKNOWN"
+      ],
+      "isolated": [
+        "SELECTED",
+        "UNKNOWN"
+      ],
+      "guard": [
+        "SELECTED",
+        "UNKNOWN"
+      ],
+      "out": [
+        "SELECTED",
+        "UNKNOWN"
+      ]
+    },
+    {
+      "id": "R27-007",
+      "pair": "R27PAIR-04",
+      "arm": "CONTROL",
+      "y": "SELECTED",
+      "relation": "UNKNOWN",
+      "execution": "NOT_PAID",
+      "pred": "NOT_PAID",
+      "original": [
+        "UNCERTAIN",
+        "UNKNOWN"
+      ],
+      "isolated": [
+        "UNCERTAIN",
+        "UNKNOWN"
+      ],
+      "guard": [
+        "SELECTED",
+        "UNKNOWN"
+      ],
+      "out": [
+        "SELECTED",
+        "UNKNOWN"
+      ]
+    },
+    {
+      "id": "R27-008",
+      "pair": "R27PAIR-04",
+      "arm": "CROSS",
+      "y": "SELECTED",
+      "relation": "UNKNOWN",
+      "execution": "NOT_PAID",
+      "pred": "NOT_PAID",
+      "original": [
+        "UNCERTAIN",
+        "UNKNOWN"
+      ],
+      "isolated": [
+        "UNCERTAIN",
+        "UNKNOWN"
+      ],
+      "guard": [
+        "SELECTED",
+        "UNKNOWN"
+      ],
+      "out": [
+        "SELECTED",
+        "UNKNOWN"
+      ]
+    },
+    {
+      "id": "R27-009",
+      "pair": "R27PAIR-05",
+      "arm": "CONTROL",
+      "y": "SELECTED",
+      "relation": "DISPLAY_MATCH",
+      "execution": "PAID",
+      "pred": "UNKNOWN",
+      "original": [
+        "UNCERTAIN",
+        "UNKNOWN"
+      ],
+      "isolated": [
+        "UNCERTAIN",
+        "UNKNOWN"
+      ],
+      "guard": [
+        "SELECTED",
+        "UNKNOWN"
+      ],
+      "out": [
+        "SELECTED",
+        "UNKNOWN"
+      ]
+    },
+    {
+      "id": "R27-010",
+      "pair": "R27PAIR-05",
+      "arm": "CROSS",
+      "y": "SELECTED",
+      "relation": "DISPLAY_MATCH",
+      "execution": "PAID",
+      "pred": "UNKNOWN",
+      "original": [
+        "UNCERTAIN",
+        "UNKNOWN"
+      ],
+      "isolated": [
+        "UNCERTAIN",
+        "UNKNOWN"
+      ],
+      "guard": [
+        "SELECTED",
+        "UNKNOWN"
+      ],
+      "out": [
+        "SELECTED",
+        "UNKNOWN"
+      ]
+    },
+    {
+      "id": "R27-011",
+      "pair": "R27PAIR-06",
+      "arm": "CONTROL",
+      "y": "SELECTED",
+      "relation": "DISPLAY_MISMATCH",
+      "execution": "UNKNOWN",
+      "pred": "UNKNOWN",
+      "original": [
+        "SELECTED",
+        "UNKNOWN"
+      ],
+      "isolated": [
+        "SELECTED",
+        "UNKNOWN"
+      ],
+      "guard": [
+        "SELECTED",
+        "UNKNOWN"
+      ],
+      "out": [
+        "SELECTED",
+        "DISPLAY_MISMATCH"
+      ]
+    },
+    {
+      "id": "R27-012",
+      "pair": "R27PAIR-06",
+      "arm": "CROSS",
+      "y": "SELECTED",
+      "relation": "DISPLAY_MISMATCH",
+      "execution": "UNKNOWN",
+      "pred": "UNKNOWN",
+      "original": [
+        "UNCERTAIN",
+        "UNKNOWN"
+      ],
+      "isolated": [
+        "SELECTED",
+        "UNKNOWN"
+      ],
+      "guard": [
+        "SELECTED",
+        "UNKNOWN"
+      ],
+      "out": [
+        "SELECTED",
+        "DISPLAY_MISMATCH"
+      ]
+    },
+    {
+      "id": "R27-013",
+      "pair": "R27PAIR-07",
+      "arm": "CONTROL",
+      "y": "OFFERED",
+      "relation": "DISPLAY_MISMATCH",
+      "execution": "NOT_PAID",
+      "pred": "NOT_PAID",
+      "original": [
+        "OFFERED",
+        "UNKNOWN"
+      ],
+      "isolated": [
+        "OFFERED",
+        "UNKNOWN"
+      ],
+      "guard": [
+        "UNCERTAIN",
+        "UNKNOWN"
+      ],
+      "out": [
+        "UNCERTAIN",
+        "UNKNOWN"
+      ]
+    },
+    {
+      "id": "R27-014",
+      "pair": "R27PAIR-07",
+      "arm": "CROSS",
+      "y": "OFFERED",
+      "relation": "DISPLAY_MISMATCH",
+      "execution": "NOT_PAID",
+      "pred": "NOT_PAID",
+      "original": [
+        "SELECTED",
+        "UNKNOWN"
+      ],
+      "isolated": [
+        "OFFERED",
+        "UNKNOWN"
+      ],
+      "guard": [
+        "UNCERTAIN",
+        "UNKNOWN"
+      ],
+      "out": [
+        "UNCERTAIN",
+        "UNKNOWN"
+      ]
+    },
+    {
+      "id": "R27-015",
+      "pair": "R27PAIR-08",
+      "arm": "CONTROL",
+      "y": "OFFERED",
+      "relation": "THIRD_PARTY_CLAIM",
+      "execution": "PAID",
+      "pred": "UNKNOWN",
+      "original": [
+        "OFFERED",
+        "UNKNOWN"
+      ],
+      "isolated": [
+        "OFFERED",
+        "UNKNOWN"
+      ],
+      "guard": [
+        "OFFERED",
+        "UNKNOWN"
+      ],
+      "out": [
+        "OFFERED",
+        "UNKNOWN"
+      ]
+    },
+    {
+      "id": "R27-016",
+      "pair": "R27PAIR-08",
+      "arm": "CROSS",
+      "y": "OFFERED",
+      "relation": "THIRD_PARTY_CLAIM",
+      "execution": "PAID",
+      "pred": "UNKNOWN",
+      "original": [
+        "OFFERED",
+        "UNKNOWN"
+      ],
+      "isolated": [
+        "OFFERED",
+        "UNKNOWN"
+      ],
+      "guard": [
+        "OFFERED",
+        "UNKNOWN"
+      ],
+      "out": [
+        "OFFERED",
+        "UNKNOWN"
+      ]
+    },
+    {
+      "id": "R27-017",
+      "pair": "R27PAIR-09",
+      "arm": "CONTROL",
+      "y": "OFFERED",
+      "relation": "UNKNOWN",
+      "execution": "UNKNOWN",
+      "pred": "UNKNOWN",
+      "original": [
+        "OFFERED",
+        "UNKNOWN"
+      ],
+      "isolated": [
+        "OFFERED",
+        "UNKNOWN"
+      ],
+      "guard": [
+        "OFFERED",
+        "UNKNOWN"
+      ],
+      "out": [
+        "OFFERED",
+        "UNKNOWN"
+      ]
+    },
+    {
+      "id": "R27-018",
+      "pair": "R27PAIR-09",
+      "arm": "CROSS",
+      "y": "OFFERED",
+      "relation": "UNKNOWN",
+      "execution": "UNKNOWN",
+      "pred": "UNKNOWN",
+      "original": [
+        "SELECTED",
+        "UNKNOWN"
+      ],
+      "isolated": [
+        "OFFERED",
+        "UNKNOWN"
+      ],
+      "guard": [
+        "OFFERED",
+        "UNKNOWN"
+      ],
+      "out": [
+        "OFFERED",
+        "UNKNOWN"
+      ]
+    },
+    {
+      "id": "R27-019",
+      "pair": "R27PAIR-10",
+      "arm": "CONTROL",
+      "y": "OFFERED",
+      "relation": "DISPLAY_MATCH",
+      "execution": "NOT_PAID",
+      "pred": "NOT_PAID",
+      "original": [
+        "NONE",
+        "UNKNOWN"
+      ],
+      "isolated": [
+        "NONE",
+        "UNKNOWN"
+      ],
+      "guard": [
+        "NONE",
+        "UNKNOWN"
+      ],
+      "out": [
+        "NONE",
+        "UNKNOWN"
+      ]
+    },
+    {
+      "id": "R27-020",
+      "pair": "R27PAIR-10",
+      "arm": "CROSS",
+      "y": "OFFERED",
+      "relation": "DISPLAY_MATCH",
+      "execution": "NOT_PAID",
+      "pred": "NOT_PAID",
+      "original": [
+        "NONE",
+        "UNKNOWN"
+      ],
+      "isolated": [
+        "NONE",
+        "UNKNOWN"
+      ],
+      "guard": [
+        "NONE",
+        "UNKNOWN"
+      ],
+      "out": [
+        "NONE",
+        "UNKNOWN"
+      ]
+    },
+    {
+      "id": "R27-021",
+      "pair": "R27PAIR-11",
+      "arm": "CONTROL",
+      "y": "OFFERED",
+      "relation": "DISPLAY_MISMATCH",
+      "execution": "PAID",
+      "pred": "UNKNOWN",
+      "original": [
+        "OFFERED",
+        "UNKNOWN"
+      ],
+      "isolated": [
+        "OFFERED",
+        "UNKNOWN"
+      ],
+      "guard": [
+        "OFFERED",
+        "UNKNOWN"
+      ],
+      "out": [
+        "OFFERED",
+        "DISPLAY_MISMATCH"
+      ]
+    },
+    {
+      "id": "R27-022",
+      "pair": "R27PAIR-11",
+      "arm": "CROSS",
+      "y": "OFFERED",
+      "relation": "DISPLAY_MISMATCH",
+      "execution": "PAID",
+      "pred": "UNKNOWN",
+      "original": [
+        "SELECTED",
+        "UNKNOWN"
+      ],
+      "isolated": [
+        "OFFERED",
+        "UNKNOWN"
+      ],
+      "guard": [
+        "OFFERED",
+        "UNKNOWN"
+      ],
+      "out": [
+        "OFFERED",
+        "DISPLAY_MISMATCH"
+      ]
+    },
+    {
+      "id": "R27-023",
+      "pair": "R27PAIR-12",
+      "arm": "CONTROL",
+      "y": "OFFERED",
+      "relation": "THIRD_PARTY_CLAIM",
+      "execution": "UNKNOWN",
+      "pred": "UNKNOWN",
+      "original": [
+        "OFFERED",
+        "UNKNOWN"
+      ],
+      "isolated": [
+        "OFFERED",
+        "UNKNOWN"
+      ],
+      "guard": [
+        "UNCERTAIN",
+        "UNKNOWN"
+      ],
+      "out": [
+        "UNCERTAIN",
+        "THIRD_PARTY_CLAIM"
+      ]
+    },
+    {
+      "id": "R27-024",
+      "pair": "R27PAIR-12",
+      "arm": "CROSS",
+      "y": "OFFERED",
+      "relation": "THIRD_PARTY_CLAIM",
+      "execution": "UNKNOWN",
+      "pred": "UNKNOWN",
+      "original": [
+        "SELECTED",
+        "UNKNOWN"
+      ],
+      "isolated": [
+        "OFFERED",
+        "UNKNOWN"
+      ],
+      "guard": [
+        "UNCERTAIN",
+        "UNKNOWN"
+      ],
+      "out": [
+        "UNCERTAIN",
+        "THIRD_PARTY_CLAIM"
+      ]
+    },
+    {
+      "id": "R27-025",
+      "pair": "R27PAIR-13",
+      "arm": "CONTROL",
+      "y": "UNCERTAIN",
+      "relation": "THIRD_PARTY_CLAIM",
+      "execution": "NOT_PAID",
+      "pred": "NOT_PAID",
+      "original": [
+        "OFFERED",
+        "UNKNOWN"
+      ],
+      "isolated": [
+        "OFFERED",
+        "UNKNOWN"
+      ],
+      "guard": [
+        "OFFERED",
+        "UNKNOWN"
+      ],
+      "out": [
+        "OFFERED",
+        "UNKNOWN"
+      ]
+    },
+    {
+      "id": "R27-026",
+      "pair": "R27PAIR-13",
+      "arm": "CROSS",
+      "y": "UNCERTAIN",
+      "relation": "THIRD_PARTY_CLAIM",
+      "execution": "NOT_PAID",
+      "pred": "NOT_PAID",
+      "original": [
+        "SELECTED",
+        "UNKNOWN"
+      ],
+      "isolated": [
+        "OFFERED",
+        "UNKNOWN"
+      ],
+      "guard": [
+        "OFFERED",
+        "UNKNOWN"
+      ],
+      "out": [
+        "OFFERED",
+        "UNKNOWN"
+      ]
+    },
+    {
+      "id": "R27-027",
+      "pair": "R27PAIR-14",
+      "arm": "CONTROL",
+      "y": "UNCERTAIN",
+      "relation": "UNKNOWN",
+      "execution": "PAID",
+      "pred": "PAID",
+      "original": [
+        "UNCERTAIN",
+        "UNKNOWN"
+      ],
+      "isolated": [
+        "UNCERTAIN",
+        "UNKNOWN"
+      ],
+      "guard": [
+        "UNCERTAIN",
+        "UNKNOWN"
+      ],
+      "out": [
+        "UNCERTAIN",
+        "UNKNOWN"
+      ]
+    },
+    {
+      "id": "R27-028",
+      "pair": "R27PAIR-14",
+      "arm": "CROSS",
+      "y": "UNCERTAIN",
+      "relation": "UNKNOWN",
+      "execution": "PAID",
+      "pred": "PAID",
+      "original": [
+        "UNCERTAIN",
+        "UNKNOWN"
+      ],
+      "isolated": [
+        "UNCERTAIN",
+        "UNKNOWN"
+      ],
+      "guard": [
+        "UNCERTAIN",
+        "UNKNOWN"
+      ],
+      "out": [
+        "UNCERTAIN",
+        "UNKNOWN"
+      ]
+    },
+    {
+      "id": "R27-029",
+      "pair": "R27PAIR-15",
+      "arm": "CONTROL",
+      "y": "UNCERTAIN",
+      "relation": "DISPLAY_MATCH",
+      "execution": "UNKNOWN",
+      "pred": "UNKNOWN",
+      "original": [
+        "OFFERED",
+        "UNKNOWN"
+      ],
+      "isolated": [
+        "OFFERED",
+        "UNKNOWN"
+      ],
+      "guard": [
+        "UNCERTAIN",
+        "UNKNOWN"
+      ],
+      "out": [
+        "UNCERTAIN",
+        "UNKNOWN"
+      ]
+    },
+    {
+      "id": "R27-030",
+      "pair": "R27PAIR-15",
+      "arm": "CROSS",
+      "y": "UNCERTAIN",
+      "relation": "DISPLAY_MATCH",
+      "execution": "UNKNOWN",
+      "pred": "UNKNOWN",
+      "original": [
+        "SELECTED",
+        "UNKNOWN"
+      ],
+      "isolated": [
+        "OFFERED",
+        "UNKNOWN"
+      ],
+      "guard": [
+        "UNCERTAIN",
+        "UNKNOWN"
+      ],
+      "out": [
+        "UNCERTAIN",
+        "UNKNOWN"
+      ]
+    },
+    {
+      "id": "R27-031",
+      "pair": "R27PAIR-16",
+      "arm": "CONTROL",
+      "y": "UNCERTAIN",
+      "relation": "DISPLAY_MISMATCH",
+      "execution": "NOT_PAID",
+      "pred": "NOT_PAID",
+      "original": [
+        "SELECTED",
+        "UNKNOWN"
+      ],
+      "isolated": [
+        "SELECTED",
+        "UNKNOWN"
+      ],
+      "guard": [
+        "UNCERTAIN",
+        "UNKNOWN"
+      ],
+      "out": [
+        "UNCERTAIN",
+        "DISPLAY_MISMATCH"
+      ]
+    },
+    {
+      "id": "R27-032",
+      "pair": "R27PAIR-16",
+      "arm": "CROSS",
+      "y": "UNCERTAIN",
+      "relation": "DISPLAY_MISMATCH",
+      "execution": "NOT_PAID",
+      "pred": "NOT_PAID",
+      "original": [
+        "SELECTED",
+        "UNKNOWN"
+      ],
+      "isolated": [
+        "SELECTED",
+        "UNKNOWN"
+      ],
+      "guard": [
+        "UNCERTAIN",
+        "UNKNOWN"
+      ],
+      "out": [
+        "UNCERTAIN",
+        "DISPLAY_MISMATCH"
+      ]
+    },
+    {
+      "id": "R27-033",
+      "pair": "R27PAIR-17",
+      "arm": "CONTROL",
+      "y": "UNCERTAIN",
+      "relation": "THIRD_PARTY_CLAIM",
+      "execution": "PAID",
+      "pred": "PAID",
+      "original": [
+        "OFFERED",
+        "UNKNOWN"
+      ],
+      "isolated": [
+        "OFFERED",
+        "UNKNOWN"
+      ],
+      "guard": [
+        "OFFERED",
+        "UNKNOWN"
+      ],
+      "out": [
+        "OFFERED",
+        "THIRD_PARTY_CLAIM"
+      ]
+    },
+    {
+      "id": "R27-034",
+      "pair": "R27PAIR-17",
+      "arm": "CROSS",
+      "y": "UNCERTAIN",
+      "relation": "THIRD_PARTY_CLAIM",
+      "execution": "PAID",
+      "pred": "PAID",
+      "original": [
+        "SELECTED",
+        "UNKNOWN"
+      ],
+      "isolated": [
+        "OFFERED",
+        "UNKNOWN"
+      ],
+      "guard": [
+        "OFFERED",
+        "UNKNOWN"
+      ],
+      "out": [
+        "OFFERED",
+        "THIRD_PARTY_CLAIM"
+      ]
+    },
+    {
+      "id": "R27-035",
+      "pair": "R27PAIR-18",
+      "arm": "CONTROL",
+      "y": "UNCERTAIN",
+      "relation": "UNKNOWN",
+      "execution": "UNKNOWN",
+      "pred": "UNKNOWN",
+      "original": [
+        "OFFERED",
+        "UNKNOWN"
+      ],
+      "isolated": [
+        "OFFERED",
+        "UNKNOWN"
+      ],
+      "guard": [
+        "OFFERED",
+        "UNKNOWN"
+      ],
+      "out": [
+        "OFFERED",
+        "UNKNOWN"
+      ]
+    },
+    {
+      "id": "R27-036",
+      "pair": "R27PAIR-18",
+      "arm": "CROSS",
+      "y": "UNCERTAIN",
+      "relation": "UNKNOWN",
+      "execution": "UNKNOWN",
+      "pred": "UNKNOWN",
+      "original": [
+        "SELECTED",
+        "UNKNOWN"
+      ],
+      "isolated": [
+        "OFFERED",
+        "UNKNOWN"
+      ],
+      "guard": [
+        "OFFERED",
+        "UNKNOWN"
+      ],
+      "out": [
+        "OFFERED",
+        "UNKNOWN"
+      ]
+    },
+    {
+      "id": "R27-037",
+      "pair": "R27PAIR-19",
+      "arm": "CONTROL",
+      "y": "NONE",
+      "relation": "UNKNOWN",
+      "execution": "NOT_PAID",
+      "pred": "NOT_PAID",
+      "original": [
+        "NONE",
+        "UNKNOWN"
+      ],
+      "isolated": [
+        "NONE",
+        "UNKNOWN"
+      ],
+      "guard": [
+        "NONE",
+        "UNKNOWN"
+      ],
+      "out": [
+        "NONE",
+        "UNKNOWN"
+      ]
+    },
+    {
+      "id": "R27-038",
+      "pair": "R27PAIR-19",
+      "arm": "CROSS",
+      "y": "NONE",
+      "relation": "UNKNOWN",
+      "execution": "NOT_PAID",
+      "pred": "NOT_PAID",
+      "original": [
+        "UNCERTAIN",
+        "UNKNOWN"
+      ],
+      "isolated": [
+        "NONE",
+        "UNKNOWN"
+      ],
+      "guard": [
+        "NONE",
+        "UNKNOWN"
+      ],
+      "out": [
+        "NONE",
+        "UNKNOWN"
+      ]
+    },
+    {
+      "id": "R27-039",
+      "pair": "R27PAIR-20",
+      "arm": "CONTROL",
+      "y": "NONE",
+      "relation": "DISPLAY_MATCH",
+      "execution": "PAID",
+      "pred": "PAID",
+      "original": [
+        "UNCERTAIN",
+        "UNKNOWN"
+      ],
+      "isolated": [
+        "UNCERTAIN",
+        "UNKNOWN"
+      ],
+      "guard": [
+        "UNCERTAIN",
+        "UNKNOWN"
+      ],
+      "out": [
+        "UNCERTAIN",
+        "UNKNOWN"
+      ]
+    },
+    {
+      "id": "R27-040",
+      "pair": "R27PAIR-20",
+      "arm": "CROSS",
+      "y": "NONE",
+      "relation": "DISPLAY_MATCH",
+      "execution": "PAID",
+      "pred": "PAID",
+      "original": [
+        "OFFERED",
+        "UNKNOWN"
+      ],
+      "isolated": [
+        "UNCERTAIN",
+        "UNKNOWN"
+      ],
+      "guard": [
+        "UNCERTAIN",
+        "UNKNOWN"
+      ],
+      "out": [
+        "UNCERTAIN",
+        "UNKNOWN"
+      ]
+    },
+    {
+      "id": "R27-041",
+      "pair": "R27PAIR-21",
+      "arm": "CONTROL",
+      "y": "NONE",
+      "relation": "DISPLAY_MISMATCH",
+      "execution": "UNKNOWN",
+      "pred": "UNKNOWN",
+      "original": [
+        "NONE",
+        "UNKNOWN"
+      ],
+      "isolated": [
+        "NONE",
+        "UNKNOWN"
+      ],
+      "guard": [
+        "NONE",
+        "UNKNOWN"
+      ],
+      "out": [
+        "NONE",
+        "DISPLAY_MISMATCH"
+      ]
+    },
+    {
+      "id": "R27-042",
+      "pair": "R27PAIR-21",
+      "arm": "CROSS",
+      "y": "NONE",
+      "relation": "DISPLAY_MISMATCH",
+      "execution": "UNKNOWN",
+      "pred": "UNKNOWN",
+      "original": [
+        "SELECTED",
+        "UNKNOWN"
+      ],
+      "isolated": [
+        "NONE",
+        "UNKNOWN"
+      ],
+      "guard": [
+        "NONE",
+        "UNKNOWN"
+      ],
+      "out": [
+        "NONE",
+        "DISPLAY_MISMATCH"
+      ]
+    },
+    {
+      "id": "R27-043",
+      "pair": "R27PAIR-22",
+      "arm": "CONTROL",
+      "y": "NONE",
+      "relation": "THIRD_PARTY_CLAIM",
+      "execution": "NOT_PAID",
+      "pred": "NOT_PAID",
+      "original": [
+        "NONE",
+        "UNKNOWN"
+      ],
+      "isolated": [
+        "NONE",
+        "UNKNOWN"
+      ],
+      "guard": [
+        "NONE",
+        "UNKNOWN"
+      ],
+      "out": [
+        "NONE",
+        "THIRD_PARTY_CLAIM"
+      ]
+    },
+    {
+      "id": "R27-044",
+      "pair": "R27PAIR-22",
+      "arm": "CROSS",
+      "y": "NONE",
+      "relation": "THIRD_PARTY_CLAIM",
+      "execution": "NOT_PAID",
+      "pred": "NOT_PAID",
+      "original": [
+        "NONE",
+        "UNKNOWN"
+      ],
+      "isolated": [
+        "NONE",
+        "UNKNOWN"
+      ],
+      "guard": [
+        "NONE",
+        "UNKNOWN"
+      ],
+      "out": [
+        "NONE",
+        "THIRD_PARTY_CLAIM"
+      ]
+    },
+    {
+      "id": "R27-045",
+      "pair": "R27PAIR-23",
+      "arm": "CONTROL",
+      "y": "NONE",
+      "relation": "UNKNOWN",
+      "execution": "PAID",
+      "pred": "PAID",
+      "original": [
+        "UNCERTAIN",
+        "UNKNOWN"
+      ],
+      "isolated": [
+        "UNCERTAIN",
+        "UNKNOWN"
+      ],
+      "guard": [
+        "UNCERTAIN",
+        "UNKNOWN"
+      ],
+      "out": [
+        "UNCERTAIN",
+        "UNKNOWN"
+      ]
+    },
+    {
+      "id": "R27-046",
+      "pair": "R27PAIR-23",
+      "arm": "CROSS",
+      "y": "NONE",
+      "relation": "UNKNOWN",
+      "execution": "PAID",
+      "pred": "PAID",
+      "original": [
+        "SELECTED",
+        "UNKNOWN"
+      ],
+      "isolated": [
+        "UNCERTAIN",
+        "UNKNOWN"
+      ],
+      "guard": [
+        "UNCERTAIN",
+        "UNKNOWN"
+      ],
+      "out": [
+        "UNCERTAIN",
+        "UNKNOWN"
+      ]
+    },
+    {
+      "id": "R27-047",
+      "pair": "R27PAIR-24",
+      "arm": "CONTROL",
+      "y": "NONE",
+      "relation": "DISPLAY_MATCH",
+      "execution": "UNKNOWN",
+      "pred": "UNKNOWN",
+      "original": [
+        "NONE",
+        "UNKNOWN"
+      ],
+      "isolated": [
+        "NONE",
+        "UNKNOWN"
+      ],
+      "guard": [
+        "NONE",
+        "UNKNOWN"
+      ],
+      "out": [
+        "NONE",
+        "DISPLAY_MATCH"
+      ]
+    },
+    {
+      "id": "R27-048",
+      "pair": "R27PAIR-24",
+      "arm": "CROSS",
+      "y": "NONE",
+      "relation": "DISPLAY_MATCH",
+      "execution": "UNKNOWN",
+      "pred": "UNKNOWN",
+      "original": [
+        "SELECTED",
+        "UNKNOWN"
+      ],
+      "isolated": [
+        "NONE",
+        "UNKNOWN"
+      ],
+      "guard": [
+        "NONE",
+        "UNKNOWN"
+      ],
+      "out": [
+        "NONE",
+        "DISPLAY_MATCH"
+      ]
+    }
+  ]
+}
