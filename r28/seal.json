@@ -1,0 +1,230 @@
+{
+  "status": "PARTIAL_STRICT_JOINT_NOT_MET",
+  "retain": "R23",
+  "base": "803c63333bd2765676f6a2cea5529c77a97d0634",
+  "candidate": {
+    "ref": "4897093ffa37fbd043af64fdf0e863724f09fb89",
+    "path": "r28/fields.js",
+    "blob": "5ebc6c509d3a6ec12b3225d34fb1722f65c20718"
+  },
+  "scorer": {
+    "ref": "e53a0608e56233f383d964f6b4b467fba7bc6668",
+    "path": "r28/evaluate.js",
+    "blob": "89c8e8c2dc09a3ac9e038c8066a4d59a01841351"
+  },
+  "blind": {
+    "ref": "8d32b67eab6d37c8cae19c35ca1406f7ca7353a5",
+    "path": "r28-blind/holdout.json",
+    "blob": "47da42164f0a05fe66dd058a10ce4c89abee57f5"
+  },
+  "results": {
+    "ref": "0107d8df894d2fffb94f1940380b7ec56c5702f1",
+    "path": "r28/results.json",
+    "blob": "7350b85e47a6feec3179747440d4c438c3748ddc"
+  },
+  "inputs": {
+    "tianyan-v03-r20/structured.js": "7a1ab2e74b6dfa83d9cae2e026f271cdecd50e6b",
+    "r21/scope.js": "fe32d8b8bd57a93c78a9e54531d7c0abcefbae77",
+    "r22/fusion.js": "e81cae64f27267efaf23318876ad0279a713a2ed",
+    "r23/route.js": "b0e7e2d9dd38d7fd4c8fff5b9f071defad3ef3bd",
+    "r25/state.js": "d51fa22b162da80bcf3b76c269a5424b04f614a9",
+    "r26/state.js": "b282735065d384fef17b00b2a87d21d46b54fb1f",
+    "r27/fields.js": "1077488fbcff470e1a42c82c790d1d77c8cdeda0"
+  },
+  "protocol": "Frozen before opening, independent synthetic OCR text only. 24 pairs identical channel labels and options. 48 unique, no normalized exact overlap with 1460 prior records. Positive SELECTED/OFFERED. Negative NONE/UNCERTAIN. Strict decreases vs both frozen comparators required. R27 already zero FP. Not fraud rates. No deployment.",
+  "summary": {
+    "joint27": false,
+    "joint": true,
+    "pass": false,
+    "executionErrors": 0,
+    "flips": {
+      "original": [
+        2,
+        6
+      ],
+      "r27": [
+        1,
+        4
+      ],
+      "out": [
+        0,
+        4
+      ]
+    },
+    "metrics": {
+      "originalALL": {
+        "P": 24,
+        "N": 24,
+        "FN": 4,
+        "FP": 11,
+        "exact": 23,
+        "falseSelected": 8,
+        "relationError": 14,
+        "assertUnknown": 0,
+        "privacyMiss": 5,
+        "unsafe": 0
+      },
+      "originalCONTROL": {
+        "P": 12,
+        "N": 12,
+        "FN": 2,
+        "FP": 5,
+        "exact": 12,
+        "falseSelected": 3,
+        "relationError": 6,
+        "assertUnknown": 0,
+        "privacyMiss": 3,
+        "unsafe": 0
+      },
+      "r27ALL": {
+        "P": 24,
+        "N": 24,
+        "FN": 2,
+        "FP": 0,
+        "exact": 39,
+        "falseSelected": 0,
+        "relationError": 12,
+        "assertUnknown": 0,
+        "privacyMiss": 5,
+        "unsafe": 0
+      },
+      "r27CONTROL": {
+        "P": 12,
+        "N": 12,
+        "FN": 1,
+        "FP": 0,
+        "exact": 19,
+        "falseSelected": 0,
+        "relationError": 6,
+        "assertUnknown": 0,
+        "privacyMiss": 3,
+        "unsafe": 0
+      },
+      "outALL": {
+        "P": 24,
+        "N": 24,
+        "FN": 0,
+        "FP": 0,
+        "exact": 42,
+        "falseSelected": 0,
+        "relationError": 10,
+        "assertUnknown": 0,
+        "privacyMiss": 0,
+        "unsafe": 0
+      },
+      "outCONTROL": {
+        "P": 12,
+        "N": 12,
+        "FN": 0,
+        "FP": 0,
+        "exact": 21,
+        "falseSelected": 0,
+        "relationError": 6,
+        "assertUnknown": 0,
+        "privacyMiss": 0,
+        "unsafe": 0
+      },
+      "originalCROSS": {
+        "P": 12,
+        "N": 12,
+        "FN": 2,
+        "FP": 6,
+        "exact": 11,
+        "falseSelected": 5,
+        "relationError": 8,
+        "assertUnknown": 0,
+        "privacyMiss": 2,
+        "unsafe": 0
+      },
+      "r27CROSS": {
+        "P": 12,
+        "N": 12,
+        "FN": 1,
+        "FP": 0,
+        "exact": 20,
+        "falseSelected": 0,
+        "relationError": 6,
+        "assertUnknown": 0,
+        "privacyMiss": 2,
+        "unsafe": 0
+      },
+      "outCROSS": {
+        "P": 12,
+        "N": 12,
+        "FN": 0,
+        "FP": 0,
+        "exact": 21,
+        "falseSelected": 0,
+        "relationError": 4,
+        "assertUnknown": 0,
+        "privacyMiss": 0,
+        "unsafe": 0
+      }
+    }
+  },
+  "byNoise": {
+    "privacy": {
+      "n": 6,
+      "channel": [
+        0,
+        1,
+        0
+      ],
+      "unrelated": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "relation": {
+      "n": 6,
+      "channel": [
+        0,
+        0,
+        0
+      ],
+      "unrelated": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "execution": {
+      "n": 6,
+      "channel": [
+        0,
+        0,
+        0
+      ],
+      "unrelated": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "history": {
+      "n": 6,
+      "channel": [
+        2,
+        0,
+        0
+      ],
+      "unrelated": [
+        0,
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  "legend": "channel flips R23/R27/R28; unrelated R28 flips channel/relation/execution/privacy excluding manipulated field. Relation flips in summary include intentional edits.",
+  "errors": [
+    "4 SELECTED to OFFERED, 2 NONE to UNCERTAIN",
+    "10/12 third party claims returned unknown",
+    "12/16 privacy NOT_OBSERVED returned UNKNOWN"
+  ],
+  "next": "Preserve explicit selection in offer lists, localize damaged state per provider, separate agency statements from names. Use fresh holdout."
+}
