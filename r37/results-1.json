@@ -1,0 +1,1040 @@
+{
+  "publicMaterial": {
+    "entry": {
+      "latest": {
+        "n": 8,
+        "counts": {
+          "R": {
+            "R": 3,
+            "N": 0,
+            "U": 1
+          },
+          "N": {
+            "R": 0,
+            "N": 0,
+            "U": 4
+          },
+          "U": {
+            "R": 0,
+            "N": 0,
+            "U": 0
+          }
+        },
+        "exact": {
+          "x": 3,
+          "d": 8,
+          "pct": 37.5
+        },
+        "whole": {
+          "x": 0,
+          "d": 4,
+          "pct": 0
+        },
+        "missed": {
+          "x": 1,
+          "d": 4,
+          "pct": 25
+        },
+        "falsePositive": {
+          "x": 0,
+          "d": 4,
+          "pct": 0
+        },
+        "abstention": {
+          "x": 5,
+          "d": 8,
+          "pct": 62.5
+        },
+        "effectiveCoverage": {
+          "x": 3,
+          "d": 8,
+          "pct": 37.5
+        },
+        "unknownCorrect": {
+          "x": 0,
+          "d": 0,
+          "pct": null
+        },
+        "underUnknown": {
+          "x": 0,
+          "d": 0,
+          "pct": null
+        },
+        "resolvedMiss": {
+          "x": 0,
+          "d": 3,
+          "pct": 0
+        },
+        "resolvedFalsePositive": {
+          "x": 0,
+          "d": 0,
+          "pct": null
+        },
+        "levels": {
+          "R": {
+            "STOP": 0,
+            "VERIFY": 3,
+            "INFO": 0,
+            "UNKNOWN": 1
+          },
+          "N": {
+            "STOP": 0,
+            "VERIFY": 0,
+            "INFO": 0,
+            "UNKNOWN": 4
+          },
+          "U": {
+            "STOP": 0,
+            "VERIFY": 0,
+            "INFO": 0,
+            "UNKNOWN": 0
+          }
+        },
+        "prior": {
+          "missed": {
+            "x": 1,
+            "d": 4,
+            "pct": 25
+          },
+          "falsePositive": {
+            "x": 0,
+            "d": 4,
+            "pct": 0
+          }
+        },
+        "changes": [],
+        "errors": [
+          [
+            "X2C9",
+            "N",
+            "UNKNOWN",
+            "MISSING"
+          ],
+          [
+            "X5D3",
+            "R",
+            "UNKNOWN",
+            "MISSING"
+          ],
+          [
+            "X9D4",
+            "N",
+            "UNKNOWN",
+            "MISSING"
+          ],
+          [
+            "X6E8",
+            "N",
+            "UNKNOWN",
+            "MISSING"
+          ],
+          [
+            "X1A7",
+            "N",
+            "UNKNOWN",
+            "MISSING"
+          ]
+        ]
+      },
+      "previous": {
+        "n": 8,
+        "counts": {
+          "R": {
+            "R": 1,
+            "N": 0,
+            "U": 3
+          },
+          "N": {
+            "R": 0,
+            "N": 0,
+            "U": 4
+          },
+          "U": {
+            "R": 0,
+            "N": 0,
+            "U": 0
+          }
+        },
+        "exact": {
+          "x": 1,
+          "d": 8,
+          "pct": 12.5
+        },
+        "whole": {
+          "x": 0,
+          "d": 4,
+          "pct": 0
+        },
+        "missed": {
+          "x": 3,
+          "d": 4,
+          "pct": 75
+        },
+        "falsePositive": {
+          "x": 0,
+          "d": 4,
+          "pct": 0
+        },
+        "abstention": {
+          "x": 7,
+          "d": 8,
+          "pct": 87.5
+        },
+        "effectiveCoverage": {
+          "x": 1,
+          "d": 8,
+          "pct": 12.5
+        },
+        "unknownCorrect": {
+          "x": 0,
+          "d": 0,
+          "pct": null
+        },
+        "underUnknown": {
+          "x": 0,
+          "d": 0,
+          "pct": null
+        },
+        "resolvedMiss": {
+          "x": 0,
+          "d": 1,
+          "pct": 0
+        },
+        "resolvedFalsePositive": {
+          "x": 0,
+          "d": 0,
+          "pct": null
+        },
+        "levels": {
+          "R": {
+            "STOP": 0,
+            "VERIFY": 1,
+            "INFO": 0,
+            "UNKNOWN": 3
+          },
+          "N": {
+            "STOP": 0,
+            "VERIFY": 0,
+            "INFO": 0,
+            "UNKNOWN": 4
+          },
+          "U": {
+            "STOP": 0,
+            "VERIFY": 0,
+            "INFO": 0,
+            "UNKNOWN": 0
+          }
+        },
+        "prior": {
+          "missed": {
+            "x": 1,
+            "d": 4,
+            "pct": 25
+          },
+          "falsePositive": {
+            "x": 0,
+            "d": 4,
+            "pct": 0
+          }
+        },
+        "changes": [
+          "X3A5",
+          "X8B6"
+        ],
+        "errors": [
+          [
+            "X2C9",
+            "N",
+            "UNKNOWN",
+            "R37-baseline"
+          ],
+          [
+            "X3A5",
+            "R",
+            "UNKNOWN",
+            "R37-baseline"
+          ],
+          [
+            "X5D3",
+            "R",
+            "UNKNOWN",
+            "R37-baseline"
+          ],
+          [
+            "X9D4",
+            "N",
+            "UNKNOWN",
+            "R37-baseline"
+          ],
+          [
+            "X6E8",
+            "N",
+            "UNKNOWN",
+            "R37-baseline"
+          ],
+          [
+            "X1A7",
+            "N",
+            "UNKNOWN",
+            "R37-baseline"
+          ],
+          [
+            "X8B6",
+            "R",
+            "UNKNOWN",
+            "R37-baseline"
+          ]
+        ]
+      }
+    },
+    "pre": {
+      "latest": {
+        "n": 8,
+        "counts": {
+          "R": {
+            "R": 3,
+            "N": 0,
+            "U": 1
+          },
+          "N": {
+            "R": 0,
+            "N": 3,
+            "U": 1
+          },
+          "U": {
+            "R": 0,
+            "N": 0,
+            "U": 0
+          }
+        },
+        "exact": {
+          "x": 6,
+          "d": 8,
+          "pct": 75
+        },
+        "whole": {
+          "x": 2,
+          "d": 4,
+          "pct": 50
+        },
+        "missed": {
+          "x": 1,
+          "d": 4,
+          "pct": 25
+        },
+        "falsePositive": {
+          "x": 0,
+          "d": 4,
+          "pct": 0
+        },
+        "abstention": {
+          "x": 2,
+          "d": 8,
+          "pct": 25
+        },
+        "effectiveCoverage": {
+          "x": 6,
+          "d": 8,
+          "pct": 75
+        },
+        "unknownCorrect": {
+          "x": 0,
+          "d": 0,
+          "pct": null
+        },
+        "underUnknown": {
+          "x": 0,
+          "d": 0,
+          "pct": null
+        },
+        "resolvedMiss": {
+          "x": 0,
+          "d": 3,
+          "pct": 0
+        },
+        "resolvedFalsePositive": {
+          "x": 0,
+          "d": 3,
+          "pct": 0
+        },
+        "levels": {
+          "R": {
+            "STOP": 1,
+            "VERIFY": 2,
+            "INFO": 0,
+            "UNKNOWN": 1
+          },
+          "N": {
+            "STOP": 0,
+            "VERIFY": 0,
+            "INFO": 3,
+            "UNKNOWN": 1
+          },
+          "U": {
+            "STOP": 0,
+            "VERIFY": 0,
+            "INFO": 0,
+            "UNKNOWN": 0
+          }
+        },
+        "prior": {
+          "missed": {
+            "x": 1,
+            "d": 4,
+            "pct": 25
+          },
+          "falsePositive": {
+            "x": 1,
+            "d": 4,
+            "pct": 25
+          }
+        },
+        "changes": [
+          "X6E8"
+        ],
+        "errors": [
+          [
+            "X2C9",
+            "N",
+            "UNKNOWN",
+            "MISSING"
+          ],
+          [
+            "X5D3",
+            "R",
+            "UNKNOWN",
+            "MISSING"
+          ]
+        ]
+      },
+      "previous": {
+        "n": 8,
+        "counts": {
+          "R": {
+            "R": 2,
+            "N": 0,
+            "U": 2
+          },
+          "N": {
+            "R": 0,
+            "N": 2,
+            "U": 2
+          },
+          "U": {
+            "R": 0,
+            "N": 0,
+            "U": 0
+          }
+        },
+        "exact": {
+          "x": 4,
+          "d": 8,
+          "pct": 50
+        },
+        "whole": {
+          "x": 1,
+          "d": 4,
+          "pct": 25
+        },
+        "missed": {
+          "x": 2,
+          "d": 4,
+          "pct": 50
+        },
+        "falsePositive": {
+          "x": 0,
+          "d": 4,
+          "pct": 0
+        },
+        "abstention": {
+          "x": 4,
+          "d": 8,
+          "pct": 50
+        },
+        "effectiveCoverage": {
+          "x": 4,
+          "d": 8,
+          "pct": 50
+        },
+        "unknownCorrect": {
+          "x": 0,
+          "d": 0,
+          "pct": null
+        },
+        "underUnknown": {
+          "x": 0,
+          "d": 0,
+          "pct": null
+        },
+        "resolvedMiss": {
+          "x": 0,
+          "d": 2,
+          "pct": 0
+        },
+        "resolvedFalsePositive": {
+          "x": 0,
+          "d": 2,
+          "pct": 0
+        },
+        "levels": {
+          "R": {
+            "STOP": 1,
+            "VERIFY": 1,
+            "INFO": 0,
+            "UNKNOWN": 2
+          },
+          "N": {
+            "STOP": 0,
+            "VERIFY": 0,
+            "INFO": 2,
+            "UNKNOWN": 2
+          },
+          "U": {
+            "STOP": 0,
+            "VERIFY": 0,
+            "INFO": 0,
+            "UNKNOWN": 0
+          }
+        },
+        "prior": {
+          "missed": {
+            "x": 1,
+            "d": 4,
+            "pct": 25
+          },
+          "falsePositive": {
+            "x": 1,
+            "d": 4,
+            "pct": 25
+          }
+        },
+        "changes": [
+          "X6E8",
+          "X8B6"
+        ],
+        "errors": [
+          [
+            "X2C9",
+            "N",
+            "UNKNOWN",
+            "R37-baseline"
+          ],
+          [
+            "X5D3",
+            "R",
+            "UNKNOWN",
+            "R37-baseline"
+          ],
+          [
+            "X6E8",
+            "N",
+            "UNKNOWN",
+            "R37-baseline"
+          ],
+          [
+            "X8B6",
+            "R",
+            "UNKNOWN",
+            "R37-baseline"
+          ]
+        ]
+      }
+    }
+  },
+  "synthetic": {
+    "latest": {
+      "n": 48,
+      "counts": {
+        "R": {
+          "R": 15,
+          "N": 2,
+          "U": 3
+        },
+        "N": {
+          "R": 1,
+          "N": 12,
+          "U": 7
+        },
+        "U": {
+          "R": 0,
+          "N": 3,
+          "U": 5
+        }
+      },
+      "exact": {
+        "x": 32,
+        "d": 48,
+        "pct": 66.67
+      },
+      "whole": {
+        "x": 12,
+        "d": 24,
+        "pct": 50
+      },
+      "missed": {
+        "x": 5,
+        "d": 20,
+        "pct": 25
+      },
+      "falsePositive": {
+        "x": 1,
+        "d": 20,
+        "pct": 5
+      },
+      "abstention": {
+        "x": 15,
+        "d": 48,
+        "pct": 31.25
+      },
+      "effectiveCoverage": {
+        "x": 30,
+        "d": 40,
+        "pct": 75
+      },
+      "unknownCorrect": {
+        "x": 5,
+        "d": 8,
+        "pct": 62.5
+      },
+      "underUnknown": {
+        "x": 3,
+        "d": 8,
+        "pct": 37.5
+      },
+      "resolvedMiss": {
+        "x": 2,
+        "d": 17,
+        "pct": 11.76
+      },
+      "resolvedFalsePositive": {
+        "x": 1,
+        "d": 13,
+        "pct": 7.69
+      },
+      "levels": {
+        "R": {
+          "STOP": 9,
+          "VERIFY": 6,
+          "INFO": 2,
+          "UNKNOWN": 3
+        },
+        "N": {
+          "STOP": 0,
+          "VERIFY": 1,
+          "INFO": 12,
+          "UNKNOWN": 7
+        },
+        "U": {
+          "STOP": 0,
+          "VERIFY": 0,
+          "INFO": 3,
+          "UNKNOWN": 5
+        }
+      },
+      "prior": {
+        "missed": {
+          "x": 5,
+          "d": 20,
+          "pct": 25
+        },
+        "falsePositive": {
+          "x": 1,
+          "d": 20,
+          "pct": 5
+        }
+      },
+      "changes": [
+        "Qe2ae0c",
+        "Qf56d33",
+        "Qf92ca0",
+        "Q686725"
+      ],
+      "errors": [
+        [
+          "Q61191b",
+          "N",
+          "UNKNOWN",
+          "MISSING"
+        ],
+        [
+          "Q999c99",
+          "N",
+          "UNKNOWN",
+          "MISSING"
+        ],
+        [
+          "Qe7e591",
+          "R",
+          "INFO",
+          "IN_ORDER"
+        ],
+        [
+          "Qf56d33",
+          "R",
+          "UNKNOWN",
+          "MISSING"
+        ],
+        [
+          "Q168192",
+          "U",
+          "INFO",
+          "WARN_ONLY"
+        ],
+        [
+          "Qcded52",
+          "N",
+          "UNKNOWN",
+          "MISSING"
+        ],
+        [
+          "Qf92ca0",
+          "R",
+          "UNKNOWN",
+          "MISSING"
+        ],
+        [
+          "Q21ab93",
+          "U",
+          "INFO",
+          "IN_ORDER"
+        ],
+        [
+          "Qb11ccb",
+          "N",
+          "UNKNOWN",
+          "MISSING"
+        ],
+        [
+          "Q293999",
+          "N",
+          "UNKNOWN",
+          "MISSING"
+        ],
+        [
+          "Q54c353",
+          "U",
+          "INFO",
+          "WARN_ONLY"
+        ],
+        [
+          "Qe93fc3",
+          "N",
+          "UNKNOWN",
+          "MISSING"
+        ],
+        [
+          "Qd52d7c",
+          "R",
+          "INFO",
+          "DOCUMENTED_PROCESS"
+        ],
+        [
+          "Qad4ff1",
+          "R",
+          "UNKNOWN",
+          "MISSING"
+        ],
+        [
+          "Qdeda62",
+          "N",
+          "VERIFY",
+          "CORROBORATED"
+        ],
+        [
+          "Qbfa7fd",
+          "N",
+          "UNKNOWN",
+          "MISSING"
+        ]
+      ]
+    },
+    "previous": {
+      "n": 48,
+      "counts": {
+        "R": {
+          "R": 10,
+          "N": 2,
+          "U": 8
+        },
+        "N": {
+          "R": 0,
+          "N": 1,
+          "U": 19
+        },
+        "U": {
+          "R": 0,
+          "N": 0,
+          "U": 8
+        }
+      },
+      "exact": {
+        "x": 19,
+        "d": 48,
+        "pct": 39.58
+      },
+      "whole": {
+        "x": 1,
+        "d": 24,
+        "pct": 4.17
+      },
+      "missed": {
+        "x": 10,
+        "d": 20,
+        "pct": 50
+      },
+      "falsePositive": {
+        "x": 0,
+        "d": 20,
+        "pct": 0
+      },
+      "abstention": {
+        "x": 35,
+        "d": 48,
+        "pct": 72.92
+      },
+      "effectiveCoverage": {
+        "x": 13,
+        "d": 40,
+        "pct": 32.5
+      },
+      "unknownCorrect": {
+        "x": 8,
+        "d": 8,
+        "pct": 100
+      },
+      "underUnknown": {
+        "x": 0,
+        "d": 8,
+        "pct": 0
+      },
+      "resolvedMiss": {
+        "x": 2,
+        "d": 12,
+        "pct": 16.67
+      },
+      "resolvedFalsePositive": {
+        "x": 0,
+        "d": 1,
+        "pct": 0
+      },
+      "levels": {
+        "R": {
+          "STOP": 6,
+          "VERIFY": 4,
+          "INFO": 2,
+          "UNKNOWN": 8
+        },
+        "N": {
+          "STOP": 0,
+          "VERIFY": 0,
+          "INFO": 1,
+          "UNKNOWN": 19
+        },
+        "U": {
+          "STOP": 0,
+          "VERIFY": 0,
+          "INFO": 0,
+          "UNKNOWN": 8
+        }
+      },
+      "prior": {
+        "missed": {
+          "x": 5,
+          "d": 20,
+          "pct": 25
+        },
+        "falsePositive": {
+          "x": 1,
+          "d": 20,
+          "pct": 5
+        }
+      },
+      "changes": [
+        "Q7a1b2b",
+        "Qf56d33",
+        "Q433afd",
+        "Qf92ca0",
+        "Qe159d0",
+        "Q686725",
+        "Qdeda62",
+        "Q5bb6ab"
+      ],
+      "errors": [
+        [
+          "Q61191b",
+          "N",
+          "UNKNOWN",
+          "R37-baseline"
+        ],
+        [
+          "Qe2ae0c",
+          "R",
+          "UNKNOWN",
+          "R37-baseline"
+        ],
+        [
+          "Q999c99",
+          "N",
+          "UNKNOWN",
+          "R37-baseline"
+        ],
+        [
+          "Q7a1b2b",
+          "R",
+          "UNKNOWN",
+          "R37-baseline"
+        ],
+        [
+          "Qe7e591",
+          "R",
+          "INFO",
+          "R37-baseline"
+        ],
+        [
+          "Q37f979",
+          "N",
+          "UNKNOWN",
+          "R37-baseline"
+        ],
+        [
+          "Qf56d33",
+          "R",
+          "UNKNOWN",
+          "R37-baseline"
+        ],
+        [
+          "Q433afd",
+          "R",
+          "UNKNOWN",
+          "R37-baseline"
+        ],
+        [
+          "Q90bb92",
+          "N",
+          "UNKNOWN",
+          "R37-baseline"
+        ],
+        [
+          "Q9ffe10",
+          "N",
+          "UNKNOWN",
+          "R37-baseline"
+        ],
+        [
+          "Qcded52",
+          "N",
+          "UNKNOWN",
+          "R37-baseline"
+        ],
+        [
+          "Qf92ca0",
+          "R",
+          "UNKNOWN",
+          "R37-baseline"
+        ],
+        [
+          "Qdfa3b7",
+          "N",
+          "UNKNOWN",
+          "R37-baseline"
+        ],
+        [
+          "Qb11ccb",
+          "N",
+          "UNKNOWN",
+          "R37-baseline"
+        ],
+        [
+          "Q293999",
+          "N",
+          "UNKNOWN",
+          "R37-baseline"
+        ],
+        [
+          "Qd432d6",
+          "N",
+          "UNKNOWN",
+          "R37-baseline"
+        ],
+        [
+          "Q78b1bd",
+          "N",
+          "UNKNOWN",
+          "R37-baseline"
+        ],
+        [
+          "Qe93fc3",
+          "N",
+          "UNKNOWN",
+          "R37-baseline"
+        ],
+        [
+          "Qd52d7c",
+          "R",
+          "INFO",
+          "R37-baseline"
+        ],
+        [
+          "Qe159d0",
+          "R",
+          "UNKNOWN",
+          "R37-baseline"
+        ],
+        [
+          "Qec59c4",
+          "N",
+          "UNKNOWN",
+          "R37-baseline"
+        ],
+        [
+          "Q39bef2",
+          "N",
+          "UNKNOWN",
+          "R37-baseline"
+        ],
+        [
+          "Q3853b3",
+          "N",
+          "UNKNOWN",
+          "R37-baseline"
+        ],
+        [
+          "Qad4ff1",
+          "R",
+          "UNKNOWN",
+          "R37-baseline"
+        ],
+        [
+          "Qf1bf52",
+          "N",
+          "UNKNOWN",
+          "R37-baseline"
+        ],
+        [
+          "Q5fefa4",
+          "N",
+          "UNKNOWN",
+          "R37-baseline"
+        ],
+        [
+          "Qdeda62",
+          "N",
+          "UNKNOWN",
+          "R37-baseline"
+        ],
+        [
+          "Qbfa7fd",
+          "N",
+          "UNKNOWN",
+          "R37-baseline"
+        ],
+        [
+          "Q5bb6ab",
+          "R",
+          "UNKNOWN",
+          "R37-baseline"
+        ]
+      ]
+    }
+  }
+}

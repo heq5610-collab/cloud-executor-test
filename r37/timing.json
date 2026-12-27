@@ -1,0 +1,49 @@
+{
+  "old": 239,
+  "newUniqueTexts": 126,
+  "newRows": 126,
+  "previousExactText": 0,
+  "newPublicURLs": 18,
+  "oldPublicURLHits": 0,
+  "limits": "去标点空格并做 NFKC 后的文字精确去重、主 URL 精确去重，仅比较 R36 cases 与本轮。不同文风、同源报道或旧轮其他材料仍可能相关。",
+  "firstClearSignals": [
+    [
+      "57M1Q",
+      "VERIFY"
+    ],
+    [
+      "OW2HI",
+      "STOP"
+    ],
+    [
+      "EEDM1",
+      "STOP"
+    ]
+  ],
+  "secondClearSignals": [
+    [
+      "X7F2",
+      "STOP"
+    ],
+    [
+      "X3A5",
+      "VERIFY"
+    ],
+    [
+      "X5D3",
+      "UNKNOWN"
+    ]
+  ],
+  "entryPresentSecond": [
+    "X3A5",
+    "X7F2",
+    "X8B6"
+  ],
+  "notes": [
+    "首批两件退款/改签转款从案发后叙述回推，另给出时点清楚的三案。EBJN7 公告日期仅整理者报告，第二复核见索引。",
+    "次批 X8B6 先叙充值后称准备充值，时点有冲突。严口径不用它。X5D3 头像与昵称可见，事后冒充结论未入模。入口五条为空，四条对照全空，入口误报率在有信息子集无分母。",
+    "严格口径只列额外的预警覆盖敏感性，不删除或改动原盲测分母。"
+  ],
+  "syntheticInputRef": "c866c6201753294749a0aec844751001f1c1d7bc",
+  "syntheticKeyRef": "4472f6667f3a5aa7539f2da94db8fd6796e3ce68"
+}
