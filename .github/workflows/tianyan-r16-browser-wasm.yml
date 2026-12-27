@@ -1,0 +1,42 @@
+name: R16 supplemental local-browser WASM OCR only
+on:
+  push:
+    branches:
+      - research/tianyan-v03-r16-device-actual-20261227
+    paths:
+      - '.github/workflows/tianyan-r16-browser-wasm.yml'
+permissions:
+  contents: write
+jobs:
+  browser-ocr:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - name: Build local-only free OCR assets
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq tesseract-ocr-chi-sim tesseract-ocr-eng fonts-noto-cjk
+          python3 -m venv /tmp/tianyan-r16-wasm-venv
+          /tmp/tianyan-r16-wasm-venv/bin/pip -q install 'Pillow==11.3.0' 'selenium==4.34.2'
+          npm install --prefix /tmp/tianyan-r16-wasm --ignore-scripts --no-audit --no-fund tesseract.js@6.0.1
+          p=tianyan-v03-r16-actual/vendor
+          mkdir -p "$p/core" "$p/lang"
+          cp /tmp/tianyan-r16-wasm/node_modules/tesseract.js/dist/tesseract.min.js "$p/"
+          cp /tmp/tianyan-r16-wasm/node_modules/tesseract.js/dist/worker.min.js "$p/"
+          cp /tmp/tianyan-r16-wasm/node_modules/tesseract.js-core/tesseract-core*.wasm* "$p/core/"
+          cp /usr/share/tesseract-ocr/5/tessdata/{chi_sim,eng}.traineddata "$p/lang/"
+      - name: Actual browser local screenshot OCR acceptance
+        run: /tmp/tianyan-r16-wasm-venv/bin/python tianyan-v03-r16-actual/browser_ocr_acceptance.py
+      - name: Preserve receipt only
+        if: always()
+        run: |
+          p=tianyan-v03-r16-actual/browser-ocr-result.json
+          if [ ! -f "$p" ]; then
+            python3 -c 'import json,os;print(json.dumps({"status":"SETUP_OR_EXECUTION_BLOCKED","run_id":os.getenv("GITHUB_RUN_ID"),"head_sha":os.getenv("GITHUB_SHA"),"real_user_transactions":0},indent=2))' > "$p"
+          fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add "$p"
+          git commit -m '[skip ci] Preserve direct browser OCR receipt'
+          git push origin HEAD:refs/heads/research/tianyan-v03-r16-device-actual-20261227
