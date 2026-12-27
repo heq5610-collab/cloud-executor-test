@@ -1,0 +1,104 @@
+{
+  "base": "97d02c55ef3576e995d2ac5545891a56fa71c6e5",
+  "ref": "research/r36-prepayment-20261227",
+  "branchVsRef": "identical",
+  "branchSearch": [
+    "r37",
+    "37"
+  ],
+  "commitSearch": "R37",
+  "foundBeforeCreation": 0,
+  "limit": "分支名与可检索提交。不能排除未被索引或其他命名的工作。",
+  "sha256Seal": "9a0e7efd90b8fe0f82d795767ada314085ab027a9f3ebc79ddc378ba0471545a",
+  "filesRehashed": 22,
+  "publicRows": 40,
+  "uniquePublicUrls": 36,
+  "synthetic": 199,
+  "rows": 239,
+  "trio": {
+    "n": 63,
+    "exact": 50,
+    "full": 12,
+    "wrong": [
+      [
+        "T3",
+        "入场凭证",
+        "stop",
+        "review"
+      ],
+      [
+        "T9",
+        "公益领养",
+        "caution",
+        "review"
+      ],
+      [
+        "T12",
+        "本地探店",
+        "stop",
+        "caution"
+      ],
+      [
+        "T14",
+        "唱歌房点歌",
+        "caution",
+        "stop"
+      ],
+      [
+        "T15",
+        "群内防骗",
+        "review",
+        "stop"
+      ],
+      [
+        "T23",
+        "配音试读",
+        "caution",
+        "review"
+      ],
+      [
+        "T26",
+        "午后看展",
+        "caution",
+        "stop"
+      ],
+      [
+        "T28",
+        "试穿招募",
+        "stop",
+        "caution"
+      ],
+      [
+        "T50",
+        "公园遛狗",
+        "review",
+        "stop"
+      ],
+      [
+        "T51",
+        "本地探店",
+        "caution",
+        "stop"
+      ],
+      [
+        "T59",
+        "群内防骗",
+        "caution",
+        "stop"
+      ],
+      [
+        "T60",
+        "公园遛狗",
+        "caution",
+        "review"
+      ],
+      [
+        "T63",
+        "午后看展",
+        "stop",
+        "caution"
+      ]
+    ]
+  },
+  "method": "原始清单 22 项及 SHA-256，按 cases 分类，按 id 与 predictions-trio 的 pre.E 对账。未运行旧分类器、未重验历史外链和真机。保留 R16、R23、R28、R30–R36 和母版原状。"
+}
