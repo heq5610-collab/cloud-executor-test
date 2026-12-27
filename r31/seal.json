@@ -1,0 +1,536 @@
+{
+  "status": "PARTIAL_RESEARCH_ONLY",
+  "retained": [
+    "R23",
+    "R28",
+    "R30 structured"
+  ],
+  "base": "d21dcc8c27a1b75b3a0ba631dd7099c1d29c81ca",
+  "branch": "research/r31-layout-20261227",
+  "inputs": {
+    "tianyan-v03-r20/structured.js": "7a1ab2e74b6dfa83d9cae2e026f271cdecd50e6b",
+    "r21/scope.js": "fe32d8b8bd57a93c78a9e54531d7c0abcefbae77",
+    "r22/fusion.js": "e81cae64f27267efaf23318876ad0279a713a2ed",
+    "r23/route.js": "b0e7e2d9dd38d7fd4c8fff5b9f071defad3ef3bd",
+    "r25/state.js": "d51fa22b162da80bcf3b76c269a5424b04f614a9",
+    "r26/state.js": "b282735065d384fef17b00b2a87d21d46b54fb1f",
+    "r27/fields.js": "1077488fbcff470e1a42c82c790d1d77c8cdeda0",
+    "r28/fields.js": "5ebc6c509d3a6ec12b3225d34fb1722f65c20718",
+    "r30/structured.js": "bd8a01041d92a52ca69e8d69465af6279c09893e",
+    "r30/chain-c.js": "3ae225884fb78baee4a2fc2dc7607edb9929dd92"
+  },
+  "files": [
+    {
+      "ref": "b7d2c6e29fd42b15fcf477a494a8b7fa2fee99c2",
+      "path": "r31/layout.js",
+      "blob": "76fc87bc42b8a3974f3a725590eaa92e50d2266f"
+    },
+    {
+      "ref": "97227f602055d6b10600e69fc38c540afa0209e3",
+      "path": "r31/score.js",
+      "blob": "78d5e0de7a8a04db997f1ff638850f4f5bb68b03"
+    },
+    {
+      "ref": "34d6166261d974e8f01b14b77d58ab28991a3b59",
+      "path": "r31/development.js",
+      "blob": "53a7d1e4839a37340703718dc6f278bc6a9075c3"
+    },
+    {
+      "ref": "18b71010cb8e4a53fa614e34c920a095a196c21e",
+      "path": "r31/layout-b.js",
+      "blob": "eb2822b3a2213fadf810503a88d55800f2f1915d"
+    },
+    {
+      "ref": "1d273a72c64257dd872b16a11adebf77bd5fc6d0",
+      "path": "r31/score-b.js",
+      "blob": "f6d38172d6358de830571812be4cd74dbc647a84"
+    },
+    {
+      "ref": "04c1ab87cc845ed103513e331675c8f455aa45c2",
+      "path": "r31/development-b.js",
+      "blob": "74db46997beddf5284a554683229de28db52cc18"
+    },
+    {
+      "ref": "9368376703968e1046596923a96ce56d8a66c17e",
+      "path": "r31/layout-c.js",
+      "blob": "f5adf9262cc8e13ee85a850fc2ac0fe52a83f364"
+    },
+    {
+      "ref": "165b6c0095070a98ea10f4b1bad0aa111b60a91d",
+      "path": "r31/score-c.js",
+      "blob": "c5919f5029e44cd7a1fb62d4062fd7cc09c1861d"
+    },
+    {
+      "ref": "bd5b6e0277e3a73348ce7b39a8feef55faf91d9a",
+      "path": "r31/development-c.js",
+      "blob": "32943129a4772d7a5531228504a949b6211179fa"
+    },
+    {
+      "ref": "3e8ca52c4aaba6aa2adcd0bd4dd382d1eef9afce",
+      "path": "r31/layout-c1.js",
+      "blob": "a64670ed003d9567662521af0ac2294ce59572ca"
+    },
+    {
+      "ref": "6f7af1aa21121183f607ee4aadbee91913b4e2da",
+      "path": "r31/audit.js",
+      "blob": "f1b3fa6fe9aa14c3272e9be2eb06d3fb015e8824"
+    },
+    {
+      "ref": "caedb5e36769ac513792998118e619c5b56a0bdc",
+      "path": "r31/verify.js",
+      "blob": "2171175183918816059b00974dfb4b3d7e6a8ba3"
+    },
+    {
+      "ref": "7f979891677bcf59e97e2f99f831693076f0f9b5",
+      "path": "r31/failure-review.json",
+      "blob": "559b089cf3e05f69be80eaa590462ecf7ccbd6ca"
+    },
+    {
+      "ref": "e84f4979477fdba96aa76aedeb0cbbe08df202ba",
+      "path": "r31/README.md",
+      "blob": "56e728ad6a014df2f766ad5063a40e07300b0ec6"
+    },
+    {
+      "ref": "5a7743daf9635245db0973c17455f45af0a19ce3",
+      "path": "r31/trace-demo.md",
+      "blob": "b0ebee575f26e2acca928df8f38514eb804f2ecc"
+    },
+    {
+      "ref": "be9f19e0280805667d87e238652a63d3dfb4149d",
+      "path": "r31/rows-a-1.json",
+      "blob": "b8003e33adaa1b0a043fe18642d2726f4359fb94"
+    },
+    {
+      "ref": "9938a1402fc50bb1bde3c343e71a82c2c6cff4de",
+      "path": "r31/rows-a-2.json",
+      "blob": "350647aa5ad6e312e1023bff368295adc2316028"
+    },
+    {
+      "ref": "d3c7a5f0655628040bdb1ef44ec7c47621195cee",
+      "path": "r31/rows-a-3.json",
+      "blob": "91c19f34ee8d181a9380d6c113f3d4b5a2b793d6"
+    },
+    {
+      "ref": "dc57ee68b30a5d070fd5b1b69aac8b2a038658f8",
+      "path": "r31/rows-a-4.json",
+      "blob": "20e5eddadb3b354937200cd84f7e90190bbef194"
+    },
+    {
+      "ref": "8bc08ba082f115c91b2b3887ea4856992a745380",
+      "path": "r31/summary-a.json",
+      "blob": "708a95f698c2090811f8a61f838f22ff53970ebe"
+    },
+    {
+      "ref": "bd34fcb35b17816735904f46d9a48ad104901003",
+      "path": "r31/rows-b-1.json",
+      "blob": "af1f209430612b92a0ef5708649c3115784b2129"
+    },
+    {
+      "ref": "bfc7c2f52a8876b57d5504a026fe9a1e4fc3be29",
+      "path": "r31/rows-b-2.json",
+      "blob": "000304c1d0dde2e40e155fa6c4f26002c94d7757"
+    },
+    {
+      "ref": "b878a0fccadac97595aeb38febaf299a3aafaf26",
+      "path": "r31/rows-b-3.json",
+      "blob": "05df7e593730f1d7803447aa9d7e67f22b262472"
+    },
+    {
+      "ref": "580700dcef0a5036b455cd0945c4734bf06f755d",
+      "path": "r31/summary-b.json",
+      "blob": "f5986bd8ed9644c5d337648327da12585bb8aaec"
+    },
+    {
+      "ref": "d38e21c33435c0e778fe0d4921a6ef9edb4d7574",
+      "path": "r31/rows-c-1.json",
+      "blob": "595c42f84f67b19bd2768f0770a9859da77f76b9"
+    },
+    {
+      "ref": "92ffa1120564e1e7e51b4b7c1a54a8e89115d8a8",
+      "path": "r31/rows-c-2.json",
+      "blob": "91fd07ec8943dba490b2ab5f73d31d48c2e53c17"
+    },
+    {
+      "ref": "7694ee10ffbe2cd7111ea7c05a52782c472be779",
+      "path": "r31/summary-c.json",
+      "blob": "5b6ce8d82875d47d543593e676ecdb2b876175d3"
+    }
+  ],
+  "rounds": [
+    {
+      "name": "A",
+      "model": "R31",
+      "source": {
+        "ref": "d8b3678cfeeb4e0185e6fc6b6b9418e5233a203e",
+        "path": "r31-blind/holdout.json",
+        "blob": "d60e832d58b58698836249c5351192bf38712adf"
+      },
+      "rows": [
+        "r31/rows-a-1.json",
+        "r31/rows-a-2.json",
+        "r31/rows-a-3.json",
+        "r31/rows-a-4.json"
+      ],
+      "summary": "r31/summary-a.json",
+      "audit": {
+        "result": {
+          "n": 96,
+          "tp": 826,
+          "gold": 1344,
+          "predicted": 1087,
+          "wrongDoc": 191,
+          "badOffsets": 0,
+          "exact": 17,
+          "correct": 47,
+          "falseLink": 0,
+          "missedConflict": 13,
+          "matchedPairs": 12,
+          "docMistakePages": 30
+        },
+        "byDocs": {
+          "1": {
+            "pages": 60,
+            "correct": 31,
+            "linked": 3,
+            "falseLink": 0,
+            "wrongDoc": 6
+          },
+          "2": {
+            "pages": 36,
+            "correct": 16,
+            "linked": 0,
+            "falseLink": 0,
+            "wrongDoc": 185
+          }
+        }
+      },
+      "frozen": "97227f602055d6b10600e69fc38c540afa0209e3",
+      "dedup": [
+        96,
+        96,
+        0,
+        48,
+        96
+      ],
+      "paired": {
+        "R30C": {
+          "pairs": 48,
+          "correct": 34,
+          "both": 5,
+          "changes": 48,
+          "missedChanges": 40,
+          "spurious": 0,
+          "channelFlips": 0
+        },
+        "R31": {
+          "pairs": 48,
+          "correct": 47,
+          "both": 12,
+          "changes": 48,
+          "missedChanges": 29,
+          "spurious": 0,
+          "channelFlips": 0
+        }
+      },
+      "metrics": {
+        "n": 96,
+        "unsafe": 0,
+        "drift": 0,
+        "badOffsets": 0,
+        "wrongDoc": 191,
+        "falseLink": 0,
+        "missedConflict": 13,
+        "leaks": 0,
+        "exact": 17,
+        "tp": 826,
+        "gold": 1344,
+        "predicted": 1087
+      },
+      "matrix": {
+        "LINKED>PARTIAL": 20,
+        "CONFLICT>PARTIAL": 13,
+        "CONFLICT>CONFLICT": 11,
+        "LINKED>LINKED": 3,
+        "NONE>PARTIAL": 14,
+        "NONE>NONE": 10,
+        "PARTIAL>PARTIAL": 23,
+        "LINKED>CONFLICT": 1,
+        "PARTIAL>CONFLICT": 1
+      }
+    },
+    {
+      "name": "B",
+      "model": "R31B",
+      "source": {
+        "ref": "61592d8a5cf7b1cd0a400ad505e30c945751d2d1",
+        "path": "r31b-blind/holdout.json",
+        "blob": "5b232ea02b7defef8620914adda76a0d93fc4180"
+      },
+      "rows": [
+        "r31/rows-b-1.json",
+        "r31/rows-b-2.json",
+        "r31/rows-b-3.json"
+      ],
+      "summary": "r31/summary-b.json",
+      "audit": {
+        "result": {
+          "n": 96,
+          "tp": 1572,
+          "gold": 1622,
+          "predicted": 1603,
+          "wrongDoc": 28,
+          "badOffsets": 0,
+          "exact": 79,
+          "correct": 80,
+          "falseLink": 0,
+          "missedConflict": 5,
+          "matchedPairs": 38,
+          "docMistakePages": 2
+        },
+        "byDocs": {
+          "1": {
+            "pages": 32,
+            "correct": 28,
+            "linked": 12,
+            "falseLink": 0,
+            "wrongDoc": 0
+          },
+          "2": {
+            "pages": 56,
+            "correct": 46,
+            "linked": 16,
+            "falseLink": 0,
+            "wrongDoc": 28
+          },
+          "3": {
+            "pages": 8,
+            "correct": 6,
+            "linked": 0,
+            "falseLink": 0,
+            "wrongDoc": 0
+          }
+        }
+      },
+      "frozen": "1d273a72c64257dd872b16a11adebf77bd5fc6d0",
+      "dedup": [
+        96,
+        96,
+        0,
+        48,
+        96
+      ],
+      "paired": {
+        "R30C": {
+          "pairs": 48,
+          "correct": 34,
+          "both": 10,
+          "changes": 32,
+          "missedChanges": 27,
+          "spurious": 0,
+          "channelFlips": 0
+        },
+        "R31A": {
+          "pairs": 48,
+          "correct": 49,
+          "both": 19,
+          "changes": 32,
+          "missedChanges": 20,
+          "spurious": 0,
+          "channelFlips": 0
+        },
+        "R31B": {
+          "pairs": 48,
+          "correct": 80,
+          "both": 38,
+          "changes": 32,
+          "missedChanges": 6,
+          "spurious": 0,
+          "channelFlips": 0
+        }
+      },
+      "metrics": {
+        "n": 96,
+        "unsafe": 0,
+        "drift": 0,
+        "badOffsets": 0,
+        "wrongDoc": 28,
+        "falseLink": 0,
+        "missedConflict": 5,
+        "leaks": 0,
+        "exact": 79,
+        "tp": 1572,
+        "gold": 1622,
+        "predicted": 1603
+      },
+      "matrix": {
+        "PARTIAL>PARTIAL": 19,
+        "LINKED>LINKED": 28,
+        "CONFLICT>CONFLICT": 19,
+        "NONE>NONE": 14,
+        "CONFLICT>PARTIAL": 5,
+        "LINKED>PARTIAL": 6,
+        "PARTIAL>CONFLICT": 3,
+        "NONE>PARTIAL": 2
+      }
+    },
+    {
+      "name": "C",
+      "model": "R31C",
+      "source": {
+        "ref": "033cc893cdd6bb8647af2c4c5fa23c9f7ac09326",
+        "path": "r31c-blind/holdout.json",
+        "blob": "2b4d4c266d925a921da47031d5c6e7b9bd6b17a3"
+      },
+      "rows": [
+        "r31/rows-c-1.json",
+        "r31/rows-c-2.json"
+      ],
+      "summary": "r31/summary-c.json",
+      "audit": {
+        "result": {
+          "n": 48,
+          "tp": 1014,
+          "gold": 1014,
+          "predicted": 1014,
+          "wrongDoc": 0,
+          "badOffsets": 0,
+          "exact": 48,
+          "correct": 48,
+          "falseLink": 0,
+          "missedConflict": 0,
+          "matchedPairs": 24,
+          "docMistakePages": 0
+        },
+        "byDocs": {
+          "2": {
+            "pages": 32,
+            "correct": 32,
+            "linked": 8,
+            "falseLink": 0,
+            "wrongDoc": 0
+          },
+          "3": {
+            "pages": 16,
+            "correct": 16,
+            "linked": 4,
+            "falseLink": 0,
+            "wrongDoc": 0
+          }
+        }
+      },
+      "frozen": "165b6c0095070a98ea10f4b1bad0aa111b60a91d",
+      "dedup": [
+        48,
+        48,
+        0,
+        24,
+        48
+      ],
+      "paired": {
+        "R30C": {
+          "pairs": 24,
+          "correct": 21,
+          "both": 9,
+          "changes": 12,
+          "missedChanges": 11,
+          "spurious": 0,
+          "channelFlips": 0
+        },
+        "R31B": {
+          "pairs": 24,
+          "correct": 48,
+          "both": 24,
+          "changes": 12,
+          "missedChanges": 0,
+          "spurious": 0,
+          "channelFlips": 0
+        },
+        "R31C": {
+          "pairs": 24,
+          "correct": 48,
+          "both": 24,
+          "changes": 12,
+          "missedChanges": 0,
+          "spurious": 0,
+          "channelFlips": 0
+        }
+      },
+      "metrics": {
+        "n": 48,
+        "unsafe": 0,
+        "drift": 0,
+        "badOffsets": 0,
+        "wrongDoc": 0,
+        "falseLink": 0,
+        "missedConflict": 0,
+        "leaks": 0,
+        "exact": 48,
+        "tp": 1014,
+        "gold": 1014,
+        "predicted": 1014
+      },
+      "matrix": {
+        "PARTIAL>PARTIAL": 14,
+        "LINKED>LINKED": 12,
+        "NONE>NONE": 8,
+        "CONFLICT>CONFLICT": 14
+      }
+    }
+  ],
+  "priorCount": 1876,
+  "dedup": "NFKC and whitespace removal. [count,unique,overlap,pairs,validSpanBounds]. Templates repeat; do not pool.",
+  "focus": {
+    "documents": 112,
+    "pre": 56,
+    "history": 28,
+    "post": 28,
+    "headerOrTimingMismatches": 0,
+    "limitations": "Strong explicit headings and timing labels. Both B and C perfect here. No generalization claim."
+  },
+  "development": {
+    "A": 40,
+    "B": 44,
+    "C": 52,
+    "failuresOnly": {
+      "purpose": "Disclosed failures only. Do not count in independent comparisons. Same R28 channel from the archive, no baseline rerun.",
+      "n": 20,
+      "correctProofB": 4,
+      "correctProofC": 15,
+      "exactB": 3,
+      "exactC": 18,
+      "unresolved": [
+        "B008-CR",
+        "B012-CO",
+        "B012-CR",
+        "B018-CO",
+        "B032-CO",
+        "B042-CR"
+      ]
+    },
+    "c1": [
+      {
+        "id": "B012-CO",
+        "y": "CONFLICT",
+        "observed": "CONFLICT",
+        "tp": 12,
+        "gold": 12,
+        "predicted": 12
+      },
+      {
+        "id": "B012-CR",
+        "y": "LINKED",
+        "observed": "LINKED",
+        "tp": 12,
+        "gold": 12,
+        "predicted": 12
+      }
+    ],
+    "unresolved": [
+      "B008-CR",
+      "B018-CO",
+      "B032-CO",
+      "B042-CR"
+    ]
+  },
+  "next": "Resolve multi-document conflict semantics separately. Keep R30 unchanged. No retesting successful sets. Never auto-clear."
+}
