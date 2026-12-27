@@ -1,0 +1,37 @@
+{
+  "project": "天眼·反诈",
+  "version": "V0.3-R37.1",
+  "asOf": "2026-12-27 Asia/Shanghai",
+  "status": "PARTIAL_SEALED_RESEARCH_ONLY",
+  "repository": "heq5610-collab/cloud-executor-test",
+  "branch": "research/r37-payee-20261227",
+  "parentSeal": "97d02c55ef3576e995d2ac5545891a56fa71c6e5",
+  "entryPoint": "读取独立研究分支当前头 SHA，固定该 SHA 的 r37/seal.json。核对与上一份 contentRef 的差异应只有新增 r37/seal.json。若分支后续前移，按历史对象独立比较。Git 提交不能在自身文件内可靠记录自身 SHA。",
+  "inputs": [
+    "r37/README.md",
+    "r37/evidence.json",
+    "r37/controls-open.json",
+    "r37/results-1.json",
+    "r37/timing.json",
+    "r37/cross-audit.json",
+    "r37/ui-check.json"
+  ],
+  "preserve": [
+    "R16真机OCR",
+    "R23原候选",
+    "R28字段隔离",
+    "R30至R32授权证据核查",
+    "R33至R36被动识别",
+    "全部盲测历史预测、标签与失败记录",
+    "母版、生产入口及自动任务"
+  ],
+  "priority": [
+    "限定两条投诉，优先寻找同笔交易的公开脱敏商户字段、时间与商品，查同版本会员服务主体并独立核对应用备案和变更。没有则UNKNOWN。",
+    "按原订单、第三方、支付渠道、最终收款、网站主机分别建边。排除滚动摘要和同稿转载。",
+    "新研究优先处理先凑整才能退款、代收、假反诈、‘要不要’误分、对公伪装。搜集有非空入口的正常业务短信或公开邀请作对照。",
+    "先冻结候选和分母再用全新题验证，拒判保留在风险漏报中，不能以矫正样例回填成绩。"
+  ],
+  "limits": "仅免费公开被动渠道。不得访问涉事站、探测、联系、注册、安装、付款、披露隐私或改变仓库设置、手机正式入口、母版。未创建自动任务。",
+  "accepted": false,
+  "deployed": false
+}
