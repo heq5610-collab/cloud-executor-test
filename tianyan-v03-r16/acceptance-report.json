@@ -1,0 +1,185 @@
+{
+  "version": "天眼·反诈 V0.3-R16",
+  "date": "2026-12-27",
+  "status": "PARTIAL_PASS_TEXT_EXTRACTION_STRUCTURAL; DEVICE_OCR_BLOCKED",
+  "parent": "cfcb703c4ff63eefecec12eb4d15a7dfcea0ef9b",
+  "parent_files": [
+    {
+      "file": "audit-seal.json",
+      "blob": "96acae3d274ef0e180bc4c860c5c2577cf0ff27d",
+      "sha256": "e374dfed7a36975893a572f3f0f05b0ff7de07e5d25e9dd84f0d532e8b839bd5"
+    },
+    {
+      "file": "acceptance-report.json",
+      "blob": "b7cd32b1bf5c5da88c283fe0b52e07760b0e1769",
+      "sha256": "997153c4e290edf2534015c53e0c4122dbadf395fe2a598d04e25b19433464be"
+    },
+    {
+      "file": "tianyan-r15-offline.html",
+      "blob": "f997082427c5889ebceb84ca89a73d531116ea6f",
+      "sha256": "806e3120854c7108cf1a429438e40411defc4afed699ffd203968792b3513504"
+    }
+  ],
+  "prototype": {
+    "commit": "3f2a0eea8db851c7179e568dafce158dd854bc6f",
+    "path": "tianyan-v03-r16/tianyan-r16-offline.html",
+    "blob": "60d28dd3350034d5b779f55f1f3778d13f2a4e95",
+    "sha256": "5b4950cb0502e2c3c312623fbb571b4cb924e1cac9dfb871b69ffa48c2c8711a",
+    "exact_readback": true,
+    "bytes": 33314,
+    "old_R15_full_script_exact": true
+  },
+  "official_references": [
+    {
+      "url": "https://developer.chrome.com/docs/capabilities/shape-detection",
+      "scope": "TextDetector platform dependent; may return no recognized text; capability not guaranteed"
+    },
+    {
+      "url": "https://support.apple.com/zh-cn/120004",
+      "scope": "iPhone/iPad Live Text copy recognized image text; device/language availability variable, not validated here"
+    }
+  ],
+  "actual_checks": {
+    "tests": [
+      {
+        "name": "explicit labelled roles separated",
+        "pass": true
+      },
+      {
+        "name": "private payee suppressed",
+        "pass": true
+      },
+      {
+        "name": "payment channel not receiver",
+        "pass": true
+      },
+      {
+        "name": "authorization presence not verification",
+        "pass": true
+      },
+      {
+        "name": "summary omits private strings and original company names",
+        "pass": true
+      },
+      {
+        "name": "privacy flags phone URL number",
+        "pass": true
+      },
+      {
+        "name": "same-role conflict preserved",
+        "pass": true
+      },
+      {
+        "name": "dedupe identical field",
+        "pass": true
+      },
+      {
+        "name": "no inference on unlabeled or brand name",
+        "pass": true
+      },
+      {
+        "name": "no merge affiliates",
+        "pass": true
+      },
+      {
+        "name": "control characters rejected",
+        "pass": true
+      },
+      {
+        "name": "invalid code rejected",
+        "pass": true
+      },
+      {
+        "name": "valid code unbound and not exported",
+        "pass": true
+      },
+      {
+        "name": "empty fails unknown",
+        "pass": true
+      },
+      {
+        "name": "oversize fails unknown",
+        "pass": true
+      },
+      {
+        "name": "missing native OCR fails closed",
+        "pass": true
+      },
+      {
+        "name": "connected device refuses OCR",
+        "pass": true
+      },
+      {
+        "name": "nonconfirmed device refuses OCR",
+        "pass": true
+      },
+      {
+        "name": "capability not success",
+        "pass": true
+      },
+      {
+        "name": "original R15 runtime preserved",
+        "pass": true
+      },
+      {
+        "name": "no network sources",
+        "pass": true
+      },
+      {
+        "name": "no raw innerHTML storage or network",
+        "pass": true
+      },
+      {
+        "name": "no actual OCR data reconstructed on failure",
+        "pass": true
+      },
+      {
+        "name": "initial R16 unknown",
+        "pass": true
+      },
+      {
+        "name": "mock text extraction and raw input cleared",
+        "pass": true
+      },
+      {
+        "name": "change invalidates",
+        "pass": true
+      },
+      {
+        "name": "mock absent API no recognition",
+        "pass": true
+      },
+      {
+        "name": "parent reset clears R16",
+        "pass": true
+      }
+    ],
+    "total": 28,
+    "passed": 28,
+    "initial_mock_failure_corrected": true,
+    "model_blind_tests": 0,
+    "real_user_screenshot_count": 0,
+    "actual_browser_rendered": false,
+    "actual_iOS_verified": false,
+    "actual_ocr_executions": 0,
+    "actual_WebCrypto_file_test": false
+  },
+  "changes": [
+    "separate text candidate extraction and risk gate; no automatic pass or role assignment",
+    "only explicit labelled corporate fields, validated-format enterprise codes, channel labels, presence-only terms",
+    "unlabelled, personal, ambiguous or conflicted fields not auto assigned; output counts and coverage only in copyable summary",
+    "native local OCR attempt only with explicit device offline confirmation, browser offline indicator, supported native APIs, local image limit; no remote OCR, no QR, conservative failure",
+    "manual redacted text entry fallback; input text cleared after processing; file references cleared on completion; no secure-memory-erasure claim",
+    "same R15 full script preserved and no network/storage APIs added"
+  ],
+  "limitations": [
+    "executor startup failed explicitly; real browser, smartphone, native OCR and hashing cannot be verified",
+    "device TextDetector may be unavailable or return only boxes; offline indicator not proof of native service privacy",
+    "no actual image OCR or OCR accuracy; only synthetic parser structure and simulated DOM tests, not dataset samples",
+    "parser accepts labelled full company names; aliases, crossline and unlabelled roles are rejected or unknown; no semantic OCR correction",
+    "regex flags are incomplete and cannot guarantee all personal info detection; original screenshots are not automatically image-redacted; user must pre-redact, local candidate view may show corporate names/codes; copy output contains no raw values",
+    "manual timestamps and claims not independent evidence; no screenshot or identity proof promoted to risk module"
+  ],
+  "constraints": "No paid services, no contact, registration, payment, workflow, mother version changes, real target visits, external OCR or data submission. Existing GitHub research branch only.",
+  "next": "Real browser and iPhone offline feature/digest/render tests when available or user-approved device run, then use authorized existing redacted screenshots; no new transactions."
+}
