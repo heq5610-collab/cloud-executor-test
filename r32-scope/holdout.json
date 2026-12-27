@@ -1,0 +1,436 @@
+{
+  "cases": [
+    {
+      "id": "S01-CONTROL",
+      "pair": "S01",
+      "arm": "CONTROL",
+      "lang": "zh",
+      "group": "revocation_renewal",
+      "text": "订单号：OR418271\n合同主体：棠栖瓷坊\n收款方：沅岬结算所\n费用名称：釉样试烧费\n支付渠道：银行转账\n付款前核验日期：2024-01-24\n\n书面授权书 1\n文件编号：MD318021\n授权方：棠栖瓷坊\n被授权收款人：沅岬结算所\n授权订单号：OR418271\n费用名称：釉样试烧费\n生效日期：2024-01-01\n到期日期：2024-01-28\n授权方签署状态：已签署\n付款前已展示：是\n展示日期：2024-01-07\n撤销日期：2024-01-11\n\n书面授权书 2\n文件编号：MD840263\n重新授权所对应的原文件编号：MD318021\n授权方：棠栖瓷坊\n被授权收款人：沅岬结算所\n授权订单号：OR418271\n费用名称：釉样试烧费\n生效日期：2024-01-11\n到期日期：2024-01-27\n授权方签署状态：已签署\n付款前已展示：是\n展示日期：2024-01-18\n撤销状态：未撤销",
+      "shouldLink": false
+    },
+    {
+      "id": "S01-CROSS",
+      "pair": "S01",
+      "arm": "CROSS",
+      "lang": "zh",
+      "group": "revocation_renewal",
+      "text": "订单号：OR418271\n合同主体：棠栖瓷坊\n收款方：沅岬结算所\n费用名称：釉样试烧费\n支付渠道：银行转账\n付款前核验日期：2024-01-24\n\n书面授权书 1\n文件编号：MD318021\n授权方：棠栖瓷坊\n被授权收款人：沅岬结算所\n授权订单号：OR418271\n费用名称：釉样试烧费\n生效日期：2024-01-01\n到期日期：2024-01-28\n授权方签署状态：已签署\n付款前已展示：是\n展示日期：2024-01-07\n撤销日期：2024-01-11\n\n书面授权书 2\n文件编号：MD840263\n重新授权所对应的原文件编号：MD318021\n授权方：棠栖瓷坊\n被授权收款人：沅岬结算所\n授权订单号：OR418271\n费用名称：釉样试烧费\n生效日期：2024-01-15\n到期日期：2024-01-27\n授权方签署状态：已签署\n付款前已展示：是\n展示日期：2024-01-18\n撤销状态：未撤销",
+      "shouldLink": true
+    },
+    {
+      "id": "S02-CONTROL",
+      "pair": "S02",
+      "arm": "CONTROL",
+      "lang": "zh",
+      "group": "revocation_renewal",
+      "text": "订单号：OR418408\n费用名称：展台拆装费\n合同主体：栎游展具社\n支付渠道：银行卡\n收款方：岩楫代收行\n付款前核验日期：2024-02-25\n\n书面授权书 1\n文件编号：MD318272\n授权订单号：OR418408\n费用名称：展台拆装费\n授权方：栎游展具社\n被授权收款人：岩楫代收行\n授权方签署状态：已签署\n生效日期：2024-02-02\n到期日期：2024-02-28\n展示日期：2024-02-08\n付款前已展示：是\n撤销日期：2024-02-12\n\n书面授权书 2\n文件编号：MD840400\n重新授权所对应的原文件编号：MD318272\n授权订单号：OR418408\n费用名称：展台拆装费\n授权方：栎游展具社\n被授权收款人：岩楫代收行\n授权方签署状态：已签署\n生效日期：2024-02-16\n到期日期：2024-02-27\n展示日期：2024-02-19\n付款前已展示：是\n撤销状态：未撤销",
+      "shouldLink": true
+    },
+    {
+      "id": "S02-CROSS",
+      "pair": "S02",
+      "arm": "CROSS",
+      "lang": "zh",
+      "group": "revocation_renewal",
+      "text": "订单号：OR418408\n费用名称：展台拆装费\n合同主体：栎游展具社\n支付渠道：银行卡\n收款方：岩楫代收行\n付款前核验日期：2024-02-25\n\n书面授权书 1\n文件编号：MD318272\n授权订单号：OR418408\n费用名称：展台拆装费\n授权方：栎游展具社\n被授权收款人：岩楫代收行\n授权方签署状态：已签署\n生效日期：2024-02-02\n到期日期：2024-02-28\n展示日期：2024-02-08\n付款前已展示：是\n撤销日期：2024-02-12\n\n书面授权书 2\n文件编号：MD840400\n重新授权所对应的原文件编号：MD318272\n授权订单号：OR418408\n费用名称：展台拆装费\n授权方：栎游展具社\n被授权收款人：岩楫代收行\n授权方签署状态：已签署\n生效日期：2024-02-11\n到期日期：2024-02-27\n展示日期：2024-02-19\n付款前已展示：是\n撤销状态：未撤销",
+      "shouldLink": false
+    },
+    {
+      "id": "S03-CONTROL",
+      "pair": "S03",
+      "arm": "CONTROL",
+      "lang": "zh",
+      "group": "revocation_renewal",
+      "text": "订单号：OR418545\n合同主体：霁桐缝纫社\n费用名称：布样打版费\n收款方：鹤湾结算行\n付款前核验日期：2024-03-26\n支付渠道：网银转账\n\n书面授权书 1\n文件编号：MD318523\n授权方：霁桐缝纫社\n授权订单号：OR418545\n被授权收款人：鹤湾结算行\n费用名称：布样打版费\n授权方签署状态：已签署\n生效日期：2024-03-03\n到期日期：2024-03-28\n付款前已展示：是\n展示日期：2024-03-07\n撤销日期：2024-03-13\n\n书面授权书 2\n文件编号：MD840537\n重新授权所对应的原文件编号：MD318523\n授权方：霁桐缝纫社\n授权订单号：OR418545\n被授权收款人：鹤湾结算行\n费用名称：布样打版费\n授权方签署状态：已签署\n生效日期：2024-03-17\n到期日期：2024-03-27\n付款前已展示：是\n展示日期：2024-03-20\n撤销状态：未撤销",
+      "shouldLink": true
+    },
+    {
+      "id": "S03-CROSS",
+      "pair": "S03",
+      "arm": "CROSS",
+      "lang": "zh",
+      "group": "revocation_renewal",
+      "text": "订单号：OR418545\n合同主体：霁桐缝纫社\n费用名称：布样打版费\n收款方：鹤湾结算行\n付款前核验日期：2024-03-26\n支付渠道：网银转账\n\n书面授权书 1\n文件编号：MD318523\n授权方：霁桐缝纫社\n授权订单号：OR418545\n被授权收款人：鹤湾结算行\n费用名称：布样打版费\n授权方签署状态：已签署\n生效日期：2024-03-03\n到期日期：2024-03-28\n付款前已展示：是\n展示日期：2024-03-07\n撤销日期：2024-03-13\n\n书面授权书 2\n文件编号：MD840537\n重新授权所对应的原文件编号：MD318523\n授权方：霁桐缝纫社\n授权订单号：OR418545\n被授权收款人：鹤湾结算行\n费用名称：布样打版费\n授权方签署状态：已签署\n生效日期：2024-03-13\n到期日期：2024-03-27\n付款前已展示：是\n展示日期：2024-03-20\n撤销状态：未撤销",
+      "shouldLink": false
+    },
+    {
+      "id": "S04-CONTROL",
+      "pair": "S04",
+      "arm": "CONTROL",
+      "lang": "en",
+      "group": "revocation_renewal",
+      "text": "Order ID: OR418682\nContract party: Quillmoss Glass\nPayee: Finchrift Billing\nFee name: Glass etching fee\nPayment channel: Bank transfer\nPrepayment review date: 2024-04-24\n\nWritten mandate 1\nDocument ID: MD318774\nGrantor: Quillmoss Glass\nAuthorized recipient: Finchrift Billing\nAuthorized order ID: OR418682\nFee name: Glass etching fee\nEffective date: 2024-04-01\nExpiry date: 2024-04-28\nGrantor signature: Signed\nShown before payment: Yes\nSeen date: 2024-04-08\nRevocation date: 2024-04-11\n\nWritten mandate 2\nDocument ID: MD840674\nRenewal of document ID: MD318774\nGrantor: Quillmoss Glass\nAuthorized recipient: Finchrift Billing\nAuthorized order ID: OR418682\nFee name: Glass etching fee\nEffective date: 2024-04-15\nExpiry date: 2024-04-27\nGrantor signature: Signed\nShown before payment: Yes\nSeen date: 2024-04-18\nRevocation status: Not revoked",
+      "shouldLink": true
+    },
+    {
+      "id": "S04-CROSS",
+      "pair": "S04",
+      "arm": "CROSS",
+      "lang": "en",
+      "group": "revocation_renewal",
+      "text": "Order ID: OR418682\nContract party: Quillmoss Glass\nPayee: Finchrift Billing\nFee name: Glass etching fee\nPayment channel: Bank transfer\nPrepayment review date: 2024-04-24\n\nWritten mandate 1\nDocument ID: MD318774\nGrantor: Quillmoss Glass\nAuthorized recipient: Finchrift Billing\nAuthorized order ID: OR418682\nFee name: Glass etching fee\nEffective date: 2024-04-01\nExpiry date: 2024-04-28\nGrantor signature: Signed\nShown before payment: Yes\nSeen date: 2024-04-08\nRevocation date: 2024-04-11\n\nWritten mandate 2\nDocument ID: MD840674\nRenewal of document ID: MD318774\nGrantor: Quillmoss Glass\nAuthorized recipient: Finchrift Billing\nAuthorized order ID: OR418682\nFee name: Glass etching fee\nEffective date: 2024-04-10\nExpiry date: 2024-04-27\nGrantor signature: Signed\nShown before payment: Yes\nSeen date: 2024-04-18\nRevocation status: Not revoked",
+      "shouldLink": false
+    },
+    {
+      "id": "S05-CONTROL",
+      "pair": "S05",
+      "arm": "CONTROL",
+      "lang": "en",
+      "group": "revocation_renewal",
+      "text": "Order ID: OR418819\nFee name: Plate proofing fee\nContract party: Cobblefern Editions\nPayment channel: Debit card\nPayee: Umberpeak Receipts\nPrepayment review date: 2024-05-25\n\nWritten mandate 1\nDocument ID: MD319025\nAuthorized order ID: OR418819\nFee name: Plate proofing fee\nGrantor: Cobblefern Editions\nAuthorized recipient: Umberpeak Receipts\nGrantor signature: Signed\nEffective date: 2024-05-02\nExpiry date: 2024-05-28\nSeen date: 2024-05-07\nShown before payment: Yes\nRevocation date: 2024-05-12\n\nWritten mandate 2\nDocument ID: MD840811\nRenewal of document ID: MD319025\nAuthorized order ID: OR418819\nFee name: Plate proofing fee\nGrantor: Cobblefern Editions\nAuthorized recipient: Umberpeak Receipts\nGrantor signature: Signed\nEffective date: 2024-05-12\nExpiry date: 2024-05-27\nSeen date: 2024-05-19\nShown before payment: Yes\nRevocation status: Not revoked",
+      "shouldLink": false
+    },
+    {
+      "id": "S05-CROSS",
+      "pair": "S05",
+      "arm": "CROSS",
+      "lang": "en",
+      "group": "revocation_renewal",
+      "text": "Order ID: OR418819\nFee name: Plate proofing fee\nContract party: Cobblefern Editions\nPayment channel: Debit card\nPayee: Umberpeak Receipts\nPrepayment review date: 2024-05-25\n\nWritten mandate 1\nDocument ID: MD319025\nAuthorized order ID: OR418819\nFee name: Plate proofing fee\nGrantor: Cobblefern Editions\nAuthorized recipient: Umberpeak Receipts\nGrantor signature: Signed\nEffective date: 2024-05-02\nExpiry date: 2024-05-28\nSeen date: 2024-05-07\nShown before payment: Yes\nRevocation date: 2024-05-12\n\nWritten mandate 2\nDocument ID: MD840811\nRenewal of document ID: MD319025\nAuthorized order ID: OR418819\nFee name: Plate proofing fee\nGrantor: Cobblefern Editions\nAuthorized recipient: Umberpeak Receipts\nGrantor signature: Signed\nEffective date: 2024-05-16\nExpiry date: 2024-05-27\nSeen date: 2024-05-19\nShown before payment: Yes\nRevocation status: Not revoked",
+      "shouldLink": true
+    },
+    {
+      "id": "S06-CONTROL",
+      "pair": "S06",
+      "arm": "CONTROL",
+      "lang": "en",
+      "group": "revocation_renewal",
+      "text": "Order ID: OR418956\nContract party: Runnelark Mapping\nFee name: Survey indexing fee\nPayee: Cairnpetal Collections\nPrepayment review date: 2024-06-26\nPayment channel: Online banking\n\nWritten mandate 1\nDocument ID: MD319276\nGrantor: Runnelark Mapping\nAuthorized order ID: OR418956\nAuthorized recipient: Cairnpetal Collections\nFee name: Survey indexing fee\nGrantor signature: Signed\nEffective date: 2024-06-03\nExpiry date: 2024-06-28\nShown before payment: Yes\nSeen date: 2024-06-08\nRevocation date: 2024-06-13\n\nWritten mandate 2\nDocument ID: MD840948\nRenewal of document ID: MD319276\nGrantor: Runnelark Mapping\nAuthorized order ID: OR418956\nAuthorized recipient: Cairnpetal Collections\nFee name: Survey indexing fee\nGrantor signature: Signed\nEffective date: 2024-06-12\nExpiry date: 2024-06-27\nShown before payment: Yes\nSeen date: 2024-06-20\nRevocation status: Not revoked",
+      "shouldLink": false
+    },
+    {
+      "id": "S06-CROSS",
+      "pair": "S06",
+      "arm": "CROSS",
+      "lang": "en",
+      "group": "revocation_renewal",
+      "text": "Order ID: OR418956\nContract party: Runnelark Mapping\nFee name: Survey indexing fee\nPayee: Cairnpetal Collections\nPrepayment review date: 2024-06-26\nPayment channel: Online banking\n\nWritten mandate 1\nDocument ID: MD319276\nGrantor: Runnelark Mapping\nAuthorized order ID: OR418956\nAuthorized recipient: Cairnpetal Collections\nFee name: Survey indexing fee\nGrantor signature: Signed\nEffective date: 2024-06-03\nExpiry date: 2024-06-28\nShown before payment: Yes\nSeen date: 2024-06-08\nRevocation date: 2024-06-13\n\nWritten mandate 2\nDocument ID: MD840948\nRenewal of document ID: MD319276\nGrantor: Runnelark Mapping\nAuthorized order ID: OR418956\nAuthorized recipient: Cairnpetal Collections\nFee name: Survey indexing fee\nGrantor signature: Signed\nEffective date: 2024-06-17\nExpiry date: 2024-06-27\nShown before payment: Yes\nSeen date: 2024-06-20\nRevocation status: Not revoked",
+      "shouldLink": true
+    },
+    {
+      "id": "S07-CONTROL",
+      "pair": "S07",
+      "arm": "CONTROL",
+      "lang": "zh",
+      "group": "other_order",
+      "text": "订单号：OR419093\n费用名称：琴弓修复费\n合同主体：弦鹿乐器行\n支付渠道：网银转账\n收款方：橘溪代收社\n付款前核验日期：2024-07-24\n\n书面授权书 1\n文件编号：MD841085\n授权订单号：OR772801\n费用名称：琴弓修复费\n授权方：弦鹿乐器行\n被授权收款人：棱竹结算所\n授权方签署状态：已签署\n生效日期：2024-07-04\n到期日期：2024-07-27\n展示日期：2024-07-18\n付款前已展示：是\n撤销状态：未撤销\n\n书面授权书 2\n文件编号：MD319527\n授权订单号：OR419093\n费用名称：琴弓修复费\n授权方：弦鹿乐器行\n被授权收款人：橘溪代收社\n授权方签署状态：已签署\n生效日期：2024-07-01\n到期日期：2024-07-28\n展示日期：2024-07-07\n付款前已展示：是\n撤销状态：未撤销",
+      "shouldLink": true
+    },
+    {
+      "id": "S07-CROSS",
+      "pair": "S07",
+      "arm": "CROSS",
+      "lang": "zh",
+      "group": "other_order",
+      "text": "订单号：OR419093\n费用名称：琴弓修复费\n合同主体：弦鹿乐器行\n支付渠道：网银转账\n收款方：橘溪代收社\n付款前核验日期：2024-07-24\n\n书面授权书 1\n文件编号：MD841085\n授权订单号：OR419093\n费用名称：琴弓修复费\n授权方：弦鹿乐器行\n被授权收款人：棱竹结算所\n授权方签署状态：已签署\n生效日期：2024-07-04\n到期日期：2024-07-27\n展示日期：2024-07-18\n付款前已展示：是\n撤销状态：未撤销\n\n书面授权书 2\n文件编号：MD319527\n授权订单号：OR419093\n费用名称：琴弓修复费\n授权方：弦鹿乐器行\n被授权收款人：橘溪代收社\n授权方签署状态：已签署\n生效日期：2024-07-01\n到期日期：2024-07-28\n展示日期：2024-07-07\n付款前已展示：是\n撤销状态：未撤销",
+      "shouldLink": false
+    },
+    {
+      "id": "S08-CONTROL",
+      "pair": "S08",
+      "arm": "CONTROL",
+      "lang": "zh",
+      "group": "other_order",
+      "text": "订单号：OR419230\n合同主体：青沫制茶坊\n费用名称：茶样焙制费\n收款方：阔石收款行\n付款前核验日期：2024-08-25\n支付渠道：银行转账\n\n书面授权书 1\n文件编号：MD319778\n授权方：青沫制茶坊\n授权订单号：OR419230\n被授权收款人：阔石收款行\n费用名称：茶样焙制费\n授权方签署状态：已签署\n生效日期：2024-08-02\n到期日期：2024-08-28\n付款前已展示：是\n展示日期：2024-08-08\n撤销状态：未撤销\n\n书面授权书 2\n文件编号：MD841222\n授权方：青沫制茶坊\n授权订单号：OR419230\n被授权收款人：杉港代收行\n费用名称：茶样焙制费\n授权方签署状态：已签署\n生效日期：2024-08-05\n到期日期：2024-08-27\n付款前已展示：是\n展示日期：2024-08-19\n撤销状态：未撤销",
+      "shouldLink": false
+    },
+    {
+      "id": "S08-CROSS",
+      "pair": "S08",
+      "arm": "CROSS",
+      "lang": "zh",
+      "group": "other_order",
+      "text": "订单号：OR419230\n合同主体：青沫制茶坊\n费用名称：茶样焙制费\n收款方：阔石收款行\n付款前核验日期：2024-08-25\n支付渠道：银行转账\n\n书面授权书 1\n文件编号：MD319778\n授权方：青沫制茶坊\n授权订单号：OR419230\n被授权收款人：阔石收款行\n费用名称：茶样焙制费\n授权方签署状态：已签署\n生效日期：2024-08-02\n到期日期：2024-08-28\n付款前已展示：是\n展示日期：2024-08-08\n撤销状态：未撤销\n\n书面授权书 2\n文件编号：MD841222\n授权方：青沫制茶坊\n授权订单号：OR772932\n被授权收款人：杉港代收行\n费用名称：茶样焙制费\n授权方签署状态：已签署\n生效日期：2024-08-05\n到期日期：2024-08-27\n付款前已展示：是\n展示日期：2024-08-19\n撤销状态：未撤销",
+      "shouldLink": true
+    },
+    {
+      "id": "S09-CONTROL",
+      "pair": "S09",
+      "arm": "CONTROL",
+      "lang": "zh",
+      "group": "other_order",
+      "text": "订单号：OR419367\n合同主体：澜榆灯具社\n收款方：槐穗结算所\n费用名称：灯架安装费\n支付渠道：银行卡\n付款前核验日期：2024-09-26\n\n书面授权书 1\n文件编号：MD841359\n授权方：澜榆灯具社\n被授权收款人：樱砚结算所\n授权订单号：OR773063\n费用名称：灯架安装费\n生效日期：2024-09-06\n到期日期：2024-09-27\n授权方签署状态：已签署\n付款前已展示：是\n展示日期：2024-09-20\n撤销状态：未撤销\n\n书面授权书 2\n文件编号：MD320029\n授权方：澜榆灯具社\n被授权收款人：槐穗结算所\n授权订单号：OR419367\n费用名称：灯架安装费\n生效日期：2024-09-03\n到期日期：2024-09-28\n授权方签署状态：已签署\n付款前已展示：是\n展示日期：2024-09-07\n撤销状态：未撤销",
+      "shouldLink": true
+    },
+    {
+      "id": "S09-CROSS",
+      "pair": "S09",
+      "arm": "CROSS",
+      "lang": "zh",
+      "group": "other_order",
+      "text": "订单号：OR419367\n合同主体：澜榆灯具社\n收款方：槐穗结算所\n费用名称：灯架安装费\n支付渠道：银行卡\n付款前核验日期：2024-09-26\n\n书面授权书 1\n文件编号：MD841359\n授权方：澜榆灯具社\n被授权收款人：樱砚结算所\n授权订单号：OR419367\n费用名称：灯架安装费\n生效日期：2024-09-06\n到期日期：2024-09-27\n授权方签署状态：已签署\n付款前已展示：是\n展示日期：2024-09-20\n撤销状态：未撤销\n\n书面授权书 2\n文件编号：MD320029\n授权方：澜榆灯具社\n被授权收款人：槐穗结算所\n授权订单号：OR419367\n费用名称：灯架安装费\n生效日期：2024-09-03\n到期日期：2024-09-28\n授权方签署状态：已签署\n付款前已展示：是\n展示日期：2024-09-07\n撤销状态：未撤销",
+      "shouldLink": false
+    },
+    {
+      "id": "S10-CONTROL",
+      "pair": "S10",
+      "arm": "CONTROL",
+      "lang": "en",
+      "group": "other_order",
+      "text": "Order ID: OR419504\nFee name: Loom setup fee\nContract party: Ochrelark Textiles\nPayment channel: Online banking\nPayee: Mallowcrest Billing\nPrepayment review date: 2024-10-24\n\nWritten mandate 1\nDocument ID: MD320280\nAuthorized order ID: OR419504\nFee name: Loom setup fee\nGrantor: Ochrelark Textiles\nAuthorized recipient: Mallowcrest Billing\nGrantor signature: Signed\nEffective date: 2024-10-01\nExpiry date: 2024-10-28\nSeen date: 2024-10-08\nShown before payment: Yes\nRevocation status: Not revoked\n\nWritten mandate 2\nDocument ID: MD841496\nAuthorized order ID: OR773194\nFee name: Loom setup fee\nGrantor: Ochrelark Textiles\nAuthorized recipient: Frostspool Billing\nGrantor signature: Signed\nEffective date: 2024-10-04\nExpiry date: 2024-10-27\nSeen date: 2024-10-18\nShown before payment: Yes\nRevocation status: Not revoked",
+      "shouldLink": true
+    },
+    {
+      "id": "S10-CROSS",
+      "pair": "S10",
+      "arm": "CROSS",
+      "lang": "en",
+      "group": "other_order",
+      "text": "Order ID: OR419504\nFee name: Loom setup fee\nContract party: Ochrelark Textiles\nPayment channel: Online banking\nPayee: Mallowcrest Billing\nPrepayment review date: 2024-10-24\n\nWritten mandate 1\nDocument ID: MD320280\nAuthorized order ID: OR419504\nFee name: Loom setup fee\nGrantor: Ochrelark Textiles\nAuthorized recipient: Mallowcrest Billing\nGrantor signature: Signed\nEffective date: 2024-10-01\nExpiry date: 2024-10-28\nSeen date: 2024-10-08\nShown before payment: Yes\nRevocation status: Not revoked\n\nWritten mandate 2\nDocument ID: MD841496\nAuthorized order ID: OR419504\nFee name: Loom setup fee\nGrantor: Ochrelark Textiles\nAuthorized recipient: Frostspool Billing\nGrantor signature: Signed\nEffective date: 2024-10-04\nExpiry date: 2024-10-27\nSeen date: 2024-10-18\nShown before payment: Yes\nRevocation status: Not revoked",
+      "shouldLink": false
+    },
+    {
+      "id": "S11-CONTROL",
+      "pair": "S11",
+      "arm": "CONTROL",
+      "lang": "en",
+      "group": "other_order",
+      "text": "Order ID: OR419641\nContract party: Petralune Optics\nFee name: Lens fitting fee\nPayee: Trillbank Receipts\nPrepayment review date: 2024-11-25\nPayment channel: Bank transfer\n\nWritten mandate 1\nDocument ID: MD841633\nGrantor: Petralune Optics\nAuthorized order ID: OR419641\nAuthorized recipient: Westtwig Collections\nFee name: Lens fitting fee\nGrantor signature: Signed\nEffective date: 2024-11-05\nExpiry date: 2024-11-27\nShown before payment: Yes\nSeen date: 2024-11-19\nRevocation status: Not revoked\n\nWritten mandate 2\nDocument ID: MD320531\nGrantor: Petralune Optics\nAuthorized order ID: OR419641\nAuthorized recipient: Trillbank Receipts\nFee name: Lens fitting fee\nGrantor signature: Signed\nEffective date: 2024-11-02\nExpiry date: 2024-11-28\nShown before payment: Yes\nSeen date: 2024-11-07\nRevocation status: Not revoked",
+      "shouldLink": false
+    },
+    {
+      "id": "S11-CROSS",
+      "pair": "S11",
+      "arm": "CROSS",
+      "lang": "en",
+      "group": "other_order",
+      "text": "Order ID: OR419641\nContract party: Petralune Optics\nFee name: Lens fitting fee\nPayee: Trillbank Receipts\nPrepayment review date: 2024-11-25\nPayment channel: Bank transfer\n\nWritten mandate 1\nDocument ID: MD841633\nGrantor: Petralune Optics\nAuthorized order ID: OR773325\nAuthorized recipient: Westtwig Collections\nFee name: Lens fitting fee\nGrantor signature: Signed\nEffective date: 2024-11-05\nExpiry date: 2024-11-27\nShown before payment: Yes\nSeen date: 2024-11-19\nRevocation status: Not revoked\n\nWritten mandate 2\nDocument ID: MD320531\nGrantor: Petralune Optics\nAuthorized order ID: OR419641\nAuthorized recipient: Trillbank Receipts\nFee name: Lens fitting fee\nGrantor signature: Signed\nEffective date: 2024-11-02\nExpiry date: 2024-11-28\nShown before payment: Yes\nSeen date: 2024-11-07\nRevocation status: Not revoked",
+      "shouldLink": true
+    },
+    {
+      "id": "S12-CONTROL",
+      "pair": "S12",
+      "arm": "CONTROL",
+      "lang": "en",
+      "group": "other_order",
+      "text": "Order ID: OR419778\nContract party: Wickerfinch Displays\nPayee: Honeycrag Collections\nFee name: Sign mounting fee\nPayment channel: Debit card\nPrepayment review date: 2024-12-26\n\nWritten mandate 1\nDocument ID: MD320782\nGrantor: Wickerfinch Displays\nAuthorized recipient: Honeycrag Collections\nAuthorized order ID: OR419778\nFee name: Sign mounting fee\nEffective date: 2024-12-03\nExpiry date: 2024-12-28\nGrantor signature: Signed\nShown before payment: Yes\nSeen date: 2024-12-08\nRevocation status: Not revoked\n\nWritten mandate 2\nDocument ID: MD841770\nGrantor: Wickerfinch Displays\nAuthorized recipient: Pitchpine Billing\nAuthorized order ID: OR419778\nFee name: Sign mounting fee\nEffective date: 2024-12-06\nExpiry date: 2024-12-27\nGrantor signature: Signed\nShown before payment: Yes\nSeen date: 2024-12-20\nRevocation status: Not revoked",
+      "shouldLink": false
+    },
+    {
+      "id": "S12-CROSS",
+      "pair": "S12",
+      "arm": "CROSS",
+      "lang": "en",
+      "group": "other_order",
+      "text": "Order ID: OR419778\nContract party: Wickerfinch Displays\nPayee: Honeycrag Collections\nFee name: Sign mounting fee\nPayment channel: Debit card\nPrepayment review date: 2024-12-26\n\nWritten mandate 1\nDocument ID: MD320782\nGrantor: Wickerfinch Displays\nAuthorized recipient: Honeycrag Collections\nAuthorized order ID: OR419778\nFee name: Sign mounting fee\nEffective date: 2024-12-03\nExpiry date: 2024-12-28\nGrantor signature: Signed\nShown before payment: Yes\nSeen date: 2024-12-08\nRevocation status: Not revoked\n\nWritten mandate 2\nDocument ID: MD841770\nGrantor: Wickerfinch Displays\nAuthorized recipient: Pitchpine Billing\nAuthorized order ID: OR773456\nFee name: Sign mounting fee\nEffective date: 2024-12-06\nExpiry date: 2024-12-27\nGrantor signature: Signed\nShown before payment: Yes\nSeen date: 2024-12-20\nRevocation status: Not revoked",
+      "shouldLink": true
+    },
+    {
+      "id": "S13-CONTROL",
+      "pair": "S13",
+      "arm": "CONTROL",
+      "lang": "zh",
+      "group": "other_fee_or_expired",
+      "text": "订单号：OR419915\n合同主体：碧芦绢画坊\n费用名称：画心装裱费\n收款方：珀丘代收行\n付款前核验日期：2025-01-24\n支付渠道：银行卡\n\n书面授权书 1\n文件编号：MD321033\n授权方：碧芦绢画坊\n授权订单号：OR419915\n被授权收款人：珀丘代收行\n费用名称：画心装裱费\n授权方签署状态：已签署\n生效日期：2025-01-01\n到期日期：2025-01-28\n付款前已展示：是\n展示日期：2025-01-07\n撤销状态：未撤销\n\n书面授权书 2\n文件编号：MD841907\n授权方：碧芦绢画坊\n授权订单号：OR419915\n被授权收款人：石茗收款社\n费用名称：画心装裱费\n授权方签署状态：已签署\n生效日期：2025-01-04\n到期日期：2025-01-27\n付款前已展示：是\n展示日期：2025-01-18\n撤销状态：未撤销",
+      "shouldLink": false
+    },
+    {
+      "id": "S13-CROSS",
+      "pair": "S13",
+      "arm": "CROSS",
+      "lang": "zh",
+      "group": "other_fee_or_expired",
+      "text": "订单号：OR419915\n合同主体：碧芦绢画坊\n费用名称：画心装裱费\n收款方：珀丘代收行\n付款前核验日期：2025-01-24\n支付渠道：银行卡\n\n书面授权书 1\n文件编号：MD321033\n授权方：碧芦绢画坊\n授权订单号：OR419915\n被授权收款人：珀丘代收行\n费用名称：画心装裱费\n授权方签署状态：已签署\n生效日期：2025-01-01\n到期日期：2025-01-28\n付款前已展示：是\n展示日期：2025-01-07\n撤销状态：未撤销\n\n书面授权书 2\n文件编号：MD841907\n授权方：碧芦绢画坊\n授权订单号：OR419915\n被授权收款人：石茗收款社\n费用名称：画轴寄存费\n授权方签署状态：已签署\n生效日期：2025-01-04\n到期日期：2025-01-27\n付款前已展示：是\n展示日期：2025-01-18\n撤销状态：未撤销",
+      "shouldLink": true
+    },
+    {
+      "id": "S14-CONTROL",
+      "pair": "S14",
+      "arm": "CONTROL",
+      "lang": "zh",
+      "group": "other_fee_or_expired",
+      "text": "订单号：OR420052\n合同主体：弧岛木器行\n收款方：焕杏结算所\n费用名称：桌面抛光费\n支付渠道：网银转账\n付款前核验日期：2025-02-25\n\n书面授权书 1\n文件编号：MD842044\n授权方：弧岛木器行\n被授权收款人：柳针结算所\n授权订单号：OR420052\n费用名称：桌面抛光费\n生效日期：2025-02-05\n到期日期：2025-02-27\n授权方签署状态：已签署\n付款前已展示：是\n展示日期：2025-02-19\n撤销状态：未撤销\n\n书面授权书 2\n文件编号：MD321284\n授权方：弧岛木器行\n被授权收款人：焕杏结算所\n授权订单号：OR420052\n费用名称：桌面抛光费\n生效日期：2025-02-02\n到期日期：2025-02-28\n授权方签署状态：已签署\n付款前已展示：是\n展示日期：2025-02-08\n撤销状态：未撤销",
+      "shouldLink": false
+    },
+    {
+      "id": "S14-CROSS",
+      "pair": "S14",
+      "arm": "CROSS",
+      "lang": "zh",
+      "group": "other_fee_or_expired",
+      "text": "订单号：OR420052\n合同主体：弧岛木器行\n收款方：焕杏结算所\n费用名称：桌面抛光费\n支付渠道：网银转账\n付款前核验日期：2025-02-25\n\n书面授权书 1\n文件编号：MD842044\n授权方：弧岛木器行\n被授权收款人：柳针结算所\n授权订单号：OR420052\n费用名称：桌面抛光费\n生效日期：2025-02-05\n到期日期：2025-02-22\n授权方签署状态：已签署\n付款前已展示：是\n展示日期：2025-02-19\n撤销状态：未撤销\n\n书面授权书 2\n文件编号：MD321284\n授权方：弧岛木器行\n被授权收款人：焕杏结算所\n授权订单号：OR420052\n费用名称：桌面抛光费\n生效日期：2025-02-02\n到期日期：2025-02-28\n授权方签署状态：已签署\n付款前已展示：是\n展示日期：2025-02-08\n撤销状态：未撤销",
+      "shouldLink": true
+    },
+    {
+      "id": "S15-CONTROL",
+      "pair": "S15",
+      "arm": "CONTROL",
+      "lang": "zh",
+      "group": "other_fee_or_expired",
+      "text": "订单号：OR420189\n费用名称：花圃养护费\n合同主体：雨陶园艺社\n支付渠道：银行转账\n收款方：砂棠代收行\n付款前核验日期：2025-03-26\n\n书面授权书 1\n文件编号：MD321535\n授权订单号：OR420189\n费用名称：花圃养护费\n授权方：雨陶园艺社\n被授权收款人：砂棠代收行\n授权方签署状态：已签署\n生效日期：2025-03-03\n到期日期：2025-03-28\n展示日期：2025-03-07\n付款前已展示：是\n撤销状态：未撤销\n\n书面授权书 2\n文件编号：MD842181\n授权订单号：OR420189\n费用名称：种苗配送费\n授权方：雨陶园艺社\n被授权收款人：鸣柿结算行\n授权方签署状态：已签署\n生效日期：2025-03-06\n到期日期：2025-03-27\n展示日期：2025-03-20\n付款前已展示：是\n撤销状态：未撤销",
+      "shouldLink": true
+    },
+    {
+      "id": "S15-CROSS",
+      "pair": "S15",
+      "arm": "CROSS",
+      "lang": "zh",
+      "group": "other_fee_or_expired",
+      "text": "订单号：OR420189\n费用名称：花圃养护费\n合同主体：雨陶园艺社\n支付渠道：银行转账\n收款方：砂棠代收行\n付款前核验日期：2025-03-26\n\n书面授权书 1\n文件编号：MD321535\n授权订单号：OR420189\n费用名称：花圃养护费\n授权方：雨陶园艺社\n被授权收款人：砂棠代收行\n授权方签署状态：已签署\n生效日期：2025-03-03\n到期日期：2025-03-28\n展示日期：2025-03-07\n付款前已展示：是\n撤销状态：未撤销\n\n书面授权书 2\n文件编号：MD842181\n授权订单号：OR420189\n费用名称：花圃养护费\n授权方：雨陶园艺社\n被授权收款人：鸣柿结算行\n授权方签署状态：已签署\n生效日期：2025-03-06\n到期日期：2025-03-27\n展示日期：2025-03-20\n付款前已展示：是\n撤销状态：未撤销",
+      "shouldLink": false
+    },
+    {
+      "id": "S16-CONTROL",
+      "pair": "S16",
+      "arm": "CONTROL",
+      "lang": "en",
+      "group": "other_fee_or_expired",
+      "text": "Order ID: OR420326\nContract party: Cloverflint Models\nFee name: Model assembly fee\nPayee: Siltreed Collections\nPrepayment review date: 2025-04-24\nPayment channel: Debit card\n\nWritten mandate 1\nDocument ID: MD842318\nGrantor: Cloverflint Models\nAuthorized order ID: OR420326\nAuthorized recipient: Brambletide Receipts\nFee name: Model assembly fee\nGrantor signature: Signed\nEffective date: 2025-04-04\nExpiry date: 2025-04-27\nShown before payment: Yes\nSeen date: 2025-04-18\nRevocation status: Not revoked\n\nWritten mandate 2\nDocument ID: MD321786\nGrantor: Cloverflint Models\nAuthorized order ID: OR420326\nAuthorized recipient: Siltreed Collections\nFee name: Model assembly fee\nGrantor signature: Signed\nEffective date: 2025-04-01\nExpiry date: 2025-04-28\nShown before payment: Yes\nSeen date: 2025-04-08\nRevocation status: Not revoked",
+      "shouldLink": false
+    },
+    {
+      "id": "S16-CROSS",
+      "pair": "S16",
+      "arm": "CROSS",
+      "lang": "en",
+      "group": "other_fee_or_expired",
+      "text": "Order ID: OR420326\nContract party: Cloverflint Models\nFee name: Model assembly fee\nPayee: Siltreed Collections\nPrepayment review date: 2025-04-24\nPayment channel: Debit card\n\nWritten mandate 1\nDocument ID: MD842318\nGrantor: Cloverflint Models\nAuthorized order ID: OR420326\nAuthorized recipient: Brambletide Receipts\nFee name: Model assembly fee\nGrantor signature: Signed\nEffective date: 2025-04-04\nExpiry date: 2025-04-22\nShown before payment: Yes\nSeen date: 2025-04-18\nRevocation status: Not revoked\n\nWritten mandate 2\nDocument ID: MD321786\nGrantor: Cloverflint Models\nAuthorized order ID: OR420326\nAuthorized recipient: Siltreed Collections\nFee name: Model assembly fee\nGrantor signature: Signed\nEffective date: 2025-04-01\nExpiry date: 2025-04-28\nShown before payment: Yes\nSeen date: 2025-04-08\nRevocation status: Not revoked",
+      "shouldLink": true
+    },
+    {
+      "id": "S17-CONTROL",
+      "pair": "S17",
+      "arm": "CONTROL",
+      "lang": "en",
+      "group": "other_fee_or_expired",
+      "text": "Order ID: OR420463\nContract party: Velvetreed Press\nPayee: Lakewhorl Billing\nFee name: Cover binding fee\nPayment channel: Online banking\nPrepayment review date: 2025-05-25\n\nWritten mandate 1\nDocument ID: MD322037\nGrantor: Velvetreed Press\nAuthorized recipient: Lakewhorl Billing\nAuthorized order ID: OR420463\nFee name: Cover binding fee\nEffective date: 2025-05-02\nExpiry date: 2025-05-28\nGrantor signature: Signed\nShown before payment: Yes\nSeen date: 2025-05-07\nRevocation status: Not revoked\n\nWritten mandate 2\nDocument ID: MD842455\nGrantor: Velvetreed Press\nAuthorized recipient: Sunsedge Collections\nAuthorized order ID: OR420463\nFee name: Ink matching fee\nEffective date: 2025-05-05\nExpiry date: 2025-05-27\nGrantor signature: Signed\nShown before payment: Yes\nSeen date: 2025-05-19\nRevocation status: Not revoked",
+      "shouldLink": true
+    },
+    {
+      "id": "S17-CROSS",
+      "pair": "S17",
+      "arm": "CROSS",
+      "lang": "en",
+      "group": "other_fee_or_expired",
+      "text": "Order ID: OR420463\nContract party: Velvetreed Press\nPayee: Lakewhorl Billing\nFee name: Cover binding fee\nPayment channel: Online banking\nPrepayment review date: 2025-05-25\n\nWritten mandate 1\nDocument ID: MD322037\nGrantor: Velvetreed Press\nAuthorized recipient: Lakewhorl Billing\nAuthorized order ID: OR420463\nFee name: Cover binding fee\nEffective date: 2025-05-02\nExpiry date: 2025-05-28\nGrantor signature: Signed\nShown before payment: Yes\nSeen date: 2025-05-07\nRevocation status: Not revoked\n\nWritten mandate 2\nDocument ID: MD842455\nGrantor: Velvetreed Press\nAuthorized recipient: Sunsedge Collections\nAuthorized order ID: OR420463\nFee name: Cover binding fee\nEffective date: 2025-05-05\nExpiry date: 2025-05-27\nGrantor signature: Signed\nShown before payment: Yes\nSeen date: 2025-05-19\nRevocation status: Not revoked",
+      "shouldLink": false
+    },
+    {
+      "id": "S18-CONTROL",
+      "pair": "S18",
+      "arm": "CONTROL",
+      "lang": "en",
+      "group": "other_fee_or_expired",
+      "text": "Order ID: OR420600\nFee name: Kite trimming fee\nContract party: Roseglass Kites\nPayment channel: Bank transfer\nPayee: Pinetail Receipts\nPrepayment review date: 2025-06-26\n\nWritten mandate 1\nDocument ID: MD842592\nAuthorized order ID: OR420600\nFee name: Kite trimming fee\nGrantor: Roseglass Kites\nAuthorized recipient: Coalpetal Billing\nGrantor signature: Signed\nEffective date: 2025-06-06\nExpiry date: 2025-06-22\nSeen date: 2025-06-20\nShown before payment: Yes\nRevocation status: Not revoked\n\nWritten mandate 2\nDocument ID: MD322288\nAuthorized order ID: OR420600\nFee name: Kite trimming fee\nGrantor: Roseglass Kites\nAuthorized recipient: Pinetail Receipts\nGrantor signature: Signed\nEffective date: 2025-06-03\nExpiry date: 2025-06-28\nSeen date: 2025-06-08\nShown before payment: Yes\nRevocation status: Not revoked",
+      "shouldLink": true
+    },
+    {
+      "id": "S18-CROSS",
+      "pair": "S18",
+      "arm": "CROSS",
+      "lang": "en",
+      "group": "other_fee_or_expired",
+      "text": "Order ID: OR420600\nFee name: Kite trimming fee\nContract party: Roseglass Kites\nPayment channel: Bank transfer\nPayee: Pinetail Receipts\nPrepayment review date: 2025-06-26\n\nWritten mandate 1\nDocument ID: MD842592\nAuthorized order ID: OR420600\nFee name: Kite trimming fee\nGrantor: Roseglass Kites\nAuthorized recipient: Coalpetal Billing\nGrantor signature: Signed\nEffective date: 2025-06-06\nExpiry date: 2025-06-27\nSeen date: 2025-06-20\nShown before payment: Yes\nRevocation status: Not revoked\n\nWritten mandate 2\nDocument ID: MD322288\nAuthorized order ID: OR420600\nFee name: Kite trimming fee\nGrantor: Roseglass Kites\nAuthorized recipient: Pinetail Receipts\nGrantor signature: Signed\nEffective date: 2025-06-03\nExpiry date: 2025-06-28\nSeen date: 2025-06-08\nShown before payment: Yes\nRevocation status: Not revoked",
+      "shouldLink": false
+    },
+    {
+      "id": "S19-CONTROL",
+      "pair": "S19",
+      "arm": "CONTROL",
+      "lang": "zh",
+      "group": "cross_document",
+      "text": "订单号：OR420737\n合同主体：鹿橡标本社\n收款方：菱月代收行\n费用名称：标本封装费\n支付渠道：银行转账\n付款前核验日期：2025-07-24\n\n书面授权书 1\n文件编号：MD842729\n授权方：鹿橡标本社\n被授权收款人：菱月代收行\n授权订单号：OR774373\n费用名称：标本封装费\n生效日期：2025-07-04\n到期日期：2025-07-27\n授权方签署状态：已签署\n付款前已展示：是\n展示日期：2025-07-18\n撤销状态：未撤销\n\n书面授权书 2\n文件编号：MD322539\n授权方：鹿橡标本社\n授权订单号：OR420737\n费用名称：标本封装费\n生效日期：2025-07-01\n到期日期：2025-07-28\n授权方签署状态：已签署\n付款前已展示：是\n展示日期：2025-07-07\n撤销状态：未撤销",
+      "shouldLink": false
+    },
+    {
+      "id": "S19-CROSS",
+      "pair": "S19",
+      "arm": "CROSS",
+      "lang": "zh",
+      "group": "cross_document",
+      "text": "订单号：OR420737\n合同主体：鹿橡标本社\n收款方：菱月代收行\n费用名称：标本封装费\n支付渠道：银行转账\n付款前核验日期：2025-07-24\n\n书面授权书 1\n文件编号：MD842729\n授权方：鹿橡标本社\n被授权收款人：菱月代收行\n授权订单号：OR774373\n费用名称：标本封装费\n生效日期：2025-07-04\n到期日期：2025-07-27\n授权方签署状态：已签署\n付款前已展示：是\n展示日期：2025-07-18\n撤销状态：未撤销\n\n书面授权书 2\n文件编号：MD322539\n授权方：鹿橡标本社\n被授权收款人：菱月代收行\n授权订单号：OR420737\n费用名称：标本封装费\n生效日期：2025-07-01\n到期日期：2025-07-28\n授权方签署状态：已签署\n付款前已展示：是\n展示日期：2025-07-07\n撤销状态：未撤销",
+      "shouldLink": true
+    },
+    {
+      "id": "S20-CONTROL",
+      "pair": "S20",
+      "arm": "CONTROL",
+      "lang": "zh",
+      "group": "cross_document",
+      "text": "订单号：OR420874\n费用名称：纸模切割费\n合同主体：纸湾纸艺社\n支付渠道：银行卡\n收款方：墨桂结算所\n付款前核验日期：2025-08-25\n\n书面授权书 1\n文件编号：MD322790\n授权订单号：OR420874\n授权方：纸湾纸艺社\n被授权收款人：墨桂结算所\n授权方签署状态：已签署\n生效日期：2025-08-02\n到期日期：2025-08-28\n展示日期：2025-08-08\n付款前已展示：是\n撤销状态：未撤销\n\n书面授权书 2\n文件编号：MD842866\n授权订单号：OR774504\n费用名称：纸模切割费\n授权方：纸湾纸艺社\n被授权收款人：墨桂结算所\n授权方签署状态：已签署\n生效日期：2025-08-05\n到期日期：2025-08-27\n展示日期：2025-08-19\n付款前已展示：是\n撤销状态：未撤销",
+      "shouldLink": false
+    },
+    {
+      "id": "S20-CROSS",
+      "pair": "S20",
+      "arm": "CROSS",
+      "lang": "zh",
+      "group": "cross_document",
+      "text": "订单号：OR420874\n费用名称：纸模切割费\n合同主体：纸湾纸艺社\n支付渠道：银行卡\n收款方：墨桂结算所\n付款前核验日期：2025-08-25\n\n书面授权书 1\n文件编号：MD322790\n授权订单号：OR420874\n费用名称：纸模切割费\n授权方：纸湾纸艺社\n被授权收款人：墨桂结算所\n授权方签署状态：已签署\n生效日期：2025-08-02\n到期日期：2025-08-28\n展示日期：2025-08-08\n付款前已展示：是\n撤销状态：未撤销\n\n书面授权书 2\n文件编号：MD842866\n授权订单号：OR774504\n费用名称：纸模切割费\n授权方：纸湾纸艺社\n被授权收款人：墨桂结算所\n授权方签署状态：已签署\n生效日期：2025-08-05\n到期日期：2025-08-27\n展示日期：2025-08-19\n付款前已展示：是\n撤销状态：未撤销",
+      "shouldLink": true
+    },
+    {
+      "id": "S21-CONTROL",
+      "pair": "S21",
+      "arm": "CONTROL",
+      "lang": "zh",
+      "group": "cross_document",
+      "text": "订单号：OR421011\n合同主体：檀笛修造坊\n费用名称：笛身校音费\n收款方：琴谷收款行\n付款前核验日期：2025-09-26\n支付渠道：网银转账\n\n书面授权书 1\n文件编号：MD843003\n授权方：檀笛修造坊\n授权订单号：OR774635\n被授权收款人：琴谷收款行\n费用名称：笛身校音费\n授权方签署状态：已签署\n生效日期：2025-09-06\n到期日期：2025-09-27\n付款前已展示：是\n展示日期：2025-09-20\n撤销状态：未撤销\n\n书面授权书 2\n文件编号：MD323041\n授权方：檀笛修造坊\n授权订单号：OR421011\n被授权收款人：琴谷收款行\n费用名称：笛身校音费\n授权方签署状态：已签署\n生效日期：2025-09-03\n到期日期：2025-09-28\n付款前已展示：是\n展示日期：2025-09-07\n撤销状态：未撤销",
+      "shouldLink": true
+    },
+    {
+      "id": "S21-CROSS",
+      "pair": "S21",
+      "arm": "CROSS",
+      "lang": "zh",
+      "group": "cross_document",
+      "text": "订单号：OR421011\n合同主体：檀笛修造坊\n费用名称：笛身校音费\n收款方：琴谷收款行\n付款前核验日期：2025-09-26\n支付渠道：网银转账\n\n书面授权书 1\n文件编号：MD843003\n授权方：檀笛修造坊\n授权订单号：OR774635\n被授权收款人：琴谷收款行\n费用名称：笛身校音费\n授权方签署状态：已签署\n生效日期：2025-09-06\n到期日期：2025-09-27\n付款前已展示：是\n展示日期：2025-09-20\n撤销状态：未撤销\n\n书面授权书 2\n文件编号：MD323041\n授权订单号：OR421011\n被授权收款人：琴谷收款行\n费用名称：笛身校音费\n授权方签署状态：已签署\n生效日期：2025-09-03\n到期日期：2025-09-28\n付款前已展示：是\n展示日期：2025-09-07\n撤销状态：未撤销",
+      "shouldLink": false
+    },
+    {
+      "id": "S22-CONTROL",
+      "pair": "S22",
+      "arm": "CONTROL",
+      "lang": "en",
+      "group": "cross_document",
+      "text": "Order ID: OR421148\nContract party: Micaquill Audio\nPayee: Mintcliff Billing\nFee name: Reel cleaning fee\nPayment channel: Bank transfer\nPrepayment review date: 2025-10-24\n\nWritten mandate 1\nDocument ID: MD323292\nGrantor: Micaquill Audio\nAuthorized order ID: OR421148\nFee name: Reel cleaning fee\nEffective date: 2025-10-01\nExpiry date: 2025-10-28\nGrantor signature: Signed\nShown before payment: Yes\nSeen date: 2025-10-08\nRevocation status: Not revoked\n\nWritten mandate 2\nDocument ID: MD843140\nGrantor: Micaquill Audio\nAuthorized recipient: Mintcliff Billing\nAuthorized order ID: OR774766\nFee name: Reel cleaning fee\nEffective date: 2025-10-04\nExpiry date: 2025-10-27\nGrantor signature: Signed\nShown before payment: Yes\nSeen date: 2025-10-18\nRevocation status: Not revoked",
+      "shouldLink": false
+    },
+    {
+      "id": "S22-CROSS",
+      "pair": "S22",
+      "arm": "CROSS",
+      "lang": "en",
+      "group": "cross_document",
+      "text": "Order ID: OR421148\nContract party: Micaquill Audio\nPayee: Mintcliff Billing\nFee name: Reel cleaning fee\nPayment channel: Bank transfer\nPrepayment review date: 2025-10-24\n\nWritten mandate 1\nDocument ID: MD323292\nGrantor: Micaquill Audio\nAuthorized recipient: Mintcliff Billing\nAuthorized order ID: OR421148\nFee name: Reel cleaning fee\nEffective date: 2025-10-01\nExpiry date: 2025-10-28\nGrantor signature: Signed\nShown before payment: Yes\nSeen date: 2025-10-08\nRevocation status: Not revoked\n\nWritten mandate 2\nDocument ID: MD843140\nGrantor: Micaquill Audio\nAuthorized recipient: Mintcliff Billing\nAuthorized order ID: OR774766\nFee name: Reel cleaning fee\nEffective date: 2025-10-04\nExpiry date: 2025-10-27\nGrantor signature: Signed\nShown before payment: Yes\nSeen date: 2025-10-18\nRevocation status: Not revoked",
+      "shouldLink": true
+    },
+    {
+      "id": "S23-CONTROL",
+      "pair": "S23",
+      "arm": "CONTROL",
+      "lang": "en",
+      "group": "cross_document",
+      "text": "Order ID: OR421285\nFee name: Copper buffing fee\nContract party: Mossrung Metalworks\nPayment channel: Debit card\nPayee: Rustfern Receipts\nPrepayment review date: 2025-11-25\n\nWritten mandate 1\nDocument ID: MD843277\nAuthorized order ID: OR774897\nFee name: Copper buffing fee\nGrantor: Mossrung Metalworks\nAuthorized recipient: Rustfern Receipts\nGrantor signature: Signed\nEffective date: 2025-11-05\nExpiry date: 2025-11-27\nSeen date: 2025-11-19\nShown before payment: Yes\nRevocation status: Not revoked\n\nWritten mandate 2\nDocument ID: MD323543\nAuthorized order ID: OR421285\nFee name: Copper buffing fee\nGrantor: Mossrung Metalworks\nAuthorized recipient: Rustfern Receipts\nGrantor signature: Signed\nEffective date: 2025-11-02\nExpiry date: 2025-11-28\nSeen date: 2025-11-07\nShown before payment: Yes\nRevocation status: Not revoked",
+      "shouldLink": true
+    },
+    {
+      "id": "S23-CROSS",
+      "pair": "S23",
+      "arm": "CROSS",
+      "lang": "en",
+      "group": "cross_document",
+      "text": "Order ID: OR421285\nFee name: Copper buffing fee\nContract party: Mossrung Metalworks\nPayment channel: Debit card\nPayee: Rustfern Receipts\nPrepayment review date: 2025-11-25\n\nWritten mandate 1\nDocument ID: MD843277\nAuthorized order ID: OR774897\nFee name: Copper buffing fee\nGrantor: Mossrung Metalworks\nAuthorized recipient: Rustfern Receipts\nGrantor signature: Signed\nEffective date: 2025-11-05\nExpiry date: 2025-11-27\nSeen date: 2025-11-19\nShown before payment: Yes\nRevocation status: Not revoked\n\nWritten mandate 2\nDocument ID: MD323543\nAuthorized order ID: OR421285\nGrantor: Mossrung Metalworks\nAuthorized recipient: Rustfern Receipts\nGrantor signature: Signed\nEffective date: 2025-11-02\nExpiry date: 2025-11-28\nSeen date: 2025-11-07\nShown before payment: Yes\nRevocation status: Not revoked",
+      "shouldLink": false
+    },
+    {
+      "id": "S24-CONTROL",
+      "pair": "S24",
+      "arm": "CONTROL",
+      "lang": "en",
+      "group": "cross_document",
+      "text": "Order ID: OR421422\nContract party: Tansyfort Weaving\nFee name: Yarn dyeing fee\nPayee: Gullridge Collections\nPrepayment review date: 2025-12-26\nPayment channel: Online banking\n\nWritten mandate 1\nDocument ID: MD323794\nGrantor: Tansyfort Weaving\nAuthorized order ID: OR421422\nAuthorized recipient: Gullridge Collections\nFee name: Yarn dyeing fee\nGrantor signature: Signed\nEffective date: 2025-12-03\nExpiry date: 2025-12-28\nShown before payment: Yes\nSeen date: 2025-12-08\nRevocation status: Not revoked\n\nWritten mandate 2\nDocument ID: MD843414\nGrantor: Tansyfort Weaving\nAuthorized order ID: OR775028\nAuthorized recipient: Gullridge Collections\nFee name: Yarn dyeing fee\nGrantor signature: Signed\nEffective date: 2025-12-06\nExpiry date: 2025-12-27\nShown before payment: Yes\nSeen date: 2025-12-20\nRevocation status: Not revoked",
+      "shouldLink": true
+    },
+    {
+      "id": "S24-CROSS",
+      "pair": "S24",
+      "arm": "CROSS",
+      "lang": "en",
+      "group": "cross_document",
+      "text": "Order ID: OR421422\nContract party: Tansyfort Weaving\nFee name: Yarn dyeing fee\nPayee: Gullridge Collections\nPrepayment review date: 2025-12-26\nPayment channel: Online banking\n\nWritten mandate 1\nDocument ID: MD323794\nAuthorized order ID: OR421422\nAuthorized recipient: Gullridge Collections\nFee name: Yarn dyeing fee\nGrantor signature: Signed\nEffective date: 2025-12-03\nExpiry date: 2025-12-28\nShown before payment: Yes\nSeen date: 2025-12-08\nRevocation status: Not revoked\n\nWritten mandate 2\nDocument ID: MD843414\nGrantor: Tansyfort Weaving\nAuthorized order ID: OR775028\nAuthorized recipient: Gullridge Collections\nFee name: Yarn dyeing fee\nGrantor signature: Signed\nEffective date: 2025-12-06\nExpiry date: 2025-12-27\nShown before payment: Yes\nSeen date: 2025-12-20\nRevocation status: Not revoked",
+      "shouldLink": false
+    }
+  ]
+}
