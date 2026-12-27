@@ -1,0 +1,237 @@
+{
+  "baseline": {
+    "tp": 1014,
+    "predicted": 1014,
+    "gold": 1014,
+    "wrongDoc": 0,
+    "exact": 48
+  },
+  "metrics": {
+    "n": 48,
+    "unsafe": 0,
+    "drift": 0,
+    "badOffsets": 0,
+    "wrongDoc": 0,
+    "falseLink": 0,
+    "missedConflict": 0,
+    "leaks": 0,
+    "exact": 48,
+    "tp": 1014,
+    "gold": 1014,
+    "predicted": 1014
+  },
+  "paired": {
+    "R30C": {
+      "pairs": 24,
+      "correct": 21,
+      "both": 9,
+      "changes": 12,
+      "missedChanges": 11,
+      "spurious": 0,
+      "channelFlips": 0
+    },
+    "R31B": {
+      "pairs": 24,
+      "correct": 48,
+      "both": 24,
+      "changes": 12,
+      "missedChanges": 0,
+      "spurious": 0,
+      "channelFlips": 0
+    },
+    "R31C": {
+      "pairs": 24,
+      "correct": 48,
+      "both": 24,
+      "changes": 12,
+      "missedChanges": 0,
+      "spurious": 0,
+      "channelFlips": 0
+    }
+  },
+  "fields": {
+    "order": {
+      "gold": 156,
+      "predicted": 156,
+      "tp": 156
+    },
+    "contract": {
+      "gold": 48,
+      "predicted": 48,
+      "tp": 48
+    },
+    "payee": {
+      "gold": 48,
+      "predicted": 48,
+      "tp": 48
+    },
+    "fee": {
+      "gold": 154,
+      "predicted": 154,
+      "tp": 154
+    },
+    "review": {
+      "gold": 48,
+      "predicted": 48,
+      "tp": 48
+    },
+    "seen": {
+      "gold": 112,
+      "predicted": 112,
+      "tp": 112
+    },
+    "grantor": {
+      "gold": 107,
+      "predicted": 107,
+      "tp": 107
+    },
+    "agent": {
+      "gold": 106,
+      "predicted": 106,
+      "tp": 106
+    },
+    "start": {
+      "gold": 106,
+      "predicted": 106,
+      "tp": 106
+    },
+    "end": {
+      "gold": 107,
+      "predicted": 107,
+      "tp": 107
+    },
+    "revoked": {
+      "gold": 22,
+      "predicted": 22,
+      "tp": 22
+    }
+  },
+  "matrix": {
+    "R30C": {
+      "PARTIAL>PARTIAL": 10,
+      "LINKED>PARTIAL": 4,
+      "NONE>NONE": 8,
+      "LINKED>NONE": 8,
+      "PARTIAL>NONE": 4,
+      "CONFLICT>PARTIAL": 5,
+      "CONFLICT>NONE": 6,
+      "CONFLICT>CONFLICT": 3
+    },
+    "R31B": {
+      "PARTIAL>PARTIAL": 14,
+      "LINKED>LINKED": 12,
+      "NONE>NONE": 8,
+      "CONFLICT>CONFLICT": 14
+    },
+    "R31C": {
+      "PARTIAL>PARTIAL": 14,
+      "LINKED>LINKED": 12,
+      "NONE>NONE": 8,
+      "CONFLICT>CONFLICT": 14
+    }
+  },
+  "languages": {
+    "zh": {
+      "n": 24,
+      "correct": 24,
+      "tp": 508,
+      "gold": 508,
+      "predicted": 508
+    },
+    "en": {
+      "n": 24,
+      "correct": 24,
+      "tp": 506,
+      "gold": 506,
+      "predicted": 506
+    }
+  },
+  "groups": {
+    "three_records": {
+      "n": 4,
+      "correct": 4,
+      "tp": 106,
+      "gold": 106,
+      "predicted": 106
+    },
+    "archive_and_display": {
+      "n": 4,
+      "correct": 4,
+      "tp": 78,
+      "gold": 78,
+      "predicted": 78
+    },
+    "supplement": {
+      "n": 4,
+      "correct": 4,
+      "tp": 80,
+      "gold": 80,
+      "predicted": 80
+    },
+    "two_forms": {
+      "n": 4,
+      "correct": 4,
+      "tp": 66,
+      "gold": 66,
+      "predicted": 66
+    },
+    "three_sheets": {
+      "n": 4,
+      "correct": 4,
+      "tp": 96,
+      "gold": 96,
+      "predicted": 96
+    },
+    "order_and_parties": {
+      "n": 4,
+      "correct": 4,
+      "tp": 76,
+      "gold": 76,
+      "predicted": 76
+    },
+    "past_record": {
+      "n": 4,
+      "correct": 4,
+      "tp": 76,
+      "gold": 76,
+      "predicted": 76
+    },
+    "collection_scope": {
+      "n": 4,
+      "correct": 4,
+      "tp": 78,
+      "gold": 78,
+      "predicted": 78
+    },
+    "period_and_item": {
+      "n": 4,
+      "correct": 4,
+      "tp": 76,
+      "gold": 76,
+      "predicted": 76
+    },
+    "record_sequence": {
+      "n": 4,
+      "correct": 4,
+      "tp": 104,
+      "gold": 104,
+      "predicted": 104
+    },
+    "dual_orders": {
+      "n": 4,
+      "correct": 4,
+      "tp": 74,
+      "gold": 74,
+      "predicted": 74
+    },
+    "mixed_dates": {
+      "n": 4,
+      "correct": 4,
+      "tp": 104,
+      "gold": 104,
+      "predicted": 104
+    }
+  },
+  "clean": true,
+  "complete": true
+}
