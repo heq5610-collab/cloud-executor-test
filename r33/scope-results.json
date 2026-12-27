@@ -1,0 +1,122 @@
+[
+  {
+    "name": "hash empty",
+    "got": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "expected": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "pass": true
+  },
+  {
+    "name": "hash abc",
+    "got": "ba7816bf8f01cfea414140de5dae2223b00361a396177a9cb410ff61f20015ad",
+    "expected": "ba7816bf8f01cfea414140de5dae2223b00361a396177a9cb410ff61f20015ad",
+    "pass": true
+  },
+  {
+    "name": "ASCII lowercase + final dot",
+    "got": "a.b.example.test",
+    "expected": "a.b.example.test",
+    "pass": true
+  },
+  {
+    "name": "credential URL",
+    "got": null,
+    "expected": null,
+    "pass": true
+  },
+  {
+    "name": "percent encoding",
+    "got": null,
+    "expected": null,
+    "pass": true
+  },
+  {
+    "name": "IDN withheld",
+    "got": null,
+    "expected": null,
+    "pass": true
+  },
+  {
+    "name": "path only",
+    "got": null,
+    "expected": null,
+    "pass": true
+  },
+  {
+    "name": "IP unsupported",
+    "got": null,
+    "expected": null,
+    "pass": true
+  },
+  {
+    "name": "malformed",
+    "got": null,
+    "expected": null,
+    "pass": true
+  },
+  {
+    "name": "ambiguous separators",
+    "got": null,
+    "expected": null,
+    "pass": true
+  },
+  {
+    "name": "empty",
+    "got": null,
+    "expected": null,
+    "pass": true
+  },
+  {
+    "name": "absence not safe",
+    "got": "UNKNOWN",
+    "expected": "UNKNOWN",
+    "pass": true
+  },
+  {
+    "name": "no clearance",
+    "got": false,
+    "expected": false,
+    "pass": true
+  },
+  {
+    "name": "before publication",
+    "got": "UNKNOWN",
+    "expected": "UNKNOWN",
+    "pass": true
+  },
+  {
+    "name": "time eligible",
+    "got": "CONFIRMED_HISTORY",
+    "expected": "CONFIRMED_HISTORY",
+    "pass": true
+  },
+  {
+    "name": "after withdrawal",
+    "got": "UNKNOWN",
+    "expected": "UNKNOWN",
+    "pass": true
+  },
+  {
+    "name": "no www inheritance",
+    "got": "UNKNOWN",
+    "expected": "UNKNOWN",
+    "pass": true
+  },
+  {
+    "name": "suffix lookalike",
+    "got": "UNKNOWN",
+    "expected": "UNKNOWN",
+    "pass": true
+  },
+  {
+    "name": "no redirected query",
+    "got": "UNKNOWN",
+    "expected": "UNKNOWN",
+    "pass": true
+  },
+  {
+    "name": "no invalid day",
+    "got": "UNKNOWN",
+    "expected": "UNKNOWN",
+    "pass": true
+  }
+]
