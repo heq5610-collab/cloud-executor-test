@@ -1,0 +1,77 @@
+{
+  "version": "V0.3-R16 mobile offline package independent acceptance",
+  "date": "2026-12-27",
+  "status": "PASS_SYNTHETIC_CHROMIUM_OFFLINE_PACKAGE; PHYSICAL_IOS_AND_REAL_EVIDENCE_UNTESTED",
+  "source_commit": "cc9f224485f68c9d97010e0c66a8b820e4304fe8",
+  "package_seal_commit": "94c6c340596558cb1f50cac5d349f3693aa0ee93",
+  "run_id": "52034282487",
+  "head_sha": "d98a8084664c94a7c39e88653538e48906bc48fa",
+  "new_checks": {
+    "frozen_sources_sha256": true,
+    "offline_cold_reload_without_server": true,
+    "offline_field_detection": true,
+    "offline_input_digest": true,
+    "offline_ocr_actual": true,
+    "offline_redaction_no_raw_values": true,
+    "offline_reset": true,
+    "verified_service_worker_cache": true,
+    "zip_independent_unpack_all_sha256": true,
+    "zip_second_sha256_tool": true,
+    "zip_size_for_git": true
+  },
+  "receipt": {
+    "path": "tianyan-v03-r16-mobile-package/package-result.json",
+    "blob": "4c0c0abdd100a486bd0b3f2791086f5a1995528a",
+    "independent_sha256": "fe47cde717c30112ad568d10cc5cbd6ababe520c57619db8ad0b1b06ff263807",
+    "immutable_readback_exact": true
+  },
+  "manifest": {
+    "path": "tianyan-v03-r16-mobile-package/package-manifest.json",
+    "blob": "1f8148de030c880cd9cbc2e71191d4153bd82c68",
+    "independent_sha256": "7b0bd7555efbf940b6dc40d721d4c3bf3dde336b57c5b2c42757994ea56fdb37",
+    "runner_sha256_matches": true,
+    "immutable_readback_exact": true
+  },
+  "zip": {
+    "path": "tianyan-v03-r16-mobile-package/Tianyan-R16-mobile-offline.zip",
+    "bytes": 15021630,
+    "sha256_reported_by_runner": "2d863fb31fd721140b25202ec875e1b4c4802391e84a1800f276d9b26b5a98d2",
+    "files": 26,
+    "independent_runner_unpack_and_two_hash_tools": true,
+    "independent_cross_run_binary_readback": "PENDING_RUN_52034577069"
+  },
+  "offline": {
+    "cached_assets": 25,
+    "browser": "158.0.8127.88",
+    "viewport": {
+      "height": 844,
+      "width": 390
+    },
+    "offline_ocr_summary": "R16 / UNKNOWN REVIEW\nMERCHANT CANDIDATES: 1\nCONTRACT CANDIDATES: 1\nCHANNEL CANDIDATES: 1\nPRIVATE / OTHER FLAGS: 1\nNO PAYMENT CLEARANCE"
+  },
+  "evidence_readonly_review": {
+    "eligible_real_pre_payment_screenshot_count": 0,
+    "commits": [
+      "0ea1c7b91ce4cf550f302769c186997df5fcdca7",
+      "cfcb703c4ff63eefecec12eb4d15a7dfcea0ef9b",
+      "d3c50d31365cf11194059f67e93946f090880f82",
+      "cc9f224485f68c9d97010e0c66a8b820e4304fe8"
+    ],
+    "notes": "No authorized actual pre-payment screenshot with verified time boundary. Historical reports and public policies are context, not transaction evidence."
+  },
+  "ios_next": {
+    "run_id": "52034577069",
+    "head_sha": "6f5f6594c782040388ce3a43ab19ab2d38b4f88c",
+    "branch": "research/tianyan-v03-r16-ios-simulator-20261227",
+    "status_at_seal": "queued",
+    "scope": "independent binary readback and simulator WKWebView; not physical iPhone and not Safari Home Screen installation"
+  },
+  "limits": [
+    "Synthetic screenshot; no measured real-world accuracy or completeness of redaction.",
+    "Summary reconstruction discards original pixels and displays counts, not proof of true identities or actual third party authorization.",
+    "No public web deployment performed; first trusted HTTPS initialization required, iOS caches may be evicted.",
+    "No physical iPhone control available, no real payment evidence received.",
+    "Public repository standard runner free per official billing docs; actual account invoice not accessed."
+  ],
+  "constraints": "No active contact, signup, payment, paid API, private screenshot upload, modification to mother branch or other scheduled tasks."
+}
