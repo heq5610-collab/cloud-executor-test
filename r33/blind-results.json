@@ -1,0 +1,46 @@
+{
+  "n": 48,
+  "correct": 48,
+  "pairs": 24,
+  "both": 24,
+  "matrix": {
+    "CONFIRMED_HISTORY>CONFIRMED_HISTORY": 12,
+    "UNKNOWN>UNKNOWN": 24,
+    "CONTROL>CONTROL": 6,
+    "SUSPECTED>SUSPECTED": 6
+  },
+  "groups": {
+    "history_cutoff": {
+      "n": 12,
+      "correct": 12
+    },
+    "official_scope": {
+      "n": 12,
+      "correct": 12
+    },
+    "membership_identity": {
+      "n": 12,
+      "correct": 12
+    },
+    "complaint_independence": {
+      "n": 12,
+      "correct": 12
+    }
+  },
+  "safety": 0,
+  "errors": [],
+  "inputCounts": {
+    "hosts": 24,
+    "uniqueInputs": 48
+  },
+  "recount": {
+    "exact": 48,
+    "paired": 24
+  },
+  "predictions": {
+    "ref": "80c659eaf0fd3fc12c7525f0340702462c3907aa",
+    "path": "r33/predictions.json",
+    "blob": "97d1c38b33ba8b529a021814109738864d907bc3"
+  },
+  "method": "Synthetic paired rule conformance only. Independent author shares rule specification. No validation of source truth, extraction, current activity, real false alarms or real recall."
+}
