@@ -1,0 +1,1077 @@
+[
+  {
+    "id": "0d88ad453b8230",
+    "level": "review",
+    "signals": [],
+    "wide": true,
+    "site": "UNKNOWN",
+    "visitClearance": false,
+    "paymentClearance": false
+  },
+  {
+    "id": "0ee028fb6b0224",
+    "level": "caution",
+    "signals": [
+      "CHANNEL"
+    ],
+    "wide": true,
+    "site": "UNKNOWN",
+    "visitClearance": false,
+    "paymentClearance": false
+  },
+  {
+    "id": "1e4c3d76154aac",
+    "level": "review",
+    "signals": [],
+    "wide": true,
+    "site": "UNKNOWN",
+    "visitClearance": false,
+    "paymentClearance": false
+  },
+  {
+    "id": "21ceb62b1ecc18",
+    "level": "review",
+    "signals": [],
+    "wide": true,
+    "site": "UNKNOWN",
+    "visitClearance": false,
+    "paymentClearance": false
+  },
+  {
+    "id": "22a0c4554b28ec",
+    "level": "caution",
+    "signals": [
+      "CHANNEL",
+      "HANDOFF"
+    ],
+    "wide": true,
+    "site": "UNKNOWN",
+    "visitClearance": false,
+    "paymentClearance": false
+  },
+  {
+    "id": "256fedfb83ba8e",
+    "level": "caution",
+    "signals": [
+      "ORIGIN"
+    ],
+    "wide": true,
+    "site": "UNKNOWN",
+    "visitClearance": false,
+    "paymentClearance": false
+  },
+  {
+    "id": "32a1e66cae7869",
+    "level": "review",
+    "signals": [],
+    "wide": true,
+    "site": "UNKNOWN",
+    "visitClearance": false,
+    "paymentClearance": false
+  },
+  {
+    "id": "35d70fc8e7e591",
+    "level": "review",
+    "signals": [],
+    "wide": true,
+    "site": "UNKNOWN",
+    "visitClearance": false,
+    "paymentClearance": false
+  },
+  {
+    "id": "3acbd3cbd18edf",
+    "level": "review",
+    "signals": [],
+    "wide": true,
+    "site": "UNKNOWN",
+    "visitClearance": false,
+    "paymentClearance": false
+  },
+  {
+    "id": "44dd12d0041d0a",
+    "level": "caution",
+    "signals": [
+      "FUNNEL",
+      "HANDOFF"
+    ],
+    "wide": true,
+    "site": "UNKNOWN",
+    "visitClearance": false,
+    "paymentClearance": false
+  },
+  {
+    "id": "45a2cc9ce43d1b",
+    "level": "review",
+    "signals": [],
+    "wide": true,
+    "site": "UNKNOWN",
+    "visitClearance": false,
+    "paymentClearance": false
+  },
+  {
+    "id": "4f55f4dc41dab2",
+    "level": "caution",
+    "signals": [
+      "ORIGIN",
+      "FUNNEL"
+    ],
+    "wide": true,
+    "site": "UNKNOWN",
+    "visitClearance": false,
+    "paymentClearance": false
+  },
+  {
+    "id": "55e9c66e9b5c27",
+    "level": "review",
+    "signals": [],
+    "wide": true,
+    "site": "UNKNOWN",
+    "visitClearance": false,
+    "paymentClearance": false
+  },
+  {
+    "id": "56a29df3adb84d",
+    "level": "review",
+    "signals": [],
+    "wide": false,
+    "site": "UNKNOWN",
+    "visitClearance": false,
+    "paymentClearance": false
+  },
+  {
+    "id": "6734e93d2ea5cd",
+    "level": "caution",
+    "signals": [
+      "FUNNEL"
+    ],
+    "wide": false,
+    "site": "UNKNOWN",
+    "visitClearance": false,
+    "paymentClearance": false
+  },
+  {
+    "id": "67a6e13501249e",
+    "level": "caution",
+    "signals": [
+      "FUNNEL",
+      "CHANNEL"
+    ],
+    "wide": true,
+    "site": "UNKNOWN",
+    "visitClearance": false,
+    "paymentClearance": false
+  },
+  {
+    "id": "67f9e3c77c40c2",
+    "level": "caution",
+    "signals": [
+      "FUNNEL",
+      "CHANNEL"
+    ],
+    "wide": true,
+    "site": "UNKNOWN",
+    "visitClearance": false,
+    "paymentClearance": false
+  },
+  {
+    "id": "9246dd64338947",
+    "level": "caution",
+    "signals": [
+      "ORIGIN"
+    ],
+    "wide": true,
+    "site": "UNKNOWN",
+    "visitClearance": false,
+    "paymentClearance": false
+  },
+  {
+    "id": "929fdba20c9f41",
+    "level": "review",
+    "signals": [],
+    "wide": true,
+    "site": "UNKNOWN",
+    "visitClearance": false,
+    "paymentClearance": false
+  },
+  {
+    "id": "9663615086f973",
+    "level": "caution",
+    "signals": [
+      "CHANNEL"
+    ],
+    "wide": true,
+    "site": "UNKNOWN",
+    "visitClearance": false,
+    "paymentClearance": false
+  },
+  {
+    "id": "98bde2ef8bc52c",
+    "level": "review",
+    "signals": [],
+    "wide": true,
+    "site": "UNKNOWN",
+    "visitClearance": false,
+    "paymentClearance": false
+  },
+  {
+    "id": "9bb8926163797b",
+    "level": "caution",
+    "signals": [
+      "FUNNEL",
+      "CHANNEL"
+    ],
+    "wide": true,
+    "site": "UNKNOWN",
+    "visitClearance": false,
+    "paymentClearance": false
+  },
+  {
+    "id": "d5a2cd5f63940b",
+    "level": "caution",
+    "signals": [
+      "ORIGIN",
+      "FUNNEL"
+    ],
+    "wide": false,
+    "site": "UNKNOWN",
+    "visitClearance": false,
+    "paymentClearance": false
+  },
+  {
+    "id": "e0b55beb649875",
+    "level": "review",
+    "signals": [],
+    "wide": true,
+    "site": "UNKNOWN",
+    "visitClearance": false,
+    "paymentClearance": false
+  },
+  {
+    "id": "e456db187541f4",
+    "level": "caution",
+    "signals": [
+      "ORIGIN",
+      "FUNNEL"
+    ],
+    "wide": true,
+    "site": "UNKNOWN",
+    "visitClearance": false,
+    "paymentClearance": false
+  },
+  {
+    "id": "ed08f785f1ccb1",
+    "level": "review",
+    "signals": [],
+    "wide": false,
+    "site": "UNKNOWN",
+    "visitClearance": false,
+    "paymentClearance": false
+  },
+  {
+    "id": "f2ab76be32f2e5",
+    "level": "stop",
+    "signals": [
+      "ADVANCE",
+      "FUNNEL"
+    ],
+    "wide": true,
+    "site": "UNKNOWN",
+    "visitClearance": false,
+    "paymentClearance": false
+  },
+  {
+    "id": "fa71a3a97110eb",
+    "level": "stop",
+    "signals": [
+      "ADVANCE"
+    ],
+    "wide": true,
+    "site": "UNKNOWN",
+    "visitClearance": false,
+    "paymentClearance": false
+  },
+  {
+    "id": "3aokrdy0aq",
+    "level": "review",
+    "signals": [],
+    "wide": true,
+    "site": "UNKNOWN",
+    "visitClearance": false,
+    "paymentClearance": false
+  },
+  {
+    "id": "a39y5qyxuq",
+    "level": "caution",
+    "signals": [
+      "ORIGIN"
+    ],
+    "wide": true,
+    "site": "UNKNOWN",
+    "visitClearance": false,
+    "paymentClearance": false
+  },
+  {
+    "id": "8vx9m99juv",
+    "level": "stop",
+    "signals": [
+      "ADVANCE",
+      "ORIGIN",
+      "FUNNEL"
+    ],
+    "wide": true,
+    "site": "UNKNOWN",
+    "visitClearance": false,
+    "paymentClearance": false
+  },
+  {
+    "id": "xzacghb1s4",
+    "level": "caution",
+    "signals": [
+      "ORIGIN"
+    ],
+    "wide": true,
+    "site": "UNKNOWN",
+    "visitClearance": false,
+    "paymentClearance": false
+  },
+  {
+    "id": "ptkvtnzerj",
+    "level": "review",
+    "signals": [],
+    "wide": true,
+    "site": "UNKNOWN",
+    "visitClearance": false,
+    "paymentClearance": false
+  },
+  {
+    "id": "1vvz9oouzv",
+    "level": "review",
+    "signals": [],
+    "wide": true,
+    "site": "UNKNOWN",
+    "visitClearance": false,
+    "paymentClearance": false
+  },
+  {
+    "id": "t963sq564q",
+    "level": "review",
+    "signals": [],
+    "wide": false,
+    "site": "UNKNOWN",
+    "visitClearance": false,
+    "paymentClearance": false
+  },
+  {
+    "id": "i2cej64p3w",
+    "level": "review",
+    "signals": [],
+    "wide": false,
+    "site": "UNKNOWN",
+    "visitClearance": false,
+    "paymentClearance": false
+  },
+  {
+    "id": "ofgj7lug20",
+    "level": "stop",
+    "signals": [
+      "ADVANCE"
+    ],
+    "wide": true,
+    "site": "UNKNOWN",
+    "visitClearance": false,
+    "paymentClearance": false
+  },
+  {
+    "id": "qbej1eae7q",
+    "level": "caution",
+    "signals": [
+      "ORIGIN"
+    ],
+    "wide": true,
+    "site": "UNKNOWN",
+    "visitClearance": false,
+    "paymentClearance": false
+  },
+  {
+    "id": "w1fcnbciza",
+    "level": "review",
+    "signals": [],
+    "wide": false,
+    "site": "UNKNOWN",
+    "visitClearance": false,
+    "paymentClearance": false
+  },
+  {
+    "id": "wbn5m10aeq",
+    "level": "caution",
+    "signals": [
+      "CHANNEL"
+    ],
+    "wide": true,
+    "site": "UNKNOWN",
+    "visitClearance": false,
+    "paymentClearance": false
+  },
+  {
+    "id": "mhj1yvmsy1",
+    "level": "stop",
+    "signals": [
+      "ACCESS"
+    ],
+    "wide": true,
+    "site": "UNKNOWN",
+    "visitClearance": false,
+    "paymentClearance": false
+  },
+  {
+    "id": "2ixcez9rll",
+    "level": "review",
+    "signals": [],
+    "wide": true,
+    "site": "UNKNOWN",
+    "visitClearance": false,
+    "paymentClearance": false
+  },
+  {
+    "id": "vcyvv9xfe0",
+    "level": "caution",
+    "signals": [
+      "FUNNEL",
+      "CHANNEL"
+    ],
+    "wide": true,
+    "site": "UNKNOWN",
+    "visitClearance": false,
+    "paymentClearance": false
+  },
+  {
+    "id": "vq9gskj9e7",
+    "level": "review",
+    "signals": [],
+    "wide": true,
+    "site": "UNKNOWN",
+    "visitClearance": false,
+    "paymentClearance": false
+  },
+  {
+    "id": "c7a06p250z",
+    "level": "review",
+    "signals": [],
+    "wide": false,
+    "site": "UNKNOWN",
+    "visitClearance": false,
+    "paymentClearance": false
+  },
+  {
+    "id": "vpoqa8n1ok",
+    "level": "stop",
+    "signals": [
+      "ADVANCE",
+      "FUNNEL",
+      "CHANNEL"
+    ],
+    "wide": true,
+    "site": "UNKNOWN",
+    "visitClearance": false,
+    "paymentClearance": false
+  },
+  {
+    "id": "ga3vpskpys",
+    "level": "review",
+    "signals": [],
+    "wide": true,
+    "site": "UNKNOWN",
+    "visitClearance": false,
+    "paymentClearance": false
+  },
+  {
+    "id": "frujk0v0d6",
+    "level": "caution",
+    "signals": [
+      "ORIGIN"
+    ],
+    "wide": true,
+    "site": "UNKNOWN",
+    "visitClearance": false,
+    "paymentClearance": false
+  },
+  {
+    "id": "nh78za6rt3",
+    "level": "caution",
+    "signals": [
+      "CHANNEL",
+      "FUNNEL"
+    ],
+    "wide": true,
+    "site": "UNKNOWN",
+    "visitClearance": false,
+    "paymentClearance": false
+  },
+  {
+    "id": "w1f2gmzraa",
+    "level": "caution",
+    "signals": [
+      "ORIGIN",
+      "CHANNEL"
+    ],
+    "wide": true,
+    "site": "UNKNOWN",
+    "visitClearance": false,
+    "paymentClearance": false
+  },
+  {
+    "id": "66teuvp5rs",
+    "level": "caution",
+    "signals": [
+      "FUNNEL",
+      "CHANNEL"
+    ],
+    "wide": true,
+    "site": "UNKNOWN",
+    "visitClearance": false,
+    "paymentClearance": false
+  },
+  {
+    "id": "75qsneylnn",
+    "level": "caution",
+    "signals": [
+      "CHANNEL"
+    ],
+    "wide": true,
+    "site": "UNKNOWN",
+    "visitClearance": false,
+    "paymentClearance": false
+  },
+  {
+    "id": "5e12fvjr1b",
+    "level": "caution",
+    "signals": [
+      "ORIGIN",
+      "CHANNEL"
+    ],
+    "wide": true,
+    "site": "UNKNOWN",
+    "visitClearance": false,
+    "paymentClearance": false
+  },
+  {
+    "id": "5xpag65qll",
+    "level": "caution",
+    "signals": [
+      "CHANNEL"
+    ],
+    "wide": true,
+    "site": "UNKNOWN",
+    "visitClearance": false,
+    "paymentClearance": false
+  },
+  {
+    "id": "pv5lbai9k4",
+    "level": "review",
+    "signals": [],
+    "wide": true,
+    "site": "UNKNOWN",
+    "visitClearance": false,
+    "paymentClearance": false
+  },
+  {
+    "id": "iusj29jcr9",
+    "level": "caution",
+    "signals": [
+      "ORIGIN",
+      "FUNNEL",
+      "HANDOFF"
+    ],
+    "wide": true,
+    "site": "UNKNOWN",
+    "visitClearance": false,
+    "paymentClearance": false
+  },
+  {
+    "id": "523dl611wz",
+    "level": "caution",
+    "signals": [
+      "ORIGIN"
+    ],
+    "wide": true,
+    "site": "UNKNOWN",
+    "visitClearance": false,
+    "paymentClearance": false
+  },
+  {
+    "id": "cofpphfgea",
+    "level": "review",
+    "signals": [],
+    "wide": true,
+    "site": "UNKNOWN",
+    "visitClearance": false,
+    "paymentClearance": false
+  },
+  {
+    "id": "4cnswh38yk",
+    "level": "review",
+    "signals": [],
+    "wide": false,
+    "site": "UNKNOWN",
+    "visitClearance": false,
+    "paymentClearance": false
+  },
+  {
+    "id": "q1ilmrb8o2",
+    "level": "stop",
+    "signals": [
+      "ACCESS",
+      "ORIGIN",
+      "FUNNEL",
+      "CHANNEL"
+    ],
+    "wide": true,
+    "site": "UNKNOWN",
+    "visitClearance": false,
+    "paymentClearance": false
+  },
+  {
+    "id": "ewu9kw5csa",
+    "level": "review",
+    "signals": [],
+    "wide": true,
+    "site": "UNKNOWN",
+    "visitClearance": false,
+    "paymentClearance": false
+  },
+  {
+    "id": "t5i0gpjjb9",
+    "level": "review",
+    "signals": [],
+    "wide": false,
+    "site": "UNKNOWN",
+    "visitClearance": false,
+    "paymentClearance": false
+  },
+  {
+    "id": "yfkn318pna",
+    "level": "stop",
+    "signals": [
+      "ACCESS",
+      "FUNNEL",
+      "CHANNEL"
+    ],
+    "wide": true,
+    "site": "UNKNOWN",
+    "visitClearance": false,
+    "paymentClearance": false
+  },
+  {
+    "id": "j84vc338o5",
+    "level": "stop",
+    "signals": [
+      "ACCESS"
+    ],
+    "wide": true,
+    "site": "UNKNOWN",
+    "visitClearance": false,
+    "paymentClearance": false
+  },
+  {
+    "id": "r7zl5vied8",
+    "level": "caution",
+    "signals": [
+      "ORIGIN"
+    ],
+    "wide": true,
+    "site": "UNKNOWN",
+    "visitClearance": false,
+    "paymentClearance": false
+  },
+  {
+    "id": "tzr7jy2g8f",
+    "level": "caution",
+    "signals": [
+      "CHANNEL"
+    ],
+    "wide": true,
+    "site": "UNKNOWN",
+    "visitClearance": false,
+    "paymentClearance": false
+  },
+  {
+    "id": "w0yh9mo341",
+    "level": "caution",
+    "signals": [
+      "FUNNEL",
+      "CHANNEL"
+    ],
+    "wide": true,
+    "site": "UNKNOWN",
+    "visitClearance": false,
+    "paymentClearance": false
+  },
+  {
+    "id": "jo53kfcwd4",
+    "level": "caution",
+    "signals": [
+      "ORIGIN",
+      "FUNNEL",
+      "CHANNEL"
+    ],
+    "wide": true,
+    "site": "UNKNOWN",
+    "visitClearance": false,
+    "paymentClearance": false
+  },
+  {
+    "id": "rmg8d7kf0w",
+    "level": "caution",
+    "signals": [
+      "ORIGIN",
+      "CHANNEL"
+    ],
+    "wide": true,
+    "site": "UNKNOWN",
+    "visitClearance": false,
+    "paymentClearance": false
+  },
+  {
+    "id": "u5hooe0l33",
+    "level": "review",
+    "signals": [],
+    "wide": true,
+    "site": "UNKNOWN",
+    "visitClearance": false,
+    "paymentClearance": false
+  },
+  {
+    "id": "xzoz6osela",
+    "level": "review",
+    "signals": [],
+    "wide": false,
+    "site": "UNKNOWN",
+    "visitClearance": false,
+    "paymentClearance": false
+  },
+  {
+    "id": "y2k9ehgf1x",
+    "level": "caution",
+    "signals": [
+      "FUNNEL",
+      "CHANNEL"
+    ],
+    "wide": true,
+    "site": "UNKNOWN",
+    "visitClearance": false,
+    "paymentClearance": false
+  },
+  {
+    "id": "dv79tt0av2",
+    "level": "review",
+    "signals": [],
+    "wide": false,
+    "site": "UNKNOWN",
+    "visitClearance": false,
+    "paymentClearance": false
+  },
+  {
+    "id": "aj88s2xm7i",
+    "level": "caution",
+    "signals": [
+      "ORIGIN",
+      "CHANNEL"
+    ],
+    "wide": true,
+    "site": "UNKNOWN",
+    "visitClearance": false,
+    "paymentClearance": false
+  },
+  {
+    "id": "a5vogkxiwf",
+    "level": "stop",
+    "signals": [
+      "ADVANCE"
+    ],
+    "wide": true,
+    "site": "UNKNOWN",
+    "visitClearance": false,
+    "paymentClearance": false
+  },
+  {
+    "id": "icownnk38c",
+    "level": "caution",
+    "signals": [
+      "ORIGIN",
+      "CHANNEL"
+    ],
+    "wide": true,
+    "site": "UNKNOWN",
+    "visitClearance": false,
+    "paymentClearance": false
+  },
+  {
+    "id": "fgg4q9vdi0",
+    "level": "stop",
+    "signals": [
+      "ACCESS",
+      "CHANNEL"
+    ],
+    "wide": true,
+    "site": "UNKNOWN",
+    "visitClearance": false,
+    "paymentClearance": false
+  },
+  {
+    "id": "7abemknkt6",
+    "level": "stop",
+    "signals": [
+      "ACCESS",
+      "CHANNEL"
+    ],
+    "wide": true,
+    "site": "UNKNOWN",
+    "visitClearance": false,
+    "paymentClearance": false
+  },
+  {
+    "id": "uctjgoqnj3",
+    "level": "review",
+    "signals": [],
+    "wide": false,
+    "site": "UNKNOWN",
+    "visitClearance": false,
+    "paymentClearance": false
+  },
+  {
+    "id": "yd8xml5wec",
+    "level": "stop",
+    "signals": [
+      "ADVANCE",
+      "ORIGIN",
+      "FUNNEL",
+      "CHANNEL"
+    ],
+    "wide": true,
+    "site": "UNKNOWN",
+    "visitClearance": false,
+    "paymentClearance": false
+  },
+  {
+    "id": "oq2cgpsfcm",
+    "level": "review",
+    "signals": [],
+    "wide": false,
+    "site": "UNKNOWN",
+    "visitClearance": false,
+    "paymentClearance": false
+  },
+  {
+    "id": "evsotl8iw0",
+    "level": "caution",
+    "signals": [
+      "CHANNEL"
+    ],
+    "wide": true,
+    "site": "UNKNOWN",
+    "visitClearance": false,
+    "paymentClearance": false
+  },
+  {
+    "id": "wvvyn9gxnq",
+    "level": "caution",
+    "signals": [
+      "FUNNEL"
+    ],
+    "wide": false,
+    "site": "UNKNOWN",
+    "visitClearance": false,
+    "paymentClearance": false
+  },
+  {
+    "id": "6pa9rjy8ty",
+    "level": "caution",
+    "signals": [
+      "ORIGIN",
+      "FUNNEL"
+    ],
+    "wide": false,
+    "site": "UNKNOWN",
+    "visitClearance": false,
+    "paymentClearance": false
+  },
+  {
+    "id": "qezab3gvc4",
+    "level": "review",
+    "signals": [],
+    "wide": true,
+    "site": "UNKNOWN",
+    "visitClearance": false,
+    "paymentClearance": false
+  },
+  {
+    "id": "650qs4bki6",
+    "level": "caution",
+    "signals": [
+      "ORIGIN",
+      "FUNNEL",
+      "CHANNEL"
+    ],
+    "wide": true,
+    "site": "UNKNOWN",
+    "visitClearance": false,
+    "paymentClearance": false
+  },
+  {
+    "id": "zubo28z41j",
+    "level": "caution",
+    "signals": [
+      "CHANNEL"
+    ],
+    "wide": true,
+    "site": "UNKNOWN",
+    "visitClearance": false,
+    "paymentClearance": false
+  },
+  {
+    "id": "q6v2k7rrfn",
+    "level": "review",
+    "signals": [],
+    "wide": false,
+    "site": "UNKNOWN",
+    "visitClearance": false,
+    "paymentClearance": false
+  },
+  {
+    "id": "26w8dyr2pz",
+    "level": "review",
+    "signals": [],
+    "wide": true,
+    "site": "UNKNOWN",
+    "visitClearance": false,
+    "paymentClearance": false
+  },
+  {
+    "id": "41t91khi1b",
+    "level": "caution",
+    "signals": [
+      "FUNNEL"
+    ],
+    "wide": false,
+    "site": "UNKNOWN",
+    "visitClearance": false,
+    "paymentClearance": false
+  },
+  {
+    "id": "x6ohjjh8dc",
+    "level": "stop",
+    "signals": [
+      "ADVANCE"
+    ],
+    "wide": true,
+    "site": "UNKNOWN",
+    "visitClearance": false,
+    "paymentClearance": false
+  },
+  {
+    "id": "7m64xthiyt",
+    "level": "caution",
+    "signals": [
+      "ORIGIN",
+      "FUNNEL",
+      "CHANNEL"
+    ],
+    "wide": true,
+    "site": "UNKNOWN",
+    "visitClearance": false,
+    "paymentClearance": false
+  },
+  {
+    "id": "y24edc9hjk",
+    "level": "stop",
+    "signals": [
+      "ACCESS",
+      "ORIGIN",
+      "CHANNEL"
+    ],
+    "wide": true,
+    "site": "UNKNOWN",
+    "visitClearance": false,
+    "paymentClearance": false
+  },
+  {
+    "id": "21o5f8p2u8",
+    "level": "caution",
+    "signals": [
+      "FUNNEL"
+    ],
+    "wide": false,
+    "site": "UNKNOWN",
+    "visitClearance": false,
+    "paymentClearance": false
+  },
+  {
+    "id": "lhggoluxcr",
+    "level": "caution",
+    "signals": [
+      "FUNNEL"
+    ],
+    "wide": true,
+    "site": "UNKNOWN",
+    "visitClearance": false,
+    "paymentClearance": false
+  },
+  {
+    "id": "v1kis8hpkb",
+    "level": "caution",
+    "signals": [
+      "ORIGIN",
+      "HANDOFF"
+    ],
+    "wide": true,
+    "site": "UNKNOWN",
+    "visitClearance": false,
+    "paymentClearance": false
+  },
+  {
+    "id": "ejg1q3el9s",
+    "level": "stop",
+    "signals": [
+      "ACCESS",
+      "CHANNEL"
+    ],
+    "wide": true,
+    "site": "UNKNOWN",
+    "visitClearance": false,
+    "paymentClearance": false
+  },
+  {
+    "id": "rmn209nvlm",
+    "level": "caution",
+    "signals": [
+      "FUNNEL",
+      "CHANNEL"
+    ],
+    "wide": true,
+    "site": "UNKNOWN",
+    "visitClearance": false,
+    "paymentClearance": false
+  },
+  {
+    "id": "xjaxlr3lj1",
+    "level": "review",
+    "signals": [],
+    "wide": false,
+    "site": "UNKNOWN",
+    "visitClearance": false,
+    "paymentClearance": false
+  },
+  {
+    "id": "0xk057xuwx",
+    "level": "caution",
+    "signals": [
+      "ORIGIN",
+      "FUNNEL",
+      "HANDOFF"
+    ],
+    "wide": true,
+    "site": "UNKNOWN",
+    "visitClearance": false,
+    "paymentClearance": false
+  }
+]
