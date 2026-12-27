@@ -1,0 +1,51 @@
+{
+  "refs": {
+    "a": "85814c56abef006f823d1570d7fe97c0c3e6bac2",
+    "b": "5ffd182d68c528dbf5f4497a4640885a8a1b8849",
+    "trio": "a563768ff2ef36352cfba761f69ba0c20e2e951c"
+  },
+  "rule": {
+    "ref": "c2eadda039079645fc4a73b1731b4293f46c766b",
+    "path": "r36/engine-1.js",
+    "blob": "798ebc23be56206812b5351834c924b624a869c7",
+    "bytes": 18994,
+    "sha256": "f735d06ff46102b4543f8e24db1d1366b4b258a41ae6526d523393dae110b91a"
+  },
+  "driver": {
+    "ref": "2bc40b3cd219566b3b290d7822c0f06b017c76ee",
+    "path": "r36/predict-1.js",
+    "blob": "5ed3cc3df127e5939d533b9da593627144733baa",
+    "bytes": 321,
+    "sha256": "771269ff8818d510fc4e73d8cdd53e0db07522e73ed5c9dbbdfb583076abb61e"
+  },
+  "score": {
+    "ref": "34330beae5df250684dc87f785d93fe84c9d4af2",
+    "path": "r36/score.js",
+    "blob": "383e9198e8b96faf4949f9d410f1064888e5a0c3",
+    "bytes": 902,
+    "sha256": "22107bb5ef5cd447e5492881bc24ea678ac66cfbf33759aa9497c91f9761e3ac"
+  },
+  "audit": {
+    "ref": "4b2b431f768d37387285e71b8b97d5e2d34a48f0",
+    "path": "r36/audit-first.json",
+    "blob": "52d580289c5ba028d130d41e6e9068d8437810ab",
+    "bytes": 49727,
+    "sha256": "4034f63444cd3287e469efe49479f23be02c2091f2f52ca9c2587cae80f1e9ec"
+  },
+  "initial": {
+    "ref": "0b407610376e4779e0d2bebdc5980a391594394b",
+    "path": "r36/freeze.json",
+    "blob": "e20d81795b6deab8f51e1bb01435adecf4fb6fd4",
+    "bytes": 3608,
+    "sha256": "b0c2a907313f0fd1237b6721f1e61f65fe7673597c9316a66b8ed1a51674d7c8"
+  },
+  "protocol": {
+    "ref": "8dfda5bb4163d2b081c50fdc30abdbea736748d2",
+    "path": "r36/protocol.json",
+    "blob": "92cbee28ae6a9d6e0fcac152eaa3b219c3481a20",
+    "bytes": 3314,
+    "sha256": "5eb27b2d7b398918857f345a67b88fcfdbc00226fd983a785526dd30106746e9"
+  },
+  "arms": "A B C 不变，D 为 R36.1 逐条，E 为 R36.1 最近三条。E 与 A 仍需同时改善。同组输入，公开资料和合成三联分别报告。",
+  "limits": "修正参考了首轮已揭晓样本，此轮只评估另两组公开材料与另制合成材料，预测先提交。沿用原整理者，未做到团队或写作风格独立。每个案件材料只收一例。主表删除未能独立确认先于首次付款的操作概括，保留缺失分母。警惕旧活动与第三方收款的相互遮蔽。"
+}
