@@ -1,0 +1,125 @@
+{
+  "id": "Q01B",
+  "track": "天眼·反诈 V0.3",
+  "asOf": "2026-12-27 Asia/Shanghai",
+  "parent": "1bb39bed7b71f5a778c59b741d4b20eb6bb5fe15",
+  "priorManifest": "d0b0a5c28e57825d552ec92f65a0786929a137e068cafbc8cafa536962a9ecdb",
+  "priorStatus": "4/4 verified without re-running the QR experiment",
+  "dependency": {
+    "path": "r38/gate.cjs",
+    "sha256": "540f2cf996e5278412ba8c2794cfa6162ba68246ba263c1e3e4bf8df8db095dd",
+    "bytes": 2723
+  },
+  "status": "PAYMENT_ATTRIBUTION_UNKNOWN",
+  "projectRole": "Independent follow-up only. No production change.",
+  "sources": [
+    {
+      "key": "A",
+      "scope": "Existing evidence for this case",
+      "observation": "Promotion and reward only. No new charge, terms, receipt or billing entry observed in the scene change.",
+      "countRule": "One case. No new payment examples. A reward offer does not prove crediting, free trial terms, payment, or recurrence."
+    },
+    {
+      "key": "B",
+      "scope": "Public indexed excerpts only",
+      "observation": "No exact attribution supported by the results.",
+      "channels": [
+        "Payment and subscription help",
+        "App store disclosures",
+        "Consumer complaints",
+        "Regulatory and judicial notices",
+        "Business information",
+        "Terms, refunds and charge descriptors"
+      ],
+      "limit": "Coverage is limited to public search indexes. No private account records, no logged-in or target queries."
+    },
+    {
+      "key": "C",
+      "scope": "Third-party domain report",
+      "observation": "Batch metadata, mirrors collapsed. No entity or exact registration event verified. Do not infer a lifecycle change or recent activity."
+    },
+    {
+      "key": "D",
+      "scope": "Official general guidance, no case-specific merchant findings",
+      "refs": [
+        "https://www.identity.digital/help-articles/grace-periods-explained",
+        "https://pay.wechatpay.cn/doc/v3/merchant/4016179629",
+        "https://pay.wechatpay.cn/doc/v3/partner/4012760520",
+        "https://pay.wechatpay.cn/doc/v3/merchant/4013071246",
+        "https://open.alipay.com/operatingGuide.htm"
+      ]
+    }
+  ],
+  "caseFlags": {
+    "source": "PROMO"
+  },
+  "fact": {
+    "merchant": "UNKNOWN",
+    "inWindow": null,
+    "contract": "UNKNOWN",
+    "entrustedCollection": "UNKNOWN",
+    "billingHost": "UNKNOWN",
+    "ultimateBeneficiary": "UNKNOWN",
+    "fraudVerdict": "UNKNOWN",
+    "paymentClearance": false,
+    "missing": [
+      "source",
+      "samePayment",
+      "successfulPayment",
+      "paymentDay",
+      "channel",
+      "singlePaidAmount",
+      "product",
+      "merchantLegalName",
+      "merchantRole",
+      "conflictCheck"
+    ],
+    "operator": "UNKNOWN",
+    "recurringDebit": "UNKNOWN",
+    "safety": "UNKNOWN"
+  },
+  "tests": {
+    "combinations": 1260,
+    "individualUnknown": 51,
+    "individualReviewable": 3,
+    "badInputsRejected": 7,
+    "assertions": 3948
+  },
+  "rating": "C",
+  "unknown": [
+    "siteBrand",
+    "businessCategory",
+    "pricing",
+    "paymentChannel",
+    "actualDebit",
+    "subscription",
+    "merchant",
+    "collectionAuthority",
+    "billingHost",
+    "attributedComplaint",
+    "commonControl",
+    "currentOperation",
+    "fraud"
+  ],
+  "resume": [
+    "Keep the original case and this addendum separate from unrelated cases and blind test sets.",
+    "Only if older evidence is already available, compare original order, provider, payment event, payer amount and recipient role in private. Never solicit a test purchase, personal details, raw identifiers or referral URLs.",
+    "Treat services, contracts and recurring debit as separate claims. Only document comparable events. Maintain UNKNOWN if unsupported."
+  ],
+  "privacy": "No raw source material, target identifiers or payment details retained in this public record.",
+  "audit": {
+    "enumeratedDimensions": [
+      7,
+      3,
+      3,
+      5,
+      4
+    ],
+    "fixedOthers": true,
+    "structuredInputs": 1314,
+    "distinctStructuredInputs": 1297,
+    "independentPaymentSamples": 0,
+    "actualCaseDoesNotConfirmDebit": true,
+    "noClassifierBenchmark": true
+  }
+}
