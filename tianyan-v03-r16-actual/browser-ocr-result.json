@@ -1,0 +1,41 @@
+{
+  "run_id": "52032950189",
+  "head_sha": "6640287741af09b018818aa3fd4b8395f22d6357",
+  "status": "SYNTHETIC_BROWSER_WASM_PASS",
+  "checks": {
+    "direct_browser_WASM_image_OCR_executed": true,
+    "full_SHA256_browser_vs_Python_exact": true,
+    "direct_OCR_candidate_present": true,
+    "safe_reconstruction_summary_no_original_private_values": true,
+    "local_worker_and_language_requests": true,
+    "local_WASM_resource_requested": true,
+    "no_external_http_request_observed_in_main_browser_log": true
+  },
+  "scope": "synthetic-only local browser WASM direct image; Linux Chrome mobile viewport, not iPhone",
+  "real_iOS_tests": 0,
+  "real_user_transactions": 0,
+  "paid_api_calls": 0,
+  "safe_reconstruction_canvas_digest": "931fc10a00a13ff4fcc00921f8ea4e5368d6eb82e9686228567df92b89d1cdcc",
+  "full_fixture_sha256": "d0131dcbb459a2bb7a330c2030f8148d0bfad36b06efb39c3a353452d893a4c0",
+  "browser": {
+    "engine": "chrome",
+    "version": "158.0.8127.88",
+    "viewport": {
+      "height": 1440,
+      "width": 665
+    },
+    "actual_iOS": false,
+    "network_local_paths_count": 8
+  },
+  "request_counts": {
+    "main_browser_http_external": 0,
+    "local_server_gets": 8
+  },
+  "limits": [
+    "headless Chromium mobile viewport only; no actual iOS",
+    "synthetic screenshot only; no real claim of OCR accuracy or privacy completeness",
+    "canvas reconstructed from count/status only, no original source pixels; not a complete image-level forensic redaction",
+    "main browser network log and loopback server requests; worker internal log coverage limited",
+    "local vendor assets built in runner; mobile installation not performed"
+  ]
+}
