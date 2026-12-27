@@ -1,0 +1,35 @@
+{
+  "before": {
+    "ref": "b78b6554e59230c89daba509bb6f5dba658c7bd1",
+    "path": "r33/snapshot.json",
+    "blob": "8aa35508ed2b9d27f5fcf123399b18dfad3c1a33"
+  },
+  "after": "R33.2",
+  "added": [
+    {
+      "id": "DE-BERLIN",
+      "digest": "a31d47a16306d24609b4da4fc36d2e21e1b4e86bd2e916ffa786921f2fcd0e72",
+      "kind": "OFFICIAL",
+      "topic": "FAKE_DATING",
+      "source": "DECOURT",
+      "published": "2022-03-15",
+      "event": "2022-01-27",
+      "incident": "16 O 62/21",
+      "subject": null,
+      "note": "civil judgment; www exactly on page 2. Added AFTER independent lookup check."
+    }
+  ],
+  "source": [
+    "https://www.vzbv.de/sites/default/files/2022-03/LG%20Berlin_27.01.2022.pdf",
+    "https://www.vzbv.de/urteile/dating-portal-muss-deutlich-auf-fake-profile-hinweisen"
+  ],
+  "proof": "Verified www host in Berlin court PDF p.2 and finality confirmed by consumer organization. No evidence of live conduct. Identified by independent coverage check; original 5/6 result stands.",
+  "test": {
+    "type": "stub DOM; exposed development only",
+    "exactApexAndLookalike": [
+      "已确认有历史记录",
+      "待核实",
+      "待核实"
+    ]
+  }
+}
