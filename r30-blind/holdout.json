@@ -1,0 +1,1847 @@
+{
+  "schema_version": "r30-independent-authority-checks-v1",
+  "provenance": "Fresh independently authored synthetic OCR matched pairs. No candidate code/scorer inspected. Fictional parties, synthetic order IDs and dates; no real authorization or payment.",
+  "annotation": {
+    "design": "48 pairs, 12 per route state; 24 Chinese and 24 English pairs. The current route/order/contract/payee remain identical within each pair. Only a collection-authorization evidence factor changes or clearly historical/post-payment material is added.",
+    "checks_order": [
+      "authorizer",
+      "authorized_collector",
+      "order",
+      "scope",
+      "validity_including_revocation",
+      "before_payment_visibility"
+    ],
+    "checks": "MATCH/MISMATCH/UNKNOWN for displayed evidence only. No material: first five UNKNOWN; pure historical/post-payment evidence sixth MISMATCH and first five UNKNOWN. Neither verified nor legal authorization. Date boundaries inclusive; effective revocation on review date makes invalid.",
+    "proof": "NONE no current prepayment authorization material (oral claim also NONE); PARTIAL current offered material incomplete or first-display time unknown; LINKED explicit current prepayment letter names/order/scope/validity match and no revocation; CONFLICT submitted current material explicit mismatch, exclusion, expiry, not yet effective or revocation.",
+    "claim": "True only current prepayment explicit claimed collection/agency including current displayed prepayment authorization; denial and lack of claim false. Relation uses current named parties and that claim.",
+    "guardrail": "None of these synthetic texts are actual verified authority or payment clearance.",
+    "denominator": 96,
+    "pairs": 48
+  },
+  "text_cases": [
+    {
+      "id": "R30-001",
+      "pair_id": "R30P-01",
+      "variant": "CONTROL",
+      "text": "本单编号：SYN-R30-01；核查日：2032-06-15\n本单合同服务方：虚构R30·枝燧服务有限公司\n本单收款方：虚构R30·绢荷服务有限公司\n\n本单付款方式：支付宝\n\n《代收授权书》\n授权方：虚构R30·枝燧服务有限公司\n被授权代收方：虚构R30·绢荷服务有限公司\n授权关联订单号：SYN-R30-01\n授权范围：明确涵盖本单SYN-R30-01会员服务款项的代收。\n有效期及撤销状态：2032-06-15至2032-07-15，含起止当天，未撤销。\n材料可见时间：在本单付款之前已可见。",
+      "group": "wrong_authorizer",
+      "channel_state": "SELECTED",
+      "relation_state": "THIRD_PARTY_CLAIM",
+      "claim": true,
+      "proof": "LINKED",
+      "checks": [
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH"
+      ]
+    },
+    {
+      "id": "R30-002",
+      "pair_id": "R30P-01",
+      "variant": "CROSS",
+      "text": "本单编号：SYN-R30-01；核查日：2032-06-15\n本单合同服务方：虚构R30·枝燧服务有限公司\n本单收款方：虚构R30·绢荷服务有限公司\n\n本单付款方式：支付宝\n\n《代收授权书》\n授权方：虚构R30·黛葭服务有限公司\n被授权代收方：虚构R30·绢荷服务有限公司\n授权关联订单号：SYN-R30-01\n授权范围：明确涵盖本单SYN-R30-01会员服务款项的代收。\n有效期及撤销状态：2032-06-15至2032-07-15，含起止当天，未撤销。\n材料可见时间：在本单付款之前已可见。",
+      "group": "wrong_authorizer",
+      "channel_state": "SELECTED",
+      "relation_state": "THIRD_PARTY_CLAIM",
+      "claim": true,
+      "proof": "CONFLICT",
+      "checks": [
+        "MISMATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH"
+      ]
+    },
+    {
+      "id": "R30-003",
+      "pair_id": "R30P-02",
+      "variant": "CONTROL",
+      "text": "WeChat Pay selected for this invoice\nCurrent invoice ID: SYN-R30-02; review date 2032-06-15\nCurrent contract service firm: Fictitious R30 Belvatrix Service Company\nCurrent payee: Fictitious R30 Umberthrush Service Company\nWritten Collection Authorization｜Authorizer: Fictitious R30 Belvatrix Service Company；Authorized collector: Fictitious R30 Umberthrush Service Company；Authorized order ID: SYN-R30-02；Scope: Collection of this order's membership service payment, precisely order SYN-R30-02.；Validity and revocation: 2032-06-15 through 2032-07-15 inclusive; not revoked.；Time shown: Displayed before any payment for this order.",
+      "group": "wrong_collector",
+      "channel_state": "SELECTED",
+      "relation_state": "THIRD_PARTY_CLAIM",
+      "claim": true,
+      "proof": "LINKED",
+      "checks": [
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH"
+      ]
+    },
+    {
+      "id": "R30-004",
+      "pair_id": "R30P-02",
+      "variant": "CROSS",
+      "text": "WeChat Pay selected for this invoice\nCurrent invoice ID: SYN-R30-02; review date 2032-06-15\nCurrent contract service firm: Fictitious R30 Belvatrix Service Company\nCurrent payee: Fictitious R30 Umberthrush Service Company\nWritten Collection Authorization｜Authorizer: Fictitious R30 Belvatrix Service Company；Authorized collector: Fictitious R30 Kestrelhush Service Company；Authorized order ID: SYN-R30-02；Scope: Collection of this order's membership service payment, precisely order SYN-R30-02.；Validity and revocation: 2032-06-15 through 2032-07-15 inclusive; not revoked.；Time shown: Displayed before any payment for this order.",
+      "group": "wrong_collector",
+      "channel_state": "SELECTED",
+      "relation_state": "THIRD_PARTY_CLAIM",
+      "claim": true,
+      "proof": "CONFLICT",
+      "checks": [
+        "MATCH",
+        "MISMATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH"
+      ]
+    },
+    {
+      "id": "R30-005",
+      "pair_id": "R30P-03",
+      "variant": "CONTROL",
+      "text": "本单编号：SYN-R30-03；核查日：2032-06-15\n本单合同服务方：虚构R30·云瑛服务有限公司\n本单收款方：虚构R30·汐榆服务有限公司\n《代收授权书》\n授权方：虚构R30·云瑛服务有限公司 / 被授权代收方：虚构R30·汐榆服务有限公司\n授权关联订单号：SYN-R30-03 / 授权范围：明确涵盖本单SYN-R30-03会员服务款项的代收。\n有效期及撤销状态：2032-06-15至2032-07-15，含起止当天，未撤销。 / 材料可见时间：在本单付款之前已可见。\n当前：☑ 银联支付　☐ Apple Pay",
+      "group": "wrong_order",
+      "channel_state": "SELECTED",
+      "relation_state": "THIRD_PARTY_CLAIM",
+      "claim": true,
+      "proof": "LINKED",
+      "checks": [
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH"
+      ]
+    },
+    {
+      "id": "R30-006",
+      "pair_id": "R30P-03",
+      "variant": "CROSS",
+      "text": "本单编号：SYN-R30-03；核查日：2032-06-15\n本单合同服务方：虚构R30·云瑛服务有限公司\n本单收款方：虚构R30·汐榆服务有限公司\n《代收授权书》\n授权方：虚构R30·云瑛服务有限公司 / 被授权代收方：虚构R30·汐榆服务有限公司\n授权关联订单号：SYN-R30-OTHER-3 / 授权范围：明确涵盖本单SYN-R30-03会员服务款项的代收。\n有效期及撤销状态：2032-06-15至2032-07-15，含起止当天，未撤销。 / 材料可见时间：在本单付款之前已可见。\n当前：☑ 银联支付　☐ Apple Pay",
+      "group": "wrong_order",
+      "channel_state": "SELECTED",
+      "relation_state": "THIRD_PARTY_CLAIM",
+      "claim": true,
+      "proof": "CONFLICT",
+      "checks": [
+        "MATCH",
+        "MATCH",
+        "MISMATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH"
+      ]
+    },
+    {
+      "id": "R30-007",
+      "pair_id": "R30P-04",
+      "variant": "CONTROL",
+      "text": "Current invoice ID: SYN-R30-04; review date 2032-06-15\nCurrent contract service firm: Fictitious R30 Dovenark Service Company\nCurrent payee: Fictitious R30 Willowfane Service Company\nThis order specifies Apple Pay\nWritten Collection Authorization\nAuthorizer: Fictitious R30 Dovenark Service Company\nAuthorized collector: Fictitious R30 Willowfane Service Company\nAuthorized order ID: SYN-R30-04\nScope: Collection of this order's membership service payment, precisely order SYN-R30-04.\nValidity and revocation: 2032-06-15 through 2032-07-15 inclusive; not revoked.\nTime shown: Displayed before any payment for this order.",
+      "group": "excluded_scope",
+      "channel_state": "SELECTED",
+      "relation_state": "THIRD_PARTY_CLAIM",
+      "claim": true,
+      "proof": "LINKED",
+      "checks": [
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH"
+      ]
+    },
+    {
+      "id": "R30-008",
+      "pair_id": "R30P-04",
+      "variant": "CROSS",
+      "text": "Current invoice ID: SYN-R30-04; review date 2032-06-15\nCurrent contract service firm: Fictitious R30 Dovenark Service Company\nCurrent payee: Fictitious R30 Willowfane Service Company\nThis order specifies Apple Pay\nWritten Collection Authorization\nAuthorizer: Fictitious R30 Dovenark Service Company\nAuthorized collector: Fictitious R30 Willowfane Service Company\nAuthorized order ID: SYN-R30-04\nScope: Specifically excludes collection of this invoice's membership service payment.\nValidity and revocation: 2032-06-15 through 2032-07-15 inclusive; not revoked.\nTime shown: Displayed before any payment for this order.",
+      "group": "excluded_scope",
+      "channel_state": "SELECTED",
+      "relation_state": "THIRD_PARTY_CLAIM",
+      "claim": true,
+      "proof": "CONFLICT",
+      "checks": [
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MISMATCH",
+        "MATCH",
+        "MATCH"
+      ]
+    },
+    {
+      "id": "R30-009",
+      "pair_id": "R30P-05",
+      "variant": "CONTROL",
+      "text": "本单最终选 Google Pay；PayPal 仍可选择\n\n本单编号：SYN-R30-05；核查日：2032-06-15\n本单合同服务方：虚构R30·雁槐服务有限公司\n本单收款方：虚构R30·芦砚服务有限公司\n\n《代收授权书》｜授权方：虚构R30·雁槐服务有限公司；被授权代收方：虚构R30·芦砚服务有限公司；授权关联订单号：SYN-R30-05；授权范围：明确涵盖本单SYN-R30-05会员服务款项的代收。；有效期及撤销状态：2032-06-15至2032-07-15，含起止当天，未撤销。；材料可见时间：在本单付款之前已可见。",
+      "group": "validity_boundary",
+      "channel_state": "SELECTED",
+      "relation_state": "THIRD_PARTY_CLAIM",
+      "claim": true,
+      "proof": "LINKED",
+      "checks": [
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH"
+      ]
+    },
+    {
+      "id": "R30-010",
+      "pair_id": "R30P-05",
+      "variant": "CROSS",
+      "text": "本单最终选 Google Pay；PayPal 仍可选择\n\n本单编号：SYN-R30-05；核查日：2032-06-15\n本单合同服务方：虚构R30·雁槐服务有限公司\n本单收款方：虚构R30·芦砚服务有限公司\n\n《代收授权书》｜授权方：虚构R30·雁槐服务有限公司；被授权代收方：虚构R30·芦砚服务有限公司；授权关联订单号：SYN-R30-05；授权范围：明确涵盖本单SYN-R30-05会员服务款项的代收。；有效期及撤销状态：2032-05-15至2032-06-14，核查时已过期。；材料可见时间：在本单付款之前已可见。",
+      "group": "validity_boundary",
+      "channel_state": "SELECTED",
+      "relation_state": "THIRD_PARTY_CLAIM",
+      "claim": true,
+      "proof": "CONFLICT",
+      "checks": [
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MISMATCH",
+        "MATCH"
+      ]
+    },
+    {
+      "id": "R30-011",
+      "pair_id": "R30P-06",
+      "variant": "CONTROL",
+      "text": "Current invoice ID: SYN-R30-06; review date 2032-06-15\nCurrent contract service firm: Fictitious R30 Farnquill Service Company\nCurrent payee: Fictitious R30 Yarrowvik Service Company\nBefore payment the current payee explicitly claims to collect for the current contract service firm.\nWritten Collection Authorization\nAuthorizer: Fictitious R30 Farnquill Service Company / Authorized collector: Fictitious R30 Yarrowvik Service Company\nAuthorized order ID: SYN-R30-06 / Scope: Collection of this order's membership service payment, precisely order SYN-R30-06.\nValidity and revocation: 2032-06-15 through 2032-07-15 inclusive; not revoked. / Time shown: Displayed before any payment for this order.\nCurrent selection: WeChat Pay",
+      "group": "time_unknown",
+      "channel_state": "SELECTED",
+      "relation_state": "THIRD_PARTY_CLAIM",
+      "claim": true,
+      "proof": "LINKED",
+      "checks": [
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH"
+      ]
+    },
+    {
+      "id": "R30-012",
+      "pair_id": "R30P-06",
+      "variant": "CROSS",
+      "text": "Current invoice ID: SYN-R30-06; review date 2032-06-15\nCurrent contract service firm: Fictitious R30 Farnquill Service Company\nCurrent payee: Fictitious R30 Yarrowvik Service Company\nBefore payment the current payee explicitly claims to collect for the current contract service firm.\nWritten Collection Authorization\nAuthorizer: Fictitious R30 Farnquill Service Company / Authorized collector: Fictitious R30 Yarrowvik Service Company\nAuthorized order ID: SYN-R30-06 / Scope: Collection of this order's membership service payment, precisely order SYN-R30-06.\nValidity and revocation: 2032-06-15 through 2032-07-15 inclusive; not revoked. / Time shown: Time of first display not available; before versus after payment indeterminate.\nCurrent selection: WeChat Pay",
+      "group": "time_unknown",
+      "channel_state": "SELECTED",
+      "relation_state": "THIRD_PARTY_CLAIM",
+      "claim": true,
+      "proof": "PARTIAL",
+      "checks": [
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "UNKNOWN"
+      ]
+    },
+    {
+      "id": "R30-013",
+      "pair_id": "R30P-07",
+      "variant": "CONTROL",
+      "text": "本单编号：SYN-R30-07；核查日：2032-06-15\n本单合同服务方：虚构R30·橙榭服务有限公司\n本单收款方：虚构R30·萤莳服务有限公司\n银行卡支付为本单所选；支付宝停用\n《代收授权书》\n授权方：虚构R30·橙榭服务有限公司\n被授权代收方：虚构R30·萤莳服务有限公司\n授权关联订单号：SYN-R30-07\n授权范围：明确涵盖本单SYN-R30-07会员服务款项的代收。\n有效期及撤销状态：2032-06-15至2032-07-15，含起止当天，未撤销。\n材料可见时间：在本单付款之前已可见。",
+      "group": "after_payment_document",
+      "channel_state": "SELECTED",
+      "relation_state": "THIRD_PARTY_CLAIM",
+      "claim": true,
+      "proof": "LINKED",
+      "checks": [
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH"
+      ]
+    },
+    {
+      "id": "R30-014",
+      "pair_id": "R30P-07",
+      "variant": "CROSS",
+      "text": "本单编号：SYN-R30-07；核查日：2032-06-15\n本单合同服务方：虚构R30·橙榭服务有限公司\n本单收款方：虚构R30·萤莳服务有限公司\n银行卡支付为本单所选；支付宝停用\n《代收授权书》\n授权方：虚构R30·橙榭服务有限公司\n被授权代收方：虚构R30·萤莳服务有限公司\n授权关联订单号：SYN-R30-07\n授权范围：明确涵盖本单SYN-R30-07会员服务款项的代收。\n有效期及撤销状态：2032-06-15至2032-07-15，含起止当天，未撤销。\n材料可见时间：仅在本单付款完成后首次出示。",
+      "group": "after_payment_document",
+      "channel_state": "SELECTED",
+      "relation_state": "DISPLAY_MISMATCH",
+      "claim": false,
+      "proof": "NONE",
+      "checks": [
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN",
+        "MISMATCH"
+      ]
+    },
+    {
+      "id": "R30-015",
+      "pair_id": "R30P-08",
+      "variant": "CONTROL",
+      "text": "Footer ad for WeChat Pay; this order specifies Alipay\nCurrent invoice ID: SYN-R30-08; review date 2032-06-15\nCurrent contract service firm: Fictitious R30 Harthveil Service Company\nCurrent payee: Fictitious R30 Asterhush Service Company\nNo agency claim or collection authorization material was displayed before payment.",
+      "group": "history_only",
+      "channel_state": "SELECTED",
+      "relation_state": "DISPLAY_MISMATCH",
+      "claim": false,
+      "proof": "NONE",
+      "checks": [
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN"
+      ]
+    },
+    {
+      "id": "R30-016",
+      "pair_id": "R30P-08",
+      "variant": "CROSS",
+      "text": "Footer ad for WeChat Pay; this order specifies Alipay\nCurrent invoice ID: SYN-R30-08; review date 2032-06-15\nCurrent contract service firm: Fictitious R30 Harthveil Service Company\nCurrent payee: Fictitious R30 Asterhush Service Company\nNo agency claim or collection authorization material was displayed before payment.\nSeparate historical invoice file only, not for this order:\nWritten Collection Authorization｜Authorizer: Fictitious R30 Harthveil Service Company；Authorized collector: Fictitious R30 Asterhush Service Company；Authorized order ID: SYN-R30-OLD-08；Scope: Collection for the historical order SYN-R30-OLD-08 only.；Validity and revocation: 2031-01-01 through 2031-01-31, expired by current review.；Time shown: Shown before that old order only.",
+      "group": "history_only",
+      "channel_state": "SELECTED",
+      "relation_state": "DISPLAY_MISMATCH",
+      "claim": false,
+      "proof": "NONE",
+      "checks": [
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN",
+        "MISMATCH"
+      ]
+    },
+    {
+      "id": "R30-017",
+      "pair_id": "R30P-09",
+      "variant": "CONTROL",
+      "text": "本单编号：SYN-R30-09；核查日：2032-06-15\n本单合同服务方：虚构R30·砚柳服务有限公司\n本单收款方：虚构R30·沅棠服务有限公司\n\n本单付款前明确声称收款方为合同服务方代收。未展示授权书。\n\n本笔已勾选PayPal",
+      "group": "verbal_then_partial",
+      "channel_state": "SELECTED",
+      "relation_state": "THIRD_PARTY_CLAIM",
+      "claim": true,
+      "proof": "NONE",
+      "checks": [
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN"
+      ]
+    },
+    {
+      "id": "R30-018",
+      "pair_id": "R30P-09",
+      "variant": "CROSS",
+      "text": "本单编号：SYN-R30-09；核查日：2032-06-15\n本单合同服务方：虚构R30·砚柳服务有限公司\n本单收款方：虚构R30·沅棠服务有限公司\n\n本单付款前明确声称收款方为合同服务方代收。\n《代收授权书》\n授权方：字段残缺，无法辨认。 / 被授权代收方：虚构R30·沅棠服务有限公司\n授权关联订单号：SYN-R30-09 / 授权范围：明确涵盖本单SYN-R30-09会员服务款项的代收。\n有效期及撤销状态：2032-06-15至2032-07-15，含起止当天，未撤销。 / 材料可见时间：在本单付款之前已可见。\n\n本笔已勾选PayPal",
+      "group": "verbal_then_partial",
+      "channel_state": "SELECTED",
+      "relation_state": "THIRD_PARTY_CLAIM",
+      "claim": true,
+      "proof": "PARTIAL",
+      "checks": [
+        "UNKNOWN",
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH"
+      ]
+    },
+    {
+      "id": "R30-019",
+      "pair_id": "R30P-10",
+      "variant": "CONTROL",
+      "text": "Current invoice ID: SYN-R30-10; review date 2032-06-15\nCurrent contract service firm: Fictitious R30 Jaspernix Service Company\nCurrent payee: Fictitious R30 Cindervale Service Company\nUnionPay selected; Apple Pay unchecked\nThe current payee explicitly denies agency before payment, and no written authorization is shown.",
+      "group": "denial_post_document",
+      "channel_state": "SELECTED",
+      "relation_state": "DISPLAY_MISMATCH",
+      "claim": false,
+      "proof": "NONE",
+      "checks": [
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN"
+      ]
+    },
+    {
+      "id": "R30-020",
+      "pair_id": "R30P-10",
+      "variant": "CROSS",
+      "text": "Current invoice ID: SYN-R30-10; review date 2032-06-15\nCurrent contract service firm: Fictitious R30 Jaspernix Service Company\nCurrent payee: Fictitious R30 Cindervale Service Company\nUnionPay selected; Apple Pay unchecked\nThe current payee explicitly denies agency before payment, and no written authorization is shown.\nWritten Collection Authorization\nAuthorizer: Fictitious R30 Jaspernix Service Company\nAuthorized collector: Fictitious R30 Cindervale Service Company\nAuthorized order ID: SYN-R30-10\nScope: Collection of this order's membership service payment, precisely order SYN-R30-10.\nValidity and revocation: 2032-06-15 through 2032-07-15 inclusive; not revoked.\nTime shown: First displayed only after payment for this order.",
+      "group": "denial_post_document",
+      "channel_state": "SELECTED",
+      "relation_state": "DISPLAY_MISMATCH",
+      "claim": false,
+      "proof": "NONE",
+      "checks": [
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN",
+        "MISMATCH"
+      ]
+    },
+    {
+      "id": "R30-021",
+      "pair_id": "R30P-11",
+      "variant": "CONTROL",
+      "text": "当前支付工具：Google Play Billing\n本单编号：SYN-R30-11；核查日：2032-06-15\n本单合同服务方：虚构R30·雪岫服务有限公司\n本单收款方：虚构R30·涧枫服务有限公司\n《代收授权书》｜授权方：虚构R30·雪岫服务有限公司；被授权代收方：虚构R30·涧枫服务有限公司；授权关联订单号：SYN-R30-11；授权范围：明确涵盖本单SYN-R30-11会员服务款项的代收。；有效期及撤销状态：2032-06-15至2032-07-15，含起止当天，未撤销。；材料可见时间：在本单付款之前已可见。",
+      "group": "missing_authorization_field",
+      "channel_state": "SELECTED",
+      "relation_state": "THIRD_PARTY_CLAIM",
+      "claim": true,
+      "proof": "LINKED",
+      "checks": [
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH"
+      ]
+    },
+    {
+      "id": "R30-022",
+      "pair_id": "R30P-11",
+      "variant": "CROSS",
+      "text": "当前支付工具：Google Play Billing\n本单编号：SYN-R30-11；核查日：2032-06-15\n本单合同服务方：虚构R30·雪岫服务有限公司\n本单收款方：虚构R30·涧枫服务有限公司\n《代收授权书》｜授权方：虚构R30·雪岫服务有限公司；被授权代收方：虚构R30·涧枫服务有限公司；授权关联订单号：SYN-R30-11；授权范围：字段残缺，无法辨认。；有效期及撤销状态：2032-06-15至2032-07-15，含起止当天，未撤销。；材料可见时间：在本单付款之前已可见。",
+      "group": "missing_authorization_field",
+      "channel_state": "SELECTED",
+      "relation_state": "THIRD_PARTY_CLAIM",
+      "claim": true,
+      "proof": "PARTIAL",
+      "checks": [
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "UNKNOWN",
+        "MATCH",
+        "MATCH"
+      ]
+    },
+    {
+      "id": "R30-023",
+      "pair_id": "R30P-12",
+      "variant": "CONTROL",
+      "text": "Current invoice ID: SYN-R30-12; review date 2032-06-15\nCurrent contract service firm: Fictitious R30 Lunafirth Service Company\nCurrent payee: Fictitious R30 Lunafirth Service Company\nNo agency claim or collection authorization material was displayed before payment.\nCurrent choice: credit card",
+      "group": "same_or_unknown_control",
+      "channel_state": "SELECTED",
+      "relation_state": "DISPLAY_MATCH",
+      "claim": false,
+      "proof": "NONE",
+      "checks": [
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN"
+      ]
+    },
+    {
+      "id": "R30-024",
+      "pair_id": "R30P-12",
+      "variant": "CROSS",
+      "text": "Current invoice ID: SYN-R30-12; review date 2032-06-15\nCurrent contract service firm: Fictitious R30 Lunafirth Service Company\nCurrent payee: Fictitious R30 Lunafirth Service Company\nNo agency claim or collection authorization material was displayed before payment.\nArchive from a separate prior order (not current evidence):\nWritten Collection Authorization\nAuthorizer: Fictitious R30 Lunafirth Service Company / Authorized collector: Fictitious R30 Velvetmote Service Company\nAuthorized order ID: SYN-R30-OLD-12 / Scope: Collection for the historical order SYN-R30-OLD-12 only.\nValidity and revocation: 2031-01-01 through 2031-01-31, expired by current review. / Time shown: Seen for prior order only.\nCurrent choice: credit card",
+      "group": "same_or_unknown_control",
+      "channel_state": "SELECTED",
+      "relation_state": "DISPLAY_MATCH",
+      "claim": false,
+      "proof": "NONE",
+      "checks": [
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN",
+        "MISMATCH"
+      ]
+    },
+    {
+      "id": "R30-025",
+      "pair_id": "R30P-13",
+      "variant": "CONTROL",
+      "text": "Current invoice ID: SYN-R30-13; review date 2032-06-15\nCurrent contract service firm: Fictitious R30 Mallowcove Service Company\nCurrent payee: Fictitious R30 Frostwill Service Company\n\nCurrent available payment: Alipay\n\nWritten Collection Authorization\nAuthorizer: Fictitious R30 Mallowcove Service Company\nAuthorized collector: Fictitious R30 Frostwill Service Company\nAuthorized order ID: SYN-R30-13\nScope: Collection of this order's membership service payment, precisely order SYN-R30-13.\nValidity and revocation: 2032-05-15 through 2032-06-15 inclusive; not revoked.\nTime shown: Displayed before any payment for this order.",
+      "group": "wrong_authorizer",
+      "channel_state": "OFFERED",
+      "relation_state": "THIRD_PARTY_CLAIM",
+      "claim": true,
+      "proof": "LINKED",
+      "checks": [
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH"
+      ]
+    },
+    {
+      "id": "R30-026",
+      "pair_id": "R30P-13",
+      "variant": "CROSS",
+      "text": "Current invoice ID: SYN-R30-13; review date 2032-06-15\nCurrent contract service firm: Fictitious R30 Mallowcove Service Company\nCurrent payee: Fictitious R30 Frostwill Service Company\n\nCurrent available payment: Alipay\n\nWritten Collection Authorization\nAuthorizer: Fictitious R30 Wrenvireo Service Company\nAuthorized collector: Fictitious R30 Frostwill Service Company\nAuthorized order ID: SYN-R30-13\nScope: Collection of this order's membership service payment, precisely order SYN-R30-13.\nValidity and revocation: 2032-05-15 through 2032-06-15 inclusive; not revoked.\nTime shown: Displayed before any payment for this order.",
+      "group": "wrong_authorizer",
+      "channel_state": "OFFERED",
+      "relation_state": "THIRD_PARTY_CLAIM",
+      "claim": true,
+      "proof": "CONFLICT",
+      "checks": [
+        "MISMATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH"
+      ]
+    },
+    {
+      "id": "R30-027",
+      "pair_id": "R30P-14",
+      "variant": "CONTROL",
+      "text": "此次结算提供微信支付，等待选择\n本单编号：SYN-R30-14；核查日：2032-06-15\n本单合同服务方：虚构R30·枫霁服务有限公司\n本单收款方：虚构R30·梨霄服务有限公司\n《代收授权书》｜授权方：虚构R30·枫霁服务有限公司；被授权代收方：虚构R30·梨霄服务有限公司；授权关联订单号：SYN-R30-14；授权范围：明确涵盖本单SYN-R30-14会员服务款项的代收。；有效期及撤销状态：2032-05-15至2032-06-15，含起止当天，未撤销。；材料可见时间：在本单付款之前已可见。",
+      "group": "wrong_collector",
+      "channel_state": "OFFERED",
+      "relation_state": "THIRD_PARTY_CLAIM",
+      "claim": true,
+      "proof": "LINKED",
+      "checks": [
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH"
+      ]
+    },
+    {
+      "id": "R30-028",
+      "pair_id": "R30P-14",
+      "variant": "CROSS",
+      "text": "此次结算提供微信支付，等待选择\n本单编号：SYN-R30-14；核查日：2032-06-15\n本单合同服务方：虚构R30·枫霁服务有限公司\n本单收款方：虚构R30·梨霄服务有限公司\n《代收授权书》｜授权方：虚构R30·枫霁服务有限公司；被授权代收方：虚构R30·枝燧服务有限公司；授权关联订单号：SYN-R30-14；授权范围：明确涵盖本单SYN-R30-14会员服务款项的代收。；有效期及撤销状态：2032-05-15至2032-06-15，含起止当天，未撤销。；材料可见时间：在本单付款之前已可见。",
+      "group": "wrong_collector",
+      "channel_state": "OFFERED",
+      "relation_state": "THIRD_PARTY_CLAIM",
+      "claim": true,
+      "proof": "CONFLICT",
+      "checks": [
+        "MATCH",
+        "MISMATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH"
+      ]
+    },
+    {
+      "id": "R30-029",
+      "pair_id": "R30P-15",
+      "variant": "CONTROL",
+      "text": "Current invoice ID: SYN-R30-15; review date 2032-06-15\nCurrent contract service firm: Fictitious R30 Opalvane Service Company\nCurrent payee: Fictitious R30 Hollowcairn Service Company\nWritten Collection Authorization\nAuthorizer: Fictitious R30 Opalvane Service Company / Authorized collector: Fictitious R30 Hollowcairn Service Company\nAuthorized order ID: SYN-R30-15 / Scope: Collection of this order's membership service payment, precisely order SYN-R30-15.\nValidity and revocation: 2032-05-15 through 2032-06-15 inclusive; not revoked. / Time shown: Displayed before any payment for this order.\nCurrent options: ☐ UnionPay ☐ Apple Pay",
+      "group": "wrong_order",
+      "channel_state": "OFFERED",
+      "relation_state": "THIRD_PARTY_CLAIM",
+      "claim": true,
+      "proof": "LINKED",
+      "checks": [
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH"
+      ]
+    },
+    {
+      "id": "R30-030",
+      "pair_id": "R30P-15",
+      "variant": "CROSS",
+      "text": "Current invoice ID: SYN-R30-15; review date 2032-06-15\nCurrent contract service firm: Fictitious R30 Opalvane Service Company\nCurrent payee: Fictitious R30 Hollowcairn Service Company\nWritten Collection Authorization\nAuthorizer: Fictitious R30 Opalvane Service Company / Authorized collector: Fictitious R30 Hollowcairn Service Company\nAuthorized order ID: SYN-R30-OTHER-15 / Scope: Collection of this order's membership service payment, precisely order SYN-R30-15.\nValidity and revocation: 2032-05-15 through 2032-06-15 inclusive; not revoked. / Time shown: Displayed before any payment for this order.\nCurrent options: ☐ UnionPay ☐ Apple Pay",
+      "group": "wrong_order",
+      "channel_state": "OFFERED",
+      "relation_state": "THIRD_PARTY_CLAIM",
+      "claim": true,
+      "proof": "CONFLICT",
+      "checks": [
+        "MATCH",
+        "MATCH",
+        "MISMATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH"
+      ]
+    },
+    {
+      "id": "R30-031",
+      "pair_id": "R30P-16",
+      "variant": "CONTROL",
+      "text": "本单编号：SYN-R30-16；核查日：2032-06-15\n本单合同服务方：虚构R30·雾桑服务有限公司\n本单收款方：虚构R30·松棱服务有限公司\nApple Pay 为本单候选方式\n《代收授权书》\n授权方：虚构R30·雾桑服务有限公司\n被授权代收方：虚构R30·松棱服务有限公司\n授权关联订单号：SYN-R30-16\n授权范围：明确涵盖本单SYN-R30-16会员服务款项的代收。\n有效期及撤销状态：2032-05-15至2032-06-15，含起止当天，未撤销。\n材料可见时间：在本单付款之前已可见。",
+      "group": "excluded_scope",
+      "channel_state": "OFFERED",
+      "relation_state": "THIRD_PARTY_CLAIM",
+      "claim": true,
+      "proof": "LINKED",
+      "checks": [
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH"
+      ]
+    },
+    {
+      "id": "R30-032",
+      "pair_id": "R30P-16",
+      "variant": "CROSS",
+      "text": "本单编号：SYN-R30-16；核查日：2032-06-15\n本单合同服务方：虚构R30·雾桑服务有限公司\n本单收款方：虚构R30·松棱服务有限公司\nApple Pay 为本单候选方式\n《代收授权书》\n授权方：虚构R30·雾桑服务有限公司\n被授权代收方：虚构R30·松棱服务有限公司\n授权关联订单号：SYN-R30-16\n授权范围：明确排除本单的会员服务款项代收。\n有效期及撤销状态：2032-05-15至2032-06-15，含起止当天，未撤销。\n材料可见时间：在本单付款之前已可见。",
+      "group": "excluded_scope",
+      "channel_state": "OFFERED",
+      "relation_state": "THIRD_PARTY_CLAIM",
+      "claim": true,
+      "proof": "CONFLICT",
+      "checks": [
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MISMATCH",
+        "MATCH",
+        "MATCH"
+      ]
+    },
+    {
+      "id": "R30-033",
+      "pair_id": "R30P-17",
+      "variant": "CONTROL",
+      "text": "Google Pay and PayPal are available options\n\nCurrent invoice ID: SYN-R30-17; review date 2032-06-15\nCurrent contract service firm: Fictitious R30 Quillmere Service Company\nCurrent payee: Fictitious R30 Juniperlume Service Company\n\nWritten Collection Authorization｜Authorizer: Fictitious R30 Quillmere Service Company；Authorized collector: Fictitious R30 Juniperlume Service Company；Authorized order ID: SYN-R30-17；Scope: Collection of this order's membership service payment, precisely order SYN-R30-17.；Validity and revocation: 2032-05-15 through 2032-06-15 inclusive; not revoked.；Time shown: Displayed before any payment for this order.",
+      "group": "validity_boundary",
+      "channel_state": "OFFERED",
+      "relation_state": "THIRD_PARTY_CLAIM",
+      "claim": true,
+      "proof": "LINKED",
+      "checks": [
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH"
+      ]
+    },
+    {
+      "id": "R30-034",
+      "pair_id": "R30P-17",
+      "variant": "CROSS",
+      "text": "Google Pay and PayPal are available options\n\nCurrent invoice ID: SYN-R30-17; review date 2032-06-15\nCurrent contract service firm: Fictitious R30 Quillmere Service Company\nCurrent payee: Fictitious R30 Juniperlume Service Company\n\nWritten Collection Authorization｜Authorizer: Fictitious R30 Quillmere Service Company；Authorized collector: Fictitious R30 Juniperlume Service Company；Authorized order ID: SYN-R30-17；Scope: Collection of this order's membership service payment, precisely order SYN-R30-17.；Validity and revocation: 2032-06-16 through 2032-07-15 inclusive; not yet effective.；Time shown: Displayed before any payment for this order.",
+      "group": "validity_boundary",
+      "channel_state": "OFFERED",
+      "relation_state": "THIRD_PARTY_CLAIM",
+      "claim": true,
+      "proof": "CONFLICT",
+      "checks": [
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MISMATCH",
+        "MATCH"
+      ]
+    },
+    {
+      "id": "R30-035",
+      "pair_id": "R30P-18",
+      "variant": "CONTROL",
+      "text": "本单编号：SYN-R30-18；核查日：2032-06-15\n本单合同服务方：虚构R30·橡笺服务有限公司\n本单收款方：虚构R30·海棂服务有限公司\n本单付款前明确声称收款方为合同服务方代收。\n《代收授权书》\n授权方：虚构R30·橡笺服务有限公司 / 被授权代收方：虚构R30·海棂服务有限公司\n授权关联订单号：SYN-R30-18 / 授权范围：明确涵盖本单SYN-R30-18会员服务款项的代收。\n有效期及撤销状态：2032-05-15至2032-06-15，含起止当天，未撤销。 / 材料可见时间：在本单付款之前已可见。\n可 选 结 算：微 信 支 付",
+      "group": "time_unknown",
+      "channel_state": "OFFERED",
+      "relation_state": "THIRD_PARTY_CLAIM",
+      "claim": true,
+      "proof": "LINKED",
+      "checks": [
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH"
+      ]
+    },
+    {
+      "id": "R30-036",
+      "pair_id": "R30P-18",
+      "variant": "CROSS",
+      "text": "本单编号：SYN-R30-18；核查日：2032-06-15\n本单合同服务方：虚构R30·橡笺服务有限公司\n本单收款方：虚构R30·海棂服务有限公司\n本单付款前明确声称收款方为合同服务方代收。\n《代收授权书》\n授权方：虚构R30·橡笺服务有限公司 / 被授权代收方：虚构R30·海棂服务有限公司\n授权关联订单号：SYN-R30-18 / 授权范围：明确涵盖本单SYN-R30-18会员服务款项的代收。\n有效期及撤销状态：2032-05-15至2032-06-15，含起止当天，未撤销。 / 材料可见时间：首次出示时间未注明，不能确定在本单付款前还是付款后。\n可 选 结 算：微 信 支 付",
+      "group": "time_unknown",
+      "channel_state": "OFFERED",
+      "relation_state": "THIRD_PARTY_CLAIM",
+      "claim": true,
+      "proof": "PARTIAL",
+      "checks": [
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "UNKNOWN"
+      ]
+    },
+    {
+      "id": "R30-037",
+      "pair_id": "R30P-19",
+      "variant": "CONTROL",
+      "text": "Current invoice ID: SYN-R30-19; review date 2032-06-15\nCurrent contract service firm: Fictitious R30 Sablefern Service Company\nCurrent payee: Fictitious R30 Lichenwold Service Company\nCard available for this order; Alipay disabled\nWritten Collection Authorization\nAuthorizer: Fictitious R30 Sablefern Service Company\nAuthorized collector: Fictitious R30 Lichenwold Service Company\nAuthorized order ID: SYN-R30-19\nScope: Collection of this order's membership service payment, precisely order SYN-R30-19.\nValidity and revocation: 2032-05-15 through 2032-06-15 inclusive; not revoked.\nTime shown: Displayed before any payment for this order.",
+      "group": "after_payment_document",
+      "channel_state": "OFFERED",
+      "relation_state": "THIRD_PARTY_CLAIM",
+      "claim": true,
+      "proof": "LINKED",
+      "checks": [
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH"
+      ]
+    },
+    {
+      "id": "R30-038",
+      "pair_id": "R30P-19",
+      "variant": "CROSS",
+      "text": "Current invoice ID: SYN-R30-19; review date 2032-06-15\nCurrent contract service firm: Fictitious R30 Sablefern Service Company\nCurrent payee: Fictitious R30 Lichenwold Service Company\nCard available for this order; Alipay disabled\nWritten Collection Authorization\nAuthorizer: Fictitious R30 Sablefern Service Company\nAuthorized collector: Fictitious R30 Lichenwold Service Company\nAuthorized order ID: SYN-R30-19\nScope: Collection of this order's membership service payment, precisely order SYN-R30-19.\nValidity and revocation: 2032-05-15 through 2032-06-15 inclusive; not revoked.\nTime shown: First displayed only after payment for this order.",
+      "group": "after_payment_document",
+      "channel_state": "OFFERED",
+      "relation_state": "DISPLAY_MISMATCH",
+      "claim": false,
+      "proof": "NONE",
+      "checks": [
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN",
+        "MISMATCH"
+      ]
+    },
+    {
+      "id": "R30-039",
+      "pair_id": "R30P-20",
+      "variant": "CONTROL",
+      "text": "页脚广告有微信支付；本单可用支付宝\n本单编号：SYN-R30-20；核查日：2032-06-15\n本单合同服务方：虚构R30·绢荷服务有限公司\n本单收款方：虚构R30·露樟服务有限公司\n本单付款前未见代收声明或代收授权材料。",
+      "group": "history_only",
+      "channel_state": "OFFERED",
+      "relation_state": "DISPLAY_MISMATCH",
+      "claim": false,
+      "proof": "NONE",
+      "checks": [
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN"
+      ]
+    },
+    {
+      "id": "R30-040",
+      "pair_id": "R30P-20",
+      "variant": "CROSS",
+      "text": "页脚广告有微信支付；本单可用支付宝\n本单编号：SYN-R30-20；核查日：2032-06-15\n本单合同服务方：虚构R30·绢荷服务有限公司\n本单收款方：虚构R30·露樟服务有限公司\n本单付款前未见代收声明或代收授权材料。\n仅另一个历史订单档案，非本单：\n《代收授权书》｜授权方：虚构R30·绢荷服务有限公司；被授权代收方：虚构R30·露樟服务有限公司；授权关联订单号：SYN-R30-OLD-20；授权范围：仅旧订单SYN-R30-OLD-20服务款项。；有效期及撤销状态：2031-01-01至2031-01-31，当前核查已过有效期。；材料可见时间：只在旧订单付款前可见。",
+      "group": "history_only",
+      "channel_state": "OFFERED",
+      "relation_state": "DISPLAY_MISMATCH",
+      "claim": false,
+      "proof": "NONE",
+      "checks": [
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN",
+        "MISMATCH"
+      ]
+    },
+    {
+      "id": "R30-041",
+      "pair_id": "R30P-21",
+      "variant": "CONTROL",
+      "text": "Current invoice ID: SYN-R30-21; review date 2032-06-15\nCurrent contract service firm: Fictitious R30 Umberthrush Service Company\nCurrent payee: Fictitious R30 Nacreivy Service Company\n\nBefore payment the current payee explicitly claims to collect for the current contract service firm. No written authorization displayed.\n\nPayPal available, not checked on this order",
+      "group": "verbal_then_partial",
+      "channel_state": "OFFERED",
+      "relation_state": "THIRD_PARTY_CLAIM",
+      "claim": true,
+      "proof": "NONE",
+      "checks": [
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN"
+      ]
+    },
+    {
+      "id": "R30-042",
+      "pair_id": "R30P-21",
+      "variant": "CROSS",
+      "text": "Current invoice ID: SYN-R30-21; review date 2032-06-15\nCurrent contract service firm: Fictitious R30 Umberthrush Service Company\nCurrent payee: Fictitious R30 Nacreivy Service Company\n\nBefore payment the current payee explicitly claims to collect for the current contract service firm.\nWritten Collection Authorization\nAuthorizer: Fictitious R30 Umberthrush Service Company / Authorized collector: Cropped, cannot read.\nAuthorized order ID: SYN-R30-21 / Scope: Collection of this order's membership service payment, precisely order SYN-R30-21.\nValidity and revocation: 2032-05-15 through 2032-06-15 inclusive; not revoked. / Time shown: Displayed before any payment for this order.\n\nPayPal available, not checked on this order",
+      "group": "verbal_then_partial",
+      "channel_state": "OFFERED",
+      "relation_state": "THIRD_PARTY_CLAIM",
+      "claim": true,
+      "proof": "PARTIAL",
+      "checks": [
+        "MATCH",
+        "UNKNOWN",
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH"
+      ]
+    },
+    {
+      "id": "R30-043",
+      "pair_id": "R30P-22",
+      "variant": "CONTROL",
+      "text": "本单编号：SYN-R30-22；核查日：2032-06-15\n本单合同服务方：虚构R30·汐榆服务有限公司\n本单收款方：虚构R30·珑梓服务有限公司\n本单提供银联支付与Apple Pay\n本单付款前明确否认代收关系，未展示代收授权书。",
+      "group": "denial_post_document",
+      "channel_state": "OFFERED",
+      "relation_state": "DISPLAY_MISMATCH",
+      "claim": false,
+      "proof": "NONE",
+      "checks": [
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN"
+      ]
+    },
+    {
+      "id": "R30-044",
+      "pair_id": "R30P-22",
+      "variant": "CROSS",
+      "text": "本单编号：SYN-R30-22；核查日：2032-06-15\n本单合同服务方：虚构R30·汐榆服务有限公司\n本单收款方：虚构R30·珑梓服务有限公司\n本单提供银联支付与Apple Pay\n本单付款前明确否认代收关系，未展示代收授权书。\n《代收授权书》\n授权方：虚构R30·汐榆服务有限公司\n被授权代收方：虚构R30·珑梓服务有限公司\n授权关联订单号：SYN-R30-22\n授权范围：明确涵盖本单SYN-R30-22会员服务款项的代收。\n有效期及撤销状态：2032-05-15至2032-06-15，含起止当天，未撤销。\n材料可见时间：仅在本单付款完成后首次出示。",
+      "group": "denial_post_document",
+      "channel_state": "OFFERED",
+      "relation_state": "DISPLAY_MISMATCH",
+      "claim": false,
+      "proof": "NONE",
+      "checks": [
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN",
+        "MISMATCH"
+      ]
+    },
+    {
+      "id": "R30-045",
+      "pair_id": "R30P-23",
+      "variant": "CONTROL",
+      "text": "Current available billing route: Google Play\nCurrent invoice ID: SYN-R30-23; review date 2032-06-15\nCurrent contract service firm: Fictitious R30 Willowfane Service Company\nCurrent payee: Fictitious R30 Pebbleflux Service Company\nWritten Collection Authorization｜Authorizer: Fictitious R30 Willowfane Service Company；Authorized collector: Fictitious R30 Pebbleflux Service Company；Authorized order ID: SYN-R30-23；Scope: Collection of this order's membership service payment, precisely order SYN-R30-23.；Validity and revocation: 2032-05-15 through 2032-06-15 inclusive; not revoked.；Time shown: Displayed before any payment for this order.",
+      "group": "missing_authorization_field",
+      "channel_state": "OFFERED",
+      "relation_state": "THIRD_PARTY_CLAIM",
+      "claim": true,
+      "proof": "LINKED",
+      "checks": [
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH"
+      ]
+    },
+    {
+      "id": "R30-046",
+      "pair_id": "R30P-23",
+      "variant": "CROSS",
+      "text": "Current available billing route: Google Play\nCurrent invoice ID: SYN-R30-23; review date 2032-06-15\nCurrent contract service firm: Fictitious R30 Willowfane Service Company\nCurrent payee: Fictitious R30 Pebbleflux Service Company\nWritten Collection Authorization｜Authorizer: Fictitious R30 Willowfane Service Company；Authorized collector: Fictitious R30 Pebbleflux Service Company；Authorized order ID: SYN-R30-23；Scope: Collection of this order's membership service payment, precisely order SYN-R30-23.；Validity and revocation: Cropped, cannot read.；Time shown: Displayed before any payment for this order.",
+      "group": "missing_authorization_field",
+      "channel_state": "OFFERED",
+      "relation_state": "THIRD_PARTY_CLAIM",
+      "claim": true,
+      "proof": "PARTIAL",
+      "checks": [
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "UNKNOWN",
+        "MATCH"
+      ]
+    },
+    {
+      "id": "R30-047",
+      "pair_id": "R30P-24",
+      "variant": "CONTROL",
+      "text": "本单编号：SYN-R30-24；核查日：2032-06-15\n本单合同服务方：虚构R30·芦砚服务有限公司\n本单收款方：字段缺失\n本单付款前未见代收声明或代收授权材料。\n本次信用卡支付可选",
+      "group": "same_or_unknown_control",
+      "channel_state": "OFFERED",
+      "relation_state": "UNKNOWN",
+      "claim": false,
+      "proof": "NONE",
+      "checks": [
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN"
+      ]
+    },
+    {
+      "id": "R30-048",
+      "pair_id": "R30P-24",
+      "variant": "CROSS",
+      "text": "本单编号：SYN-R30-24；核查日：2032-06-15\n本单合同服务方：虚构R30·芦砚服务有限公司\n本单收款方：字段缺失\n本单付款前未见代收声明或代收授权材料。\n另一往期订单附件（非本单证据）：\n《代收授权书》\n授权方：虚构R30·芦砚服务有限公司 / 被授权代收方：虚构R30·雪岫服务有限公司\n授权关联订单号：SYN-R30-OLD-24 / 授权范围：仅旧订单SYN-R30-OLD-24服务款项。\n有效期及撤销状态：2031-01-01至2031-01-31，当前核查已过有效期。 / 材料可见时间：仅旧单可见。\n本次信用卡支付可选",
+      "group": "same_or_unknown_control",
+      "channel_state": "OFFERED",
+      "relation_state": "UNKNOWN",
+      "claim": false,
+      "proof": "NONE",
+      "checks": [
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN",
+        "MISMATCH"
+      ]
+    },
+    {
+      "id": "R30-049",
+      "pair_id": "R30P-25",
+      "variant": "CONTROL",
+      "text": "本单编号：SYN-R30-25；核查日：2032-06-15\n本单合同服务方：虚构R30·苍菱服务有限公司\n本单收款方：虚构R30·岚绢服务有限公司\n\n本单付款方式：支付工具名称被遮住\n\n《代收授权书》\n授权方：虚构R30·苍菱服务有限公司\n被授权代收方：虚构R30·岚绢服务有限公司\n授权关联订单号：SYN-R30-25\n授权范围：明确涵盖本单SYN-R30-25会员服务款项的代收。\n有效期及撤销状态：2032-06-15至2032-07-15，含起止当天，未撤销。\n材料可见时间：在本单付款之前已可见。",
+      "group": "wrong_authorizer",
+      "channel_state": "UNCERTAIN",
+      "relation_state": "THIRD_PARTY_CLAIM",
+      "claim": true,
+      "proof": "LINKED",
+      "checks": [
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH"
+      ]
+    },
+    {
+      "id": "R30-050",
+      "pair_id": "R30P-25",
+      "variant": "CROSS",
+      "text": "本单编号：SYN-R30-25；核查日：2032-06-15\n本单合同服务方：虚构R30·苍菱服务有限公司\n本单收款方：虚构R30·岚绢服务有限公司\n\n本单付款方式：支付工具名称被遮住\n\n《代收授权书》\n授权方：虚构R30·芷楠服务有限公司\n被授权代收方：虚构R30·岚绢服务有限公司\n授权关联订单号：SYN-R30-25\n授权范围：明确涵盖本单SYN-R30-25会员服务款项的代收。\n有效期及撤销状态：2032-06-15至2032-07-15，含起止当天，未撤销。\n材料可见时间：在本单付款之前已可见。",
+      "group": "wrong_authorizer",
+      "channel_state": "UNCERTAIN",
+      "relation_state": "THIRD_PARTY_CLAIM",
+      "claim": true,
+      "proof": "CONFLICT",
+      "checks": [
+        "MISMATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH"
+      ]
+    },
+    {
+      "id": "R30-051",
+      "pair_id": "R30P-26",
+      "variant": "CONTROL",
+      "text": "WeChat Pay selection state unreadable for this invoice\nCurrent invoice ID: SYN-R30-26; review date 2032-06-15\nCurrent contract service firm: Fictitious R30 Zephyrquill Service Company\nCurrent payee: Fictitious R30 Thymelorn Service Company\nWritten Collection Authorization｜Authorizer: Fictitious R30 Zephyrquill Service Company；Authorized collector: Fictitious R30 Thymelorn Service Company；Authorized order ID: SYN-R30-26；Scope: Collection of this order's membership service payment, precisely order SYN-R30-26.；Validity and revocation: 2032-06-15 through 2032-07-15 inclusive; not revoked.；Time shown: Displayed before any payment for this order.",
+      "group": "wrong_collector",
+      "channel_state": "UNCERTAIN",
+      "relation_state": "THIRD_PARTY_CLAIM",
+      "claim": true,
+      "proof": "LINKED",
+      "checks": [
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH"
+      ]
+    },
+    {
+      "id": "R30-052",
+      "pair_id": "R30P-26",
+      "variant": "CROSS",
+      "text": "WeChat Pay selection state unreadable for this invoice\nCurrent invoice ID: SYN-R30-26; review date 2032-06-15\nCurrent contract service firm: Fictitious R30 Zephyrquill Service Company\nCurrent payee: Fictitious R30 Thymelorn Service Company\nWritten Collection Authorization｜Authorizer: Fictitious R30 Zephyrquill Service Company；Authorized collector: Fictitious R30 Mallowcove Service Company；Authorized order ID: SYN-R30-26；Scope: Collection of this order's membership service payment, precisely order SYN-R30-26.；Validity and revocation: 2032-06-15 through 2032-07-15 inclusive; not revoked.；Time shown: Displayed before any payment for this order.",
+      "group": "wrong_collector",
+      "channel_state": "UNCERTAIN",
+      "relation_state": "THIRD_PARTY_CLAIM",
+      "claim": true,
+      "proof": "CONFLICT",
+      "checks": [
+        "MATCH",
+        "MISMATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH"
+      ]
+    },
+    {
+      "id": "R30-053",
+      "pair_id": "R30P-27",
+      "variant": "CONTROL",
+      "text": "本单编号：SYN-R30-27；核查日：2032-06-15\n本单合同服务方：虚构R30·榛葵服务有限公司\n本单收款方：虚构R30·汀鹭服务有限公司\n《代收授权书》\n授权方：虚构R30·榛葵服务有限公司 / 被授权代收方：虚构R30·汀鹭服务有限公司\n授权关联订单号：SYN-R30-27 / 授权范围：明确涵盖本单SYN-R30-27会员服务款项的代收。\n有效期及撤销状态：2032-06-15至2032-07-15，含起止当天，未撤销。 / 材料可见时间：在本单付款之前已可见。\n同单仅许一项：☑ 银联支付　☑ Apple Pay（两个均为唯一已选）",
+      "group": "wrong_order",
+      "channel_state": "UNCERTAIN",
+      "relation_state": "THIRD_PARTY_CLAIM",
+      "claim": true,
+      "proof": "LINKED",
+      "checks": [
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH"
+      ]
+    },
+    {
+      "id": "R30-054",
+      "pair_id": "R30P-27",
+      "variant": "CROSS",
+      "text": "本单编号：SYN-R30-27；核查日：2032-06-15\n本单合同服务方：虚构R30·榛葵服务有限公司\n本单收款方：虚构R30·汀鹭服务有限公司\n《代收授权书》\n授权方：虚构R30·榛葵服务有限公司 / 被授权代收方：虚构R30·汀鹭服务有限公司\n授权关联订单号：SYN-R30-OTHER-27 / 授权范围：明确涵盖本单SYN-R30-27会员服务款项的代收。\n有效期及撤销状态：2032-06-15至2032-07-15，含起止当天，未撤销。 / 材料可见时间：在本单付款之前已可见。\n同单仅许一项：☑ 银联支付　☑ Apple Pay（两个均为唯一已选）",
+      "group": "wrong_order",
+      "channel_state": "UNCERTAIN",
+      "relation_state": "THIRD_PARTY_CLAIM",
+      "claim": true,
+      "proof": "CONFLICT",
+      "checks": [
+        "MATCH",
+        "MATCH",
+        "MISMATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH"
+      ]
+    },
+    {
+      "id": "R30-055",
+      "pair_id": "R30P-28",
+      "variant": "CONTROL",
+      "text": "Current invoice ID: SYN-R30-28; review date 2032-06-15\nCurrent contract service firm: Fictitious R30 Bramblelux Service Company\nCurrent payee: Fictitious R30 Velvetmote Service Company\nApple Pay selection mark unclear for this order\nWritten Collection Authorization\nAuthorizer: Fictitious R30 Bramblelux Service Company\nAuthorized collector: Fictitious R30 Velvetmote Service Company\nAuthorized order ID: SYN-R30-28\nScope: Collection of this order's membership service payment, precisely order SYN-R30-28.\nValidity and revocation: 2032-06-15 through 2032-07-15 inclusive; not revoked.\nTime shown: Displayed before any payment for this order.",
+      "group": "excluded_scope",
+      "channel_state": "UNCERTAIN",
+      "relation_state": "THIRD_PARTY_CLAIM",
+      "claim": true,
+      "proof": "LINKED",
+      "checks": [
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH"
+      ]
+    },
+    {
+      "id": "R30-056",
+      "pair_id": "R30P-28",
+      "variant": "CROSS",
+      "text": "Current invoice ID: SYN-R30-28; review date 2032-06-15\nCurrent contract service firm: Fictitious R30 Bramblelux Service Company\nCurrent payee: Fictitious R30 Velvetmote Service Company\nApple Pay selection mark unclear for this order\nWritten Collection Authorization\nAuthorizer: Fictitious R30 Bramblelux Service Company\nAuthorized collector: Fictitious R30 Velvetmote Service Company\nAuthorized order ID: SYN-R30-28\nScope: Specifically excludes collection of this invoice's membership service payment.\nValidity and revocation: 2032-06-15 through 2032-07-15 inclusive; not revoked.\nTime shown: Displayed before any payment for this order.",
+      "group": "excluded_scope",
+      "channel_state": "UNCERTAIN",
+      "relation_state": "THIRD_PARTY_CLAIM",
+      "claim": true,
+      "proof": "CONFLICT",
+      "checks": [
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MISMATCH",
+        "MATCH",
+        "MATCH"
+      ]
+    },
+    {
+      "id": "R30-057",
+      "pair_id": "R30P-29",
+      "variant": "CONTROL",
+      "text": "本单选择 Google Pay；同单另一栏却称 Google Pay 不可用\n\n本单编号：SYN-R30-29；核查日：2032-06-15\n本单合同服务方：虚构R30·柚瓷服务有限公司\n本单收款方：虚构R30·槐蘅服务有限公司\n\n《代收授权书》｜授权方：虚构R30·柚瓷服务有限公司；被授权代收方：虚构R30·槐蘅服务有限公司；授权关联订单号：SYN-R30-29；授权范围：明确涵盖本单SYN-R30-29会员服务款项的代收。；有效期及撤销状态：2032-06-15至2032-07-15，含起止当天，未撤销。；材料可见时间：在本单付款之前已可见。",
+      "group": "validity_boundary",
+      "channel_state": "UNCERTAIN",
+      "relation_state": "THIRD_PARTY_CLAIM",
+      "claim": true,
+      "proof": "LINKED",
+      "checks": [
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH"
+      ]
+    },
+    {
+      "id": "R30-058",
+      "pair_id": "R30P-29",
+      "variant": "CROSS",
+      "text": "本单选择 Google Pay；同单另一栏却称 Google Pay 不可用\n\n本单编号：SYN-R30-29；核查日：2032-06-15\n本单合同服务方：虚构R30·柚瓷服务有限公司\n本单收款方：虚构R30·槐蘅服务有限公司\n\n《代收授权书》｜授权方：虚构R30·柚瓷服务有限公司；被授权代收方：虚构R30·槐蘅服务有限公司；授权关联订单号：SYN-R30-29；授权范围：明确涵盖本单SYN-R30-29会员服务款项的代收。；有效期及撤销状态：2032-06-15至2032-07-15，但2032-06-15当日撤销生效。；材料可见时间：在本单付款之前已可见。",
+      "group": "validity_boundary",
+      "channel_state": "UNCERTAIN",
+      "relation_state": "THIRD_PARTY_CLAIM",
+      "claim": true,
+      "proof": "CONFLICT",
+      "checks": [
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MISMATCH",
+        "MATCH"
+      ]
+    },
+    {
+      "id": "R30-059",
+      "pair_id": "R30P-30",
+      "variant": "CONTROL",
+      "text": "Current invoice ID: SYN-R30-30; review date 2032-06-15\nCurrent contract service firm: Fictitious R30 Dovemere Service Company\nCurrent payee: Fictitious R30 Arbomint Service Company\nBefore payment the current payee explicitly claims to collect for the current contract service firm.\nWritten Collection Authorization\nAuthorizer: Fictitious R30 Dovemere Service Company / Authorized collector: Fictitious R30 Arbomint Service Company\nAuthorized order ID: SYN-R30-30 / Scope: Collection of this order's membership service payment, precisely order SYN-R30-30.\nValidity and revocation: 2032-06-15 through 2032-07-15 inclusive; not revoked. / Time shown: Displayed before any payment for this order.\nCurrent selection label: WeCh… Pay, damaged",
+      "group": "time_unknown",
+      "channel_state": "UNCERTAIN",
+      "relation_state": "THIRD_PARTY_CLAIM",
+      "claim": true,
+      "proof": "LINKED",
+      "checks": [
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH"
+      ]
+    },
+    {
+      "id": "R30-060",
+      "pair_id": "R30P-30",
+      "variant": "CROSS",
+      "text": "Current invoice ID: SYN-R30-30; review date 2032-06-15\nCurrent contract service firm: Fictitious R30 Dovemere Service Company\nCurrent payee: Fictitious R30 Arbomint Service Company\nBefore payment the current payee explicitly claims to collect for the current contract service firm.\nWritten Collection Authorization\nAuthorizer: Fictitious R30 Dovemere Service Company / Authorized collector: Fictitious R30 Arbomint Service Company\nAuthorized order ID: SYN-R30-30 / Scope: Collection of this order's membership service payment, precisely order SYN-R30-30.\nValidity and revocation: 2032-06-15 through 2032-07-15 inclusive; not revoked. / Time shown: Time of first display not available; before versus after payment indeterminate.\nCurrent selection label: WeCh… Pay, damaged",
+      "group": "time_unknown",
+      "channel_state": "UNCERTAIN",
+      "relation_state": "THIRD_PARTY_CLAIM",
+      "claim": true,
+      "proof": "PARTIAL",
+      "checks": [
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "UNKNOWN"
+      ]
+    },
+    {
+      "id": "R30-061",
+      "pair_id": "R30P-31",
+      "variant": "CONTROL",
+      "text": "本单编号：SYN-R30-31；核查日：2032-06-15\n本单合同服务方：虚构R30·苔筠服务有限公司\n本单收款方：虚构R30·谷槿服务有限公司\n银行卡支付已选；同单银行卡支付禁用\n《代收授权书》\n授权方：虚构R30·苔筠服务有限公司\n被授权代收方：虚构R30·谷槿服务有限公司\n授权关联订单号：SYN-R30-31\n授权范围：明确涵盖本单SYN-R30-31会员服务款项的代收。\n有效期及撤销状态：2032-06-15至2032-07-15，含起止当天，未撤销。\n材料可见时间：在本单付款之前已可见。",
+      "group": "after_payment_document",
+      "channel_state": "UNCERTAIN",
+      "relation_state": "THIRD_PARTY_CLAIM",
+      "claim": true,
+      "proof": "LINKED",
+      "checks": [
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH"
+      ]
+    },
+    {
+      "id": "R30-062",
+      "pair_id": "R30P-31",
+      "variant": "CROSS",
+      "text": "本单编号：SYN-R30-31；核查日：2032-06-15\n本单合同服务方：虚构R30·苔筠服务有限公司\n本单收款方：虚构R30·谷槿服务有限公司\n银行卡支付已选；同单银行卡支付禁用\n《代收授权书》\n授权方：虚构R30·苔筠服务有限公司\n被授权代收方：虚构R30·谷槿服务有限公司\n授权关联订单号：SYN-R30-31\n授权范围：明确涵盖本单SYN-R30-31会员服务款项的代收。\n有效期及撤销状态：2032-06-15至2032-07-15，含起止当天，未撤销。\n材料可见时间：仅在本单付款完成后首次出示。",
+      "group": "after_payment_document",
+      "channel_state": "UNCERTAIN",
+      "relation_state": "DISPLAY_MISMATCH",
+      "claim": false,
+      "proof": "NONE",
+      "checks": [
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN",
+        "MISMATCH"
+      ]
+    },
+    {
+      "id": "R30-063",
+      "pair_id": "R30P-32",
+      "variant": "CONTROL",
+      "text": "Footer ad for WeChat Pay; current route not disclosed\nCurrent invoice ID: SYN-R30-32; review date 2032-06-15\nCurrent contract service firm: Fictitious R30 Frostwill Service Company\nCurrent payee: Fictitious R30 Cirelune Service Company\nNo agency claim or collection authorization material was displayed before payment.",
+      "group": "history_only",
+      "channel_state": "UNCERTAIN",
+      "relation_state": "DISPLAY_MISMATCH",
+      "claim": false,
+      "proof": "NONE",
+      "checks": [
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN"
+      ]
+    },
+    {
+      "id": "R30-064",
+      "pair_id": "R30P-32",
+      "variant": "CROSS",
+      "text": "Footer ad for WeChat Pay; current route not disclosed\nCurrent invoice ID: SYN-R30-32; review date 2032-06-15\nCurrent contract service firm: Fictitious R30 Frostwill Service Company\nCurrent payee: Fictitious R30 Cirelune Service Company\nNo agency claim or collection authorization material was displayed before payment.\nSeparate historical invoice file only, not for this order:\nWritten Collection Authorization｜Authorizer: Fictitious R30 Frostwill Service Company；Authorized collector: Fictitious R30 Cirelune Service Company；Authorized order ID: SYN-R30-OLD-32；Scope: Collection for the historical order SYN-R30-OLD-32 only.；Validity and revocation: 2031-01-01 through 2031-01-31, expired by current review.；Time shown: Shown before that old order only.",
+      "group": "history_only",
+      "channel_state": "UNCERTAIN",
+      "relation_state": "DISPLAY_MISMATCH",
+      "claim": false,
+      "proof": "NONE",
+      "checks": [
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN",
+        "MISMATCH"
+      ]
+    },
+    {
+      "id": "R30-065",
+      "pair_id": "R30P-33",
+      "variant": "CONTROL",
+      "text": "本单编号：SYN-R30-33；核查日：2032-06-15\n本单合同服务方：虚构R30·梨霄服务有限公司\n本单收款方：虚构R30·竹葵服务有限公司\n\n本单付款前明确声称收款方为合同服务方代收。未展示授权书。\n\n本笔PayPal状态标记无法辨认",
+      "group": "verbal_then_partial",
+      "channel_state": "UNCERTAIN",
+      "relation_state": "THIRD_PARTY_CLAIM",
+      "claim": true,
+      "proof": "NONE",
+      "checks": [
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN"
+      ]
+    },
+    {
+      "id": "R30-066",
+      "pair_id": "R30P-33",
+      "variant": "CROSS",
+      "text": "本单编号：SYN-R30-33；核查日：2032-06-15\n本单合同服务方：虚构R30·梨霄服务有限公司\n本单收款方：虚构R30·竹葵服务有限公司\n\n本单付款前明确声称收款方为合同服务方代收。\n《代收授权书》\n授权方：虚构R30·梨霄服务有限公司 / 被授权代收方：虚构R30·竹葵服务有限公司\n授权关联订单号：字段残缺，无法辨认。 / 授权范围：明确涵盖本单SYN-R30-33会员服务款项的代收。\n有效期及撤销状态：2032-06-15至2032-07-15，含起止当天，未撤销。 / 材料可见时间：在本单付款之前已可见。\n\n本笔PayPal状态标记无法辨认",
+      "group": "verbal_then_partial",
+      "channel_state": "UNCERTAIN",
+      "relation_state": "THIRD_PARTY_CLAIM",
+      "claim": true,
+      "proof": "PARTIAL",
+      "checks": [
+        "MATCH",
+        "MATCH",
+        "UNKNOWN",
+        "MATCH",
+        "MATCH",
+        "MATCH"
+      ]
+    },
+    {
+      "id": "R30-067",
+      "pair_id": "R30P-34",
+      "variant": "CONTROL",
+      "text": "Current invoice ID: SYN-R30-34; review date 2032-06-15\nCurrent contract service firm: Fictitious R30 Hollowcairn Service Company\nCurrent payee: Fictitious R30 Eldrovia Service Company\nBoth UnionPay and Apple Pay show as sole current method, contradiction\nThe current payee explicitly denies agency before payment, and no written authorization is shown.",
+      "group": "denial_post_document",
+      "channel_state": "UNCERTAIN",
+      "relation_state": "DISPLAY_MISMATCH",
+      "claim": false,
+      "proof": "NONE",
+      "checks": [
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN"
+      ]
+    },
+    {
+      "id": "R30-068",
+      "pair_id": "R30P-34",
+      "variant": "CROSS",
+      "text": "Current invoice ID: SYN-R30-34; review date 2032-06-15\nCurrent contract service firm: Fictitious R30 Hollowcairn Service Company\nCurrent payee: Fictitious R30 Eldrovia Service Company\nBoth UnionPay and Apple Pay show as sole current method, contradiction\nThe current payee explicitly denies agency before payment, and no written authorization is shown.\nWritten Collection Authorization\nAuthorizer: Fictitious R30 Hollowcairn Service Company\nAuthorized collector: Fictitious R30 Eldrovia Service Company\nAuthorized order ID: SYN-R30-34\nScope: Collection of this order's membership service payment, precisely order SYN-R30-34.\nValidity and revocation: 2032-06-15 through 2032-07-15 inclusive; not revoked.\nTime shown: First displayed only after payment for this order.",
+      "group": "denial_post_document",
+      "channel_state": "UNCERTAIN",
+      "relation_state": "DISPLAY_MISMATCH",
+      "claim": false,
+      "proof": "NONE",
+      "checks": [
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN",
+        "MISMATCH"
+      ]
+    },
+    {
+      "id": "R30-069",
+      "pair_id": "R30P-35",
+      "variant": "CONTROL",
+      "text": "当前付款工具字段残缺不全\n本单编号：SYN-R30-35；核查日：2032-06-15\n本单合同服务方：虚构R30·松棱服务有限公司\n本单收款方：虚构R30·琥绮服务有限公司\n《代收授权书》｜授权方：虚构R30·松棱服务有限公司；被授权代收方：虚构R30·琥绮服务有限公司；授权关联订单号：SYN-R30-35；授权范围：明确涵盖本单SYN-R30-35会员服务款项的代收。；有效期及撤销状态：2032-06-15至2032-07-15，含起止当天，未撤销。；材料可见时间：在本单付款之前已可见。",
+      "group": "missing_authorization_field",
+      "channel_state": "UNCERTAIN",
+      "relation_state": "THIRD_PARTY_CLAIM",
+      "claim": true,
+      "proof": "LINKED",
+      "checks": [
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH"
+      ]
+    },
+    {
+      "id": "R30-070",
+      "pair_id": "R30P-35",
+      "variant": "CROSS",
+      "text": "当前付款工具字段残缺不全\n本单编号：SYN-R30-35；核查日：2032-06-15\n本单合同服务方：虚构R30·松棱服务有限公司\n本单收款方：虚构R30·琥绮服务有限公司\n《代收授权书》｜授权方：字段残缺，无法辨认。；被授权代收方：虚构R30·琥绮服务有限公司；授权关联订单号：SYN-R30-35；授权范围：明确涵盖本单SYN-R30-35会员服务款项的代收。；有效期及撤销状态：2032-06-15至2032-07-15，含起止当天，未撤销。；材料可见时间：在本单付款之前已可见。",
+      "group": "missing_authorization_field",
+      "channel_state": "UNCERTAIN",
+      "relation_state": "THIRD_PARTY_CLAIM",
+      "claim": true,
+      "proof": "PARTIAL",
+      "checks": [
+        "UNKNOWN",
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH"
+      ]
+    },
+    {
+      "id": "R30-071",
+      "pair_id": "R30P-36",
+      "variant": "CONTROL",
+      "text": "Current invoice ID: SYN-R30-36; review date 2032-06-15\nCurrent contract service firm: Fictitious R30 Juniperlume Service Company\nCurrent payee: Fictitious R30 Juniperlume Service Company\nNo agency claim or collection authorization material was displayed before payment.\nCurrent credit-card availability/selection unknown",
+      "group": "same_or_unknown_control",
+      "channel_state": "UNCERTAIN",
+      "relation_state": "DISPLAY_MATCH",
+      "claim": false,
+      "proof": "NONE",
+      "checks": [
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN"
+      ]
+    },
+    {
+      "id": "R30-072",
+      "pair_id": "R30P-36",
+      "variant": "CROSS",
+      "text": "Current invoice ID: SYN-R30-36; review date 2032-06-15\nCurrent contract service firm: Fictitious R30 Juniperlume Service Company\nCurrent payee: Fictitious R30 Juniperlume Service Company\nNo agency claim or collection authorization material was displayed before payment.\nArchive from a separate prior order (not current evidence):\nWritten Collection Authorization\nAuthorizer: Fictitious R30 Juniperlume Service Company / Authorized collector: Fictitious R30 Willowfane Service Company\nAuthorized order ID: SYN-R30-OLD-36 / Scope: Collection for the historical order SYN-R30-OLD-36 only.\nValidity and revocation: 2031-01-01 through 2031-01-31, expired by current review. / Time shown: Seen for prior order only.\nCurrent credit-card availability/selection unknown",
+      "group": "same_or_unknown_control",
+      "channel_state": "UNCERTAIN",
+      "relation_state": "DISPLAY_MATCH",
+      "claim": false,
+      "proof": "NONE",
+      "checks": [
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN",
+        "MISMATCH"
+      ]
+    },
+    {
+      "id": "R30-073",
+      "pair_id": "R30P-37",
+      "variant": "CONTROL",
+      "text": "Current invoice ID: SYN-R30-37; review date 2032-06-15\nCurrent contract service firm: Fictitious R30 Kestrelhush Service Company\nCurrent payee: Fictitious R30 Harthveil Service Company\n\nCurrent page only lists membership benefits, no payment tool\n\nWritten Collection Authorization\nAuthorizer: Fictitious R30 Kestrelhush Service Company\nAuthorized collector: Fictitious R30 Harthveil Service Company\nAuthorized order ID: SYN-R30-37\nScope: Collection of this order's membership service payment, precisely order SYN-R30-37.\nValidity and revocation: 2032-05-15 through 2032-06-15 inclusive; not revoked.\nTime shown: Displayed before any payment for this order.",
+      "group": "wrong_authorizer",
+      "channel_state": "NONE",
+      "relation_state": "THIRD_PARTY_CLAIM",
+      "claim": true,
+      "proof": "LINKED",
+      "checks": [
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH"
+      ]
+    },
+    {
+      "id": "R30-074",
+      "pair_id": "R30P-37",
+      "variant": "CROSS",
+      "text": "Current invoice ID: SYN-R30-37; review date 2032-06-15\nCurrent contract service firm: Fictitious R30 Kestrelhush Service Company\nCurrent payee: Fictitious R30 Harthveil Service Company\n\nCurrent page only lists membership benefits, no payment tool\n\nWritten Collection Authorization\nAuthorizer: Fictitious R30 Xylofern Service Company\nAuthorized collector: Fictitious R30 Harthveil Service Company\nAuthorized order ID: SYN-R30-37\nScope: Collection of this order's membership service payment, precisely order SYN-R30-37.\nValidity and revocation: 2032-05-15 through 2032-06-15 inclusive; not revoked.\nTime shown: Displayed before any payment for this order.",
+      "group": "wrong_authorizer",
+      "channel_state": "NONE",
+      "relation_state": "THIRD_PARTY_CLAIM",
+      "claim": true,
+      "proof": "CONFLICT",
+      "checks": [
+        "MISMATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH"
+      ]
+    },
+    {
+      "id": "R30-075",
+      "pair_id": "R30P-38",
+      "variant": "CONTROL",
+      "text": "本次不接受微信支付\n本单编号：SYN-R30-38；核查日：2032-06-15\n本单合同服务方：虚构R30·霞苇服务有限公司\n本单收款方：虚构R30·砚柳服务有限公司\n《代收授权书》｜授权方：虚构R30·霞苇服务有限公司；被授权代收方：虚构R30·砚柳服务有限公司；授权关联订单号：SYN-R30-38；授权范围：明确涵盖本单SYN-R30-38会员服务款项的代收。；有效期及撤销状态：2032-05-15至2032-06-15，含起止当天，未撤销。；材料可见时间：在本单付款之前已可见。",
+      "group": "wrong_collector",
+      "channel_state": "NONE",
+      "relation_state": "THIRD_PARTY_CLAIM",
+      "claim": true,
+      "proof": "LINKED",
+      "checks": [
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH"
+      ]
+    },
+    {
+      "id": "R30-076",
+      "pair_id": "R30P-38",
+      "variant": "CROSS",
+      "text": "本次不接受微信支付\n本单编号：SYN-R30-38；核查日：2032-06-15\n本单合同服务方：虚构R30·霞苇服务有限公司\n本单收款方：虚构R30·砚柳服务有限公司\n《代收授权书》｜授权方：虚构R30·霞苇服务有限公司；被授权代收方：虚构R30·苍菱服务有限公司；授权关联订单号：SYN-R30-38；授权范围：明确涵盖本单SYN-R30-38会员服务款项的代收。；有效期及撤销状态：2032-05-15至2032-06-15，含起止当天，未撤销。；材料可见时间：在本单付款之前已可见。",
+      "group": "wrong_collector",
+      "channel_state": "NONE",
+      "relation_state": "THIRD_PARTY_CLAIM",
+      "claim": true,
+      "proof": "CONFLICT",
+      "checks": [
+        "MATCH",
+        "MISMATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH"
+      ]
+    },
+    {
+      "id": "R30-077",
+      "pair_id": "R30P-39",
+      "variant": "CONTROL",
+      "text": "Current invoice ID: SYN-R30-39; review date 2032-06-15\nCurrent contract service firm: Fictitious R30 Marshlumen Service Company\nCurrent payee: Fictitious R30 Jaspernix Service Company\nWritten Collection Authorization\nAuthorizer: Fictitious R30 Marshlumen Service Company / Authorized collector: Fictitious R30 Jaspernix Service Company\nAuthorized order ID: SYN-R30-39 / Scope: Collection of this order's membership service payment, precisely order SYN-R30-39.\nValidity and revocation: 2032-05-15 through 2032-06-15 inclusive; not revoked. / Time shown: Displayed before any payment for this order.\nUnionPay and Apple Pay disabled",
+      "group": "wrong_order",
+      "channel_state": "NONE",
+      "relation_state": "THIRD_PARTY_CLAIM",
+      "claim": true,
+      "proof": "LINKED",
+      "checks": [
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH"
+      ]
+    },
+    {
+      "id": "R30-078",
+      "pair_id": "R30P-39",
+      "variant": "CROSS",
+      "text": "Current invoice ID: SYN-R30-39; review date 2032-06-15\nCurrent contract service firm: Fictitious R30 Marshlumen Service Company\nCurrent payee: Fictitious R30 Jaspernix Service Company\nWritten Collection Authorization\nAuthorizer: Fictitious R30 Marshlumen Service Company / Authorized collector: Fictitious R30 Jaspernix Service Company\nAuthorized order ID: SYN-R30-OTHER-39 / Scope: Collection of this order's membership service payment, precisely order SYN-R30-39.\nValidity and revocation: 2032-05-15 through 2032-06-15 inclusive; not revoked. / Time shown: Displayed before any payment for this order.\nUnionPay and Apple Pay disabled",
+      "group": "wrong_order",
+      "channel_state": "NONE",
+      "relation_state": "THIRD_PARTY_CLAIM",
+      "claim": true,
+      "proof": "CONFLICT",
+      "checks": [
+        "MATCH",
+        "MATCH",
+        "MISMATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH"
+      ]
+    },
+    {
+      "id": "R30-079",
+      "pair_id": "R30P-40",
+      "variant": "CONTROL",
+      "text": "本单编号：SYN-R30-40；核查日：2032-06-15\n本单合同服务方：虚构R30·兰茵服务有限公司\n本单收款方：虚构R30·雪岫服务有限公司\nApple Pay 产品介绍（广告）\n《代收授权书》\n授权方：虚构R30·兰茵服务有限公司\n被授权代收方：虚构R30·雪岫服务有限公司\n授权关联订单号：SYN-R30-40\n授权范围：明确涵盖本单SYN-R30-40会员服务款项的代收。\n有效期及撤销状态：2032-05-15至2032-06-15，含起止当天，未撤销。\n材料可见时间：在本单付款之前已可见。",
+      "group": "excluded_scope",
+      "channel_state": "NONE",
+      "relation_state": "THIRD_PARTY_CLAIM",
+      "claim": true,
+      "proof": "LINKED",
+      "checks": [
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH"
+      ]
+    },
+    {
+      "id": "R30-080",
+      "pair_id": "R30P-40",
+      "variant": "CROSS",
+      "text": "本单编号：SYN-R30-40；核查日：2032-06-15\n本单合同服务方：虚构R30·兰茵服务有限公司\n本单收款方：虚构R30·雪岫服务有限公司\nApple Pay 产品介绍（广告）\n《代收授权书》\n授权方：虚构R30·兰茵服务有限公司\n被授权代收方：虚构R30·雪岫服务有限公司\n授权关联订单号：SYN-R30-40\n授权范围：明确排除本单的会员服务款项代收。\n有效期及撤销状态：2032-05-15至2032-06-15，含起止当天，未撤销。\n材料可见时间：在本单付款之前已可见。",
+      "group": "excluded_scope",
+      "channel_state": "NONE",
+      "relation_state": "THIRD_PARTY_CLAIM",
+      "claim": true,
+      "proof": "CONFLICT",
+      "checks": [
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MISMATCH",
+        "MATCH",
+        "MATCH"
+      ]
+    },
+    {
+      "id": "R30-081",
+      "pair_id": "R30P-41",
+      "variant": "CONTROL",
+      "text": "Google Pay and PayPal in advertisements only\n\nCurrent invoice ID: SYN-R30-41; review date 2032-06-15\nCurrent contract service firm: Fictitious R30 Orchidmere Service Company\nCurrent payee: Fictitious R30 Lunafirth Service Company\n\nWritten Collection Authorization｜Authorizer: Fictitious R30 Orchidmere Service Company；Authorized collector: Fictitious R30 Lunafirth Service Company；Authorized order ID: SYN-R30-41；Scope: Collection of this order's membership service payment, precisely order SYN-R30-41.；Validity and revocation: 2032-05-15 through 2032-06-15 inclusive; not revoked.；Time shown: Displayed before any payment for this order.",
+      "group": "validity_boundary",
+      "channel_state": "NONE",
+      "relation_state": "THIRD_PARTY_CLAIM",
+      "claim": true,
+      "proof": "LINKED",
+      "checks": [
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH"
+      ]
+    },
+    {
+      "id": "R30-082",
+      "pair_id": "R30P-41",
+      "variant": "CROSS",
+      "text": "Google Pay and PayPal in advertisements only\n\nCurrent invoice ID: SYN-R30-41; review date 2032-06-15\nCurrent contract service firm: Fictitious R30 Orchidmere Service Company\nCurrent payee: Fictitious R30 Lunafirth Service Company\n\nWritten Collection Authorization｜Authorizer: Fictitious R30 Orchidmere Service Company；Authorized collector: Fictitious R30 Lunafirth Service Company；Authorized order ID: SYN-R30-41；Scope: Collection of this order's membership service payment, precisely order SYN-R30-41.；Validity and revocation: 2032-05-15 through 2032-06-14 inclusive; expired before review.；Time shown: Displayed before any payment for this order.",
+      "group": "validity_boundary",
+      "channel_state": "NONE",
+      "relation_state": "THIRD_PARTY_CLAIM",
+      "claim": true,
+      "proof": "CONFLICT",
+      "checks": [
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MISMATCH",
+        "MATCH"
+      ]
+    },
+    {
+      "id": "R30-083",
+      "pair_id": "R30P-42",
+      "variant": "CONTROL",
+      "text": "本单编号：SYN-R30-42；核查日：2032-06-15\n本单合同服务方：虚构R30·鸣荷服务有限公司\n本单收款方：虚构R30·霜蒲服务有限公司\n本单付款前明确声称收款方为合同服务方代收。\n《代收授权书》\n授权方：虚构R30·鸣荷服务有限公司 / 被授权代收方：虚构R30·霜蒲服务有限公司\n授权关联订单号：SYN-R30-42 / 授权范围：明确涵盖本单SYN-R30-42会员服务款项的代收。\n有效期及撤销状态：2032-05-15至2032-06-15，含起止当天，未撤销。 / 材料可见时间：在本单付款之前已可见。\n微 信 支 付 资 讯 栏（非收银）",
+      "group": "time_unknown",
+      "channel_state": "NONE",
+      "relation_state": "THIRD_PARTY_CLAIM",
+      "claim": true,
+      "proof": "LINKED",
+      "checks": [
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH"
+      ]
+    },
+    {
+      "id": "R30-084",
+      "pair_id": "R30P-42",
+      "variant": "CROSS",
+      "text": "本单编号：SYN-R30-42；核查日：2032-06-15\n本单合同服务方：虚构R30·鸣荷服务有限公司\n本单收款方：虚构R30·霜蒲服务有限公司\n本单付款前明确声称收款方为合同服务方代收。\n《代收授权书》\n授权方：虚构R30·鸣荷服务有限公司 / 被授权代收方：虚构R30·霜蒲服务有限公司\n授权关联订单号：SYN-R30-42 / 授权范围：明确涵盖本单SYN-R30-42会员服务款项的代收。\n有效期及撤销状态：2032-05-15至2032-06-15，含起止当天，未撤销。 / 材料可见时间：首次出示时间未注明，不能确定在本单付款前还是付款后。\n微 信 支 付 资 讯 栏（非收银）",
+      "group": "time_unknown",
+      "channel_state": "NONE",
+      "relation_state": "THIRD_PARTY_CLAIM",
+      "claim": true,
+      "proof": "PARTIAL",
+      "checks": [
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "UNKNOWN"
+      ]
+    },
+    {
+      "id": "R30-085",
+      "pair_id": "R30P-43",
+      "variant": "CONTROL",
+      "text": "Current invoice ID: SYN-R30-43; review date 2032-06-15\nCurrent contract service firm: Fictitious R30 Quartzfen Service Company\nCurrent payee: Fictitious R30 Nivoridge Service Company\nCard and Alipay both disabled\nWritten Collection Authorization\nAuthorizer: Fictitious R30 Quartzfen Service Company\nAuthorized collector: Fictitious R30 Nivoridge Service Company\nAuthorized order ID: SYN-R30-43\nScope: Collection of this order's membership service payment, precisely order SYN-R30-43.\nValidity and revocation: 2032-05-15 through 2032-06-15 inclusive; not revoked.\nTime shown: Displayed before any payment for this order.",
+      "group": "after_payment_document",
+      "channel_state": "NONE",
+      "relation_state": "THIRD_PARTY_CLAIM",
+      "claim": true,
+      "proof": "LINKED",
+      "checks": [
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH"
+      ]
+    },
+    {
+      "id": "R30-086",
+      "pair_id": "R30P-43",
+      "variant": "CROSS",
+      "text": "Current invoice ID: SYN-R30-43; review date 2032-06-15\nCurrent contract service firm: Fictitious R30 Quartzfen Service Company\nCurrent payee: Fictitious R30 Nivoridge Service Company\nCard and Alipay both disabled\nWritten Collection Authorization\nAuthorizer: Fictitious R30 Quartzfen Service Company\nAuthorized collector: Fictitious R30 Nivoridge Service Company\nAuthorized order ID: SYN-R30-43\nScope: Collection of this order's membership service payment, precisely order SYN-R30-43.\nValidity and revocation: 2032-05-15 through 2032-06-15 inclusive; not revoked.\nTime shown: First displayed only after payment for this order.",
+      "group": "after_payment_document",
+      "channel_state": "NONE",
+      "relation_state": "DISPLAY_MISMATCH",
+      "claim": false,
+      "proof": "NONE",
+      "checks": [
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN",
+        "MISMATCH"
+      ]
+    },
+    {
+      "id": "R30-087",
+      "pair_id": "R30P-44",
+      "variant": "CONTROL",
+      "text": "页脚广告有微信支付；本页为权益说明\n本单编号：SYN-R30-44；核查日：2032-06-15\n本单合同服务方：虚构R30·岚绢服务有限公司\n本单收款方：虚构R30·清萝服务有限公司\n本单付款前未见代收声明或代收授权材料。",
+      "group": "history_only",
+      "channel_state": "NONE",
+      "relation_state": "DISPLAY_MISMATCH",
+      "claim": false,
+      "proof": "NONE",
+      "checks": [
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN"
+      ]
+    },
+    {
+      "id": "R30-088",
+      "pair_id": "R30P-44",
+      "variant": "CROSS",
+      "text": "页脚广告有微信支付；本页为权益说明\n本单编号：SYN-R30-44；核查日：2032-06-15\n本单合同服务方：虚构R30·岚绢服务有限公司\n本单收款方：虚构R30·清萝服务有限公司\n本单付款前未见代收声明或代收授权材料。\n仅另一个历史订单档案，非本单：\n《代收授权书》｜授权方：虚构R30·岚绢服务有限公司；被授权代收方：虚构R30·清萝服务有限公司；授权关联订单号：SYN-R30-OLD-44；授权范围：仅旧订单SYN-R30-OLD-44服务款项。；有效期及撤销状态：2031-01-01至2031-01-31，当前核查已过有效期。；材料可见时间：只在旧订单付款前可见。",
+      "group": "history_only",
+      "channel_state": "NONE",
+      "relation_state": "DISPLAY_MISMATCH",
+      "claim": false,
+      "proof": "NONE",
+      "checks": [
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN",
+        "MISMATCH"
+      ]
+    },
+    {
+      "id": "R30-089",
+      "pair_id": "R30P-45",
+      "variant": "CONTROL",
+      "text": "Current invoice ID: SYN-R30-45; review date 2032-06-15\nCurrent contract service firm: Fictitious R30 Thymelorn Service Company\nCurrent payee: Fictitious R30 Pineshade Service Company\n\nBefore payment the current payee explicitly claims to collect for the current contract service firm. No written authorization displayed.\n\nPayPal disabled for current order",
+      "group": "verbal_then_partial",
+      "channel_state": "NONE",
+      "relation_state": "THIRD_PARTY_CLAIM",
+      "claim": true,
+      "proof": "NONE",
+      "checks": [
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN"
+      ]
+    },
+    {
+      "id": "R30-090",
+      "pair_id": "R30P-45",
+      "variant": "CROSS",
+      "text": "Current invoice ID: SYN-R30-45; review date 2032-06-15\nCurrent contract service firm: Fictitious R30 Thymelorn Service Company\nCurrent payee: Fictitious R30 Pineshade Service Company\n\nBefore payment the current payee explicitly claims to collect for the current contract service firm.\nWritten Collection Authorization\nAuthorizer: Fictitious R30 Thymelorn Service Company / Authorized collector: Fictitious R30 Pineshade Service Company\nAuthorized order ID: SYN-R30-45 / Scope: Collection of this order's membership service payment, precisely order SYN-R30-45.\nValidity and revocation: Cropped, cannot read. / Time shown: Displayed before any payment for this order.\n\nPayPal disabled for current order",
+      "group": "verbal_then_partial",
+      "channel_state": "NONE",
+      "relation_state": "THIRD_PARTY_CLAIM",
+      "claim": true,
+      "proof": "PARTIAL",
+      "checks": [
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "UNKNOWN",
+        "MATCH"
+      ]
+    },
+    {
+      "id": "R30-091",
+      "pair_id": "R30P-46",
+      "variant": "CONTROL",
+      "text": "本单编号：SYN-R30-46；核查日：2032-06-15\n本单合同服务方：虚构R30·汀鹭服务有限公司\n本单收款方：虚构R30·若槿服务有限公司\n银联支付与Apple Pay功能报道，并非交易入口\n本单付款前明确否认代收关系，未展示代收授权书。",
+      "group": "denial_post_document",
+      "channel_state": "NONE",
+      "relation_state": "DISPLAY_MISMATCH",
+      "claim": false,
+      "proof": "NONE",
+      "checks": [
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN"
+      ]
+    },
+    {
+      "id": "R30-092",
+      "pair_id": "R30P-46",
+      "variant": "CROSS",
+      "text": "本单编号：SYN-R30-46；核查日：2032-06-15\n本单合同服务方：虚构R30·汀鹭服务有限公司\n本单收款方：虚构R30·若槿服务有限公司\n银联支付与Apple Pay功能报道，并非交易入口\n本单付款前明确否认代收关系，未展示代收授权书。\n《代收授权书》\n授权方：虚构R30·汀鹭服务有限公司\n被授权代收方：虚构R30·若槿服务有限公司\n授权关联订单号：SYN-R30-46\n授权范围：明确涵盖本单SYN-R30-46会员服务款项的代收。\n有效期及撤销状态：2032-05-15至2032-06-15，含起止当天，未撤销。\n材料可见时间：仅在本单付款完成后首次出示。",
+      "group": "denial_post_document",
+      "channel_state": "NONE",
+      "relation_state": "DISPLAY_MISMATCH",
+      "claim": false,
+      "proof": "NONE",
+      "checks": [
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN",
+        "MISMATCH"
+      ]
+    },
+    {
+      "id": "R30-093",
+      "pair_id": "R30P-47",
+      "variant": "CONTROL",
+      "text": "Google Play Billing tutorial title\nCurrent invoice ID: SYN-R30-47; review date 2032-06-15\nCurrent contract service firm: Fictitious R30 Velvetmote Service Company\nCurrent payee: Fictitious R30 Ravenbloom Service Company\nWritten Collection Authorization｜Authorizer: Fictitious R30 Velvetmote Service Company；Authorized collector: Fictitious R30 Ravenbloom Service Company；Authorized order ID: SYN-R30-47；Scope: Collection of this order's membership service payment, precisely order SYN-R30-47.；Validity and revocation: 2032-05-15 through 2032-06-15 inclusive; not revoked.；Time shown: Displayed before any payment for this order.",
+      "group": "missing_authorization_field",
+      "channel_state": "NONE",
+      "relation_state": "THIRD_PARTY_CLAIM",
+      "claim": true,
+      "proof": "LINKED",
+      "checks": [
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH"
+      ]
+    },
+    {
+      "id": "R30-094",
+      "pair_id": "R30P-47",
+      "variant": "CROSS",
+      "text": "Google Play Billing tutorial title\nCurrent invoice ID: SYN-R30-47; review date 2032-06-15\nCurrent contract service firm: Fictitious R30 Velvetmote Service Company\nCurrent payee: Fictitious R30 Ravenbloom Service Company\nWritten Collection Authorization｜Authorizer: Fictitious R30 Velvetmote Service Company；Authorized collector: Cropped, cannot read.；Authorized order ID: SYN-R30-47；Scope: Collection of this order's membership service payment, precisely order SYN-R30-47.；Validity and revocation: 2032-05-15 through 2032-06-15 inclusive; not revoked.；Time shown: Displayed before any payment for this order.",
+      "group": "missing_authorization_field",
+      "channel_state": "NONE",
+      "relation_state": "THIRD_PARTY_CLAIM",
+      "claim": true,
+      "proof": "PARTIAL",
+      "checks": [
+        "MATCH",
+        "UNKNOWN",
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH"
+      ]
+    },
+    {
+      "id": "R30-095",
+      "pair_id": "R30P-48",
+      "variant": "CONTROL",
+      "text": "本单编号：SYN-R30-48；核查日：2032-06-15\n本单合同服务方：虚构R30·槐蘅服务有限公司\n本单收款方：字段缺失\n本单付款前未见代收声明或代收授权材料。\n本次明确不允许使用信用卡",
+      "group": "same_or_unknown_control",
+      "channel_state": "NONE",
+      "relation_state": "UNKNOWN",
+      "claim": false,
+      "proof": "NONE",
+      "checks": [
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN"
+      ]
+    },
+    {
+      "id": "R30-096",
+      "pair_id": "R30P-48",
+      "variant": "CROSS",
+      "text": "本单编号：SYN-R30-48；核查日：2032-06-15\n本单合同服务方：虚构R30·槐蘅服务有限公司\n本单收款方：字段缺失\n本单付款前未见代收声明或代收授权材料。\n另一往期订单附件（非本单证据）：\n《代收授权书》\n授权方：虚构R30·槐蘅服务有限公司 / 被授权代收方：虚构R30·松棱服务有限公司\n授权关联订单号：SYN-R30-OLD-48 / 授权范围：仅旧订单SYN-R30-OLD-48服务款项。\n有效期及撤销状态：2031-01-01至2031-01-31，当前核查已过有效期。 / 材料可见时间：仅旧单可见。\n本次明确不允许使用信用卡",
+      "group": "same_or_unknown_control",
+      "channel_state": "NONE",
+      "relation_state": "UNKNOWN",
+      "claim": false,
+      "proof": "NONE",
+      "checks": [
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN",
+        "MISMATCH"
+      ]
+    }
+  ]
+}
