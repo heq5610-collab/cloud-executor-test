@@ -1,0 +1,39 @@
+{
+  "external": {
+    "r39-pairs/input.json": {
+      "ref": "5191116898e9d05b23a7111fbf6229c464b29ad1",
+      "sha256": "01933f59109602ab3adc2ed79c7381a1ae13760dcc78b41b4e14e1f866c7afd7",
+      "blob": "00189bf6f6949577201d711994b6091b9b6fb6aa"
+    },
+    "r39-pairs/key.json": {
+      "ref": "754ed1cca01afb4c6b8f274d34cd275ffea51ae8",
+      "sha256": "e1eb97168b3ef432456dfcad89fdffb06ea9ad27989aa64484bda5ecaae58075",
+      "blob": "65cd36c2f71193ea5076cb09412e24aa2a00ba76"
+    },
+    "r39-pairs/flow.json": {
+      "ref": "754ed1cca01afb4c6b8f274d34cd275ffea51ae8",
+      "sha256": "9fceccc8fb72bdd2b377d7fbc7f51393f9efa904136d7bdf14ad11fb0e4cc1ae",
+      "blob": "879ba6cad71a2799b970dcb6266c465ad8fa610c"
+    },
+    "r39-pairs/themes.json": {
+      "ref": "754ed1cca01afb4c6b8f274d34cd275ffea51ae8",
+      "sha256": "bbb342844e593afd7eb9b87ee42e1cb964e26f342b3128e42aef7c4441bcc70e",
+      "blob": "b2e1c77cb8416320d0db5a8720c8dace01d55b47"
+    }
+  },
+  "branch": "research/r39-pairs-20261227",
+  "freeze": "a8e0fd8d8bcb88d98da93653f3c965b6bd0fed47",
+  "predictions": "1cfe5b5217f2375cf1ebd424bd367447ac0cc72b",
+  "publicKey": [
+    "id",
+    "label",
+    "pairWithinSet",
+    "sourceDateOrLimits",
+    "url",
+    "topic",
+    "extraction",
+    "limits"
+  ],
+  "syn": "独立创作，方向为附加标签，原分类键、文本有事前哈希。公开来源人工作摘并由课题组转录，标签及题号按原定，其余为压缩索引。",
+  "quarantine": "W05金额来自后文实际购买，W06转向由事后记录回证。保留全表和原预测，另排除对应两对作时点敏感性。W09实际先入账后索密，仅作交密前。所有组不得称终端首访实测。"
+}
