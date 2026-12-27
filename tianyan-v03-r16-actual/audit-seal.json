@@ -1,0 +1,57 @@
+{
+  "version": "V0.3-R16 actual supplement",
+  "status": "PARTIAL_PASS_REAL_SYNTHETIC_CPU_AND_BROWSER_WASM; PHYSICAL_IOS_AND_REAL_EVIDENCE_BLOCKED",
+  "parent": "d3c50d31365cf11194059f67e93946f090880f82",
+  "date": "2026-12-27",
+  "repo_visibility": "public",
+  "billing_basis": "GitHub docs https://docs.github.com/en/actions/concepts/billing-and-usage standard public hosted ubuntu-24.04 compute free; no paid APIs or uploaded artifacts. Account bill not independently read.",
+  "runs": [
+    {
+      "id": "52032665999",
+      "head": "493fa4a1e798cc09158ee55de20dd4e82a768389",
+      "path": "tianyan-v03-r16-actual/actual-result.json",
+      "blob": "ee6918c7bd74e89a0171e8c6af8d2a66cd33f502",
+      "sha256": "067069e2d7ddff388225b8a8a5e1330f65889f62987aee019ac4e8d4986550b6",
+      "expected_keys_pass": true,
+      "run_id_matches": true,
+      "html_frozen_matches": true,
+      "job_logs_checked": true,
+      "check_count": 11,
+      "hash_limit": "only display prefix 16 hex in first run, not full hash"
+    },
+    {
+      "id": "52032950189",
+      "head": "6640287741af09b018818aa3fd4b8395f22d6357",
+      "path": "tianyan-v03-r16-actual/browser-ocr-result.json",
+      "blob": "d291813b3cfdb651a5cd19e25fda743b475b99df",
+      "sha256": "b1818ff3e3997672db69a5633f6580f16af7f05a83a14086b93d8048e79cad43",
+      "expected_keys_pass": true,
+      "run_id_matches": true,
+      "job_logs_checked": true,
+      "check_count": 7,
+      "full_sha256_crosscheck": true
+    }
+  ],
+  "assets": {
+    "html": {
+      "blob": "e8a1aa28c682a5131df25cedb53f9dc8312ec1b4",
+      "sha256": "4888e426809478c873e4c8720aef10df113b79fefe242b31f5f262f34ee11d25",
+      "exact": true
+    },
+    "js": {
+      "blob": "6c4dfe4ba0917a8dd92950bd7b2fc85f858c45e5",
+      "sha256": "c77777107c0f3426878cd0155fdb37062cd67ac31f601bf79d156d7506a33a79",
+      "exact": true
+    }
+  },
+  "limits": [
+    "actual Linux Chrome only; viewport 390x844 first, actual 665x1440 second; no iPhone installation",
+    "both images synthetic; no user data, no real payment chain",
+    "default-black mask may expose unseen info inside kept OCR rectangles, only checked synthetic sensitive bands; reconstructed output contains only count/status, not original screenshot",
+    "no actual accounting access; main browser request log only not worker internal network trace",
+    "bundled WASM and language assets assembled locally in runner, not committed as deployable phone package; device setup and actual iOS still outstanding",
+    "no model accuracy, no actual payment or evidence authenticity claim"
+  ],
+  "checks": "18 total targeted actual checks across two distinct synthetic runs; no rerun of earlier R16 mock checks",
+  "constraints": "No direct contact, real purchase, registration, paid API, private data uploaded, or mother branch change; only separate exact-branch push workflows, no schedule."
+}
