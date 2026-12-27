@@ -1,0 +1,170 @@
+[
+  {
+    "id": "B01",
+    "url": "https://go.example.org/r/xP53jN",
+    "level": "U",
+    "reason": "insufficient",
+    "clearance": false
+  },
+  {
+    "id": "B02",
+    "url": "https://leaf.example.org/pay/confirm?item=畅聊月卡&amount=99",
+    "level": "U",
+    "reason": "insufficient",
+    "clearance": false
+  },
+  {
+    "id": "B03",
+    "url": "https://chat.example.net/refund/verify?退款前支付认证金=200",
+    "level": "S",
+    "reason": "conditional-payment",
+    "clearance": false
+  },
+  {
+    "id": "B04",
+    "url": "https://partners.example.org/join?预存激活=888&日返=8%25",
+    "level": "U",
+    "reason": "insufficient",
+    "clearance": false
+  },
+  {
+    "id": "B05",
+    "url": "https://market.example.org/affiliate/payout?结算周期=月&最低佣金=88",
+    "level": "S",
+    "reason": "conditional-payment",
+    "clearance": false
+  },
+  {
+    "id": "B06",
+    "url": "https://mango.invalid/h5/index.html#/reward/claim?id=6340",
+    "level": "U",
+    "reason": "insufficient",
+    "clearance": false
+  },
+  {
+    "id": "B07",
+    "url": "https://spark.example.net/album/access?会员折扣=50%25",
+    "level": "I",
+    "reason": "routine-wording",
+    "clearance": false
+  },
+  {
+    "id": "B08",
+    "url": "https://xinlin.example.net/vip/renew?套餐=季度&价格=520",
+    "level": "I",
+    "reason": "routine-wording",
+    "clearance": false
+  },
+  {
+    "id": "B09",
+    "url": "https://yuejian.example.org/vip/unlock?先充值=520&返还条件=再充两单",
+    "level": "U",
+    "reason": "insufficient",
+    "clearance": false
+  },
+  {
+    "id": "B10",
+    "url": "https://invite.example.net/join?好友首购奖励=8%25&活动=春季",
+    "level": "U",
+    "reason": "insufficient",
+    "clearance": false
+  },
+  {
+    "id": "B11",
+    "url": "https://joy.example.net/wallet/topup?from=match&sku=V6",
+    "level": "U",
+    "reason": "insufficient",
+    "clearance": false
+  },
+  {
+    "id": "B12",
+    "url": "https://birds.invalid/events/signup?线下相亲会=春日&票价=300",
+    "level": "U",
+    "reason": "insufficient",
+    "clearance": false
+  },
+  {
+    "id": "B13",
+    "url": "https://meet.invalid/promo?活动=约会返现&规则=购票后返券",
+    "level": "I",
+    "reason": "routine-wording",
+    "clearance": false
+  },
+  {
+    "id": "B14",
+    "url": "https://club.example.org/refund/apply?原路退回=200&order=32568",
+    "level": "I",
+    "reason": "routine-wording",
+    "clearance": false
+  },
+  {
+    "id": "B15",
+    "url": "https://s.example.net/t/H9xmQ2",
+    "level": "U",
+    "reason": "insufficient",
+    "clearance": false
+  },
+  {
+    "id": "B16",
+    "url": "https://store.example.net/withdraw?fee=服务费&扣除方式=余额抵扣",
+    "level": "S",
+    "reason": "conditional-payment",
+    "clearance": false
+  },
+  {
+    "id": "B17",
+    "url": "https://shop.example.org/cashout?step=pay&fee=解冻费&balance=3160",
+    "level": "S",
+    "reason": "conditional-payment",
+    "clearance": false
+  },
+  {
+    "id": "B18",
+    "url": "https://pear.invalid/h5/index.html#/bonus/get?id=1027",
+    "level": "U",
+    "reason": "insufficient",
+    "clearance": false
+  },
+  {
+    "id": "B19",
+    "url": "https://bloom.invalid/date/confirm?缴纳保证金=300&解锁私聊=1",
+    "level": "V",
+    "reason": "review",
+    "clearance": false
+  },
+  {
+    "id": "B20",
+    "url": "https://love.invalid/campaign?活动=牵手返现&要求=连续垫付",
+    "level": "S",
+    "reason": "conditional-payment",
+    "clearance": false
+  },
+  {
+    "id": "B21",
+    "url": "https://link.example.org/wallet/recharge?from=chat&sku=G8",
+    "level": "U",
+    "reason": "insufficient",
+    "clearance": false
+  },
+  {
+    "id": "B22",
+    "url": "https://photo.example.org/album/access?充值翻倍提现=1",
+    "level": "S",
+    "reason": "conditional-payment",
+    "clearance": false
+  },
+  {
+    "id": "B23",
+    "url": "https://mall.example.net/affiliate/task?补差解冻=1&领取佣金=88",
+    "level": "V",
+    "reason": "review",
+    "clearance": false
+  },
+  {
+    "id": "B24",
+    "url": "https://pink.example.net/order/checkout?item=会员服务&amount=99",
+    "level": "I",
+    "reason": "routine-wording",
+    "clearance": false
+  }
+]
