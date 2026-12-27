@@ -4,14 +4,14 @@
   "state": "PARTIAL_SEALED_OPEN_LEAD",
   "branch": "research/qr-01-passive-20261227",
   "parent": "e1a4a24eead7a4a0f1541a92c105f8223b66f331",
-  "content_ref": "ab520ce9b93be814fb6f1de004d1eeb27e9c28b9",
+  "content_ref": "f504c29f10e010fcadfc98e86864b17000e6f969",
   "sha256_scope": "GitHub UTF-8 file contents. Excludes this seal itself. No source image hash.",
   "files": {
     "qr-01/offline.html": {
-      "ref": "02e5a287792c74c1c1f660be844e2f2715704be5",
-      "sha256": "416fb5c10fc4411d074cd63804a2e090b2c769ee5a9eb4db4c93a753c0e14caa",
-      "bytes": 10997,
-      "blob": "ec223cf4137ae53b7dbdad6e4b17f06abcdb5cd1"
+      "ref": "f504c29f10e010fcadfc98e86864b17000e6f969",
+      "sha256": "d629350e7855fb241190ed6cafc475e9f3c391e4522b98bf9f9720b60cd09361",
+      "bytes": 11057,
+      "blob": "2abcdd264390f3342a6e1551f81c3d23494981c0"
     },
     "qr-01/test.cjs": {
       "ref": "6ce7e2cb9a0cd8e096993277c3563d1ae6883e58",
@@ -32,7 +32,9 @@
       "blob": "cf21fc0a641f4b23202c6aeb29a0b859a25e8821"
     }
   },
-  "bytes": 19149,
+  "bytes": 19209,
   "synthetic_only": "V8 with in-memory Node test harness, one independent QR fixture. No phone or image acceptance.",
-  "next": "Decode locally from pixel data and record defanged host only. No browsing of QR destination. Preserve contract party and payment recipient as independent UNKNOWN values until confirmed."
+  "next": "Decode locally from pixel data and record defanged host only. No browsing of QR destination. Preserve contract party and payment recipient as independent UNKNOWN values until confirmed.",
+  "former_seal": "730d1d80eebd136877c588df7388c59b31cbda81",
+  "revision_reason": "Clarify that identifiers embedded in the hostname could be visible locally. No changes to decoder, evidence or test logic."
 }
