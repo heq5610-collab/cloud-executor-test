@@ -1,0 +1,49 @@
+{
+  "track": "Q01D",
+  "dateCN": "2026-12-27",
+  "branch": "research/q01d-attribution-20261227",
+  "base": "5d1eccf1bf87ac552e4cff32046e45a68a099273",
+  "contentCommit": "395cde0b731ad23c547f9c43a05c1cfb62d72664",
+  "priorSealSha256": "d611e59b865ff26445672f9c6f79f75d38f4ea3135cee797cfc26556ce5a6ac7",
+  "format": "SHA-256, UTF-8, excluding this file. Prefix q01d/ only.",
+  "files": [
+    {
+      "path": "q01d/observations.json",
+      "ref": "edd421eba925a18f745c26415cfa44fa6b7e239e",
+      "sha256": "0fbdede1beffbfb03770aa71f69fba4fad3dc37bb7afa1ea389e42c7632e372c",
+      "bytes": 4363
+    },
+    {
+      "path": "q01d/recount.cjs",
+      "ref": "c516c107c0441faf2d97e766ac67b666e0b8bc43",
+      "sha256": "a9611bd77e2da865bf8bdb2cab07ef0a2c7656f1fa9b13a5c1aeb51eac1302d6",
+      "bytes": 1449
+    },
+    {
+      "path": "q01d/followup.json",
+      "ref": "cd05cb4833a9cea22d71f14787959a9ca0a7ffea",
+      "sha256": "70815e4380890e155726547ae6ef95ee4734f808120fdf24b4cf158b6042d51a",
+      "bytes": 6561
+    },
+    {
+      "path": "q01d/audit.cjs",
+      "ref": "f1fc0d5d343f11b54c445d14fff3eb999a040759",
+      "sha256": "5d289d02b86399a28474e485ff90031cd2cb9685883e63c4825684348d5721df",
+      "bytes": 2392
+    },
+    {
+      "path": "q01d/resume.json",
+      "ref": "ce0b754307c83aba744895514bb4c90583e0f92c",
+      "sha256": "8e869ba0974976b7d70468e9346d953604ff744ed12bbb619fe498b34ea3e2bb",
+      "bytes": 4381
+    },
+    {
+      "path": "q01d/README.md",
+      "ref": "395cde0b731ad23c547f9c43a05c1cfb62d72664",
+      "sha256": "2f675ae9c1582cee88354f3c8df1d3f50f2ae6e372703cb3896977adbafb4cd2",
+      "bytes": 4725
+    }
+  ],
+  "approvedForProduction": false,
+  "caseIdentity": "UNKNOWN"
+}
