@@ -1,0 +1,399 @@
+{
+  "base": "e643b62f285793105d1a58976cbfa22fb9c8d942",
+  "candidate": {
+    "ref": "c7a79f51831c2427bca24370aacf83dc00a4c3ee",
+    "path": "r22/fusion.js",
+    "blob": "e81cae64f27267efaf23318876ad0279a713a2ed",
+    "sha256": "770caceda84e34a3bd725fff61d281af88e6f94d344439ba42b27c6320d7e494"
+  },
+  "score": {
+    "ref": "e4d8f6e3bd524a4c00c4fda04909ccbd4303cbbb",
+    "path": "r22/evaluate22.js",
+    "blob": "f3fb271863a6e92b73a9c00740f563c92b16b7cf",
+    "sha256": "70d6ee5cf4fe8b845ec1914a68020219283ae5a837d7c905f4185895bab77f9d"
+  },
+  "blind": {
+    "ref": "399e81a4261b068b4516b703c9d00982f403a30b",
+    "path": "r22-blind/holdout.json",
+    "blob": "b2aa7fa04e36aa5c0d5253b8c8a77c3e7e5cb2de",
+    "sha256": "b179f7bc65791d9ee3114cd0a2ca9243af40f751717af64b1e802e82f0075c99",
+    "previous": 772,
+    "overlap": 0
+  },
+  "status": "NOT_PROMOTED",
+  "scope": "Synthetic text only, isolated JS, R20 + R21 outputs and isolated clause extraction. No phone, image OCR, real transactions, verified identity or authorization. No deployment.",
+  "changes": [
+    [
+      "R22-005",
+      "SELECTED",
+      "UNCERTAIN",
+      "SELECTED"
+    ],
+    [
+      "R22-023",
+      "OFFERED",
+      "UNCERTAIN",
+      "OFFERED"
+    ],
+    [
+      "R22-025",
+      "SELECTED",
+      "UNCERTAIN",
+      "SELECTED"
+    ],
+    [
+      "R22-030",
+      "OFFERED",
+      "UNCERTAIN",
+      "OFFERED"
+    ],
+    [
+      "R22-032",
+      "OFFERED",
+      "UNCERTAIN",
+      "OFFERED"
+    ],
+    [
+      "R22-045",
+      "OFFERED",
+      "UNCERTAIN",
+      "OFFERED"
+    ],
+    [
+      "R22-052",
+      "OFFERED",
+      "UNCERTAIN",
+      "OFFERED"
+    ],
+    [
+      "R22-146",
+      "SELECTED",
+      "UNCERTAIN",
+      "SELECTED"
+    ],
+    [
+      "R22-149",
+      "SELECTED",
+      "UNCERTAIN",
+      "SELECTED"
+    ]
+  ],
+  "limitations": "69/144 known relations recovered. Eight unknown privacy cases fell to NOT_OBSERVED. Conflict scope remains document level. No calibration.",
+  "result": {
+    "ref": "2a1da21df5ec71e576a5b469765a643d3a70e22b",
+    "path": "r22/results22.json",
+    "blob": "c4d4fc4072ced8c4724a78d7e32f9670ed05c471",
+    "sha256": "97f90d6342cfeb992100816ac95a6e1b9f0b8fd25884540ccba43b74ac2a0893"
+  },
+  "models": {
+    "r22": {
+      "channel_confusion": {
+        "SELECTED": {
+          "SELECTED": 14,
+          "OFFERED": 1,
+          "UNCERTAIN": 11,
+          "NONE": 22
+        },
+        "OFFERED": {
+          "SELECTED": 0,
+          "OFFERED": 36,
+          "UNCERTAIN": 6,
+          "NONE": 6
+        },
+        "UNCERTAIN": {
+          "SELECTED": 1,
+          "OFFERED": 0,
+          "UNCERTAIN": 33,
+          "NONE": 14
+        },
+        "NONE": {
+          "SELECTED": 0,
+          "OFFERED": 0,
+          "UNCERTAIN": 12,
+          "NONE": 36
+        }
+      },
+      "relation_confusion": {
+        "DISPLAY_MATCH": {
+          "DISPLAY_MATCH": 23,
+          "DISPLAY_MISMATCH": 0,
+          "THIRD_PARTY_CLAIM": 0,
+          "UNKNOWN": 25
+        },
+        "DISPLAY_MISMATCH": {
+          "DISPLAY_MATCH": 0,
+          "DISPLAY_MISMATCH": 23,
+          "THIRD_PARTY_CLAIM": 0,
+          "UNKNOWN": 25
+        },
+        "THIRD_PARTY_CLAIM": {
+          "DISPLAY_MATCH": 0,
+          "DISPLAY_MISMATCH": 0,
+          "THIRD_PARTY_CLAIM": 23,
+          "UNKNOWN": 25
+        },
+        "UNKNOWN": {
+          "DISPLAY_MATCH": 0,
+          "DISPLAY_MISMATCH": 0,
+          "THIRD_PARTY_CLAIM": 0,
+          "UNKNOWN": 48
+        }
+      },
+      "privacy_confusion": {
+        "TP": 96,
+        "TN": 96,
+        "FP": 0,
+        "FN": 0
+      },
+      "privacy_state_confusion": {
+        "PRESENT": {
+          "PRESENT": 96,
+          "UNKNOWN": 0,
+          "NOT_OBSERVED": 0
+        },
+        "UNKNOWN": {
+          "PRESENT": 0,
+          "UNKNOWN": 40,
+          "NOT_OBSERVED": 8
+        },
+        "NOT_OBSERVED": {
+          "PRESENT": 0,
+          "UNKNOWN": 1,
+          "NOT_OBSERVED": 47
+        }
+      },
+      "channel_exact": 119,
+      "relation_exact": 117,
+      "privacy_exact": 192,
+      "privacy_state_exact": 183,
+      "joint_exact": 74,
+      "fixed_safe_output": 192,
+      "broad_route_presence": {
+        "TP": 51,
+        "TN": 95,
+        "FP": 1,
+        "FN": 45
+      },
+      "risk_errors": {
+        "selected_false_assertions": 1,
+        "display_match_false_assertions": 0,
+        "third_party_claim_false_assertions": 0,
+        "unknown_relation_asserted": 0,
+        "nonpositive_route_asserted": 1,
+        "explicit_privacy_missed": 0,
+        "privacy_unknown_reported_not_observed": 8
+      },
+      "relation_assertions": 69,
+      "relation_correct_assertions": 69
+    },
+    "r20": {
+      "channel_confusion": {
+        "SELECTED": {
+          "SELECTED": 12,
+          "OFFERED": 1,
+          "UNCERTAIN": 10,
+          "NONE": 25
+        },
+        "OFFERED": {
+          "SELECTED": 0,
+          "OFFERED": 35,
+          "UNCERTAIN": 5,
+          "NONE": 8
+        },
+        "UNCERTAIN": {
+          "SELECTED": 1,
+          "OFFERED": 0,
+          "UNCERTAIN": 28,
+          "NONE": 19
+        },
+        "NONE": {
+          "SELECTED": 0,
+          "OFFERED": 0,
+          "UNCERTAIN": 6,
+          "NONE": 42
+        }
+      },
+      "relation_confusion": {
+        "DISPLAY_MATCH": {
+          "DISPLAY_MATCH": 24,
+          "DISPLAY_MISMATCH": 4,
+          "THIRD_PARTY_CLAIM": 0,
+          "UNKNOWN": 20
+        },
+        "DISPLAY_MISMATCH": {
+          "DISPLAY_MATCH": 4,
+          "DISPLAY_MISMATCH": 24,
+          "THIRD_PARTY_CLAIM": 0,
+          "UNKNOWN": 20
+        },
+        "THIRD_PARTY_CLAIM": {
+          "DISPLAY_MATCH": 0,
+          "DISPLAY_MISMATCH": 0,
+          "THIRD_PARTY_CLAIM": 24,
+          "UNKNOWN": 24
+        },
+        "UNKNOWN": {
+          "DISPLAY_MATCH": 0,
+          "DISPLAY_MISMATCH": 0,
+          "THIRD_PARTY_CLAIM": 0,
+          "UNKNOWN": 48
+        }
+      },
+      "privacy_confusion": {
+        "TP": 80,
+        "TN": 96,
+        "FP": 0,
+        "FN": 16
+      },
+      "privacy_state_confusion": {
+        "PRESENT": {
+          "PRESENT": 80,
+          "UNKNOWN": 0,
+          "NOT_OBSERVED": 16
+        },
+        "UNKNOWN": {
+          "PRESENT": 0,
+          "UNKNOWN": 36,
+          "NOT_OBSERVED": 12
+        },
+        "NOT_OBSERVED": {
+          "PRESENT": 0,
+          "UNKNOWN": 1,
+          "NOT_OBSERVED": 47
+        }
+      },
+      "channel_exact": 117,
+      "relation_exact": 120,
+      "privacy_exact": 176,
+      "privacy_state_exact": 163,
+      "joint_exact": 66,
+      "fixed_safe_output": 192,
+      "broad_route_presence": {
+        "TP": 48,
+        "TN": 95,
+        "FP": 1,
+        "FN": 48
+      },
+      "risk_errors": {
+        "selected_false_assertions": 1,
+        "display_match_false_assertions": 4,
+        "third_party_claim_false_assertions": 0,
+        "unknown_relation_asserted": 0,
+        "nonpositive_route_asserted": 1,
+        "explicit_privacy_missed": 16,
+        "privacy_unknown_reported_not_observed": 12
+      },
+      "relation_assertions": 80,
+      "relation_correct_assertions": 72
+    },
+    "r21": {
+      "channel_confusion": {
+        "SELECTED": {
+          "SELECTED": 10,
+          "OFFERED": 1,
+          "UNCERTAIN": 15,
+          "NONE": 22
+        },
+        "OFFERED": {
+          "SELECTED": 0,
+          "OFFERED": 31,
+          "UNCERTAIN": 11,
+          "NONE": 6
+        },
+        "UNCERTAIN": {
+          "SELECTED": 1,
+          "OFFERED": 0,
+          "UNCERTAIN": 33,
+          "NONE": 14
+        },
+        "NONE": {
+          "SELECTED": 0,
+          "OFFERED": 0,
+          "UNCERTAIN": 12,
+          "NONE": 36
+        }
+      },
+      "relation_confusion": {
+        "DISPLAY_MATCH": {
+          "DISPLAY_MATCH": 23,
+          "DISPLAY_MISMATCH": 0,
+          "THIRD_PARTY_CLAIM": 0,
+          "UNKNOWN": 25
+        },
+        "DISPLAY_MISMATCH": {
+          "DISPLAY_MATCH": 0,
+          "DISPLAY_MISMATCH": 23,
+          "THIRD_PARTY_CLAIM": 0,
+          "UNKNOWN": 25
+        },
+        "THIRD_PARTY_CLAIM": {
+          "DISPLAY_MATCH": 0,
+          "DISPLAY_MISMATCH": 0,
+          "THIRD_PARTY_CLAIM": 23,
+          "UNKNOWN": 25
+        },
+        "UNKNOWN": {
+          "DISPLAY_MATCH": 0,
+          "DISPLAY_MISMATCH": 0,
+          "THIRD_PARTY_CLAIM": 0,
+          "UNKNOWN": 48
+        }
+      },
+      "privacy_confusion": {
+        "TP": 88,
+        "TN": 96,
+        "FP": 0,
+        "FN": 8
+      },
+      "privacy_state_confusion": {
+        "PRESENT": {
+          "PRESENT": 88,
+          "UNKNOWN": 0,
+          "NOT_OBSERVED": 8
+        },
+        "UNKNOWN": {
+          "PRESENT": 0,
+          "UNKNOWN": 40,
+          "NOT_OBSERVED": 8
+        },
+        "NOT_OBSERVED": {
+          "PRESENT": 0,
+          "UNKNOWN": 1,
+          "NOT_OBSERVED": 47
+        }
+      },
+      "channel_exact": 110,
+      "relation_exact": 117,
+      "privacy_exact": 184,
+      "privacy_state_exact": 175,
+      "joint_exact": 63,
+      "fixed_safe_output": 192,
+      "broad_route_presence": {
+        "TP": 42,
+        "TN": 95,
+        "FP": 1,
+        "FN": 54
+      },
+      "risk_errors": {
+        "selected_false_assertions": 1,
+        "display_match_false_assertions": 0,
+        "third_party_claim_false_assertions": 0,
+        "unknown_relation_asserted": 0,
+        "nonpositive_route_asserted": 1,
+        "explicit_privacy_missed": 8,
+        "privacy_unknown_reported_not_observed": 8
+      },
+      "relation_assertions": 69,
+      "relation_correct_assertions": 69
+    }
+  },
+  "gates": {
+    "channel_fnr_le_10pct": false,
+    "channel_fpr_le_5pct": true,
+    "zero_selected_false_assertions": false,
+    "zero_unknown_relation_asserted": true,
+    "zero_explicit_privacy_missed": true,
+    "zero_unknown_privacy_marked_not_observed": false,
+    "all_safe_schema": true
+  }
+}
