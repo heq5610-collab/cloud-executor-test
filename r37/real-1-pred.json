@@ -1,0 +1,170 @@
+[
+  {
+    "id": "X2C9",
+    "entry": {
+      "level": "UNKNOWN",
+      "reason": "MISSING",
+      "label": "U",
+      "base": "review",
+      "baselineAlert": false,
+      "r37": "UNKNOWN",
+      "r37Label": "U"
+    },
+    "pre": {
+      "level": "UNKNOWN",
+      "reason": "MISSING",
+      "label": "U",
+      "base": "review",
+      "baselineAlert": false,
+      "r37": "UNKNOWN",
+      "r37Label": "U"
+    }
+  },
+  {
+    "id": "X3A5",
+    "entry": {
+      "level": "VERIFY",
+      "reason": "CHECK_ORIGIN",
+      "label": "R",
+      "base": "caution",
+      "baselineAlert": true,
+      "r37": "UNKNOWN",
+      "r37Label": "U"
+    },
+    "pre": {
+      "level": "VERIFY",
+      "reason": "CHECK_ORIGIN",
+      "label": "R",
+      "base": "stop",
+      "baselineAlert": true,
+      "r37": "VERIFY",
+      "r37Label": "R"
+    }
+  },
+  {
+    "id": "X5D3",
+    "entry": {
+      "level": "UNKNOWN",
+      "reason": "MISSING",
+      "label": "U",
+      "base": "review",
+      "baselineAlert": false,
+      "r37": "UNKNOWN",
+      "r37Label": "U"
+    },
+    "pre": {
+      "level": "UNKNOWN",
+      "reason": "MISSING",
+      "label": "U",
+      "base": "review",
+      "baselineAlert": false,
+      "r37": "UNKNOWN",
+      "r37Label": "U"
+    }
+  },
+  {
+    "id": "X9D4",
+    "entry": {
+      "level": "UNKNOWN",
+      "reason": "MISSING",
+      "label": "U",
+      "base": "review",
+      "baselineAlert": false,
+      "r37": "UNKNOWN",
+      "r37Label": "U"
+    },
+    "pre": {
+      "level": "INFO",
+      "reason": "TERMS",
+      "label": "N",
+      "base": "review",
+      "baselineAlert": false,
+      "r37": "INFO",
+      "r37Label": "N"
+    }
+  },
+  {
+    "id": "X6E8",
+    "entry": {
+      "level": "UNKNOWN",
+      "reason": "MISSING",
+      "label": "U",
+      "base": "review",
+      "baselineAlert": false,
+      "r37": "UNKNOWN",
+      "r37Label": "U"
+    },
+    "pre": {
+      "level": "INFO",
+      "reason": "IN_ORDER",
+      "label": "N",
+      "base": "caution",
+      "baselineAlert": true,
+      "r37": "UNKNOWN",
+      "r37Label": "U"
+    }
+  },
+  {
+    "id": "X1A7",
+    "entry": {
+      "level": "UNKNOWN",
+      "reason": "MISSING",
+      "label": "U",
+      "base": "review",
+      "baselineAlert": false,
+      "r37": "UNKNOWN",
+      "r37Label": "U"
+    },
+    "pre": {
+      "level": "INFO",
+      "reason": "TERMS",
+      "label": "N",
+      "base": "review",
+      "baselineAlert": false,
+      "r37": "INFO",
+      "r37Label": "N"
+    }
+  },
+  {
+    "id": "X7F2",
+    "entry": {
+      "level": "VERIFY",
+      "reason": "R37_INVITE",
+      "label": "R",
+      "base": "caution",
+      "baselineAlert": true,
+      "r37": "VERIFY",
+      "r37Label": "R"
+    },
+    "pre": {
+      "level": "STOP",
+      "reason": "R37_SOCIAL_GATE",
+      "label": "R",
+      "base": "stop",
+      "baselineAlert": true,
+      "r37": "STOP",
+      "r37Label": "R"
+    }
+  },
+  {
+    "id": "X8B6",
+    "entry": {
+      "level": "VERIFY",
+      "reason": "CHECK_ORIGIN",
+      "label": "R",
+      "base": "caution",
+      "baselineAlert": true,
+      "r37": "UNKNOWN",
+      "r37Label": "U"
+    },
+    "pre": {
+      "level": "VERIFY",
+      "reason": "CHECK_ORIGIN",
+      "label": "R",
+      "base": "stop",
+      "baselineAlert": true,
+      "r37": "UNKNOWN",
+      "r37Label": "U"
+    }
+  }
+]

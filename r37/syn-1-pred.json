@@ -1,0 +1,578 @@
+[
+  {
+    "id": "Q61191b",
+    "pre": {
+      "level": "UNKNOWN",
+      "reason": "MISSING",
+      "label": "U",
+      "base": "review",
+      "baselineAlert": false,
+      "r37": "UNKNOWN",
+      "r37Label": "U"
+    }
+  },
+  {
+    "id": "Qe2ae0c",
+    "pre": {
+      "level": "VERIFY",
+      "reason": "COLLECTOR",
+      "label": "R",
+      "base": "review",
+      "baselineAlert": false,
+      "r37": "UNKNOWN",
+      "r37Label": "U"
+    }
+  },
+  {
+    "id": "Qa47e07",
+    "pre": {
+      "level": "STOP",
+      "reason": "OFF_ORDER",
+      "label": "R",
+      "base": "stop",
+      "baselineAlert": true,
+      "r37": "STOP",
+      "r37Label": "R"
+    }
+  },
+  {
+    "id": "Q999c99",
+    "pre": {
+      "level": "UNKNOWN",
+      "reason": "MISSING",
+      "label": "U",
+      "base": "review",
+      "baselineAlert": false,
+      "r37": "UNKNOWN",
+      "r37Label": "U"
+    }
+  },
+  {
+    "id": "Qc44adf",
+    "pre": {
+      "level": "STOP",
+      "reason": "R37_SOCIAL_GATE",
+      "label": "R",
+      "base": "stop",
+      "baselineAlert": true,
+      "r37": "STOP",
+      "r37Label": "R"
+    }
+  },
+  {
+    "id": "Q7a1b2b",
+    "pre": {
+      "level": "VERIFY",
+      "reason": "CORROBORATED",
+      "label": "R",
+      "base": "caution",
+      "baselineAlert": true,
+      "r37": "UNKNOWN",
+      "r37Label": "U"
+    }
+  },
+  {
+    "id": "Qe7e591",
+    "pre": {
+      "level": "INFO",
+      "reason": "IN_ORDER",
+      "label": "N",
+      "base": "review",
+      "baselineAlert": false,
+      "r37": "INFO",
+      "r37Label": "N"
+    }
+  },
+  {
+    "id": "Q37f979",
+    "pre": {
+      "level": "INFO",
+      "reason": "IN_ORDER",
+      "label": "N",
+      "base": "review",
+      "baselineAlert": false,
+      "r37": "UNKNOWN",
+      "r37Label": "U"
+    }
+  },
+  {
+    "id": "Qf56d33",
+    "pre": {
+      "level": "UNKNOWN",
+      "reason": "MISSING",
+      "label": "U",
+      "base": "stop",
+      "baselineAlert": true,
+      "r37": "UNKNOWN",
+      "r37Label": "U"
+    }
+  },
+  {
+    "id": "Q995c31",
+    "pre": {
+      "level": "VERIFY",
+      "reason": "R37_VERIFY_FEE",
+      "label": "R",
+      "base": "caution",
+      "baselineAlert": true,
+      "r37": "VERIFY",
+      "r37Label": "R"
+    }
+  },
+  {
+    "id": "Q62461a",
+    "pre": {
+      "level": "STOP",
+      "reason": "OFF_ORDER",
+      "label": "R",
+      "base": "stop",
+      "baselineAlert": true,
+      "r37": "VERIFY",
+      "r37Label": "R"
+    }
+  },
+  {
+    "id": "Q2e7e99",
+    "pre": {
+      "level": "UNKNOWN",
+      "reason": "UNSPECIFIED",
+      "label": "U",
+      "base": "review",
+      "baselineAlert": false,
+      "r37": "UNKNOWN",
+      "r37Label": "U"
+    }
+  },
+  {
+    "id": "Q433afd",
+    "pre": {
+      "level": "STOP",
+      "reason": "OFF_ORDER",
+      "label": "R",
+      "base": "stop",
+      "baselineAlert": true,
+      "r37": "UNKNOWN",
+      "r37Label": "U"
+    }
+  },
+  {
+    "id": "Q168192",
+    "pre": {
+      "level": "INFO",
+      "reason": "WARN_ONLY",
+      "label": "N",
+      "base": "review",
+      "baselineAlert": false,
+      "r37": "UNKNOWN",
+      "r37Label": "U"
+    }
+  },
+  {
+    "id": "Q7c5a57",
+    "pre": {
+      "level": "UNKNOWN",
+      "reason": "UNSPECIFIED",
+      "label": "U",
+      "base": "review",
+      "baselineAlert": false,
+      "r37": "UNKNOWN",
+      "r37Label": "U"
+    }
+  },
+  {
+    "id": "Q90bb92",
+    "pre": {
+      "level": "INFO",
+      "reason": "OPTIONAL",
+      "label": "N",
+      "base": "review",
+      "baselineAlert": false,
+      "r37": "UNKNOWN",
+      "r37Label": "U"
+    }
+  },
+  {
+    "id": "Q9ffe10",
+    "pre": {
+      "level": "INFO",
+      "reason": "IN_ORDER",
+      "label": "N",
+      "base": "review",
+      "baselineAlert": false,
+      "r37": "UNKNOWN",
+      "r37Label": "U"
+    }
+  },
+  {
+    "id": "Q5aee45",
+    "pre": {
+      "level": "STOP",
+      "reason": "GIFT_GATE",
+      "label": "R",
+      "base": "stop",
+      "baselineAlert": true,
+      "r37": "STOP",
+      "r37Label": "R"
+    }
+  },
+  {
+    "id": "Qcded52",
+    "pre": {
+      "level": "UNKNOWN",
+      "reason": "MISSING",
+      "label": "U",
+      "base": "review",
+      "baselineAlert": false,
+      "r37": "UNKNOWN",
+      "r37Label": "U"
+    }
+  },
+  {
+    "id": "Qf92ca0",
+    "pre": {
+      "level": "UNKNOWN",
+      "reason": "MISSING",
+      "label": "U",
+      "base": "caution",
+      "baselineAlert": true,
+      "r37": "UNKNOWN",
+      "r37Label": "U"
+    }
+  },
+  {
+    "id": "Qdfa3b7",
+    "pre": {
+      "level": "INFO",
+      "reason": "IN_ORDER",
+      "label": "N",
+      "base": "review",
+      "baselineAlert": false,
+      "r37": "UNKNOWN",
+      "r37Label": "U"
+    }
+  },
+  {
+    "id": "Q21ab93",
+    "pre": {
+      "level": "INFO",
+      "reason": "IN_ORDER",
+      "label": "N",
+      "base": "review",
+      "baselineAlert": false,
+      "r37": "UNKNOWN",
+      "r37Label": "U"
+    }
+  },
+  {
+    "id": "Qe2c579",
+    "pre": {
+      "level": "STOP",
+      "reason": "R37_PERSONAL",
+      "label": "R",
+      "base": "caution",
+      "baselineAlert": true,
+      "r37": "STOP",
+      "r37Label": "R"
+    }
+  },
+  {
+    "id": "Qb11ccb",
+    "pre": {
+      "level": "UNKNOWN",
+      "reason": "MISSING",
+      "label": "U",
+      "base": "review",
+      "baselineAlert": false,
+      "r37": "UNKNOWN",
+      "r37Label": "U"
+    }
+  },
+  {
+    "id": "Q293999",
+    "pre": {
+      "level": "UNKNOWN",
+      "reason": "MISSING",
+      "label": "U",
+      "base": "review",
+      "baselineAlert": false,
+      "r37": "UNKNOWN",
+      "r37Label": "U"
+    }
+  },
+  {
+    "id": "Qcb6d12",
+    "pre": {
+      "level": "INFO",
+      "reason": "DOCUMENTED_PROCESS",
+      "label": "N",
+      "base": "review",
+      "baselineAlert": false,
+      "r37": "INFO",
+      "r37Label": "N"
+    }
+  },
+  {
+    "id": "Qd432d6",
+    "pre": {
+      "level": "INFO",
+      "reason": "IN_ORDER",
+      "label": "N",
+      "base": "review",
+      "baselineAlert": false,
+      "r37": "UNKNOWN",
+      "r37Label": "U"
+    }
+  },
+  {
+    "id": "Q78b1bd",
+    "pre": {
+      "level": "INFO",
+      "reason": "IN_ORDER",
+      "label": "N",
+      "base": "review",
+      "baselineAlert": false,
+      "r37": "UNKNOWN",
+      "r37Label": "U"
+    }
+  },
+  {
+    "id": "Q54c353",
+    "pre": {
+      "level": "INFO",
+      "reason": "WARN_ONLY",
+      "label": "N",
+      "base": "caution",
+      "baselineAlert": true,
+      "r37": "UNKNOWN",
+      "r37Label": "U"
+    }
+  },
+  {
+    "id": "Qe93fc3",
+    "pre": {
+      "level": "UNKNOWN",
+      "reason": "MISSING",
+      "label": "U",
+      "base": "review",
+      "baselineAlert": false,
+      "r37": "UNKNOWN",
+      "r37Label": "U"
+    }
+  },
+  {
+    "id": "Qd52d7c",
+    "pre": {
+      "level": "INFO",
+      "reason": "DOCUMENTED_PROCESS",
+      "label": "N",
+      "base": "review",
+      "baselineAlert": false,
+      "r37": "INFO",
+      "r37Label": "N"
+    }
+  },
+  {
+    "id": "Qe159d0",
+    "pre": {
+      "level": "VERIFY",
+      "reason": "CORROBORATED",
+      "label": "R",
+      "base": "caution",
+      "baselineAlert": true,
+      "r37": "UNKNOWN",
+      "r37Label": "U"
+    }
+  },
+  {
+    "id": "Qf69f53",
+    "pre": {
+      "level": "UNKNOWN",
+      "reason": "UNSPECIFIED",
+      "label": "U",
+      "base": "review",
+      "baselineAlert": false,
+      "r37": "UNKNOWN",
+      "r37Label": "U"
+    }
+  },
+  {
+    "id": "Qec59c4",
+    "pre": {
+      "level": "INFO",
+      "reason": "WARN_ONLY",
+      "label": "N",
+      "base": "review",
+      "baselineAlert": false,
+      "r37": "UNKNOWN",
+      "r37Label": "U"
+    }
+  },
+  {
+    "id": "Q39bef2",
+    "pre": {
+      "level": "INFO",
+      "reason": "IN_ORDER",
+      "label": "N",
+      "base": "review",
+      "baselineAlert": false,
+      "r37": "UNKNOWN",
+      "r37Label": "U"
+    }
+  },
+  {
+    "id": "Q3853b3",
+    "pre": {
+      "level": "INFO",
+      "reason": "IN_ORDER",
+      "label": "N",
+      "base": "review",
+      "baselineAlert": false,
+      "r37": "UNKNOWN",
+      "r37Label": "U"
+    }
+  },
+  {
+    "id": "Q984684",
+    "pre": {
+      "level": "VERIFY",
+      "reason": "R37_INVITE",
+      "label": "R",
+      "base": "caution",
+      "baselineAlert": true,
+      "r37": "VERIFY",
+      "r37Label": "R"
+    }
+  },
+  {
+    "id": "Q2f8c65",
+    "pre": {
+      "level": "STOP",
+      "reason": "UNFREEZE",
+      "label": "R",
+      "base": "stop",
+      "baselineAlert": true,
+      "r37": "STOP",
+      "r37Label": "R"
+    }
+  },
+  {
+    "id": "Q790d8a",
+    "pre": {
+      "level": "STOP",
+      "reason": "OFF_ORDER",
+      "label": "R",
+      "base": "stop",
+      "baselineAlert": true,
+      "r37": "STOP",
+      "r37Label": "R"
+    }
+  },
+  {
+    "id": "Qad4ff1",
+    "pre": {
+      "level": "UNKNOWN",
+      "reason": "MISSING",
+      "label": "U",
+      "base": "review",
+      "baselineAlert": false,
+      "r37": "UNKNOWN",
+      "r37Label": "U"
+    }
+  },
+  {
+    "id": "Q686725",
+    "pre": {
+      "level": "VERIFY",
+      "reason": "R37_INVITE",
+      "label": "R",
+      "base": "review",
+      "baselineAlert": false,
+      "r37": "VERIFY",
+      "r37Label": "R"
+    }
+  },
+  {
+    "id": "Qf1bf52",
+    "pre": {
+      "level": "INFO",
+      "reason": "IN_ORDER",
+      "label": "N",
+      "base": "review",
+      "baselineAlert": false,
+      "r37": "UNKNOWN",
+      "r37Label": "U"
+    }
+  },
+  {
+    "id": "Q5fefa4",
+    "pre": {
+      "level": "INFO",
+      "reason": "IN_ORDER",
+      "label": "N",
+      "base": "review",
+      "baselineAlert": false,
+      "r37": "UNKNOWN",
+      "r37Label": "U"
+    }
+  },
+  {
+    "id": "Q6ef069",
+    "pre": {
+      "level": "UNKNOWN",
+      "reason": "MISSING",
+      "label": "U",
+      "base": "review",
+      "baselineAlert": false,
+      "r37": "UNKNOWN",
+      "r37Label": "U"
+    }
+  },
+  {
+    "id": "Qdeda62",
+    "pre": {
+      "level": "VERIFY",
+      "reason": "CORROBORATED",
+      "label": "R",
+      "base": "stop",
+      "baselineAlert": true,
+      "r37": "UNKNOWN",
+      "r37Label": "U"
+    }
+  },
+  {
+    "id": "Qbfa7fd",
+    "pre": {
+      "level": "UNKNOWN",
+      "reason": "MISSING",
+      "label": "U",
+      "base": "review",
+      "baselineAlert": false,
+      "r37": "UNKNOWN",
+      "r37Label": "U"
+    }
+  },
+  {
+    "id": "Qff8e70",
+    "pre": {
+      "level": "UNKNOWN",
+      "reason": "MISSING",
+      "label": "U",
+      "base": "review",
+      "baselineAlert": false,
+      "r37": "UNKNOWN",
+      "r37Label": "U"
+    }
+  },
+  {
+    "id": "Q5bb6ab",
+    "pre": {
+      "level": "STOP",
+      "reason": "OFF_ORDER",
+      "label": "R",
+      "base": "caution",
+      "baselineAlert": true,
+      "r37": "UNKNOWN",
+      "r37Label": "U"
+    }
+  }
+]
