@@ -1,0 +1,36 @@
+{
+  "version": "V0.3-R16",
+  "status": "PARTIAL_PASS",
+  "parent": "cfcb703c4ff63eefecec12eb4d15a7dfcea0ef9b",
+  "report_commit": "60d7cf55fb500282b8686bdc436e70b9c3141334",
+  "report_blob": "459f0101d6e5e18185f882e360c9e1927f07e369",
+  "report_sha256": "acd519f9e6b7e97b91803425be8149f562b6e5cf40e8626c814af23a8eff32f1",
+  "report_exact": true,
+  "prototype_sha256": "5b4950cb0502e2c3c312623fbb571b4cb924e1cac9dfb871b69ffa48c2c8711a",
+  "observed_push_runs": [
+    0,
+    0
+  ],
+  "changes": [
+    [
+      "tianyan-v03-r16/acceptance-report.json",
+      "added"
+    ],
+    [
+      "tianyan-v03-r16/tianyan-r16-offline.html",
+      "added"
+    ]
+  ],
+  "checks": "28/28 structural and mock DOM checks after correction, no model/real image test",
+  "blocked": [
+    "actual browser device and iOS acceptance",
+    "actual native OCR and WebCrypto file hashing",
+    "real authorized screenshot and original transaction evidence",
+    "complete image/PII redaction (not implemented)"
+  ],
+  "sha_vectors": [
+    "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "ba7816bf8f01cfea414140de5dae2223b00361a396177a9cb410ff61f20015ad"
+  ],
+  "constraints": "No workflow dispatch; no paid tool, contact, registration, payment or mother model change."
+}
