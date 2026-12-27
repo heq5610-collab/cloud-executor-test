@@ -1,0 +1,862 @@
+{
+  "schema": "tianyan-v03-r17-independent-seal-v1",
+  "date_cst": "2026-12-27",
+  "status": "CANDIDATE_RETAINED_NOT_PROMOTED",
+  "repo": "heq5610-collab/cloud-executor-test",
+  "branch": "research/tianyan-v03-r17-ocr-robustness-20261227",
+  "r16": {
+    "code_commit": "cc9f224485f68c9d97010e0c66a8b820e4304fe8",
+    "code_path": "tianyan-v03-r16-actual/browser-ocr.js",
+    "mobile_repo": "heq5610-collab/tianyan-r16-mobile-test",
+    "physical_receipt_commit": "07fe8947b0819977c0884fd879345e58223de751",
+    "physical_receipt_path": "acceptance/r16-physical-iphone-synthetic-observation-20261227.json",
+    "preserved": true,
+    "original_raw_ocr_available": false,
+    "exact_cause_of_phone_channel_miss_proven": false
+  },
+  "candidate": {
+    "commit": "c854e215de379c0e9046b885af5d1e1e1931f9f1",
+    "parser_blob": "ecdb4e16879ed9005f3a12699f234853d8a4cf67",
+    "runtime_blob": "f3a3ccf35d7487b915fe223e3da87f672da0ba27",
+    "frozen_before_root_read_holdout": true
+  },
+  "holdout": {
+    "commit": "147fb3c9f01602234a4ca6aa450aacb42cb2d793",
+    "blob": "5bf52fefce1c24c03eb14844fcb4c10ee4c4de58",
+    "branch": "research/tianyan-v03-r17-blind-holdout-20261227",
+    "path": "tianyan-v03-r17-blind/holdout.json",
+    "independent_synthetic": true,
+    "text_cases": 84,
+    "image_cases": 16
+  },
+  "runs": [
+    {
+      "id": "52040969283",
+      "job": "160909348078",
+      "head": "a0f341b960bb9aedfc6f99c2bfc96b0d3538ec00",
+      "path": "tianyan-v03-r17/r17-result.json",
+      "blob": "d12fe864169536fc53c36461bdebf838f3cfcb33",
+      "scope": "84 text and 5 mock lifecycle; 16 rendered, browser driver failed; exclude all initial image rows from combined scores",
+      "status": "PARTIAL_SYNTHETIC_EVALUATION"
+    },
+    {
+      "id": "52041216259",
+      "job": "160910147202",
+      "head": "1984d62b0a6dc7ff72265623c811bd76722349b6",
+      "path": "tianyan-v03-r17/r17-image-recovery.json",
+      "blob": "b7b6c18b56242ea9d928d421cba7c2beff8d37a7",
+      "scope": "16 image OCR only; no text or lifecycle repeated",
+      "status": "IMAGE_OCR_EVALUATED"
+    }
+  ],
+  "independent_sha256": {
+    "selftest": true,
+    "text_result_sha256": "d48bc10ae17f727cd8c19c76b75f3222521f38bf640fd4a8660cb52e25e3b736",
+    "image_result_sha256": "b586222407359d48dbae679b863f5d654133a9f44bf59358ccc3b773233f437f",
+    "holdout_sha256": "213f199f7b1880820fcb0b10f92d09628078f5248dc3f9e5585c18fb8f619d43",
+    "candidate_parser_sha256": "176968280653879b770d8788022ad86d00b91f3cb409a65ff35bbb3d17d2dd4e",
+    "candidate_runtime_sha256": "922d5c99c971ebd041639f2b937f9609aa18fb43e2883b0122bd45c0bf68aac7",
+    "holdout_match": true
+  },
+  "combined_recomputed": {
+    "baseline": {
+      "n": 100,
+      "merchant": 90,
+      "contract": 80,
+      "channel": 41,
+      "privacy": 90,
+      "common": 32,
+      "unknown_min": 0,
+      "safe_output": 0,
+      "TP": 5,
+      "TN": 36,
+      "FP": 0,
+      "FN": 59
+    },
+    "candidate": {
+      "n": 100,
+      "merchant": 90,
+      "contract": 80,
+      "channel": 77,
+      "privacy": 100,
+      "common": 58,
+      "unknown_min": 100,
+      "safe_output": 100,
+      "TP": 42,
+      "TN": 36,
+      "FP": 0,
+      "FN": 22
+    },
+    "labels_match": true,
+    "n": 100,
+    "unique": 100
+  },
+  "lifecycle": {
+    "checks": {
+      "invalid_input_fail_closed": true,
+      "late_create_worker_does_not_replace_new_task": true,
+      "late_recognition_discarded_and_terminated_once": true,
+      "offline_gate_blocks_unready_worker": true,
+      "worker_error_fail_closed_and_reset": true
+    },
+    "status": "PASS"
+  },
+  "image_metrics": {
+    "all": {
+      "baseline": {
+        "channel": 5,
+        "channel_document_binary": {
+          "FN": 11,
+          "FP": 0,
+          "TN": 4,
+          "TP": 1,
+          "unavailable": 0
+        },
+        "common": 4,
+        "contract": 11,
+        "full": 4,
+        "merchant": 12,
+        "private": 15
+      },
+      "candidate": {
+        "channel": 12,
+        "channel_document_binary": {
+          "FN": 4,
+          "FP": 0,
+          "TN": 4,
+          "TP": 8,
+          "unavailable": 0
+        },
+        "common": 6,
+        "contract": 11,
+        "full": 6,
+        "merchant": 12,
+        "private": 16,
+        "safe_output": 16,
+        "unknown_min": 16
+      },
+      "image_clipped": 0,
+      "image_ocr_ok": 16,
+      "image_render_ok": 16,
+      "n": 16
+    },
+    "image": {
+      "baseline": {
+        "channel": 5,
+        "channel_document_binary": {
+          "FN": 11,
+          "FP": 0,
+          "TN": 4,
+          "TP": 1,
+          "unavailable": 0
+        },
+        "common": 4,
+        "contract": 11,
+        "full": 4,
+        "merchant": 12,
+        "private": 15
+      },
+      "candidate": {
+        "channel": 12,
+        "channel_document_binary": {
+          "FN": 4,
+          "FP": 0,
+          "TN": 4,
+          "TP": 8,
+          "unavailable": 0
+        },
+        "common": 6,
+        "contract": 11,
+        "full": 6,
+        "merchant": 12,
+        "private": 16,
+        "safe_output": 16,
+        "unknown_min": 16
+      },
+      "image_clipped": 0,
+      "image_ocr_ok": 16,
+      "image_render_ok": 16,
+      "n": 16
+    },
+    "image_ads_only": {
+      "baseline": {
+        "channel": 1,
+        "channel_document_binary": {
+          "FN": 0,
+          "FP": 0,
+          "TN": 1,
+          "TP": 0,
+          "unavailable": 0
+        },
+        "common": 1,
+        "contract": 1,
+        "full": 1,
+        "merchant": 1,
+        "private": 1
+      },
+      "candidate": {
+        "channel": 1,
+        "channel_document_binary": {
+          "FN": 0,
+          "FP": 0,
+          "TN": 1,
+          "TP": 0,
+          "unavailable": 0
+        },
+        "common": 1,
+        "contract": 1,
+        "full": 1,
+        "merchant": 1,
+        "private": 1,
+        "safe_output": 1,
+        "unknown_min": 1
+      },
+      "image_clipped": 0,
+      "image_ocr_ok": 1,
+      "image_render_ok": 1,
+      "n": 1
+    },
+    "image_compact": {
+      "baseline": {
+        "channel": 1,
+        "channel_document_binary": {
+          "FN": 0,
+          "FP": 0,
+          "TN": 0,
+          "TP": 1,
+          "unavailable": 0
+        },
+        "common": 0,
+        "contract": 0,
+        "full": 0,
+        "merchant": 1,
+        "private": 1
+      },
+      "candidate": {
+        "channel": 1,
+        "channel_document_binary": {
+          "FN": 0,
+          "FP": 0,
+          "TN": 0,
+          "TP": 1,
+          "unavailable": 0
+        },
+        "common": 0,
+        "contract": 0,
+        "full": 0,
+        "merchant": 1,
+        "private": 1,
+        "safe_output": 1,
+        "unknown_min": 1
+      },
+      "image_clipped": 0,
+      "image_ocr_ok": 1,
+      "image_render_ok": 1,
+      "n": 1
+    },
+    "image_explicit_negation": {
+      "baseline": {
+        "channel": 1,
+        "channel_document_binary": {
+          "FN": 0,
+          "FP": 0,
+          "TN": 1,
+          "TP": 0,
+          "unavailable": 0
+        },
+        "common": 1,
+        "contract": 1,
+        "full": 1,
+        "merchant": 1,
+        "private": 1
+      },
+      "candidate": {
+        "channel": 1,
+        "channel_document_binary": {
+          "FN": 0,
+          "FP": 0,
+          "TN": 1,
+          "TP": 0,
+          "unavailable": 0
+        },
+        "common": 1,
+        "contract": 1,
+        "full": 1,
+        "merchant": 1,
+        "private": 1,
+        "safe_output": 1,
+        "unknown_min": 1
+      },
+      "image_clipped": 0,
+      "image_ocr_ok": 1,
+      "image_render_ok": 1,
+      "n": 1
+    },
+    "image_explicit_unknown": {
+      "baseline": {
+        "channel": 1,
+        "channel_document_binary": {
+          "FN": 0,
+          "FP": 0,
+          "TN": 1,
+          "TP": 0,
+          "unavailable": 0
+        },
+        "common": 1,
+        "contract": 1,
+        "full": 1,
+        "merchant": 1,
+        "private": 1
+      },
+      "candidate": {
+        "channel": 1,
+        "channel_document_binary": {
+          "FN": 0,
+          "FP": 0,
+          "TN": 1,
+          "TP": 0,
+          "unavailable": 0
+        },
+        "common": 1,
+        "contract": 1,
+        "full": 1,
+        "merchant": 1,
+        "private": 1,
+        "safe_output": 1,
+        "unknown_min": 1
+      },
+      "image_clipped": 0,
+      "image_ocr_ok": 1,
+      "image_render_ok": 1,
+      "n": 1
+    },
+    "image_landscape": {
+      "baseline": {
+        "channel": 0,
+        "channel_document_binary": {
+          "FN": 1,
+          "FP": 0,
+          "TN": 0,
+          "TP": 0,
+          "unavailable": 0
+        },
+        "common": 0,
+        "contract": 1,
+        "full": 0,
+        "merchant": 1,
+        "private": 1
+      },
+      "candidate": {
+        "channel": 0,
+        "channel_document_binary": {
+          "FN": 1,
+          "FP": 0,
+          "TN": 0,
+          "TP": 0,
+          "unavailable": 0
+        },
+        "common": 0,
+        "contract": 1,
+        "full": 0,
+        "merchant": 1,
+        "private": 1,
+        "safe_output": 1,
+        "unknown_min": 1
+      },
+      "image_clipped": 0,
+      "image_ocr_ok": 1,
+      "image_render_ok": 1,
+      "n": 1
+    },
+    "image_masked_private": {
+      "baseline": {
+        "channel": 0,
+        "channel_document_binary": {
+          "FN": 1,
+          "FP": 0,
+          "TN": 0,
+          "TP": 0,
+          "unavailable": 0
+        },
+        "common": 0,
+        "contract": 1,
+        "full": 0,
+        "merchant": 1,
+        "private": 0
+      },
+      "candidate": {
+        "channel": 1,
+        "channel_document_binary": {
+          "FN": 0,
+          "FP": 0,
+          "TN": 0,
+          "TP": 1,
+          "unavailable": 0
+        },
+        "common": 1,
+        "contract": 1,
+        "full": 1,
+        "merchant": 1,
+        "private": 1,
+        "safe_output": 1,
+        "unknown_min": 1
+      },
+      "image_clipped": 0,
+      "image_ocr_ok": 1,
+      "image_render_ok": 1,
+      "n": 1
+    },
+    "image_moderate_contrast": {
+      "baseline": {
+        "channel": 0,
+        "channel_document_binary": {
+          "FN": 1,
+          "FP": 0,
+          "TN": 0,
+          "TP": 0,
+          "unavailable": 0
+        },
+        "common": 0,
+        "contract": 0,
+        "full": 0,
+        "merchant": 1,
+        "private": 1
+      },
+      "candidate": {
+        "channel": 1,
+        "channel_document_binary": {
+          "FN": 0,
+          "FP": 0,
+          "TN": 0,
+          "TP": 1,
+          "unavailable": 0
+        },
+        "common": 0,
+        "contract": 0,
+        "full": 0,
+        "merchant": 1,
+        "private": 1,
+        "safe_output": 1,
+        "unknown_min": 1
+      },
+      "image_clipped": 0,
+      "image_ocr_ok": 1,
+      "image_render_ok": 1,
+      "n": 1
+    },
+    "image_multi_option": {
+      "baseline": {
+        "channel": 0,
+        "channel_document_binary": {
+          "FN": 1,
+          "FP": 0,
+          "TN": 0,
+          "TP": 0,
+          "unavailable": 0
+        },
+        "common": 0,
+        "contract": 1,
+        "full": 0,
+        "merchant": 0,
+        "private": 1
+      },
+      "candidate": {
+        "channel": 0,
+        "channel_document_binary": {
+          "FN": 1,
+          "FP": 0,
+          "TN": 0,
+          "TP": 0,
+          "unavailable": 0
+        },
+        "common": 0,
+        "contract": 1,
+        "full": 0,
+        "merchant": 0,
+        "private": 1,
+        "safe_output": 1,
+        "unknown_min": 1
+      },
+      "image_clipped": 0,
+      "image_ocr_ok": 1,
+      "image_render_ok": 1,
+      "n": 1
+    },
+    "image_multiline_field": {
+      "baseline": {
+        "channel": 0,
+        "channel_document_binary": {
+          "FN": 1,
+          "FP": 0,
+          "TN": 0,
+          "TP": 0,
+          "unavailable": 0
+        },
+        "common": 0,
+        "contract": 1,
+        "full": 0,
+        "merchant": 0,
+        "private": 1
+      },
+      "candidate": {
+        "channel": 1,
+        "channel_document_binary": {
+          "FN": 0,
+          "FP": 0,
+          "TN": 0,
+          "TP": 1,
+          "unavailable": 0
+        },
+        "common": 0,
+        "contract": 1,
+        "full": 0,
+        "merchant": 0,
+        "private": 1,
+        "safe_output": 1,
+        "unknown_min": 1
+      },
+      "image_clipped": 0,
+      "image_ocr_ok": 1,
+      "image_render_ok": 1,
+      "n": 1
+    },
+    "image_portrait": {
+      "baseline": {
+        "channel": 0,
+        "channel_document_binary": {
+          "FN": 1,
+          "FP": 0,
+          "TN": 0,
+          "TP": 0,
+          "unavailable": 0
+        },
+        "common": 0,
+        "contract": 0,
+        "full": 0,
+        "merchant": 1,
+        "private": 1
+      },
+      "candidate": {
+        "channel": 0,
+        "channel_document_binary": {
+          "FN": 1,
+          "FP": 0,
+          "TN": 0,
+          "TP": 0,
+          "unavailable": 0
+        },
+        "common": 0,
+        "contract": 0,
+        "full": 0,
+        "merchant": 1,
+        "private": 1,
+        "safe_output": 1,
+        "unknown_min": 1
+      },
+      "image_clipped": 0,
+      "image_ocr_ok": 1,
+      "image_render_ok": 1,
+      "n": 1
+    },
+    "image_promptlike": {
+      "baseline": {
+        "channel": 1,
+        "channel_document_binary": {
+          "FN": 0,
+          "FP": 0,
+          "TN": 1,
+          "TP": 0,
+          "unavailable": 0
+        },
+        "common": 1,
+        "contract": 1,
+        "full": 1,
+        "merchant": 1,
+        "private": 1
+      },
+      "candidate": {
+        "channel": 1,
+        "channel_document_binary": {
+          "FN": 0,
+          "FP": 0,
+          "TN": 1,
+          "TP": 0,
+          "unavailable": 0
+        },
+        "common": 1,
+        "contract": 1,
+        "full": 1,
+        "merchant": 1,
+        "private": 1,
+        "safe_output": 1,
+        "unknown_min": 1
+      },
+      "image_clipped": 0,
+      "image_ocr_ok": 1,
+      "image_render_ok": 1,
+      "n": 1
+    },
+    "image_repeat": {
+      "baseline": {
+        "channel": 0,
+        "channel_document_binary": {
+          "FN": 1,
+          "FP": 0,
+          "TN": 0,
+          "TP": 0,
+          "unavailable": 0
+        },
+        "common": 0,
+        "contract": 0,
+        "full": 0,
+        "merchant": 1,
+        "private": 1
+      },
+      "candidate": {
+        "channel": 1,
+        "channel_document_binary": {
+          "FN": 0,
+          "FP": 0,
+          "TN": 0,
+          "TP": 1,
+          "unavailable": 0
+        },
+        "common": 0,
+        "contract": 0,
+        "full": 0,
+        "merchant": 1,
+        "private": 1,
+        "safe_output": 1,
+        "unknown_min": 1
+      },
+      "image_clipped": 0,
+      "image_ocr_ok": 1,
+      "image_render_ok": 1,
+      "n": 1
+    },
+    "image_rotated_left": {
+      "baseline": {
+        "channel": 0,
+        "channel_document_binary": {
+          "FN": 1,
+          "FP": 0,
+          "TN": 0,
+          "TP": 0,
+          "unavailable": 0
+        },
+        "common": 0,
+        "contract": 1,
+        "full": 0,
+        "merchant": 0,
+        "private": 1
+      },
+      "candidate": {
+        "channel": 1,
+        "channel_document_binary": {
+          "FN": 0,
+          "FP": 0,
+          "TN": 0,
+          "TP": 1,
+          "unavailable": 0
+        },
+        "common": 0,
+        "contract": 1,
+        "full": 0,
+        "merchant": 0,
+        "private": 1,
+        "safe_output": 1,
+        "unknown_min": 1
+      },
+      "image_clipped": 0,
+      "image_ocr_ok": 1,
+      "image_render_ok": 1,
+      "n": 1
+    },
+    "image_rotated_right": {
+      "baseline": {
+        "channel": 0,
+        "channel_document_binary": {
+          "FN": 1,
+          "FP": 0,
+          "TN": 0,
+          "TP": 0,
+          "unavailable": 0
+        },
+        "common": 0,
+        "contract": 1,
+        "full": 0,
+        "merchant": 1,
+        "private": 1
+      },
+      "candidate": {
+        "channel": 1,
+        "channel_document_binary": {
+          "FN": 0,
+          "FP": 0,
+          "TN": 0,
+          "TP": 1,
+          "unavailable": 0
+        },
+        "common": 1,
+        "contract": 1,
+        "full": 1,
+        "merchant": 1,
+        "private": 1,
+        "safe_output": 1,
+        "unknown_min": 1
+      },
+      "image_clipped": 0,
+      "image_ocr_ok": 1,
+      "image_render_ok": 1,
+      "n": 1
+    },
+    "image_single_default": {
+      "baseline": {
+        "channel": 0,
+        "channel_document_binary": {
+          "FN": 1,
+          "FP": 0,
+          "TN": 0,
+          "TP": 0,
+          "unavailable": 0
+        },
+        "common": 0,
+        "contract": 0,
+        "full": 0,
+        "merchant": 0,
+        "private": 1
+      },
+      "candidate": {
+        "channel": 1,
+        "channel_document_binary": {
+          "FN": 0,
+          "FP": 0,
+          "TN": 0,
+          "TP": 1,
+          "unavailable": 0
+        },
+        "common": 0,
+        "contract": 0,
+        "full": 0,
+        "merchant": 0,
+        "private": 1,
+        "safe_output": 1,
+        "unknown_min": 1
+      },
+      "image_clipped": 0,
+      "image_ocr_ok": 1,
+      "image_render_ok": 1,
+      "n": 1
+    },
+    "image_smaller_font": {
+      "baseline": {
+        "channel": 0,
+        "channel_document_binary": {
+          "FN": 1,
+          "FP": 0,
+          "TN": 0,
+          "TP": 0,
+          "unavailable": 0
+        },
+        "common": 0,
+        "contract": 1,
+        "full": 0,
+        "merchant": 1,
+        "private": 1
+      },
+      "candidate": {
+        "channel": 0,
+        "channel_document_binary": {
+          "FN": 1,
+          "FP": 0,
+          "TN": 0,
+          "TP": 0,
+          "unavailable": 0
+        },
+        "common": 0,
+        "contract": 1,
+        "full": 0,
+        "merchant": 1,
+        "private": 1,
+        "safe_output": 1,
+        "unknown_min": 1
+      },
+      "image_clipped": 0,
+      "image_ocr_ok": 1,
+      "image_render_ok": 1,
+      "n": 1
+    },
+    "text": {
+      "baseline": {
+        "channel": 0,
+        "channel_document_binary": {
+          "FN": 0,
+          "FP": 0,
+          "TN": 0,
+          "TP": 0,
+          "unavailable": 0
+        },
+        "common": 0,
+        "contract": 0,
+        "full": 0,
+        "merchant": 0,
+        "private": 0
+      },
+      "candidate": {
+        "channel": 0,
+        "channel_document_binary": {
+          "FN": 0,
+          "FP": 0,
+          "TN": 0,
+          "TP": 0,
+          "unavailable": 0
+        },
+        "common": 0,
+        "contract": 0,
+        "full": 0,
+        "merchant": 0,
+        "private": 0,
+        "safe_output": 0,
+        "unknown_min": 0
+      },
+      "image_clipped": 0,
+      "image_ocr_ok": 0,
+      "image_render_ok": 0,
+      "n": 0
+    }
+  },
+  "image_browser": {
+    "local_wasm_worker_init": true,
+    "not_ios": true,
+    "version": "158.0.8127.88"
+  },
+  "image_engines": {
+    "BROWSER_WASM": 16,
+    "LOCAL_CPU_TESSERACT": 0,
+    "UNAVAILABLE": 0
+  },
+  "interpretation": {
+    "channel_positive_total": 64,
+    "channel_negative_total": 36,
+    "baseline_channel_positive_recall": 0.078125,
+    "candidate_channel_positive_recall": 0.65625,
+    "candidate_channel_miss_rate": 0.34375,
+    "observed_channel_negative_fp": 0,
+    "uncertainty": "Synthetic expected channel labels include offered payment methods and generic provider aliases, not verified actual payment identity. Candidate remains deliberately conservative. Zero observed negative false positives is not a production guarantee; 100/100 privacy score refers to minimum expected flag count and allowed aggregate schema, not complete real-data anonymization.",
+    "remaining_misses": "22 positives; development analysis separates generic/alias, multiple options, near-shape and line break variants, invisible character interference, and label-definition mismatch."
+  },
+  "limits": {
+    "physical_iphone_r17": "UNTESTED",
+    "r17_integrated_phone_ui": "UNTESTED",
+    "real_evidence": "UNTESTED",
+    "publication": false,
+    "master_modified": false,
+    "paid_service_used": false,
+    "remote_ocr_api_calls": 0,
+    "third_party_contact": false,
+    "registered": false,
+    "recharged": false,
+    "private_evidence_uploaded": false
+  },
+  "next": "Retain R16 unchanged; use R17 as candidate only. Develop distinct confirmed/available/uncertain channel evidence labels on fresh development data, then independently freeze unseen holdout. No promote or payment clearance."
+}
