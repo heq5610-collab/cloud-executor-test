@@ -1,0 +1,70 @@
+{
+  "version": "V0.3-R16 device actual supplemental",
+  "timestamp_utc": "2026-12-27T00:38:52.917154+00:00",
+  "run_id": "52032665999",
+  "head_sha": "493fa4a1e798cc09158ee55de20dd4e82a768389",
+  "fixture": "synthetic screen, no real user/merchant data",
+  "checks": {
+    "real_Chinese_OCR_nonempty": true,
+    "real_OCR_phone_present_before_redaction": true,
+    "nonallowlisted_pixels_opaque_black": true,
+    "all_three_synthetic_sensitive_bands_black": true,
+    "at_least_one_allowlisted_region_visible": true,
+    "real_browser_R16_loaded": true,
+    "real_browser_ocr_text_pipeline": true,
+    "real_browser_company_candidate": true,
+    "real_browser_summary_excludes_sensitive_values": true,
+    "actual_webcrypto_file_hash_matches_python": true,
+    "actual_R15_missing_evidence_rejected": true
+  },
+  "limits": [
+    "Linux headless Chromium mobile viewport, not physical iOS",
+    "Tesseract CPU Chinese OCR, not mobile native OCR",
+    "synthetic screen only, no real transaction evidence",
+    "experimental screenshot mask; OCR misses may leave secrets inside retained OCR boxes; no guarantee; never upload a user screenshot",
+    "no inference of payment safety or accuracy"
+  ],
+  "R16_html_sha256": "5b4950cb0502e2c3c312623fbb571b4cb924e1cac9dfb871b69ffa48c2c8711a",
+  "ocr_engine": "tesseract 5.3.4",
+  "languages": [
+    "List of available languages in \"/usr/share/tesseract-ocr/5/tessdata/\" (3):",
+    "chi_sim",
+    "eng",
+    "osd"
+  ],
+  "synthetic_sha256": "5abac0ecec09b95db269aa8621996985a80eb331c0b88b37d87c99e978901b36",
+  "OCR": {
+    "real_execution": true,
+    "source": "synthetic only",
+    "line_count": 7,
+    "recognized_text_sha256": "1adb9384e302396d10264d1697f3c130199567aa36164fbdad1892549423556f",
+    "allowlisted_lines": 3,
+    "raw_text_not_persisted": true
+  },
+  "redaction": {
+    "algorithm": "default-black, only explicit recognized high-enough-confidence company/channel line boxes restored; mandatory private human inspection",
+    "retained_regions": 2,
+    "output_sha256": "5d1a3fdb429b5898930d48f2bb5bbc93d9a6920abcc7f68f82cb59ceb2076e20",
+    "source_pixel_count": 840000,
+    "retained_pixel_count": 72117,
+    "reencoded_png": true
+  },
+  "browser": {
+    "engine": "chrome",
+    "version": "158.0.8127.88",
+    "viewport": {
+      "devicePixelRatio": 2,
+      "innerHeight": 844,
+      "innerWidth": 390
+    },
+    "actual_iOS": false,
+    "secure_context": true,
+    "rendered_screenshot_sha256": "de5305d446a30c3049d6a3cb238167499497976ecd59279ea7b493cf04e9afed",
+    "native_textdetector_available": false,
+    "network_policy": "local server only, no user screenshot"
+  },
+  "status": "SYNTHETIC_REAL_RUN_PASS",
+  "real_user_transactions": 0,
+  "real_iOS_tests": 0,
+  "paid_api_calls": 0
+}
