@@ -1,0 +1,12 @@
+{
+  "purpose": "主合成键没有RELAY，揭盲后另委独立出题者定向测试，未改规则，绝不并入主批。",
+  "blindKey": "6055d79460577a3145864189dc09885ee3d45772e7ceb32ce49f6ad2bde0b356",
+  "pairs": "6RN 1RU 1NU",
+  "schema": [
+    "id",
+    "label",
+    "pair",
+    "flow"
+  ],
+  "flowLimits": "本批专测资金方向，密码题同时可能有资金方向和SECRET两种解释。按原键全计，不改键。"
+}
