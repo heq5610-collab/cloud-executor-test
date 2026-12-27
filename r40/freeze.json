@@ -1,0 +1,50 @@
+{
+  "project": "天眼·反诈 V0.3-R40",
+  "asOf": "2026-12-27 Asia/Shanghai",
+  "parent": "7fa23e6781b6f0f116b681e6f3fdb75d0ba8a99d",
+  "branch": "research/r40-obligations-20261227",
+  "hashes": {
+    "r40/rules.cjs": "fa51b676a98487f959d6121c8b7bf7a64a657da8898231fbb5f4fbd2d2dc965c",
+    "r40/predict.cjs": "62cb1f3482f4420d052a37b3d73670e8c0a8a17ac08ac33534717f1ebb7aa126",
+    "r40/score.cjs": "52c283c7075122d624a1752aefe3e4077da24bd083095e79c27498dd965ba5e2",
+    "r39/predict-1.cjs": "4e7b84623ab082a7e0d9b99ac48ca554c5d46f686fdc6e13602c1cd482ed0e12",
+    "r39/rules.cjs": "6b5487e7495b16cf8cf3c2ee8d688073a6f47b338ca77de89ada43cd1cb91419",
+    "r39/refine.cjs": "07ff3b0fd4ae05a168c8fc686eb93307d7222538adf5bf7c793fcdb42abf5d7e",
+    "r39/score.cjs": "9697f172334bd8b481c76ed091ba2be3ace89ff28743bbb22cffafb365e02886",
+    "r38/rules.cjs": "39582ee05034a3853f2a8083d33b5e62b4b87b65956ca4b37dcdc6c9c809031b",
+    "r37/score.cjs": "490e5bdb260f739ab13cf9c4619037a5f932a74af14e6dfd9a3c1a8fa0475d7b"
+  },
+  "spec": {
+    "main": {
+      "input": "f9f4f0a92545f5ea45305909618ba74a8c27940e7f584ac4e5d5d3457e3fe11f",
+      "key": "24c0a791f2b2c4dd4885de41151665945aaf19aa8a3785f20ffefecdbbac7a1e",
+      "n": 64,
+      "pairs": "24RN+4RU+4NU"
+    },
+    "public": {
+      "input": "91342bcb2e7a36e5f0a0513d8c7265dd40a67bd3bfa4053d6ec44352bfdb967b",
+      "key": "194babc1efaa5a9a4bf574ab4a5147c0075e807b30b2443e47ba7c274f5a629c",
+      "n": 16,
+      "pairs": "8RN"
+    },
+    "reserve": {
+      "input": "cad40e8637102b1688c1bc69729b7e8a04e200bd945854291a77ca5043a2a591",
+      "key": "25adf45e3a1dfe7c78feabb289eb77111bfccd6304de2f473cc6ab4d60e6643d",
+      "n": 32,
+      "pairs": "10RN+3RU+3NU"
+    },
+    "real": {
+      "input": "2a622af5368574db57c8be572653843132681954ca12008cc9c00c09a35b90b0",
+      "key": "30e000fc32e2e6c7f491bfdedc0c465590c748d069505b07f257967dd6bac7e6",
+      "n": 12,
+      "pairs": "6RN"
+    }
+  },
+  "protocol": [
+    "四位独立制题者提交紧凑无换行UTF8题面与标签SHA256后锁定规则。首次只收main和public，按原文运行R39.1/R40，提交预测回读后收键。主批发现问题可以另封修正版，仅在仍未交题面的reserve和real上同题比较三版。四组均保留，不调题重跑。",
+    "题面仅 [id,text]；标签 [id,风险,组,方向,义务]，公开材料另含日期、URL、简要主题、限制。禁用来源、投诉结果、后续支付和标签作特征。公开材料为压缩转述，按操作前信息计分，不代表手机现场。",
+    "风险 R=STOP或VERIFY，N=INFO，U=UNKNOWN。R判U也算漏报，误报N中判R，拒判按全部，覆盖R/N中非U。漏和误相对R39.1同题均严格下降才算双降，不混公开/合成。不以零误报或低覆盖宣布可用。",
+    "独立标流向 IN/OUT/RELAY/NONE/UNKNOWN，单签约不代表现在转钱。义务独立，SECRET优先于DEBT，再GRANT、REVOKE、OTHER或UNKNOWN。比较旧版流向时仅取明确资金动作IN/OUT/RELAY，旧版交密曾占流向。三项须在同题全对。",
+    "主测和保留组题库完全不同，不跨批比较涨跌。报告所有分母、整对、强判、转向错误与问句。方向和义务均为文字标注，不代表结算或合法授权核验。"
+  ]
+}
