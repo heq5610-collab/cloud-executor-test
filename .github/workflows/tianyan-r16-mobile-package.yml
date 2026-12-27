@@ -1,0 +1,39 @@
+name: R16 mobile offline package acceptance
+on:
+  push:
+    branches: ["research/tianyan-v03-r16-mobile-package-20261227"]
+    paths: [".github/workflows/tianyan-r16-mobile-package.yml"]
+permissions:
+  contents: write
+jobs:
+  offline-package:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install public dependencies
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq tesseract-ocr-chi-sim tesseract-ocr-eng fonts-noto-cjk
+          python -m pip install 'Pillow==11.3.0' 'selenium==4.34.2'
+          mkdir -p /tmp/r16npm
+          cd /tmp/r16npm
+          npm init -y
+          npm install --no-audit --no-fund --save-exact tesseract.js@6.0.1
+      - name: Assemble and independently test offline ZIP
+        run: python tianyan-v03-r16-mobile-package/build.py
+      - name: Persist actual receipt and package only
+        if: always()
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          dir=tianyan-v03-r16-mobile-package
+          if [ ! -f "$dir/package-result.json" ]; then
+            printf '{"status":"BLOCKED_SETUP","run_id":"%s","head_sha":"%s","physical_iphone":"UNTESTED"}\n' "$GITHUB_RUN_ID" "$GITHUB_SHA" > "$dir/package-result.json"
+          fi
+          git add "$dir/package-result.json"
+          for f in package-manifest.json Tianyan-R16-mobile-offline.zip; do
+            if [ -f "$dir/$f" ] && [ "$(stat -c%s "$dir/$f")" -lt 52428800 ]; then git add "$dir/$f"; fi
+          done
+          git commit -m "Seal actual R16 mobile package receipt [skip ci]"
+          git push origin HEAD:refs/heads/research/tianyan-v03-r16-mobile-package-20261227
