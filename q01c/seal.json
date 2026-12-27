@@ -1,0 +1,36 @@
+{
+  "track": "Q01C",
+  "dateCN": "2026-12-27",
+  "branch": "research/q01c-identity-20261227",
+  "base": "369823aa2169fbca010998071252d8bdead41656",
+  "contentCommit": "33c5c1714417fef2ac480430da89cb05cde3f996",
+  "priorSeal": "cf72dba4e5da933050c1e0cefa3431a4b9fb91b4f62dd68542938189f13d22b8",
+  "format": "SHA-256, UTF-8, excluding this file",
+  "files": [
+    {
+      "path": "q01c/observations.json",
+      "ref": "bad694ae170e69a1ae2555866f09348656f1d114",
+      "sha256": "c35eece877f046b43113a10cebc3538e2625c84f0f50a18421d7902d221deb81",
+      "bytes": 2644
+    },
+    {
+      "path": "q01c/recount.cjs",
+      "ref": "663700d5cdb0d95b7d8c508d08ef730c9d5035c4",
+      "sha256": "53f406acad0ab1104ec40f239a65e21dba9189985a877d70607d19611e81dddb",
+      "bytes": 1620
+    },
+    {
+      "path": "q01c/resume.json",
+      "ref": "a19d94dc9109fa96b8ba5ec87376c143996b09e1",
+      "sha256": "be4871e3f6b23c13bf49684eb4b1f0f173f9d770096f8359b39798a7906e28f1",
+      "bytes": 4010
+    },
+    {
+      "path": "q01c/README.md",
+      "ref": "33c5c1714417fef2ac480430da89cb05cde3f996",
+      "sha256": "d5d01bd43989d3e1e6343280730da2402e12afe10e2246aeffe195a98927aa0d",
+      "bytes": 5735
+    }
+  ],
+  "approvedForProduction": false
+}
