@@ -1,0 +1,204 @@
+{
+  "baseline": {
+    "tp": 1228,
+    "predicted": 1377,
+    "gold": 1622,
+    "wrongDoc": 125,
+    "exact": 48
+  },
+  "metrics": {
+    "n": 96,
+    "unsafe": 0,
+    "drift": 0,
+    "badOffsets": 0,
+    "wrongDoc": 28,
+    "falseLink": 0,
+    "missedConflict": 5,
+    "leaks": 0,
+    "exact": 79,
+    "tp": 1572,
+    "gold": 1622,
+    "predicted": 1603
+  },
+  "paired": {
+    "R30C": {
+      "pairs": 48,
+      "correct": 34,
+      "both": 10,
+      "changes": 32,
+      "missedChanges": 27,
+      "spurious": 0,
+      "channelFlips": 0
+    },
+    "R31A": {
+      "pairs": 48,
+      "correct": 49,
+      "both": 19,
+      "changes": 32,
+      "missedChanges": 20,
+      "spurious": 0,
+      "channelFlips": 0
+    },
+    "R31B": {
+      "pairs": 48,
+      "correct": 80,
+      "both": 38,
+      "changes": 32,
+      "missedChanges": 6,
+      "spurious": 0,
+      "channelFlips": 0
+    }
+  },
+  "fields": {
+    "review": {
+      "gold": 96,
+      "predicted": 96,
+      "tp": 96
+    },
+    "order": {
+      "gold": 262,
+      "predicted": 262,
+      "tp": 258
+    },
+    "contract": {
+      "gold": 96,
+      "predicted": 96,
+      "tp": 96
+    },
+    "payee": {
+      "gold": 96,
+      "predicted": 96,
+      "tp": 96
+    },
+    "fee": {
+      "gold": 258,
+      "predicted": 259,
+      "tp": 254
+    },
+    "grantor": {
+      "gold": 164,
+      "predicted": 164,
+      "tp": 160
+    },
+    "agent": {
+      "gold": 156,
+      "predicted": 158,
+      "tp": 152
+    },
+    "start": {
+      "gold": 162,
+      "predicted": 162,
+      "tp": 158
+    },
+    "end": {
+      "gold": 164,
+      "predicted": 164,
+      "tp": 160
+    },
+    "seen": {
+      "gold": 166,
+      "predicted": 144,
+      "tp": 140
+    },
+    "revoked": {
+      "gold": 2,
+      "predicted": 2,
+      "tp": 2
+    }
+  },
+  "matrix": {
+    "R30C": {
+      "PARTIAL>PARTIAL": 21,
+      "LINKED>PARTIAL": 29,
+      "CONFLICT>CONFLICT": 7,
+      "NONE>NONE": 6,
+      "PARTIAL>NONE": 1,
+      "CONFLICT>NONE": 2,
+      "CONFLICT>PARTIAL": 15,
+      "LINKED>NONE": 5,
+      "NONE>PARTIAL": 10
+    },
+    "R31A": {
+      "PARTIAL>PARTIAL": 21,
+      "LINKED>LINKED": 14,
+      "LINKED>PARTIAL": 20,
+      "CONFLICT>PARTIAL": 14,
+      "CONFLICT>CONFLICT": 10,
+      "NONE>NONE": 4,
+      "NONE>PARTIAL": 12,
+      "PARTIAL>LINKED": 1
+    },
+    "R31B": {
+      "PARTIAL>PARTIAL": 19,
+      "LINKED>LINKED": 28,
+      "CONFLICT>CONFLICT": 19,
+      "NONE>NONE": 14,
+      "CONFLICT>PARTIAL": 5,
+      "LINKED>PARTIAL": 6,
+      "PARTIAL>CONFLICT": 3,
+      "NONE>PARTIAL": 2
+    }
+  },
+  "languages": {
+    "zh": {
+      "n": 48,
+      "correct": 37,
+      "tp": 761,
+      "gold": 811,
+      "predicted": 789
+    },
+    "en": {
+      "n": 48,
+      "correct": 43,
+      "tp": 811,
+      "gold": 811,
+      "predicted": 814
+    }
+  },
+  "groups": {
+    "form": {
+      "n": 16,
+      "correct": 14,
+      "tp": 220,
+      "gold": 248,
+      "predicted": 248
+    },
+    "register": {
+      "n": 16,
+      "correct": 12,
+      "tp": 242,
+      "gold": 248,
+      "predicted": 242
+    },
+    "single-column": {
+      "n": 16,
+      "correct": 14,
+      "tp": 277,
+      "gold": 281,
+      "predicted": 277
+    },
+    "ledger": {
+      "n": 16,
+      "correct": 13,
+      "tp": 279,
+      "gold": 281,
+      "predicted": 279
+    },
+    "two-column": {
+      "n": 16,
+      "correct": 14,
+      "tp": 276,
+      "gold": 282,
+      "predicted": 277
+    },
+    "receipt": {
+      "n": 16,
+      "correct": 13,
+      "tp": 278,
+      "gold": 282,
+      "predicted": 280
+    }
+  },
+  "clean": false,
+  "complete": false
+}
