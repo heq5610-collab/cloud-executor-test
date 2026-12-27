@@ -1,0 +1,438 @@
+{
+  "syn": {
+    "question": {
+      "ids": [
+        "B003",
+        "B005",
+        "B007",
+        "B008",
+        "B011",
+        "B013",
+        "B023",
+        "B025",
+        "B027",
+        "B032",
+        "B048",
+        "B055",
+        "B058",
+        "B063",
+        "B066",
+        "B069",
+        "B070",
+        "B073",
+        "B074",
+        "B076",
+        "B078"
+      ],
+      "r38": {
+        "R": 10,
+        "N": 7,
+        "missed": 2,
+        "falsePositive": 1,
+        "abstention": 6
+      },
+      "r39": {
+        "R": 10,
+        "N": 7,
+        "missed": 5,
+        "falsePositive": 1,
+        "abstention": 5
+      }
+    },
+    "explicitQuestion": {
+      "ids": [
+        "B003",
+        "B005",
+        "B007",
+        "B008",
+        "B013",
+        "B023",
+        "B025",
+        "B027",
+        "B032",
+        "B048",
+        "B055",
+        "B058",
+        "B063",
+        "B066",
+        "B069",
+        "B074",
+        "B076",
+        "B078"
+      ],
+      "r38": {
+        "R": 9,
+        "N": 6,
+        "missed": 2,
+        "falsePositive": 1,
+        "abstention": 5
+      },
+      "r39": {
+        "R": 9,
+        "N": 6,
+        "missed": 5,
+        "falsePositive": 1,
+        "abstention": 5
+      }
+    },
+    "outgoing": {
+      "ids": [
+        "B002",
+        "B005",
+        "B006",
+        "B009",
+        "B013",
+        "B016",
+        "B019",
+        "B022",
+        "B023",
+        "B025",
+        "B029",
+        "B030",
+        "B031",
+        "B032",
+        "B033",
+        "B035",
+        "B036",
+        "B037",
+        "B038",
+        "B039",
+        "B040",
+        "B041",
+        "B043",
+        "B044",
+        "B046",
+        "B048",
+        "B049",
+        "B050",
+        "B051",
+        "B052",
+        "B053",
+        "B054",
+        "B055",
+        "B056",
+        "B057",
+        "B060",
+        "B061",
+        "B062",
+        "B066",
+        "B068",
+        "B073"
+      ],
+      "r38": {
+        "R": 28,
+        "N": 13,
+        "missed": 4,
+        "falsePositive": 7,
+        "abstention": 9
+      },
+      "r39": {
+        "R": 28,
+        "N": 13,
+        "missed": 10,
+        "falsePositive": 2,
+        "abstention": 14
+      }
+    }
+  },
+  "relay": {
+    "question": {
+      "ids": [],
+      "r38": {
+        "R": 0,
+        "N": 0,
+        "missed": 0,
+        "falsePositive": 0,
+        "abstention": 0
+      },
+      "r39": {
+        "R": 0,
+        "N": 0,
+        "missed": 0,
+        "falsePositive": 0,
+        "abstention": 0
+      }
+    },
+    "explicitQuestion": {
+      "ids": [],
+      "r38": {
+        "R": 0,
+        "N": 0,
+        "missed": 0,
+        "falsePositive": 0,
+        "abstention": 0
+      },
+      "r39": {
+        "R": 0,
+        "N": 0,
+        "missed": 0,
+        "falsePositive": 0,
+        "abstention": 0
+      }
+    }
+  },
+  "public-1": {
+    "question": {
+      "ids": [],
+      "r38": {
+        "R": 0,
+        "N": 0,
+        "missed": 0,
+        "falsePositive": 0,
+        "abstention": 0
+      },
+      "r39": {
+        "R": 0,
+        "N": 0,
+        "missed": 0,
+        "falsePositive": 0,
+        "abstention": 0
+      },
+      "r391": {
+        "R": 0,
+        "N": 0,
+        "missed": 0,
+        "falsePositive": 0,
+        "abstention": 0
+      }
+    },
+    "explicitQuestion": {
+      "ids": [],
+      "r38": {
+        "R": 0,
+        "N": 0,
+        "missed": 0,
+        "falsePositive": 0,
+        "abstention": 0
+      },
+      "r39": {
+        "R": 0,
+        "N": 0,
+        "missed": 0,
+        "falsePositive": 0,
+        "abstention": 0
+      },
+      "r391": {
+        "R": 0,
+        "N": 0,
+        "missed": 0,
+        "falsePositive": 0,
+        "abstention": 0
+      }
+    }
+  },
+  "syn-1": {
+    "question": {
+      "ids": [
+        "P003",
+        "P010",
+        "P014",
+        "P017",
+        "P019",
+        "P021",
+        "P025",
+        "P027",
+        "P029",
+        "P030",
+        "P031",
+        "P033",
+        "P034",
+        "P035",
+        "P036",
+        "P037",
+        "P039",
+        "P041",
+        "P042",
+        "P043",
+        "P045"
+      ],
+      "r38": {
+        "R": 8,
+        "N": 7,
+        "missed": 3,
+        "falsePositive": 1,
+        "abstention": 11
+      },
+      "r39": {
+        "R": 8,
+        "N": 7,
+        "missed": 2,
+        "falsePositive": 2,
+        "abstention": 10
+      },
+      "r391": {
+        "R": 8,
+        "N": 7,
+        "missed": 1,
+        "falsePositive": 2,
+        "abstention": 6
+      }
+    },
+    "explicitQuestion": {
+      "ids": [
+        "P003",
+        "P010",
+        "P014",
+        "P017",
+        "P019",
+        "P021",
+        "P025",
+        "P027",
+        "P029",
+        "P030",
+        "P031",
+        "P033",
+        "P034",
+        "P035",
+        "P036",
+        "P037",
+        "P039",
+        "P041",
+        "P042",
+        "P043",
+        "P045"
+      ],
+      "r38": {
+        "R": 8,
+        "N": 7,
+        "missed": 3,
+        "falsePositive": 1,
+        "abstention": 11
+      },
+      "r39": {
+        "R": 8,
+        "N": 7,
+        "missed": 2,
+        "falsePositive": 2,
+        "abstention": 10
+      },
+      "r391": {
+        "R": 8,
+        "N": 7,
+        "missed": 1,
+        "falsePositive": 2,
+        "abstention": 6
+      }
+    },
+    "outgoing": {
+      "ids": [
+        "P002",
+        "P003",
+        "P004",
+        "P005",
+        "P006",
+        "P007",
+        "P010",
+        "P011",
+        "P012",
+        "P013",
+        "P014",
+        "P015",
+        "P016",
+        "P019",
+        "P023",
+        "P024",
+        "P027",
+        "P031",
+        "P038",
+        "P041",
+        "P043",
+        "P044",
+        "P048"
+      ],
+      "r38": {
+        "R": 13,
+        "N": 8,
+        "missed": 6,
+        "falsePositive": 4,
+        "abstention": 9
+      },
+      "r39": {
+        "R": 13,
+        "N": 8,
+        "missed": 5,
+        "falsePositive": 1,
+        "abstention": 9
+      },
+      "r391": {
+        "R": 13,
+        "N": 8,
+        "missed": 5,
+        "falsePositive": 1,
+        "abstention": 8
+      }
+    }
+  },
+  "notices": {
+    "question": {
+      "ids": [],
+      "r38": {
+        "R": 0,
+        "N": 0,
+        "missed": 0,
+        "falsePositive": 0,
+        "abstention": 0
+      },
+      "r39": {
+        "R": 0,
+        "N": 0,
+        "missed": 0,
+        "falsePositive": 0,
+        "abstention": 0
+      }
+    },
+    "explicitQuestion": {
+      "ids": [],
+      "r38": {
+        "R": 0,
+        "N": 0,
+        "missed": 0,
+        "falsePositive": 0,
+        "abstention": 0
+      },
+      "r39": {
+        "R": 0,
+        "N": 0,
+        "missed": 0,
+        "falsePositive": 0,
+        "abstention": 0
+      }
+    }
+  },
+  "cases": {
+    "question": {
+      "ids": [],
+      "r38": {
+        "R": 0,
+        "N": 0,
+        "missed": 0,
+        "falsePositive": 0,
+        "abstention": 0
+      },
+      "r39": {
+        "R": 0,
+        "N": 0,
+        "missed": 0,
+        "falsePositive": 0,
+        "abstention": 0
+      }
+    },
+    "explicitQuestion": {
+      "ids": [],
+      "r38": {
+        "R": 0,
+        "N": 0,
+        "missed": 0,
+        "falsePositive": 0,
+        "abstention": 0
+      },
+      "r39": {
+        "R": 0,
+        "N": 0,
+        "missed": 0,
+        "falsePositive": 0,
+        "abstention": 0
+      }
+    }
+  }
+}

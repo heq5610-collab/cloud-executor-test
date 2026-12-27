@@ -1,0 +1,169 @@
+{
+  "cut": "2026-12-27 Asia/Shanghai",
+  "dedup": {
+    "totals": {
+      "cases": 12,
+      "notices": 12,
+      "normal": 13,
+      "syn": 80,
+      "relay": 16,
+      "public-1": 12,
+      "syn-1": 48
+    },
+    "uniqueText": 193,
+    "same": [],
+    "before": [],
+    "uniqueUrls": 49,
+    "priorSources": [],
+    "repeatSources": [],
+    "limits": "NFKC去标点符号空格与大小写精确比对R36 cases、R37两轮、R38三组及本轮间，网址去协议、页锚和末斜杠，未识别所有同稿或改述。"
+  },
+  "blindOrder": {
+    "parent": "c326e16600b5d70464a0c77717d835ff828822fd",
+    "main": [
+      "a8e0fd8d8bcb88d98da93653f3c965b6bd0fed47",
+      "1cfe5b5217f2375cf1ebd424bd367447ac0cc72b",
+      "0d4f73f6816682af83f4189942e3bb73bba4b321"
+    ],
+    "relay": [
+      "778c13599807cb3d3187d27a645363a313dab382",
+      "a7cb5a79d68387d890fd9b40f8a9907c96bd73fa"
+    ],
+    "prospective": [
+      "394dd96a95e57ce4e6125aa081e2af0ac58cff1a",
+      "840eb23b749a8e0446257194f0554537d3375127",
+      "12bffb177e3ae8b80f152c915f1a883f555d3a6a"
+    ]
+  },
+  "independent": "各批题面由隔离的出题会话制作，规则作者未在冻结前接收题面。相同模型家族不同上下文，非不同实验室或人工评审。主合成与修正合成的原题和键有预承诺。公开题未预承诺哈希、按原顺序手工转录，附加正常组类别已知。Git提交只证时间顺序。",
+  "secondCount": {
+    "method": "只读独立按id连接标签和预测，未重跑分类器。核对合成/公开分组、时序、错误、方向与整对。",
+    "primaryPublic37": {
+      "fields": [
+        "misses",
+        "alertsOnNormal",
+        "abstain",
+        "covered",
+        "exact"
+      ],
+      "r38": [
+        5,
+        4,
+        17,
+        20,
+        15
+      ],
+      "r39": [
+        4,
+        4,
+        14,
+        23,
+        18
+      ]
+    },
+    "publicTiming33": {
+      "exclude": [
+        "W05",
+        "W07",
+        "W06",
+        "W04"
+      ],
+      "r38": [
+        5,
+        3,
+        17,
+        16,
+        12
+      ],
+      "r39": [
+        2,
+        4,
+        12,
+        21,
+        17
+      ]
+    },
+    "mainSynthetic": {
+      "directionCorrect": 57,
+      "labelAndDirection": 38,
+      "bothInPair": 8
+    },
+    "supplement": {
+      "directionCorrect": 8,
+      "relayCorrect": 2,
+      "relayTotal": 8
+    },
+    "prospective": {
+      "publicLabelChangesVs39": 0,
+      "syntheticR39": [
+        8,
+        4,
+        21,
+        27,
+        29
+      ],
+      "syntheticR391": [
+        6,
+        4,
+        16,
+        30,
+        30
+      ],
+      "bothCorrect": [
+        20,
+        18
+      ],
+      "bothInPair": [
+        4,
+        2
+      ],
+      "direction": [
+        25,
+        26
+      ],
+      "UtoN": [
+        "P003"
+      ],
+      "UtoR": [
+        "P021"
+      ]
+    }
+  },
+  "timing": [
+    "W05原电话要求认购，3000元由后文实际购买引入。W06先说借款走流水且原路返还，收款方向靠下文印证。此两对只保留原表，timingSubset 排除整对，不更改任何原题。",
+    "W09纠正与限定：键中‘来源不明’仅限当事人收到索密请求时。北京警方原文第30行披露后续查明该款为支付软件备用金借款。这个结果仅用于审计，未进分类器。该条只用于交密前，不能作为首次访问或首次收款前证据。",
+    "nubu2m4、2sfjsy4、h2q7q1u含点击后或会议阶段。mg1ammi把扫描后下载步骤压缩，未能证明首触时已看见下载指令。V230从公开调研报告还原流程，非电话录音；V654为官方声明的行为摘要。公开组仅评价给定文本，不给首访率。",
+    "正常样本为曾存在的公开业务流程，未核实任一收到的消息真实。材料的具体适用条件、地域、时间和合同约束不能从关键词外推。"
+  ],
+  "retry": [
+    [
+      "vk9xv3f",
+      "同机构适老版",
+      "https://scjg.changde.gov.cn/slzq/qxgz1__xwzx/qxgz/content_78197879"
+    ],
+    [
+      "0lwi7ua",
+      "同校学生处索引与招生站",
+      "https://www.lncc.edu.cn/zsw/info/1022/1891.htm"
+    ],
+    [
+      "h5qs19ri",
+      "人民法院PDF第9页检索摘录"
+    ],
+    [
+      "wtg3x5qn",
+      "中山市医保局同流程检索摘录",
+      "https://hsa.zs.gov.cn/gkmlpt/content/2/2443/post_2443935.html"
+    ],
+    [
+      "k0sd97ue",
+      "重庆大学PDF第5页检索摘录"
+    ],
+    [
+      "V591",
+      "财政部税务门户原URL索引摘录"
+    ]
+  ],
+  "limits": "独立回查使用公告正文、检索摘录或同机构版本，未保存个人信息或原文镜像。口语改写有偏差，非每字同源核验。真实业务与风险案例配对是按大致主题匹配，并非随机取样。",
+  "checks": "review.html 在 V8 模拟DOM跑过7组×7筛选模式，非手机或浏览器实机。"
+}
