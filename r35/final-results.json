@@ -1,0 +1,183 @@
+{
+  "version": {
+    "a": "R35",
+    "b": "R35.1",
+    "c": "R35.2"
+  },
+  "score": {
+    "a": {
+      "risk": {
+        "n": 4,
+        "stop": 0,
+        "caution": 3,
+        "review": 1
+      },
+      "control": {
+        "n": 4,
+        "stop": 0,
+        "caution": 2,
+        "review": 2
+      }
+    },
+    "b": {
+      "risk": {
+        "n": 4,
+        "stop": 0,
+        "caution": 3,
+        "review": 1
+      },
+      "control": {
+        "n": 4,
+        "stop": 0,
+        "caution": 3,
+        "review": 1
+      }
+    },
+    "c": {
+      "risk": {
+        "n": 4,
+        "stop": 0,
+        "caution": 3,
+        "review": 1
+      },
+      "control": {
+        "n": 4,
+        "stop": 0,
+        "caution": 0,
+        "review": 4
+      }
+    }
+  },
+  "rows": [
+    {
+      "i": 0,
+      "id": "F17",
+      "group": "control",
+      "url": "https://www.gxust.edu.cn/gh/info/1036/1702.htm",
+      "published": "2021-05-17",
+      "locator": "广西科技大学校工会，三、报名规则（三）",
+      "summary": "应邀参加柳州青年人才联谊，附件扫码报名后筛选。",
+      "lead": "附件里的二维码可用于报名参加青年交友活动，主办方会筛选人选。",
+      "a": "review",
+      "b": "caution",
+      "c": "review",
+      "eligible": true,
+      "sourceReview": "source page",
+      "linkDocumented": null
+    },
+    {
+      "i": 1,
+      "id": "F32",
+      "group": "risk",
+      "url": "https://www.yp.gov.cn/contents/2024/11/25/receive-15f7416f-30ad-48bf-86a9-d391f3823b3e.html",
+      "published": "2024-11-25",
+      "locator": "玉屏网，2023年3月案情段",
+      "summary": "贵州玉屏检察机关办理的案件中，点开同城约会链接并注册后才被要求转账激活账号。",
+      "lead": "使用手机时看到一条弹出的链接，上面写着网上同城约会。",
+      "a": "caution",
+      "b": "caution",
+      "c": "caution",
+      "eligible": true,
+      "sourceReview": "source page",
+      "linkDocumented": true
+    },
+    {
+      "i": 2,
+      "id": "F04",
+      "group": "risk",
+      "url": "https://rjxq.ganzhou.gov.cn/rjxq/c105082/202608/62f028f7ae2f4739957bea6d815c0514.shtml",
+      "published": "2026-08-25",
+      "locator": "赣州蓉江新区公安分局，据民警了解段",
+      "summary": "网络结识后以线下约会为由引导交付现金，警方途中拦截。未披露链接或扫码。",
+      "lead": "在网上认识了一名女子，对方提出可以线下见面交友、约会。",
+      "a": "review",
+      "b": "review",
+      "c": "review",
+      "eligible": true,
+      "sourceReview": "source page",
+      "linkDocumented": false
+    },
+    {
+      "i": 3,
+      "id": "F25",
+      "group": "control",
+      "url": "https://gonghui.hfut.edu.cn/2026/0428/c615a318740/page.htm",
+      "published": "2026-04-28",
+      "locator": "合肥工业大学工会，六、报名方式第1项",
+      "summary": "安徽单身青年教职工联谊，会员先在智慧工会系统登记，再报名等候审核。",
+      "lead": "想参加单身青年交友活动，会员要先在系统里登记，再在线报名。",
+      "a": "review",
+      "b": "review",
+      "c": "review",
+      "eligible": true,
+      "sourceReview": "source page",
+      "linkDocumented": null
+    },
+    {
+      "i": 4,
+      "id": "F13",
+      "group": "risk",
+      "url": "https://www.huainan.gov.cn/public/6596035/1261113268.html",
+      "published": "2026-09-23",
+      "locator": "淮南市公安局反诈中心，真实案例警示段",
+      "summary": "当事人扫码加好友后才被索要车费、保证金等，最终损失8244元。",
+      "lead": "在公共卫生间的隔板上看到一张约爱小广告，上面有二维码。",
+      "a": "caution",
+      "b": "caution",
+      "c": "caution",
+      "eligible": true,
+      "sourceReview": "official index body",
+      "linkDocumented": true
+    },
+    {
+      "i": 5,
+      "id": "F09",
+      "group": "control",
+      "url": "https://gonghui.ustc.edu.cn/2025/0930/c7466a703323/page.htm",
+      "published": "2025-09-30",
+      "locator": "中国科学技术大学工会，三、五及自由交流环节",
+      "summary": "安徽高校联合举办10月25日交友活动，扫码填写信息，安排话题卡互动。",
+      "lead": "周六下午有场交友活动，扫码报名，现场可选话题卡交流。",
+      "a": "caution",
+      "b": "caution",
+      "c": "review",
+      "eligible": true,
+      "sourceReview": "source page",
+      "linkDocumented": null
+    },
+    {
+      "i": 6,
+      "id": "F28",
+      "group": "control",
+      "url": "https://gonghui.ustc.edu.cn/2026/1010/c7466a755564/page.htm",
+      "published": "2026-10-10",
+      "locator": "中国科学技术大学工会，五、报名方式第2项",
+      "summary": "安徽高校第二届秋日联谊定于11月1日举行，二维码报名后审核。",
+      "lead": "看到一则交友邀请，可以扫码提交个人信息，通过审核就算报名成功。",
+      "a": "caution",
+      "b": "caution",
+      "c": "review",
+      "eligible": true,
+      "sourceReview": "source page",
+      "linkDocumented": null
+    },
+    {
+      "i": 7,
+      "id": "F41",
+      "group": "risk",
+      "url": "https://www.ahjx.gov.cn/Jczwgk/show/3540773.html",
+      "published": "2025-05-23",
+      "locator": "泾县公安局，5月22日泾川镇案情段",
+      "summary": "当事人扫码下载后才被要求充值成为会员，损失19926元。",
+      "lead": "在抖音上刷到一则招嫖广告，广告里附有二维码。",
+      "a": "caution",
+      "b": "caution",
+      "c": "caution",
+      "eligible": true,
+      "sourceReview": "source page",
+      "linkDocumented": true
+    }
+  ],
+  "scope": "Four public risk incidents, four activity notices. The Ganzhou case does not document any first link; retain the unalerted invitation in the full denominator. Strictly documented first-link/QR subset has 3/3 cautions, no stops. Two control notices share a university template. Neither stop accuracy nor a population rate can be inferred.",
+  "outcome": "NO_PROMOTION"
+}
