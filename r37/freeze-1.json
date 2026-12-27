@@ -1,0 +1,20 @@
+{
+  "release": "R37.1",
+  "date": "2026-12-27 Asia/Shanghai",
+  "lock": "bf5dfe7a771e2c73aa4bb0f951be6670c9a67314",
+  "hash": "d5ddf0d8433556ae430ad641b8cc258a2e9932aa2d54b483bed17205cc238ad2",
+  "protocol": "protocol.json",
+  "scoreUnchanged": true,
+  "synthetic": {
+    "n": 48,
+    "pairs": 24,
+    "R": 20,
+    "N": 20,
+    "U": 8,
+    "inputs": "947a8ee966f66ca43f44c97c8e4dfbfd865e5c5b30d3117df93a89c9019c0f08",
+    "keys": "326092119c6d4eca2aed54dda4badab841af63eee4eab67fb37b3aeaa76df452"
+  },
+  "publicPairs": 4,
+  "design": "只做一次修正。旧成绩保留，旧题不再作为新盲测。新题由两名独立整理者准备。全新输入只调用一次预测，保留同题 R36.1、R37。预设分母、分级、指标沿用原协议。跨轮不作改善估计。不接受任何实盘或生产准入。",
+  "revision": "修正入口列遗漏。优先识别隐私索取、转至他人、额外解冻付款、社交门槛和有条件的退款。对公与入账、明示订单条款、可选收费另列。入口根据联系来源和条件给出复核。首轮已知盲区包括用反诈字样遮盖后文、业务条款覆盖索款及正常收费误警。"
+}
