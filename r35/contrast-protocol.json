@@ -1,0 +1,6 @@
+{
+  "version": "R35.2",
+  "reason": "Textual cue consistency only. Same action described as 交友 or 联谊 should give same level. Keep denials and reports of other speech apart from genuine requests.",
+  "task": "Compare locked R35.1 and frozen R35.2 on independent synthetic synonym and negation pairs. No new performance claim for real users. Prior samples stay closed. Synonym invariance alone cannot establish correct classification. Disclose all errors.",
+  "prior": "2cd4a3cf2be06bc18727cf76ce1701694bf89d1f"
+}
