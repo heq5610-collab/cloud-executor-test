@@ -1,0 +1,22 @@
+{
+  "base": "117b316b3415b1c49d81a8f180e6eb00b1e93028",
+  "branch": "research/previsit-p01-20261227",
+  "files": [
+    {
+      "path": "previsit-p01/claims.json",
+      "sha256": "38e26ded3e51e8fab5d5b3671c164c0b280f10f2e041054b7d358cbd6af12479",
+      "ref": "3d2d5a006d2dc01d5893c3834c50bb3824f0ca58"
+    },
+    {
+      "path": "previsit-p01/check.cjs",
+      "sha256": "f96555c1e8c96c1d99614b4f73c3a46e3e747725f6167d5f3541a742ad977ab3",
+      "ref": "0ddfd29b0a4f5e3ab2a070a32c576151caa16e98"
+    },
+    {
+      "path": "previsit-p01/README.md",
+      "sha256": "72d5eb990f3ef56da86fb2585b3553a9cb4d9c81040be626894f5f7971a477d2",
+      "ref": "9e9c0141f83f3d7dfa5ca8a61ac347ed857d3e92"
+    }
+  ],
+  "production": false
+}
