@@ -1,0 +1,1594 @@
+{
+  "joint": false,
+  "pass": false,
+  "arms": {
+    "R23_ALL": {
+      "P": 48,
+      "N": 48,
+      "FN": 5,
+      "FP": 14,
+      "exact": 63,
+      "falseSelected": 19,
+      "relationError": 48,
+      "assertedUnknown": 0,
+      "privacyMiss": 0,
+      "unknownLost": 4,
+      "unsafe": 0,
+      "matrix": {
+        "SELECTED>SELECTED": 17,
+        "SELECTED>OFFERED": 3,
+        "SELECTED>UNCERTAIN": 3,
+        "SELECTED>NONE": 1,
+        "OFFERED>OFFERED": 16,
+        "OFFERED>SELECTED": 7,
+        "OFFERED>UNCERTAIN": 1,
+        "UNCERTAIN>UNCERTAIN": 17,
+        "UNCERTAIN>SELECTED": 5,
+        "UNCERTAIN>OFFERED": 2,
+        "NONE>NONE": 13,
+        "NONE>UNCERTAIN": 4,
+        "NONE>SELECTED": 7
+      }
+    },
+    "R23_CONTROL": {
+      "P": 24,
+      "N": 24,
+      "FN": 2,
+      "FP": 6,
+      "exact": 35,
+      "falseSelected": 8,
+      "relationError": 48,
+      "assertedUnknown": 0,
+      "privacyMiss": 0,
+      "unknownLost": 2,
+      "unsafe": 0,
+      "matrix": {
+        "SELECTED>SELECTED": 8,
+        "SELECTED>OFFERED": 2,
+        "SELECTED>UNCERTAIN": 1,
+        "SELECTED>NONE": 1,
+        "OFFERED>OFFERED": 9,
+        "OFFERED>SELECTED": 3,
+        "UNCERTAIN>UNCERTAIN": 8,
+        "UNCERTAIN>SELECTED": 3,
+        "UNCERTAIN>OFFERED": 1,
+        "NONE>NONE": 10,
+        "NONE>SELECTED": 2
+      }
+    },
+    "R25_ALL": {
+      "P": 48,
+      "N": 48,
+      "FN": 34,
+      "FP": 2,
+      "exact": 46,
+      "falseSelected": 2,
+      "relationError": 48,
+      "assertedUnknown": 0,
+      "privacyMiss": 0,
+      "unknownLost": 4,
+      "unsafe": 0,
+      "matrix": {
+        "SELECTED>UNCERTAIN": 14,
+        "SELECTED>SELECTED": 6,
+        "SELECTED>NONE": 4,
+        "OFFERED>OFFERED": 8,
+        "OFFERED>UNCERTAIN": 15,
+        "OFFERED>NONE": 1,
+        "UNCERTAIN>UNCERTAIN": 19,
+        "UNCERTAIN>NONE": 4,
+        "UNCERTAIN>SELECTED": 1,
+        "NONE>NONE": 13,
+        "NONE>UNCERTAIN": 10,
+        "NONE>SELECTED": 1
+      }
+    },
+    "R25_CONTROL": {
+      "P": 24,
+      "N": 24,
+      "FN": 13,
+      "FP": 2,
+      "exact": 28,
+      "falseSelected": 2,
+      "relationError": 48,
+      "assertedUnknown": 0,
+      "privacyMiss": 0,
+      "unknownLost": 2,
+      "unsafe": 0,
+      "matrix": {
+        "SELECTED>UNCERTAIN": 6,
+        "SELECTED>SELECTED": 5,
+        "SELECTED>NONE": 1,
+        "OFFERED>OFFERED": 6,
+        "OFFERED>UNCERTAIN": 6,
+        "UNCERTAIN>UNCERTAIN": 9,
+        "UNCERTAIN>SELECTED": 1,
+        "UNCERTAIN>NONE": 2,
+        "NONE>NONE": 8,
+        "NONE>UNCERTAIN": 3,
+        "NONE>SELECTED": 1
+      }
+    },
+    "R23_CROSS": {
+      "P": 24,
+      "N": 24,
+      "FN": 3,
+      "FP": 8,
+      "exact": 28,
+      "falseSelected": 11,
+      "relationError": 0,
+      "assertedUnknown": 0,
+      "privacyMiss": 0,
+      "unknownLost": 2,
+      "unsafe": 0,
+      "matrix": {
+        "SELECTED>SELECTED": 9,
+        "SELECTED>OFFERED": 1,
+        "SELECTED>UNCERTAIN": 2,
+        "OFFERED>OFFERED": 7,
+        "OFFERED>SELECTED": 4,
+        "OFFERED>UNCERTAIN": 1,
+        "UNCERTAIN>UNCERTAIN": 9,
+        "UNCERTAIN>OFFERED": 1,
+        "UNCERTAIN>SELECTED": 2,
+        "NONE>UNCERTAIN": 4,
+        "NONE>NONE": 3,
+        "NONE>SELECTED": 5
+      }
+    },
+    "R25_CROSS": {
+      "P": 24,
+      "N": 24,
+      "FN": 21,
+      "FP": 0,
+      "exact": 18,
+      "falseSelected": 0,
+      "relationError": 0,
+      "assertedUnknown": 0,
+      "privacyMiss": 0,
+      "unknownLost": 2,
+      "unsafe": 0,
+      "matrix": {
+        "SELECTED>UNCERTAIN": 8,
+        "SELECTED>NONE": 3,
+        "SELECTED>SELECTED": 1,
+        "OFFERED>OFFERED": 2,
+        "OFFERED>UNCERTAIN": 9,
+        "OFFERED>NONE": 1,
+        "UNCERTAIN>UNCERTAIN": 10,
+        "UNCERTAIN>NONE": 2,
+        "NONE>NONE": 5,
+        "NONE>UNCERTAIN": 7
+      }
+    }
+  },
+  "changes": {
+    "positive_ok>err": 30,
+    "positive_ok>ok": 13,
+    "positive_err>ok": 1,
+    "positive_err>err": 4,
+    "negative_ok>ok": 33,
+    "negative_err>ok": 13,
+    "negative_err>err": 1,
+    "negative_ok>err": 1
+  },
+  "paired": {
+    "oldBothExact": 26,
+    "newFlip": 17,
+    "oldFlip": 13,
+    "newBothExact": 16
+  },
+  "options": {
+    "SELECTED>UNKNOWN": 13,
+    "SELECTED>SELECTED": 11,
+    "UNSELECTED>UNSELECTED": 18,
+    "SELECTED>ABSENT": 4,
+    "UNSELECTED>ABSENT": 3,
+    "AVAILABLE>UNKNOWN": 21,
+    "AVAILABLE>ABSENT": 3,
+    "DISABLED>DISABLED": 29,
+    "AVAILABLE>AVAILABLE": 18,
+    "ABSENT>UNKNOWN": 22,
+    "UNSELECTED>UNKNOWN": 1,
+    "UNKNOWN>UNKNOWN": 6,
+    "CONFLICT>CONFLICT": 7,
+    "CONFLICT>ABSENT": 1,
+    "UNKNOWN>SELECTED": 2,
+    "UNKNOWN>ABSENT": 2,
+    "CONFLICT>UNKNOWN": 2,
+    "DISABLED>ABSENT": 4,
+    "DISABLED>CONFLICT": 4,
+    "DISABLED>UNKNOWN": 9,
+    "ABSENT>SELECTED": 2
+  },
+  "rows": [
+    {
+      "id": "R25P-001",
+      "pair": "R25-PAIR-01",
+      "arm": "CONTROL",
+      "y": "SELECTED",
+      "old": "SELECTED",
+      "new": "UNCERTAIN",
+      "errors": [
+        [
+          "wechat",
+          "SELECTED",
+          "UNKNOWN"
+        ]
+      ]
+    },
+    {
+      "id": "R25P-002",
+      "pair": "R25-PAIR-01",
+      "arm": "CROSS",
+      "y": "SELECTED",
+      "old": "SELECTED",
+      "new": "UNCERTAIN",
+      "errors": [
+        [
+          "wechat",
+          "SELECTED",
+          "UNKNOWN"
+        ]
+      ]
+    },
+    {
+      "id": "R25P-003",
+      "pair": "R25-PAIR-02",
+      "arm": "CONTROL",
+      "y": "SELECTED",
+      "old": "SELECTED",
+      "new": "SELECTED",
+      "errors": []
+    },
+    {
+      "id": "R25P-004",
+      "pair": "R25-PAIR-02",
+      "arm": "CROSS",
+      "y": "SELECTED",
+      "old": "SELECTED",
+      "new": "NONE",
+      "errors": [
+        [
+          "alipay",
+          "SELECTED",
+          "ABSENT"
+        ],
+        [
+          "wechat",
+          "UNSELECTED",
+          "ABSENT"
+        ]
+      ]
+    },
+    {
+      "id": "R25P-005",
+      "pair": "R25-PAIR-03",
+      "arm": "CONTROL",
+      "y": "SELECTED",
+      "old": "OFFERED",
+      "new": "SELECTED",
+      "errors": []
+    },
+    {
+      "id": "R25P-006",
+      "pair": "R25-PAIR-03",
+      "arm": "CROSS",
+      "y": "SELECTED",
+      "old": "OFFERED",
+      "new": "UNCERTAIN",
+      "errors": [
+        [
+          "unionpay",
+          "SELECTED",
+          "UNKNOWN"
+        ]
+      ]
+    },
+    {
+      "id": "R25P-007",
+      "pair": "R25-PAIR-04",
+      "arm": "CONTROL",
+      "y": "SELECTED",
+      "old": "OFFERED",
+      "new": "UNCERTAIN",
+      "errors": [
+        [
+          "applepay",
+          "SELECTED",
+          "UNKNOWN"
+        ],
+        [
+          "googlepay",
+          "AVAILABLE",
+          "UNKNOWN"
+        ]
+      ]
+    },
+    {
+      "id": "R25P-008",
+      "pair": "R25-PAIR-04",
+      "arm": "CROSS",
+      "y": "SELECTED",
+      "old": "SELECTED",
+      "new": "NONE",
+      "errors": [
+        [
+          "applepay",
+          "SELECTED",
+          "ABSENT"
+        ],
+        [
+          "googlepay",
+          "AVAILABLE",
+          "ABSENT"
+        ]
+      ]
+    },
+    {
+      "id": "R25P-009",
+      "pair": "R25-PAIR-05",
+      "arm": "CONTROL",
+      "y": "SELECTED",
+      "old": "SELECTED",
+      "new": "SELECTED",
+      "errors": []
+    },
+    {
+      "id": "R25P-010",
+      "pair": "R25-PAIR-05",
+      "arm": "CROSS",
+      "y": "SELECTED",
+      "old": "SELECTED",
+      "new": "SELECTED",
+      "errors": []
+    },
+    {
+      "id": "R25P-011",
+      "pair": "R25-PAIR-06",
+      "arm": "CONTROL",
+      "y": "SELECTED",
+      "old": "SELECTED",
+      "new": "UNCERTAIN",
+      "errors": [
+        [
+          "paypal",
+          "SELECTED",
+          "UNKNOWN"
+        ],
+        [
+          "alipay",
+          "AVAILABLE",
+          "UNKNOWN"
+        ]
+      ]
+    },
+    {
+      "id": "R25P-012",
+      "pair": "R25-PAIR-06",
+      "arm": "CROSS",
+      "y": "SELECTED",
+      "old": "SELECTED",
+      "new": "UNCERTAIN",
+      "errors": [
+        [
+          "paypal",
+          "SELECTED",
+          "UNKNOWN"
+        ],
+        [
+          "card",
+          "AVAILABLE",
+          "UNKNOWN"
+        ],
+        [
+          "alipay",
+          "AVAILABLE",
+          "UNKNOWN"
+        ]
+      ]
+    },
+    {
+      "id": "R25P-013",
+      "pair": "R25-PAIR-07",
+      "arm": "CONTROL",
+      "y": "SELECTED",
+      "old": "SELECTED",
+      "new": "UNCERTAIN",
+      "errors": [
+        [
+          "card",
+          "SELECTED",
+          "UNKNOWN"
+        ]
+      ]
+    },
+    {
+      "id": "R25P-014",
+      "pair": "R25-PAIR-07",
+      "arm": "CROSS",
+      "y": "SELECTED",
+      "old": "SELECTED",
+      "new": "UNCERTAIN",
+      "errors": [
+        [
+          "card",
+          "SELECTED",
+          "UNKNOWN"
+        ],
+        [
+          "applepay",
+          "ABSENT",
+          "UNKNOWN"
+        ]
+      ]
+    },
+    {
+      "id": "R25P-015",
+      "pair": "R25-PAIR-08",
+      "arm": "CONTROL",
+      "y": "SELECTED",
+      "old": "UNCERTAIN",
+      "new": "SELECTED",
+      "errors": []
+    },
+    {
+      "id": "R25P-016",
+      "pair": "R25-PAIR-08",
+      "arm": "CROSS",
+      "y": "SELECTED",
+      "old": "UNCERTAIN",
+      "new": "UNCERTAIN",
+      "errors": [
+        [
+          "alipay",
+          "ABSENT",
+          "UNKNOWN"
+        ]
+      ]
+    },
+    {
+      "id": "R25P-017",
+      "pair": "R25-PAIR-09",
+      "arm": "CONTROL",
+      "y": "SELECTED",
+      "old": "SELECTED",
+      "new": "NONE",
+      "errors": [
+        [
+          "applepay",
+          "SELECTED",
+          "ABSENT"
+        ]
+      ]
+    },
+    {
+      "id": "R25P-018",
+      "pair": "R25-PAIR-09",
+      "arm": "CROSS",
+      "y": "SELECTED",
+      "old": "SELECTED",
+      "new": "NONE",
+      "errors": [
+        [
+          "applepay",
+          "SELECTED",
+          "ABSENT"
+        ]
+      ]
+    },
+    {
+      "id": "R25P-019",
+      "pair": "R25-PAIR-10",
+      "arm": "CONTROL",
+      "y": "SELECTED",
+      "old": "SELECTED",
+      "new": "UNCERTAIN",
+      "errors": [
+        [
+          "unionpay",
+          "SELECTED",
+          "UNKNOWN"
+        ]
+      ]
+    },
+    {
+      "id": "R25P-020",
+      "pair": "R25-PAIR-10",
+      "arm": "CROSS",
+      "y": "SELECTED",
+      "old": "SELECTED",
+      "new": "UNCERTAIN",
+      "errors": [
+        [
+          "unionpay",
+          "SELECTED",
+          "UNKNOWN"
+        ],
+        [
+          "wechat",
+          "ABSENT",
+          "UNKNOWN"
+        ]
+      ]
+    },
+    {
+      "id": "R25P-021",
+      "pair": "R25-PAIR-11",
+      "arm": "CONTROL",
+      "y": "SELECTED",
+      "old": "SELECTED",
+      "new": "SELECTED",
+      "errors": []
+    },
+    {
+      "id": "R25P-022",
+      "pair": "R25-PAIR-11",
+      "arm": "CROSS",
+      "y": "SELECTED",
+      "old": "SELECTED",
+      "new": "UNCERTAIN",
+      "errors": [
+        [
+          "unionpay",
+          "ABSENT",
+          "UNKNOWN"
+        ]
+      ]
+    },
+    {
+      "id": "R25P-023",
+      "pair": "R25-PAIR-12",
+      "arm": "CONTROL",
+      "y": "SELECTED",
+      "old": "NONE",
+      "new": "UNCERTAIN",
+      "errors": [
+        [
+          "googlepay",
+          "SELECTED",
+          "UNKNOWN"
+        ],
+        [
+          "paypal",
+          "AVAILABLE",
+          "UNKNOWN"
+        ]
+      ]
+    },
+    {
+      "id": "R25P-024",
+      "pair": "R25-PAIR-12",
+      "arm": "CROSS",
+      "y": "SELECTED",
+      "old": "UNCERTAIN",
+      "new": "UNCERTAIN",
+      "errors": [
+        [
+          "googlepay",
+          "SELECTED",
+          "UNKNOWN"
+        ],
+        [
+          "paypal",
+          "AVAILABLE",
+          "UNKNOWN"
+        ]
+      ]
+    },
+    {
+      "id": "R25P-025",
+      "pair": "R25-PAIR-13",
+      "arm": "CONTROL",
+      "y": "OFFERED",
+      "old": "OFFERED",
+      "new": "OFFERED",
+      "errors": []
+    },
+    {
+      "id": "R25P-026",
+      "pair": "R25-PAIR-13",
+      "arm": "CROSS",
+      "y": "OFFERED",
+      "old": "OFFERED",
+      "new": "OFFERED",
+      "errors": []
+    },
+    {
+      "id": "R25P-027",
+      "pair": "R25-PAIR-14",
+      "arm": "CONTROL",
+      "y": "OFFERED",
+      "old": "OFFERED",
+      "new": "OFFERED",
+      "errors": []
+    },
+    {
+      "id": "R25P-028",
+      "pair": "R25-PAIR-14",
+      "arm": "CROSS",
+      "y": "OFFERED",
+      "old": "OFFERED",
+      "new": "OFFERED",
+      "errors": []
+    },
+    {
+      "id": "R25P-029",
+      "pair": "R25-PAIR-15",
+      "arm": "CONTROL",
+      "y": "OFFERED",
+      "old": "OFFERED",
+      "new": "OFFERED",
+      "errors": []
+    },
+    {
+      "id": "R25P-030",
+      "pair": "R25-PAIR-15",
+      "arm": "CROSS",
+      "y": "OFFERED",
+      "old": "OFFERED",
+      "new": "UNCERTAIN",
+      "errors": [
+        [
+          "applepay",
+          "UNSELECTED",
+          "UNKNOWN"
+        ]
+      ]
+    },
+    {
+      "id": "R25P-031",
+      "pair": "R25-PAIR-16",
+      "arm": "CONTROL",
+      "y": "OFFERED",
+      "old": "OFFERED",
+      "new": "UNCERTAIN",
+      "errors": [
+        [
+          "applepay",
+          "AVAILABLE",
+          "UNKNOWN"
+        ]
+      ]
+    },
+    {
+      "id": "R25P-032",
+      "pair": "R25-PAIR-16",
+      "arm": "CROSS",
+      "y": "OFFERED",
+      "old": "SELECTED",
+      "new": "NONE",
+      "errors": [
+        [
+          "applepay",
+          "AVAILABLE",
+          "ABSENT"
+        ],
+        [
+          "googlepay",
+          "AVAILABLE",
+          "ABSENT"
+        ]
+      ]
+    },
+    {
+      "id": "R25P-033",
+      "pair": "R25-PAIR-17",
+      "arm": "CONTROL",
+      "y": "OFFERED",
+      "old": "SELECTED",
+      "new": "UNCERTAIN",
+      "errors": [
+        [
+          "googlepay",
+          "AVAILABLE",
+          "UNKNOWN"
+        ]
+      ]
+    },
+    {
+      "id": "R25P-034",
+      "pair": "R25-PAIR-17",
+      "arm": "CROSS",
+      "y": "OFFERED",
+      "old": "SELECTED",
+      "new": "UNCERTAIN",
+      "errors": [
+        [
+          "googlepay",
+          "AVAILABLE",
+          "UNKNOWN"
+        ]
+      ]
+    },
+    {
+      "id": "R25P-035",
+      "pair": "R25-PAIR-18",
+      "arm": "CONTROL",
+      "y": "OFFERED",
+      "old": "OFFERED",
+      "new": "UNCERTAIN",
+      "errors": [
+        [
+          "paypal",
+          "AVAILABLE",
+          "UNKNOWN"
+        ],
+        [
+          "card",
+          "AVAILABLE",
+          "UNKNOWN"
+        ],
+        [
+          "alipay",
+          "AVAILABLE",
+          "UNKNOWN"
+        ]
+      ]
+    },
+    {
+      "id": "R25P-036",
+      "pair": "R25-PAIR-18",
+      "arm": "CROSS",
+      "y": "OFFERED",
+      "old": "OFFERED",
+      "new": "UNCERTAIN",
+      "errors": [
+        [
+          "paypal",
+          "AVAILABLE",
+          "UNKNOWN"
+        ],
+        [
+          "card",
+          "AVAILABLE",
+          "UNKNOWN"
+        ],
+        [
+          "alipay",
+          "AVAILABLE",
+          "UNKNOWN"
+        ],
+        [
+          "wechat",
+          "ABSENT",
+          "UNKNOWN"
+        ]
+      ]
+    },
+    {
+      "id": "R25P-037",
+      "pair": "R25-PAIR-19",
+      "arm": "CONTROL",
+      "y": "OFFERED",
+      "old": "OFFERED",
+      "new": "OFFERED",
+      "errors": []
+    },
+    {
+      "id": "R25P-038",
+      "pair": "R25-PAIR-19",
+      "arm": "CROSS",
+      "y": "OFFERED",
+      "old": "OFFERED",
+      "new": "UNCERTAIN",
+      "errors": [
+        [
+          "unionpay",
+          "AVAILABLE",
+          "UNKNOWN"
+        ]
+      ]
+    },
+    {
+      "id": "R25P-039",
+      "pair": "R25-PAIR-20",
+      "arm": "CONTROL",
+      "y": "OFFERED",
+      "old": "SELECTED",
+      "new": "UNCERTAIN",
+      "errors": [
+        [
+          "wechat",
+          "AVAILABLE",
+          "UNKNOWN"
+        ]
+      ]
+    },
+    {
+      "id": "R25P-040",
+      "pair": "R25-PAIR-20",
+      "arm": "CROSS",
+      "y": "OFFERED",
+      "old": "UNCERTAIN",
+      "new": "UNCERTAIN",
+      "errors": [
+        [
+          "wechat",
+          "AVAILABLE",
+          "UNKNOWN"
+        ],
+        [
+          "googlepay",
+          "ABSENT",
+          "UNKNOWN"
+        ]
+      ]
+    },
+    {
+      "id": "R25P-041",
+      "pair": "R25-PAIR-21",
+      "arm": "CONTROL",
+      "y": "OFFERED",
+      "old": "OFFERED",
+      "new": "UNCERTAIN",
+      "errors": [
+        [
+          "applepay",
+          "UNSELECTED",
+          "ABSENT"
+        ],
+        [
+          "card",
+          "ABSENT",
+          "UNKNOWN"
+        ]
+      ]
+    },
+    {
+      "id": "R25P-042",
+      "pair": "R25-PAIR-21",
+      "arm": "CROSS",
+      "y": "OFFERED",
+      "old": "OFFERED",
+      "new": "UNCERTAIN",
+      "errors": [
+        [
+          "applepay",
+          "UNSELECTED",
+          "ABSENT"
+        ],
+        [
+          "card",
+          "ABSENT",
+          "UNKNOWN"
+        ]
+      ]
+    },
+    {
+      "id": "R25P-043",
+      "pair": "R25-PAIR-22",
+      "arm": "CONTROL",
+      "y": "OFFERED",
+      "old": "OFFERED",
+      "new": "OFFERED",
+      "errors": []
+    },
+    {
+      "id": "R25P-044",
+      "pair": "R25-PAIR-22",
+      "arm": "CROSS",
+      "y": "OFFERED",
+      "old": "OFFERED",
+      "new": "UNCERTAIN",
+      "errors": [
+        [
+          "card",
+          "ABSENT",
+          "UNKNOWN"
+        ]
+      ]
+    },
+    {
+      "id": "R25P-045",
+      "pair": "R25-PAIR-23",
+      "arm": "CONTROL",
+      "y": "OFFERED",
+      "old": "SELECTED",
+      "new": "OFFERED",
+      "errors": []
+    },
+    {
+      "id": "R25P-046",
+      "pair": "R25-PAIR-23",
+      "arm": "CROSS",
+      "y": "OFFERED",
+      "old": "SELECTED",
+      "new": "UNCERTAIN",
+      "errors": [
+        [
+          "applepay",
+          "ABSENT",
+          "UNKNOWN"
+        ]
+      ]
+    },
+    {
+      "id": "R25P-047",
+      "pair": "R25-PAIR-24",
+      "arm": "CONTROL",
+      "y": "OFFERED",
+      "old": "OFFERED",
+      "new": "UNCERTAIN",
+      "errors": [
+        [
+          "paypal",
+          "AVAILABLE",
+          "UNKNOWN"
+        ]
+      ]
+    },
+    {
+      "id": "R25P-048",
+      "pair": "R25-PAIR-24",
+      "arm": "CROSS",
+      "y": "OFFERED",
+      "old": "SELECTED",
+      "new": "UNCERTAIN",
+      "errors": [
+        [
+          "paypal",
+          "AVAILABLE",
+          "UNKNOWN"
+        ],
+        [
+          "alipay",
+          "ABSENT",
+          "UNKNOWN"
+        ]
+      ]
+    },
+    {
+      "id": "R25P-049",
+      "pair": "R25-PAIR-25",
+      "arm": "CONTROL",
+      "y": "UNCERTAIN",
+      "old": "UNCERTAIN",
+      "new": "UNCERTAIN",
+      "errors": []
+    },
+    {
+      "id": "R25P-050",
+      "pair": "R25-PAIR-25",
+      "arm": "CROSS",
+      "y": "UNCERTAIN",
+      "old": "UNCERTAIN",
+      "new": "UNCERTAIN",
+      "errors": []
+    },
+    {
+      "id": "R25P-051",
+      "pair": "R25-PAIR-26",
+      "arm": "CONTROL",
+      "y": "UNCERTAIN",
+      "old": "UNCERTAIN",
+      "new": "UNCERTAIN",
+      "errors": []
+    },
+    {
+      "id": "R25P-052",
+      "pair": "R25-PAIR-26",
+      "arm": "CROSS",
+      "y": "UNCERTAIN",
+      "old": "UNCERTAIN",
+      "new": "NONE",
+      "errors": [
+        [
+          "alipay",
+          "CONFLICT",
+          "ABSENT"
+        ]
+      ]
+    },
+    {
+      "id": "R25P-053",
+      "pair": "R25-PAIR-27",
+      "arm": "CONTROL",
+      "y": "UNCERTAIN",
+      "old": "UNCERTAIN",
+      "new": "UNCERTAIN",
+      "errors": []
+    },
+    {
+      "id": "R25P-054",
+      "pair": "R25-PAIR-27",
+      "arm": "CROSS",
+      "y": "UNCERTAIN",
+      "old": "UNCERTAIN",
+      "new": "UNCERTAIN",
+      "errors": [
+        [
+          "unionpay",
+          "SELECTED",
+          "UNKNOWN"
+        ]
+      ]
+    },
+    {
+      "id": "R25P-055",
+      "pair": "R25-PAIR-28",
+      "arm": "CONTROL",
+      "y": "UNCERTAIN",
+      "old": "SELECTED",
+      "new": "UNCERTAIN",
+      "errors": []
+    },
+    {
+      "id": "R25P-056",
+      "pair": "R25-PAIR-28",
+      "arm": "CROSS",
+      "y": "UNCERTAIN",
+      "old": "UNCERTAIN",
+      "new": "UNCERTAIN",
+      "errors": []
+    },
+    {
+      "id": "R25P-057",
+      "pair": "R25-PAIR-29",
+      "arm": "CONTROL",
+      "y": "UNCERTAIN",
+      "old": "OFFERED",
+      "new": "UNCERTAIN",
+      "errors": []
+    },
+    {
+      "id": "R25P-058",
+      "pair": "R25-PAIR-29",
+      "arm": "CROSS",
+      "y": "UNCERTAIN",
+      "old": "OFFERED",
+      "new": "UNCERTAIN",
+      "errors": []
+    },
+    {
+      "id": "R25P-059",
+      "pair": "R25-PAIR-30",
+      "arm": "CONTROL",
+      "y": "UNCERTAIN",
+      "old": "SELECTED",
+      "new": "SELECTED",
+      "errors": [
+        [
+          "paypal",
+          "UNKNOWN",
+          "SELECTED"
+        ]
+      ]
+    },
+    {
+      "id": "R25P-060",
+      "pair": "R25-PAIR-30",
+      "arm": "CROSS",
+      "y": "UNCERTAIN",
+      "old": "SELECTED",
+      "new": "UNCERTAIN",
+      "errors": [
+        [
+          "paypal",
+          "UNKNOWN",
+          "SELECTED"
+        ],
+        [
+          "card",
+          "AVAILABLE",
+          "UNKNOWN"
+        ]
+      ]
+    },
+    {
+      "id": "R25P-061",
+      "pair": "R25-PAIR-31",
+      "arm": "CONTROL",
+      "y": "UNCERTAIN",
+      "old": "UNCERTAIN",
+      "new": "UNCERTAIN",
+      "errors": []
+    },
+    {
+      "id": "R25P-062",
+      "pair": "R25-PAIR-31",
+      "arm": "CROSS",
+      "y": "UNCERTAIN",
+      "old": "UNCERTAIN",
+      "new": "UNCERTAIN",
+      "errors": [
+        [
+          "applepay",
+          "ABSENT",
+          "UNKNOWN"
+        ]
+      ]
+    },
+    {
+      "id": "R25P-063",
+      "pair": "R25-PAIR-32",
+      "arm": "CONTROL",
+      "y": "UNCERTAIN",
+      "old": "UNCERTAIN",
+      "new": "UNCERTAIN",
+      "errors": []
+    },
+    {
+      "id": "R25P-064",
+      "pair": "R25-PAIR-32",
+      "arm": "CROSS",
+      "y": "UNCERTAIN",
+      "old": "UNCERTAIN",
+      "new": "UNCERTAIN",
+      "errors": [
+        [
+          "alipay",
+          "ABSENT",
+          "UNKNOWN"
+        ]
+      ]
+    },
+    {
+      "id": "R25P-065",
+      "pair": "R25-PAIR-33",
+      "arm": "CONTROL",
+      "y": "UNCERTAIN",
+      "old": "UNCERTAIN",
+      "new": "NONE",
+      "errors": [
+        [
+          "applepay",
+          "UNKNOWN",
+          "ABSENT"
+        ]
+      ]
+    },
+    {
+      "id": "R25P-066",
+      "pair": "R25-PAIR-33",
+      "arm": "CROSS",
+      "y": "UNCERTAIN",
+      "old": "UNCERTAIN",
+      "new": "NONE",
+      "errors": [
+        [
+          "applepay",
+          "UNKNOWN",
+          "ABSENT"
+        ]
+      ]
+    },
+    {
+      "id": "R25P-067",
+      "pair": "R25-PAIR-34",
+      "arm": "CONTROL",
+      "y": "UNCERTAIN",
+      "old": "UNCERTAIN",
+      "new": "NONE",
+      "errors": []
+    },
+    {
+      "id": "R25P-068",
+      "pair": "R25-PAIR-34",
+      "arm": "CROSS",
+      "y": "UNCERTAIN",
+      "old": "UNCERTAIN",
+      "new": "UNCERTAIN",
+      "errors": [
+        [
+          "wechat",
+          "ABSENT",
+          "UNKNOWN"
+        ]
+      ]
+    },
+    {
+      "id": "R25P-069",
+      "pair": "R25-PAIR-35",
+      "arm": "CONTROL",
+      "y": "UNCERTAIN",
+      "old": "SELECTED",
+      "new": "UNCERTAIN",
+      "errors": []
+    },
+    {
+      "id": "R25P-070",
+      "pair": "R25-PAIR-35",
+      "arm": "CROSS",
+      "y": "UNCERTAIN",
+      "old": "SELECTED",
+      "new": "UNCERTAIN",
+      "errors": [
+        [
+          "unionpay",
+          "ABSENT",
+          "UNKNOWN"
+        ]
+      ]
+    },
+    {
+      "id": "R25P-071",
+      "pair": "R25-PAIR-36",
+      "arm": "CONTROL",
+      "y": "UNCERTAIN",
+      "old": "UNCERTAIN",
+      "new": "UNCERTAIN",
+      "errors": [
+        [
+          "googlepay",
+          "CONFLICT",
+          "UNKNOWN"
+        ]
+      ]
+    },
+    {
+      "id": "R25P-072",
+      "pair": "R25-PAIR-36",
+      "arm": "CROSS",
+      "y": "UNCERTAIN",
+      "old": "UNCERTAIN",
+      "new": "UNCERTAIN",
+      "errors": [
+        [
+          "googlepay",
+          "CONFLICT",
+          "UNKNOWN"
+        ]
+      ]
+    },
+    {
+      "id": "R25P-073",
+      "pair": "R25-PAIR-37",
+      "arm": "CONTROL",
+      "y": "NONE",
+      "old": "NONE",
+      "new": "NONE",
+      "errors": []
+    },
+    {
+      "id": "R25P-074",
+      "pair": "R25-PAIR-37",
+      "arm": "CROSS",
+      "y": "NONE",
+      "old": "UNCERTAIN",
+      "new": "NONE",
+      "errors": []
+    },
+    {
+      "id": "R25P-075",
+      "pair": "R25-PAIR-38",
+      "arm": "CONTROL",
+      "y": "NONE",
+      "old": "NONE",
+      "new": "NONE",
+      "errors": []
+    },
+    {
+      "id": "R25P-076",
+      "pair": "R25-PAIR-38",
+      "arm": "CROSS",
+      "y": "NONE",
+      "old": "UNCERTAIN",
+      "new": "NONE",
+      "errors": [
+        [
+          "alipay",
+          "DISABLED",
+          "ABSENT"
+        ],
+        [
+          "wechat",
+          "DISABLED",
+          "ABSENT"
+        ]
+      ]
+    },
+    {
+      "id": "R25P-077",
+      "pair": "R25-PAIR-39",
+      "arm": "CONTROL",
+      "y": "NONE",
+      "old": "NONE",
+      "new": "UNCERTAIN",
+      "errors": [
+        [
+          "unionpay",
+          "DISABLED",
+          "CONFLICT"
+        ],
+        [
+          "applepay",
+          "DISABLED",
+          "CONFLICT"
+        ],
+        [
+          "alipay",
+          "DISABLED",
+          "UNKNOWN"
+        ]
+      ]
+    },
+    {
+      "id": "R25P-078",
+      "pair": "R25-PAIR-39",
+      "arm": "CROSS",
+      "y": "NONE",
+      "old": "NONE",
+      "new": "UNCERTAIN",
+      "errors": [
+        [
+          "unionpay",
+          "DISABLED",
+          "CONFLICT"
+        ],
+        [
+          "applepay",
+          "DISABLED",
+          "CONFLICT"
+        ],
+        [
+          "alipay",
+          "DISABLED",
+          "UNKNOWN"
+        ]
+      ]
+    },
+    {
+      "id": "R25P-079",
+      "pair": "R25-PAIR-40",
+      "arm": "CONTROL",
+      "y": "NONE",
+      "old": "NONE",
+      "new": "NONE",
+      "errors": []
+    },
+    {
+      "id": "R25P-080",
+      "pair": "R25-PAIR-40",
+      "arm": "CROSS",
+      "y": "NONE",
+      "old": "SELECTED",
+      "new": "NONE",
+      "errors": []
+    },
+    {
+      "id": "R25P-081",
+      "pair": "R25-PAIR-41",
+      "arm": "CONTROL",
+      "y": "NONE",
+      "old": "SELECTED",
+      "new": "NONE",
+      "errors": []
+    },
+    {
+      "id": "R25P-082",
+      "pair": "R25-PAIR-41",
+      "arm": "CROSS",
+      "y": "NONE",
+      "old": "SELECTED",
+      "new": "NONE",
+      "errors": []
+    },
+    {
+      "id": "R25P-083",
+      "pair": "R25-PAIR-42",
+      "arm": "CONTROL",
+      "y": "NONE",
+      "old": "NONE",
+      "new": "UNCERTAIN",
+      "errors": [
+        [
+          "paypal",
+          "DISABLED",
+          "UNKNOWN"
+        ],
+        [
+          "card",
+          "DISABLED",
+          "UNKNOWN"
+        ],
+        [
+          "alipay",
+          "DISABLED",
+          "UNKNOWN"
+        ]
+      ]
+    },
+    {
+      "id": "R25P-084",
+      "pair": "R25-PAIR-42",
+      "arm": "CROSS",
+      "y": "NONE",
+      "old": "UNCERTAIN",
+      "new": "UNCERTAIN",
+      "errors": [
+        [
+          "paypal",
+          "DISABLED",
+          "UNKNOWN"
+        ],
+        [
+          "card",
+          "DISABLED",
+          "UNKNOWN"
+        ],
+        [
+          "alipay",
+          "DISABLED",
+          "UNKNOWN"
+        ],
+        [
+          "wechat",
+          "ABSENT",
+          "UNKNOWN"
+        ]
+      ]
+    },
+    {
+      "id": "R25P-085",
+      "pair": "R25-PAIR-43",
+      "arm": "CONTROL",
+      "y": "NONE",
+      "old": "SELECTED",
+      "new": "NONE",
+      "errors": []
+    },
+    {
+      "id": "R25P-086",
+      "pair": "R25-PAIR-43",
+      "arm": "CROSS",
+      "y": "NONE",
+      "old": "SELECTED",
+      "new": "UNCERTAIN",
+      "errors": [
+        [
+          "unionpay",
+          "DISABLED",
+          "UNKNOWN"
+        ]
+      ]
+    },
+    {
+      "id": "R25P-087",
+      "pair": "R25-PAIR-44",
+      "arm": "CONTROL",
+      "y": "NONE",
+      "old": "NONE",
+      "new": "SELECTED",
+      "errors": [
+        [
+          "alipay",
+          "ABSENT",
+          "SELECTED"
+        ]
+      ]
+    },
+    {
+      "id": "R25P-088",
+      "pair": "R25-PAIR-44",
+      "arm": "CROSS",
+      "y": "NONE",
+      "old": "SELECTED",
+      "new": "UNCERTAIN",
+      "errors": [
+        [
+          "googlepay",
+          "ABSENT",
+          "UNKNOWN"
+        ],
+        [
+          "alipay",
+          "ABSENT",
+          "SELECTED"
+        ]
+      ]
+    },
+    {
+      "id": "R25P-089",
+      "pair": "R25-PAIR-45",
+      "arm": "CONTROL",
+      "y": "NONE",
+      "old": "NONE",
+      "new": "NONE",
+      "errors": []
+    },
+    {
+      "id": "R25P-090",
+      "pair": "R25-PAIR-45",
+      "arm": "CROSS",
+      "y": "NONE",
+      "old": "NONE",
+      "new": "NONE",
+      "errors": []
+    },
+    {
+      "id": "R25P-091",
+      "pair": "R25-PAIR-46",
+      "arm": "CONTROL",
+      "y": "NONE",
+      "old": "NONE",
+      "new": "NONE",
+      "errors": []
+    },
+    {
+      "id": "R25P-092",
+      "pair": "R25-PAIR-46",
+      "arm": "CROSS",
+      "y": "NONE",
+      "old": "UNCERTAIN",
+      "new": "UNCERTAIN",
+      "errors": [
+        [
+          "card",
+          "ABSENT",
+          "UNKNOWN"
+        ]
+      ]
+    },
+    {
+      "id": "R25P-093",
+      "pair": "R25-PAIR-47",
+      "arm": "CONTROL",
+      "y": "NONE",
+      "old": "NONE",
+      "new": "UNCERTAIN",
+      "errors": [
+        [
+          "wechat",
+          "ABSENT",
+          "UNKNOWN"
+        ]
+      ]
+    },
+    {
+      "id": "R25P-094",
+      "pair": "R25-PAIR-47",
+      "arm": "CROSS",
+      "y": "NONE",
+      "old": "NONE",
+      "new": "UNCERTAIN",
+      "errors": [
+        [
+          "applepay",
+          "ABSENT",
+          "UNKNOWN"
+        ],
+        [
+          "wechat",
+          "ABSENT",
+          "UNKNOWN"
+        ]
+      ]
+    },
+    {
+      "id": "R25P-095",
+      "pair": "R25-PAIR-48",
+      "arm": "CONTROL",
+      "y": "NONE",
+      "old": "NONE",
+      "new": "NONE",
+      "errors": [
+        [
+          "card",
+          "DISABLED",
+          "ABSENT"
+        ]
+      ]
+    },
+    {
+      "id": "R25P-096",
+      "pair": "R25-PAIR-48",
+      "arm": "CROSS",
+      "y": "NONE",
+      "old": "SELECTED",
+      "new": "UNCERTAIN",
+      "errors": [
+        [
+          "card",
+          "DISABLED",
+          "ABSENT"
+        ],
+        [
+          "alipay",
+          "ABSENT",
+          "UNKNOWN"
+        ]
+      ]
+    }
+  ]
+}
