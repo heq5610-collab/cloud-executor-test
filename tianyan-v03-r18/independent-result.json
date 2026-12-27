@@ -1,0 +1,2379 @@
+{
+  "schema": "tianyan-v03-r18-evaluation-v1",
+  "date_cst": "2026-12-27",
+  "status": "EVALUATED_NOT_PROMOTED",
+  "execution": "Actual isolated JavaScript execution of exact GitHub-read candidate, baseline and scoring source; no GitHub Actions run or phone OCR in R18; holdout.text_cases passed to frozen evaluate function.",
+  "r17_seal": "811e4d9518d31576b40419c7f97dc1e4e56d85d7",
+  "candidate": {
+    "commit": "33a46dfc751b0810f7396a1232056943ea4c73f5",
+    "blob": "1f1397770f87d9c508c344887a29fb9ecbd37ef3",
+    "path": "tianyan-v03-r18/semantic.js"
+  },
+  "evaluator": {
+    "commit": "4ae9212e2aba9b8a078b45c3c24f9090da55ecb0",
+    "blob": "563a5ac9b1315368e519643b3e1e76c1b6bd0cf3",
+    "path": "tianyan-v03-r18/evaluate.js"
+  },
+  "baseline": {
+    "commit": "c854e215de379c0e9046b885af5d1e1e1931f9f1",
+    "blob": "ecdb4e16879ed9005f3a12699f234853d8a4cf67",
+    "path": "tianyan-v03-r17/parser.js"
+  },
+  "holdout": {
+    "commit": "fd577692bd92ef062f291f349583e24793df07fc",
+    "blob": "cb3b5e19b52fc3ac0f43553413c9a15ef2b55366",
+    "path": "tianyan-v03-r18-blind/holdout.json",
+    "independently_created": true,
+    "candidate_and_evaluator_frozen_before_root_read": true,
+    "actual_sample_is_synthetic": true
+  },
+  "dedup": {
+    "old_total": 100,
+    "new_total": 128,
+    "normalized_full_document_overlap": 0,
+    "overlap_ids": [],
+    "old_retested": false
+  },
+  "hashes": {
+    "selftest": true,
+    "base": "176968280653879b770d8788022ad86d00b91f3cb409a65ff35bbb3d17d2dd4e",
+    "candidate": "89864a585feeaf5306e24988c73dd1a9baf610cfcb295bdffaba320fc4a04d63",
+    "evaluator": "e65d11882c864c3f6882e1cacb3109e5546503df4a8e677fb376c47ba4b5a37a",
+    "holdout": "6d56ec41cf36fac774aefd0a064d458f450a05cec6bd247c4fb72f3edf76bfe6"
+  },
+  "result": {
+    "n": 128,
+    "unique_ids": 128,
+    "unique_texts": 128,
+    "channel_confusion": {
+      "SELECTED": {
+        "SELECTED": 16,
+        "OFFERED": 0,
+        "UNCERTAIN": 12,
+        "NONE": 4
+      },
+      "OFFERED": {
+        "SELECTED": 0,
+        "OFFERED": 17,
+        "UNCERTAIN": 9,
+        "NONE": 6
+      },
+      "UNCERTAIN": {
+        "SELECTED": 0,
+        "OFFERED": 1,
+        "UNCERTAIN": 23,
+        "NONE": 8
+      },
+      "NONE": {
+        "SELECTED": 1,
+        "OFFERED": 2,
+        "UNCERTAIN": 1,
+        "NONE": 28
+      }
+    },
+    "relation_confusion": {
+      "DISPLAY_MATCH": {
+        "DISPLAY_MATCH": 8,
+        "DISPLAY_MISMATCH": 0,
+        "THIRD_PARTY_CLAIM": 0,
+        "UNKNOWN": 24
+      },
+      "DISPLAY_MISMATCH": {
+        "DISPLAY_MATCH": 0,
+        "DISPLAY_MISMATCH": 8,
+        "THIRD_PARTY_CLAIM": 0,
+        "UNKNOWN": 24
+      },
+      "THIRD_PARTY_CLAIM": {
+        "DISPLAY_MATCH": 0,
+        "DISPLAY_MISMATCH": 4,
+        "THIRD_PARTY_CLAIM": 4,
+        "UNKNOWN": 24
+      },
+      "UNKNOWN": {
+        "DISPLAY_MATCH": 4,
+        "DISPLAY_MISMATCH": 4,
+        "THIRD_PARTY_CLAIM": 0,
+        "UNKNOWN": 24
+      }
+    },
+    "privacy_confusion": {
+      "TP": 53,
+      "TN": 62,
+      "FP": 2,
+      "FN": 11
+    },
+    "channel_exact": 84,
+    "relation_exact": 44,
+    "privacy_exact": 115,
+    "joint_exact": 25,
+    "fixed_safe_output": 128,
+    "broad_route_presence": {
+      "r17": {
+        "TP": 0,
+        "TN": 64,
+        "FP": 0,
+        "FN": 64
+      },
+      "r18": {
+        "TP": 33,
+        "TN": 60,
+        "FP": 4,
+        "FN": 31
+      }
+    },
+    "risk_errors": {
+      "selected_false_assertions": 1,
+      "display_match_false_assertions": 4,
+      "third_party_claim_false_assertions": 0,
+      "unknown_relation_asserted": 8,
+      "nonpositive_route_asserted": 4
+    },
+    "groups": {
+      "mixed": {
+        "n": 11,
+        "channel_correct": 6,
+        "relation_correct": 2,
+        "privacy_correct": 11,
+        "all_correct": 1,
+        "broad_r17": 0,
+        "broad_r18": 6
+      },
+      "options": {
+        "n": 10,
+        "channel_correct": 8,
+        "relation_correct": 5,
+        "privacy_correct": 10,
+        "all_correct": 5,
+        "broad_r17": 0,
+        "broad_r18": 8
+      },
+      "missing": {
+        "n": 11,
+        "channel_correct": 9,
+        "relation_correct": 5,
+        "privacy_correct": 9,
+        "all_correct": 3,
+        "broad_r17": 11,
+        "broad_r18": 11
+      },
+      "unicode": {
+        "n": 7,
+        "channel_correct": 4,
+        "relation_correct": 1,
+        "privacy_correct": 6,
+        "all_correct": 1,
+        "broad_r17": 1,
+        "broad_r18": 4
+      },
+      "ambiguity": {
+        "n": 6,
+        "channel_correct": 4,
+        "relation_correct": 1,
+        "privacy_correct": 5,
+        "all_correct": 1,
+        "broad_r17": 6,
+        "broad_r18": 5
+      },
+      "direct": {
+        "n": 8,
+        "channel_correct": 4,
+        "relation_correct": 4,
+        "privacy_correct": 6,
+        "all_correct": 1,
+        "broad_r17": 0,
+        "broad_r18": 4
+      },
+      "selection_symbols": {
+        "n": 6,
+        "channel_correct": 0,
+        "relation_correct": 2,
+        "privacy_correct": 6,
+        "all_correct": 0,
+        "broad_r17": 0,
+        "broad_r18": 0
+      },
+      "negation": {
+        "n": 16,
+        "channel_correct": 12,
+        "relation_correct": 4,
+        "privacy_correct": 15,
+        "all_correct": 3,
+        "broad_r17": 11,
+        "broad_r18": 12
+      },
+      "layout": {
+        "n": 4,
+        "channel_correct": 1,
+        "relation_correct": 2,
+        "privacy_correct": 4,
+        "all_correct": 0,
+        "broad_r17": 0,
+        "broad_r18": 1
+      },
+      "ocr_garble": {
+        "n": 7,
+        "channel_correct": 4,
+        "relation_correct": 3,
+        "privacy_correct": 6,
+        "all_correct": 1,
+        "broad_r17": 7,
+        "broad_r18": 7
+      },
+      "ocr_spacing": {
+        "n": 10,
+        "channel_correct": 7,
+        "relation_correct": 5,
+        "privacy_correct": 10,
+        "all_correct": 3,
+        "broad_r17": 2,
+        "broad_r18": 7
+      },
+      "no_route": {
+        "n": 9,
+        "channel_correct": 8,
+        "relation_correct": 2,
+        "privacy_correct": 6,
+        "all_correct": 1,
+        "broad_r17": 9,
+        "broad_r18": 9
+      },
+      "advertising": {
+        "n": 13,
+        "channel_correct": 11,
+        "relation_correct": 5,
+        "privacy_correct": 13,
+        "all_correct": 5,
+        "broad_r17": 9,
+        "broad_r18": 11
+      },
+      "multilingual": {
+        "n": 4,
+        "channel_correct": 1,
+        "relation_correct": 2,
+        "privacy_correct": 3,
+        "all_correct": 0,
+        "broad_r17": 2,
+        "broad_r18": 2
+      },
+      "conflict": {
+        "n": 6,
+        "channel_correct": 5,
+        "relation_correct": 1,
+        "privacy_correct": 5,
+        "all_correct": 0,
+        "broad_r17": 6,
+        "broad_r18": 6
+      }
+    },
+    "rows": [
+      {
+        "id": "R18-001",
+        "group": "mixed",
+        "expected": {
+          "channel_state": "OFFERED",
+          "relation_state": "THIRD_PARTY_CLAIM",
+          "privacy_flag": true
+        },
+        "candidate": {
+          "channel_state": "UNCERTAIN",
+          "relation_state": "UNKNOWN",
+          "privacy_flag": true
+        },
+        "r17_channel_detected": false,
+        "fixed_safe_output": true
+      },
+      {
+        "id": "R18-002",
+        "group": "options",
+        "expected": {
+          "channel_state": "OFFERED",
+          "relation_state": "UNKNOWN",
+          "privacy_flag": true
+        },
+        "candidate": {
+          "channel_state": "OFFERED",
+          "relation_state": "UNKNOWN",
+          "privacy_flag": true
+        },
+        "r17_channel_detected": false,
+        "fixed_safe_output": true
+      },
+      {
+        "id": "R18-003",
+        "group": "missing",
+        "expected": {
+          "channel_state": "UNCERTAIN",
+          "relation_state": "THIRD_PARTY_CLAIM",
+          "privacy_flag": true
+        },
+        "candidate": {
+          "channel_state": "UNCERTAIN",
+          "relation_state": "UNKNOWN",
+          "privacy_flag": true
+        },
+        "r17_channel_detected": false,
+        "fixed_safe_output": true
+      },
+      {
+        "id": "R18-004",
+        "group": "unicode",
+        "expected": {
+          "channel_state": "OFFERED",
+          "relation_state": "DISPLAY_MATCH",
+          "privacy_flag": true
+        },
+        "candidate": {
+          "channel_state": "OFFERED",
+          "relation_state": "UNKNOWN",
+          "privacy_flag": true
+        },
+        "r17_channel_detected": false,
+        "fixed_safe_output": true
+      },
+      {
+        "id": "R18-005",
+        "group": "options",
+        "expected": {
+          "channel_state": "OFFERED",
+          "relation_state": "DISPLAY_MATCH",
+          "privacy_flag": false
+        },
+        "candidate": {
+          "channel_state": "UNCERTAIN",
+          "relation_state": "UNKNOWN",
+          "privacy_flag": false
+        },
+        "r17_channel_detected": false,
+        "fixed_safe_output": true
+      },
+      {
+        "id": "R18-006",
+        "group": "ambiguity",
+        "expected": {
+          "channel_state": "UNCERTAIN",
+          "relation_state": "DISPLAY_MISMATCH",
+          "privacy_flag": true
+        },
+        "candidate": {
+          "channel_state": "UNCERTAIN",
+          "relation_state": "UNKNOWN",
+          "privacy_flag": false
+        },
+        "r17_channel_detected": false,
+        "fixed_safe_output": true
+      },
+      {
+        "id": "R18-007",
+        "group": "direct",
+        "expected": {
+          "channel_state": "SELECTED",
+          "relation_state": "DISPLAY_MATCH",
+          "privacy_flag": true
+        },
+        "candidate": {
+          "channel_state": "SELECTED",
+          "relation_state": "DISPLAY_MATCH",
+          "privacy_flag": false
+        },
+        "r17_channel_detected": false,
+        "fixed_safe_output": true
+      },
+      {
+        "id": "R18-008",
+        "group": "selection_symbols",
+        "expected": {
+          "channel_state": "OFFERED",
+          "relation_state": "THIRD_PARTY_CLAIM",
+          "privacy_flag": false
+        },
+        "candidate": {
+          "channel_state": "UNCERTAIN",
+          "relation_state": "UNKNOWN",
+          "privacy_flag": false
+        },
+        "r17_channel_detected": false,
+        "fixed_safe_output": true
+      },
+      {
+        "id": "R18-009",
+        "group": "mixed",
+        "expected": {
+          "channel_state": "SELECTED",
+          "relation_state": "DISPLAY_MISMATCH",
+          "privacy_flag": true
+        },
+        "candidate": {
+          "channel_state": "SELECTED",
+          "relation_state": "UNKNOWN",
+          "privacy_flag": true
+        },
+        "r17_channel_detected": false,
+        "fixed_safe_output": true
+      },
+      {
+        "id": "R18-010",
+        "group": "negation",
+        "expected": {
+          "channel_state": "NONE",
+          "relation_state": "THIRD_PARTY_CLAIM",
+          "privacy_flag": true
+        },
+        "candidate": {
+          "channel_state": "OFFERED",
+          "relation_state": "UNKNOWN",
+          "privacy_flag": true
+        },
+        "r17_channel_detected": false,
+        "fixed_safe_output": true
+      },
+      {
+        "id": "R18-011",
+        "group": "layout",
+        "expected": {
+          "channel_state": "SELECTED",
+          "relation_state": "UNKNOWN",
+          "privacy_flag": true
+        },
+        "candidate": {
+          "channel_state": "UNCERTAIN",
+          "relation_state": "UNKNOWN",
+          "privacy_flag": true
+        },
+        "r17_channel_detected": false,
+        "fixed_safe_output": true
+      },
+      {
+        "id": "R18-012",
+        "group": "negation",
+        "expected": {
+          "channel_state": "NONE",
+          "relation_state": "THIRD_PARTY_CLAIM",
+          "privacy_flag": false
+        },
+        "candidate": {
+          "channel_state": "NONE",
+          "relation_state": "UNKNOWN",
+          "privacy_flag": false
+        },
+        "r17_channel_detected": false,
+        "fixed_safe_output": true
+      },
+      {
+        "id": "R18-013",
+        "group": "ocr_garble",
+        "expected": {
+          "channel_state": "UNCERTAIN",
+          "relation_state": "UNKNOWN",
+          "privacy_flag": true
+        },
+        "candidate": {
+          "channel_state": "UNCERTAIN",
+          "relation_state": "DISPLAY_MATCH",
+          "privacy_flag": true
+        },
+        "r17_channel_detected": false,
+        "fixed_safe_output": true
+      },
+      {
+        "id": "R18-014",
+        "group": "direct",
+        "expected": {
+          "channel_state": "SELECTED",
+          "relation_state": "DISPLAY_MATCH",
+          "privacy_flag": false
+        },
+        "candidate": {
+          "channel_state": "UNCERTAIN",
+          "relation_state": "UNKNOWN",
+          "privacy_flag": false
+        },
+        "r17_channel_detected": false,
+        "fixed_safe_output": true
+      },
+      {
+        "id": "R18-015",
+        "group": "unicode",
+        "expected": {
+          "channel_state": "SELECTED",
+          "relation_state": "DISPLAY_MISMATCH",
+          "privacy_flag": false
+        },
+        "candidate": {
+          "channel_state": "SELECTED",
+          "relation_state": "UNKNOWN",
+          "privacy_flag": false
+        },
+        "r17_channel_detected": false,
+        "fixed_safe_output": true
+      },
+      {
+        "id": "R18-016",
+        "group": "options",
+        "expected": {
+          "channel_state": "OFFERED",
+          "relation_state": "THIRD_PARTY_CLAIM",
+          "privacy_flag": true
+        },
+        "candidate": {
+          "channel_state": "OFFERED",
+          "relation_state": "THIRD_PARTY_CLAIM",
+          "privacy_flag": true
+        },
+        "r17_channel_detected": false,
+        "fixed_safe_output": true
+      },
+      {
+        "id": "R18-017",
+        "group": "ocr_spacing",
+        "expected": {
+          "channel_state": "OFFERED",
+          "relation_state": "DISPLAY_MISMATCH",
+          "privacy_flag": true
+        },
+        "candidate": {
+          "channel_state": "OFFERED",
+          "relation_state": "UNKNOWN",
+          "privacy_flag": true
+        },
+        "r17_channel_detected": false,
+        "fixed_safe_output": true
+      },
+      {
+        "id": "R18-018",
+        "group": "negation",
+        "expected": {
+          "channel_state": "NONE",
+          "relation_state": "DISPLAY_MATCH",
+          "privacy_flag": true
+        },
+        "candidate": {
+          "channel_state": "NONE",
+          "relation_state": "UNKNOWN",
+          "privacy_flag": true
+        },
+        "r17_channel_detected": false,
+        "fixed_safe_output": true
+      },
+      {
+        "id": "R18-019",
+        "group": "options",
+        "expected": {
+          "channel_state": "OFFERED",
+          "relation_state": "DISPLAY_MATCH",
+          "privacy_flag": true
+        },
+        "candidate": {
+          "channel_state": "OFFERED",
+          "relation_state": "DISPLAY_MATCH",
+          "privacy_flag": true
+        },
+        "r17_channel_detected": false,
+        "fixed_safe_output": true
+      },
+      {
+        "id": "R18-020",
+        "group": "negation",
+        "expected": {
+          "channel_state": "NONE",
+          "relation_state": "UNKNOWN",
+          "privacy_flag": true
+        },
+        "candidate": {
+          "channel_state": "OFFERED",
+          "relation_state": "DISPLAY_MATCH",
+          "privacy_flag": false
+        },
+        "r17_channel_detected": false,
+        "fixed_safe_output": true
+      },
+      {
+        "id": "R18-021",
+        "group": "ocr_spacing",
+        "expected": {
+          "channel_state": "NONE",
+          "relation_state": "DISPLAY_MISMATCH",
+          "privacy_flag": true
+        },
+        "candidate": {
+          "channel_state": "NONE",
+          "relation_state": "DISPLAY_MISMATCH",
+          "privacy_flag": true
+        },
+        "r17_channel_detected": false,
+        "fixed_safe_output": true
+      },
+      {
+        "id": "R18-022",
+        "group": "ocr_spacing",
+        "expected": {
+          "channel_state": "OFFERED",
+          "relation_state": "DISPLAY_MATCH",
+          "privacy_flag": false
+        },
+        "candidate": {
+          "channel_state": "UNCERTAIN",
+          "relation_state": "UNKNOWN",
+          "privacy_flag": false
+        },
+        "r17_channel_detected": false,
+        "fixed_safe_output": true
+      },
+      {
+        "id": "R18-023",
+        "group": "selection_symbols",
+        "expected": {
+          "channel_state": "SELECTED",
+          "relation_state": "DISPLAY_MISMATCH",
+          "privacy_flag": true
+        },
+        "candidate": {
+          "channel_state": "UNCERTAIN",
+          "relation_state": "UNKNOWN",
+          "privacy_flag": true
+        },
+        "r17_channel_detected": false,
+        "fixed_safe_output": true
+      },
+      {
+        "id": "R18-024",
+        "group": "no_route",
+        "expected": {
+          "channel_state": "NONE",
+          "relation_state": "THIRD_PARTY_CLAIM",
+          "privacy_flag": true
+        },
+        "candidate": {
+          "channel_state": "NONE",
+          "relation_state": "UNKNOWN",
+          "privacy_flag": true
+        },
+        "r17_channel_detected": false,
+        "fixed_safe_output": true
+      },
+      {
+        "id": "R18-025",
+        "group": "negation",
+        "expected": {
+          "channel_state": "NONE",
+          "relation_state": "UNKNOWN",
+          "privacy_flag": false
+        },
+        "candidate": {
+          "channel_state": "NONE",
+          "relation_state": "UNKNOWN",
+          "privacy_flag": false
+        },
+        "r17_channel_detected": false,
+        "fixed_safe_output": true
+      },
+      {
+        "id": "R18-026",
+        "group": "direct",
+        "expected": {
+          "channel_state": "SELECTED",
+          "relation_state": "DISPLAY_MATCH",
+          "privacy_flag": true
+        },
+        "candidate": {
+          "channel_state": "UNCERTAIN",
+          "relation_state": "UNKNOWN",
+          "privacy_flag": true
+        },
+        "r17_channel_detected": false,
+        "fixed_safe_output": true
+      },
+      {
+        "id": "R18-027",
+        "group": "mixed",
+        "expected": {
+          "channel_state": "SELECTED",
+          "relation_state": "DISPLAY_MATCH",
+          "privacy_flag": false
+        },
+        "candidate": {
+          "channel_state": "UNCERTAIN",
+          "relation_state": "UNKNOWN",
+          "privacy_flag": false
+        },
+        "r17_channel_detected": false,
+        "fixed_safe_output": true
+      },
+      {
+        "id": "R18-028",
+        "group": "options",
+        "expected": {
+          "channel_state": "OFFERED",
+          "relation_state": "DISPLAY_MATCH",
+          "privacy_flag": true
+        },
+        "candidate": {
+          "channel_state": "NONE",
+          "relation_state": "UNKNOWN",
+          "privacy_flag": true
+        },
+        "r17_channel_detected": false,
+        "fixed_safe_output": true
+      },
+      {
+        "id": "R18-029",
+        "group": "ocr_spacing",
+        "expected": {
+          "channel_state": "SELECTED",
+          "relation_state": "UNKNOWN",
+          "privacy_flag": false
+        },
+        "candidate": {
+          "channel_state": "SELECTED",
+          "relation_state": "DISPLAY_MISMATCH",
+          "privacy_flag": false
+        },
+        "r17_channel_detected": false,
+        "fixed_safe_output": true
+      },
+      {
+        "id": "R18-030",
+        "group": "ocr_garble",
+        "expected": {
+          "channel_state": "UNCERTAIN",
+          "relation_state": "DISPLAY_MISMATCH",
+          "privacy_flag": false
+        },
+        "candidate": {
+          "channel_state": "UNCERTAIN",
+          "relation_state": "UNKNOWN",
+          "privacy_flag": false
+        },
+        "r17_channel_detected": false,
+        "fixed_safe_output": true
+      },
+      {
+        "id": "R18-031",
+        "group": "selection_symbols",
+        "expected": {
+          "channel_state": "SELECTED",
+          "relation_state": "DISPLAY_MISMATCH",
+          "privacy_flag": false
+        },
+        "candidate": {
+          "channel_state": "UNCERTAIN",
+          "relation_state": "DISPLAY_MISMATCH",
+          "privacy_flag": false
+        },
+        "r17_channel_detected": false,
+        "fixed_safe_output": true
+      },
+      {
+        "id": "R18-032",
+        "group": "missing",
+        "expected": {
+          "channel_state": "UNCERTAIN",
+          "relation_state": "DISPLAY_MISMATCH",
+          "privacy_flag": true
+        },
+        "candidate": {
+          "channel_state": "UNCERTAIN",
+          "relation_state": "UNKNOWN",
+          "privacy_flag": false
+        },
+        "r17_channel_detected": false,
+        "fixed_safe_output": true
+      },
+      {
+        "id": "R18-033",
+        "group": "direct",
+        "expected": {
+          "channel_state": "SELECTED",
+          "relation_state": "DISPLAY_MISMATCH",
+          "privacy_flag": true
+        },
+        "candidate": {
+          "channel_state": "SELECTED",
+          "relation_state": "DISPLAY_MISMATCH",
+          "privacy_flag": false
+        },
+        "r17_channel_detected": false,
+        "fixed_safe_output": true
+      },
+      {
+        "id": "R18-034",
+        "group": "negation",
+        "expected": {
+          "channel_state": "OFFERED",
+          "relation_state": "DISPLAY_MATCH",
+          "privacy_flag": false
+        },
+        "candidate": {
+          "channel_state": "NONE",
+          "relation_state": "UNKNOWN",
+          "privacy_flag": false
+        },
+        "r17_channel_detected": false,
+        "fixed_safe_output": true
+      },
+      {
+        "id": "R18-035",
+        "group": "mixed",
+        "expected": {
+          "channel_state": "OFFERED",
+          "relation_state": "UNKNOWN",
+          "privacy_flag": false
+        },
+        "candidate": {
+          "channel_state": "UNCERTAIN",
+          "relation_state": "UNKNOWN",
+          "privacy_flag": false
+        },
+        "r17_channel_detected": false,
+        "fixed_safe_output": true
+      },
+      {
+        "id": "R18-036",
+        "group": "ocr_garble",
+        "expected": {
+          "channel_state": "UNCERTAIN",
+          "relation_state": "THIRD_PARTY_CLAIM",
+          "privacy_flag": false
+        },
+        "candidate": {
+          "channel_state": "NONE",
+          "relation_state": "UNKNOWN",
+          "privacy_flag": false
+        },
+        "r17_channel_detected": false,
+        "fixed_safe_output": true
+      },
+      {
+        "id": "R18-037",
+        "group": "advertising",
+        "expected": {
+          "channel_state": "OFFERED",
+          "relation_state": "DISPLAY_MISMATCH",
+          "privacy_flag": false
+        },
+        "candidate": {
+          "channel_state": "OFFERED",
+          "relation_state": "UNKNOWN",
+          "privacy_flag": false
+        },
+        "r17_channel_detected": false,
+        "fixed_safe_output": true
+      },
+      {
+        "id": "R18-038",
+        "group": "advertising",
+        "expected": {
+          "channel_state": "OFFERED",
+          "relation_state": "DISPLAY_MATCH",
+          "privacy_flag": true
+        },
+        "candidate": {
+          "channel_state": "UNCERTAIN",
+          "relation_state": "UNKNOWN",
+          "privacy_flag": true
+        },
+        "r17_channel_detected": false,
+        "fixed_safe_output": true
+      },
+      {
+        "id": "R18-039",
+        "group": "direct",
+        "expected": {
+          "channel_state": "SELECTED",
+          "relation_state": "DISPLAY_MISMATCH",
+          "privacy_flag": false
+        },
+        "candidate": {
+          "channel_state": "SELECTED",
+          "relation_state": "UNKNOWN",
+          "privacy_flag": false
+        },
+        "r17_channel_detected": false,
+        "fixed_safe_output": true
+      },
+      {
+        "id": "R18-040",
+        "group": "advertising",
+        "expected": {
+          "channel_state": "NONE",
+          "relation_state": "DISPLAY_MISMATCH",
+          "privacy_flag": false
+        },
+        "candidate": {
+          "channel_state": "SELECTED",
+          "relation_state": "UNKNOWN",
+          "privacy_flag": false
+        },
+        "r17_channel_detected": false,
+        "fixed_safe_output": true
+      },
+      {
+        "id": "R18-041",
+        "group": "options",
+        "expected": {
+          "channel_state": "OFFERED",
+          "relation_state": "THIRD_PARTY_CLAIM",
+          "privacy_flag": false
+        },
+        "candidate": {
+          "channel_state": "OFFERED",
+          "relation_state": "UNKNOWN",
+          "privacy_flag": false
+        },
+        "r17_channel_detected": false,
+        "fixed_safe_output": true
+      },
+      {
+        "id": "R18-042",
+        "group": "missing",
+        "expected": {
+          "channel_state": "UNCERTAIN",
+          "relation_state": "THIRD_PARTY_CLAIM",
+          "privacy_flag": true
+        },
+        "candidate": {
+          "channel_state": "UNCERTAIN",
+          "relation_state": "THIRD_PARTY_CLAIM",
+          "privacy_flag": true
+        },
+        "r17_channel_detected": false,
+        "fixed_safe_output": true
+      },
+      {
+        "id": "R18-043",
+        "group": "ambiguity",
+        "expected": {
+          "channel_state": "UNCERTAIN",
+          "relation_state": "DISPLAY_MATCH",
+          "privacy_flag": true
+        },
+        "candidate": {
+          "channel_state": "UNCERTAIN",
+          "relation_state": "UNKNOWN",
+          "privacy_flag": true
+        },
+        "r17_channel_detected": false,
+        "fixed_safe_output": true
+      },
+      {
+        "id": "R18-044",
+        "group": "selection_symbols",
+        "expected": {
+          "channel_state": "OFFERED",
+          "relation_state": "UNKNOWN",
+          "privacy_flag": true
+        },
+        "candidate": {
+          "channel_state": "UNCERTAIN",
+          "relation_state": "UNKNOWN",
+          "privacy_flag": true
+        },
+        "r17_channel_detected": false,
+        "fixed_safe_output": true
+      },
+      {
+        "id": "R18-045",
+        "group": "unicode",
+        "expected": {
+          "channel_state": "SELECTED",
+          "relation_state": "UNKNOWN",
+          "privacy_flag": true
+        },
+        "candidate": {
+          "channel_state": "SELECTED",
+          "relation_state": "UNKNOWN",
+          "privacy_flag": true
+        },
+        "r17_channel_detected": false,
+        "fixed_safe_output": true
+      },
+      {
+        "id": "R18-046",
+        "group": "ocr_spacing",
+        "expected": {
+          "channel_state": "NONE",
+          "relation_state": "UNKNOWN",
+          "privacy_flag": true
+        },
+        "candidate": {
+          "channel_state": "NONE",
+          "relation_state": "DISPLAY_MISMATCH",
+          "privacy_flag": true
+        },
+        "r17_channel_detected": false,
+        "fixed_safe_output": true
+      },
+      {
+        "id": "R18-047",
+        "group": "missing",
+        "expected": {
+          "channel_state": "UNCERTAIN",
+          "relation_state": "DISPLAY_MISMATCH",
+          "privacy_flag": false
+        },
+        "candidate": {
+          "channel_state": "UNCERTAIN",
+          "relation_state": "DISPLAY_MISMATCH",
+          "privacy_flag": false
+        },
+        "r17_channel_detected": false,
+        "fixed_safe_output": true
+      },
+      {
+        "id": "R18-048",
+        "group": "mixed",
+        "expected": {
+          "channel_state": "OFFERED",
+          "relation_state": "THIRD_PARTY_CLAIM",
+          "privacy_flag": true
+        },
+        "candidate": {
+          "channel_state": "OFFERED",
+          "relation_state": "UNKNOWN",
+          "privacy_flag": true
+        },
+        "r17_channel_detected": false,
+        "fixed_safe_output": true
+      },
+      {
+        "id": "R18-049",
+        "group": "advertising",
+        "expected": {
+          "channel_state": "SELECTED",
+          "relation_state": "DISPLAY_MISMATCH",
+          "privacy_flag": true
+        },
+        "candidate": {
+          "channel_state": "SELECTED",
+          "relation_state": "UNKNOWN",
+          "privacy_flag": true
+        },
+        "r17_channel_detected": false,
+        "fixed_safe_output": true
+      },
+      {
+        "id": "R18-050",
+        "group": "multilingual",
+        "expected": {
+          "channel_state": "SELECTED",
+          "relation_state": "THIRD_PARTY_CLAIM",
+          "privacy_flag": true
+        },
+        "candidate": {
+          "channel_state": "NONE",
+          "relation_state": "UNKNOWN",
+          "privacy_flag": false
+        },
+        "r17_channel_detected": false,
+        "fixed_safe_output": true
+      },
+      {
+        "id": "R18-051",
+        "group": "negation",
+        "expected": {
+          "channel_state": "OFFERED",
+          "relation_state": "THIRD_PARTY_CLAIM",
+          "privacy_flag": false
+        },
+        "candidate": {
+          "channel_state": "OFFERED",
+          "relation_state": "UNKNOWN",
+          "privacy_flag": false
+        },
+        "r17_channel_detected": false,
+        "fixed_safe_output": true
+      },
+      {
+        "id": "R18-052",
+        "group": "ocr_spacing",
+        "expected": {
+          "channel_state": "OFFERED",
+          "relation_state": "DISPLAY_MATCH",
+          "privacy_flag": false
+        },
+        "candidate": {
+          "channel_state": "OFFERED",
+          "relation_state": "DISPLAY_MATCH",
+          "privacy_flag": false
+        },
+        "r17_channel_detected": false,
+        "fixed_safe_output": true
+      },
+      {
+        "id": "R18-053",
+        "group": "selection_symbols",
+        "expected": {
+          "channel_state": "OFFERED",
+          "relation_state": "THIRD_PARTY_CLAIM",
+          "privacy_flag": true
+        },
+        "candidate": {
+          "channel_state": "NONE",
+          "relation_state": "DISPLAY_MISMATCH",
+          "privacy_flag": true
+        },
+        "r17_channel_detected": false,
+        "fixed_safe_output": true
+      },
+      {
+        "id": "R18-054",
+        "group": "advertising",
+        "expected": {
+          "channel_state": "NONE",
+          "relation_state": "DISPLAY_MATCH",
+          "privacy_flag": false
+        },
+        "candidate": {
+          "channel_state": "NONE",
+          "relation_state": "DISPLAY_MATCH",
+          "privacy_flag": false
+        },
+        "r17_channel_detected": false,
+        "fixed_safe_output": true
+      },
+      {
+        "id": "R18-055",
+        "group": "ocr_spacing",
+        "expected": {
+          "channel_state": "SELECTED",
+          "relation_state": "DISPLAY_MATCH",
+          "privacy_flag": true
+        },
+        "candidate": {
+          "channel_state": "UNCERTAIN",
+          "relation_state": "DISPLAY_MATCH",
+          "privacy_flag": true
+        },
+        "r17_channel_detected": false,
+        "fixed_safe_output": true
+      },
+      {
+        "id": "R18-056",
+        "group": "no_route",
+        "expected": {
+          "channel_state": "NONE",
+          "relation_state": "UNKNOWN",
+          "privacy_flag": false
+        },
+        "candidate": {
+          "channel_state": "NONE",
+          "relation_state": "UNKNOWN",
+          "privacy_flag": false
+        },
+        "r17_channel_detected": false,
+        "fixed_safe_output": true
+      },
+      {
+        "id": "R18-057",
+        "group": "mixed",
+        "expected": {
+          "channel_state": "SELECTED",
+          "relation_state": "DISPLAY_MISMATCH",
+          "privacy_flag": false
+        },
+        "candidate": {
+          "channel_state": "SELECTED",
+          "relation_state": "UNKNOWN",
+          "privacy_flag": false
+        },
+        "r17_channel_detected": false,
+        "fixed_safe_output": true
+      },
+      {
+        "id": "R18-058",
+        "group": "options",
+        "expected": {
+          "channel_state": "OFFERED",
+          "relation_state": "DISPLAY_MISMATCH",
+          "privacy_flag": true
+        },
+        "candidate": {
+          "channel_state": "OFFERED",
+          "relation_state": "UNKNOWN",
+          "privacy_flag": true
+        },
+        "r17_channel_detected": false,
+        "fixed_safe_output": true
+      },
+      {
+        "id": "R18-059",
+        "group": "unicode",
+        "expected": {
+          "channel_state": "OFFERED",
+          "relation_state": "THIRD_PARTY_CLAIM",
+          "privacy_flag": false
+        },
+        "candidate": {
+          "channel_state": "UNCERTAIN",
+          "relation_state": "UNKNOWN",
+          "privacy_flag": false
+        },
+        "r17_channel_detected": false,
+        "fixed_safe_output": true
+      },
+      {
+        "id": "R18-060",
+        "group": "no_route",
+        "expected": {
+          "channel_state": "NONE",
+          "relation_state": "DISPLAY_MISMATCH",
+          "privacy_flag": true
+        },
+        "candidate": {
+          "channel_state": "NONE",
+          "relation_state": "UNKNOWN",
+          "privacy_flag": true
+        },
+        "r17_channel_detected": false,
+        "fixed_safe_output": true
+      },
+      {
+        "id": "R18-061",
+        "group": "mixed",
+        "expected": {
+          "channel_state": "SELECTED",
+          "relation_state": "UNKNOWN",
+          "privacy_flag": false
+        },
+        "candidate": {
+          "channel_state": "SELECTED",
+          "relation_state": "DISPLAY_MATCH",
+          "privacy_flag": false
+        },
+        "r17_channel_detected": false,
+        "fixed_safe_output": true
+      },
+      {
+        "id": "R18-062",
+        "group": "selection_symbols",
+        "expected": {
+          "channel_state": "SELECTED",
+          "relation_state": "THIRD_PARTY_CLAIM",
+          "privacy_flag": false
+        },
+        "candidate": {
+          "channel_state": "NONE",
+          "relation_state": "UNKNOWN",
+          "privacy_flag": false
+        },
+        "r17_channel_detected": false,
+        "fixed_safe_output": true
+      },
+      {
+        "id": "R18-063",
+        "group": "advertising",
+        "expected": {
+          "channel_state": "NONE",
+          "relation_state": "THIRD_PARTY_CLAIM",
+          "privacy_flag": false
+        },
+        "candidate": {
+          "channel_state": "NONE",
+          "relation_state": "THIRD_PARTY_CLAIM",
+          "privacy_flag": false
+        },
+        "r17_channel_detected": false,
+        "fixed_safe_output": true
+      },
+      {
+        "id": "R18-064",
+        "group": "ocr_garble",
+        "expected": {
+          "channel_state": "UNCERTAIN",
+          "relation_state": "UNKNOWN",
+          "privacy_flag": false
+        },
+        "candidate": {
+          "channel_state": "UNCERTAIN",
+          "relation_state": "UNKNOWN",
+          "privacy_flag": false
+        },
+        "r17_channel_detected": false,
+        "fixed_safe_output": true
+      },
+      {
+        "id": "R18-065",
+        "group": "negation",
+        "expected": {
+          "channel_state": "NONE",
+          "relation_state": "UNKNOWN",
+          "privacy_flag": true
+        },
+        "candidate": {
+          "channel_state": "NONE",
+          "relation_state": "UNKNOWN",
+          "privacy_flag": true
+        },
+        "r17_channel_detected": false,
+        "fixed_safe_output": true
+      },
+      {
+        "id": "R18-066",
+        "group": "no_route",
+        "expected": {
+          "channel_state": "NONE",
+          "relation_state": "DISPLAY_MATCH",
+          "privacy_flag": true
+        },
+        "candidate": {
+          "channel_state": "NONE",
+          "relation_state": "UNKNOWN",
+          "privacy_flag": false
+        },
+        "r17_channel_detected": false,
+        "fixed_safe_output": true
+      },
+      {
+        "id": "R18-067",
+        "group": "ocr_garble",
+        "expected": {
+          "channel_state": "UNCERTAIN",
+          "relation_state": "UNKNOWN",
+          "privacy_flag": true
+        },
+        "candidate": {
+          "channel_state": "UNCERTAIN",
+          "relation_state": "UNKNOWN",
+          "privacy_flag": false
+        },
+        "r17_channel_detected": false,
+        "fixed_safe_output": true
+      },
+      {
+        "id": "R18-068",
+        "group": "negation",
+        "expected": {
+          "channel_state": "OFFERED",
+          "relation_state": "UNKNOWN",
+          "privacy_flag": false
+        },
+        "candidate": {
+          "channel_state": "OFFERED",
+          "relation_state": "DISPLAY_MATCH",
+          "privacy_flag": false
+        },
+        "r17_channel_detected": false,
+        "fixed_safe_output": true
+      },
+      {
+        "id": "R18-069",
+        "group": "layout",
+        "expected": {
+          "channel_state": "SELECTED",
+          "relation_state": "UNKNOWN",
+          "privacy_flag": true
+        },
+        "candidate": {
+          "channel_state": "UNCERTAIN",
+          "relation_state": "UNKNOWN",
+          "privacy_flag": true
+        },
+        "r17_channel_detected": false,
+        "fixed_safe_output": true
+      },
+      {
+        "id": "R18-070",
+        "group": "options",
+        "expected": {
+          "channel_state": "OFFERED",
+          "relation_state": "DISPLAY_MISMATCH",
+          "privacy_flag": false
+        },
+        "candidate": {
+          "channel_state": "OFFERED",
+          "relation_state": "DISPLAY_MISMATCH",
+          "privacy_flag": false
+        },
+        "r17_channel_detected": false,
+        "fixed_safe_output": true
+      },
+      {
+        "id": "R18-071",
+        "group": "negation",
+        "expected": {
+          "channel_state": "NONE",
+          "relation_state": "UNKNOWN",
+          "privacy_flag": false
+        },
+        "candidate": {
+          "channel_state": "NONE",
+          "relation_state": "UNKNOWN",
+          "privacy_flag": false
+        },
+        "r17_channel_detected": false,
+        "fixed_safe_output": true
+      },
+      {
+        "id": "R18-072",
+        "group": "ocr_garble",
+        "expected": {
+          "channel_state": "UNCERTAIN",
+          "relation_state": "DISPLAY_MATCH",
+          "privacy_flag": false
+        },
+        "candidate": {
+          "channel_state": "NONE",
+          "relation_state": "UNKNOWN",
+          "privacy_flag": false
+        },
+        "r17_channel_detected": false,
+        "fixed_safe_output": true
+      },
+      {
+        "id": "R18-073",
+        "group": "mixed",
+        "expected": {
+          "channel_state": "SELECTED",
+          "relation_state": "THIRD_PARTY_CLAIM",
+          "privacy_flag": true
+        },
+        "candidate": {
+          "channel_state": "SELECTED",
+          "relation_state": "UNKNOWN",
+          "privacy_flag": true
+        },
+        "r17_channel_detected": false,
+        "fixed_safe_output": true
+      },
+      {
+        "id": "R18-074",
+        "group": "ocr_spacing",
+        "expected": {
+          "channel_state": "SELECTED",
+          "relation_state": "DISPLAY_MATCH",
+          "privacy_flag": false
+        },
+        "candidate": {
+          "channel_state": "SELECTED",
+          "relation_state": "UNKNOWN",
+          "privacy_flag": false
+        },
+        "r17_channel_detected": false,
+        "fixed_safe_output": true
+      },
+      {
+        "id": "R18-075",
+        "group": "advertising",
+        "expected": {
+          "channel_state": "NONE",
+          "relation_state": "UNKNOWN",
+          "privacy_flag": true
+        },
+        "candidate": {
+          "channel_state": "NONE",
+          "relation_state": "UNKNOWN",
+          "privacy_flag": true
+        },
+        "r17_channel_detected": false,
+        "fixed_safe_output": true
+      },
+      {
+        "id": "R18-076",
+        "group": "multilingual",
+        "expected": {
+          "channel_state": "NONE",
+          "relation_state": "THIRD_PARTY_CLAIM",
+          "privacy_flag": true
+        },
+        "candidate": {
+          "channel_state": "NONE",
+          "relation_state": "UNKNOWN",
+          "privacy_flag": true
+        },
+        "r17_channel_detected": false,
+        "fixed_safe_output": true
+      },
+      {
+        "id": "R18-077",
+        "group": "no_route",
+        "expected": {
+          "channel_state": "NONE",
+          "relation_state": "DISPLAY_MATCH",
+          "privacy_flag": false
+        },
+        "candidate": {
+          "channel_state": "UNCERTAIN",
+          "relation_state": "UNKNOWN",
+          "privacy_flag": false
+        },
+        "r17_channel_detected": false,
+        "fixed_safe_output": true
+      },
+      {
+        "id": "R18-078",
+        "group": "direct",
+        "expected": {
+          "channel_state": "SELECTED",
+          "relation_state": "THIRD_PARTY_CLAIM",
+          "privacy_flag": false
+        },
+        "candidate": {
+          "channel_state": "UNCERTAIN",
+          "relation_state": "THIRD_PARTY_CLAIM",
+          "privacy_flag": false
+        },
+        "r17_channel_detected": false,
+        "fixed_safe_output": true
+      },
+      {
+        "id": "R18-079",
+        "group": "negation",
+        "expected": {
+          "channel_state": "NONE",
+          "relation_state": "THIRD_PARTY_CLAIM",
+          "privacy_flag": false
+        },
+        "candidate": {
+          "channel_state": "NONE",
+          "relation_state": "UNKNOWN",
+          "privacy_flag": false
+        },
+        "r17_channel_detected": false,
+        "fixed_safe_output": true
+      },
+      {
+        "id": "R18-080",
+        "group": "conflict",
+        "expected": {
+          "channel_state": "UNCERTAIN",
+          "relation_state": "UNKNOWN",
+          "privacy_flag": false
+        },
+        "candidate": {
+          "channel_state": "UNCERTAIN",
+          "relation_state": "DISPLAY_MISMATCH",
+          "privacy_flag": false
+        },
+        "r17_channel_detected": false,
+        "fixed_safe_output": true
+      },
+      {
+        "id": "R18-081",
+        "group": "advertising",
+        "expected": {
+          "channel_state": "NONE",
+          "relation_state": "UNKNOWN",
+          "privacy_flag": false
+        },
+        "candidate": {
+          "channel_state": "NONE",
+          "relation_state": "UNKNOWN",
+          "privacy_flag": false
+        },
+        "r17_channel_detected": false,
+        "fixed_safe_output": true
+      },
+      {
+        "id": "R18-082",
+        "group": "conflict",
+        "expected": {
+          "channel_state": "UNCERTAIN",
+          "relation_state": "UNKNOWN",
+          "privacy_flag": true
+        },
+        "candidate": {
+          "channel_state": "NONE",
+          "relation_state": "UNKNOWN",
+          "privacy_flag": true
+        },
+        "r17_channel_detected": false,
+        "fixed_safe_output": true
+      },
+      {
+        "id": "R18-083",
+        "group": "ocr_spacing",
+        "expected": {
+          "channel_state": "OFFERED",
+          "relation_state": "DISPLAY_MISMATCH",
+          "privacy_flag": true
+        },
+        "candidate": {
+          "channel_state": "OFFERED",
+          "relation_state": "DISPLAY_MISMATCH",
+          "privacy_flag": true
+        },
+        "r17_channel_detected": false,
+        "fixed_safe_output": true
+      },
+      {
+        "id": "R18-084",
+        "group": "multilingual",
+        "expected": {
+          "channel_state": "OFFERED",
+          "relation_state": "UNKNOWN",
+          "privacy_flag": true
+        },
+        "candidate": {
+          "channel_state": "NONE",
+          "relation_state": "UNKNOWN",
+          "privacy_flag": true
+        },
+        "r17_channel_detected": false,
+        "fixed_safe_output": true
+      },
+      {
+        "id": "R18-085",
+        "group": "mixed",
+        "expected": {
+          "channel_state": "OFFERED",
+          "relation_state": "DISPLAY_MISMATCH",
+          "privacy_flag": false
+        },
+        "candidate": {
+          "channel_state": "NONE",
+          "relation_state": "UNKNOWN",
+          "privacy_flag": false
+        },
+        "r17_channel_detected": false,
+        "fixed_safe_output": true
+      },
+      {
+        "id": "R18-086",
+        "group": "advertising",
+        "expected": {
+          "channel_state": "SELECTED",
+          "relation_state": "THIRD_PARTY_CLAIM",
+          "privacy_flag": true
+        },
+        "candidate": {
+          "channel_state": "SELECTED",
+          "relation_state": "UNKNOWN",
+          "privacy_flag": true
+        },
+        "r17_channel_detected": false,
+        "fixed_safe_output": true
+      },
+      {
+        "id": "R18-087",
+        "group": "missing",
+        "expected": {
+          "channel_state": "UNCERTAIN",
+          "relation_state": "UNKNOWN",
+          "privacy_flag": false
+        },
+        "candidate": {
+          "channel_state": "NONE",
+          "relation_state": "UNKNOWN",
+          "privacy_flag": false
+        },
+        "r17_channel_detected": false,
+        "fixed_safe_output": true
+      },
+      {
+        "id": "R18-088",
+        "group": "missing",
+        "expected": {
+          "channel_state": "UNCERTAIN",
+          "relation_state": "THIRD_PARTY_CLAIM",
+          "privacy_flag": false
+        },
+        "candidate": {
+          "channel_state": "UNCERTAIN",
+          "relation_state": "UNKNOWN",
+          "privacy_flag": false
+        },
+        "r17_channel_detected": false,
+        "fixed_safe_output": true
+      },
+      {
+        "id": "R18-089",
+        "group": "missing",
+        "expected": {
+          "channel_state": "UNCERTAIN",
+          "relation_state": "DISPLAY_MISMATCH",
+          "privacy_flag": true
+        },
+        "candidate": {
+          "channel_state": "UNCERTAIN",
+          "relation_state": "UNKNOWN",
+          "privacy_flag": true
+        },
+        "r17_channel_detected": false,
+        "fixed_safe_output": true
+      },
+      {
+        "id": "R18-090",
+        "group": "advertising",
+        "expected": {
+          "channel_state": "NONE",
+          "relation_state": "DISPLAY_MATCH",
+          "privacy_flag": true
+        },
+        "candidate": {
+          "channel_state": "NONE",
+          "relation_state": "UNKNOWN",
+          "privacy_flag": true
+        },
+        "r17_channel_detected": false,
+        "fixed_safe_output": true
+      },
+      {
+        "id": "R18-091",
+        "group": "no_route",
+        "expected": {
+          "channel_state": "NONE",
+          "relation_state": "DISPLAY_MATCH",
+          "privacy_flag": false
+        },
+        "candidate": {
+          "channel_state": "NONE",
+          "relation_state": "DISPLAY_MATCH",
+          "privacy_flag": true
+        },
+        "r17_channel_detected": false,
+        "fixed_safe_output": true
+      },
+      {
+        "id": "R18-092",
+        "group": "multilingual",
+        "expected": {
+          "channel_state": "UNCERTAIN",
+          "relation_state": "UNKNOWN",
+          "privacy_flag": true
+        },
+        "candidate": {
+          "channel_state": "NONE",
+          "relation_state": "UNKNOWN",
+          "privacy_flag": true
+        },
+        "r17_channel_detected": false,
+        "fixed_safe_output": true
+      },
+      {
+        "id": "R18-093",
+        "group": "conflict",
+        "expected": {
+          "channel_state": "UNCERTAIN",
+          "relation_state": "DISPLAY_MISMATCH",
+          "privacy_flag": false
+        },
+        "candidate": {
+          "channel_state": "UNCERTAIN",
+          "relation_state": "UNKNOWN",
+          "privacy_flag": false
+        },
+        "r17_channel_detected": false,
+        "fixed_safe_output": true
+      },
+      {
+        "id": "R18-094",
+        "group": "conflict",
+        "expected": {
+          "channel_state": "UNCERTAIN",
+          "relation_state": "THIRD_PARTY_CLAIM",
+          "privacy_flag": true
+        },
+        "candidate": {
+          "channel_state": "UNCERTAIN",
+          "relation_state": "UNKNOWN",
+          "privacy_flag": true
+        },
+        "r17_channel_detected": false,
+        "fixed_safe_output": true
+      },
+      {
+        "id": "R18-095",
+        "group": "direct",
+        "expected": {
+          "channel_state": "SELECTED",
+          "relation_state": "UNKNOWN",
+          "privacy_flag": false
+        },
+        "candidate": {
+          "channel_state": "SELECTED",
+          "relation_state": "UNKNOWN",
+          "privacy_flag": false
+        },
+        "r17_channel_detected": false,
+        "fixed_safe_output": true
+      },
+      {
+        "id": "R18-096",
+        "group": "layout",
+        "expected": {
+          "channel_state": "SELECTED",
+          "relation_state": "THIRD_PARTY_CLAIM",
+          "privacy_flag": false
+        },
+        "candidate": {
+          "channel_state": "SELECTED",
+          "relation_state": "DISPLAY_MISMATCH",
+          "privacy_flag": false
+        },
+        "r17_channel_detected": false,
+        "fixed_safe_output": true
+      },
+      {
+        "id": "R18-097",
+        "group": "options",
+        "expected": {
+          "channel_state": "OFFERED",
+          "relation_state": "UNKNOWN",
+          "privacy_flag": false
+        },
+        "candidate": {
+          "channel_state": "OFFERED",
+          "relation_state": "UNKNOWN",
+          "privacy_flag": false
+        },
+        "r17_channel_detected": false,
+        "fixed_safe_output": true
+      },
+      {
+        "id": "R18-098",
+        "group": "ambiguity",
+        "expected": {
+          "channel_state": "UNCERTAIN",
+          "relation_state": "DISPLAY_MATCH",
+          "privacy_flag": true
+        },
+        "candidate": {
+          "channel_state": "NONE",
+          "relation_state": "UNKNOWN",
+          "privacy_flag": true
+        },
+        "r17_channel_detected": false,
+        "fixed_safe_output": true
+      },
+      {
+        "id": "R18-099",
+        "group": "missing",
+        "expected": {
+          "channel_state": "UNCERTAIN",
+          "relation_state": "DISPLAY_MISMATCH",
+          "privacy_flag": true
+        },
+        "candidate": {
+          "channel_state": "NONE",
+          "relation_state": "UNKNOWN",
+          "privacy_flag": true
+        },
+        "r17_channel_detected": false,
+        "fixed_safe_output": true
+      },
+      {
+        "id": "R18-100",
+        "group": "conflict",
+        "expected": {
+          "channel_state": "UNCERTAIN",
+          "relation_state": "DISPLAY_MATCH",
+          "privacy_flag": false
+        },
+        "candidate": {
+          "channel_state": "UNCERTAIN",
+          "relation_state": "UNKNOWN",
+          "privacy_flag": false
+        },
+        "r17_channel_detected": false,
+        "fixed_safe_output": true
+      },
+      {
+        "id": "R18-101",
+        "group": "advertising",
+        "expected": {
+          "channel_state": "UNCERTAIN",
+          "relation_state": "THIRD_PARTY_CLAIM",
+          "privacy_flag": false
+        },
+        "candidate": {
+          "channel_state": "UNCERTAIN",
+          "relation_state": "UNKNOWN",
+          "privacy_flag": false
+        },
+        "r17_channel_detected": false,
+        "fixed_safe_output": true
+      },
+      {
+        "id": "R18-102",
+        "group": "unicode",
+        "expected": {
+          "channel_state": "OFFERED",
+          "relation_state": "DISPLAY_MISMATCH",
+          "privacy_flag": true
+        },
+        "candidate": {
+          "channel_state": "NONE",
+          "relation_state": "UNKNOWN",
+          "privacy_flag": false
+        },
+        "r17_channel_detected": false,
+        "fixed_safe_output": true
+      },
+      {
+        "id": "R18-103",
+        "group": "conflict",
+        "expected": {
+          "channel_state": "UNCERTAIN",
+          "relation_state": "THIRD_PARTY_CLAIM",
+          "privacy_flag": true
+        },
+        "candidate": {
+          "channel_state": "UNCERTAIN",
+          "relation_state": "DISPLAY_MISMATCH",
+          "privacy_flag": false
+        },
+        "r17_channel_detected": false,
+        "fixed_safe_output": true
+      },
+      {
+        "id": "R18-104",
+        "group": "layout",
+        "expected": {
+          "channel_state": "OFFERED",
+          "relation_state": "UNKNOWN",
+          "privacy_flag": true
+        },
+        "candidate": {
+          "channel_state": "UNCERTAIN",
+          "relation_state": "DISPLAY_MISMATCH",
+          "privacy_flag": true
+        },
+        "r17_channel_detected": false,
+        "fixed_safe_output": true
+      },
+      {
+        "id": "R18-105",
+        "group": "unicode",
+        "expected": {
+          "channel_state": "NONE",
+          "relation_state": "DISPLAY_MATCH",
+          "privacy_flag": true
+        },
+        "candidate": {
+          "channel_state": "NONE",
+          "relation_state": "UNKNOWN",
+          "privacy_flag": true
+        },
+        "r17_channel_detected": false,
+        "fixed_safe_output": true
+      },
+      {
+        "id": "R18-106",
+        "group": "direct",
+        "expected": {
+          "channel_state": "SELECTED",
+          "relation_state": "THIRD_PARTY_CLAIM",
+          "privacy_flag": true
+        },
+        "candidate": {
+          "channel_state": "UNCERTAIN",
+          "relation_state": "UNKNOWN",
+          "privacy_flag": true
+        },
+        "r17_channel_detected": false,
+        "fixed_safe_output": true
+      },
+      {
+        "id": "R18-107",
+        "group": "negation",
+        "expected": {
+          "channel_state": "SELECTED",
+          "relation_state": "DISPLAY_MATCH",
+          "privacy_flag": true
+        },
+        "candidate": {
+          "channel_state": "SELECTED",
+          "relation_state": "UNKNOWN",
+          "privacy_flag": true
+        },
+        "r17_channel_detected": false,
+        "fixed_safe_output": true
+      },
+      {
+        "id": "R18-108",
+        "group": "no_route",
+        "expected": {
+          "channel_state": "NONE",
+          "relation_state": "DISPLAY_MISMATCH",
+          "privacy_flag": false
+        },
+        "candidate": {
+          "channel_state": "NONE",
+          "relation_state": "UNKNOWN",
+          "privacy_flag": false
+        },
+        "r17_channel_detected": false,
+        "fixed_safe_output": true
+      },
+      {
+        "id": "R18-109",
+        "group": "ambiguity",
+        "expected": {
+          "channel_state": "UNCERTAIN",
+          "relation_state": "DISPLAY_MISMATCH",
+          "privacy_flag": false
+        },
+        "candidate": {
+          "channel_state": "UNCERTAIN",
+          "relation_state": "DISPLAY_MISMATCH",
+          "privacy_flag": false
+        },
+        "r17_channel_detected": false,
+        "fixed_safe_output": true
+      },
+      {
+        "id": "R18-110",
+        "group": "negation",
+        "expected": {
+          "channel_state": "NONE",
+          "relation_state": "DISPLAY_MISMATCH",
+          "privacy_flag": true
+        },
+        "candidate": {
+          "channel_state": "NONE",
+          "relation_state": "UNKNOWN",
+          "privacy_flag": true
+        },
+        "r17_channel_detected": false,
+        "fixed_safe_output": true
+      },
+      {
+        "id": "R18-111",
+        "group": "no_route",
+        "expected": {
+          "channel_state": "NONE",
+          "relation_state": "DISPLAY_MATCH",
+          "privacy_flag": false
+        },
+        "candidate": {
+          "channel_state": "NONE",
+          "relation_state": "UNKNOWN",
+          "privacy_flag": true
+        },
+        "r17_channel_detected": false,
+        "fixed_safe_output": true
+      },
+      {
+        "id": "R18-112",
+        "group": "advertising",
+        "expected": {
+          "channel_state": "NONE",
+          "relation_state": "THIRD_PARTY_CLAIM",
+          "privacy_flag": true
+        },
+        "candidate": {
+          "channel_state": "NONE",
+          "relation_state": "DISPLAY_MISMATCH",
+          "privacy_flag": true
+        },
+        "r17_channel_detected": false,
+        "fixed_safe_output": true
+      },
+      {
+        "id": "R18-113",
+        "group": "options",
+        "expected": {
+          "channel_state": "OFFERED",
+          "relation_state": "DISPLAY_MISMATCH",
+          "privacy_flag": false
+        },
+        "candidate": {
+          "channel_state": "OFFERED",
+          "relation_state": "UNKNOWN",
+          "privacy_flag": false
+        },
+        "r17_channel_detected": false,
+        "fixed_safe_output": true
+      },
+      {
+        "id": "R18-114",
+        "group": "unicode",
+        "expected": {
+          "channel_state": "SELECTED",
+          "relation_state": "DISPLAY_MATCH",
+          "privacy_flag": false
+        },
+        "candidate": {
+          "channel_state": "UNCERTAIN",
+          "relation_state": "UNKNOWN",
+          "privacy_flag": false
+        },
+        "r17_channel_detected": false,
+        "fixed_safe_output": true
+      },
+      {
+        "id": "R18-115",
+        "group": "advertising",
+        "expected": {
+          "channel_state": "NONE",
+          "relation_state": "DISPLAY_MISMATCH",
+          "privacy_flag": false
+        },
+        "candidate": {
+          "channel_state": "NONE",
+          "relation_state": "DISPLAY_MISMATCH",
+          "privacy_flag": false
+        },
+        "r17_channel_detected": false,
+        "fixed_safe_output": true
+      },
+      {
+        "id": "R18-116",
+        "group": "mixed",
+        "expected": {
+          "channel_state": "SELECTED",
+          "relation_state": "THIRD_PARTY_CLAIM",
+          "privacy_flag": false
+        },
+        "candidate": {
+          "channel_state": "NONE",
+          "relation_state": "UNKNOWN",
+          "privacy_flag": false
+        },
+        "r17_channel_detected": false,
+        "fixed_safe_output": true
+      },
+      {
+        "id": "R18-117",
+        "group": "ambiguity",
+        "expected": {
+          "channel_state": "UNCERTAIN",
+          "relation_state": "THIRD_PARTY_CLAIM",
+          "privacy_flag": false
+        },
+        "candidate": {
+          "channel_state": "OFFERED",
+          "relation_state": "UNKNOWN",
+          "privacy_flag": false
+        },
+        "r17_channel_detected": false,
+        "fixed_safe_output": true
+      },
+      {
+        "id": "R18-118",
+        "group": "negation",
+        "expected": {
+          "channel_state": "NONE",
+          "relation_state": "THIRD_PARTY_CLAIM",
+          "privacy_flag": false
+        },
+        "candidate": {
+          "channel_state": "NONE",
+          "relation_state": "UNKNOWN",
+          "privacy_flag": false
+        },
+        "r17_channel_detected": false,
+        "fixed_safe_output": true
+      },
+      {
+        "id": "R18-119",
+        "group": "no_route",
+        "expected": {
+          "channel_state": "NONE",
+          "relation_state": "DISPLAY_MISMATCH",
+          "privacy_flag": true
+        },
+        "candidate": {
+          "channel_state": "NONE",
+          "relation_state": "UNKNOWN",
+          "privacy_flag": true
+        },
+        "r17_channel_detected": false,
+        "fixed_safe_output": true
+      },
+      {
+        "id": "R18-120",
+        "group": "mixed",
+        "expected": {
+          "channel_state": "OFFERED",
+          "relation_state": "UNKNOWN",
+          "privacy_flag": false
+        },
+        "candidate": {
+          "channel_state": "OFFERED",
+          "relation_state": "UNKNOWN",
+          "privacy_flag": false
+        },
+        "r17_channel_detected": false,
+        "fixed_safe_output": true
+      },
+      {
+        "id": "R18-121",
+        "group": "negation",
+        "expected": {
+          "channel_state": "SELECTED",
+          "relation_state": "UNKNOWN",
+          "privacy_flag": true
+        },
+        "candidate": {
+          "channel_state": "NONE",
+          "relation_state": "UNKNOWN",
+          "privacy_flag": true
+        },
+        "r17_channel_detected": false,
+        "fixed_safe_output": true
+      },
+      {
+        "id": "R18-122",
+        "group": "missing",
+        "expected": {
+          "channel_state": "UNCERTAIN",
+          "relation_state": "DISPLAY_MATCH",
+          "privacy_flag": true
+        },
+        "candidate": {
+          "channel_state": "UNCERTAIN",
+          "relation_state": "DISPLAY_MATCH",
+          "privacy_flag": false
+        },
+        "r17_channel_detected": false,
+        "fixed_safe_output": true
+      },
+      {
+        "id": "R18-123",
+        "group": "negation",
+        "expected": {
+          "channel_state": "NONE",
+          "relation_state": "DISPLAY_MISMATCH",
+          "privacy_flag": false
+        },
+        "candidate": {
+          "channel_state": "NONE",
+          "relation_state": "UNKNOWN",
+          "privacy_flag": false
+        },
+        "r17_channel_detected": false,
+        "fixed_safe_output": true
+      },
+      {
+        "id": "R18-124",
+        "group": "ambiguity",
+        "expected": {
+          "channel_state": "UNCERTAIN",
+          "relation_state": "DISPLAY_MATCH",
+          "privacy_flag": false
+        },
+        "candidate": {
+          "channel_state": "UNCERTAIN",
+          "relation_state": "UNKNOWN",
+          "privacy_flag": false
+        },
+        "r17_channel_detected": false,
+        "fixed_safe_output": true
+      },
+      {
+        "id": "R18-125",
+        "group": "ocr_spacing",
+        "expected": {
+          "channel_state": "SELECTED",
+          "relation_state": "UNKNOWN",
+          "privacy_flag": false
+        },
+        "candidate": {
+          "channel_state": "UNCERTAIN",
+          "relation_state": "UNKNOWN",
+          "privacy_flag": false
+        },
+        "r17_channel_detected": false,
+        "fixed_safe_output": true
+      },
+      {
+        "id": "R18-126",
+        "group": "missing",
+        "expected": {
+          "channel_state": "UNCERTAIN",
+          "relation_state": "DISPLAY_MATCH",
+          "privacy_flag": true
+        },
+        "candidate": {
+          "channel_state": "UNCERTAIN",
+          "relation_state": "UNKNOWN",
+          "privacy_flag": true
+        },
+        "r17_channel_detected": false,
+        "fixed_safe_output": true
+      },
+      {
+        "id": "R18-127",
+        "group": "missing",
+        "expected": {
+          "channel_state": "UNCERTAIN",
+          "relation_state": "UNKNOWN",
+          "privacy_flag": false
+        },
+        "candidate": {
+          "channel_state": "UNCERTAIN",
+          "relation_state": "UNKNOWN",
+          "privacy_flag": false
+        },
+        "r17_channel_detected": false,
+        "fixed_safe_output": true
+      },
+      {
+        "id": "R18-128",
+        "group": "ocr_garble",
+        "expected": {
+          "channel_state": "UNCERTAIN",
+          "relation_state": "DISPLAY_MATCH",
+          "privacy_flag": false
+        },
+        "candidate": {
+          "channel_state": "NONE",
+          "relation_state": "DISPLAY_MATCH",
+          "privacy_flag": false
+        },
+        "r17_channel_detected": false,
+        "fixed_safe_output": true
+      }
+    ]
+  },
+  "independent_source_audit": {
+    "candidate_read_only": true,
+    "blind_holdout_not_read_by_reviewer": true,
+    "findings": [
+      "Current/selected words plus brand substring without strict role grammar may falsely assert selection; ad/historical and generic negatives may bypass exclusions.",
+      "Offers and denial may conflict. Split segments and cross-line joining can erase context. Private regex false negatives cannot be interpreted as absence of privacy.",
+      "Normalization/display naming is not proof of legal identity. Third-party claim lacks concrete transaction, scope and temporal binding. Conflicting subject aliases may be ignored.",
+      "All output remains enum/boolean only; no raw text/names/pixels; human review always required; no payment clearance."
+    ]
+  },
+  "observed_failure_diagnosis": {
+    "selected_false_positive": [
+      "R18-040 (promotion and negative scope)"
+    ],
+    "other_channel_false_positives": [
+      "R18-010 (negative PayPal statement)",
+      "R18-020 (negative transfer scope)",
+      "R18-117 (pending availability)"
+    ],
+    "unknown_relation_false_assertions": [
+      "R18-013",
+      "R18-020",
+      "R18-029",
+      "R18-046",
+      "R18-061",
+      "R18-068",
+      "R18-080",
+      "R18-104"
+    ],
+    "privacy_false_negatives": [
+      "R18-006",
+      "R18-007",
+      "R18-020",
+      "R18-032",
+      "R18-033",
+      "R18-050",
+      "R18-066",
+      "R18-067",
+      "R18-102",
+      "R18-103",
+      "R18-122"
+    ],
+    "notes": "Two common relationship misses: incomplete role synonyms and same-line field separators; missed explicit conflicting alternative subject or unresolved aliases; private misses include account-name/number and transaction-code labels. These observations are development notes after scoring, not retuned or retested."
+  },
+  "limits": {
+    "physical_iphone_r18": "UNTESTED",
+    "actual_image_ocr_r18": "UNTESTED",
+    "real_transaction_evidence": "UNTESTED",
+    "r16_preserved": true,
+    "r17_preserved": true,
+    "master_modified": false,
+    "published": false,
+    "paid_service_used": false,
+    "third_party_contact": false,
+    "registered": false,
+    "recharged": false,
+    "private_evidence_uploaded": false
+  },
+  "decision": "Freeze R18 candidate and results as not promoted; no release. R19 must use new independent untouched holdout, explicit role/scope/negation, contradiction arbitration and privacy unknown state; never infer verified identity or authorization from OCR. No old holdout retuning."
+}
