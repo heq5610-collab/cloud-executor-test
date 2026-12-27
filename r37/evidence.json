@@ -1,0 +1,301 @@
+{
+  "asOf": "2026-12-27 Asia/Shanghai",
+  "window": [
+    "2026-09-29",
+    "2026-12-27"
+  ],
+  "meaning": "date 对投诉为发起、对版本为商店标注更新、对报道为刊发、对许可为公示、对列价为本次查阅。缺失字段均 UNKNOWN，金额为涉诉或自述，非核验支付。RECORD 只说明页面展示，不属于风险等级。政策链接仅记录可见域名并断开，未打开。",
+  "rows": [
+    {
+      "id": "17402534798",
+      "event": "consumer_report",
+      "app": "甜丸APP",
+      "date": "2026-10-28 06:39",
+      "claimedAmountCNY": 67,
+      "claimedChannel": "UNKNOWN",
+      "claimedEvent": "2026-10-28 约06:00，非逐笔支付时刻",
+      "summary": "投诉人称付费送礼与加联系方式、线下见面绑定，随后仍被要求送礼。退款请求，页面显示处理中。事发时间系本人陈述。",
+      "url": "https://tousu.sina.com.cn/complaint/view/17402534798?sld=ed2c1ed108ffe429f14bb8e53948e857",
+      "grade": "C",
+      "paymentTime": "UNKNOWN",
+      "actualPayee": "UNKNOWN",
+      "packageFromOrder": "UNKNOWN",
+      "agreementParty": "UNKNOWN",
+      "collectionHost": "UNKNOWN"
+    },
+    {
+      "id": "17403544812",
+      "event": "consumer_report",
+      "app": "甜丸APP",
+      "date": "2026-12-15 22:44",
+      "claimedAmountCNY": 475,
+      "claimedChannel": "UNKNOWN",
+      "claimedEvent": "UNKNOWN",
+      "summary": "标题指聊天诱导充值。可见宣传、退款和强迫消费争议分类，发起节点后未见经过。处理中。具体承诺未知。",
+      "url": "https://gd.tousu.sina.com.cn/complaint/view/17403544812/?sld=7fdde2e12d36495a058287717256eb61",
+      "grade": "C",
+      "paymentTime": "UNKNOWN",
+      "actualPayee": "UNKNOWN",
+      "packageFromOrder": "UNKNOWN",
+      "agreementParty": "UNKNOWN",
+      "collectionHost": "UNKNOWN"
+    },
+    {
+      "id": "17395991517",
+      "event": "consumer_report",
+      "app": "甜丸APP",
+      "date": "2026-04-16 09:14",
+      "claimedAmountCNY": 3613,
+      "claimedChannel": "微信支付（自述）",
+      "claimedEvent": "2026-04-16 注册，自述",
+      "summary": "同名应用。个人称为聊天、联系方式及见面而充值，未取得收款商户凭证。",
+      "url": "https://tousu.sina.com.cn/complaint/view/17395991517?sld=30daec0c93dd1874787963b9067223d1",
+      "grade": "C",
+      "paymentTime": "UNKNOWN",
+      "actualPayee": "UNKNOWN",
+      "packageFromOrder": "UNKNOWN",
+      "agreementParty": "UNKNOWN",
+      "collectionHost": "UNKNOWN"
+    },
+    {
+      "id": "17396992257",
+      "event": "consumer_report",
+      "app": "甜丸APP",
+      "date": "2026-05-08 22:58",
+      "claimedAmountCNY": 487,
+      "claimedChannel": "微信渠道（自述）",
+      "claimedEvent": "2026-05-08至09 自述",
+      "summary": "投诉人所称运营方为宿迁时讯网络科技有限公司，退款要求指向源飞网络科技（广州）有限公司。自述区间跨发帖日，不能作逐笔时间或主体依据。",
+      "url": "https://tousu.sina.com.cn/complaint/view/17396992257?sld=89e8953034ef94a40bc0cfeea767e6e2",
+      "grade": "C",
+      "paymentTime": "UNKNOWN",
+      "actualPayee": "UNKNOWN",
+      "packageFromOrder": "UNKNOWN",
+      "agreementParty": "UNKNOWN",
+      "collectionHost": "UNKNOWN"
+    },
+    {
+      "id": "17399002824",
+      "event": "consumer_report",
+      "app": "甜丸APP",
+      "date": "2026-06-25 15:12",
+      "claimedAmountCNY": 3131,
+      "claimedChannel": "UNKNOWN",
+      "claimedEvent": "UNKNOWN",
+      "summary": "标题写有宿迁齐悦网络科技有限公司，分配对象为甜丸APP，未见足以将它与交易或包名相连的证据。",
+      "url": "https://tousu.sina.com.cn/complaint/view/17399002824?sld=7d0f638e525ae176a7c8dfc56f99022a",
+      "grade": "C",
+      "paymentTime": "UNKNOWN",
+      "actualPayee": "UNKNOWN",
+      "packageFromOrder": "UNKNOWN",
+      "agreementParty": "UNKNOWN",
+      "collectionHost": "UNKNOWN"
+    },
+    {
+      "id": "M1",
+      "event": "report",
+      "date": "2026-03-15",
+      "app": "甜丸",
+      "named": "宿迁时讯网络科技有限公司",
+      "summary": "济南时报报道2月同名应用个案，涉及送礼后加联系方式。未给包名，未见交易商户。转载不重复计算。",
+      "url": "https://news.e23.cn/guonei/2026-03-15/2026031500015.html",
+      "grade": "C"
+    },
+    {
+      "id": "G1",
+      "event": "licence",
+      "date": "2026-07-01",
+      "holder": "宿迁泽迈科技有限公司",
+      "permit": "苏B2-20261720",
+      "scope": "仅限互联网信息服务，全国",
+      "summary": "江苏省通信管理局行政许可公示2026年第5批第203项。限当次许可事实。",
+      "url": "https://jsca.miit.gov.cn/ztzl/xzzfhxzcfdxyxxgs/shgs/xzxkgs/art/2026/art_98e8945d02f24df1900e6969e0bdbf27.html",
+      "grade": "A"
+    },
+    {
+      "id": "S1",
+      "event": "version",
+      "date": "2026-11-20",
+      "app": "甜丸-轻松语音社交",
+      "store": "小米",
+      "idAtStore": "1620019",
+      "package": "com.shihao.sweet",
+      "version": "3.0.1",
+      "developer": "源飞网络科技（广州）有限公司",
+      "policyHost": "h5[.]sqqy168[.]com",
+      "summary": "详情页显示维护中。索引旧摘要2.9.5非本次原页。维护状态不代表服务或付款状态。",
+      "url": "https://app.mi.com/details?id=com.shihao.sweet",
+      "grade": "RECORD"
+    },
+    {
+      "id": "S2",
+      "event": "version",
+      "date": "2026-11-30",
+      "app": "甜丸",
+      "store": "360",
+      "idAtStore": "4686211",
+      "package": "UNKNOWN",
+      "version": "3.0.2",
+      "developer": "宿迁泽迈科技有限公司",
+      "policyHost": "h5[.]sqqy168[.]com",
+      "summary": "同名、同版本线索，未见明列包名。不能用作更名、转让证明。",
+      "url": "https://m.app.so.com/detail/index?id=4686211",
+      "grade": "RECORD"
+    },
+    {
+      "id": "S3",
+      "event": "version",
+      "date": "2026-12-04",
+      "app": "甜丸",
+      "store": "应用宝",
+      "package": "com.shihao.sweet",
+      "packageEvidence": "条目URL路径",
+      "version": "3.0.2",
+      "developer": "宿迁泽迈科技有限公司",
+      "operator": "宿迁泽迈科技有限公司",
+      "filingSponsor": "宿迁泽迈科技有限公司",
+      "appFiling": "苏ICP备2026018280号-3A",
+      "policyHost": "h5[.]sqqy168[.]com",
+      "summary": "仅采甜丸详情区。排除下载器开发者和网站页脚的备案号。APP备案未获工信部原记录交叉核实。",
+      "url": "https://sj.qq.com/appdetail/com.shihao.sweet",
+      "grade": "RECORD"
+    },
+    {
+      "id": "T1",
+      "event": "report",
+      "date": "2026-11-25",
+      "app": "他趣",
+      "summary": "IT时报受访者称自2025年3月至2026年10月有累计充值，报道提到后续部分退款。未给出逐笔支付日。另一个化名Y平台的送礼承诺不得合并到本条。",
+      "url": "https://www.thepaper.cn/newsDetail_forward_34550402",
+      "grade": "C"
+    },
+    {
+      "id": "T2",
+      "event": "version",
+      "date": "2026-12-24",
+      "app": "他趣",
+      "store": "应用宝",
+      "package": "com.xingjiabi.shengsheng",
+      "version": "8.7.6.1",
+      "developer": "湖北海豹他趣信息技术有限公司",
+      "operator": "湖北海豹他趣信息技术有限公司",
+      "filingSponsor": "湖北海豹他趣信息技术有限公司",
+      "appFiling": "鄂ICP备17029449号-7A",
+      "policyHost": "market-h5[.]taqu[.]cn",
+      "url": "https://sj.qq.com/appdetail/com.xingjiabi.shengsheng",
+      "grade": "RECORD"
+    },
+    {
+      "id": "T3",
+      "event": "version",
+      "date": "2026-12-25",
+      "app": "他趣-主动就有故事",
+      "store": "小米",
+      "package": "com.xingjiabi.shengsheng",
+      "version": "8.7.6.1",
+      "developer": "湖北海豹他趣信息技术有限公司",
+      "policyHost": "market-h5[.]taqu[.]cn",
+      "url": "https://app.mi.com/details?id=com.xingjiabi.shengsheng",
+      "grade": "RECORD"
+    },
+    {
+      "id": "T4",
+      "event": "offer_observed",
+      "date": "2026-12-27",
+      "app": "他趣",
+      "idAtStore": "539988420",
+      "store": "中国大陆 App Store",
+      "provider": "Hubei Haibao Taqu Entertainment Technology Co., Ltd",
+      "storeDisplayedCompanyCode": "91421300MA49162J2W",
+      "summary": "提供者信息与内购选项同页，可见趣币及会员标价。仅记录列价，未作实际支付验证。",
+      "url": "https://apps.apple.com/cn/app/%E4%BB%96%E8%B6%A3-%E4%B8%BB%E5%8A%A8%E5%B0%B1%E6%9C%89%E6%95%85%E4%BA%8B/id539988420?platform=ipad",
+      "grade": "RECORD"
+    },
+    {
+      "id": "M2",
+      "event": "report",
+      "date": "2026-12-03",
+      "app": "UNKNOWN",
+      "summary": "澎湃新闻引上海警方，交友弹窗后向陌生账户转账，后续线下寄现被拦。只给相对日期。不得把拦下的现金算作已付款或归给具名平台。",
+      "url": "https://www.thepaper.cn/newsDetail_forward_34615251?commTag=true",
+      "grade": "C"
+    },
+    {
+      "id": "M3",
+      "event": "report",
+      "date": "2026-12-08",
+      "app": "UNKNOWN",
+      "summary": "中国青年报报道匿名交友产品聊天奖励、代聊和评论中的充值反映。与本案产品无身份关联。",
+      "url": "https://www.chinanews.com/fz/2026/12-08/10744626.shtml",
+      "grade": "C"
+    }
+  ],
+  "edges": [
+    [
+      "17402534798",
+      "17403544812",
+      "相同投诉分配名称，不确认独立付款人"
+    ],
+    [
+      "17402534798",
+      "S1",
+      "仅应用名称相近，版本记录晚于投诉，不能回填"
+    ],
+    [
+      "17403544812",
+      "S3",
+      "同名候选，缺订单、安装包和版本绑定"
+    ],
+    [
+      "S1",
+      "S3",
+      "相同包标识，不同版本及开发者，同一政策链接主机，无二进制签名证据"
+    ],
+    [
+      "S2",
+      "S3",
+      "同版本号、同开发者及政策链接，缺一侧包名"
+    ],
+    [
+      "G1",
+      "S3",
+      "公司全称一致，不能证明其收取投诉款项"
+    ],
+    [
+      "M1",
+      "17396992257",
+      "同名运营线索，无更名连续凭证"
+    ],
+    [
+      "T1",
+      "T2",
+      "品牌级线索，未核订单"
+    ],
+    [
+      "T2",
+      "T3",
+      "同包版本开发者一致，主机为隐私政策用途"
+    ],
+    [
+      "T3",
+      "T4",
+      "跨系统同品牌，不能推断结算方"
+    ]
+  ],
+  "assessment": {
+    "officialRiskRuling": "UNKNOWN",
+    "officialList": "UNKNOWN",
+    "registrationStatus": "UNKNOWN",
+    "exactPaymentDates": 0,
+    "verifiedPayees": 0,
+    "verifiedBillingHosts": 0,
+    "continuousChargingChains": 0,
+    "verifiedDomainSwitches": 0,
+    "verifiedTransfer": 0,
+    "verifiedImpersonation": 0,
+    "confirmedCollectionByAgent": 0,
+    "newBlocks": 0,
+    "cleared": 0
+  },
+  "exclusions": "搜索引擎多个12月摘要来自滚动聚合页，打开后无法还原独立编号与原始陈述，未计。不同来源重复转载不另计。未下载个人附件。官方工程和商店只做公开层核对，不推断实时可用性。"
+}
