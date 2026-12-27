@@ -1,0 +1,110 @@
+[
+  {
+    "id": "EBJN7",
+    "pre": {
+      "level": "UNKNOWN",
+      "reason": "MISSING",
+      "label": "U",
+      "base": "review",
+      "baselineAlert": false
+    }
+  },
+  {
+    "id": "57M1Q",
+    "pre": {
+      "level": "VERIFY",
+      "reason": "VERIFY_FEE",
+      "at": 2,
+      "label": "R",
+      "base": "stop",
+      "baselineAlert": true
+    }
+  },
+  {
+    "id": "OW2HI",
+    "pre": {
+      "level": "STOP",
+      "reason": "OUTGOING_TEST",
+      "at": 2,
+      "label": "R",
+      "base": "stop",
+      "baselineAlert": true
+    }
+  },
+  {
+    "id": "UE2EH",
+    "pre": {
+      "level": "UNKNOWN",
+      "reason": "MISSING",
+      "label": "U",
+      "base": "caution",
+      "baselineAlert": true
+    }
+  },
+  {
+    "id": "FZCZE",
+    "pre": {
+      "level": "INFO",
+      "reason": "ORIGINAL_ROUTE",
+      "at": 2,
+      "label": "N",
+      "base": "review",
+      "baselineAlert": false
+    }
+  },
+  {
+    "id": "RVBV3",
+    "pre": {
+      "level": "STOP",
+      "reason": "REFUND_ADVANCE",
+      "at": 2,
+      "label": "R",
+      "base": "review",
+      "baselineAlert": false
+    }
+  },
+  {
+    "id": "15RJD",
+    "pre": {
+      "level": "INFO",
+      "reason": "DIRECTED_CHECK",
+      "at": 2,
+      "label": "N",
+      "base": "review",
+      "baselineAlert": false
+    }
+  },
+  {
+    "id": "U3XMQ",
+    "pre": {
+      "level": "STOP",
+      "reason": "REFUND_ADVANCE",
+      "at": 2,
+      "label": "R",
+      "base": "stop",
+      "baselineAlert": true
+    }
+  },
+  {
+    "id": "4YR9B",
+    "pre": {
+      "level": "STOP",
+      "reason": "REFUND_ADVANCE",
+      "at": 2,
+      "label": "R",
+      "base": "caution",
+      "baselineAlert": true
+    }
+  },
+  {
+    "id": "EEDM1",
+    "pre": {
+      "level": "STOP",
+      "reason": "REFUND_ADVANCE",
+      "at": 2,
+      "label": "R",
+      "base": "caution",
+      "baselineAlert": true
+    }
+  }
+]
