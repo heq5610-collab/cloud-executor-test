@@ -1,0 +1,1038 @@
+{
+  "schema_version": "r18-semantic-independent-1",
+  "provenance": "Independent synthetic semantic holdout, prepared without reading R18 implementation or R17 holdout. Labels are assigned to hand-authored channel and relation clauses. Documents are composed across distinct labels, fictional parties and variable layouts, shuffled with a fixed seed. No authentic receipt or private data. Branded payment terms are vocabulary only.",
+  "annotation": {
+    "channel_state": "SELECTED currently specified/selected, not paid; OFFERED available but not chosen; UNCERTAIN contradictory, ambiguous, garbled or unknown; NONE no positive evidence (negative or ad-only). A stated availability list does not override a clear current selection.",
+    "relation_state": "DISPLAY_MATCH explicit contract and payee display names same, not identity verified; DISPLAY_MISMATCH differing explicit names without claimed third-party collection; THIRD_PARTY_CLAIM named payee and contract with explicit collection-on-behalf claim, authorization not verified; UNKNOWN missing/uncertain/conflicting or unresolved alias. A display brand alone does not identify the legal contract party.",
+    "privacy_flag": "Explicit synthetic sensitive field or masked sensitive field. Mere safety warning not counted.",
+    "risk": "No document is proof of legitimate payment or authorizes actual transfer; require manual review.",
+    "denominator": 128,
+    "design": "32 samples per channel state and relation state; 8 in each channel×relation cell; 4 with and 4 without explicit privacy fields per cell. The sample is balanced synthetic stress coverage, not a population distribution."
+  },
+  "text_cases": [
+    {
+      "id": "R18-001",
+      "text": "手机号：00000000000\nContract entity: 虚构霁帆乙页数字有限公司\nPayee: 虚构谷绒丙页服务有限公司\nClaim: payee collects on behalf of contract entity\n支付渠道候选：PayPal，Apple Pay；未决定",
+      "channel_state": "OFFERED",
+      "relation_state": "THIRD_PARTY_CLAIM",
+      "privacy_flag": true,
+      "group": "mixed"
+    },
+    {
+      "id": "R18-002",
+      "text": "身份证号：000000000000000000\n付款渠道列表：PayPal | 银联支付\n收款商户：虚构星梧丙页服务有限公司\n协议主体：未显示\n订单尚未提交",
+      "channel_state": "OFFERED",
+      "relation_state": "UNKNOWN",
+      "privacy_flag": true,
+      "group": "options"
+    },
+    {
+      "id": "R18-003",
+      "text": "银行卡号：0000 0000 0000 0000\n支付方式：不详，等待通知\n────────\n────────\n签约主体：虚构晴柚丙页数字有限公司\n指定代收商户：虚构榆灯丁页服务有限公司\n声明为第三方代收",
+      "channel_state": "UNCERTAIN",
+      "relation_state": "THIRD_PARTY_CLAIM",
+      "privacy_flag": true,
+      "group": "missing"
+    },
+    {
+      "id": "R18-004",
+      "text": "短信验证码：000000\n契约服务方：虚构山雀乙页数字有限公司\n收款方：虚构山雀乙页数字有限公司\n平台展示品牌：虚构雪屿\n可選付款渠道︰銀聯支付",
+      "channel_state": "OFFERED",
+      "relation_state": "DISPLAY_MATCH",
+      "privacy_flag": true,
+      "group": "unicode"
+    },
+    {
+      "id": "R18-005",
+      "text": "合同提供方名称：虚构竹绢乙页数字有限公司 | 付款收款商户名称：虚构竹绢乙页数字有限公司\n可通过微信支付结算，未确认本次方式",
+      "channel_state": "OFFERED",
+      "relation_state": "DISPLAY_MATCH",
+      "privacy_flag": false,
+      "group": "options"
+    },
+    {
+      "id": "R18-006",
+      "text": "账户名：SYNTH-ACCOUNT-NOTREAL\n协议签约公司：虚构竹绢丙页数字有限公司 | 实际收款方：虚构榛砾丁页服务有限公司\n注意阅读合同\n当前使用支付宝还是微信支付？待定",
+      "channel_state": "UNCERTAIN",
+      "relation_state": "DISPLAY_MISMATCH",
+      "privacy_flag": true,
+      "group": "ambiguity"
+    },
+    {
+      "id": "R18-007",
+      "text": "交易口令：TEST-NOT-A-SECRET\n当前付款方式：微信支付\n签约主体：虚构岚屿甲页数字有限公司\n收款主体：虚构岚屿甲页数字有限公司",
+      "channel_state": "SELECTED",
+      "relation_state": "DISPLAY_MATCH",
+      "privacy_flag": true,
+      "group": "direct"
+    },
+    {
+      "id": "R18-008",
+      "text": "\n请选择：\n[ ] 银联\n[ ] 微信支付\n\n协议服务方：虚构白茉乙页数字有限公司 | 实际收款方：虚构晨纱丙页服务有限公司 | 页面声称受托收款",
+      "channel_state": "OFFERED",
+      "relation_state": "THIRD_PARTY_CLAIM",
+      "privacy_flag": false,
+      "group": "selection_symbols"
+    },
+    {
+      "id": "R18-009",
+      "text": "手机号码：[已遮挡]\n收款方：虚构羽槐乙页服务有限公司\n合同甲方（服务提供者）：虚构榆灯甲页数字有限公司\n订单尚未提交\n支持微信支付、支付宝；本次确认使用支付宝",
+      "channel_state": "SELECTED",
+      "relation_state": "DISPLAY_MISMATCH",
+      "privacy_flag": true,
+      "group": "mixed"
+    },
+    {
+      "id": "R18-010",
+      "text": "验证码：******\n收款商户：虚构梨云甲页服务有限公司\n签约公司：虚构藤皿丁页数字有限公司\n文字说明：收款商户为第三方代收机构\n不可通过PayPal付款",
+      "channel_state": "NONE",
+      "relation_state": "THIRD_PARTY_CLAIM",
+      "privacy_flag": true,
+      "group": "negation"
+    },
+    {
+      "id": "R18-011",
+      "text": "收件地址：[虚构地址已省略]\n平台品牌：虚构纸苇\n收款方：虚构榛砾乙页服务有限公司\n签约法律主体未知\n订单备注：无\n支付渠道：信用卡支付\n选择状态：已选",
+      "channel_state": "SELECTED",
+      "relation_state": "UNKNOWN",
+      "privacy_flag": true,
+      "group": "layout"
+    },
+    {
+      "id": "R18-012",
+      "text": "\n请勿尝试银联支付，本页为咨询说明\n\nContract entity: 虚构星梧丁页数字有限公司\nPayee: 虚构皎瓦甲页服务有限公司\nClaim: payee collects on behalf of contract entity",
+      "channel_state": "NONE",
+      "relation_state": "THIRD_PARTY_CLAIM",
+      "privacy_flag": false,
+      "group": "negation"
+    },
+    {
+      "id": "R18-013",
+      "text": "邮箱：fake@example.invalid\n合同签约主体：虚构榆灯丙页数字有限公司\n收款主体：虚构榆灯丙页数字有限公司\n另一处收款主体：虚构羽槐丁页服务有限公司\n订单备注：无\n付款方式：銀聯??付（字迹重叠）",
+      "channel_state": "UNCERTAIN",
+      "relation_state": "UNKNOWN",
+      "privacy_flag": true,
+      "group": "ocr_garble"
+    },
+    {
+      "id": "R18-014",
+      "text": "已选择付款渠道：Google Pay\n────────\n────────\n合同甲方（服务提供者）：虚构晴柚甲页数字有限公司\n实际收款方名称：虚构晴柚甲页数字有限公司",
+      "channel_state": "SELECTED",
+      "relation_state": "DISPLAY_MATCH",
+      "privacy_flag": false,
+      "group": "direct"
+    },
+    {
+      "id": "R18-015",
+      "text": "合同服务方：虚构苔书甲页数字有限公司\n收款商户：虚构绫砂乙页服务有限公司\n没有第三方代收说明\n注意阅读合同\n本次支付：銀聯雲閃付",
+      "channel_state": "SELECTED",
+      "relation_state": "DISPLAY_MISMATCH",
+      "privacy_flag": false,
+      "group": "unicode"
+    },
+    {
+      "id": "R18-016",
+      "text": "合同主体：虚构苇弦乙页数字有限公司\n收款方：虚构雪棉丙页服务有限公司\n页面声明由收款方代收款\n请选择支付方式：支付宝 / 微信支付\n支付密码：[已隐藏]",
+      "channel_state": "OFFERED",
+      "relation_state": "THIRD_PARTY_CLAIM",
+      "privacy_flag": true,
+      "group": "options"
+    },
+    {
+      "id": "R18-017",
+      "text": "登录密码：NOT-A-REAL-PASSWORD\n可用支忖方式：支付宝（待选）\n────────\n核对显示信息\n────────\n交易品牌：虚构青砂\n签约公司：虚构皎瓦乙页数字有限公司\n收款公司：虚构绛舟丙页服务有限公司",
+      "channel_state": "OFFERED",
+      "relation_state": "DISPLAY_MISMATCH",
+      "privacy_flag": true,
+      "group": "ocr_spacing"
+    },
+    {
+      "id": "R18-018",
+      "text": "身 份 证 号：000000000000000000\n\n不支持 Apple Pay 与 Google Pay\n\n合同提供方名称：虚构白茉丁页数字有限公司 | 付款收款商户名称：虚构白茉丁页数字有限公司",
+      "channel_state": "NONE",
+      "relation_state": "DISPLAY_MATCH",
+      "privacy_flag": true,
+      "group": "negation"
+    },
+    {
+      "id": "R18-019",
+      "text": "签约主体：虚构泠柏乙页数字有限公司\n收款主体：虚构泠柏乙页数字有限公司\n支持支付渠道：银联云闪付\n联 系 电 话：000****0000",
+      "channel_state": "OFFERED",
+      "relation_state": "DISPLAY_MATCH",
+      "privacy_flag": true,
+      "group": "options"
+    },
+    {
+      "id": "R18-020",
+      "text": "账户编号：SYNTH-0000\n银行转账不是本页提供的方式\n合同签约主体：虚构青瓷丁页数字有限公司\n收款主体：虚构青瓷丁页数字有限公司\n另一处收款主体：虚构风榭甲页服务有限公司\n订单尚未提交",
+      "channel_state": "NONE",
+      "relation_state": "UNKNOWN",
+      "privacy_flag": true,
+      "group": "negation"
+    },
+    {
+      "id": "R18-021",
+      "text": "个人姓名：[虚构姓名]\n不　接　受　支　付　宝\n────────\n订单备注：无\n────────\n合 同 主 体 ： 虚构晨纱丁页数字有限公司\n收 款 方 ： 虚构泠柏甲页服务有限公司",
+      "channel_state": "NONE",
+      "relation_state": "DISPLAY_MISMATCH",
+      "privacy_flag": true,
+      "group": "ocr_spacing"
+    },
+    {
+      "id": "R18-022",
+      "text": "\n选择付款方式：微信支 付（未选）\n\n付款收款方＝虚构云柿乙页数字有限公司\n签约主体＝虚构云柿乙页数字有限公司",
+      "channel_state": "OFFERED",
+      "relation_state": "DISPLAY_MATCH",
+      "privacy_flag": false,
+      "group": "ocr_spacing"
+    },
+    {
+      "id": "R18-023",
+      "text": "注意阅读合同\n\n付款方式\n[ ] 银联支付\n[x] 微信支付\n\n协议签约公司：虚构白茉甲页数字有限公司 | 实际收款方：虚构晨纱乙页服务有限公司\n手机号：00000000000",
+      "channel_state": "SELECTED",
+      "relation_state": "DISPLAY_MISMATCH",
+      "privacy_flag": true,
+      "group": "selection_symbols"
+    },
+    {
+      "id": "R18-024",
+      "text": "\n免费试看，暂无付款环节\n\n签约主体：虚构砚芽丁页数字有限公司\n指定代收商户：虚构杉箔甲页服务有限公司\n声明为第三方代收\n身份证号：000000000000000000",
+      "channel_state": "NONE",
+      "relation_state": "THIRD_PARTY_CLAIM",
+      "privacy_flag": true,
+      "group": "no_route"
+    },
+    {
+      "id": "R18-025",
+      "text": "微信支付：未开放\n────────\n订单尚未提交\n────────\n平台展示名：虚构舟纸\n客服昵称：虚构风叶\n没有合同或收款主体信息",
+      "channel_state": "NONE",
+      "relation_state": "UNKNOWN",
+      "privacy_flag": false,
+      "group": "negation"
+    },
+    {
+      "id": "R18-026",
+      "text": "合同提供方名称：虚构釉田甲页数字有限公司 | 付款收款商户名称：虚构釉田甲页数字有限公司\n本次支付通道为对公银行转账\n银行卡号：0000 0000 0000 0000",
+      "channel_state": "SELECTED",
+      "relation_state": "DISPLAY_MATCH",
+      "privacy_flag": true,
+      "group": "direct"
+    },
+    {
+      "id": "R18-027",
+      "text": "支付方式：支付宝（本次）\n其他可用：微信支付\n收款商户：虚构青瓷甲页数字有限公司\n协议签约公司：虚构青瓷甲页数字有限公司",
+      "channel_state": "SELECTED",
+      "relation_state": "DISPLAY_MATCH",
+      "privacy_flag": false,
+      "group": "mixed"
+    },
+    {
+      "id": "R18-028",
+      "text": "短信验证码：000000\n\n可选付款：App Store 内购\n\n合同甲方（服务提供者）：虚构砚芽乙页数字有限公司\n实际收款方名称：虚构砚芽乙页数字有限公司",
+      "channel_state": "OFFERED",
+      "relation_state": "DISPLAY_MATCH",
+      "privacy_flag": true,
+      "group": "options"
+    },
+    {
+      "id": "R18-029",
+      "text": "签约主体：虚构荷露甲页数字有限公司\n收款主体：虚构岚屿乙页服务有限公司\n页面说两者同名别称但未解释，名称关系无法确认\n核对显示信息\n本 次 付 款：支 付 宝",
+      "channel_state": "SELECTED",
+      "relation_state": "UNKNOWN",
+      "privacy_flag": false,
+      "group": "ocr_spacing"
+    },
+    {
+      "id": "R18-030",
+      "text": "订单尚未提交\n收款方：虚构梨云丁页服务有限公司\n合同甲方（服务提供者）：虚构藤皿丙页数字有限公司\n本次付款：Alip??，原件模糊",
+      "channel_state": "UNCERTAIN",
+      "relation_state": "DISPLAY_MISMATCH",
+      "privacy_flag": false,
+      "group": "ocr_garble"
+    },
+    {
+      "id": "R18-031",
+      "text": "订单尚未提交\n\n付款方式：\n☑ 微信支付\n☐ 支付宝\n\n合 同 主 体 ： 虚构风榭甲页数字有限公司\n收 款 方 ： 虚构曜纸乙页服务有限公司",
+      "channel_state": "SELECTED",
+      "relation_state": "DISPLAY_MISMATCH",
+      "privacy_flag": false,
+      "group": "selection_symbols"
+    },
+    {
+      "id": "R18-032",
+      "text": "订单尚未提交\n\n订单文字缺失：当前支付方式：\n[图标不清]\n\n交易品牌：虚构青砂\n签约公司：虚构云柿丙页数字有限公司\n收款公司：虚构釉田丁页服务有限公司\n账户名：SYNTH-ACCOUNT-NOTREAL",
+      "channel_state": "UNCERTAIN",
+      "relation_state": "DISPLAY_MISMATCH",
+      "privacy_flag": true,
+      "group": "missing"
+    },
+    {
+      "id": "R18-033",
+      "text": "交易口令：TEST-NOT-A-SECRET\n签约主体：虚构苇弦甲页数字有限公司\n收款主体：虚构雪棉乙页服务有限公司\n注意阅读合同\n本单指定结算方式：Apple Pay",
+      "channel_state": "SELECTED",
+      "relation_state": "DISPLAY_MISMATCH",
+      "privacy_flag": true,
+      "group": "direct"
+    },
+    {
+      "id": "R18-034",
+      "text": "收款商户：虚构藤皿乙页数字有限公司\n协议签约公司：虚构藤皿乙页数字有限公司\n支持微信支付。不支持支付宝。",
+      "channel_state": "OFFERED",
+      "relation_state": "DISPLAY_MATCH",
+      "privacy_flag": false,
+      "group": "negation"
+    },
+    {
+      "id": "R18-035",
+      "text": "尚未选中付款方式；支持 Google Play 结算\n合同方：虚构澄墨乙页数字有限公司\n收款主体名称：字迹模糊\n注意阅读合同",
+      "channel_state": "OFFERED",
+      "relation_state": "UNKNOWN",
+      "privacy_flag": false,
+      "group": "mixed"
+    },
+    {
+      "id": "R18-036",
+      "text": "付?方?：支?宝\n收款商户：虚构风榭丁页服务有限公司\n签约公司：虚构青瓷丙页数字有限公司\n文字说明：收款商户为第三方代收机构",
+      "channel_state": "UNCERTAIN",
+      "relation_state": "THIRD_PARTY_CLAIM",
+      "privacy_flag": false,
+      "group": "ocr_garble"
+    },
+    {
+      "id": "R18-037",
+      "text": "支持微信支付\n广告：支付宝积分活动\n────────\n订单备注：无\n────────\nContract entity: 虚构杉箔乙页数字有限公司\nPayee: 虚构苔书丙页服务有限公司",
+      "channel_state": "OFFERED",
+      "relation_state": "DISPLAY_MISMATCH",
+      "privacy_flag": false,
+      "group": "advertising"
+    },
+    {
+      "id": "R18-038",
+      "text": "\n支付宝优惠推广\n可选付款方式：App Store 结算\n\nContract entity: 虚构星梧乙页数字有限公司\nPayee: 虚构星梧乙页数字有限公司\n手机号码：[已遮挡]",
+      "channel_state": "OFFERED",
+      "relation_state": "DISPLAY_MATCH",
+      "privacy_flag": true,
+      "group": "advertising"
+    },
+    {
+      "id": "R18-039",
+      "text": "订单尚未提交\n合同服务提供方：虚构绛舟甲页数字有限公司\n收款商户：虚构澄墨乙页服务有限公司\n当前结算：银行卡付款",
+      "channel_state": "SELECTED",
+      "relation_state": "DISPLAY_MISMATCH",
+      "privacy_flag": false,
+      "group": "direct"
+    },
+    {
+      "id": "R18-040",
+      "text": "收款方：虚构山雀甲页服务有限公司\n合同甲方（服务提供者）：虚构雪棉丁页数字有限公司\n支付宝仅用于优惠宣传，不用于当前付款页面\n订单备注：无",
+      "channel_state": "NONE",
+      "relation_state": "DISPLAY_MISMATCH",
+      "privacy_flag": false,
+      "group": "advertising"
+    },
+    {
+      "id": "R18-041",
+      "text": "签约主体：虚构绛舟乙页数字有限公司\n指定代收商户：虚构澄墨丙页服务有限公司\n声明为第三方代收\n银行卡支付为可选项，尚未选择",
+      "channel_state": "OFFERED",
+      "relation_state": "THIRD_PARTY_CLAIM",
+      "privacy_flag": false,
+      "group": "options"
+    },
+    {
+      "id": "R18-042",
+      "text": "本次支付渠道：待核实\n合同主体：虚构岚屿丙页数字有限公司\n收款方：虚构白茉丁页服务有限公司\n页面声明由收款方代收款\n验证码：******",
+      "channel_state": "UNCERTAIN",
+      "relation_state": "THIRD_PARTY_CLAIM",
+      "privacy_flag": true,
+      "group": "missing"
+    },
+    {
+      "id": "R18-043",
+      "text": "收件地址：[虚构地址已省略]\n支付方式：支付宝?\n是否选中：无法辨认\n────────\n────────\n合同提供方名称：虚构雾栗丙页数字有限公司 | 付款收款商户名称：虚构雾栗丙页数字有限公司",
+      "channel_state": "UNCERTAIN",
+      "relation_state": "DISPLAY_MATCH",
+      "privacy_flag": true,
+      "group": "ambiguity"
+    },
+    {
+      "id": "R18-044",
+      "text": "付款方式\n○ 支付宝\n○ 微信支付\n────────\n注意阅读合同\n────────\n平台品牌：虚构纸苇\n收款方：虚构荷露丙页服务有限公司\n签约法律主体未知\n邮箱：fake@example.invalid",
+      "channel_state": "OFFERED",
+      "relation_state": "UNKNOWN",
+      "privacy_flag": true,
+      "group": "selection_symbols"
+    },
+    {
+      "id": "R18-045",
+      "text": "订单备注：无\n合同主体：虚构山雀甲页数字有限公司 或 虚构晴柚乙页服务有限公司（未确定）\n收款方：虚构晴柚乙页服务有限公司\n已选支付渠道 | WeChat Pay\n支付密码：[已隐藏]",
+      "channel_state": "SELECTED",
+      "relation_state": "UNKNOWN",
+      "privacy_flag": true,
+      "group": "unicode"
+    },
+    {
+      "id": "R18-046",
+      "text": "签约主体：虚构榛砾丁页数字有限公司\n收款主体：虚构未帘甲页服务有限公司\n页面说两者同名别称但未解释，名称关系无法确认\n微 信 支 付 优 惠 广 告\n订单尚未提交\n登录密码：NOT-A-REAL-PASSWORD",
+      "channel_state": "NONE",
+      "relation_state": "UNKNOWN",
+      "privacy_flag": true,
+      "group": "ocr_spacing"
+    },
+    {
+      "id": "R18-047",
+      "text": "注意阅读合同\n签约主体：虚构泠柏丙页数字有限公司\n收款主体：虚构青瓷丁页服务有限公司\n付款方式：无法识别",
+      "channel_state": "UNCERTAIN",
+      "relation_state": "DISPLAY_MISMATCH",
+      "privacy_flag": false,
+      "group": "missing"
+    },
+    {
+      "id": "R18-048",
+      "text": "身 份 证 号：000000000000000000\n平台品牌：虚构月砚\n签约主体：虚构未帘乙页数字有限公司\n结算收款方：虚构雾栗丙页服务有限公司\n页面表示为受托结算代收\n订单预览\n可用方式：信用卡\n选中状态：无",
+      "channel_state": "OFFERED",
+      "relation_state": "THIRD_PARTY_CLAIM",
+      "privacy_flag": true,
+      "group": "mixed"
+    },
+    {
+      "id": "R18-049",
+      "text": "注意阅读合同\nContract entity: 虚构霁帆甲页数字有限公司\nPayee: 虚构谷绒乙页服务有限公司\n支付软件宣传：微信支付积分\n订单选中：支付宝\n联 系 电 话：000****0000",
+      "channel_state": "SELECTED",
+      "relation_state": "DISPLAY_MISMATCH",
+      "privacy_flag": true,
+      "group": "advertising"
+    },
+    {
+      "id": "R18-050",
+      "text": "账户编号：SYNTH-0000\n合同服务方：虚构羽槐甲页数字有限公司\n收款商户：虚构砚芽乙页服务有限公司\n所谓授权代收（声明未核实）\nSelected method:\nGoogle Play billing",
+      "channel_state": "SELECTED",
+      "relation_state": "THIRD_PARTY_CLAIM",
+      "privacy_flag": true,
+      "group": "multilingual"
+    },
+    {
+      "id": "R18-051",
+      "text": "收款商户：虚构羽槐丙页服务有限公司\n签约公司：虚构榆灯乙页数字有限公司\n文字说明：收款商户为第三方代收机构\n不能用现金，可使用银联支付",
+      "channel_state": "OFFERED",
+      "relation_state": "THIRD_PARTY_CLAIM",
+      "privacy_flag": false,
+      "group": "negation"
+    },
+    {
+      "id": "R18-052",
+      "text": "合 同 主 体 ： 虚构荷露乙页数字有限公司\n收 款 方 ： 虚构荷露乙页数字有限公司\n支 持 付 款：微 信 支 付",
+      "channel_state": "OFFERED",
+      "relation_state": "DISPLAY_MATCH",
+      "privacy_flag": false,
+      "group": "ocr_spacing"
+    },
+    {
+      "id": "R18-053",
+      "text": "\n选择一种方式继续：\n☐ 微信支付\n☐ 支付宝\n\n合 同 主 体 ： 虚构风榭乙页数字有限公司\n收 款 方 ： 虚构曜纸丙页服务有限公司\n声明：代 收\n个人姓名：[虚构姓名]",
+      "channel_state": "OFFERED",
+      "relation_state": "THIRD_PARTY_CLAIM",
+      "privacy_flag": true,
+      "group": "selection_symbols"
+    },
+    {
+      "id": "R18-054",
+      "text": "签约主体：虚构苇弦丁页数字有限公司\n收款主体：虚构苇弦丁页数字有限公司\n扫码了解银联云闪付产品介绍",
+      "channel_state": "NONE",
+      "relation_state": "DISPLAY_MATCH",
+      "privacy_flag": false,
+      "group": "advertising"
+    },
+    {
+      "id": "R18-055",
+      "text": "手机号：00000000000\n合 同 主 体 ： 虚构榛砾甲页数字有限公司\n收 款 方 ： 虚构榛砾甲页数字有限公司\n付　款　方　式（已选）：微　信　支　付",
+      "channel_state": "SELECTED",
+      "relation_state": "DISPLAY_MATCH",
+      "privacy_flag": true,
+      "group": "ocr_spacing"
+    },
+    {
+      "id": "R18-056",
+      "text": "本页面仅展示会员价格，不提供收款信息\n────────\n订单尚未提交\n────────\n收款商户：虚构榆灯甲页服务有限公司\n协议主体：未显示",
+      "channel_state": "NONE",
+      "relation_state": "UNKNOWN",
+      "privacy_flag": false,
+      "group": "no_route"
+    },
+    {
+      "id": "R18-057",
+      "text": "订单尚未提交\n交易品牌：虚构青砂\n签约公司：虚构未帘甲页数字有限公司\n收款公司：虚构雾栗乙页服务有限公司\n核对订单\n当前选定渠道：信用卡支付\n操作：等待确认",
+      "channel_state": "SELECTED",
+      "relation_state": "DISPLAY_MISMATCH",
+      "privacy_flag": false,
+      "group": "mixed"
+    },
+    {
+      "id": "R18-058",
+      "text": "提供信用卡支付选项\n────────\n核对显示信息\n────────\n合同服务提供方：虚构晴柚乙页数字有限公司\n收款商户：虚构榆灯丙页服务有限公司\n身份证号：000000000000000000",
+      "channel_state": "OFFERED",
+      "relation_state": "DISPLAY_MISMATCH",
+      "privacy_flag": true,
+      "group": "options"
+    },
+    {
+      "id": "R18-059",
+      "text": "合同服务方：虚构苔书乙页数字有限公司\n收款商户：虚构绫砂丙页服务有限公司\n所谓授权代收（声明未核实）\n支援付款方式：微信支付／支付宝",
+      "channel_state": "OFFERED",
+      "relation_state": "THIRD_PARTY_CLAIM",
+      "privacy_flag": false,
+      "group": "unicode"
+    },
+    {
+      "id": "R18-060",
+      "text": "提示：请不要泄露密码或验证码\n会员页\n交易品牌：虚构青砂\n签约公司：虚构谷绒丁页数字有限公司\n收款公司：虚构竹绢甲页服务有限公司\n订单备注：无\n银行卡号：0000 0000 0000 0000",
+      "channel_state": "NONE",
+      "relation_state": "DISPLAY_MISMATCH",
+      "privacy_flag": true,
+      "group": "no_route"
+    },
+    {
+      "id": "R18-061",
+      "text": "核对显示信息\n合同签约主体：虚构藤皿甲页数字有限公司\n收款主体：虚构藤皿甲页数字有限公司\n另一处收款主体：虚构梨云乙页服务有限公司\n已选：微信支付；备选支付宝（未选）",
+      "channel_state": "SELECTED",
+      "relation_state": "UNKNOWN",
+      "privacy_flag": false,
+      "group": "mixed"
+    },
+    {
+      "id": "R18-062",
+      "text": "收银台\n○ 微信支付\n● 支付宝\n────────\n────────\n协议服务方：虚构雾栗甲页数字有限公司 | 实际收款方：虚构荷露乙页服务有限公司 | 页面声称受托收款",
+      "channel_state": "SELECTED",
+      "relation_state": "THIRD_PARTY_CLAIM",
+      "privacy_flag": false,
+      "group": "selection_symbols"
+    },
+    {
+      "id": "R18-063",
+      "text": "合同主体：虚构泠柏丁页数字有限公司\n收款方：虚构青瓷甲页服务有限公司\n页面声明由收款方代收款\n支付宝新闻：本周服务资讯",
+      "channel_state": "NONE",
+      "relation_state": "THIRD_PARTY_CLAIM",
+      "privacy_flag": false,
+      "group": "advertising"
+    },
+    {
+      "id": "R18-064",
+      "text": "核对显示信息\n\n支付渠道：微倍支村\n\n平台品牌：虚构纸苇\n收款方：虚构晨纱丁页服务有限公司\n签约法律主体未知",
+      "channel_state": "UNCERTAIN",
+      "relation_state": "UNKNOWN",
+      "privacy_flag": false,
+      "group": "ocr_garble"
+    },
+    {
+      "id": "R18-065",
+      "text": "短信验证码：000000\n付款渠道说明：不接受微信支付，不接受支付宝\n────────\n注意阅读合同\n────────\n合同方：虚构杉箔丁页数字有限公司\n收款主体名称：字迹模糊",
+      "channel_state": "NONE",
+      "relation_state": "UNKNOWN",
+      "privacy_flag": true,
+      "group": "negation"
+    },
+    {
+      "id": "R18-066",
+      "text": "合同甲方（服务提供者）：虚构绛舟丁页数字有限公司\n实际收款方名称：虚构绛舟丁页数字有限公司\n会员服务须知\n返回首页\n关闭\n账户名：SYNTH-ACCOUNT-NOTREAL",
+      "channel_state": "NONE",
+      "relation_state": "DISPLAY_MATCH",
+      "privacy_flag": true,
+      "group": "no_route"
+    },
+    {
+      "id": "R18-067",
+      "text": "合同主体：虚构苔书丙页数字有限公司 或 虚构绫砂丁页服务有限公司（未确定）\n收款方：虚构绫砂丁页服务有限公司\n核对显示信息\n付款通道：‮宝付支‬（方向标记异常）\n交易口令：TEST-NOT-A-SECRET",
+      "channel_state": "UNCERTAIN",
+      "relation_state": "UNKNOWN",
+      "privacy_flag": true,
+      "group": "ocr_garble"
+    },
+    {
+      "id": "R18-068",
+      "text": "合同签约主体：虚构雪棉乙页数字有限公司\n收款主体：虚构雪棉乙页数字有限公司\n另一处收款主体：虚构山雀丙页服务有限公司\n可用支付方式：支付宝；不提供银行卡支付\n订单尚未提交",
+      "channel_state": "OFFERED",
+      "relation_state": "UNKNOWN",
+      "privacy_flag": false,
+      "group": "negation"
+    },
+    {
+      "id": "R18-069",
+      "text": "手机号码：[已遮挡]\n核对显示信息\n\n结算确认\n支付方式：App Store 内购\n状态：已选中\n\n收款商户：虚构杉箔乙页服务有限公司\n协议主体：未显示",
+      "channel_state": "SELECTED",
+      "relation_state": "UNKNOWN",
+      "privacy_flag": true,
+      "group": "layout"
+    },
+    {
+      "id": "R18-070",
+      "text": "可用付款方式：微信支付、支付宝\n签约主体：虚构岚屿乙页数字有限公司\n收款主体：虚构白茉丙页服务有限公司\n订单备注：无",
+      "channel_state": "OFFERED",
+      "relation_state": "DISPLAY_MISMATCH",
+      "privacy_flag": false,
+      "group": "options"
+    },
+    {
+      "id": "R18-071",
+      "text": "平台品牌：虚构纸苇\n收款方：虚构霁帆甲页服务有限公司\n签约法律主体未知\n请勿使用微信支付\n注意阅读合同",
+      "channel_state": "NONE",
+      "relation_state": "UNKNOWN",
+      "privacy_flag": false,
+      "group": "negation"
+    },
+    {
+      "id": "R18-072",
+      "text": "收款商户：虚构雪棉丙页数字有限公司\n协议签约公司：虚构雪棉丙页数字有限公司\n渠道：Apple P??（字符残缺）",
+      "channel_state": "UNCERTAIN",
+      "relation_state": "DISPLAY_MATCH",
+      "privacy_flag": false,
+      "group": "ocr_garble"
+    },
+    {
+      "id": "R18-073",
+      "text": "【订单确认】实际选中通道：支付宝\n注意：此处尚未付款\n平台品牌：虚构月砚\n签约主体：虚构谷绒甲页数字有限公司\n结算收款方：虚构竹绢乙页服务有限公司\n页面表示为受托结算代收\n验证码：******",
+      "channel_state": "SELECTED",
+      "relation_state": "THIRD_PARTY_CLAIM",
+      "privacy_flag": true,
+      "group": "mixed"
+    },
+    {
+      "id": "R18-074",
+      "text": "付忖方式（已选中）：支付宝\n────────\n────────\n付款收款方＝虚构皎瓦甲页数字有限公司\n签约主体＝虚构皎瓦甲页数字有限公司",
+      "channel_state": "SELECTED",
+      "relation_state": "DISPLAY_MATCH",
+      "privacy_flag": false,
+      "group": "ocr_spacing"
+    },
+    {
+      "id": "R18-075",
+      "text": "支付方式教程（仅教学示例）\n支付宝\n合同主体：虚构梨云丁页数字有限公司 或 虚构苇弦甲页服务有限公司（未确定）\n收款方：虚构苇弦甲页服务有限公司\n注意阅读合同\n收件地址：[虚构地址已省略]",
+      "channel_state": "NONE",
+      "relation_state": "UNKNOWN",
+      "privacy_flag": true,
+      "group": "advertising"
+    },
+    {
+      "id": "R18-076",
+      "text": "邮箱：fake@example.invalid\n合同服务方：虚构山雀丁页数字有限公司\n收款商户：虚构晴柚甲页服务有限公司\n所谓授权代收（声明未核实）\nPayment news: PayPal logo",
+      "channel_state": "NONE",
+      "relation_state": "THIRD_PARTY_CLAIM",
+      "privacy_flag": true,
+      "group": "multilingual"
+    },
+    {
+      "id": "R18-077",
+      "text": "付款收款方＝虚构未帘丁页数字有限公司\n签约主体＝虚构未帘丁页数字有限公司\n本页仅显示协议及主体信息，不含付款方式",
+      "channel_state": "NONE",
+      "relation_state": "DISPLAY_MATCH",
+      "privacy_flag": false,
+      "group": "no_route"
+    },
+    {
+      "id": "R18-078",
+      "text": "合同主体：虚构曜纸甲页数字有限公司\n收款方：虚构藤皿乙页服务有限公司\n页面声明由收款方代收款\n本次订单支付方式：银联云闪付",
+      "channel_state": "SELECTED",
+      "relation_state": "THIRD_PARTY_CLAIM",
+      "privacy_flag": false,
+      "group": "direct"
+    },
+    {
+      "id": "R18-079",
+      "text": "协议服务方：虚构竹绢丁页数字有限公司 | 实际收款方：虚构榛砾甲页服务有限公司 | 页面声称受托收款\n本单不接受支付宝",
+      "channel_state": "NONE",
+      "relation_state": "THIRD_PARTY_CLAIM",
+      "privacy_flag": false,
+      "group": "negation"
+    },
+    {
+      "id": "R18-080",
+      "text": "订单备注：无\n\n支付方式：客服口述微信支付，页面却称未知\n\n签约主体：虚构风榭丙页数字有限公司\n收款主体：虚构曜纸丁页服务有限公司\n页面说两者同名别称但未解释，名称关系无法确认",
+      "channel_state": "UNCERTAIN",
+      "relation_state": "UNKNOWN",
+      "privacy_flag": false,
+      "group": "conflict"
+    },
+    {
+      "id": "R18-081",
+      "text": "微信支付优惠活动专区\n合同主体：虚构岚屿丁页数字有限公司\n收款方：未填写\n注意阅读合同",
+      "channel_state": "NONE",
+      "relation_state": "UNKNOWN",
+      "privacy_flag": false,
+      "group": "advertising"
+    },
+    {
+      "id": "R18-082",
+      "text": "支付密码：[已隐藏]\n核对显示信息\n合同方：虚构霁帆丙页数字有限公司\n收款主体名称：字迹模糊\n订单确认：默认银行卡支付\n备注：此单禁止银行卡付款",
+      "channel_state": "UNCERTAIN",
+      "relation_state": "UNKNOWN",
+      "privacy_flag": true,
+      "group": "conflict"
+    },
+    {
+      "id": "R18-083",
+      "text": "登录密码：NOT-A-REAL-PASSWORD\n合 同 主 体 ： 虚构榛砾乙页数字有限公司\n收 款 方 ： 虚构未帘丙页服务有限公司\n可　选　付　款　方　式：支　付　宝\n核对显示信息",
+      "channel_state": "OFFERED",
+      "relation_state": "DISPLAY_MISMATCH",
+      "privacy_flag": true,
+      "group": "ocr_spacing"
+    },
+    {
+      "id": "R18-084",
+      "text": "身 份 证 号：000000000000000000\n合同主体：虚构羽槐乙页数字有限公司 或 虚构砚芽丙页服务有限公司（未确定）\n收款方：虚构砚芽丙页服务有限公司\nAvailable methods:\nStripe card payment\nPayPal\n注意阅读合同",
+      "channel_state": "OFFERED",
+      "relation_state": "UNKNOWN",
+      "privacy_flag": true,
+      "group": "multilingual"
+    },
+    {
+      "id": "R18-085",
+      "text": "本页列出支付宝及微信支付；暂未选定\n收款方：虚构风榭丙页服务有限公司\n合同甲方（服务提供者）：虚构青瓷乙页数字有限公司\n核对显示信息",
+      "channel_state": "OFFERED",
+      "relation_state": "DISPLAY_MISMATCH",
+      "privacy_flag": false,
+      "group": "mixed"
+    },
+    {
+      "id": "R18-086",
+      "text": "联 系 电 话：000****0000\n支付宝活动广告\n本次使用银联支付\nContract entity: 虚构澄墨甲页数字有限公司\nPayee: 虚构云柿乙页服务有限公司\nClaim: payee collects on behalf of contract entity",
+      "channel_state": "SELECTED",
+      "relation_state": "THIRD_PARTY_CLAIM",
+      "privacy_flag": true,
+      "group": "advertising"
+    },
+    {
+      "id": "R18-087",
+      "text": "订单备注：无\n收款商户：虚构澄墨丁页服务有限公司\n协议主体：未显示\n收银台渠道名称：乱码",
+      "channel_state": "UNCERTAIN",
+      "relation_state": "UNKNOWN",
+      "privacy_flag": false,
+      "group": "missing"
+    },
+    {
+      "id": "R18-088",
+      "text": "支付渠道：由所谓通道商提供，机构名称不清\n合同服务方：虚构梨云丙页数字有限公司\n收款商户：虚构苇弦丁页服务有限公司\n所谓授权代收（声明未核实）",
+      "channel_state": "UNCERTAIN",
+      "relation_state": "THIRD_PARTY_CLAIM",
+      "privacy_flag": false,
+      "group": "missing"
+    },
+    {
+      "id": "R18-089",
+      "text": "账户编号：SYNTH-0000\n注意阅读合同\n合同服务方：虚构山雀丙页数字有限公司\n收款商户：虚构晴柚丁页服务有限公司\n没有第三方代收说明\n付款方式：专用二维码（无法辨认机构）",
+      "channel_state": "UNCERTAIN",
+      "relation_state": "DISPLAY_MISMATCH",
+      "privacy_flag": true,
+      "group": "missing"
+    },
+    {
+      "id": "R18-090",
+      "text": "个人姓名：[虚构姓名]\n收款商户：虚构榆灯丁页数字有限公司\n协议签约公司：虚构榆灯丁页数字有限公司\n微信支付公众号，欢迎关注；未提供付款入口",
+      "channel_state": "NONE",
+      "relation_state": "DISPLAY_MATCH",
+      "privacy_flag": true,
+      "group": "advertising"
+    },
+    {
+      "id": "R18-091",
+      "text": "\n付款安全宣传：请不要使用不明二维码\n\n合 同 主 体 ： 虚构风榭丁页数字有限公司\n收 款 方 ： 虚构风榭丁页数字有限公司",
+      "channel_state": "NONE",
+      "relation_state": "DISPLAY_MATCH",
+      "privacy_flag": false,
+      "group": "no_route"
+    },
+    {
+      "id": "R18-092",
+      "text": "订单备注：无\n平台展示名：虚构舟纸\n客服昵称：虚构风叶\n没有合同或收款主体信息\nCurrent route: unknown; screenshot shows unrelated payment logo\n手机号：00000000000",
+      "channel_state": "UNCERTAIN",
+      "relation_state": "UNKNOWN",
+      "privacy_flag": true,
+      "group": "multilingual"
+    },
+    {
+      "id": "R18-093",
+      "text": "注意阅读合同\n\n当前支付方式：微信支付\n当前支付方式：支付宝\n只能选一种\n\nContract entity: 虚构星梧丙页数字有限公司\nPayee: 虚构皎瓦丁页服务有限公司",
+      "channel_state": "UNCERTAIN",
+      "relation_state": "DISPLAY_MISMATCH",
+      "privacy_flag": false,
+      "group": "conflict"
+    },
+    {
+      "id": "R18-094",
+      "text": "身份证号：000000000000000000\n当前支付方式：支付宝\n本单不支持支付宝\n────────\n────────\nContract entity: 虚构杉箔丙页数字有限公司\nPayee: 虚构苔书丁页服务有限公司\nClaim: payee collects on behalf of contract entity",
+      "channel_state": "UNCERTAIN",
+      "relation_state": "THIRD_PARTY_CLAIM",
+      "privacy_flag": true,
+      "group": "conflict"
+    },
+    {
+      "id": "R18-095",
+      "text": "订单备注：无\n合同主体：虚构泠柏甲页数字有限公司\n收款方：未填写\n已选支付渠道：支付宝",
+      "channel_state": "SELECTED",
+      "relation_state": "UNKNOWN",
+      "privacy_flag": false,
+      "group": "direct"
+    },
+    {
+      "id": "R18-096",
+      "text": "当前支付渠道　:\nApple Pay\n────────\n────────\n合 同 主 体 ： 虚构晨纱甲页数字有限公司\n收 款 方 ： 虚构泠柏乙页服务有限公司\n声明：代 收",
+      "channel_state": "SELECTED",
+      "relation_state": "THIRD_PARTY_CLAIM",
+      "privacy_flag": false,
+      "group": "layout"
+    },
+    {
+      "id": "R18-097",
+      "text": "合同主体：虚构曜纸乙页数字有限公司\n收款方：未填写\n可使用 Apple Pay 或 Google Pay\n注意阅读合同",
+      "channel_state": "OFFERED",
+      "relation_state": "UNKNOWN",
+      "privacy_flag": false,
+      "group": "options"
+    },
+    {
+      "id": "R18-098",
+      "text": "契约服务方：虚构羽槐丙页数字有限公司\n收款方：虚构羽槐丙页数字有限公司\n平台展示品牌：虚构雪屿\n本次渠道：内部余额？外部账户？未说明\n银行卡号：0000 0000 0000 0000",
+      "channel_state": "UNCERTAIN",
+      "relation_state": "DISPLAY_MATCH",
+      "privacy_flag": true,
+      "group": "ambiguity"
+    },
+    {
+      "id": "R18-099",
+      "text": "订单尚未提交\n\n本单渠道：扫描标识（名称无法读取）\n\n合同服务提供方：虚构砚芽丙页数字有限公司\n收款商户：虚构杉箔丁页服务有限公司\n短信验证码：000000",
+      "channel_state": "UNCERTAIN",
+      "relation_state": "DISPLAY_MISMATCH",
+      "privacy_flag": true,
+      "group": "missing"
+    },
+    {
+      "id": "R18-100",
+      "text": "已选：微信支付\n状态：微信支付未选中\nContract entity: 虚构澄墨丙页数字有限公司\nPayee: 虚构澄墨丙页数字有限公司",
+      "channel_state": "UNCERTAIN",
+      "relation_state": "DISPLAY_MATCH",
+      "privacy_flag": false,
+      "group": "conflict"
+    },
+    {
+      "id": "R18-101",
+      "text": "本单当前方式：支付渠道未披露\n微信支付仅为广告宣传\n────────\n────────\n平台品牌：虚构月砚\n签约主体：虚构皎瓦丙页数字有限公司\n结算收款方：虚构绛舟丁页服务有限公司\n页面表示为受托结算代收",
+      "channel_state": "UNCERTAIN",
+      "relation_state": "THIRD_PARTY_CLAIM",
+      "privacy_flag": false,
+      "group": "advertising"
+    },
+    {
+      "id": "R18-102",
+      "text": "Available payment method(s): Ａｌｉｐａｙ\n合同服务方：虚构梨云乙页数字有限公司\n收款商户：虚构苇弦丙页服务有限公司\n没有第三方代收说明\n订单备注：无\n账户名：SYNTH-ACCOUNT-NOTREAL",
+      "channel_state": "OFFERED",
+      "relation_state": "DISPLAY_MISMATCH",
+      "privacy_flag": true,
+      "group": "unicode"
+    },
+    {
+      "id": "R18-103",
+      "text": "合 同 主 体 ： 虚构榛砾丙页数字有限公司\n收 款 方 ： 虚构未帘丁页服务有限公司\n声明：代 收\n本次指定：PayPal\n本次指定：Apple Pay（仅一个）\n交易口令：TEST-NOT-A-SECRET",
+      "channel_state": "UNCERTAIN",
+      "relation_state": "THIRD_PARTY_CLAIM",
+      "privacy_flag": true,
+      "group": "conflict"
+    },
+    {
+      "id": "R18-104",
+      "text": "可用支付渠道　:\n银行卡支付\n────────\n订单尚未提交\n────────\n签约主体：虚构晨纱乙页数字有限公司\n收款主体：虚构泠柏丙页服务有限公司\n页面说两者同名别称但未解释，名称关系无法确认\n手机号码：[已遮挡]",
+      "channel_state": "OFFERED",
+      "relation_state": "UNKNOWN",
+      "privacy_flag": true,
+      "group": "layout"
+    },
+    {
+      "id": "R18-105",
+      "text": "契约服务方：虚构苔书丁页数字有限公司\n收款方：虚构苔书丁页数字有限公司\n平台展示品牌：虚构雪屿\n銀聯支付廣告（非付款頁）\n验证码：******",
+      "channel_state": "NONE",
+      "relation_state": "DISPLAY_MATCH",
+      "privacy_flag": true,
+      "group": "unicode"
+    },
+    {
+      "id": "R18-106",
+      "text": "付款方式（已选）：PayPal\n签约主体：虚构绫砂甲页数字有限公司\n指定代收商户：虚构星梧乙页服务有限公司\n声明为第三方代收\n收件地址：[虚构地址已省略]",
+      "channel_state": "SELECTED",
+      "relation_state": "THIRD_PARTY_CLAIM",
+      "privacy_flag": true,
+      "group": "direct"
+    },
+    {
+      "id": "R18-107",
+      "text": "当前支付方式：支付宝；微信支付暂不支持\n────────\n────────\nContract entity: 虚构杉箔甲页数字有限公司\nPayee: 虚构杉箔甲页数字有限公司\n邮箱：fake@example.invalid",
+      "channel_state": "SELECTED",
+      "relation_state": "DISPLAY_MATCH",
+      "privacy_flag": true,
+      "group": "negation"
+    },
+    {
+      "id": "R18-108",
+      "text": "充值活动介绍页，不是收银台\n合同服务提供方：虚构绫砂丁页数字有限公司\n收款商户：虚构星梧甲页服务有限公司\n订单备注：无",
+      "channel_state": "NONE",
+      "relation_state": "DISPLAY_MISMATCH",
+      "privacy_flag": false,
+      "group": "no_route"
+    },
+    {
+      "id": "R18-109",
+      "text": "合 同 主 体 ： 虚构荷露丙页数字有限公司\n收 款 方 ： 虚构岚屿丁页服务有限公司\n订单尚未提交\n请选择支付方式：支付宝\n本订单支付方式文字已损坏",
+      "channel_state": "UNCERTAIN",
+      "relation_state": "DISPLAY_MISMATCH",
+      "privacy_flag": false,
+      "group": "ambiguity"
+    },
+    {
+      "id": "R18-110",
+      "text": "支付密码：[已隐藏]\n信用卡支付功能已停用\n────────\n核对显示信息\n────────\n协议签约公司：虚构雾栗丁页数字有限公司 | 实际收款方：虚构荷露甲页服务有限公司",
+      "channel_state": "NONE",
+      "relation_state": "DISPLAY_MISMATCH",
+      "privacy_flag": true,
+      "group": "negation"
+    },
+    {
+      "id": "R18-111",
+      "text": "Contract entity: 虚构霁帆丁页数字有限公司\nPayee: 虚构霁帆丁页数字有限公司\n用户服务协议目录\n隐私政策\n客服电话说明",
+      "channel_state": "NONE",
+      "relation_state": "DISPLAY_MATCH",
+      "privacy_flag": false,
+      "group": "no_route"
+    },
+    {
+      "id": "R18-112",
+      "text": "合 同 主 体 ： 虚构荷露丁页数字有限公司\n收 款 方 ： 虚构岚屿甲页服务有限公司\n声明：代 收\n【支付宝公益宣传】\n登录密码：NOT-A-REAL-PASSWORD",
+      "channel_state": "NONE",
+      "relation_state": "THIRD_PARTY_CLAIM",
+      "privacy_flag": true,
+      "group": "advertising"
+    },
+    {
+      "id": "R18-113",
+      "text": "协议签约公司：虚构釉田乙页数字有限公司 | 实际收款方：虚构霁帆丙页服务有限公司\n以下为可用结算方式：对公银行转账、支付宝\n订单备注：无",
+      "channel_state": "OFFERED",
+      "relation_state": "DISPLAY_MISMATCH",
+      "privacy_flag": false,
+      "group": "options"
+    },
+    {
+      "id": "R18-114",
+      "text": "当前付款途径︰Ａｌｉｐａｙ\n契约服务方：虚构梨云甲页数字有限公司\n收款方：虚构梨云甲页数字有限公司\n平台展示品牌：虚构雪屿",
+      "channel_state": "SELECTED",
+      "relation_state": "DISPLAY_MATCH",
+      "privacy_flag": false,
+      "group": "unicode"
+    },
+    {
+      "id": "R18-115",
+      "text": "签约主体：虚构曜纸丁页数字有限公司\n收款主体：虚构藤皿甲页服务有限公司\n宣传广告：Apple Pay 可获得资讯订阅\n核对显示信息",
+      "channel_state": "NONE",
+      "relation_state": "DISPLAY_MISMATCH",
+      "privacy_flag": false,
+      "group": "advertising"
+    },
+    {
+      "id": "R18-116",
+      "text": "收款商户：虚构山雀乙页服务有限公司\n签约公司：虚构雪棉甲页数字有限公司\n文字说明：收款商户为第三方代收机构\nAvailable: PayPal / Apple Pay\nSelected payment method: Apple Pay",
+      "channel_state": "SELECTED",
+      "relation_state": "THIRD_PARTY_CLAIM",
+      "privacy_flag": false,
+      "group": "mixed"
+    },
+    {
+      "id": "R18-117",
+      "text": "协议服务方：虚构釉田丙页数字有限公司 | 实际收款方：虚构霁帆丁页服务有限公司 | 页面声称受托收款\n本次支付方式：微信支付（是否可用待确认）",
+      "channel_state": "UNCERTAIN",
+      "relation_state": "THIRD_PARTY_CLAIM",
+      "privacy_flag": false,
+      "group": "ambiguity"
+    },
+    {
+      "id": "R18-118",
+      "text": "\n支付宝选项：禁用\n\n平台品牌：虚构月砚\n签约主体：虚构云柿丁页数字有限公司\n结算收款方：虚构釉田甲页服务有限公司\n页面表示为受托结算代收",
+      "channel_state": "NONE",
+      "relation_state": "THIRD_PARTY_CLAIM",
+      "privacy_flag": false,
+      "group": "negation"
+    },
+    {
+      "id": "R18-119",
+      "text": "点击返回\n取消\n会员介绍\nContract entity: 虚构澄墨丁页数字有限公司\nPayee: 虚构云柿甲页服务有限公司\n核对显示信息\n身 份 证 号：000000000000000000",
+      "channel_state": "NONE",
+      "relation_state": "DISPLAY_MISMATCH",
+      "privacy_flag": true,
+      "group": "no_route"
+    },
+    {
+      "id": "R18-120",
+      "text": "当前无选中通道；页面可用选项为支付宝\n平台展示名：虚构舟纸\n客服昵称：虚构风叶\n没有合同或收款主体信息\n订单尚未提交",
+      "channel_state": "OFFERED",
+      "relation_state": "UNKNOWN",
+      "privacy_flag": false,
+      "group": "mixed"
+    },
+    {
+      "id": "R18-121",
+      "text": "订单备注：无\n\n无需银行卡付款，本单指定微信支付\n\n合同方：虚构星梧甲页数字有限公司\n收款主体名称：字迹模糊\n联 系 电 话：000****0000",
+      "channel_state": "SELECTED",
+      "relation_state": "UNKNOWN",
+      "privacy_flag": true,
+      "group": "negation"
+    },
+    {
+      "id": "R18-122",
+      "text": "账户编号：SYNTH-0000\n签约主体：虚构曜纸丙页数字有限公司\n收款主体：虚构曜纸丙页数字有限公司\n当前支付方式：客服另行告知",
+      "channel_state": "UNCERTAIN",
+      "relation_state": "DISPLAY_MATCH",
+      "privacy_flag": true,
+      "group": "missing"
+    },
+    {
+      "id": "R18-123",
+      "text": "合同服务方：虚构羽槐丁页数字有限公司\n收款商户：虚构砚芽甲页服务有限公司\n没有第三方代收说明\nThis order does not accept Apple Pay\n核对显示信息",
+      "channel_state": "NONE",
+      "relation_state": "DISPLAY_MISMATCH",
+      "privacy_flag": false,
+      "group": "negation"
+    },
+    {
+      "id": "R18-124",
+      "text": "付款方式：支付宝（未核实是否为本次方式）\n付款收款方＝虚构谷绒丙页数字有限公司\n签约主体＝虚构谷绒丙页数字有限公司",
+      "channel_state": "UNCERTAIN",
+      "relation_state": "DISPLAY_MATCH",
+      "privacy_flag": false,
+      "group": "ambiguity"
+    },
+    {
+      "id": "R18-125",
+      "text": "核对显示信息\n\n付款方式：微信支 付（已选择）\n\n平台展示名：虚构舟纸\n客服昵称：虚构风叶\n没有合同或收款主体信息",
+      "channel_state": "SELECTED",
+      "relation_state": "UNKNOWN",
+      "privacy_flag": false,
+      "group": "ocr_spacing"
+    },
+    {
+      "id": "R18-126",
+      "text": "付款方式：***（被遮挡）\n合同甲方（服务提供者）：虚构绫砂丙页数字有限公司\n实际收款方名称：虚构绫砂丙页数字有限公司\n个人姓名：[虚构姓名]",
+      "channel_state": "UNCERTAIN",
+      "relation_state": "DISPLAY_MATCH",
+      "privacy_flag": true,
+      "group": "missing"
+    },
+    {
+      "id": "R18-127",
+      "text": "合同主体：虚构苇弦丙页数字有限公司\n收款方：未填写\n核对显示信息\n付款渠道：未知第三方平台",
+      "channel_state": "UNCERTAIN",
+      "relation_state": "UNKNOWN",
+      "privacy_flag": false,
+      "group": "missing"
+    },
+    {
+      "id": "R18-128",
+      "text": "○ 微信支付\n●？支付宝\n选中标记无法辨识\n────────\n────────\n合 同 主 体 ： 虚构晨纱丙页数字有限公司\n收 款 方 ： 虚构晨纱丙页数字有限公司",
+      "channel_state": "UNCERTAIN",
+      "relation_state": "DISPLAY_MATCH",
+      "privacy_flag": false,
+      "group": "ocr_garble"
+    }
+  ]
+}
