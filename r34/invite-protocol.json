@@ -1,0 +1,17 @@
+{
+  "phase": "additional external-description test after initial holdouts",
+  "frozen": {
+    "ref": "1627911952910808f5bcf6b5fce5738e4e21a161",
+    "path": "r34/R34-offline.html",
+    "blob": "7abe7ff02b3488453f9506ecfdbbfc4aed29e25e"
+  },
+  "hypothesis": "A report about a victim is not evidence that users could know the danger before opening. Compare alerts on documented pre-visit cues versus pre-payment cues on the same case. No inference from outcomes. No host supplied; empty cues = no alert, abstention, not a safe decision.",
+  "codebook": [
+    "PAY_TO_MEET",
+    "REFUND_TASK",
+    "OFF_PLATFORM",
+    "BRAND_SWITCH"
+  ],
+  "limits": "Independently selected and manually coded by one agent. Explicitly retrospective, not live, not blind to outcomes during coding. Score both stages before reading labels. Do not train or tune. Count missing cues as no alert in sensitivity and report coverage separately. Standard fee terms only as negative proxy.",
+  "scope": "Mainland cases + standard fee descriptions, no live access."
+}
