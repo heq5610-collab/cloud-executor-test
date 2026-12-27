@@ -1,0 +1,103 @@
+{
+  "asOf": "2026-12-27 Asia/Shanghai",
+  "prior": "../r39/merchant-evidence.json",
+  "method": "限公开查询和第三方原始投诉页。未访问产品、政策、下载页或付款地址。下列第三方软件目录仅核搜索索引摘录；地址作为出处记录，勿安装或访问。",
+  "targets": [
+    {
+      "id": "17402534798",
+      "url": "https://tousu.sina.com.cn/complaint/view/17402534798?sld=ed2c1ed108ffe429f14bb8e53948e857",
+      "posted": "2026-10-28 06:39:30",
+      "assigned": "2026-10-28 09:39:55",
+      "grade": "C",
+      "claimCNY": 67,
+      "scope": "约6时为用户自述场景，付费送礼、联系方式和见面承诺。未见渠道和逐笔收款。",
+      "profile": "1005231",
+      "merchant": "UNKNOWN",
+      "paidOn": null,
+      "verifiedChannel": null,
+      "latestObservation": "处理中，已分配甜丸APP。未见同笔公开明细。",
+      "contract": "UNKNOWN",
+      "agency": "UNKNOWN",
+      "paymentDomain": "UNKNOWN",
+      "fraudVerdict": "UNKNOWN"
+    },
+    {
+      "id": "17403544812",
+      "url": "https://gd.tousu.sina.com.cn/complaint/view/17403544812/?sld=7fdde2e12d36495a058287717256eb61",
+      "posted": "2026-12-15 22:44:58",
+      "assigned": "2026-12-15 22:58:48",
+      "grade": "C",
+      "claimCNY": 475,
+      "scope": "标题指聊天诱导充值，发起节点之后直接进入声明。不能用搜索摘要填补时间或承诺。",
+      "profile": "1005231",
+      "merchant": "UNKNOWN",
+      "paidOn": null,
+      "verifiedChannel": null,
+      "latestObservation": "处理中，已分配甜丸APP。未见同笔公开明细。",
+      "contract": "UNKNOWN",
+      "agency": "UNKNOWN",
+      "paymentDomain": "UNKNOWN",
+      "fraudVerdict": "UNKNOWN"
+    }
+  ],
+  "newIndexOnly": [
+    {
+      "source": "当下软件园",
+      "ref": "www.downxia[.]com/downinfo/488982.html",
+      "pageDate": "2026-08-27",
+      "version": "2.9.0",
+      "package": "com.shihao.sweet",
+      "listedCompany": "源飞网络科技（广州）有限公司",
+      "appFilingAsPrinted": "粤ICP备2025504101号5A",
+      "limit": "原摘录没有连字符，不擅自补齐。"
+    },
+    {
+      "source": "精品下载",
+      "ref": "www.j9p[.]com/azrj/637392.html",
+      "pageDate": "2026-09-01",
+      "version": "2.3.5",
+      "package": "com.shihao.sweet",
+      "listedCompany": "宿迁时讯网络科技有限公司",
+      "appFilingAsPrinted": "苏ICP备2025183264号-4A",
+      "limit": "网页时间晚而版本更低。"
+    },
+    {
+      "source": "乐游网",
+      "ref": "www.962[.]net/azsoft/639559.html",
+      "pageDate": "2026-09-10",
+      "version": "2.9.1",
+      "appFilingAsPrinted": "粤ICP备2025504101号-5A",
+      "limit": "本轮主核验只录名称、更新日、版本和备案摘录，不补写包名或厂商。"
+    }
+  ],
+  "priorChannel": {
+    "ref": "../r37/evidence.json S3",
+    "store": "应用宝",
+    "pageDate": "2026-12-04",
+    "version": "3.0.2",
+    "company": "宿迁泽迈科技有限公司",
+    "appFilingAsPrinted": "苏ICP备2026018280号-3A",
+    "limit": "沿用历史商店字段，仅供交叉排混。"
+  },
+  "query": "按两案号和同包名检索特约商户、代收授权、支付凭证、法院裁判、行政通报和三组备案号。未见将商户和投诉对应起来的新增权威材料。",
+  "assessment": "目录展示字段之间存在差异，可能受渠道、缓存和版本不同影响，单凭页面日期与第三方标注不能确认备案沿革。商店、包、档案、合同、入账商户与受益人分别建账。",
+  "evidenceGrade": "C",
+  "samePaymentLinksAdded": 0,
+  "unresolved": {
+    "legalMerchant": "UNKNOWN",
+    "subMerchant": "UNKNOWN",
+    "paymentDate": "UNKNOWN",
+    "amountPaid": "UNKNOWN",
+    "channel": "UNKNOWN",
+    "beneficiary": "UNKNOWN",
+    "productBoundToComplaint": "UNKNOWN",
+    "billingDomain": "UNKNOWN",
+    "contractAtTime": "UNKNOWN",
+    "agency": "UNKNOWN",
+    "control": "UNKNOWN",
+    "registrationChange": "UNKNOWN",
+    "fraudVerdict": "UNKNOWN",
+    "recentPayments": "UNKNOWN",
+    "continuedBilling": "UNKNOWN"
+  }
+}

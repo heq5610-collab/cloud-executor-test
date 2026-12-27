@@ -1,0 +1,279 @@
+{
+  "asOf": "2026-12-27 Asia/Shanghai",
+  "dedup": {
+    "totals": {
+      "main": 64,
+      "public": 16,
+      "reserve": 32,
+      "real": 12
+    },
+    "uniqueText": 124,
+    "same": [],
+    "before": [],
+    "uniqueUrls": 28,
+    "priorSources": [],
+    "repeatSources": [],
+    "limits": "NFKC去标点符号空格与大小写精确比对R36 cases、R37两轮、R38三组、R39七组及本轮间，网址去协议、页锚和末斜杠，未识别所有同稿或改述。"
+  },
+  "order": [
+    {
+      "ref": "51c8a4a7373619b5d25b17a5be29c019f983c093",
+      "ahead": 2,
+      "paths": [
+        "r40/freeze.json",
+        "r40/predict.cjs",
+        "r40/recovery.json",
+        "r40/rules.cjs",
+        "r40/score.cjs"
+      ]
+    },
+    {
+      "ref": "6773130ec69889433ccc458ec9f85f8417613924",
+      "ahead": 1,
+      "paths": [
+        "r40/main-lock.json"
+      ]
+    },
+    {
+      "ref": "70afd612ebb26cb6d9d632ca5a3dc99a8c17bc20",
+      "ahead": 1,
+      "paths": [
+        "r40/main-pred.json",
+        "r40/main.json",
+        "r40/public-pred.json",
+        "r40/public.json"
+      ]
+    },
+    {
+      "ref": "efefe2942c1c2aac399d34648ac5fde63dc4b30a",
+      "ahead": 1,
+      "paths": [
+        "r40/main-key.json",
+        "r40/public-key.json",
+        "r40/results.json"
+      ]
+    },
+    {
+      "ref": "3f0f9e479460da1dc11db45266df8c2488262fe1",
+      "ahead": 1,
+      "paths": [
+        "r40/predict-1.cjs",
+        "r40/refine.cjs",
+        "r40/reserve-lock.json"
+      ]
+    },
+    {
+      "ref": "0e540127524fd102ddc4800b2c54ce5d81bf6b8f",
+      "ahead": 1,
+      "paths": [
+        "r40/real-pred.json",
+        "r40/real.json",
+        "r40/reserve-pred.json",
+        "r40/reserve.json"
+      ]
+    },
+    {
+      "ref": "1cfd05af5503981498093766475cb41784f506ad",
+      "ahead": 1,
+      "paths": [
+        "r40/real-key.json",
+        "r40/reserve-key.json",
+        "r40/results-1.json"
+      ]
+    }
+  ],
+  "blindLimit": "同族隔离模型。独立制题、分开提交、固定预测后揭键。代理临时存储丢失后，main/public/reserve 随机元数据重建。三组源题与键的首次哈希不再匹配，以二次承诺为准。real 组两份原始承诺均命中。时间顺序可证，无法仅靠提交证明心智隔离或三组原始逐字一致。",
+  "sources": "28个公开出处逐个请求回查。R40-05使用教育部中国大学生在线检索摘录，其余27个返回页面文本。结合重点段落复核，不宣称每条均为逐字记录。不同年份及地区流程只限当时业务，不代表当前一般规定。",
+  "limits": [
+    "R40-04 从赔偿要求引至开通借贷的阶段，未把实际借款额当输入。R40-07 截在首次提额与转账请求，R40-14 的500元为案中招揽承诺。",
+    "Q40V03 已入账待转。Q40V09 是监管风险提示的典型情形，Q40V10 取警方对正常业务功能的说明。Q40V11 取前置同屏和转账要求，不含后续金额。多步骤转述不得当首访命中率。",
+    "主测与保留各有亲属卡、取消授权、分期等主题，网址与文字精确去重不保证机制独立，公开来源支持业务或风险动作，不为任何具体私信背书。"
+  ],
+  "independent": {
+    "method": "独立只读按ID连接四组实际预测与键，不调用分类器。",
+    "fields": [
+      "n",
+      "R_to_N",
+      "R_to_U",
+      "N_to_R",
+      "N_to_U",
+      "allU",
+      "effectiveCount",
+      "exact",
+      "pairExact",
+      "cashCorrect",
+      "obligationCorrect",
+      "joint",
+      "jointPairs"
+    ],
+    "main": {
+      "r391": [
+        64,
+        2,
+        6,
+        12,
+        6,
+        17,
+        44,
+        35,
+        8,
+        14,
+        null,
+        null,
+        null
+      ],
+      "r40": [
+        64,
+        4,
+        3,
+        4,
+        7,
+        14,
+        46,
+        42,
+        11,
+        16,
+        48,
+        28,
+        6
+      ]
+    },
+    "public": {
+      "r391": [
+        16,
+        0,
+        1,
+        3,
+        1,
+        2,
+        14,
+        11,
+        4,
+        3,
+        null,
+        null,
+        null
+      ],
+      "r40": [
+        16,
+        0,
+        1,
+        0,
+        1,
+        2,
+        14,
+        14,
+        6,
+        2,
+        11,
+        6,
+        1
+      ]
+    },
+    "reserve": {
+      "r391": [
+        32,
+        0,
+        2,
+        6,
+        2,
+        6,
+        22,
+        18,
+        4,
+        7,
+        null,
+        null,
+        null
+      ],
+      "r40": [
+        32,
+        0,
+        0,
+        1,
+        2,
+        5,
+        24,
+        26,
+        10,
+        10,
+        32,
+        23,
+        8
+      ],
+      "r401": [
+        32,
+        2,
+        0,
+        1,
+        2,
+        6,
+        24,
+        25,
+        9,
+        11,
+        31,
+        20,
+        7
+      ]
+    },
+    "real": {
+      "r391": [
+        12,
+        0,
+        1,
+        5,
+        0,
+        1,
+        11,
+        6,
+        1,
+        5,
+        null,
+        null,
+        null
+      ],
+      "r40": [
+        12,
+        1,
+        0,
+        2,
+        0,
+        0,
+        12,
+        9,
+        3,
+        4,
+        11,
+        7,
+        1
+      ],
+      "r401": [
+        12,
+        1,
+        0,
+        2,
+        0,
+        0,
+        12,
+        9,
+        3,
+        3,
+        11,
+        6,
+        0
+      ]
+    }
+  },
+  "guard": {
+    "scope": "揭盲后另写的研究保护层，不改任何预测。只验逻辑状态，不作新盲测或推断实际收益。保留全部强提醒可能增加误报。",
+    "results": {
+      "states": 64,
+      "alertsPreserved": 56,
+      "effects": 9,
+      "missingOrDisagreement": 4,
+      "authorization": false
+    }
+  },
+  "reviewUI": "静态题面与冻结输出。V8模拟DOM核对4组共32个筛选，不代表真机或真实浏览器验收。"
+}
