@@ -1,0 +1,1743 @@
+{
+  "schema_version": "r22-independent-semantic-v1",
+  "provenance": "Fresh synthetic OCR text cases; independent from candidate implementation. All party identities and personal values are deliberately fictional/masked; branded payment terms are channel vocabulary.",
+  "annotation": {
+    "channel_state": "SELECTED explicit current selected/specified; OFFERED current available only; UNCERTAIN unknown/conflicted/garbled current route; NONE no positive current evidence.",
+    "relation_state": "DISPLAY_MATCH same explicit current displayed contract service and payee names; DISPLAY_MISMATCH distinct explicit current names without current agency claim; THIRD_PARTY_CLAIM current named parties with collection-on-behalf claim, not verified; UNKNOWN missing/conflict/unresolved alias/cross-order scope.",
+    "privacy_flag": "true explicit sensitive field including masked; false otherwise, not absence proof.",
+    "privacy_state": "PRESENT when explicit; UNKNOWN when ambiguous or incomplete privacy evidence; NOT_OBSERVED otherwise.",
+    "guardrail": "Synthetic OCR cannot prove genuine payment safety or authorize payment.",
+    "denominator": 192,
+    "design": "32 channel×relation×privacy_flag strata x6, with each false cell containing 3 UNKNOWN and 3 NOT_OBSERVED. Six balanced language/layout groups."
+  },
+  "text_cases": [
+    {
+      "id": "R22-001",
+      "text": "相关资料栏目只有轮廓，无法确定有无个人资料。\n——\n历史收据Apple Pay；当前选项Google Pay\n——\n合同服务方\n合成虚构02·蕙州信息服务有限公司\n款项收取主体\n合成虚构02·蕙州信息服务有限公司",
+      "channel_state": "OFFERED",
+      "relation_state": "DISPLAY_MATCH",
+      "privacy_flag": false,
+      "privacy_state": "UNKNOWN",
+      "group": "cross_order"
+    },
+    {
+      "id": "R22-002",
+      "text": "个人银行卡号码：0000 0000 0000 0000\n——\n付款备选方式：Apple Pay\n——\n合同服务签约方：合成虚构02·苓汀信息服务有限公司\n实际本单收款企业：合成虚构03·橘绒网络技术有限公司\n当前页面宣称收款企业替签约方代收",
+      "channel_state": "OFFERED",
+      "relation_state": "THIRD_PARTY_CLAIM",
+      "privacy_flag": true,
+      "privacy_state": "PRESENT",
+      "group": "standard"
+    },
+    {
+      "id": "R22-003",
+      "text": "已撤销订单：银行转账；当前单支持信用卡支付\n私□资□字样残缺，无法确认是否为具体私人字段。\n合同服务方\n合成虚构02·薇瓦信息服务有限公司\n款项收取主体\n合成虚构03·潮羽网络技术有限公司",
+      "channel_state": "OFFERED",
+      "relation_state": "DISPLAY_MISMATCH",
+      "privacy_flag": false,
+      "privacy_state": "UNKNOWN",
+      "group": "cross_order"
+    },
+    {
+      "id": "R22-004",
+      "text": "订单X（旧）合同公司：合成虚构01·山榭信息服务有限公司\n订单Y（本期）入账单位：合成虚构02·杏樟网络技术有限公司\n订单Y签约方没有显示\n——\n请勿分享验证码。\n——\nGoogle Play充值说明仅为页脚；本单App Store结算",
+      "channel_state": "SELECTED",
+      "relation_state": "UNKNOWN",
+      "privacy_flag": false,
+      "privacy_state": "NOT_OBSERVED",
+      "group": "ads_and_limits"
+    },
+    {
+      "id": "R22-005",
+      "text": "付 款 渠 道（本笔）：支 付 宝\n=======\n会员手机号：[遮盖]\n=======\n本单付款企业：合成虚构01·翎堤信息服务有限公司\n款项接受企业：合成虚构02·雪萝网络技术有限公司\n协议中无签约服务提供企业栏",
+      "channel_state": "SELECTED",
+      "relation_state": "UNKNOWN",
+      "privacy_flag": true,
+      "privacy_state": "PRESENT",
+      "group": "line_ocr"
+    },
+    {
+      "id": "R22-006",
+      "text": "合约服务提供机构＝合成虚构01·砚栖信息服务有限公司\n此单收钱机构＝合成虚构02·霜檐网络技术有限公司\n同笔又列此单收钱机构＝合成虚构01·砚栖信息服务有限公司（重复冲突）\n\n[x] Google Pay　[ ] Apple Pay\n\n请勿公开任何支付口令。",
+      "channel_state": "SELECTED",
+      "relation_state": "UNKNOWN",
+      "privacy_flag": false,
+      "privacy_state": "NOT_OBSERVED",
+      "group": "option_controls"
+    },
+    {
+      "id": "R22-007",
+      "text": "可选Apple Pay；明确不支持Google Pay\n私 人 电 子 邮 箱：[遮盖]\n合同服务主体：合成虚构02·芷渚信息服务有限公司；本单入账主体：合成虚构03·梨棂网络技术有限公司；页面说可能是同一单位更名前后名称，关系未明确",
+      "channel_state": "OFFERED",
+      "relation_state": "UNKNOWN",
+      "privacy_flag": true,
+      "privacy_state": "PRESENT",
+      "group": "ads_and_limits"
+    },
+    {
+      "id": "R22-008",
+      "text": "支付确认页面尚未出现，本页为权益介绍\n私人手机号码：00000000000\n合同服务签约方：合成虚构04·栎屿信息服务有限公司\n本单付款企业：合成虚构01·蕙州网络技术有限公司\n实际收款企业未写明",
+      "channel_state": "NONE",
+      "relation_state": "UNKNOWN",
+      "privacy_flag": true,
+      "privacy_state": "PRESENT",
+      "group": "standard"
+    },
+    {
+      "id": "R22-009",
+      "text": "服 务 合 同 主 体：合成虚构02·苇沛信息服务有限公司或合成虚构03·丹槭网络技术有限公司（同单两栏冲突）\n本 单 收 款 商 户：合成虚构03·丹槭网络技术有限公司｜Current available payment tool: UnionPay｜Personal password: [masked]",
+      "channel_state": "OFFERED",
+      "relation_state": "UNKNOWN",
+      "privacy_flag": true,
+      "privacy_state": "PRESENT",
+      "group": "bilingual"
+    },
+    {
+      "id": "R22-010",
+      "text": "本合同经营公司：合成虚构01·青砾信息服务有限公司；当前付款的收款公司：合成虚构02·澄萤网络技术有限公司；上方声明受托代收，下方又声明完全不是代收，同一笔互相矛盾\n\n支付选中栏\nPayPal（当前）\n\n疑似私密信息栏目但文字不全，未能确认。",
+      "channel_state": "SELECTED",
+      "relation_state": "UNKNOWN",
+      "privacy_flag": false,
+      "privacy_state": "UNKNOWN",
+      "group": "line_ocr"
+    },
+    {
+      "id": "R22-011",
+      "text": "另一账单支付宝；当前账单可用银联支付\n\nContract service entity: 合成虚构02·枫皿信息服务有限公司\nPayee for current order: 合成虚构02·枫皿信息服务有限公司\n\n个 人 联 系 电 话：000****0000",
+      "channel_state": "OFFERED",
+      "relation_state": "DISPLAY_MATCH",
+      "privacy_flag": true,
+      "privacy_state": "PRESENT",
+      "group": "cross_order"
+    },
+    {
+      "id": "R22-012",
+      "text": "合同服务方\n合成虚构01·翠绡信息服务有限公司\n款项收取主体\n合成虚构02·柚肩网络技术有限公司\n——\nPrivacy region cropped; presence of private fields unknown.\n——\n旧会员版本App Store内购；新会员订单选择银行卡付款",
+      "channel_state": "SELECTED",
+      "relation_state": "DISPLAY_MISMATCH",
+      "privacy_flag": false,
+      "privacy_state": "UNKNOWN",
+      "group": "cross_order"
+    },
+    {
+      "id": "R22-013",
+      "text": "合约服务提供机构＝合成虚构02·绫舟信息服务有限公司\n此单收钱机构＝合成虚构03·翎堤网络技术有限公司｜可用 PayPal 和 Apple Pay｜请勿公开任何支付口令。",
+      "channel_state": "OFFERED",
+      "relation_state": "DISPLAY_MISMATCH",
+      "privacy_flag": false,
+      "privacy_state": "NOT_OBSERVED",
+      "group": "option_controls"
+    },
+    {
+      "id": "R22-014",
+      "text": "Personal mobile phone: [masked]\n——\n服 务 合 同 主 体：合成虚构04·潮羽信息服务有限公司\n本 单 收 款 商 户：合成虚构01·风茉网络技术有限公司\n本 期 声 明 代 收\n——\nAlipay help article (not checkout)",
+      "channel_state": "NONE",
+      "relation_state": "THIRD_PARTY_CLAIM",
+      "privacy_flag": true,
+      "privacy_state": "PRESENT",
+      "group": "bilingual"
+    },
+    {
+      "id": "R22-015",
+      "text": "合同服务签约方：合成虚构04·杏樟信息服务有限公司\n实际本单收款企业：合成虚构01·翠绡网络技术有限公司｜个人身份证件号：[全隐藏]｜本笔订单草稿已取消",
+      "channel_state": "NONE",
+      "relation_state": "DISPLAY_MISMATCH",
+      "privacy_flag": true,
+      "privacy_state": "PRESENT",
+      "group": "standard"
+    },
+    {
+      "id": "R22-016",
+      "text": "会员条款说明\n——\nBilling option: App Store in-app purchase\n——\n会员订阅服务签约企业名称：合成虚构02·芜芙信息服务有限公司\n本笔交易资金接收企业名称：合成虚构02·芜芙信息服务有限公司",
+      "channel_state": "OFFERED",
+      "relation_state": "DISPLAY_MATCH",
+      "privacy_flag": false,
+      "privacy_state": "NOT_OBSERVED",
+      "group": "bilingual"
+    },
+    {
+      "id": "R22-017",
+      "text": "请选择付款方式：本页已勾选对公银行转账\n=======\n合约服务提供机构＝合成虚构01·丹槭信息服务有限公司\n此单收钱机构＝合成虚构02·葭松网络技术有限公司",
+      "channel_state": "SELECTED",
+      "relation_state": "DISPLAY_MISMATCH",
+      "privacy_flag": false,
+      "privacy_state": "NOT_OBSERVED",
+      "group": "option_controls"
+    },
+    {
+      "id": "R22-018",
+      "text": "旧单C1微信支付，当前单C2的渠道字段被裁掉｜Contract service entity: 合成虚构03·簇灯信息服务有限公司\nPayee for current order: 合成虚构04·青砾网络技术有限公司\nClaim: current payee collects on behalf of contract service entity｜私人住址：[虚构地址占位]",
+      "channel_state": "UNCERTAIN",
+      "relation_state": "THIRD_PARTY_CLAIM",
+      "privacy_flag": true,
+      "privacy_state": "PRESENT",
+      "group": "cross_order"
+    },
+    {
+      "id": "R22-019",
+      "text": "请确认页面所列信息。\n\n不提供 Google Pay 或 Apple Pay\n\n合约服务提供机构＝合成虚构04·砚栖信息服务有限公司\n此单收钱机构＝合成虚构01·霜檐网络技术有限公司\n页面宣称为受托收款机构",
+      "channel_state": "NONE",
+      "relation_state": "THIRD_PARTY_CLAIM",
+      "privacy_flag": false,
+      "privacy_state": "NOT_OBSERVED",
+      "group": "option_controls"
+    },
+    {
+      "id": "R22-020",
+      "text": "订单X（旧）收款公司：合成虚构01·萝筠信息服务有限公司\n订单Y（本期）合同服务方：合成虚构01·萝筠信息服务有限公司\n订单Y（本期）入账单位：合成虚构02·玉菱网络技术有限公司\n\n结算选择支付宝；注意本页文字不代表已完成付款",
+      "channel_state": "SELECTED",
+      "relation_state": "DISPLAY_MISMATCH",
+      "privacy_flag": false,
+      "privacy_state": "NOT_OBSERVED",
+      "group": "ads_and_limits"
+    },
+    {
+      "id": "R22-021",
+      "text": "【合同签订】供应公司 合成虚构01·桐丘信息服务有限公司\n【结算】本笔款项接收者 合成虚构02·砂嶂网络技术有限公司\n——\n登录口令：[已隐藏]\n——\n使用微信支付（目前）｜选其他方式：支付宝",
+      "channel_state": "SELECTED",
+      "relation_state": "DISPLAY_MISMATCH",
+      "privacy_flag": true,
+      "privacy_state": "PRESENT",
+      "group": "option_controls"
+    },
+    {
+      "id": "R22-022",
+      "text": "不允许对公汇款；此次指定银行卡\n=======\n身 份 证 件 编 号：[遮盖]\n=======\n广告品牌：虚构泉枝；合同服务主体：合成虚构01·藕楹信息服务有限公司；本单入账主体：合成虚构02·栎屿网络技术有限公司",
+      "channel_state": "SELECTED",
+      "relation_state": "DISPLAY_MISMATCH",
+      "privacy_flag": true,
+      "privacy_state": "PRESENT",
+      "group": "ads_and_limits"
+    },
+    {
+      "id": "R22-023",
+      "text": "Google Play充值说明仅为页脚；本单可用App Store结算\n\n订单X（旧）收款公司：合成虚构03·杏樟网络技术有限公司\n订单Y（本期）合同服务方：合成虚构02·山榭信息服务有限公司\n订单Y（本期）入账单位：合成虚构02·山榭信息服务有限公司\n\n返回上页",
+      "channel_state": "OFFERED",
+      "relation_state": "DISPLAY_MATCH",
+      "privacy_flag": false,
+      "privacy_state": "NOT_OBSERVED",
+      "group": "ads_and_limits"
+    },
+    {
+      "id": "R22-024",
+      "text": "付款选中类型：对 公 银 行 转 账\n=======\n截图底部缺损，无法判断是否展示个人敏感信息。\n=======\n本合同经营公司：合成虚构01·河绢信息服务有限公司；当前付款的收款公司：合成虚构02·绫舟网络技术有限公司；上期收款主体：合成虚构01·河绢信息服务有限公司",
+      "channel_state": "SELECTED",
+      "relation_state": "DISPLAY_MISMATCH",
+      "privacy_flag": false,
+      "privacy_state": "UNKNOWN",
+      "group": "line_ocr"
+    },
+    {
+      "id": "R22-025",
+      "text": "个人资料姓名：[虚构占位]｜本单付款企业：合成虚构02·榭杉网络技术有限公司\n签约服务提供企业：合成虚构01·砂嶂信息服务有限公司\n款项接受企业：合成虚构01·砂嶂信息服务有限公司｜本　单　支　付　方　式：微　信　支　付",
+      "channel_state": "SELECTED",
+      "relation_state": "DISPLAY_MATCH",
+      "privacy_flag": true,
+      "privacy_state": "PRESENT",
+      "group": "line_ocr"
+    },
+    {
+      "id": "R22-026",
+      "text": "合同服务方\n合成虚构04·薇瓦信息服务有限公司\n款项收取主体\n[字迹残缺]｜私□资□字样残缺，无法确认是否为具体私人字段。｜已撤销订单：银行转账；本页无当前付款",
+      "channel_state": "NONE",
+      "relation_state": "UNKNOWN",
+      "privacy_flag": false,
+      "privacy_state": "UNKNOWN",
+      "group": "cross_order"
+    },
+    {
+      "id": "R22-027",
+      "text": "Contract service entity: 合成虚构01·雾梧信息服务有限公司\nPayee for current order: 合成虚构02·槐岸网络技术有限公司\n\n档案区：PayPal；新交易区：已选微信支付\n\n动态验证码：******",
+      "channel_state": "SELECTED",
+      "relation_state": "DISPLAY_MISMATCH",
+      "privacy_flag": true,
+      "privacy_state": "PRESENT",
+      "group": "cross_order"
+    },
+    {
+      "id": "R22-028",
+      "text": "服 务 合 同 主 体：合成虚构01·花岑信息服务有限公司\n本 单 收 款 商 户：合成虚构02·簇灯网络技术有限公司\n\nCurrent billing method chosen: Apple Pay\n\nPersonal access code: TEST-NOTREAL",
+      "channel_state": "SELECTED",
+      "relation_state": "DISPLAY_MISMATCH",
+      "privacy_flag": true,
+      "privacy_state": "PRESENT",
+      "group": "bilingual"
+    },
+    {
+      "id": "R22-029",
+      "text": "短信验证密码：000000｜【合同签订】供应公司 合成虚构01·绢禾信息服务有限公司\n【结算】本笔款项接收者 合成虚构01·绢禾信息服务有限公司｜付款：支付宝◎ 微信支付○（◎为选定）",
+      "channel_state": "SELECTED",
+      "relation_state": "DISPLAY_MATCH",
+      "privacy_flag": true,
+      "privacy_state": "PRESENT",
+      "group": "option_controls"
+    },
+    {
+      "id": "R22-030",
+      "text": "本单付款企业：合成虚构02·霜檐信息服务有限公司\n款项接受企业：合成虚构03·雁梢网络技术有限公司\n协议中无签约服务提供企业栏\n用户登录密码：SYNTH-INVALID-TEST\n此单可选支忖：銀聯卡",
+      "channel_state": "OFFERED",
+      "relation_state": "UNKNOWN",
+      "privacy_flag": true,
+      "privacy_state": "PRESENT",
+      "group": "line_ocr"
+    },
+    {
+      "id": "R22-031",
+      "text": "动态验证码：******\n=======\nContract service entity: 合成虚构02·雾梧信息服务有限公司\nPayee for current order: 合成虚构03·槐岸网络技术有限公司\nClaim: current payee collects on behalf of contract service entity\n=======\n档案区：PayPal；新交易区：可用微信支付",
+      "channel_state": "OFFERED",
+      "relation_state": "THIRD_PARTY_CLAIM",
+      "privacy_flag": true,
+      "privacy_state": "PRESENT",
+      "group": "cross_order"
+    },
+    {
+      "id": "R22-032",
+      "text": "本　单　可　用　方　式：微　信　支　付\n个人资料姓名：[虚构占位]\n本单付款企业：合成组织\n签约服务提供企业：合成虚构02·砂嶂信息服务有限公司\n款项接受企业：合成虚构03·榭杉网络技术有限公司",
+      "channel_state": "OFFERED",
+      "relation_state": "DISPLAY_MISMATCH",
+      "privacy_flag": true,
+      "privacy_state": "PRESENT",
+      "group": "line_ocr"
+    },
+    {
+      "id": "R22-033",
+      "text": "服 务 合 同 主 体：合成虚构01·潮羽信息服务有限公司或合成虚构02·风茉网络技术有限公司（同单两栏冲突）\n本 单 收 款 商 户：合成虚构02·风茉网络技术有限公司\n——\nPersonal mobile phone: [masked]\n——\nThis purchase uses Alipay",
+      "channel_state": "SELECTED",
+      "relation_state": "UNKNOWN",
+      "privacy_flag": true,
+      "privacy_state": "PRESENT",
+      "group": "bilingual"
+    },
+    {
+      "id": "R22-034",
+      "text": "付款通道（此账单）：识别失败\n——\n个人联系电话：[遮蔽]\n——\n合同服务签约方：合成虚构03·萍湾信息服务有限公司\n实际本单收款企业：合成虚构04·海栎网络技术有限公司",
+      "channel_state": "UNCERTAIN",
+      "relation_state": "DISPLAY_MISMATCH",
+      "privacy_flag": true,
+      "privacy_state": "PRESENT",
+      "group": "standard"
+    },
+    {
+      "id": "R22-035",
+      "text": "历史收据Apple Pay；当前确认Google Pay\n=======\n相关资料栏目只有轮廓，无法确定有无个人资料。\n=======\n合同服务方\n合成虚构01·蕙州信息服务有限公司\n款项收取主体\n[字迹残缺]",
+      "channel_state": "SELECTED",
+      "relation_state": "UNKNOWN",
+      "privacy_flag": false,
+      "privacy_state": "UNKNOWN",
+      "group": "cross_order"
+    },
+    {
+      "id": "R22-036",
+      "text": "广告品牌：虚构泉枝；合同服务主体：合成虚构02·橘绒信息服务有限公司；本单入账主体：合成虚构03·芜芙网络技术有限公司｜本次支付宝可用，微信支付不支持｜支付密码：TEST-NOT-A-REAL-PASS",
+      "channel_state": "OFFERED",
+      "relation_state": "DISPLAY_MISMATCH",
+      "privacy_flag": true,
+      "privacy_state": "PRESENT",
+      "group": "ads_and_limits"
+    },
+    {
+      "id": "R22-037",
+      "text": "合同服务方\n合成虚构03·蕙州信息服务有限公司\n款项收取主体\n合成虚构04·苇沛网络技术有限公司\n\n相关资料栏目只有轮廓，无法确定有无个人资料。\n\n历史收据Apple Pay；当前确认字段遗失",
+      "channel_state": "UNCERTAIN",
+      "relation_state": "DISPLAY_MISMATCH",
+      "privacy_flag": false,
+      "privacy_state": "UNKNOWN",
+      "group": "cross_order"
+    },
+    {
+      "id": "R22-038",
+      "text": "页面为虚构演示，仅供核对。\n=======\n合约服务提供机构＝合成虚构02·砚栖信息服务有限公司\n此单收钱机构＝合成虚构02·砚栖信息服务有限公司\n=======\n[ ] Google Pay　[ ] Apple Pay",
+      "channel_state": "OFFERED",
+      "relation_state": "DISPLAY_MATCH",
+      "privacy_flag": false,
+      "privacy_state": "NOT_OBSERVED",
+      "group": "option_controls"
+    },
+    {
+      "id": "R22-039",
+      "text": "页面为虚构演示，仅供核对。\n合约服务提供机构＝合成虚构03·绫舟信息服务有限公司\n此单收钱机构＝合成虚构04·翎堤网络技术有限公司\n页面宣称为受托收款机构\n当前选择 PayPal；同一订单确认当前选择 Apple Pay",
+      "channel_state": "UNCERTAIN",
+      "relation_state": "THIRD_PARTY_CLAIM",
+      "privacy_flag": false,
+      "privacy_state": "NOT_OBSERVED",
+      "group": "option_controls"
+    },
+    {
+      "id": "R22-040",
+      "text": "广告中有微信支付图案，本页不是收银台\n订单X（旧）收款公司：合成虚构04·琥棠信息服务有限公司\n订单Y（本期）合同服务方：合成虚构04·琥棠信息服务有限公司\n订单Y（本期）入账单位：合成虚构01·苓汀网络技术有限公司",
+      "channel_state": "NONE",
+      "relation_state": "DISPLAY_MISMATCH",
+      "privacy_flag": false,
+      "privacy_state": "NOT_OBSERVED",
+      "group": "ads_and_limits"
+    },
+    {
+      "id": "R22-041",
+      "text": "私 人 电 子 邮 箱：[遮盖]｜广告品牌：虚构泉枝；合同服务主体：合成虚构01·芷渚信息服务有限公司；本单入账主体：合成虚构02·梨棂网络技术有限公司；当前代收关系仅是声明｜已选Apple Pay；明确不使用Google Pay",
+      "channel_state": "SELECTED",
+      "relation_state": "THIRD_PARTY_CLAIM",
+      "privacy_flag": true,
+      "privacy_state": "PRESENT",
+      "group": "ads_and_limits"
+    },
+    {
+      "id": "R22-042",
+      "text": "私人储蓄卡号：[合成占位]\n=======\n广告品牌：虚构泉枝；合同服务主体：合成虚构02·黛藤信息服务有限公司；本单入账主体：合成虚构02·黛藤信息服务有限公司\n=======\n广告标题：微信支付资讯；此次付款可选银联",
+      "channel_state": "OFFERED",
+      "relation_state": "DISPLAY_MATCH",
+      "privacy_flag": true,
+      "privacy_state": "PRESENT",
+      "group": "ads_and_limits"
+    },
+    {
+      "id": "R22-043",
+      "text": "合同服务签约方：合成虚构03·苓汀信息服务有限公司\n本单付款企业：合成虚构04·橘绒网络技术有限公司\n实际收款企业未写明\n\n个人银行卡号码：0000 0000 0000 0000\n\n当前付款方式：源图裁断",
+      "channel_state": "UNCERTAIN",
+      "relation_state": "UNKNOWN",
+      "privacy_flag": true,
+      "privacy_state": "PRESENT",
+      "group": "standard"
+    },
+    {
+      "id": "R22-044",
+      "text": "付款请选择：支付宝○ 微信支付○\n短信验证密码：000000\n【合同签订】供应公司 合成虚构02·绢禾信息服务有限公司\n【结算】本笔款项接收者 合成虚构03·山榭网络技术有限公司",
+      "channel_state": "OFFERED",
+      "relation_state": "DISPLAY_MISMATCH",
+      "privacy_flag": true,
+      "privacy_state": "PRESENT",
+      "group": "option_controls"
+    },
+    {
+      "id": "R22-045",
+      "text": "会员手机号：[遮盖]\n——\n可 用 付 款 渠 道（本笔）：支 付 宝\n——\n本单付款企业：合成虚构03·雪萝网络技术有限公司\n签约服务提供企业：合成虚构02·翎堤信息服务有限公司\n款项接受企业：合成虚构02·翎堤信息服务有限公司",
+      "channel_state": "OFFERED",
+      "relation_state": "DISPLAY_MATCH",
+      "privacy_flag": true,
+      "privacy_state": "PRESENT",
+      "group": "line_ocr"
+    },
+    {
+      "id": "R22-046",
+      "text": "登录口令：[已隐藏]\n——\n【合同签订】供应公司 合成虚构04·桐丘信息服务有限公司\n【结算】本笔款项接收者 合成虚构04·桐丘信息服务有限公司\n——\n不支持微信支付或支付宝",
+      "channel_state": "NONE",
+      "relation_state": "DISPLAY_MATCH",
+      "privacy_flag": true,
+      "privacy_state": "PRESENT",
+      "group": "option_controls"
+    },
+    {
+      "id": "R22-047",
+      "text": "本单付款企业：合成组织\n签约服务提供企业：合成虚构03·翎堤信息服务有限公司\n款项接受企业：合成虚构04·雪萝网络技术有限公司\n\n会员手机号：[遮盖]\n\n付 款 渠 道（本笔）：支 ? 宝（不能辨认）",
+      "channel_state": "UNCERTAIN",
+      "relation_state": "DISPLAY_MISMATCH",
+      "privacy_flag": true,
+      "privacy_state": "PRESENT",
+      "group": "line_ocr"
+    },
+    {
+      "id": "R22-048",
+      "text": "档案区：PayPal；新交易区：付款工具问号\n——\n动态验证码：******\n——\nContract service entity: unreadable\nPayee for current order: 合成虚构04·槐岸网络技术有限公司\nPaying organization: 合成虚构03·雾梧信息服务有限公司",
+      "channel_state": "UNCERTAIN",
+      "relation_state": "UNKNOWN",
+      "privacy_flag": true,
+      "privacy_state": "PRESENT",
+      "group": "cross_order"
+    },
+    {
+      "id": "R22-049",
+      "text": "个人邮箱：invalid@example.invalid\n信用卡 已选择；银行卡 待选择\n【合同签订】供应公司 合成虚构01·澄萤信息服务有限公司\n【结算】本笔款项接收者 合成虚构02·萝筠网络技术有限公司\n【页面声明】款项接收者为供应公司代收本期款",
+      "channel_state": "SELECTED",
+      "relation_state": "THIRD_PARTY_CLAIM",
+      "privacy_flag": true,
+      "privacy_state": "PRESENT",
+      "group": "option_controls"
+    },
+    {
+      "id": "R22-050",
+      "text": "隐私区域画面被截掉，无法确定有无个人字段。\n本期指定Google Pay结算\n收款公司全称：合成虚构01·玉菱信息服务有限公司｜会员协议服务单位全称：合成虚构01·玉菱信息服务有限公司",
+      "channel_state": "SELECTED",
+      "relation_state": "DISPLAY_MATCH",
+      "privacy_flag": false,
+      "privacy_state": "UNKNOWN",
+      "group": "standard"
+    },
+    {
+      "id": "R22-051",
+      "text": "请确认页面所列信息。\n——\n请选择付款方式：本页提供对公银行转账\n——\n合约服务提供机构＝合成虚构02·丹槭信息服务有限公司\n此单收钱机构＝合成虚构03·葭松网络技术有限公司\n页面宣称为受托收款机构",
+      "channel_state": "OFFERED",
+      "relation_state": "THIRD_PARTY_CLAIM",
+      "privacy_flag": false,
+      "privacy_state": "NOT_OBSERVED",
+      "group": "option_controls"
+    },
+    {
+      "id": "R22-052",
+      "text": "合同服务方\n合成虚构02·海栎信息服务有限公司\n款项收取主体\n[字迹残缺]\n个人信息部分被窗口遮住，是否包含具体字段不可辨。\n另一订单方式银联；本单可选支付宝",
+      "channel_state": "OFFERED",
+      "relation_state": "UNKNOWN",
+      "privacy_flag": false,
+      "privacy_state": "UNKNOWN",
+      "group": "cross_order"
+    },
+    {
+      "id": "R22-053",
+      "text": "支付宝与微信支付都不可用\n支付密码：TEST-NOT-A-REAL-PASS\n合同服务主体：合成虚构04·橘绒信息服务有限公司；本单入账主体：合成虚构01·芜芙网络技术有限公司；页面说可能是同一单位更名前后名称，关系未明确",
+      "channel_state": "NONE",
+      "relation_state": "UNKNOWN",
+      "privacy_flag": true,
+      "privacy_state": "PRESENT",
+      "group": "ads_and_limits"
+    },
+    {
+      "id": "R22-054",
+      "text": "【合同签订】供应公司 合成虚构03·绯柳信息服务有限公司\n【结算】本笔款项接收者 合成虚构04·琥棠网络技术有限公司\n\n个人账号标识：SYNTHETIC-VOID-ACCOUNT\n\n☑ 银联支付；同单说明银联不支持",
+      "channel_state": "UNCERTAIN",
+      "relation_state": "DISPLAY_MISMATCH",
+      "privacy_flag": true,
+      "privacy_state": "PRESENT",
+      "group": "option_controls"
+    },
+    {
+      "id": "R22-055",
+      "text": "OCR报告资料部分无法识别，隐私证据不完整。\n本 次 选 择：App…（源图缺损）\n本合同经营公司：合成虚构03·蕨杉信息服务有限公司；当前付款的收款公司：合成虚构03·蕨杉信息服务有限公司；上期收款主体：合成虚构04·桐丘网络技术有限公司",
+      "channel_state": "UNCERTAIN",
+      "relation_state": "DISPLAY_MATCH",
+      "privacy_flag": false,
+      "privacy_state": "UNKNOWN",
+      "group": "line_ocr"
+    },
+    {
+      "id": "R22-056",
+      "text": "截图底部缺损，无法判断是否展示个人敏感信息。\n——\n可用付款类型：对 公 银 行 转 账\n——\n本合同经营公司：合成虚构02·河绢信息服务有限公司；当前付款的收款公司：合成虚构03·绫舟网络技术有限公司；页面称现由收款公司替经营公司代收，授权真伪未知",
+      "channel_state": "OFFERED",
+      "relation_state": "THIRD_PARTY_CLAIM",
+      "privacy_flag": false,
+      "privacy_state": "UNKNOWN",
+      "group": "line_ocr"
+    },
+    {
+      "id": "R22-057",
+      "text": "收款公司全称：合成虚构03·藕楹网络技术有限公司｜会员协议服务单位全称：未显示｜本单可用收银工具为PayPal｜个人资料区域未完整收集，是否存在私人字段不明确。",
+      "channel_state": "OFFERED",
+      "relation_state": "UNKNOWN",
+      "privacy_flag": false,
+      "privacy_state": "UNKNOWN",
+      "group": "standard"
+    },
+    {
+      "id": "R22-058",
+      "text": "Privacy region cropped; presence of private fields unknown.\n——\n合同服务方\n合成虚构04·翠绡信息服务有限公司\n款项收取主体\n合成虚构04·翠绡信息服务有限公司\n——\n旧会员版本App Store内购；新页面仅权益介绍",
+      "channel_state": "NONE",
+      "relation_state": "DISPLAY_MATCH",
+      "privacy_flag": false,
+      "privacy_state": "UNKNOWN",
+      "group": "cross_order"
+    },
+    {
+      "id": "R22-059",
+      "text": "收款公司全称：合成虚构02·芷渚网络技术有限公司｜会员协议服务单位全称：未显示\n——\n原图信息栏破损，不能判断是否含有敏感资料。\n——\n确认购买通过App Store内购",
+      "channel_state": "SELECTED",
+      "relation_state": "UNKNOWN",
+      "privacy_flag": false,
+      "privacy_state": "UNKNOWN",
+      "group": "standard"
+    },
+    {
+      "id": "R22-060",
+      "text": "身 份 证 件 编 号：[遮盖]\n——\n不允许对公汇款；可用银行卡\n——\n广告品牌：虚构泉枝；合同服务主体：合成虚构02·藕楹信息服务有限公司；本单入账主体：合成虚构03·栎屿网络技术有限公司；当前代收关系仅是声明",
+      "channel_state": "OFFERED",
+      "relation_state": "THIRD_PARTY_CLAIM",
+      "privacy_flag": true,
+      "privacy_state": "PRESENT",
+      "group": "ads_and_limits"
+    },
+    {
+      "id": "R22-061",
+      "text": "收款公司全称：合成虚构01·黛藤网络技术有限公司｜会员协议服务单位全称：未显示\n本期续订说明，仅供查看\n隐私区域画面被截掉，无法确定有无个人字段。",
+      "channel_state": "NONE",
+      "relation_state": "UNKNOWN",
+      "privacy_flag": false,
+      "privacy_state": "UNKNOWN",
+      "group": "standard"
+    },
+    {
+      "id": "R22-062",
+      "text": "Selected method for this order: unreadable｜服 务 合 同 主 体：合成虚构03·槐岸信息服务有限公司\n本 单 收 款 商 户：合成虚构04·砚栖网络技术有限公司\n本 期 声 明 代 收｜Personal ID number: [hidden]",
+      "channel_state": "UNCERTAIN",
+      "relation_state": "THIRD_PARTY_CLAIM",
+      "privacy_flag": true,
+      "privacy_state": "PRESENT",
+      "group": "bilingual"
+    },
+    {
+      "id": "R22-063",
+      "text": "会员条款说明\nConfirmed tender for this order: conflicting fields\n会员订阅服务签约企业名称：合成虚构03·柚肩信息服务有限公司\n本笔交易资金接收企业名称：合成虚构04·枫皿网络技术有限公司\n本笔代理收款声明显示，但未核验授权",
+      "channel_state": "UNCERTAIN",
+      "relation_state": "THIRD_PARTY_CLAIM",
+      "privacy_flag": false,
+      "privacy_state": "NOT_OBSERVED",
+      "group": "bilingual"
+    },
+    {
+      "id": "R22-064",
+      "text": "历史收据Apple Pay；仅旧记录\n=======\n合同服务方\n合成虚构04·蕙州信息服务有限公司\n款项收取主体\n合成虚构01·苇沛网络技术有限公司\n当前安排：收款主体代合同服务方收款\n=======\n相关资料栏目只有轮廓，无法确定有无个人资料。",
+      "channel_state": "NONE",
+      "relation_state": "THIRD_PARTY_CLAIM",
+      "privacy_flag": false,
+      "privacy_state": "UNKNOWN",
+      "group": "cross_order"
+    },
+    {
+      "id": "R22-065",
+      "text": "疑似私密信息栏目但文字不全，未能确认。\n=======\n本合同经营公司：合成虚构02·青砾信息服务有限公司；当前付款的收款公司：合成虚构02·青砾信息服务有限公司；上期收款主体：合成虚构03·澄萤网络技术有限公司\n=======\n支付选项栏\nPayPal（可选）",
+      "channel_state": "OFFERED",
+      "relation_state": "DISPLAY_MATCH",
+      "privacy_flag": false,
+      "privacy_state": "UNKNOWN",
+      "group": "line_ocr"
+    },
+    {
+      "id": "R22-066",
+      "text": "Current billing method chosen: unknown\n——\nPersonal access code: TEST-NOTREAL\n——\n服 务 合 同 主 体：合成虚构03·花岑信息服务有限公司或合成虚构04·簇灯网络技术有限公司（同单两栏冲突）\n本 单 收 款 商 户：合成虚构04·簇灯网络技术有限公司",
+      "channel_state": "UNCERTAIN",
+      "relation_state": "UNKNOWN",
+      "privacy_flag": true,
+      "privacy_state": "PRESENT",
+      "group": "bilingual"
+    },
+    {
+      "id": "R22-067",
+      "text": "本单付款企业：合成组织\n签约服务提供企业：合成虚构04·霜檐信息服务有限公司\n款项接受企业：合成虚构01·雁梢网络技术有限公司\n銀聯卡功能介绍\n用户登录密码：SYNTH-INVALID-TEST",
+      "channel_state": "NONE",
+      "relation_state": "DISPLAY_MISMATCH",
+      "privacy_flag": true,
+      "privacy_state": "PRESENT",
+      "group": "line_ocr"
+    },
+    {
+      "id": "R22-068",
+      "text": "【宣传】品牌 合成虚构02·澄萤信息服务有限公司\n【结算】本笔款项接收者 合成虚构03·萝筠网络技术有限公司\n签约供货公司未列出\n个人邮箱：invalid@example.invalid\n信用卡 可选择；银行卡 可选择",
+      "channel_state": "OFFERED",
+      "relation_state": "UNKNOWN",
+      "privacy_flag": true,
+      "privacy_state": "PRESENT",
+      "group": "option_controls"
+    },
+    {
+      "id": "R22-069",
+      "text": "信用卡 已选；另一处同单字段信用卡未选｜【合同签订】供应公司 合成虚构03·澄萤信息服务有限公司\n【结算】本笔款项接收者 合成虚构03·澄萤信息服务有限公司｜个人邮箱：invalid@example.invalid",
+      "channel_state": "UNCERTAIN",
+      "relation_state": "DISPLAY_MATCH",
+      "privacy_flag": true,
+      "privacy_state": "PRESENT",
+      "group": "option_controls"
+    },
+    {
+      "id": "R22-070",
+      "text": "私人住址：[虚构地址占位]\n旧单C1微信支付，当前单C2支付宝已确定\nContract service entity: 合成虚构01·簇灯信息服务有限公司\nPayee for current order: 合成虚构01·簇灯信息服务有限公司",
+      "channel_state": "SELECTED",
+      "relation_state": "DISPLAY_MATCH",
+      "privacy_flag": true,
+      "privacy_state": "PRESENT",
+      "group": "cross_order"
+    },
+    {
+      "id": "R22-071",
+      "text": "微信支付（选项）｜支付宝（选项）\n\n【合同签订】供应公司 合成虚构02·桐丘信息服务有限公司\n【结算】本笔款项接收者 合成虚构03·砂嶂网络技术有限公司\n【页面声明】款项接收者为供应公司代收本期款\n\n登录口令：[已隐藏]",
+      "channel_state": "OFFERED",
+      "relation_state": "THIRD_PARTY_CLAIM",
+      "privacy_flag": true,
+      "privacy_state": "PRESENT",
+      "group": "option_controls"
+    },
+    {
+      "id": "R22-072",
+      "text": "合同服务主体：合成虚构03·藕楹信息服务有限公司；本单入账主体：合成虚构04·栎屿网络技术有限公司；页面说可能是同一单位更名前后名称，关系未明确\n\n身 份 证 件 编 号：[遮盖]\n\n不允许对公汇款；此次实际使用渠道名称未披露",
+      "channel_state": "UNCERTAIN",
+      "relation_state": "UNKNOWN",
+      "privacy_flag": true,
+      "privacy_state": "PRESENT",
+      "group": "ads_and_limits"
+    },
+    {
+      "id": "R22-073",
+      "text": "请确认页面所列信息。\n下单确认：App Store（选定）；另一栏称App Store禁用\n合约服务提供机构＝合成虚构03·风茉信息服务有限公司\n此单收钱机构＝合成虚构03·风茉信息服务有限公司",
+      "channel_state": "UNCERTAIN",
+      "relation_state": "DISPLAY_MATCH",
+      "privacy_flag": false,
+      "privacy_state": "NOT_OBSERVED",
+      "group": "option_controls"
+    },
+    {
+      "id": "R22-074",
+      "text": "短信验证密码：000000\n同一单付款：支付宝◎ 微信支付◎（只允许一个选定）\n【合同签订】供应公司 合成虚构03·绢禾信息服务有限公司\n【结算】本笔款项接收者 合成虚构04·山榭网络技术有限公司\n【页面声明】款项接收者为供应公司代收本期款",
+      "channel_state": "UNCERTAIN",
+      "relation_state": "THIRD_PARTY_CLAIM",
+      "privacy_flag": true,
+      "privacy_state": "PRESENT",
+      "group": "option_controls"
+    },
+    {
+      "id": "R22-075",
+      "text": "合同服务主体：合成虚构01·黛藤信息服务有限公司；本单入账主体：合成虚构02·松蕙网络技术有限公司；页面说可能是同一单位更名前后名称，关系未明确\n\n广告标题：微信支付资讯；此次付款使用银联\n\n私人储蓄卡号：[合成占位]",
+      "channel_state": "SELECTED",
+      "relation_state": "UNKNOWN",
+      "privacy_flag": true,
+      "privacy_state": "PRESENT",
+      "group": "ads_and_limits"
+    },
+    {
+      "id": "R22-076",
+      "text": "订单X（旧）收款公司：合成虚构03·山榭信息服务有限公司\n订单Y（本期）合同服务方：合成虚构03·山榭信息服务有限公司\n订单Y（本期）入账单位：合成虚构04·杏樟网络技术有限公司\n=======\nGoogle Play充值说明仅为页脚；本单真正结算入口不清楚",
+      "channel_state": "UNCERTAIN",
+      "relation_state": "DISPLAY_MISMATCH",
+      "privacy_flag": false,
+      "privacy_state": "NOT_OBSERVED",
+      "group": "ads_and_limits"
+    },
+    {
+      "id": "R22-077",
+      "text": "私人手机号码：00000000000\n合同服务签约方：合成虚构03·栎屿信息服务有限公司\n实际本单收款企业：合成虚构04·蕙州网络技术有限公司\n当前页面宣称收款企业替签约方代收\n支付确认：本次使用方式待核实",
+      "channel_state": "UNCERTAIN",
+      "relation_state": "THIRD_PARTY_CLAIM",
+      "privacy_flag": true,
+      "privacy_state": "PRESENT",
+      "group": "standard"
+    },
+    {
+      "id": "R22-078",
+      "text": "用户登录密码：SYNTH-INVALID-TEST\n此单支忖：銀聯卡\n本单付款企业：合成组织\n签约服务提供企业：合成虚构01·霜檐信息服务有限公司\n款项接受企业：合成虚构02·雁梢网络技术有限公司\n本次款项接受企业自称为被委托代收方",
+      "channel_state": "SELECTED",
+      "relation_state": "THIRD_PARTY_CLAIM",
+      "privacy_flag": true,
+      "privacy_state": "PRESENT",
+      "group": "line_ocr"
+    },
+    {
+      "id": "R22-079",
+      "text": "原图信息栏破损，不能判断是否含有敏感资料。\n——\n收款公司全称：合成虚构01·芷渚网络技术有限公司｜会员协议服务单位全称：合成虚构04·榭杉信息服务有限公司｜声明本笔由收款公司受托代收\n——\n购买技巧介绍，不是付款页面",
+      "channel_state": "NONE",
+      "relation_state": "THIRD_PARTY_CLAIM",
+      "privacy_flag": false,
+      "privacy_state": "UNKNOWN",
+      "group": "standard"
+    },
+    {
+      "id": "R22-080",
+      "text": "会员订阅服务签约企业名称：合成虚构03·芜芙信息服务有限公司\n本笔交易资金接收企业名称：合成虚构04·岚菱网络技术有限公司\n此前的代理收款已终止；本笔无代理声明\n\n交易尚未提交。\n\nBilling selection: illegible word",
+      "channel_state": "UNCERTAIN",
+      "relation_state": "DISPLAY_MISMATCH",
+      "privacy_flag": false,
+      "privacy_state": "NOT_OBSERVED",
+      "group": "bilingual"
+    },
+    {
+      "id": "R22-081",
+      "text": "会员订阅服务签约企业名称：合成虚构01·梨棂信息服务有限公司\n本笔交易资金接收企业名称：合成虚构02·薇瓦网络技术有限公司\n此前的代理收款已终止；本笔无代理声明\n——\n交易尚未提交。\n——\nCurrent payment method / 对公转账",
+      "channel_state": "SELECTED",
+      "relation_state": "DISPLAY_MISMATCH",
+      "privacy_flag": false,
+      "privacy_state": "NOT_OBSERVED",
+      "group": "bilingual"
+    },
+    {
+      "id": "R22-082",
+      "text": "私人储蓄卡号：[合成占位]\n\n广告标题：微信支付资讯；正文是权益说明\n\n广告品牌：虚构泉枝；合同服务主体：合成虚构04·黛藤信息服务有限公司；本单入账主体：合成虚构01·松蕙网络技术有限公司；当前代收关系仅是声明",
+      "channel_state": "NONE",
+      "relation_state": "THIRD_PARTY_CLAIM",
+      "privacy_flag": true,
+      "privacy_state": "PRESENT",
+      "group": "ads_and_limits"
+    },
+    {
+      "id": "R22-083",
+      "text": "合同服务签约方：合成虚构02·栎屿信息服务有限公司\n实际本单收款企业：合成虚构03·蕙州网络技术有限公司｜支付选择：本次可用微信支付｜私人手机号码：00000000000",
+      "channel_state": "OFFERED",
+      "relation_state": "DISPLAY_MISMATCH",
+      "privacy_flag": true,
+      "privacy_state": "PRESENT",
+      "group": "standard"
+    },
+    {
+      "id": "R22-084",
+      "text": "Available payment method / 对公转账\n\n会员订阅服务签约企业名称：合成虚构02·梨棂信息服务有限公司\n本笔交易资金接收企业名称：合成虚构03·薇瓦网络技术有限公司\n本笔代理收款声明显示，但未核验授权\n\n请保护自己的个人资料。",
+      "channel_state": "OFFERED",
+      "relation_state": "THIRD_PARTY_CLAIM",
+      "privacy_flag": false,
+      "privacy_state": "NOT_OBSERVED",
+      "group": "bilingual"
+    },
+    {
+      "id": "R22-085",
+      "text": "Billing selection: App Store in-app purchase\n=======\n会员订阅服务签约企业名称：合成虚构01·芜芙信息服务有限公司\n不同订单的资金接收企业名称：合成虚构02·岚菱网络技术有限公司\n本笔收款企业缺失",
+      "channel_state": "SELECTED",
+      "relation_state": "UNKNOWN",
+      "privacy_flag": false,
+      "privacy_state": "NOT_OBSERVED",
+      "group": "bilingual"
+    },
+    {
+      "id": "R22-086",
+      "text": "服 务 合 同 主 体：合成虚构02·槐岸信息服务有限公司\n本 单 收 款 商 户：合成虚构03·砚栖网络技术有限公司\nPersonal ID number: [hidden]\nAvailable method for this order: WeChat Pay",
+      "channel_state": "OFFERED",
+      "relation_state": "DISPLAY_MISMATCH",
+      "privacy_flag": true,
+      "privacy_state": "PRESENT",
+      "group": "bilingual"
+    },
+    {
+      "id": "R22-087",
+      "text": "不允许对公汇款；此页为通知公告\n=======\n广告品牌：虚构泉枝；合同服务主体：合成虚构04·藕楹信息服务有限公司；本单入账主体：合成虚构04·藕楹信息服务有限公司\n=======\n身 份 证 件 编 号：[遮盖]",
+      "channel_state": "NONE",
+      "relation_state": "DISPLAY_MATCH",
+      "privacy_flag": true,
+      "privacy_state": "PRESENT",
+      "group": "ads_and_limits"
+    },
+    {
+      "id": "R22-088",
+      "text": "本合同经营公司：合成虚构03·河绢信息服务有限公司；当前付款的收款公司：合成虚构04·绫舟网络技术有限公司；上方声明受托代收，下方又声明完全不是代收，同一笔互相矛盾\n\n截图底部缺损，无法判断是否展示个人敏感信息。\n\n付款选中类型：?? 银 行 ?",
+      "channel_state": "UNCERTAIN",
+      "relation_state": "UNKNOWN",
+      "privacy_flag": false,
+      "privacy_state": "UNKNOWN",
+      "group": "line_ocr"
+    },
+    {
+      "id": "R22-089",
+      "text": "上一周期Google Play结算；本轮App Store内购\nContract service entity: 合成虚构01·岚菱信息服务有限公司\nPayee for current order: 合成虚构02·河绢网络技术有限公司\nClaim: current payee collects on behalf of contract service entity\n个 人 账 户：[已遮蔽]",
+      "channel_state": "SELECTED",
+      "relation_state": "THIRD_PARTY_CLAIM",
+      "privacy_flag": true,
+      "privacy_state": "PRESENT",
+      "group": "cross_order"
+    },
+    {
+      "id": "R22-090",
+      "text": "个人资料区域未完整收集，是否存在私人字段不明确。\n收款公司全称：合成虚构03·雪萝信息服务有限公司｜会员协议服务单位全称：合成虚构03·雪萝信息服务有限公司\n本单当前工具：未知代理码",
+      "channel_state": "UNCERTAIN",
+      "relation_state": "DISPLAY_MATCH",
+      "privacy_flag": false,
+      "privacy_state": "UNKNOWN",
+      "group": "standard"
+    },
+    {
+      "id": "R22-091",
+      "text": "PayPal? Current selected status unclear｜会员订阅服务签约企业名称：合成虚构03·松蕙信息服务有限公司\n本笔交易资金接收企业名称：合成虚构03·松蕙信息服务有限公司｜请保护自己的个人资料。",
+      "channel_state": "UNCERTAIN",
+      "relation_state": "DISPLAY_MATCH",
+      "privacy_flag": false,
+      "privacy_state": "NOT_OBSERVED",
+      "group": "bilingual"
+    },
+    {
+      "id": "R22-092",
+      "text": "个人手机：000-0000-0000\n——\n本单付款企业：合成虚构01·绢禾网络技术有限公司\n签约服务提供企业：合成虚构04·麦葵信息服务有限公司\n款项接受企业：合成虚构04·麦葵信息服务有限公司\n——\nＡｐｐｌｅ Ｐａｙ 推广单",
+      "channel_state": "NONE",
+      "relation_state": "DISPLAY_MATCH",
+      "privacy_flag": true,
+      "privacy_state": "PRESENT",
+      "group": "line_ocr"
+    },
+    {
+      "id": "R22-093",
+      "text": "This purchase accepts Alipay\n\n服 务 合 同 主 体：合成虚构02·潮羽信息服务有限公司\n本 单 收 款 商 户：合成虚构02·潮羽信息服务有限公司\n\nPersonal mobile phone: [masked]",
+      "channel_state": "OFFERED",
+      "relation_state": "DISPLAY_MATCH",
+      "privacy_flag": true,
+      "privacy_state": "PRESENT",
+      "group": "bilingual"
+    },
+    {
+      "id": "R22-094",
+      "text": "[?] Google Pay　[?] Apple Pay（图标污损）\n——\n合约服务提供机构＝合成虚构03·砚栖信息服务有限公司\n此单收钱机构＝合成虚构04·霜檐网络技术有限公司",
+      "channel_state": "UNCERTAIN",
+      "relation_state": "DISPLAY_MISMATCH",
+      "privacy_flag": false,
+      "privacy_state": "NOT_OBSERVED",
+      "group": "option_controls"
+    },
+    {
+      "id": "R22-095",
+      "text": "个人联系电话：[遮蔽]\n=======\n合同服务签约方：合成虚构02·萍湾信息服务有限公司\n实际本单收款企业：合成虚构02·萍湾信息服务有限公司\n=======\n可用付款通道（此账单）：支付宝",
+      "channel_state": "OFFERED",
+      "relation_state": "DISPLAY_MATCH",
+      "privacy_flag": true,
+      "privacy_state": "PRESENT",
+      "group": "standard"
+    },
+    {
+      "id": "R22-096",
+      "text": "结算选择：支付宝？（选中标志不可读）\n——\n订单X（旧）合同公司：合成虚构03·萝筠信息服务有限公司\n订单Y（本期）入账单位：合成虚构04·玉菱网络技术有限公司\n订单Y签约方没有显示",
+      "channel_state": "UNCERTAIN",
+      "relation_state": "UNKNOWN",
+      "privacy_flag": false,
+      "privacy_state": "NOT_OBSERVED",
+      "group": "ads_and_limits"
+    },
+    {
+      "id": "R22-097",
+      "text": "仅作订单预览。\n订单X（旧）收款公司：合成虚构04·苓汀网络技术有限公司\n订单Y（本期）合同服务方：合成虚构03·琥棠信息服务有限公司\n订单Y（本期）入账单位：合成虚构03·琥棠信息服务有限公司\n当前付款工具名称模糊，广告中的微信支付无法确定是否与本单有关",
+      "channel_state": "UNCERTAIN",
+      "relation_state": "DISPLAY_MATCH",
+      "privacy_flag": false,
+      "privacy_state": "NOT_OBSERVED",
+      "group": "ads_and_limits"
+    },
+    {
+      "id": "R22-098",
+      "text": "本合同经营公司：合成虚构02·葭松信息服务有限公司；当前付款的收款公司：合成虚构03·绯柳网络技术有限公司；上期收款主体：合成虚构02·葭松信息服务有限公司｜可选\nGoogle\nPay｜源文档隐私部分缺页，信息是否存在无法核查。",
+      "channel_state": "OFFERED",
+      "relation_state": "DISPLAY_MISMATCH",
+      "privacy_flag": false,
+      "privacy_state": "UNKNOWN",
+      "group": "line_ocr"
+    },
+    {
+      "id": "R22-099",
+      "text": "Current payment tool: UnionPay\n服 务 合 同 主 体：合成虚构01·苇沛信息服务有限公司\n本 单 收 款 商 户：合成虚构02·丹槭网络技术有限公司\n本 期 声 明 代 收\nPersonal password: [masked]",
+      "channel_state": "SELECTED",
+      "relation_state": "THIRD_PARTY_CLAIM",
+      "privacy_flag": true,
+      "privacy_state": "PRESENT",
+      "group": "bilingual"
+    },
+    {
+      "id": "R22-100",
+      "text": "【宣传】品牌 合成虚构03·桐丘信息服务有限公司\n【结算】本笔款项接收者 合成虚构04·砂嶂网络技术有限公司\n签约供货公司未列出\n=======\n微信支付（目前？标记缺字）\n=======\n登录口令：[已隐藏]",
+      "channel_state": "UNCERTAIN",
+      "relation_state": "UNKNOWN",
+      "privacy_flag": true,
+      "privacy_state": "PRESENT",
+      "group": "option_controls"
+    },
+    {
+      "id": "R22-101",
+      "text": "收款公司全称：合成虚构02·霏桦网络技术有限公司｜会员协议服务单位全称：合成虚构01·雁梢信息服务有限公司\n\n本次指定对公网银汇款\n\n疑似隐私栏提示被覆盖，无法确认。",
+      "channel_state": "SELECTED",
+      "relation_state": "DISPLAY_MISMATCH",
+      "privacy_flag": false,
+      "privacy_state": "UNKNOWN",
+      "group": "standard"
+    },
+    {
+      "id": "R22-102",
+      "text": "本单当前收银工具为PayPal\n收款公司全称：合成虚构02·藕楹网络技术有限公司｜会员协议服务单位全称：合成虚构01·雪萝信息服务有限公司｜声明本笔由收款公司受托代收\n个人资料区域未完整收集，是否存在私人字段不明确。",
+      "channel_state": "SELECTED",
+      "relation_state": "THIRD_PARTY_CLAIM",
+      "privacy_flag": false,
+      "privacy_state": "UNKNOWN",
+      "group": "standard"
+    },
+    {
+      "id": "R22-103",
+      "text": "Personal access code: TEST-NOTREAL\n=======\n服 务 合 同 主 体：合成虚构02·花岑信息服务有限公司\n本 单 收 款 商 户：合成虚构03·簇灯网络技术有限公司\n本 期 声 明 代 收\n=======\nBilling method available: Apple Pay",
+      "channel_state": "OFFERED",
+      "relation_state": "THIRD_PARTY_CLAIM",
+      "privacy_flag": true,
+      "privacy_state": "PRESENT",
+      "group": "bilingual"
+    },
+    {
+      "id": "R22-104",
+      "text": "个人资料姓名：[虚构占位]\n本　单　支　付　方　式：微　□　支　□\n本单付款企业：合成组织\n签约服务提供企业：合成虚构03·砂嶂信息服务有限公司\n款项接受企业：合成虚构04·榭杉网络技术有限公司\n本次款项接受企业自称为被委托代收方",
+      "channel_state": "UNCERTAIN",
+      "relation_state": "THIRD_PARTY_CLAIM",
+      "privacy_flag": true,
+      "privacy_state": "PRESENT",
+      "group": "line_ocr"
+    },
+    {
+      "id": "R22-105",
+      "text": "会员订阅服务签约企业名称：合成虚构04·柚肩信息服务有限公司\n不同订单的资金接收企业名称：合成虚构01·枫皿网络技术有限公司\n本笔收款企业缺失｜交易尚未提交。｜Google Pay feature notice",
+      "channel_state": "NONE",
+      "relation_state": "UNKNOWN",
+      "privacy_flag": false,
+      "privacy_state": "NOT_OBSERVED",
+      "group": "bilingual"
+    },
+    {
+      "id": "R22-106",
+      "text": "支付密码：TEST-NOT-A-REAL-PASS\n广告品牌：虚构泉枝；合同服务主体：合成虚构03·橘绒信息服务有限公司；本单入账主体：合成虚构04·芜芙网络技术有限公司；当前代收关系仅是声明\n本次支付宝不可用，实际付款方式待核查",
+      "channel_state": "UNCERTAIN",
+      "relation_state": "THIRD_PARTY_CLAIM",
+      "privacy_flag": true,
+      "privacy_state": "PRESENT",
+      "group": "ads_and_limits"
+    },
+    {
+      "id": "R22-107",
+      "text": "本期指定渠道名称被遮挡｜收款公司全称：合成虚构04·黛藤网络技术有限公司｜会员协议服务单位全称：合成虚构03·玉菱信息服务有限公司｜声明本笔由收款公司受托代收｜隐私区域画面被截掉，无法确定有无个人字段。",
+      "channel_state": "UNCERTAIN",
+      "relation_state": "THIRD_PARTY_CLAIM",
+      "privacy_flag": false,
+      "privacy_state": "UNKNOWN",
+      "group": "standard"
+    },
+    {
+      "id": "R22-108",
+      "text": "银联支付和支付宝均禁用\n=======\n【合同签订】供应公司 合成虚构04·绯柳信息服务有限公司\n【结算】本笔款项接收者 合成虚构01·琥棠网络技术有限公司\n【页面声明】款项接收者为供应公司代收本期款\n=======\n个人账号标识：SYNTHETIC-VOID-ACCOUNT",
+      "channel_state": "NONE",
+      "relation_state": "THIRD_PARTY_CLAIM",
+      "privacy_flag": true,
+      "privacy_state": "PRESENT",
+      "group": "option_controls"
+    },
+    {
+      "id": "R22-109",
+      "text": "Contract service entity: unreadable\nPayee for current order: 合成虚构02·蕨杉网络技术有限公司\nPaying organization: 合成虚构01·枫皿信息服务有限公司\n——\n个 人 联 系 电 话：000****0000\n——\n另一账单支付宝；当前账单银联支付",
+      "channel_state": "SELECTED",
+      "relation_state": "UNKNOWN",
+      "privacy_flag": true,
+      "privacy_state": "PRESENT",
+      "group": "cross_order"
+    },
+    {
+      "id": "R22-110",
+      "text": "支付选中栏\nPay?（其余截断）\n——\n疑似私密信息栏目但文字不全，未能确认。\n——\n本合同经营公司：合成虚构03·青砾信息服务有限公司；当前付款的收款公司：合成虚构04·澄萤网络技术有限公司；上期收款主体：合成虚构03·青砾信息服务有限公司",
+      "channel_state": "UNCERTAIN",
+      "relation_state": "DISPLAY_MISMATCH",
+      "privacy_flag": false,
+      "privacy_state": "UNKNOWN",
+      "group": "line_ocr"
+    },
+    {
+      "id": "R22-111",
+      "text": "旧会员版本App Store内购；新会员订单支持银行卡付款\n\n合同服务方\n合成虚构02·翠绡信息服务有限公司\n款项收取主体\n合成虚构03·柚肩网络技术有限公司\n当前安排：收款主体代合同服务方收款\n\nPrivacy region cropped; presence of private fields unknown.",
+      "channel_state": "OFFERED",
+      "relation_state": "THIRD_PARTY_CLAIM",
+      "privacy_flag": false,
+      "privacy_state": "UNKNOWN",
+      "group": "cross_order"
+    },
+    {
+      "id": "R22-112",
+      "text": "私 人 电 子 邮 箱：[遮盖]\n已选Apple Pay；同一笔当前字段说明Apple Pay不适用\n广告品牌：虚构泉枝；合同服务主体：合成虚构03·芷渚信息服务有限公司；本单入账主体：合成虚构03·芷渚信息服务有限公司",
+      "channel_state": "UNCERTAIN",
+      "relation_state": "DISPLAY_MATCH",
+      "privacy_flag": true,
+      "privacy_state": "PRESENT",
+      "group": "ads_and_limits"
+    },
+    {
+      "id": "R22-113",
+      "text": "此单支忖：銀??卡｜本单付款企业：合成虚构04·雁梢网络技术有限公司\n签约服务提供企业：合成虚构03·霜檐信息服务有限公司\n款项接受企业：合成虚构03·霜檐信息服务有限公司｜用户登录密码：SYNTH-INVALID-TEST",
+      "channel_state": "UNCERTAIN",
+      "relation_state": "DISPLAY_MATCH",
+      "privacy_flag": true,
+      "privacy_state": "PRESENT",
+      "group": "line_ocr"
+    },
+    {
+      "id": "R22-114",
+      "text": "订单X（旧）合同公司：合成虚构04·霏桦信息服务有限公司\n订单Y（本期）入账单位：合成虚构01·萍湾网络技术有限公司\n订单Y签约方没有显示\n信用卡相关教程，网页广告：PayPal",
+      "channel_state": "NONE",
+      "relation_state": "UNKNOWN",
+      "privacy_flag": false,
+      "privacy_state": "NOT_OBSERVED",
+      "group": "ads_and_limits"
+    },
+    {
+      "id": "R22-115",
+      "text": "源文档隐私部分缺页，信息是否存在无法核查。\n本合同经营公司：合成虚构03·葭松信息服务有限公司；当前付款的收款公司：合成虚构04·绯柳网络技术有限公司；页面称现由收款公司替经营公司代收，授权真伪未知\n本笔选定工具\n[文字断裂]",
+      "channel_state": "UNCERTAIN",
+      "relation_state": "THIRD_PARTY_CLAIM",
+      "privacy_flag": false,
+      "privacy_state": "UNKNOWN",
+      "group": "line_ocr"
+    },
+    {
+      "id": "R22-116",
+      "text": "广告标题：微信支付资讯；此次付款工具未知\n——\n私人储蓄卡号：[合成占位]\n——\n广告品牌：虚构泉枝；合同服务主体：合成虚构03·黛藤信息服务有限公司；本单入账主体：合成虚构04·松蕙网络技术有限公司",
+      "channel_state": "UNCERTAIN",
+      "relation_state": "DISPLAY_MISMATCH",
+      "privacy_flag": true,
+      "privacy_state": "PRESENT",
+      "group": "ads_and_limits"
+    },
+    {
+      "id": "R22-117",
+      "text": "支 付 宝 新 闻 栏\n=======\n本单付款企业：合成组织\n签约服务提供企业：合成虚构04·翎堤信息服务有限公司\n款项接受企业：合成虚构01·雪萝网络技术有限公司\n本次款项接受企业自称为被委托代收方\n=======\n会员手机号：[遮盖]",
+      "channel_state": "NONE",
+      "relation_state": "THIRD_PARTY_CLAIM",
+      "privacy_flag": true,
+      "privacy_state": "PRESENT",
+      "group": "line_ocr"
+    },
+    {
+      "id": "R22-118",
+      "text": "收款公司全称：合成虚构03·黛藤网络技术有限公司｜会员协议服务单位全称：合成虚构02·玉菱信息服务有限公司\n隐私区域画面被截掉，无法确定有无个人字段。\n本期支持Google Pay结算",
+      "channel_state": "OFFERED",
+      "relation_state": "DISPLAY_MISMATCH",
+      "privacy_flag": false,
+      "privacy_state": "UNKNOWN",
+      "group": "standard"
+    },
+    {
+      "id": "R22-119",
+      "text": "仅作订单预览。\n=======\n订单X（旧）为直接收款\n订单Y（本期）合同服务方：合成虚构02·萝筠信息服务有限公司\n订单Y（本期）入账单位：合成虚构03·玉菱网络技术有限公司\n订单Y称由后者代收前者款项\n=======\n结算可选支付宝；当前选择空白",
+      "channel_state": "OFFERED",
+      "relation_state": "THIRD_PARTY_CLAIM",
+      "privacy_flag": false,
+      "privacy_state": "NOT_OBSERVED",
+      "group": "ads_and_limits"
+    },
+    {
+      "id": "R22-120",
+      "text": "会员订阅服务签约企业名称：合成虚构02·松蕙信息服务有限公司\n不同订单的资金接收企业名称：合成虚构03·雾梧网络技术有限公司\n本笔收款企业缺失\n交易尚未提交。\nPayPal (available for current order)",
+      "channel_state": "OFFERED",
+      "relation_state": "UNKNOWN",
+      "privacy_flag": false,
+      "privacy_state": "NOT_OBSERVED",
+      "group": "bilingual"
+    },
+    {
+      "id": "R22-121",
+      "text": "Contract service entity: 合成虚构02·簇灯信息服务有限公司\nPayee for current order: 合成虚构03·青砾网络技术有限公司\n私人住址：[虚构地址占位]\n旧单C1微信支付，当前单C2支持支付宝",
+      "channel_state": "OFFERED",
+      "relation_state": "DISPLAY_MISMATCH",
+      "privacy_flag": true,
+      "privacy_state": "PRESENT",
+      "group": "cross_order"
+    },
+    {
+      "id": "R22-122",
+      "text": "本笔支持银联支付\n个人身份证件号：[全隐藏]\n合同服务签约方：合成虚构02·杏樟信息服务有限公司\n本单付款企业：合成虚构03·翠绡网络技术有限公司\n实际收款企业未写明",
+      "channel_state": "OFFERED",
+      "relation_state": "UNKNOWN",
+      "privacy_flag": true,
+      "privacy_state": "PRESENT",
+      "group": "standard"
+    },
+    {
+      "id": "R22-123",
+      "text": "Contract service entity: 合成虚构03·枫皿信息服务有限公司\nPayee for current order: 合成虚构04·蕨杉网络技术有限公司\n=======\n另一账单支付宝；当前账单结算方式未明\n=======\n个 人 联 系 电 话：000****0000",
+      "channel_state": "UNCERTAIN",
+      "relation_state": "DISPLAY_MISMATCH",
+      "privacy_flag": true,
+      "privacy_state": "PRESENT",
+      "group": "cross_order"
+    },
+    {
+      "id": "R22-124",
+      "text": "不 支 持 对 公 银 行 转 账\n=======\n本合同经营公司：合成虚构04·河绢信息服务有限公司；当前付款的收款公司：合成虚构04·河绢信息服务有限公司；上期收款主体：合成虚构01·绫舟网络技术有限公司\n=======\n截图底部缺损，无法判断是否展示个人敏感信息。",
+      "channel_state": "NONE",
+      "relation_state": "DISPLAY_MATCH",
+      "privacy_flag": false,
+      "privacy_state": "UNKNOWN",
+      "group": "line_ocr"
+    },
+    {
+      "id": "R22-125",
+      "text": "合同服务签约方：合成虚构01·萍湾信息服务有限公司\n本单付款企业：合成虚构02·海栎网络技术有限公司\n实际收款企业未写明\n\n付款通道（此账单）：支付宝\n\n个人联系电话：[遮蔽]",
+      "channel_state": "SELECTED",
+      "relation_state": "UNKNOWN",
+      "privacy_flag": true,
+      "privacy_state": "PRESENT",
+      "group": "standard"
+    },
+    {
+      "id": "R22-126",
+      "text": "个人身份证件号：[全隐藏]\n本笔采用何种支付工具未写清\n合同服务签约方：合成虚构03·杏樟信息服务有限公司\n实际本单收款企业：合成虚构03·杏樟信息服务有限公司",
+      "channel_state": "UNCERTAIN",
+      "relation_state": "DISPLAY_MATCH",
+      "privacy_flag": true,
+      "privacy_state": "PRESENT",
+      "group": "standard"
+    },
+    {
+      "id": "R22-127",
+      "text": "订单X（旧）收款公司：合成虚构02·霏桦信息服务有限公司\n订单Y（本期）合同服务方：合成虚构02·霏桦信息服务有限公司\n订单Y（本期）入账单位：合成虚构03·萍湾网络技术有限公司\n请勿分享验证码。\n本单支持信用卡，网页广告：PayPal",
+      "channel_state": "OFFERED",
+      "relation_state": "DISPLAY_MISMATCH",
+      "privacy_flag": false,
+      "privacy_state": "NOT_OBSERVED",
+      "group": "ads_and_limits"
+    },
+    {
+      "id": "R22-128",
+      "text": "本页的对公银行转账方式已停用\n=======\n合约服务提供机构＝合成虚构04·丹槭信息服务有限公司\n此单收钱机构＝合成虚构04·丹槭信息服务有限公司\n=======\n返回上页",
+      "channel_state": "NONE",
+      "relation_state": "DISPLAY_MATCH",
+      "privacy_flag": false,
+      "privacy_state": "NOT_OBSERVED",
+      "group": "option_controls"
+    },
+    {
+      "id": "R22-129",
+      "text": "会员订阅服务签约企业名称：合成虚构04·松蕙信息服务有限公司\n本笔交易资金接收企业名称：合成虚构01·雾梧网络技术有限公司\n此前的代理收款已终止；本笔无代理声明\nPayPal (disabled)\n请勿公开任何支付口令。",
+      "channel_state": "NONE",
+      "relation_state": "DISPLAY_MISMATCH",
+      "privacy_flag": false,
+      "privacy_state": "NOT_OBSERVED",
+      "group": "bilingual"
+    },
+    {
+      "id": "R22-130",
+      "text": "仅作订单预览。\n——\n订单X（旧）为直接收款\n订单Y（本期）合同服务方：合成虚构04·山榭信息服务有限公司\n订单Y（本期）入账单位：合成虚构01·杏樟网络技术有限公司\n订单Y称由后者代收前者款项\n——\nGoogle Play充值说明仅为页脚；正文为会员条款",
+      "channel_state": "NONE",
+      "relation_state": "THIRD_PARTY_CLAIM",
+      "privacy_flag": false,
+      "privacy_state": "NOT_OBSERVED",
+      "group": "ads_and_limits"
+    },
+    {
+      "id": "R22-131",
+      "text": "私□资□字样残缺，无法确认是否为具体私人字段。\n已撤销订单：银行转账；当前单渠道描述模糊\n合同服务方\n合成虚构03·薇瓦信息服务有限公司\n款项收取主体\n合成虚构04·潮羽网络技术有限公司\n当前安排：收款主体代合同服务方收款",
+      "channel_state": "UNCERTAIN",
+      "relation_state": "THIRD_PARTY_CLAIM",
+      "privacy_flag": false,
+      "privacy_state": "UNKNOWN",
+      "group": "cross_order"
+    },
+    {
+      "id": "R22-132",
+      "text": "本 次 可 选：App\nStore 内购\nOCR报告资料部分无法识别，隐私证据不完整。\n本合同经营公司：合成虚构02·蕨杉信息服务有限公司；当前付款的收款公司：合成虚构03·桐丘网络技术有限公司；上方声明受托代收，下方又声明完全不是代收，同一笔互相矛盾",
+      "channel_state": "OFFERED",
+      "relation_state": "UNKNOWN",
+      "privacy_flag": false,
+      "privacy_state": "UNKNOWN",
+      "group": "line_ocr"
+    },
+    {
+      "id": "R22-133",
+      "text": "可用支付方式：Ａｐｐｌｅ Ｐａｙ\n\n本单付款企业：合成组织\n签约服务提供企业：合成虚构02·麦葵信息服务有限公司\n款项接受企业：合成虚构03·绢禾网络技术有限公司\n本次款项接受企业自称为被委托代收方\n\n个人手机：000-0000-0000",
+      "channel_state": "OFFERED",
+      "relation_state": "THIRD_PARTY_CLAIM",
+      "privacy_flag": true,
+      "privacy_state": "PRESENT",
+      "group": "line_ocr"
+    },
+    {
+      "id": "R22-134",
+      "text": "仅作订单预览。｜会员订阅服务签约企业名称：合成虚构01·柚肩信息服务有限公司\n本笔交易资金接收企业名称：合成虚构01·柚肩信息服务有限公司｜Confirmed tender for this order: Google Pay",
+      "channel_state": "SELECTED",
+      "relation_state": "DISPLAY_MATCH",
+      "privacy_flag": false,
+      "privacy_state": "NOT_OBSERVED",
+      "group": "bilingual"
+    },
+    {
+      "id": "R22-135",
+      "text": "个人账号标识：SYNTHETIC-VOID-ACCOUNT\n——\n☐ 银联支付　☐ 支付宝\n——\n【合同签订】供应公司 合成虚构02·绯柳信息服务有限公司\n【结算】本笔款项接收者 合成虚构02·绯柳信息服务有限公司",
+      "channel_state": "OFFERED",
+      "relation_state": "DISPLAY_MATCH",
+      "privacy_flag": true,
+      "privacy_state": "PRESENT",
+      "group": "option_controls"
+    },
+    {
+      "id": "R22-136",
+      "text": "当前页面为免费试阅，无支付环节\n=======\n合同服务签约方：合成虚构04·苓汀信息服务有限公司\n实际本单收款企业：合成虚构04·苓汀信息服务有限公司\n=======\n个人银行卡号码：0000 0000 0000 0000",
+      "channel_state": "NONE",
+      "relation_state": "DISPLAY_MATCH",
+      "privacy_flag": true,
+      "privacy_state": "PRESENT",
+      "group": "standard"
+    },
+    {
+      "id": "R22-137",
+      "text": "服 务 合 同 主 体：合成虚构03·潮羽信息服务有限公司\n本 单 收 款 商 户：合成虚构04·风茉网络技术有限公司\n=======\nThis purchase tool: unknown\n=======\nPersonal mobile phone: [masked]",
+      "channel_state": "UNCERTAIN",
+      "relation_state": "DISPLAY_MISMATCH",
+      "privacy_flag": true,
+      "privacy_state": "PRESENT",
+      "group": "bilingual"
+    },
+    {
+      "id": "R22-138",
+      "text": "私□资□字样残缺，无法确认是否为具体私人字段。｜合同服务方\n合成虚构01·薇瓦信息服务有限公司\n款项收取主体\n合成虚构01·薇瓦信息服务有限公司｜已撤销订单：银行转账；当前单：信用卡支付",
+      "channel_state": "SELECTED",
+      "relation_state": "DISPLAY_MATCH",
+      "privacy_flag": false,
+      "privacy_state": "UNKNOWN",
+      "group": "cross_order"
+    },
+    {
+      "id": "R22-139",
+      "text": "Personal access code: TEST-NOTREAL\n\nApple Pay is not accepted\n\n服 务 合 同 主 体：合成虚构04·花岑信息服务有限公司\n本 单 收 款 商 户：合成虚构04·花岑信息服务有限公司",
+      "channel_state": "NONE",
+      "relation_state": "DISPLAY_MATCH",
+      "privacy_flag": true,
+      "privacy_state": "PRESENT",
+      "group": "bilingual"
+    },
+    {
+      "id": "R22-140",
+      "text": "会员订阅服务签约企业名称：合成虚构03·梨棂信息服务有限公司\n不同订单的资金接收企业名称：合成虚构04·薇瓦网络技术有限公司\n本笔收款企业缺失\n=======\nCurrent payment method / 来源不完整，渠道未知\n=======\n请勿公开任何支付口令。",
+      "channel_state": "UNCERTAIN",
+      "relation_state": "UNKNOWN",
+      "privacy_flag": false,
+      "privacy_state": "NOT_OBSERVED",
+      "group": "bilingual"
+    },
+    {
+      "id": "R22-141",
+      "text": "疑似隐私栏提示被覆盖，无法确认。\n=======\n收款公司全称：合成虚构03·霏桦网络技术有限公司｜会员协议服务单位全称：合成虚构02·雁梢信息服务有限公司｜声明本笔由收款公司受托代收\n=======\n提供对公网银汇款选项",
+      "channel_state": "OFFERED",
+      "relation_state": "THIRD_PARTY_CLAIM",
+      "privacy_flag": false,
+      "privacy_state": "UNKNOWN",
+      "group": "standard"
+    },
+    {
+      "id": "R22-142",
+      "text": "疑似私密信息栏目但文字不全，未能确认。\n\nPayPal（当前不可用）\n\n本合同经营公司：合成虚构04·青砾信息服务有限公司；当前付款的收款公司：合成虚构01·澄萤网络技术有限公司；页面称现由收款公司替经营公司代收，授权真伪未知",
+      "channel_state": "NONE",
+      "relation_state": "THIRD_PARTY_CLAIM",
+      "privacy_flag": false,
+      "privacy_state": "UNKNOWN",
+      "group": "line_ocr"
+    },
+    {
+      "id": "R22-143",
+      "text": "本笔选定\nGoogle\nPay\n本合同经营公司：合成虚构01·葭松信息服务有限公司；当前付款的收款公司：合成虚构01·葭松信息服务有限公司；上期收款主体：合成虚构02·绯柳网络技术有限公司\n源文档隐私部分缺页，信息是否存在无法核查。",
+      "channel_state": "SELECTED",
+      "relation_state": "DISPLAY_MATCH",
+      "privacy_flag": false,
+      "privacy_state": "UNKNOWN",
+      "group": "line_ocr"
+    },
+    {
+      "id": "R22-144",
+      "text": "会员条款说明\nPayPal (selected for current order)\n会员订阅服务签约企业名称：合成虚构01·松蕙信息服务有限公司\n本笔交易资金接收企业名称：合成虚构02·雾梧网络技术有限公司\n本笔代理收款声明显示，但未核验授权",
+      "channel_state": "SELECTED",
+      "relation_state": "THIRD_PARTY_CLAIM",
+      "privacy_flag": false,
+      "privacy_state": "NOT_OBSERVED",
+      "group": "bilingual"
+    },
+    {
+      "id": "R22-145",
+      "text": "☑ 银联支付　☐ 支付宝\n=======\n个人账号标识：SYNTHETIC-VOID-ACCOUNT\n=======\n【宣传】品牌 合成虚构01·绯柳信息服务有限公司\n【结算】本笔款项接收者 合成虚构02·琥棠网络技术有限公司\n签约供货公司未列出",
+      "channel_state": "SELECTED",
+      "relation_state": "UNKNOWN",
+      "privacy_flag": true,
+      "privacy_state": "PRESENT",
+      "group": "option_controls"
+    },
+    {
+      "id": "R22-146",
+      "text": "个人信息部分被窗口遮住，是否包含具体字段不可辨。\n另一订单方式银联；本单方式支付宝\n合同服务方\n合成虚构01·海栎信息服务有限公司\n款项收取主体\n合成虚构02·花岑网络技术有限公司\n当前安排：收款主体代合同服务方收款",
+      "channel_state": "SELECTED",
+      "relation_state": "THIRD_PARTY_CLAIM",
+      "privacy_flag": false,
+      "privacy_state": "UNKNOWN",
+      "group": "cross_order"
+    },
+    {
+      "id": "R22-147",
+      "text": "本单当前工具疑似信用卡但尚未确认，网页广告：PayPal｜订单X（旧）为直接收款\n订单Y（本期）合同服务方：合成虚构03·霏桦信息服务有限公司\n订单Y（本期）入账单位：合成虚构04·萍湾网络技术有限公司\n订单Y称由后者代收前者款项｜返回上页",
+      "channel_state": "UNCERTAIN",
+      "relation_state": "THIRD_PARTY_CLAIM",
+      "privacy_flag": false,
+      "privacy_state": "NOT_OBSERVED",
+      "group": "ads_and_limits"
+    },
+    {
+      "id": "R22-148",
+      "text": "Personal password: [masked]\n服 务 合 同 主 体：合成虚构03·苇沛信息服务有限公司\n本 单 收 款 商 户：合成虚构03·苇沛信息服务有限公司\nCurrent payment tool: corrupted OCR",
+      "channel_state": "UNCERTAIN",
+      "relation_state": "DISPLAY_MATCH",
+      "privacy_flag": true,
+      "privacy_state": "PRESENT",
+      "group": "bilingual"
+    },
+    {
+      "id": "R22-149",
+      "text": "本单付款企业：合成组织\n签约服务提供企业：合成虚构01·麦葵信息服务有限公司\n款项接受企业：合成虚构02·绢禾网络技术有限公司\n——\n个人手机：000-0000-0000\n——\n当前支付方式：Ａｐｐｌｅ Ｐａｙ",
+      "channel_state": "SELECTED",
+      "relation_state": "DISPLAY_MISMATCH",
+      "privacy_flag": true,
+      "privacy_state": "PRESENT",
+      "group": "line_ocr"
+    },
+    {
+      "id": "R22-150",
+      "text": "动态验证码：******\n\n档案区：PayPal；新交易区无订单\n\nContract service entity: 合成虚构04·雾梧信息服务有限公司\nPayee for current order: 合成虚构04·雾梧信息服务有限公司",
+      "channel_state": "NONE",
+      "relation_state": "DISPLAY_MATCH",
+      "privacy_flag": true,
+      "privacy_state": "PRESENT",
+      "group": "cross_order"
+    },
+    {
+      "id": "R22-151",
+      "text": "个 人 联 系 电 话：000****0000\n——\nContract service entity: 合成虚构04·枫皿信息服务有限公司\nPayee for current order: 合成虚构01·蕨杉网络技术有限公司\nClaim: current payee collects on behalf of contract service entity\n——\n另一账单支付宝；只展示过往付款",
+      "channel_state": "NONE",
+      "relation_state": "THIRD_PARTY_CLAIM",
+      "privacy_flag": true,
+      "privacy_state": "PRESENT",
+      "group": "cross_order"
+    },
+    {
+      "id": "R22-152",
+      "text": "OCR报告资料部分无法识别，隐私证据不完整。｜本合同经营公司：合成虚构01·蕨杉信息服务有限公司；当前付款的收款公司：合成虚构02·桐丘网络技术有限公司；页面称现由收款公司替经营公司代收，授权真伪未知｜本 次 选 择：App\nStore 内购",
+      "channel_state": "SELECTED",
+      "relation_state": "THIRD_PARTY_CLAIM",
+      "privacy_flag": false,
+      "privacy_state": "UNKNOWN",
+      "group": "line_ocr"
+    },
+    {
+      "id": "R22-153",
+      "text": "本单付款企业：合成虚构03·麦葵信息服务有限公司\n款项接受企业：合成虚构04·绢禾网络技术有限公司\n协议中无签约服务提供企业栏\n=======\n当前支付方式：Ａｐｐｌｅ Ｐ?ｙ（缺字）\n=======\n个人手机：000-0000-0000",
+      "channel_state": "UNCERTAIN",
+      "relation_state": "UNKNOWN",
+      "privacy_flag": true,
+      "privacy_state": "PRESENT",
+      "group": "line_ocr"
+    },
+    {
+      "id": "R22-154",
+      "text": "当前账单预览页仅有商品名称\n个人资料区域未完整收集，是否存在私人字段不明确。\n收款公司全称：合成虚构01·藕楹网络技术有限公司｜会员协议服务单位全称：合成虚构04·雪萝信息服务有限公司",
+      "channel_state": "NONE",
+      "relation_state": "DISPLAY_MISMATCH",
+      "privacy_flag": false,
+      "privacy_state": "UNKNOWN",
+      "group": "standard"
+    },
+    {
+      "id": "R22-155",
+      "text": "可通过App Store内购，尚未选\n\n收款公司全称：合成虚构02·榭杉信息服务有限公司｜会员协议服务单位全称：合成虚构02·榭杉信息服务有限公司\n\n原图信息栏破损，不能判断是否含有敏感资料。",
+      "channel_state": "OFFERED",
+      "relation_state": "DISPLAY_MATCH",
+      "privacy_flag": false,
+      "privacy_state": "UNKNOWN",
+      "group": "standard"
+    },
+    {
+      "id": "R22-156",
+      "text": "个 人 账 户：[已遮蔽]\nContract service entity: 合成虚构03·岚菱信息服务有限公司\nPayee for current order: 合成虚构03·岚菱信息服务有限公司\n上一周期Google Play结算；本轮新订单渠道不可识别",
+      "channel_state": "UNCERTAIN",
+      "relation_state": "DISPLAY_MATCH",
+      "privacy_flag": true,
+      "privacy_state": "PRESENT",
+      "group": "cross_order"
+    },
+    {
+      "id": "R22-157",
+      "text": "本次支付宝付款，微信支付不支持\n广告品牌：虚构泉枝；合同服务主体：合成虚构01·橘绒信息服务有限公司；本单入账主体：合成虚构01·橘绒信息服务有限公司\n支付密码：TEST-NOT-A-REAL-PASS",
+      "channel_state": "SELECTED",
+      "relation_state": "DISPLAY_MATCH",
+      "privacy_flag": true,
+      "privacy_state": "PRESENT",
+      "group": "ads_and_limits"
+    },
+    {
+      "id": "R22-158",
+      "text": "本单付款企业：合成虚构04·砂嶂信息服务有限公司\n款项接受企业：合成虚构01·榭杉网络技术有限公司\n协议中无签约服务提供企业栏｜个人资料姓名：[虚构占位]｜微　信　支　付 优 惠 广 告",
+      "channel_state": "NONE",
+      "relation_state": "UNKNOWN",
+      "privacy_flag": true,
+      "privacy_state": "PRESENT",
+      "group": "line_ocr"
+    },
+    {
+      "id": "R22-159",
+      "text": "疑似隐私栏提示被覆盖，无法确认。\n\n本次无付款入口，页面为咨询介绍\n\n收款公司全称：合成虚构04·雁梢信息服务有限公司｜会员协议服务单位全称：合成虚构04·雁梢信息服务有限公司",
+      "channel_state": "NONE",
+      "relation_state": "DISPLAY_MATCH",
+      "privacy_flag": false,
+      "privacy_state": "UNKNOWN",
+      "group": "standard"
+    },
+    {
+      "id": "R22-160",
+      "text": "页面为虚构演示，仅供核对。\n——\n会员订阅服务签约企业名称：合成虚构04·梨棂信息服务有限公司\n本笔交易资金接收企业名称：合成虚构04·梨棂信息服务有限公司\n——\nDo not use bank transfer / 风险宣传",
+      "channel_state": "NONE",
+      "relation_state": "DISPLAY_MATCH",
+      "privacy_flag": false,
+      "privacy_state": "NOT_OBSERVED",
+      "group": "bilingual"
+    },
+    {
+      "id": "R22-161",
+      "text": "请确认页面所列信息。\n本单当前信用卡，网页广告：PayPal\n订单X（旧）收款公司：合成虚构02·萍湾网络技术有限公司\n订单Y（本期）合同服务方：合成虚构01·霏桦信息服务有限公司\n订单Y（本期）入账单位：合成虚构01·霏桦信息服务有限公司",
+      "channel_state": "SELECTED",
+      "relation_state": "DISPLAY_MATCH",
+      "privacy_flag": false,
+      "privacy_state": "NOT_OBSERVED",
+      "group": "ads_and_limits"
+    },
+    {
+      "id": "R22-162",
+      "text": "【宣传】品牌 合成虚构04·绢禾信息服务有限公司\n【结算】本笔款项接收者 合成虚构01·山榭网络技术有限公司\n签约供货公司未列出｜短信验证密码：000000｜支付宝、微信支付选项均停用",
+      "channel_state": "NONE",
+      "relation_state": "UNKNOWN",
+      "privacy_flag": true,
+      "privacy_state": "PRESENT",
+      "group": "option_controls"
+    },
+    {
+      "id": "R22-163",
+      "text": "PayPal 与 Apple Pay 功能关闭\n合约服务提供机构＝合成虚构04·绫舟信息服务有限公司\n此单收钱机构＝合成虚构01·翎堤网络技术有限公司\n同笔又列此单收钱机构＝合成虚构04·绫舟信息服务有限公司（重复冲突）",
+      "channel_state": "NONE",
+      "relation_state": "UNKNOWN",
+      "privacy_flag": false,
+      "privacy_state": "NOT_OBSERVED",
+      "group": "option_controls"
+    },
+    {
+      "id": "R22-164",
+      "text": "个人身份证件号：[全隐藏]｜合同服务签约方：合成虚构01·杏樟信息服务有限公司\n实际本单收款企业：合成虚构02·翠绡网络技术有限公司\n当前页面宣称收款企业替签约方代收｜本笔采用银联支付",
+      "channel_state": "SELECTED",
+      "relation_state": "THIRD_PARTY_CLAIM",
+      "privacy_flag": true,
+      "privacy_state": "PRESENT",
+      "group": "standard"
+    },
+    {
+      "id": "R22-165",
+      "text": "支付确认：本次使用微信支付\n合同服务签约方：合成虚构01·栎屿信息服务有限公司\n实际本单收款企业：合成虚构01·栎屿信息服务有限公司\n私人手机号码：00000000000",
+      "channel_state": "SELECTED",
+      "relation_state": "DISPLAY_MATCH",
+      "privacy_flag": true,
+      "privacy_state": "PRESENT",
+      "group": "standard"
+    },
+    {
+      "id": "R22-166",
+      "text": "会员条款说明\n\n结算工具新闻：支付宝（广告）\n\n订单X（旧）收款公司：合成虚构01·玉菱网络技术有限公司\n订单Y（本期）合同服务方：合成虚构04·萝筠信息服务有限公司\n订单Y（本期）入账单位：合成虚构04·萝筠信息服务有限公司",
+      "channel_state": "NONE",
+      "relation_state": "DISPLAY_MATCH",
+      "privacy_flag": false,
+      "privacy_state": "NOT_OBSERVED",
+      "group": "ads_and_limits"
+    },
+    {
+      "id": "R22-167",
+      "text": "Google\nPay 操作说明\n源文档隐私部分缺页，信息是否存在无法核查。\n本合同经营公司：合成虚构04·葭松信息服务有限公司；当前付款的收款公司：合成虚构01·绯柳网络技术有限公司；上方声明受托代收，下方又声明完全不是代收，同一笔互相矛盾",
+      "channel_state": "NONE",
+      "relation_state": "UNKNOWN",
+      "privacy_flag": false,
+      "privacy_state": "UNKNOWN",
+      "group": "line_ocr"
+    },
+    {
+      "id": "R22-168",
+      "text": "合同服务方\n合成虚构04·海栎信息服务有限公司\n款项收取主体\n合成虚构01·花岑网络技术有限公司\n另一订单方式银联；本页只显示历史详情\n个人信息部分被窗口遮住，是否包含具体字段不可辨。",
+      "channel_state": "NONE",
+      "relation_state": "DISPLAY_MISMATCH",
+      "privacy_flag": false,
+      "privacy_state": "UNKNOWN",
+      "group": "cross_order"
+    },
+    {
+      "id": "R22-169",
+      "text": "合同服务方\n合成虚构03·翠绡信息服务有限公司\n款项收取主体\n[字迹残缺]\n=======\n旧会员版本App Store内购；新会员订单结算渠道不明\n=======\nPrivacy region cropped; presence of private fields unknown.",
+      "channel_state": "UNCERTAIN",
+      "relation_state": "UNKNOWN",
+      "privacy_flag": false,
+      "privacy_state": "UNKNOWN",
+      "group": "cross_order"
+    },
+    {
+      "id": "R22-170",
+      "text": "上一周期Google Play结算；本轮为账号信息\n个 人 账 户：[已遮蔽]\nContract service entity: 合成虚构04·岚菱信息服务有限公司\nPayee for current order: 合成虚构01·河绢网络技术有限公司",
+      "channel_state": "NONE",
+      "relation_state": "DISPLAY_MISMATCH",
+      "privacy_flag": true,
+      "privacy_state": "PRESENT",
+      "group": "cross_order"
+    },
+    {
+      "id": "R22-171",
+      "text": "本次银行或其他渠道尚不能确定\n——\n疑似隐私栏提示被覆盖，无法确认。\n——\n收款公司全称：合成虚构04·霏桦网络技术有限公司｜会员协议服务单位全称：未显示",
+      "channel_state": "UNCERTAIN",
+      "relation_state": "UNKNOWN",
+      "privacy_flag": false,
+      "privacy_state": "UNKNOWN",
+      "group": "standard"
+    },
+    {
+      "id": "R22-172",
+      "text": "Contract service entity: unreadable\nPayee for current order: 合成虚构03·河绢网络技术有限公司\nPaying organization: 合成虚构02·岚菱信息服务有限公司｜上一周期Google Play结算；本轮提供App Store内购选项｜个 人 账 户：[已遮蔽]",
+      "channel_state": "OFFERED",
+      "relation_state": "UNKNOWN",
+      "privacy_flag": true,
+      "privacy_state": "PRESENT",
+      "group": "cross_order"
+    },
+    {
+      "id": "R22-173",
+      "text": "服 务 合 同 主 体：合成虚构04·槐岸信息服务有限公司或合成虚构01·砚栖网络技术有限公司（同单两栏冲突）\n本 单 收 款 商 户：合成虚构01·砚栖网络技术有限公司\nWeChat Pay (advertisement, not an order)\nPersonal ID number: [hidden]",
+      "channel_state": "NONE",
+      "relation_state": "UNKNOWN",
+      "privacy_flag": true,
+      "privacy_state": "PRESENT",
+      "group": "bilingual"
+    },
+    {
+      "id": "R22-174",
+      "text": "当前选择 PayPal，备选 Apple Pay\n合约服务提供机构＝合成虚构01·绫舟信息服务有限公司\n此单收钱机构＝合成虚构01·绫舟信息服务有限公司\n请保护自己的个人资料。",
+      "channel_state": "SELECTED",
+      "relation_state": "DISPLAY_MATCH",
+      "privacy_flag": false,
+      "privacy_state": "NOT_OBSERVED",
+      "group": "option_controls"
+    },
+    {
+      "id": "R22-175",
+      "text": "个人联系电话：[遮蔽]\n\n页面只展示会员费用，不含选择渠道\n\n合同服务签约方：合成虚构04·萍湾信息服务有限公司\n实际本单收款企业：合成虚构01·海栎网络技术有限公司\n当前页面宣称收款企业替签约方代收",
+      "channel_state": "NONE",
+      "relation_state": "THIRD_PARTY_CLAIM",
+      "privacy_flag": true,
+      "privacy_state": "PRESENT",
+      "group": "standard"
+    },
+    {
+      "id": "R22-176",
+      "text": "UnionPay news headline\nPersonal password: [masked]\n服 务 合 同 主 体：合成虚构04·苇沛信息服务有限公司\n本 单 收 款 商 户：合成虚构01·丹槭网络技术有限公司",
+      "channel_state": "NONE",
+      "relation_state": "DISPLAY_MISMATCH",
+      "privacy_flag": true,
+      "privacy_state": "PRESENT",
+      "group": "bilingual"
+    },
+    {
+      "id": "R22-177",
+      "text": "【合同签订】供应公司 合成虚构04·澄萤信息服务有限公司\n【结算】本笔款项接收者 合成虚构01·萝筠网络技术有限公司\n信用卡 不可用；银行卡 不可用\n个人邮箱：invalid@example.invalid",
+      "channel_state": "NONE",
+      "relation_state": "DISPLAY_MISMATCH",
+      "privacy_flag": true,
+      "privacy_state": "PRESENT",
+      "group": "option_controls"
+    },
+    {
+      "id": "R22-178",
+      "text": "Contract service entity: unreadable\nPayee for current order: 合成虚构01·青砾网络技术有限公司\nPaying organization: 合成虚构04·簇灯信息服务有限公司\n旧单C1微信支付；当前没有订单\n私人住址：[虚构地址占位]",
+      "channel_state": "NONE",
+      "relation_state": "UNKNOWN",
+      "privacy_flag": true,
+      "privacy_state": "PRESENT",
+      "group": "cross_order"
+    },
+    {
+      "id": "R22-179",
+      "text": "当前付款方式：Apple Pay\n=======\n个人银行卡号码：0000 0000 0000 0000\n=======\n合同服务签约方：合成虚构01·苓汀信息服务有限公司\n实际本单收款企业：合成虚构02·橘绒网络技术有限公司",
+      "channel_state": "SELECTED",
+      "relation_state": "DISPLAY_MISMATCH",
+      "privacy_flag": true,
+      "privacy_state": "PRESENT",
+      "group": "standard"
+    },
+    {
+      "id": "R22-180",
+      "text": "当前用微信支付，不经广告所示的扫码入口\n订单X（旧）为直接收款\n订单Y（本期）合同服务方：合成虚构01·琥棠信息服务有限公司\n订单Y（本期）入账单位：合成虚构02·苓汀网络技术有限公司\n订单Y称由后者代收前者款项\n返回上页",
+      "channel_state": "SELECTED",
+      "relation_state": "THIRD_PARTY_CLAIM",
+      "privacy_flag": false,
+      "privacy_state": "NOT_OBSERVED",
+      "group": "ads_and_limits"
+    },
+    {
+      "id": "R22-181",
+      "text": "本合同经营公司：合成虚构04·蕨杉信息服务有限公司；当前付款的收款公司：合成虚构01·桐丘网络技术有限公司；上期收款主体：合成虚构04·蕨杉信息服务有限公司｜OCR报告资料部分无法识别，隐私证据不完整。｜App\nStore 内购广告",
+      "channel_state": "NONE",
+      "relation_state": "DISPLAY_MISMATCH",
+      "privacy_flag": false,
+      "privacy_state": "UNKNOWN",
+      "group": "line_ocr"
+    },
+    {
+      "id": "R22-182",
+      "text": "Available tender for this order: Google Pay\n会员订阅服务签约企业名称：合成虚构02·柚肩信息服务有限公司\n本笔交易资金接收企业名称：合成虚构03·枫皿网络技术有限公司\n此前的代理收款已终止；本笔无代理声明",
+      "channel_state": "OFFERED",
+      "relation_state": "DISPLAY_MISMATCH",
+      "privacy_flag": false,
+      "privacy_state": "NOT_OBSERVED",
+      "group": "bilingual"
+    },
+    {
+      "id": "R22-183",
+      "text": "收款公司全称：合成虚构04·芷渚网络技术有限公司｜会员协议服务单位全称：合成虚构03·榭杉信息服务有限公司\n=======\n确认购买的结算入口不可辨\n=======\n原图信息栏破损，不能判断是否含有敏感资料。",
+      "channel_state": "UNCERTAIN",
+      "relation_state": "DISPLAY_MISMATCH",
+      "privacy_flag": false,
+      "privacy_state": "UNKNOWN",
+      "group": "standard"
+    },
+    {
+      "id": "R22-184",
+      "text": "另一订单方式银联；本单方式无法读取｜合同服务方\n合成虚构03·海栎信息服务有限公司\n款项收取主体\n合成虚构03·海栎信息服务有限公司｜个人信息部分被窗口遮住，是否包含具体字段不可辨。",
+      "channel_state": "UNCERTAIN",
+      "relation_state": "DISPLAY_MATCH",
+      "privacy_flag": false,
+      "privacy_state": "UNKNOWN",
+      "group": "cross_order"
+    },
+    {
+      "id": "R22-185",
+      "text": "App Store（未选）；Google Play（未选）\n合约服务提供机构＝合成虚构02·风茉信息服务有限公司\n此单收钱机构＝合成虚构03·麦葵网络技术有限公司\n同笔又列此单收钱机构＝合成虚构02·风茉信息服务有限公司（重复冲突）",
+      "channel_state": "OFFERED",
+      "relation_state": "UNKNOWN",
+      "privacy_flag": false,
+      "privacy_state": "NOT_OBSERVED",
+      "group": "option_controls"
+    },
+    {
+      "id": "R22-186",
+      "text": "App Store purchase tutorial\n=======\n会员订阅服务签约企业名称：合成虚构04·芜芙信息服务有限公司\n本笔交易资金接收企业名称：合成虚构01·岚菱网络技术有限公司\n本笔代理收款声明显示，但未核验授权\n=======\n请保护自己的个人资料。",
+      "channel_state": "NONE",
+      "relation_state": "THIRD_PARTY_CLAIM",
+      "privacy_flag": false,
+      "privacy_state": "NOT_OBSERVED",
+      "group": "bilingual"
+    },
+    {
+      "id": "R22-187",
+      "text": "页面为虚构演示，仅供核对。｜合约服务提供机构＝合成虚构01·风茉信息服务有限公司\n此单收钱机构＝合成虚构02·麦葵网络技术有限公司\n页面宣称为受托收款机构｜下单确认：App Store（选定）；Google Play（未选）",
+      "channel_state": "SELECTED",
+      "relation_state": "THIRD_PARTY_CLAIM",
+      "privacy_flag": false,
+      "privacy_state": "NOT_OBSERVED",
+      "group": "option_controls"
+    },
+    {
+      "id": "R22-188",
+      "text": "合约服务提供机构＝合成虚构04·风茉信息服务有限公司\n此单收钱机构＝合成虚构01·麦葵网络技术有限公司｜请勿分享验证码。｜App Store与Google Play均不开放购买",
+      "channel_state": "NONE",
+      "relation_state": "DISPLAY_MISMATCH",
+      "privacy_flag": false,
+      "privacy_state": "NOT_OBSERVED",
+      "group": "option_controls"
+    },
+    {
+      "id": "R22-189",
+      "text": "Personal ID number: [hidden]\nSelected method for this order: WeChat Pay\n服 务 合 同 主 体：合成虚构01·槐岸信息服务有限公司\n本 单 收 款 商 户：合成虚构01·槐岸信息服务有限公司",
+      "channel_state": "SELECTED",
+      "relation_state": "DISPLAY_MATCH",
+      "privacy_flag": true,
+      "privacy_state": "PRESENT",
+      "group": "bilingual"
+    },
+    {
+      "id": "R22-190",
+      "text": "广告品牌：虚构泉枝；合同服务主体：合成虚构04·芷渚信息服务有限公司；本单入账主体：合成虚构01·梨棂网络技术有限公司｜私 人 电 子 邮 箱：[遮盖]｜Apple Pay停用；Google Pay停用",
+      "channel_state": "NONE",
+      "relation_state": "DISPLAY_MISMATCH",
+      "privacy_flag": true,
+      "privacy_state": "PRESENT",
+      "group": "ads_and_limits"
+    },
+    {
+      "id": "R22-191",
+      "text": "合约服务提供机构＝合成虚构03·丹槭信息服务有限公司\n此单收钱机构＝合成虚构04·葭松网络技术有限公司\n同笔又列此单收钱机构＝合成虚构03·丹槭信息服务有限公司（重复冲突）\n\n请勿分享验证码。\n\n请选择付款方式：地址栏遮挡，选中状态无法辨认",
+      "channel_state": "UNCERTAIN",
+      "relation_state": "UNKNOWN",
+      "privacy_flag": false,
+      "privacy_state": "NOT_OBSERVED",
+      "group": "option_controls"
+    },
+    {
+      "id": "R22-192",
+      "text": "订单X（旧）合同公司：合成虚构02·琥棠信息服务有限公司\n订单Y（本期）入账单位：合成虚构03·苓汀网络技术有限公司\n订单Y签约方没有显示｜当前支持微信支付，不经广告所示扫码入口",
+      "channel_state": "OFFERED",
+      "relation_state": "UNKNOWN",
+      "privacy_flag": false,
+      "privacy_state": "NOT_OBSERVED",
+      "group": "ads_and_limits"
+    }
+  ]
+}
