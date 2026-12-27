@@ -1,0 +1,22 @@
+{
+  "inputsRef": "5e2bcb179d879ac1d68647c10900a864a2f62174",
+  "keyRef": "9449a67bfd862f6f46023721246af69495adced4",
+  "branch": "research/r38-pairs-20261227",
+  "keySchema": [
+    "id",
+    "target",
+    "pair",
+    "date",
+    "sourceUrl",
+    "stageLimits"
+  ],
+  "checks": {
+    "newN": 84,
+    "unique": 84,
+    "oldNormHits": 0,
+    "oldURLHits": [],
+    "uniquePublicUrls": 20,
+    "scope": "R36 cases、R37两批测试及R37证据主URL。NFKC去标点和空格的文字精确比较，URL未去参数或归并同文转载。"
+  },
+  "scope": "R38候选只计一次。入口主指标用第一段。非主动扣款情景仅作扣款前可见风险。对照没有后续段表示未采集，非后续一定无风险。"
+}

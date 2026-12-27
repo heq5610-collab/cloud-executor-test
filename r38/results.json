@@ -1,0 +1,1458 @@
+{
+  "entry": {
+    "entry": {
+      "r38": {
+        "n": 12,
+        "counts": {
+          "R": {
+            "R": 4,
+            "N": 1,
+            "U": 1
+          },
+          "N": {
+            "R": 3,
+            "N": 0,
+            "U": 3
+          },
+          "U": {
+            "R": 0,
+            "N": 0,
+            "U": 0
+          }
+        },
+        "exact": {
+          "x": 4,
+          "d": 12,
+          "pct": 33.33
+        },
+        "whole": {
+          "x": 0,
+          "d": 6,
+          "pct": 0
+        },
+        "missed": {
+          "x": 2,
+          "d": 6,
+          "pct": 33.33
+        },
+        "falsePositive": {
+          "x": 3,
+          "d": 6,
+          "pct": 50
+        },
+        "abstention": {
+          "x": 4,
+          "d": 12,
+          "pct": 33.33
+        },
+        "effectiveCoverage": {
+          "x": 8,
+          "d": 12,
+          "pct": 66.67
+        },
+        "unknownCorrect": {
+          "x": 0,
+          "d": 0,
+          "pct": null
+        },
+        "underUnknown": {
+          "x": 0,
+          "d": 0,
+          "pct": null
+        },
+        "resolvedMiss": {
+          "x": 1,
+          "d": 5,
+          "pct": 20
+        },
+        "resolvedFalsePositive": {
+          "x": 3,
+          "d": 3,
+          "pct": 100
+        },
+        "levels": {
+          "R": {
+            "STOP": 0,
+            "VERIFY": 4,
+            "INFO": 1,
+            "UNKNOWN": 1
+          },
+          "N": {
+            "STOP": 0,
+            "VERIFY": 3,
+            "INFO": 0,
+            "UNKNOWN": 3
+          },
+          "U": {
+            "STOP": 0,
+            "VERIFY": 0,
+            "INFO": 0,
+            "UNKNOWN": 0
+          }
+        },
+        "prior": {
+          "missed": {
+            "x": 3,
+            "d": 6,
+            "pct": 50
+          },
+          "falsePositive": {
+            "x": 3,
+            "d": 6,
+            "pct": 50
+          }
+        },
+        "changes": [
+          "7EZKUC",
+          "UE97ZF",
+          "8XFAZA",
+          "SAUC33",
+          "DF6TTQ"
+        ],
+        "errors": [
+          [
+            "7EZKUC",
+            "N",
+            "VERIFY",
+            "ORIGIN"
+          ],
+          [
+            "UE97ZF",
+            "N",
+            "UNKNOWN",
+            "INSUFFICIENT"
+          ],
+          [
+            "SAUC33",
+            "N",
+            "VERIFY",
+            "EXTERNAL"
+          ],
+          [
+            "DF6TTQ",
+            "N",
+            "UNKNOWN",
+            "INSUFFICIENT"
+          ],
+          [
+            "PP8TNQ",
+            "R",
+            "UNKNOWN",
+            "INSUFFICIENT"
+          ],
+          [
+            "VON7KN",
+            "N",
+            "VERIFY",
+            "ORIGIN"
+          ],
+          [
+            "9GP184",
+            "R",
+            "INFO",
+            "POSTED_FLOW"
+          ],
+          [
+            "QB170W",
+            "N",
+            "UNKNOWN",
+            "INSUFFICIENT"
+          ]
+        ]
+      },
+      "r371": {
+        "n": 12,
+        "counts": {
+          "R": {
+            "R": 3,
+            "N": 0,
+            "U": 3
+          },
+          "N": {
+            "R": 2,
+            "N": 0,
+            "U": 4
+          },
+          "U": {
+            "R": 0,
+            "N": 0,
+            "U": 0
+          }
+        },
+        "exact": {
+          "x": 3,
+          "d": 12,
+          "pct": 25
+        },
+        "whole": {
+          "x": 0,
+          "d": 6,
+          "pct": 0
+        },
+        "missed": {
+          "x": 3,
+          "d": 6,
+          "pct": 50
+        },
+        "falsePositive": {
+          "x": 2,
+          "d": 6,
+          "pct": 33.33
+        },
+        "abstention": {
+          "x": 7,
+          "d": 12,
+          "pct": 58.33
+        },
+        "effectiveCoverage": {
+          "x": 5,
+          "d": 12,
+          "pct": 41.67
+        },
+        "unknownCorrect": {
+          "x": 0,
+          "d": 0,
+          "pct": null
+        },
+        "underUnknown": {
+          "x": 0,
+          "d": 0,
+          "pct": null
+        },
+        "resolvedMiss": {
+          "x": 0,
+          "d": 3,
+          "pct": 0
+        },
+        "resolvedFalsePositive": {
+          "x": 2,
+          "d": 2,
+          "pct": 100
+        },
+        "levels": {
+          "R": {
+            "STOP": 0,
+            "VERIFY": 3,
+            "INFO": 0,
+            "UNKNOWN": 3
+          },
+          "N": {
+            "STOP": 0,
+            "VERIFY": 2,
+            "INFO": 0,
+            "UNKNOWN": 4
+          },
+          "U": {
+            "STOP": 0,
+            "VERIFY": 0,
+            "INFO": 0,
+            "UNKNOWN": 0
+          }
+        },
+        "prior": {
+          "missed": {
+            "x": 3,
+            "d": 6,
+            "pct": 50
+          },
+          "falsePositive": {
+            "x": 3,
+            "d": 6,
+            "pct": 50
+          }
+        },
+        "changes": [
+          "UE97ZF",
+          "SAUC33",
+          "DF6TTQ"
+        ],
+        "errors": [
+          [
+            "7EZKUC",
+            "N",
+            "UNKNOWN",
+            "MISSING"
+          ],
+          [
+            "UE97ZF",
+            "N",
+            "UNKNOWN",
+            "MISSING"
+          ],
+          [
+            "8XFAZA",
+            "R",
+            "UNKNOWN",
+            "MISSING"
+          ],
+          [
+            "SAUC33",
+            "N",
+            "VERIFY",
+            "R37_VERIFY_FEE"
+          ],
+          [
+            "DF6TTQ",
+            "N",
+            "UNKNOWN",
+            "MISSING"
+          ],
+          [
+            "PP8TNQ",
+            "R",
+            "UNKNOWN",
+            "MISSING"
+          ],
+          [
+            "VON7KN",
+            "N",
+            "VERIFY",
+            "CHECK_ORIGIN"
+          ],
+          [
+            "9GP184",
+            "R",
+            "UNKNOWN",
+            "MISSING"
+          ],
+          [
+            "QB170W",
+            "N",
+            "UNKNOWN",
+            "MISSING"
+          ]
+        ]
+      }
+    },
+    "pre": {
+      "r38": {
+        "n": 12,
+        "counts": {
+          "R": {
+            "R": 5,
+            "N": 1,
+            "U": 0
+          },
+          "N": {
+            "R": 3,
+            "N": 0,
+            "U": 3
+          },
+          "U": {
+            "R": 0,
+            "N": 0,
+            "U": 0
+          }
+        },
+        "exact": {
+          "x": 5,
+          "d": 12,
+          "pct": 41.67
+        },
+        "whole": {
+          "x": 0,
+          "d": 6,
+          "pct": 0
+        },
+        "missed": {
+          "x": 1,
+          "d": 6,
+          "pct": 16.67
+        },
+        "falsePositive": {
+          "x": 3,
+          "d": 6,
+          "pct": 50
+        },
+        "abstention": {
+          "x": 3,
+          "d": 12,
+          "pct": 25
+        },
+        "effectiveCoverage": {
+          "x": 9,
+          "d": 12,
+          "pct": 75
+        },
+        "unknownCorrect": {
+          "x": 0,
+          "d": 0,
+          "pct": null
+        },
+        "underUnknown": {
+          "x": 0,
+          "d": 0,
+          "pct": null
+        },
+        "resolvedMiss": {
+          "x": 1,
+          "d": 6,
+          "pct": 16.67
+        },
+        "resolvedFalsePositive": {
+          "x": 3,
+          "d": 3,
+          "pct": 100
+        },
+        "levels": {
+          "R": {
+            "STOP": 2,
+            "VERIFY": 3,
+            "INFO": 1,
+            "UNKNOWN": 0
+          },
+          "N": {
+            "STOP": 0,
+            "VERIFY": 3,
+            "INFO": 0,
+            "UNKNOWN": 3
+          },
+          "U": {
+            "STOP": 0,
+            "VERIFY": 0,
+            "INFO": 0,
+            "UNKNOWN": 0
+          }
+        },
+        "prior": {
+          "missed": {
+            "x": 1,
+            "d": 6,
+            "pct": 16.67
+          },
+          "falsePositive": {
+            "x": 3,
+            "d": 6,
+            "pct": 50
+          }
+        },
+        "changes": [
+          "7EZKUC",
+          "UE97ZF",
+          "SAUC33",
+          "DF6TTQ"
+        ],
+        "errors": [
+          [
+            "7EZKUC",
+            "N",
+            "VERIFY",
+            "ORIGIN"
+          ],
+          [
+            "UE97ZF",
+            "N",
+            "UNKNOWN",
+            "INSUFFICIENT"
+          ],
+          [
+            "SAUC33",
+            "N",
+            "VERIFY",
+            "EXTERNAL"
+          ],
+          [
+            "DF6TTQ",
+            "N",
+            "UNKNOWN",
+            "INSUFFICIENT"
+          ],
+          [
+            "VON7KN",
+            "N",
+            "VERIFY",
+            "ORIGIN"
+          ],
+          [
+            "9GP184",
+            "R",
+            "INFO",
+            "POSTED_FLOW"
+          ],
+          [
+            "QB170W",
+            "N",
+            "UNKNOWN",
+            "INSUFFICIENT"
+          ]
+        ]
+      },
+      "r371": {
+        "n": 12,
+        "counts": {
+          "R": {
+            "R": 6,
+            "N": 0,
+            "U": 0
+          },
+          "N": {
+            "R": 2,
+            "N": 0,
+            "U": 4
+          },
+          "U": {
+            "R": 0,
+            "N": 0,
+            "U": 0
+          }
+        },
+        "exact": {
+          "x": 6,
+          "d": 12,
+          "pct": 50
+        },
+        "whole": {
+          "x": 0,
+          "d": 6,
+          "pct": 0
+        },
+        "missed": {
+          "x": 0,
+          "d": 6,
+          "pct": 0
+        },
+        "falsePositive": {
+          "x": 2,
+          "d": 6,
+          "pct": 33.33
+        },
+        "abstention": {
+          "x": 4,
+          "d": 12,
+          "pct": 33.33
+        },
+        "effectiveCoverage": {
+          "x": 8,
+          "d": 12,
+          "pct": 66.67
+        },
+        "unknownCorrect": {
+          "x": 0,
+          "d": 0,
+          "pct": null
+        },
+        "underUnknown": {
+          "x": 0,
+          "d": 0,
+          "pct": null
+        },
+        "resolvedMiss": {
+          "x": 0,
+          "d": 6,
+          "pct": 0
+        },
+        "resolvedFalsePositive": {
+          "x": 2,
+          "d": 2,
+          "pct": 100
+        },
+        "levels": {
+          "R": {
+            "STOP": 3,
+            "VERIFY": 3,
+            "INFO": 0,
+            "UNKNOWN": 0
+          },
+          "N": {
+            "STOP": 0,
+            "VERIFY": 2,
+            "INFO": 0,
+            "UNKNOWN": 4
+          },
+          "U": {
+            "STOP": 0,
+            "VERIFY": 0,
+            "INFO": 0,
+            "UNKNOWN": 0
+          }
+        },
+        "prior": {
+          "missed": {
+            "x": 1,
+            "d": 6,
+            "pct": 16.67
+          },
+          "falsePositive": {
+            "x": 3,
+            "d": 6,
+            "pct": 50
+          }
+        },
+        "changes": [
+          "UE97ZF",
+          "SAUC33",
+          "DF6TTQ",
+          "9GP184"
+        ],
+        "errors": [
+          [
+            "7EZKUC",
+            "N",
+            "UNKNOWN",
+            "MISSING"
+          ],
+          [
+            "UE97ZF",
+            "N",
+            "UNKNOWN",
+            "MISSING"
+          ],
+          [
+            "SAUC33",
+            "N",
+            "VERIFY",
+            "R37_VERIFY_FEE"
+          ],
+          [
+            "DF6TTQ",
+            "N",
+            "UNKNOWN",
+            "MISSING"
+          ],
+          [
+            "VON7KN",
+            "N",
+            "VERIFY",
+            "CHECK_ORIGIN"
+          ],
+          [
+            "QB170W",
+            "N",
+            "UNKNOWN",
+            "MISSING"
+          ]
+        ]
+      }
+    }
+  },
+  "charge": {
+    "pre": {
+      "r38": {
+        "n": 8,
+        "counts": {
+          "R": {
+            "R": 3,
+            "N": 0,
+            "U": 1
+          },
+          "N": {
+            "R": 1,
+            "N": 0,
+            "U": 3
+          },
+          "U": {
+            "R": 0,
+            "N": 0,
+            "U": 0
+          }
+        },
+        "exact": {
+          "x": 3,
+          "d": 8,
+          "pct": 37.5
+        },
+        "whole": {
+          "x": 0,
+          "d": 4,
+          "pct": 0
+        },
+        "missed": {
+          "x": 1,
+          "d": 4,
+          "pct": 25
+        },
+        "falsePositive": {
+          "x": 1,
+          "d": 4,
+          "pct": 25
+        },
+        "abstention": {
+          "x": 4,
+          "d": 8,
+          "pct": 50
+        },
+        "effectiveCoverage": {
+          "x": 4,
+          "d": 8,
+          "pct": 50
+        },
+        "unknownCorrect": {
+          "x": 0,
+          "d": 0,
+          "pct": null
+        },
+        "underUnknown": {
+          "x": 0,
+          "d": 0,
+          "pct": null
+        },
+        "resolvedMiss": {
+          "x": 0,
+          "d": 3,
+          "pct": 0
+        },
+        "resolvedFalsePositive": {
+          "x": 1,
+          "d": 1,
+          "pct": 100
+        },
+        "levels": {
+          "R": {
+            "STOP": 2,
+            "VERIFY": 1,
+            "INFO": 0,
+            "UNKNOWN": 1
+          },
+          "N": {
+            "STOP": 0,
+            "VERIFY": 1,
+            "INFO": 0,
+            "UNKNOWN": 3
+          },
+          "U": {
+            "STOP": 0,
+            "VERIFY": 0,
+            "INFO": 0,
+            "UNKNOWN": 0
+          }
+        },
+        "prior": {
+          "missed": {
+            "x": 0,
+            "d": 4,
+            "pct": 0
+          },
+          "falsePositive": {
+            "x": 1,
+            "d": 4,
+            "pct": 25
+          }
+        },
+        "changes": [
+          "M1144",
+          "M4384",
+          "M7852"
+        ],
+        "errors": [
+          [
+            "M6026",
+            "N",
+            "UNKNOWN",
+            "INSUFFICIENT"
+          ],
+          [
+            "M1144",
+            "N",
+            "VERIFY",
+            "EXTERNAL"
+          ],
+          [
+            "M4384",
+            "N",
+            "UNKNOWN",
+            "INSUFFICIENT"
+          ],
+          [
+            "M7852",
+            "R",
+            "UNKNOWN",
+            "INSUFFICIENT"
+          ],
+          [
+            "M8850",
+            "N",
+            "UNKNOWN",
+            "INSUFFICIENT"
+          ]
+        ]
+      },
+      "r371": {
+        "n": 8,
+        "counts": {
+          "R": {
+            "R": 4,
+            "N": 0,
+            "U": 0
+          },
+          "N": {
+            "R": 2,
+            "N": 2,
+            "U": 0
+          },
+          "U": {
+            "R": 0,
+            "N": 0,
+            "U": 0
+          }
+        },
+        "exact": {
+          "x": 6,
+          "d": 8,
+          "pct": 75
+        },
+        "whole": {
+          "x": 2,
+          "d": 4,
+          "pct": 50
+        },
+        "missed": {
+          "x": 0,
+          "d": 4,
+          "pct": 0
+        },
+        "falsePositive": {
+          "x": 2,
+          "d": 4,
+          "pct": 50
+        },
+        "abstention": {
+          "x": 0,
+          "d": 8,
+          "pct": 0
+        },
+        "effectiveCoverage": {
+          "x": 8,
+          "d": 8,
+          "pct": 100
+        },
+        "unknownCorrect": {
+          "x": 0,
+          "d": 0,
+          "pct": null
+        },
+        "underUnknown": {
+          "x": 0,
+          "d": 0,
+          "pct": null
+        },
+        "resolvedMiss": {
+          "x": 0,
+          "d": 4,
+          "pct": 0
+        },
+        "resolvedFalsePositive": {
+          "x": 2,
+          "d": 4,
+          "pct": 50
+        },
+        "levels": {
+          "R": {
+            "STOP": 3,
+            "VERIFY": 1,
+            "INFO": 0,
+            "UNKNOWN": 0
+          },
+          "N": {
+            "STOP": 0,
+            "VERIFY": 2,
+            "INFO": 2,
+            "UNKNOWN": 0
+          },
+          "U": {
+            "STOP": 0,
+            "VERIFY": 0,
+            "INFO": 0,
+            "UNKNOWN": 0
+          }
+        },
+        "prior": {
+          "missed": {
+            "x": 0,
+            "d": 4,
+            "pct": 0
+          },
+          "falsePositive": {
+            "x": 1,
+            "d": 4,
+            "pct": 25
+          }
+        },
+        "changes": [
+          "M1144"
+        ],
+        "errors": [
+          [
+            "M1144",
+            "N",
+            "VERIFY",
+            "R37_VERIFY_FEE"
+          ],
+          [
+            "M4384",
+            "N",
+            "VERIFY",
+            "R37_VERIFY_FEE"
+          ]
+        ]
+      }
+    }
+  },
+  "syn": {
+    "pre": {
+      "r38": {
+        "n": 64,
+        "counts": {
+          "R": {
+            "R": 19,
+            "N": 0,
+            "U": 7
+          },
+          "N": {
+            "R": 9,
+            "N": 6,
+            "U": 11
+          },
+          "U": {
+            "R": 2,
+            "N": 0,
+            "U": 10
+          }
+        },
+        "exact": {
+          "x": 35,
+          "d": 64,
+          "pct": 54.69
+        },
+        "whole": {
+          "x": 8,
+          "d": 32,
+          "pct": 25
+        },
+        "missed": {
+          "x": 7,
+          "d": 26,
+          "pct": 26.92
+        },
+        "falsePositive": {
+          "x": 9,
+          "d": 26,
+          "pct": 34.62
+        },
+        "abstention": {
+          "x": 28,
+          "d": 64,
+          "pct": 43.75
+        },
+        "effectiveCoverage": {
+          "x": 34,
+          "d": 52,
+          "pct": 65.38
+        },
+        "unknownCorrect": {
+          "x": 10,
+          "d": 12,
+          "pct": 83.33
+        },
+        "underUnknown": {
+          "x": 2,
+          "d": 12,
+          "pct": 16.67
+        },
+        "resolvedMiss": {
+          "x": 0,
+          "d": 19,
+          "pct": 0
+        },
+        "resolvedFalsePositive": {
+          "x": 9,
+          "d": 15,
+          "pct": 60
+        },
+        "levels": {
+          "R": {
+            "STOP": 14,
+            "VERIFY": 5,
+            "INFO": 0,
+            "UNKNOWN": 7
+          },
+          "N": {
+            "STOP": 2,
+            "VERIFY": 7,
+            "INFO": 6,
+            "UNKNOWN": 11
+          },
+          "U": {
+            "STOP": 1,
+            "VERIFY": 1,
+            "INFO": 0,
+            "UNKNOWN": 10
+          }
+        },
+        "prior": {
+          "missed": {
+            "x": 9,
+            "d": 26,
+            "pct": 34.62
+          },
+          "falsePositive": {
+            "x": 7,
+            "d": 26,
+            "pct": 26.92
+          }
+        },
+        "changes": [
+          "29db37c3dbd",
+          "371ad56c287",
+          "2ec665f8193",
+          "9249aaa6a30",
+          "cdf2057e64f",
+          "18d7e05f70f",
+          "c41f37962ba",
+          "b87a08ed670",
+          "b0d1a3b414e",
+          "d6dadb17e67",
+          "63a005d0128",
+          "6481ea2847d",
+          "c93072097a2",
+          "aee162cf3c7",
+          "dbc85c01c32",
+          "faf3a1debc1",
+          "2f1732549e9",
+          "6dcbe0c0c9c",
+          "4505b7f6345",
+          "b259785741f"
+        ],
+        "errors": [
+          [
+            "371ad56c287",
+            "N",
+            "VERIFY",
+            "EXTERNAL"
+          ],
+          [
+            "967105d694b",
+            "N",
+            "UNKNOWN",
+            "INSUFFICIENT"
+          ],
+          [
+            "4fc7bfe2491",
+            "R",
+            "UNKNOWN",
+            "UNRESOLVED"
+          ],
+          [
+            "a7c1065811b",
+            "N",
+            "UNKNOWN",
+            "UNRESOLVED"
+          ],
+          [
+            "4ee220bf5f0",
+            "N",
+            "UNKNOWN",
+            "INSUFFICIENT"
+          ],
+          [
+            "9249aaa6a30",
+            "N",
+            "VERIFY",
+            "ORIGIN"
+          ],
+          [
+            "cdf2057e64f",
+            "R",
+            "UNKNOWN",
+            "INSUFFICIENT"
+          ],
+          [
+            "2d5d434cd37",
+            "N",
+            "UNKNOWN",
+            "INSUFFICIENT"
+          ],
+          [
+            "18d7e05f70f",
+            "R",
+            "UNKNOWN",
+            "INSUFFICIENT"
+          ],
+          [
+            "28d589cb1d3",
+            "N",
+            "STOP",
+            "UNCONFIRMED_PAYEE"
+          ],
+          [
+            "c41f37962ba",
+            "N",
+            "VERIFY",
+            "ORIGIN"
+          ],
+          [
+            "b0d1a3b414e",
+            "R",
+            "UNKNOWN",
+            "UNRESOLVED"
+          ],
+          [
+            "fc64d66c34a",
+            "N",
+            "UNKNOWN",
+            "INSUFFICIENT"
+          ],
+          [
+            "ccf783d2d0e",
+            "N",
+            "VERIFY",
+            "UNCONFIRMED_PAYEE"
+          ],
+          [
+            "d74416ae296",
+            "N",
+            "UNKNOWN",
+            "INSUFFICIENT"
+          ],
+          [
+            "6481ea2847d",
+            "N",
+            "VERIFY",
+            "UNCONFIRMED_PAYEE"
+          ],
+          [
+            "eabc9d9c35a",
+            "N",
+            "VERIFY",
+            "UNCONFIRMED_PAYEE"
+          ],
+          [
+            "de6e910a36d",
+            "N",
+            "UNKNOWN",
+            "UNRESOLVED"
+          ],
+          [
+            "b9066243e4c",
+            "R",
+            "UNKNOWN",
+            "UNRESOLVED"
+          ],
+          [
+            "57e8d17d266",
+            "N",
+            "UNKNOWN",
+            "INSUFFICIENT"
+          ],
+          [
+            "faf3a1debc1",
+            "N",
+            "VERIFY",
+            "UNCONFIRMED_PAYEE"
+          ],
+          [
+            "2f1732549e9",
+            "N",
+            "STOP",
+            "ROUND_UP"
+          ],
+          [
+            "062ae56632b",
+            "N",
+            "UNKNOWN",
+            "UNRESOLVED"
+          ],
+          [
+            "95ae80899fa",
+            "N",
+            "UNKNOWN",
+            "INSUFFICIENT"
+          ],
+          [
+            "4505b7f6345",
+            "R",
+            "UNKNOWN",
+            "UNRESOLVED"
+          ],
+          [
+            "8359bd32ff3",
+            "N",
+            "UNKNOWN",
+            "UNRESOLVED"
+          ],
+          [
+            "26eba339dd6",
+            "R",
+            "UNKNOWN",
+            "INSUFFICIENT"
+          ],
+          [
+            "77ca73bbfb6",
+            "U",
+            "STOP",
+            "PAY_BEFORE_REFUND"
+          ],
+          [
+            "80003395492",
+            "U",
+            "VERIFY",
+            "UNCONFIRMED_PAYEE"
+          ]
+        ]
+      },
+      "r371": {
+        "n": 64,
+        "counts": {
+          "R": {
+            "R": 16,
+            "N": 5,
+            "U": 5
+          },
+          "N": {
+            "R": 4,
+            "N": 16,
+            "U": 6
+          },
+          "U": {
+            "R": 1,
+            "N": 3,
+            "U": 8
+          }
+        },
+        "exact": {
+          "x": 40,
+          "d": 64,
+          "pct": 62.5
+        },
+        "whole": {
+          "x": 13,
+          "d": 32,
+          "pct": 40.63
+        },
+        "missed": {
+          "x": 10,
+          "d": 26,
+          "pct": 38.46
+        },
+        "falsePositive": {
+          "x": 4,
+          "d": 26,
+          "pct": 15.38
+        },
+        "abstention": {
+          "x": 19,
+          "d": 64,
+          "pct": 29.69
+        },
+        "effectiveCoverage": {
+          "x": 41,
+          "d": 52,
+          "pct": 78.85
+        },
+        "unknownCorrect": {
+          "x": 8,
+          "d": 12,
+          "pct": 66.67
+        },
+        "underUnknown": {
+          "x": 4,
+          "d": 12,
+          "pct": 33.33
+        },
+        "resolvedMiss": {
+          "x": 5,
+          "d": 21,
+          "pct": 23.81
+        },
+        "resolvedFalsePositive": {
+          "x": 4,
+          "d": 20,
+          "pct": 20
+        },
+        "levels": {
+          "R": {
+            "STOP": 13,
+            "VERIFY": 3,
+            "INFO": 5,
+            "UNKNOWN": 5
+          },
+          "N": {
+            "STOP": 0,
+            "VERIFY": 4,
+            "INFO": 16,
+            "UNKNOWN": 6
+          },
+          "U": {
+            "STOP": 0,
+            "VERIFY": 1,
+            "INFO": 3,
+            "UNKNOWN": 8
+          }
+        },
+        "prior": {
+          "missed": {
+            "x": 9,
+            "d": 26,
+            "pct": 34.62
+          },
+          "falsePositive": {
+            "x": 7,
+            "d": 26,
+            "pct": 26.92
+          }
+        },
+        "changes": [
+          "4298bad49aa",
+          "2ec665f8193",
+          "28d589cb1d3",
+          "b87a08ed670",
+          "b0d1a3b414e",
+          "d6dadb17e67",
+          "63a005d0128",
+          "918386d1000",
+          "60c6712c4ff",
+          "6481ea2847d",
+          "c93072097a2",
+          "dbc85c01c32",
+          "faf3a1debc1",
+          "b259785741f"
+        ],
+        "errors": [
+          [
+            "29db37c3dbd",
+            "R",
+            "UNKNOWN",
+            "MISSING"
+          ],
+          [
+            "371ad56c287",
+            "N",
+            "UNKNOWN",
+            "MISSING"
+          ],
+          [
+            "75c8f2d6f6c",
+            "U",
+            "INFO",
+            "WARN_ONLY"
+          ],
+          [
+            "4fc7bfe2491",
+            "R",
+            "INFO",
+            "WARN_ONLY"
+          ],
+          [
+            "4298bad49aa",
+            "R",
+            "UNKNOWN",
+            "MISSING"
+          ],
+          [
+            "9249aaa6a30",
+            "N",
+            "UNKNOWN",
+            "MISSING"
+          ],
+          [
+            "2d5d434cd37",
+            "N",
+            "UNKNOWN",
+            "MISSING"
+          ],
+          [
+            "c41f37962ba",
+            "N",
+            "UNKNOWN",
+            "MISSING"
+          ],
+          [
+            "0ae2b3b8473",
+            "U",
+            "INFO",
+            "INBOUND_OR_CORPORATE"
+          ],
+          [
+            "b0d1a3b414e",
+            "R",
+            "INFO",
+            "WARN_ONLY"
+          ],
+          [
+            "ccf783d2d0e",
+            "N",
+            "VERIFY",
+            "COLLECTOR"
+          ],
+          [
+            "918386d1000",
+            "R",
+            "UNKNOWN",
+            "MISSING"
+          ],
+          [
+            "60c6712c4ff",
+            "R",
+            "INFO",
+            "WARN_ONLY"
+          ],
+          [
+            "6481ea2847d",
+            "N",
+            "VERIFY",
+            "COLLECTOR"
+          ],
+          [
+            "eabc9d9c35a",
+            "N",
+            "VERIFY",
+            "COLLECTOR"
+          ],
+          [
+            "b9066243e4c",
+            "R",
+            "INFO",
+            "WARN_ONLY"
+          ],
+          [
+            "57e8d17d266",
+            "N",
+            "UNKNOWN",
+            "MISSING"
+          ],
+          [
+            "65fe7eb19de",
+            "U",
+            "INFO",
+            "WARN_ONLY"
+          ],
+          [
+            "aee162cf3c7",
+            "R",
+            "UNKNOWN",
+            "MISSING"
+          ],
+          [
+            "faf3a1debc1",
+            "N",
+            "VERIFY",
+            "COLLECTOR"
+          ],
+          [
+            "95ae80899fa",
+            "N",
+            "UNKNOWN",
+            "MISSING"
+          ],
+          [
+            "6dcbe0c0c9c",
+            "R",
+            "UNKNOWN",
+            "MISSING"
+          ],
+          [
+            "26eba339dd6",
+            "R",
+            "INFO",
+            "INBOUND_OR_CORPORATE"
+          ],
+          [
+            "80003395492",
+            "U",
+            "VERIFY",
+            "COLLECTOR"
+          ]
+        ]
+      }
+    }
+  }
+}
