@@ -1,0 +1,56 @@
+name: R33 public register digest only
+on:
+  push:
+    branches: ['research/r33-csv-20261227']
+    paths: ['.github/workflows/r33-public-register.yml']
+permissions: {}
+jobs:
+  registry:
+    if: github.run_attempt == 1 && github.event.repository.private == false
+    runs-on: ubuntu-24.04
+    timeout-minutes: 4
+    steps:
+      - name: Match public registry offline with no target traffic
+        shell: bash
+        run: |
+          python3 - <<'PY'
+          import csv, io, hashlib, json, re, datetime, collections, urllib.request, urllib.parse
+          class NoRedirect(urllib.request.HTTPRedirectHandler):
+              def redirect_request(self,*args,**kwargs): raise ValueError("unexpected redirect")
+          url="https://opdadm.moi.gov.tw/api/v1/no-auth/resource/api/dataset/29E8E643-88ED-4952-B21E-BD42A3B7108C/resource/0DF5484C-F095-4E6E-BC4A-7978C45C9A88/download"
+          with urllib.request.build_opener(NoRedirect).open(url,timeout=75) as stream:
+              raw=stream.read(50000001)
+          assert 50000000>len(raw)>50000
+          data=csv.DictReader(io.StringIO(raw.decode('utf-8-sig'),newline=''))
+          assert data.fieldnames==["民國年月","網域","網站性質","法律依據","聲請單位"]
+          wanted={"c91f8efac95215bb67705b4233ec1d8c99fcfaf3791c277ca2259b5e23fecab5":"TY009","392260b403cc120e036fec4521c29d16043f1a41d7b609906f49e658c7323f45":"TY010","f715d56d90228a1e956d313356c322ba9475a88d8e6806fb716f93f6764c7bd2":"TY011","8766498eea1b2578689955a23ee3d184dcb3b8c81019fb19969febdd554084ee":"TY012","10e1622640d021c809b70874d53cc2588494cff542c8c3576965cef7a4a3decb":"TY013","484bc8edb91fb5de43946b459024fb370b597edbd1c7fc7732897afff318eb0b":"TY014","68d68a8e8d04d77e29f04b278809e670f567e5acbc6f562c36ca361950c60c6b":"TY015","f7061218634667e63fc8f84ab6f511f71ce910fae56331d2e321e84a22b85f7c":"A01","ad6ac561fc4eecf92e7f4c3a54aac3afbec03ea1489e630f6e26b85425fcccc1":"A02","396e520d467baf3535092c48e47456b1f4acddb9fb1382d26da10fb49c508895":"A03","2b06cfd452c406695c32dd989b65bebb8854747a26980c8d9640416a1e76055c":"A04","96c171ef20d367d3521e89015b8073b197a7a9240926b256b47748544a85d628":"C01","c727268b88640b35ea282591cf6c3e99d1136dcb86114f4140c069c0c44d3a2e":"C02","cae68a04a644dc6eda53e900d181e7241d2abf5001fc1b92e72edac2162e4ea0":"C03","1d5ecbc754011d3f66f07688f93e6b8165b2f99449f939cd18a90e7a8f9272d7":"C04"}
+          found={v:[] for v in wanted.values()}
+          dating=collections.defaultdict(set)
+          stats=collections.Counter()
+          total=0
+          for row in data:
+              total+=1
+              s=row['網域'].strip().lower()
+              s=s[:-1] if s.endswith('.') else s
+              cat=row['網站性質'].strip()
+              isdating=cat=='假交友網站'
+              if isdating: stats['category_rows']+=1
+              period=row['民國年月'].strip()
+              if not re.fullmatch(r'[0-9]{3}(?:0[1-9]|1[012])',period) or period>'11512':
+                  stats['excluded_date']+=1
+                  continue
+              if len(s)>253 or not re.fullmatch(r'(?:[a-z0-9](?:[a-z0-9-]{0,61}[a-z0-9])?\.)+[a-z]{2,63}',s) or any(l.startswith('xn--') for l in s.split('.')):
+                  stats['invalid_or_unsupported_host']+=1
+                  if isdating: stats['unhandled_dating']+=1
+                  continue
+              key=hashlib.sha256(s.encode('ascii')).hexdigest()
+              if key in wanted: found[wanted[key]].append([period,'DATING' if isdating else 'OTHER'])
+              if isdating: dating[key].add(period)
+          assert total>1000
+          keys=sorted([k,sorted(v)] for k,v in dating.items())
+          # Compact, non-clickable exact-match keys. Never resolve or open a listed host.
+          receipt=dict(timestamp=datetime.datetime.now(datetime.timezone.utc).isoformat(),rows=total,bytes=len(raw),sha256=hashlib.sha256(raw).hexdigest(),counts=stats,unique=len(keys),matched=found)
+          print('R33META '+json.dumps(receipt,separators=(',',':')))
+          for i in range(0,min(1000,len(keys)),8): print('R33KEYS '+json.dumps(keys[i:min(i+8,1000)],separators=(',',':')))
+          print('R33END')
+          PY
