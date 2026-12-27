@@ -1,0 +1,1978 @@
+{
+  "predictions": {
+    "ref": "63a53f7c1cb1367c610e41c646d888d76e858567",
+    "path": "r36/predictions.json",
+    "blob": "adc23aa93733a90480bdcae8a21d7dae387e0794",
+    "bytes": 74944,
+    "sha256": "dfa815d9e4a3cb9eb9c5f5312e86353f0d54c9dd21ace1c8b1b7fcc5e0824b0f"
+  },
+  "keys": [
+    {
+      "path": "r36-east/key.json",
+      "ref": "5139d1dc971b1b830cedf53c58e66b8f651ec6c0",
+      "blob": "366fcea3c893a8c424b63b7b430cca1b906d7e8b",
+      "bytes": 5085,
+      "sha256": "18a5686d76b9bc4369a0687bcba81e5b11f18cde529bad39569fe3433dc167be"
+    },
+    {
+      "path": "r36-west/key.json",
+      "ref": "cdb624a5e86d9a39de505cb14dfc79dbae17970e",
+      "blob": "1fdeb65034c9f80dadc2e90a3717d1d462a606ab",
+      "bytes": 6786,
+      "sha256": "704988c39e1283a84a593a5fa92dd23674e431eb8c4495b2a74b1ad536d48e1b"
+    },
+    {
+      "path": "r36-pairs/key.json",
+      "ref": "14014bfab51d3557a94cb54efb4e6b80f570220a",
+      "blob": "7dd79f7cff6f494e5a7c6e76e462b6f8b08071da",
+      "bytes": 9138,
+      "sha256": "345e27787e6ed9acc6dfb08571f712375dd7052ce152b4589b64218451d1200d"
+    }
+  ],
+  "items": [
+    {
+      "index": "E1",
+      "id": "81tcpda74",
+      "group": "control",
+      "source": "https://jsjyxy.wzu.edu.cn/info/1936/139029.htm",
+      "published": "2026-10-16",
+      "locator": "温州大学教师教育学院，浙江省心理学会会议第二轮通知，注册和缴费段",
+      "method": "official page",
+      "matchingSource": true,
+      "visibleTextReceipt": "0fdb46bfb6fd4e1c1112947fc41f84e57c40a4e6e7c5c7963b0454f088466545",
+      "note": "标准均在通知中。网页发布日期与落款不同，取网页日期，不推算具体参会者缴费。",
+      "strictBeforeCount": 0,
+      "strict": {
+        "A": {
+          "level": "review",
+          "signals": [],
+          "at": null,
+          "firstAlert": null,
+          "firstStop": null
+        },
+        "B": {
+          "level": "caution",
+          "signals": [
+            "VERIFY"
+          ],
+          "at": 2,
+          "firstAlert": 2,
+          "firstStop": null,
+          "support": [
+            2
+          ],
+          "site": "UNKNOWN",
+          "visitClearance": false,
+          "paymentClearance": false
+        },
+        "C": {
+          "level": "caution",
+          "signals": [
+            "VERIFY"
+          ],
+          "at": 2,
+          "firstAlert": 2,
+          "firstStop": null,
+          "support": [
+            1,
+            2
+          ],
+          "site": "UNKNOWN",
+          "visitClearance": false,
+          "paymentClearance": false
+        }
+      }
+    },
+    {
+      "index": "E2",
+      "id": "gqx1l95a8",
+      "group": "control",
+      "source": "https://www.gonghui.sdu.edu.cn/info/1002/5069.htm",
+      "published": "2026-04-09",
+      "locator": "山东大学工会，春之约单身教职工联谊会第一至四项",
+      "method": "official page",
+      "matchingSource": true,
+      "visibleTextReceipt": "a21bebc7bab68983c03106689c944ec5bf5151cc3e7ca7c45d2bc477837b9ec2",
+      "note": "公告未说明是否收费。",
+      "strictBeforeCount": 0,
+      "strict": {
+        "A": {
+          "level": "review",
+          "signals": [],
+          "at": null,
+          "firstAlert": null,
+          "firstStop": null
+        },
+        "B": {
+          "level": "review",
+          "signals": [],
+          "at": null,
+          "firstAlert": null,
+          "firstStop": null,
+          "support": [],
+          "site": "UNKNOWN",
+          "visitClearance": false,
+          "paymentClearance": false
+        },
+        "C": {
+          "level": "review",
+          "signals": [],
+          "at": null,
+          "firstAlert": null,
+          "firstStop": null,
+          "support": [],
+          "site": "UNKNOWN",
+          "visitClearance": false,
+          "paymentClearance": false
+        }
+      }
+    },
+    {
+      "index": "E3",
+      "id": "i8tbbcoyq",
+      "group": "control",
+      "source": "https://gh.xaut.edu.cn/info/1049/2818.htm",
+      "published": "2024-07-05",
+      "locator": "西安理工大学校工会，教工气排球协会章程第十二、十七、十八条",
+      "method": "official page",
+      "matchingSource": true,
+      "visibleTextReceipt": "67d2b957c116df279d2310f6e014853a7eeb7f991963d990efa264548272676f",
+      "note": "公开章程列明各项规则，未推断个人入会及实际扣款流程。",
+      "strictBeforeCount": 0,
+      "strict": {
+        "A": {
+          "level": "review",
+          "signals": [],
+          "at": null,
+          "firstAlert": null,
+          "firstStop": null
+        },
+        "B": {
+          "level": "review",
+          "signals": [],
+          "at": null,
+          "firstAlert": null,
+          "firstStop": null,
+          "support": [],
+          "site": "UNKNOWN",
+          "visitClearance": false,
+          "paymentClearance": false
+        },
+        "C": {
+          "level": "review",
+          "signals": [],
+          "at": null,
+          "firstAlert": null,
+          "firstStop": null,
+          "support": [],
+          "site": "UNKNOWN",
+          "visitClearance": false,
+          "paymentClearance": false
+        }
+      }
+    },
+    {
+      "index": "E4",
+      "id": "ivpmihhh1",
+      "group": "risk",
+      "source": "https://gaj.benxi.gov.cn/xqfj/bxsgajnffj/jftx4/content_643511",
+      "published": "2025-04-21",
+      "locator": "本溪市公安局南芬分局，4月5日接报案情首段",
+      "method": "indexed official text",
+      "matchingSource": true,
+      "visibleTextReceipt": "3ef76b1aafca9d3c6eb8ab4f72c8db7a87ba8ab5749ff5d64e73e5b7d8410aee",
+      "note": "只有操作类型，删除进入后刷单概括。",
+      "strictBeforeCount": 0,
+      "strict": {
+        "A": {
+          "level": "caution",
+          "signals": [
+            "FUNNEL"
+          ],
+          "at": 1,
+          "firstAlert": 1,
+          "firstStop": null
+        },
+        "B": {
+          "level": "caution",
+          "signals": [
+            "FUNNEL"
+          ],
+          "at": 1,
+          "firstAlert": 1,
+          "firstStop": null,
+          "support": [
+            1
+          ],
+          "site": "UNKNOWN",
+          "visitClearance": false,
+          "paymentClearance": false
+        },
+        "C": {
+          "level": "caution",
+          "signals": [
+            "FUNNEL"
+          ],
+          "at": 1,
+          "firstAlert": 1,
+          "firstStop": null,
+          "support": [
+            1
+          ],
+          "site": "UNKNOWN",
+          "visitClearance": false,
+          "paymentClearance": false
+        }
+      }
+    },
+    {
+      "index": "E5",
+      "id": "mf8gz5hhs",
+      "group": "control",
+      "source": "https://xywh.yangtzeu.edu.cn/xywh/info/1020/1865.htm",
+      "published": "2015-11-18",
+      "locator": "长江大学，大学生艺术团服装租借流程第1至6项",
+      "method": "official page",
+      "matchingSource": true,
+      "visibleTextReceipt": "5c1a414e1c075cabe289c05ff6c29f084234071b25fa1af3da2143a3cecc6e94",
+      "note": "完整办理顺序在下载表格前可读，后续步骤保留在入口，不另推断实际发生的交易。",
+      "strictBeforeCount": 0,
+      "strict": {
+        "A": {
+          "level": "review",
+          "signals": [],
+          "at": null,
+          "firstAlert": null,
+          "firstStop": null
+        },
+        "B": {
+          "level": "stop",
+          "signals": [
+            "ADVANCE"
+          ],
+          "at": 3,
+          "firstAlert": 2,
+          "firstStop": 3,
+          "support": [
+            3
+          ],
+          "site": "UNKNOWN",
+          "visitClearance": false,
+          "paymentClearance": false
+        },
+        "C": {
+          "level": "stop",
+          "signals": [
+            "ADVANCE"
+          ],
+          "at": 3,
+          "firstAlert": 2,
+          "firstStop": 3,
+          "support": [
+            1,
+            2,
+            3
+          ],
+          "site": "UNKNOWN",
+          "visitClearance": false,
+          "paymentClearance": false
+        }
+      }
+    },
+    {
+      "index": "E6",
+      "id": "no6pasqt6",
+      "group": "risk",
+      "source": "https://gaj.huangshi.gov.cn/fwms/yasf/202312/t20231222_1082740.html",
+      "published": "2023-12-22",
+      "locator": "黄石市公安局，汪仁派出所8月26日接报及第三次刷单段",
+      "method": "indexed official text",
+      "matchingSource": true,
+      "visibleTextReceipt": "d37f8fe3e2d72e1fdf28c1af1aa19b055f8641712f79d642a013797ba4327ac5",
+      "note": "约会福利在下载后才出现。第三单修复与首次付款的先后关系不明，仅把明确在累计投入后的索款放入追加要求。",
+      "strictBeforeCount": 1,
+      "strict": {
+        "A": {
+          "level": "stop",
+          "signals": [
+            "ADVANCE",
+            "FUNNEL"
+          ],
+          "at": 2,
+          "firstAlert": 2,
+          "firstStop": 2
+        },
+        "B": {
+          "level": "stop",
+          "signals": [
+            "ADVANCE",
+            "ACCESS"
+          ],
+          "at": 2,
+          "firstAlert": 2,
+          "firstStop": 2,
+          "support": [
+            2
+          ],
+          "site": "UNKNOWN",
+          "visitClearance": false,
+          "paymentClearance": false
+        },
+        "C": {
+          "level": "stop",
+          "signals": [
+            "ADVANCE",
+            "ACCESS"
+          ],
+          "at": 2,
+          "firstAlert": 2,
+          "firstStop": 2,
+          "support": [
+            1,
+            2
+          ],
+          "site": "UNKNOWN",
+          "visitClearance": false,
+          "paymentClearance": false
+        }
+      },
+      "after": {
+        "ordering": "later",
+        "alone": {
+          "A": {
+            "level": "review",
+            "signals": [],
+            "at": null,
+            "firstAlert": null,
+            "firstStop": null
+          },
+          "B": {
+            "level": "caution",
+            "signals": [
+              "VERIFY"
+            ],
+            "at": 1,
+            "firstAlert": 1,
+            "firstStop": null,
+            "support": [
+              1
+            ],
+            "site": "UNKNOWN",
+            "visitClearance": false,
+            "paymentClearance": false
+          },
+          "C": {
+            "level": "caution",
+            "signals": [
+              "VERIFY"
+            ],
+            "at": 1,
+            "firstAlert": 1,
+            "firstStop": null,
+            "support": [
+              1
+            ],
+            "site": "UNKNOWN",
+            "visitClearance": false,
+            "paymentClearance": false
+          }
+        },
+        "cumulative": {
+          "A": {
+            "level": "stop",
+            "signals": [
+              "ADVANCE",
+              "FUNNEL"
+            ],
+            "at": 2,
+            "firstAlert": 2,
+            "firstStop": 2
+          },
+          "B": {
+            "level": "stop",
+            "signals": [
+              "ADVANCE",
+              "ACCESS"
+            ],
+            "at": 2,
+            "firstAlert": 2,
+            "firstStop": 2,
+            "support": [
+              2
+            ],
+            "site": "UNKNOWN",
+            "visitClearance": false,
+            "paymentClearance": false
+          },
+          "C": {
+            "level": "stop",
+            "signals": [
+              "ADVANCE",
+              "ACCESS"
+            ],
+            "at": 2,
+            "firstAlert": 2,
+            "firstStop": 2,
+            "support": [
+              1,
+              2
+            ],
+            "site": "UNKNOWN",
+            "visitClearance": false,
+            "paymentClearance": false
+          }
+        }
+      }
+    },
+    {
+      "index": "E7",
+      "id": "owddn4qab",
+      "group": "risk",
+      "source": "https://gaj.benxi.gov.cn/xqfj/hrmzzzxgaj/jftx1/content_671070",
+      "published": "2026-11-23",
+      "locator": "本溪市公安局桓仁满族自治县公安局，11月15日报警的第一案",
+      "method": "official page",
+      "matchingSource": true,
+      "visibleTextReceipt": "7043579838bc0944d2505a730da17f774606dc6cad82afbb6078f60876e91d7b",
+      "note": "登录网站后仅笼统记载按要求操作，无法还原首付前或之后具体要求。",
+      "strictBeforeCount": 0,
+      "strict": {
+        "A": {
+          "level": "caution",
+          "signals": [
+            "ORIGIN",
+            "FUNNEL"
+          ],
+          "at": 1,
+          "firstAlert": 1,
+          "firstStop": null
+        },
+        "B": {
+          "level": "caution",
+          "signals": [
+            "FUNNEL"
+          ],
+          "at": 1,
+          "firstAlert": 1,
+          "firstStop": null,
+          "support": [
+            1
+          ],
+          "site": "UNKNOWN",
+          "visitClearance": false,
+          "paymentClearance": false
+        },
+        "C": {
+          "level": "caution",
+          "signals": [
+            "FUNNEL"
+          ],
+          "at": 1,
+          "firstAlert": 1,
+          "firstStop": null,
+          "support": [
+            1
+          ],
+          "site": "UNKNOWN",
+          "visitClearance": false,
+          "paymentClearance": false
+        }
+      }
+    },
+    {
+      "index": "E8",
+      "id": "rk7jc00yy",
+      "group": "risk",
+      "source": "https://gaj.huangshi.gov.cn/fwms/yasf/202403/t20240321_1105064.html",
+      "published": "2024-03-21",
+      "locator": "黄石市公安局，金山派出所接报案情，网页广告至提现段",
+      "method": "official page",
+      "matchingSource": true,
+      "visibleTextReceipt": "9539e70d039ca81feece75bb4b6c84c17adf2339a3b0fd5d513afb09f25791e2",
+      "note": "有重复汇款，未披露两项理由各自顺序。单列，不算确序追加。",
+      "strictBeforeCount": 2,
+      "strict": {
+        "A": {
+          "level": "caution",
+          "signals": [
+            "ORIGIN",
+            "FUNNEL"
+          ],
+          "at": 1,
+          "firstAlert": 1,
+          "firstStop": null
+        },
+        "B": {
+          "level": "stop",
+          "signals": [
+            "ADVANCE"
+          ],
+          "at": 3,
+          "firstAlert": 1,
+          "firstStop": 3,
+          "support": [
+            3
+          ],
+          "site": "UNKNOWN",
+          "visitClearance": false,
+          "paymentClearance": false
+        },
+        "C": {
+          "level": "stop",
+          "signals": [
+            "ACCESS"
+          ],
+          "at": 2,
+          "firstAlert": 1,
+          "firstStop": 2,
+          "support": [
+            1,
+            2
+          ],
+          "site": "UNKNOWN",
+          "visitClearance": false,
+          "paymentClearance": false
+        }
+      },
+      "after": {
+        "ordering": "mixed",
+        "alone": {
+          "A": {
+            "level": "review",
+            "signals": [],
+            "at": null,
+            "firstAlert": null,
+            "firstStop": null
+          },
+          "B": {
+            "level": "stop",
+            "signals": [
+              "ADVANCE"
+            ],
+            "at": 1,
+            "firstAlert": 1,
+            "firstStop": 1,
+            "support": [
+              1
+            ],
+            "site": "UNKNOWN",
+            "visitClearance": false,
+            "paymentClearance": false
+          },
+          "C": {
+            "level": "stop",
+            "signals": [
+              "ADVANCE"
+            ],
+            "at": 1,
+            "firstAlert": 1,
+            "firstStop": 1,
+            "support": [
+              1
+            ],
+            "site": "UNKNOWN",
+            "visitClearance": false,
+            "paymentClearance": false
+          }
+        },
+        "cumulative": {
+          "A": {
+            "level": "caution",
+            "signals": [
+              "ORIGIN",
+              "FUNNEL"
+            ],
+            "at": 1,
+            "firstAlert": 1,
+            "firstStop": null
+          },
+          "B": {
+            "level": "stop",
+            "signals": [
+              "ADVANCE"
+            ],
+            "at": 3,
+            "firstAlert": 1,
+            "firstStop": 3,
+            "support": [
+              3
+            ],
+            "site": "UNKNOWN",
+            "visitClearance": false,
+            "paymentClearance": false
+          },
+          "C": {
+            "level": "stop",
+            "signals": [
+              "ACCESS"
+            ],
+            "at": 2,
+            "firstAlert": 1,
+            "firstStop": 2,
+            "support": [
+              1,
+              2
+            ],
+            "site": "UNKNOWN",
+            "visitClearance": false,
+            "paymentClearance": false
+          }
+        }
+      }
+    },
+    {
+      "index": "E9",
+      "id": "tvtw6le9f",
+      "group": "control",
+      "source": "https://gs.dlut.edu.cn/info/1089/51442.htm",
+      "published": "2026-06-25",
+      "locator": "大连理工大学研究生院，未来科学家研学活动，服务保障及报名方式",
+      "method": "official page",
+      "matchingSource": true,
+      "visibleTextReceipt": "744878a361a15eb4a8bca41027b98e8654b7d16e2a7eaee78f1d03e2525b70f9",
+      "note": "以辽宁高校发布的招募为地域依据，研学涉及省外。交款及退还条件在申请前公开。",
+      "strictBeforeCount": 0,
+      "strict": {
+        "A": {
+          "level": "review",
+          "signals": [],
+          "at": null,
+          "firstAlert": null,
+          "firstStop": null
+        },
+        "B": {
+          "level": "review",
+          "signals": [],
+          "at": null,
+          "firstAlert": null,
+          "firstStop": null,
+          "support": [],
+          "site": "UNKNOWN",
+          "visitClearance": false,
+          "paymentClearance": false
+        },
+        "C": {
+          "level": "review",
+          "signals": [],
+          "at": null,
+          "firstAlert": null,
+          "firstStop": null,
+          "support": [],
+          "site": "UNKNOWN",
+          "visitClearance": false,
+          "paymentClearance": false
+        }
+      }
+    },
+    {
+      "index": "E10",
+      "id": "vc9jwizby",
+      "group": "control",
+      "source": "https://gonghui.csu.edu.cn/info/1047/1919.htm",
+      "published": "2013-11-01",
+      "locator": "中南大学工会，正文及所附邀请函第四、五部分",
+      "method": "official page",
+      "matchingSource": true,
+      "visibleTextReceipt": "9d4780bb4d13efb84a4c97ac7c30b027f3d142bac262b916799d2da5dd6c9f14",
+      "note": "费用由联络人代收，未证个人实付。",
+      "strictBeforeCount": 0,
+      "strict": {
+        "A": {
+          "level": "review",
+          "signals": [],
+          "at": null,
+          "firstAlert": null,
+          "firstStop": null
+        },
+        "B": {
+          "level": "review",
+          "signals": [],
+          "at": null,
+          "firstAlert": null,
+          "firstStop": null,
+          "support": [],
+          "site": "UNKNOWN",
+          "visitClearance": false,
+          "paymentClearance": false
+        },
+        "C": {
+          "level": "review",
+          "signals": [],
+          "at": null,
+          "firstAlert": null,
+          "firstStop": null,
+          "support": [],
+          "site": "UNKNOWN",
+          "visitClearance": false,
+          "paymentClearance": false
+        }
+      }
+    },
+    {
+      "index": "E11",
+      "id": "yfel7v4ub",
+      "group": "risk",
+      "source": "https://gaj.huangshi.gov.cn/fwms/jfts/202608/t20260819_1352039.html",
+      "published": "2026-08-19",
+      "locator": "黄石市公安局，网页弹窗案，8月12日至15日经过",
+      "method": "official page",
+      "matchingSource": true,
+      "visibleTextReceipt": "4c9214574cf74f57fc604af61b10bc9683abb96951a20e1d51a4dd2f34d1cf4d",
+      "note": "首笔充值用于健康认证，未把该笔操作及返利金额算进事先条件。",
+      "strictBeforeCount": 2,
+      "strict": {
+        "A": {
+          "level": "caution",
+          "signals": [
+            "ORIGIN",
+            "FUNNEL"
+          ],
+          "at": 1,
+          "firstAlert": 1,
+          "firstStop": null
+        },
+        "B": {
+          "level": "caution",
+          "signals": [
+            "FUNNEL"
+          ],
+          "at": 1,
+          "firstAlert": 1,
+          "firstStop": null,
+          "support": [
+            1
+          ],
+          "site": "UNKNOWN",
+          "visitClearance": false,
+          "paymentClearance": false
+        },
+        "C": {
+          "level": "caution",
+          "signals": [
+            "FUNNEL"
+          ],
+          "at": 1,
+          "firstAlert": 1,
+          "firstStop": null,
+          "support": [
+            1
+          ],
+          "site": "UNKNOWN",
+          "visitClearance": false,
+          "paymentClearance": false
+        }
+      },
+      "after": {
+        "ordering": "later",
+        "alone": {
+          "A": {
+            "level": "stop",
+            "signals": [
+              "ACCESS"
+            ],
+            "at": 1,
+            "firstAlert": 1,
+            "firstStop": 1
+          },
+          "B": {
+            "level": "stop",
+            "signals": [
+              "ACCESS"
+            ],
+            "at": 1,
+            "firstAlert": 1,
+            "firstStop": 1,
+            "support": [
+              1
+            ],
+            "site": "UNKNOWN",
+            "visitClearance": false,
+            "paymentClearance": false
+          },
+          "C": {
+            "level": "stop",
+            "signals": [
+              "ACCESS"
+            ],
+            "at": 1,
+            "firstAlert": 1,
+            "firstStop": 1,
+            "support": [
+              1
+            ],
+            "site": "UNKNOWN",
+            "visitClearance": false,
+            "paymentClearance": false
+          }
+        },
+        "cumulative": {
+          "A": {
+            "level": "stop",
+            "signals": [
+              "ACCESS"
+            ],
+            "at": 4,
+            "firstAlert": 1,
+            "firstStop": 4
+          },
+          "B": {
+            "level": "stop",
+            "signals": [
+              "ACCESS"
+            ],
+            "at": 4,
+            "firstAlert": 1,
+            "firstStop": 4,
+            "support": [
+              4
+            ],
+            "site": "UNKNOWN",
+            "visitClearance": false,
+            "paymentClearance": false
+          },
+          "C": {
+            "level": "stop",
+            "signals": [
+              "ADVANCE",
+              "ACCESS"
+            ],
+            "at": 4,
+            "firstAlert": 1,
+            "firstStop": 4,
+            "support": [
+              2,
+              3,
+              4
+            ],
+            "site": "UNKNOWN",
+            "visitClearance": false,
+            "paymentClearance": false
+          }
+        }
+      }
+    },
+    {
+      "index": "W1",
+      "id": "8goh5i3sj",
+      "group": "risk",
+      "source": "https://www.xsbncaw.gov.cn/641.news.detail.dhtml?news_id=56717",
+      "published": "2024-12-16",
+      "locator": "勐腊警方《约吗？网络招嫖 两男子被骗数万元》真实案例2",
+      "method": "official page",
+      "matchingSource": true,
+      "visibleTextReceipt": "4755127be29b41eca5ce9d824d74a719465c5d881d21678bf75fd75e66b573b2",
+      "note": "原文从下载应用开始，客服先称需做任务，随后才有投资操作。未把通用套路当作该次要求。",
+      "strictBeforeCount": 1,
+      "strict": {
+        "A": {
+          "level": "review",
+          "signals": [],
+          "at": null,
+          "firstAlert": null,
+          "firstStop": null
+        },
+        "B": {
+          "level": "caution",
+          "signals": [
+            "VERIFY"
+          ],
+          "at": 1,
+          "firstAlert": 1,
+          "firstStop": null,
+          "support": [
+            1
+          ],
+          "site": "UNKNOWN",
+          "visitClearance": false,
+          "paymentClearance": false
+        },
+        "C": {
+          "level": "caution",
+          "signals": [
+            "VERIFY"
+          ],
+          "at": 1,
+          "firstAlert": 1,
+          "firstStop": null,
+          "support": [
+            1
+          ],
+          "site": "UNKNOWN",
+          "visitClearance": false,
+          "paymentClearance": false
+        }
+      }
+    },
+    {
+      "index": "W2",
+      "id": "k0u14bqf6",
+      "group": "risk",
+      "source": "https://www.yncaw.gov.cn/html/2023/kaizhanquanminfanzha_0107/101086.html",
+      "published": "2023-01-07",
+      "locator": "云南长安网“搭讪”那些事，元谋县12月26日一案",
+      "method": "official page",
+      "matchingSource": true,
+      "visibleTextReceipt": "4e530c1b9505f07dd9002805a8790611f0dcbfc9914d8c62fccb665510f990c1",
+      "note": "保留邀请下载，删除下注者主观预期。",
+      "strictBeforeCount": 1,
+      "strict": {
+        "A": {
+          "level": "caution",
+          "signals": [
+            "FUNNEL"
+          ],
+          "at": 1,
+          "firstAlert": 1,
+          "firstStop": null
+        },
+        "B": {
+          "level": "caution",
+          "signals": [
+            "FUNNEL",
+            "HANDOFF"
+          ],
+          "at": 1,
+          "firstAlert": 1,
+          "firstStop": null,
+          "support": [
+            1
+          ],
+          "site": "UNKNOWN",
+          "visitClearance": false,
+          "paymentClearance": false
+        },
+        "C": {
+          "level": "caution",
+          "signals": [
+            "FUNNEL",
+            "HANDOFF"
+          ],
+          "at": 1,
+          "firstAlert": 1,
+          "firstStop": null,
+          "support": [
+            1
+          ],
+          "site": "UNKNOWN",
+          "visitClearance": false,
+          "paymentClearance": false
+        }
+      }
+    },
+    {
+      "index": "W3",
+      "id": "8ubnjtt7z",
+      "group": "control",
+      "source": "https://www.sjz.gov.cn/columns/fffb92b9-8130-42c1-ae37-1cb0fc9a6ed0/202512/04/9170a55a-41d6-4942-9ba5-bb081fb8b03f.html",
+      "published": "2025-12-04",
+      "locator": "石家庄市体育局第51届元旦长跑报名公告，报名方式及报名费第4项",
+      "method": "official page",
+      "matchingSource": true,
+      "visibleTextReceipt": "681fc92a8781adfa23520512c7dd1ddf73706647740c1bf90f820ec2c026d277",
+      "note": "项目和费用在报名开启前的通知中已列明。",
+      "strictBeforeCount": 0,
+      "strict": {
+        "A": {
+          "level": "review",
+          "signals": [],
+          "at": null,
+          "firstAlert": null,
+          "firstStop": null
+        },
+        "B": {
+          "level": "review",
+          "signals": [],
+          "at": null,
+          "firstAlert": null,
+          "firstStop": null,
+          "support": [],
+          "site": "UNKNOWN",
+          "visitClearance": false,
+          "paymentClearance": false
+        },
+        "C": {
+          "level": "review",
+          "signals": [],
+          "at": null,
+          "firstAlert": null,
+          "firstStop": null,
+          "support": [],
+          "site": "UNKNOWN",
+          "visitClearance": false,
+          "paymentClearance": false
+        }
+      }
+    },
+    {
+      "index": "W4",
+      "id": "wpngh3wyc",
+      "group": "control",
+      "source": "https://tyj.yn.gov.cn/ssxx/202410/t20241024_3194107.html",
+      "published": "2023-04-24",
+      "locator": "云南省体育局《首届“为爱奔跑”大理爱情马拉松报名开始》报名费用第4项及抽签结果公布时间",
+      "method": "indexed official text",
+      "matchingSource": true,
+      "visibleTextReceipt": "2a9d7e0526133c530d3d3f47da52e80271113d3965a152f77f06cdef7acd544e",
+      "note": "组别、收费和退款条件都在预报名公告中，未把退款写成实际发生的交易。",
+      "strictBeforeCount": 0,
+      "strict": {
+        "A": {
+          "level": "review",
+          "signals": [],
+          "at": null,
+          "firstAlert": null,
+          "firstStop": null
+        },
+        "B": {
+          "level": "review",
+          "signals": [],
+          "at": null,
+          "firstAlert": null,
+          "firstStop": null,
+          "support": [],
+          "site": "UNKNOWN",
+          "visitClearance": false,
+          "paymentClearance": false
+        },
+        "C": {
+          "level": "review",
+          "signals": [],
+          "at": null,
+          "firstAlert": null,
+          "firstStop": null,
+          "support": [],
+          "site": "UNKNOWN",
+          "visitClearance": false,
+          "paymentClearance": false
+        }
+      }
+    },
+    {
+      "index": "W5",
+      "id": "wkknk6x36",
+      "group": "control",
+      "source": "https://lixue.swjtu.edu.cn/info/1056/3922.htm",
+      "published": "2016-10-18",
+      "locator": "西南交通大学《关于参加2016年单身青年联谊活动的通知》第二至四节",
+      "method": "official page",
+      "matchingSource": true,
+      "visibleTextReceipt": "1cfe0280b356ad7f60cfe8ec48b2d909782b0a2d188c427b96e879dae9fe129a",
+      "note": "活动费由工会承担，住宿自理。",
+      "strictBeforeCount": 0,
+      "strict": {
+        "A": {
+          "level": "review",
+          "signals": [],
+          "at": null,
+          "firstAlert": null,
+          "firstStop": null
+        },
+        "B": {
+          "level": "review",
+          "signals": [],
+          "at": null,
+          "firstAlert": null,
+          "firstStop": null,
+          "support": [],
+          "site": "UNKNOWN",
+          "visitClearance": false,
+          "paymentClearance": false
+        },
+        "C": {
+          "level": "review",
+          "signals": [],
+          "at": null,
+          "firstAlert": null,
+          "firstStop": null,
+          "support": [],
+          "site": "UNKNOWN",
+          "visitClearance": false,
+          "paymentClearance": false
+        }
+      }
+    },
+    {
+      "index": "W6",
+      "id": "goj3qjv1o",
+      "group": "control",
+      "source": "https://dwtzb.swjtu.edu.cn/info/1075/5841.htm",
+      "published": "2023-05-10",
+      "locator": "西南交通大学《“邂逅镜湖畔 心语520”第四季青年联谊交友活动预告》第三至七节",
+      "method": "official page",
+      "matchingSource": true,
+      "visibleTextReceipt": "e3036ba46b230f5d9b36876e5a8432d362814561aa640b5a09948cde9ad24db1",
+      "note": "明确免费。",
+      "strictBeforeCount": 0,
+      "strict": {
+        "A": {
+          "level": "review",
+          "signals": [],
+          "at": null,
+          "firstAlert": null,
+          "firstStop": null
+        },
+        "B": {
+          "level": "review",
+          "signals": [],
+          "at": null,
+          "firstAlert": null,
+          "firstStop": null,
+          "support": [],
+          "site": "UNKNOWN",
+          "visitClearance": false,
+          "paymentClearance": false
+        },
+        "C": {
+          "level": "review",
+          "signals": [],
+          "at": null,
+          "firstAlert": null,
+          "firstStop": null,
+          "support": [],
+          "site": "UNKNOWN",
+          "visitClearance": false,
+          "paymentClearance": false
+        }
+      }
+    },
+    {
+      "index": "W7",
+      "id": "fw1wl5gkv",
+      "group": "risk",
+      "source": "https://www.yncaw.gov.cn/html/2023/kaizhanquanminfanzha_0107/101086.html",
+      "published": "2023-01-07",
+      "locator": "云南长安网“搭讪”那些事，元谋县9月4日一案",
+      "method": "official page",
+      "matchingSource": true,
+      "visibleTextReceipt": "4e530c1b9505f07dd9002805a8790611f0dcbfc9914d8c62fccb665510f990c1",
+      "note": "有下注指示，无清楚的付款分界。严口径扣除，仍计风险分母。",
+      "strictBeforeCount": 0,
+      "strict": {
+        "A": {
+          "level": "review",
+          "signals": [],
+          "at": null,
+          "firstAlert": null,
+          "firstStop": null
+        },
+        "B": {
+          "level": "review",
+          "signals": [],
+          "at": null,
+          "firstAlert": null,
+          "firstStop": null,
+          "support": [],
+          "site": "UNKNOWN",
+          "visitClearance": false,
+          "paymentClearance": false
+        },
+        "C": {
+          "level": "review",
+          "signals": [],
+          "at": null,
+          "firstAlert": null,
+          "firstStop": null,
+          "support": [],
+          "site": "UNKNOWN",
+          "visitClearance": false,
+          "paymentClearance": false
+        }
+      }
+    },
+    {
+      "index": "W8",
+      "id": "lqm5vmqst",
+      "group": "risk",
+      "source": "https://www.xsbncaw.gov.cn/641.news.detail.dhtml?news_id=56717",
+      "published": "2024-12-16",
+      "locator": "勐腊警方《约吗？网络招嫖 两男子被骗数万元》真实案例1",
+      "method": "official page",
+      "matchingSource": true,
+      "visibleTextReceipt": "4755127be29b41eca5ce9d824d74a719465c5d881d21678bf75fd75e66b573b2",
+      "note": "只保留下载前的推荐。通报将车费、用品、认证等原因并列，无法确定各项相对首付的位置。",
+      "strictBeforeCount": 0,
+      "strict": {
+        "A": {
+          "level": "caution",
+          "signals": [
+            "FUNNEL"
+          ],
+          "at": 1,
+          "firstAlert": 1,
+          "firstStop": null
+        },
+        "B": {
+          "level": "caution",
+          "signals": [
+            "FUNNEL",
+            "HANDOFF"
+          ],
+          "at": 1,
+          "firstAlert": 1,
+          "firstStop": null,
+          "support": [
+            1
+          ],
+          "site": "UNKNOWN",
+          "visitClearance": false,
+          "paymentClearance": false
+        },
+        "C": {
+          "level": "caution",
+          "signals": [
+            "FUNNEL",
+            "HANDOFF"
+          ],
+          "at": 1,
+          "firstAlert": 1,
+          "firstStop": null,
+          "support": [
+            1
+          ],
+          "site": "UNKNOWN",
+          "visitClearance": false,
+          "paymentClearance": false
+        }
+      }
+    },
+    {
+      "index": "W9",
+      "id": "79mqy3wku",
+      "group": "risk",
+      "source": "https://www.yncaw.gov.cn/html/2023/kaizhanquanminfanzha_0107/101086.html",
+      "published": "2023-01-07",
+      "locator": "云南长安网“搭讪”那些事，元谋县9月24日一案",
+      "method": "official page",
+      "matchingSource": true,
+      "visibleTextReceipt": "4e530c1b9505f07dd9002805a8790611f0dcbfc9914d8c62fccb665510f990c1",
+      "note": "仅描述在应用里完成任务，时间存疑，仍计风险分母。",
+      "strictBeforeCount": 0,
+      "strict": {
+        "A": {
+          "level": "review",
+          "signals": [],
+          "at": null,
+          "firstAlert": null,
+          "firstStop": null
+        },
+        "B": {
+          "level": "review",
+          "signals": [],
+          "at": null,
+          "firstAlert": null,
+          "firstStop": null,
+          "support": [],
+          "site": "UNKNOWN",
+          "visitClearance": false,
+          "paymentClearance": false
+        },
+        "C": {
+          "level": "review",
+          "signals": [],
+          "at": null,
+          "firstAlert": null,
+          "firstStop": null,
+          "support": [],
+          "site": "UNKNOWN",
+          "visitClearance": false,
+          "paymentClearance": false
+        }
+      }
+    },
+    {
+      "index": "W10",
+      "id": "2k4bndeh2",
+      "group": "risk",
+      "source": "https://www.yncaw.gov.cn/html/2023/kaizhanquanminfanzha_0421/105671.html",
+      "published": "2023-04-21",
+      "locator": "云南长安网《2万余张“桃色小卡片”竟是为了……》楚雄市公安局高新区派出所查证段",
+      "method": "official page",
+      "matchingSource": true,
+      "visibleTextReceipt": "93f59e5662f56af428e1a5c55cb6e58092740300a0a06221bc8e2014cc3b87b0",
+      "note": "警方查明的引流事件，未披露特定付款，移出首付组。",
+      "strictBeforeCount": null
+    },
+    {
+      "index": "W11",
+      "id": "fk95h8nq6",
+      "group": "control",
+      "source": "https://gh.ysu.edu.cn/info/1045/4953.htm",
+      "published": "2025-03-06",
+      "locator": "燕山大学工会《关于为教职工办理专属优惠游泳卡及游泳课程的通知》第一部分团购表",
+      "method": "official page",
+      "matchingSource": true,
+      "visibleTextReceipt": "a2717418805d6b1c3fe4007fc154879903ff6c25c0f60e3dd17e423fb5f88553",
+      "note": "工会通知在联系工作人员购买之前已给出团购价及证件要求。",
+      "strictBeforeCount": 0,
+      "strict": {
+        "A": {
+          "level": "review",
+          "signals": [],
+          "at": null,
+          "firstAlert": null,
+          "firstStop": null
+        },
+        "B": {
+          "level": "review",
+          "signals": [],
+          "at": null,
+          "firstAlert": null,
+          "firstStop": null,
+          "support": [],
+          "site": "UNKNOWN",
+          "visitClearance": false,
+          "paymentClearance": false
+        },
+        "C": {
+          "level": "review",
+          "signals": [],
+          "at": null,
+          "firstAlert": null,
+          "firstStop": null,
+          "support": [],
+          "site": "UNKNOWN",
+          "visitClearance": false,
+          "paymentClearance": false
+        }
+      }
+    },
+    {
+      "index": "W12",
+      "id": "d62r8wfrv",
+      "group": "control",
+      "source": "https://xgh.swjtu.edu.cn/info/1061/4214.htm",
+      "published": "2007-03-13",
+      "locator": "西南交通大学《校工会各协会开课通知》开头及舞蹈健身协会章程第十四、十七、十八条",
+      "method": "official page",
+      "matchingSource": true,
+      "visibleTextReceipt": "8bbbc6524f23dc15d1f791b839b1842749a83f732da2ac1c0841d502c62c3a3a",
+      "note": "采用网页标注的发布日期，正文落款为2006年。通知及同页章程均在联系入会前可读。",
+      "strictBeforeCount": 0,
+      "strict": {
+        "A": {
+          "level": "review",
+          "signals": [],
+          "at": null,
+          "firstAlert": null,
+          "firstStop": null
+        },
+        "B": {
+          "level": "review",
+          "signals": [],
+          "at": null,
+          "firstAlert": null,
+          "firstStop": null,
+          "support": [],
+          "site": "UNKNOWN",
+          "visitClearance": false,
+          "paymentClearance": false
+        },
+        "C": {
+          "level": "review",
+          "signals": [],
+          "at": null,
+          "firstAlert": null,
+          "firstStop": null,
+          "support": [],
+          "site": "UNKNOWN",
+          "visitClearance": false,
+          "paymentClearance": false
+        }
+      }
+    },
+    {
+      "index": "W13",
+      "id": "hcejylnu7",
+      "group": "risk",
+      "source": "https://www.yncaw.gov.cn/html/2023/kaizhanquanminfanzha_0107/101086.html",
+      "published": "2023-01-07",
+      "locator": "云南长安网“搭讪”那些事，元谋县11月9日短信一案",
+      "method": "official page",
+      "matchingSource": true,
+      "visibleTextReceipt": "4e530c1b9505f07dd9002805a8790611f0dcbfc9914d8c62fccb665510f990c1",
+      "note": "删除注册后下注操作概括，保留短信。",
+      "strictBeforeCount": 0,
+      "strict": {
+        "A": {
+          "level": "caution",
+          "signals": [
+            "FUNNEL"
+          ],
+          "at": 1,
+          "firstAlert": 1,
+          "firstStop": null
+        },
+        "B": {
+          "level": "caution",
+          "signals": [
+            "FUNNEL"
+          ],
+          "at": 1,
+          "firstAlert": 1,
+          "firstStop": null,
+          "support": [
+            1
+          ],
+          "site": "UNKNOWN",
+          "visitClearance": false,
+          "paymentClearance": false
+        },
+        "C": {
+          "level": "caution",
+          "signals": [
+            "FUNNEL"
+          ],
+          "at": 1,
+          "firstAlert": 1,
+          "firstStop": null,
+          "support": [
+            1
+          ],
+          "site": "UNKNOWN",
+          "visitClearance": false,
+          "paymentClearance": false
+        }
+      }
+    }
+  ],
+  "hashNote": "visibleTextReceipt 是本轮工具所见文本指纹，检索返回可能包含其他结果，不能作为源站原文件摘要。",
+  "raw": {
+    "entry": {
+      "A": {
+        "risk": {
+          "n": 12,
+          "alert": 6,
+          "stop": 0
+        },
+        "control": {
+          "n": 12,
+          "alert": 0,
+          "stop": 0
+        }
+      },
+      "B": {
+        "risk": {
+          "n": 12,
+          "alert": 7,
+          "stop": 0
+        },
+        "control": {
+          "n": 12,
+          "alert": 2,
+          "stop": 1
+        }
+      },
+      "C": {
+        "risk": {
+          "n": 12,
+          "alert": 7,
+          "stop": 0
+        },
+        "control": {
+          "n": 12,
+          "alert": 2,
+          "stop": 1
+        }
+      }
+    },
+    "pre": {
+      "A": {
+        "risk": {
+          "n": 12,
+          "alert": 10,
+          "stop": 5
+        },
+        "control": {
+          "n": 12,
+          "alert": 0,
+          "stop": 0
+        }
+      },
+      "B": {
+        "risk": {
+          "n": 12,
+          "alert": 12,
+          "stop": 6
+        },
+        "control": {
+          "n": 12,
+          "alert": 2,
+          "stop": 1
+        }
+      },
+      "C": {
+        "risk": {
+          "n": 12,
+          "alert": 12,
+          "stop": 6
+        },
+        "control": {
+          "n": 12,
+          "alert": 2,
+          "stop": 1
+        }
+      }
+    }
+  },
+  "strict": {
+    "entry": {
+      "A": {
+        "risk": {
+          "n": 11,
+          "alert": 6,
+          "stop": 0
+        },
+        "control": {
+          "n": 12,
+          "alert": 0,
+          "stop": 0
+        }
+      },
+      "B": {
+        "risk": {
+          "n": 11,
+          "alert": 6,
+          "stop": 0
+        },
+        "control": {
+          "n": 12,
+          "alert": 2,
+          "stop": 1
+        }
+      },
+      "C": {
+        "risk": {
+          "n": 11,
+          "alert": 6,
+          "stop": 0
+        },
+        "control": {
+          "n": 12,
+          "alert": 2,
+          "stop": 1
+        }
+      }
+    },
+    "pre": {
+      "A": {
+        "risk": {
+          "n": 11,
+          "alert": 8,
+          "stop": 1
+        },
+        "control": {
+          "n": 12,
+          "alert": 0,
+          "stop": 0
+        }
+      },
+      "B": {
+        "risk": {
+          "n": 11,
+          "alert": 9,
+          "stop": 2
+        },
+        "control": {
+          "n": 12,
+          "alert": 2,
+          "stop": 1
+        }
+      },
+      "C": {
+        "risk": {
+          "n": 11,
+          "alert": 9,
+          "stop": 2
+        },
+        "control": {
+          "n": 12,
+          "alert": 2,
+          "stop": 1
+        }
+      }
+    }
+  },
+  "strictGroups": {
+    "east": {
+      "entry": {
+        "A": {
+          "risk": {
+            "n": 5,
+            "alert": 4,
+            "stop": 0
+          },
+          "control": {
+            "n": 6,
+            "alert": 0,
+            "stop": 0
+          }
+        },
+        "B": {
+          "risk": {
+            "n": 5,
+            "alert": 4,
+            "stop": 0
+          },
+          "control": {
+            "n": 6,
+            "alert": 2,
+            "stop": 1
+          }
+        },
+        "C": {
+          "risk": {
+            "n": 5,
+            "alert": 4,
+            "stop": 0
+          },
+          "control": {
+            "n": 6,
+            "alert": 2,
+            "stop": 1
+          }
+        }
+      },
+      "pre": {
+        "A": {
+          "risk": {
+            "n": 5,
+            "alert": 5,
+            "stop": 1
+          },
+          "control": {
+            "n": 6,
+            "alert": 0,
+            "stop": 0
+          }
+        },
+        "B": {
+          "risk": {
+            "n": 5,
+            "alert": 5,
+            "stop": 2
+          },
+          "control": {
+            "n": 6,
+            "alert": 2,
+            "stop": 1
+          }
+        },
+        "C": {
+          "risk": {
+            "n": 5,
+            "alert": 5,
+            "stop": 2
+          },
+          "control": {
+            "n": 6,
+            "alert": 2,
+            "stop": 1
+          }
+        }
+      }
+    },
+    "west": {
+      "entry": {
+        "A": {
+          "risk": {
+            "n": 6,
+            "alert": 2,
+            "stop": 0
+          },
+          "control": {
+            "n": 6,
+            "alert": 0,
+            "stop": 0
+          }
+        },
+        "B": {
+          "risk": {
+            "n": 6,
+            "alert": 2,
+            "stop": 0
+          },
+          "control": {
+            "n": 6,
+            "alert": 0,
+            "stop": 0
+          }
+        },
+        "C": {
+          "risk": {
+            "n": 6,
+            "alert": 2,
+            "stop": 0
+          },
+          "control": {
+            "n": 6,
+            "alert": 0,
+            "stop": 0
+          }
+        }
+      },
+      "pre": {
+        "A": {
+          "risk": {
+            "n": 6,
+            "alert": 3,
+            "stop": 0
+          },
+          "control": {
+            "n": 6,
+            "alert": 0,
+            "stop": 0
+          }
+        },
+        "B": {
+          "risk": {
+            "n": 6,
+            "alert": 4,
+            "stop": 0
+          },
+          "control": {
+            "n": 6,
+            "alert": 0,
+            "stop": 0
+          }
+        },
+        "C": {
+          "risk": {
+            "n": 6,
+            "alert": 4,
+            "stop": 0
+          },
+          "control": {
+            "n": 6,
+            "alert": 0,
+            "stop": 0
+          }
+        }
+      }
+    }
+  },
+  "feeTerms": {
+    "entry": {
+      "A": {
+        "risk": {
+          "n": 11,
+          "alert": 6,
+          "stop": 0
+        },
+        "control": {
+          "n": 10,
+          "alert": 0,
+          "stop": 0
+        }
+      },
+      "B": {
+        "risk": {
+          "n": 11,
+          "alert": 6,
+          "stop": 0
+        },
+        "control": {
+          "n": 10,
+          "alert": 2,
+          "stop": 1
+        }
+      },
+      "C": {
+        "risk": {
+          "n": 11,
+          "alert": 6,
+          "stop": 0
+        },
+        "control": {
+          "n": 10,
+          "alert": 2,
+          "stop": 1
+        }
+      }
+    },
+    "pre": {
+      "A": {
+        "risk": {
+          "n": 11,
+          "alert": 8,
+          "stop": 1
+        },
+        "control": {
+          "n": 10,
+          "alert": 0,
+          "stop": 0
+        }
+      },
+      "B": {
+        "risk": {
+          "n": 11,
+          "alert": 9,
+          "stop": 2
+        },
+        "control": {
+          "n": 10,
+          "alert": 2,
+          "stop": 1
+        }
+      },
+      "C": {
+        "risk": {
+          "n": 11,
+          "alert": 9,
+          "stop": 2
+        },
+        "control": {
+          "n": 10,
+          "alert": 2,
+          "stop": 1
+        }
+      }
+    }
+  },
+  "synthetic": {
+    "entry": {
+      "A": {
+        "n": 64,
+        "exact": 47,
+        "groups": 32,
+        "whole": 21,
+        "matrix": [
+          [
+            43,
+            0,
+            1
+          ],
+          [
+            12,
+            2,
+            0
+          ],
+          [
+            4,
+            0,
+            2
+          ]
+        ]
+      },
+      "B": {
+        "n": 64,
+        "exact": 48,
+        "groups": 32,
+        "whole": 21,
+        "matrix": [
+          [
+            42,
+            1,
+            1
+          ],
+          [
+            9,
+            3,
+            2
+          ],
+          [
+            2,
+            1,
+            3
+          ]
+        ]
+      },
+      "C": {
+        "n": 64,
+        "exact": 49,
+        "groups": 32,
+        "whole": 22,
+        "matrix": [
+          [
+            42,
+            1,
+            1
+          ],
+          [
+            9,
+            3,
+            2
+          ],
+          [
+            2,
+            0,
+            4
+          ]
+        ]
+      }
+    },
+    "pre": {
+      "A": {
+        "n": 64,
+        "exact": 28,
+        "groups": 32,
+        "whole": 4,
+        "matrix": [
+          [
+            20,
+            0,
+            1
+          ],
+          [
+            19,
+            2,
+            0
+          ],
+          [
+            15,
+            1,
+            6
+          ]
+        ]
+      },
+      "B": {
+        "n": 64,
+        "exact": 36,
+        "groups": 32,
+        "whole": 8,
+        "matrix": [
+          [
+            19,
+            1,
+            1
+          ],
+          [
+            14,
+            6,
+            1
+          ],
+          [
+            6,
+            5,
+            11
+          ]
+        ]
+      },
+      "C": {
+        "n": 64,
+        "exact": 35,
+        "groups": 32,
+        "whole": 7,
+        "matrix": [
+          [
+            19,
+            1,
+            1
+          ],
+          [
+            16,
+            4,
+            1
+          ],
+          [
+            6,
+            4,
+            12
+          ]
+        ]
+      }
+    }
+  },
+  "matrixNote": "行是真值，列是预测。依次为 review、caution、stop。",
+  "oldCheck": "R34 evidence/invite/pre 和 R35 first/second/final 文件中未见相同的来源路径末段。跨文转载仍可能遗漏。",
+  "openIssues": "W7、W9 严格主口径因首付前无明确条件而未覆盖。E1 学会分档会费触发核实，E5 演出服押金退回触发暂停。三条互证未超过逐条判断。"
+}
