@@ -1,0 +1,22 @@
+{
+  "freeze": "51c8a4a7373619b5d25b17a5be29c019f983c093",
+  "spec": {
+    "main": {
+      "input": "e9109ddfab705a6079d6a072ff9cbaf811234104108cc94239406c429fbd3c0d",
+      "key": "7dd0ba03bd0cb56470029720d7122231e85e858b978b479945e7e7fbea47175c",
+      "n": 64,
+      "pairs": "24RN+4RU+4NU"
+    },
+    "public": {
+      "input": "aa5c370e4ef5c1d134e7be7e1b31fbe0a46877b6baf763bd1658a670f4b05913",
+      "key": "5830f8996759e71823aa03af5d191198c8794fe1d5c1e42042dc185242c42b81",
+      "n": 16,
+      "pairs": "8RN"
+    }
+  },
+  "refs": {
+    "main": "6f921e4b77dc0d87757fabac652f6d7818efbc00",
+    "public": "40c265974a8f6d68aef0e4eb3e47541a85a0d361"
+  },
+  "exception": "隔离会话重启后未保留随机打乱顺序和ID。出题者声明按已有题文和标签重建，仅重新编号和排序，主合成另换组号。初次哈希作废并保留于 freeze.json，无法逐字节证明重建前后的内容一致。规则未改，本次两键在首次读取无标输入及预测前再次锁定。"
+}
