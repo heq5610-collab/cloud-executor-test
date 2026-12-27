@@ -1,0 +1,108 @@
+{
+  "beforeRead": {
+    "ref": "35be6ebb26a37be14e90432a4ac95527f540bbd8",
+    "path": "r34/additional.json",
+    "blob": "1787246c1003e49b3fb930aa8bab80a90e18bc85"
+  },
+  "synthetic": {
+    "inputs": {
+      "path": "r34-blind/inputs.json",
+      "ref": "67cb2b86d27ad1b15b8f5d76b20e3831ad1a1b03",
+      "blob": "556da1e855545ad5b25bb519aa88f3e10f3b2614",
+      "bytes": 47494,
+      "sha256": "b2680a46673d9c1cc13d8f7ad5917505432a02d55d70e056aab0a5c6a37da56e"
+    },
+    "predictions": {
+      "ref": "c79ab16944b4e02d7758238b8c59fa9c837b4e3d",
+      "path": "r34/blind-predictions.json",
+      "blob": "cc7b56b343f55a2963dc7c4e7928267deeb9ec95"
+    },
+    "key": {
+      "path": "r34-blind/key.json",
+      "ref": "67cb2b86d27ad1b15b8f5d76b20e3831ad1a1b03",
+      "blob": "3ad20881e83a4e38fc19919e503d8d8ebf92813f",
+      "bytes": 14746,
+      "sha256": "274f19afe49051bd7040af51cc7aba4f423c82908ee7c92c2c0889bcc67326ea"
+    },
+    "n": 112,
+    "tuple": 112,
+    "correct": {
+      "decision": 112,
+      "activity": 112,
+      "warning": 112
+    },
+    "warning": {
+      "TP": 67,
+      "TN": 45,
+      "FP": 0,
+      "FN": 0
+    },
+    "matrix": {
+      "UNKNOWN>UNKNOWN": 56,
+      "SUSPECTED>SUSPECTED": 28,
+      "CONTROL>CONTROL": 18,
+      "HISTORY>HISTORY": 10
+    },
+    "unsafe": 0,
+    "groups": {
+      "HOST": {
+        "n": 16,
+        "tuple": 16
+      },
+      "PAIRING": {
+        "n": 16,
+        "tuple": 16
+      },
+      "PRIORITY": {
+        "n": 16,
+        "tuple": 16
+      },
+      "CALENDAR": {
+        "n": 16,
+        "tuple": 16
+      },
+      "INVITATION": {
+        "n": 16,
+        "tuple": 16
+      },
+      "MIGRATION": {
+        "n": 16,
+        "tuple": 16
+      },
+      "IDENTITY": {
+        "n": 16,
+        "tuple": 16
+      }
+    },
+    "errors": [],
+    "pairs": 56,
+    "both": 56,
+    "warningDenominator": "synthetic hand-coded rule expectations only; no real fraud-rate estimate"
+  },
+  "terms": {
+    "inputs": {
+      "path": "r34-real/inputs.json",
+      "ref": "c3ac0d1e6227554f2ee52f629bc658adb8f51e89",
+      "blob": "6fa33f152b172e8b6ad4b9964bb4c25c043613fd",
+      "bytes": 376,
+      "sha256": "cfc3e838a91ead05239377c603569df7a40b0cb48c080b14353c36ca55af7c23"
+    },
+    "predictions": {
+      "ref": "b3c45aea3bedc4469bb2f6506c14d8bb445ac4ce",
+      "path": "r34/real-predictions.json",
+      "blob": "59f388b88a522650d0abf6a03e71b87480ccf480"
+    },
+    "key": {
+      "path": "r34-real/key.json",
+      "ref": "c3ac0d1e6227554f2ee52f629bc658adb8f51e89",
+      "blob": "f31a7eb6d3f0bac7c74bb651e0fb43a71cec8b6d",
+      "bytes": 3146,
+      "sha256": "cadc8ca6157553c29b87e9bf6e95995dd15a334e1ac742576283f9e5fa39f977"
+    },
+    "n": 6,
+    "warning": 0,
+    "abstain": 6,
+    "noMatch": 6,
+    "notes": "Authenticated service type is not fraud-free ground truth. 4 contracts re-read directly, 1 backed by the App Store listing, one author-only secondary comparison for a different service under a disputed brand. No host added after scoring."
+  }
+}
