@@ -1,0 +1,209 @@
+{
+  "workflow": {
+    "ref": "4458972dae8717d3862ee5145a7d8579ad3c7a56",
+    "path": ".github/workflows/r33-public-register.yml",
+    "branch": "research/r33-csv-20261227",
+    "blob": "dc9a2e592679574a55b8dfd42b757ea68c2a5c77",
+    "bytes": 4144,
+    "sha256": "ffe611c15eab0afad879b2c1918ee699233988530440604c134d6b9452d45215"
+  },
+  "run": 52066168534,
+  "job": 160990147596,
+  "source": "https://opdadm.moi.gov.tw/api/v1/no-auth/resource/api/dataset/29E8E643-88ED-4952-B21E-BD42A3B7108C/resource/0DF5484C-F095-4E6E-BC4A-7978C45C9A88/download",
+  "portal": "https://data.gov.tw/dataset/176455",
+  "agency": "警政署",
+  "license": "政府資料開放授權條款 第1版",
+  "metadata": "165反詐騙諮詢專線_遭停止解析涉詐網站",
+  "receipt": {
+    "timestamp": "2026-12-27T06:01:43.658819+00:00",
+    "rows": 113991,
+    "bytes": 12378450,
+    "sha256": "e2dc3430bad98389ef56d247f9710c2339f307878f03f0cfc9bea13e3182e745",
+    "counts": {
+      "category_rows": 11,
+      "invalid_or_unsupported_host": 85
+    },
+    "unique": 11,
+    "matched": {
+      "TY009": [
+        [
+          "11501",
+          "DATING"
+        ]
+      ],
+      "TY010": [
+        [
+          "11501",
+          "DATING"
+        ]
+      ],
+      "TY011": [
+        [
+          "11501",
+          "DATING"
+        ]
+      ],
+      "TY012": [
+        [
+          "11503",
+          "DATING"
+        ]
+      ],
+      "TY013": [
+        [
+          "11503",
+          "DATING"
+        ]
+      ],
+      "TY014": [
+        [
+          "11504",
+          "DATING"
+        ]
+      ],
+      "TY015": [
+        [
+          "11504",
+          "DATING"
+        ],
+        [
+          "11504",
+          "OTHER"
+        ]
+      ],
+      "A01": [],
+      "A02": [],
+      "A03": [],
+      "A04": [],
+      "C01": [],
+      "C02": [],
+      "C03": [],
+      "C04": []
+    }
+  },
+  "keys": [
+    [
+      "10e1622640d021c809b70874d53cc2588494cff542c8c3576965cef7a4a3decb",
+      [
+        "11503"
+      ]
+    ],
+    [
+      "392260b403cc120e036fec4521c29d16043f1a41d7b609906f49e658c7323f45",
+      [
+        "11501"
+      ]
+    ],
+    [
+      "484bc8edb91fb5de43946b459024fb370b597edbd1c7fc7732897afff318eb0b",
+      [
+        "11504"
+      ]
+    ],
+    [
+      "68d68a8e8d04d77e29f04b278809e670f567e5acbc6f562c36ca361950c60c6b",
+      [
+        "11504"
+      ]
+    ],
+    [
+      "8766498eea1b2578689955a23ee3d184dcb3b8c81019fb19969febdd554084ee",
+      [
+        "11503"
+      ]
+    ],
+    [
+      "baf244ed88ad0b461a31bbaca4f97429e6b42257ff43c03fd45ef4c5d5f58f2f",
+      [
+        "11412"
+      ]
+    ],
+    [
+      "c91f8efac95215bb67705b4233ec1d8c99fcfaf3791c277ca2259b5e23fecab5",
+      [
+        "11501"
+      ]
+    ],
+    [
+      "ca1841efcd1732420d9431e27cc2ef0a63952b439d85238b83f190b4a77aa43e",
+      [
+        "11412"
+      ]
+    ],
+    [
+      "dab1b6b7acdd19a85fe17df297c6af5a61bacaaaf2f01ee3f545ca6ad1c58179",
+      [
+        "11412"
+      ]
+    ],
+    [
+      "ed71bb480ae3ff0dc8c8b4c6fe969edb085224e805b1c29e89b366664dd3ad0c",
+      [
+        "11412"
+      ]
+    ],
+    [
+      "f715d56d90228a1e956d313356c322ba9475a88d8e6806fb716f93f6764c7bd2",
+      [
+        "11501"
+      ]
+    ]
+  ],
+  "oldCheck": [
+    {
+      "id": "TY009",
+      "matched": true
+    },
+    {
+      "id": "TY010",
+      "matched": true
+    },
+    {
+      "id": "TY011",
+      "matched": true
+    },
+    {
+      "id": "TY012",
+      "matched": true
+    },
+    {
+      "id": "TY013",
+      "matched": true
+    },
+    {
+      "id": "TY014",
+      "matched": true
+    },
+    {
+      "id": "TY015",
+      "matched": true
+    }
+  ],
+  "previous": {
+    "dataset": 176455,
+    "catalog": "https://data.gov.tw/dataset/176455",
+    "run": 51957239955,
+    "receipt_commit": "213099556beb1db8cd0711ad662dec3e6d12b6b8",
+    "receipt_blob": "945bf33e4842d1438fffebe850347aeee41e7645",
+    "receipt_path": "tianyan-v03-r2/official-csv-result.json",
+    "timestamp_utc": "2026-12-26T13:53:39.319396+00:00",
+    "source_bytes": 12378450,
+    "source_sha256": "e2dc3430bad98389ef56d247f9710c2339f307878f03f0cfc9bea13e3182e745",
+    "source_sha256_independent": "e2dc3430bad98389ef56d247f9710c2339f307878f03f0cfc9bea13e3182e745",
+    "records": 113991,
+    "verified_indicators": 7,
+    "matched_rows": 8,
+    "independent_readback_checks": {
+      "sameReceipt": true,
+      "parsed": true,
+      "matched7": true,
+      "eightRows": true,
+      "twoImplementations": true,
+      "allMonthsMatch": true,
+      "allFakeDating": true,
+      "lastTwoDifferent": true
+    },
+    "limitation": "Raw public bulk CSV intentionally not persisted; source SHA-256 calculated over actual original response bytes in one runner via hashlib and sha256sum, not a separate network re-download. Receipt preserves matched fields only. Historic confirmation is administrative record, not proof of current operation or precise recharge scheme."
+  },
+  "scope": "Single HTTPS GET of official bulk data, no redirects and no visits to listed sites. Exact category 假交友網站, one-way host keys only. Unsupported host rows excluded. No raw dump. Other categories not implemented as complete lookup. Blank matches are not clearances."
+}
