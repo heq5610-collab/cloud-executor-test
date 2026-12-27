@@ -1,0 +1,29 @@
+{
+  "parent": "7fa23e6781b6f0f116b681e6f3fdb75d0ba8a99d",
+  "branch": "research/r39-flow-20261227",
+  "sealHash": "dffc44a1c042195336fb6c513e1dc205158715ba5609cff1e6ed4374da45062e",
+  "parentHead": "identical",
+  "pinnedReadbacks": [
+    "r39/resume.json",
+    "r39/README.md",
+    "r39/audit.json",
+    "r39/results.json",
+    "r39/results-1.json",
+    "r39/directions.json",
+    "r39/merchant-evidence.json",
+    "r39/rules.cjs",
+    "r39/refine.cjs",
+    "r39/predict-1.cjs",
+    "r39/score.cjs",
+    "r39/annotations.json",
+    "r39/compare.cjs",
+    "r38/rules.cjs",
+    "r37/score.cjs"
+  ],
+  "delta": [
+    "r39/seal.json"
+  ],
+  "visibleR40branches": 0,
+  "visibleR40commits": 0,
+  "limits": "GitHub 连接器可检索范围。复核固定存档，不重新运行历史题。"
+}
