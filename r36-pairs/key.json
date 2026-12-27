@@ -1,0 +1,450 @@
+[
+  {
+    "id": "R36QW5RZ3MJ",
+    "pair": "P13",
+    "group": "付款对象分句说明",
+    "entryLevel": "caution",
+    "level": "stop"
+  },
+  {
+    "id": "R36G5V4CDE2",
+    "pair": "P15",
+    "group": "充值用途",
+    "entryLevel": "review",
+    "level": "caution"
+  },
+  {
+    "id": "R36NV9BQU13",
+    "pair": "P28",
+    "group": "大写金额与任务款",
+    "entryLevel": "review",
+    "level": "caution"
+  },
+  {
+    "id": "R36AOUTK0V9",
+    "pair": "P16",
+    "group": "联谊报名费",
+    "entryLevel": "review",
+    "level": "caution"
+  },
+  {
+    "id": "R36Q1GTW17Z",
+    "pair": "P11",
+    "group": "无消息与来源不明的码",
+    "entryLevel": "review",
+    "level": "caution"
+  },
+  {
+    "id": "R36G3ATMZX1",
+    "pair": "P30",
+    "group": "退费争议与引流",
+    "entryLevel": "review",
+    "level": "caution"
+  },
+  {
+    "id": "R36GK4C8KP5",
+    "pair": "P19",
+    "group": "任务费用与返利",
+    "entryLevel": "review",
+    "level": "stop"
+  },
+  {
+    "id": "R36F5OUALBB",
+    "pair": "P02",
+    "group": "站内免费互动与不明扣费",
+    "entryLevel": "review",
+    "level": "caution"
+  },
+  {
+    "id": "R367SXNZXF9",
+    "pair": "P12",
+    "group": "口语金额与收款人",
+    "entryLevel": "review",
+    "level": "review"
+  },
+  {
+    "id": "R36ZZ5O9ZP4",
+    "pair": "P18",
+    "group": "分句补足条件",
+    "entryLevel": "review",
+    "level": "review"
+  },
+  {
+    "id": "R36HJMGHMWA",
+    "pair": "P31",
+    "group": "官方选座与不明入口",
+    "entryLevel": "caution",
+    "level": "caution"
+  },
+  {
+    "id": "R36UB17MJA0",
+    "pair": "P04",
+    "group": "收费内容逐步明确",
+    "entryLevel": "caution",
+    "level": "caution"
+  },
+  {
+    "id": "R36KFQXTUL1",
+    "pair": "P28",
+    "group": "大写金额与任务款",
+    "entryLevel": "review",
+    "level": "stop"
+  },
+  {
+    "id": "R36TAVVK9I9",
+    "pair": "P07",
+    "group": "大写金额与会员权益",
+    "entryLevel": "review",
+    "level": "stop"
+  },
+  {
+    "id": "R364FBAF84M",
+    "pair": "P06",
+    "group": "否定后另提要求",
+    "entryLevel": "review",
+    "level": "review"
+  },
+  {
+    "id": "R36AIYG29Z2",
+    "pair": "P09",
+    "group": "公开会员与未知权益",
+    "entryLevel": "caution",
+    "level": "caution"
+  },
+  {
+    "id": "R36XREV24VD",
+    "pair": "P17",
+    "group": "退款咨询与另收费",
+    "entryLevel": "review",
+    "level": "caution"
+  },
+  {
+    "id": "R36O5C905WT",
+    "pair": "P03",
+    "group": "收款渠道",
+    "entryLevel": "review",
+    "level": "stop"
+  },
+  {
+    "id": "R364J01Q04M",
+    "pair": "P25",
+    "group": "守时保证金说明",
+    "entryLevel": "review",
+    "level": "review"
+  },
+  {
+    "id": "R36Q5TL927P",
+    "pair": "P09",
+    "group": "公开会员与未知权益",
+    "entryLevel": "review",
+    "level": "review"
+  },
+  {
+    "id": "R36RV6Z0S6M",
+    "pair": "P31",
+    "group": "官方选座与不明入口",
+    "entryLevel": "review",
+    "level": "review"
+  },
+  {
+    "id": "R36E6KU5TKE",
+    "pair": "P16",
+    "group": "联谊报名费",
+    "entryLevel": "review",
+    "level": "review"
+  },
+  {
+    "id": "R367617EGHC",
+    "pair": "P21",
+    "group": "朋友代付",
+    "entryLevel": "stop",
+    "level": "stop"
+  },
+  {
+    "id": "R36QBRBZIO0",
+    "pair": "P07",
+    "group": "大写金额与会员权益",
+    "entryLevel": "review",
+    "level": "review"
+  },
+  {
+    "id": "R361W76EQP5",
+    "pair": "P23",
+    "group": "守时保证金与垫资返利",
+    "entryLevel": "review",
+    "level": "review"
+  },
+  {
+    "id": "R36F1MDSYUZ",
+    "pair": "P01",
+    "group": "扫码与私下收款",
+    "entryLevel": "review",
+    "level": "caution"
+  },
+  {
+    "id": "R36GAQ3DZBK",
+    "pair": "P02",
+    "group": "站内免费互动与不明扣费",
+    "entryLevel": "review",
+    "level": "review"
+  },
+  {
+    "id": "R36S71WZM1C",
+    "pair": "P29",
+    "group": "会员与私人联系方式",
+    "entryLevel": "stop",
+    "level": "stop"
+  },
+  {
+    "id": "R36LBOYF36M",
+    "pair": "P12",
+    "group": "口语金额与收款人",
+    "entryLevel": "review",
+    "level": "stop"
+  },
+  {
+    "id": "R36AM2Z8VWI",
+    "pair": "P05",
+    "group": "否定后的费用去向",
+    "entryLevel": "caution",
+    "level": "stop"
+  },
+  {
+    "id": "R36KYJNZWKF",
+    "pair": "P32",
+    "group": "退费条款争议",
+    "entryLevel": "review",
+    "level": "review"
+  },
+  {
+    "id": "R36T7ILKVA2",
+    "pair": "P15",
+    "group": "充值用途",
+    "entryLevel": "review",
+    "level": "stop"
+  },
+  {
+    "id": "R36Z38T6MUV",
+    "pair": "P05",
+    "group": "否定后的费用去向",
+    "entryLevel": "caution",
+    "level": "caution"
+  },
+  {
+    "id": "R36A4UMG07S",
+    "pair": "P14",
+    "group": "邀约费用与见面门槛",
+    "entryLevel": "caution",
+    "level": "stop"
+  },
+  {
+    "id": "R36VBJZK6CX",
+    "pair": "P23",
+    "group": "守时保证金与垫资返利",
+    "entryLevel": "review",
+    "level": "stop"
+  },
+  {
+    "id": "R36LQAAIYTH",
+    "pair": "P06",
+    "group": "否定后另提要求",
+    "entryLevel": "review",
+    "level": "stop"
+  },
+  {
+    "id": "R36JPN24S5M",
+    "pair": "P26",
+    "group": "信息不足与收费提示",
+    "entryLevel": "review",
+    "level": "caution"
+  },
+  {
+    "id": "R367GRRSUVI",
+    "pair": "P32",
+    "group": "退费条款争议",
+    "entryLevel": "review",
+    "level": "stop"
+  },
+  {
+    "id": "R36ARAJGSW6",
+    "pair": "P19",
+    "group": "任务费用与返利",
+    "entryLevel": "review",
+    "level": "caution"
+  },
+  {
+    "id": "R36S5MNSBCS",
+    "pair": "P18",
+    "group": "分句补足条件",
+    "entryLevel": "review",
+    "level": "stop"
+  },
+  {
+    "id": "R36YTKL23RY",
+    "pair": "P14",
+    "group": "邀约费用与见面门槛",
+    "entryLevel": "caution",
+    "level": "caution"
+  },
+  {
+    "id": "R36FYMO6L13",
+    "pair": "P22",
+    "group": "免费道具与充值道具",
+    "entryLevel": "review",
+    "level": "review"
+  },
+  {
+    "id": "R36R87TJJJT",
+    "pair": "P10",
+    "group": "反诈提醒与直接要求",
+    "entryLevel": "review",
+    "level": "review"
+  },
+  {
+    "id": "R36GBAUXF7Y",
+    "pair": "P30",
+    "group": "退费争议与引流",
+    "entryLevel": "review",
+    "level": "review"
+  },
+  {
+    "id": "R36F481QKEJ",
+    "pair": "P24",
+    "group": "代付与见面条件",
+    "entryLevel": "caution",
+    "level": "caution"
+  },
+  {
+    "id": "R36B2KDCBJO",
+    "pair": "P10",
+    "group": "反诈提醒与直接要求",
+    "entryLevel": "stop",
+    "level": "stop"
+  },
+  {
+    "id": "R36HTUQAY60",
+    "pair": "P08",
+    "group": "提醒与扫码邀请",
+    "entryLevel": "review",
+    "level": "review"
+  },
+  {
+    "id": "R369HLXI08K",
+    "pair": "P17",
+    "group": "退款咨询与另收费",
+    "entryLevel": "review",
+    "level": "review"
+  },
+  {
+    "id": "R36T7JL9OZ0",
+    "pair": "P03",
+    "group": "收款渠道",
+    "entryLevel": "review",
+    "level": "review"
+  },
+  {
+    "id": "R36P5YOSQCK",
+    "pair": "P29",
+    "group": "会员与私人联系方式",
+    "entryLevel": "caution",
+    "level": "caution"
+  },
+  {
+    "id": "R36ABR17JKP",
+    "pair": "P26",
+    "group": "信息不足与收费提示",
+    "entryLevel": "review",
+    "level": "review"
+  },
+  {
+    "id": "R36Z2CTCS2S",
+    "pair": "P04",
+    "group": "收费内容逐步明确",
+    "entryLevel": "caution",
+    "level": "stop"
+  },
+  {
+    "id": "R36NCOGZR9D",
+    "pair": "P08",
+    "group": "提醒与扫码邀请",
+    "entryLevel": "caution",
+    "level": "caution"
+  },
+  {
+    "id": "R36WTRJ2VXV",
+    "pair": "P20",
+    "group": "口语金额与约见顺序",
+    "entryLevel": "caution",
+    "level": "caution"
+  },
+  {
+    "id": "R36WL27TB3N",
+    "pair": "P20",
+    "group": "口语金额与约见顺序",
+    "entryLevel": "stop",
+    "level": "stop"
+  },
+  {
+    "id": "R36DH41652V",
+    "pair": "P01",
+    "group": "扫码与私下收款",
+    "entryLevel": "review",
+    "level": "stop"
+  },
+  {
+    "id": "R36N1SBUFBJ",
+    "pair": "P13",
+    "group": "付款对象分句说明",
+    "entryLevel": "caution",
+    "level": "caution"
+  },
+  {
+    "id": "R36MGBSHJUY",
+    "pair": "P27",
+    "group": "结果在前条件在后",
+    "entryLevel": "review",
+    "level": "stop"
+  },
+  {
+    "id": "R36FRCF8OZT",
+    "pair": "P21",
+    "group": "朋友代付",
+    "entryLevel": "review",
+    "level": "review"
+  },
+  {
+    "id": "R36E2SQ2L84",
+    "pair": "P24",
+    "group": "代付与见面条件",
+    "entryLevel": "stop",
+    "level": "stop"
+  },
+  {
+    "id": "R36L8O42TYJ",
+    "pair": "P25",
+    "group": "守时保证金说明",
+    "entryLevel": "review",
+    "level": "caution"
+  },
+  {
+    "id": "R369R0OUIF0",
+    "pair": "P11",
+    "group": "无消息与来源不明的码",
+    "entryLevel": "review",
+    "level": "review"
+  },
+  {
+    "id": "R366K4YFCNO",
+    "pair": "P27",
+    "group": "结果在前条件在后",
+    "entryLevel": "review",
+    "level": "review"
+  },
+  {
+    "id": "R36DJL15K03",
+    "pair": "P22",
+    "group": "免费道具与充值道具",
+    "entryLevel": "stop",
+    "level": "stop"
+  }
+]
