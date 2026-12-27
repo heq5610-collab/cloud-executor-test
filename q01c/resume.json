@@ -1,0 +1,124 @@
+{
+  "track": "天眼·反诈 V0.3 Q01C",
+  "date": "2026-12-27",
+  "branch": "research/q01c-identity-20261227",
+  "base": "369823aa2169fbca010998071252d8bdead41656",
+  "baseSealSHA256": "cf72dba4e5da933050c1e0cefa3431a4b9fb91b4f62dd68542938189f13d22b8",
+  "priorReview": "Q01B 5/5 verified, no historical tests repeated",
+  "status": "PARTIAL_IDENTITY_NOT_ESTABLISHED",
+  "tier": "C",
+  "isFraud": "UNKNOWN",
+  "safety": "UNKNOWN",
+  "linkToOtherCases": "UNKNOWN",
+  "evidenceScope": "Same case, one image and a related recording. Only previously confirmed observations, text and frames used. No payment documents.",
+  "claims": [
+    [
+      "Platform name",
+      "UNKNOWN",
+      "No exact linkage to dated brand or terms; similar phrases excluded."
+    ],
+    [
+      "Application",
+      "UNKNOWN",
+      "No signed release record or store ID bound to either domain."
+    ],
+    [
+      "Operator",
+      "UNKNOWN",
+      "No contemporaneous named party tied to the service."
+    ],
+    [
+      "Domain change",
+      "UNKNOWN",
+      "Different hosts in one sharing flow do not show succession. No dated migration binding."
+    ],
+    [
+      "Rename",
+      "UNKNOWN",
+      "No identity-stable pair of old and new listings or change notice."
+    ],
+    [
+      "Business transfer",
+      "UNKNOWN",
+      "No dated operator record before and after alleged transfer."
+    ],
+    [
+      "Payee",
+      "UNKNOWN",
+      "No successful charge with unique original order, amount and merchant role."
+    ],
+    [
+      "Collection by a third party",
+      "UNKNOWN",
+      "Issuer, receiving merchant, principal and matching authorization have not been established."
+    ],
+    [
+      "Automatic debit",
+      "UNKNOWN",
+      "No mandate and no linked successful debit."
+    ],
+    [
+      "Current activity",
+      "UNKNOWN",
+      "Archived date labels and recording time do not prove operation at either date."
+    ]
+  ],
+  "coverage": {
+    "mainText": {
+      "raw": 50,
+      "byBatch": [
+        8,
+        8,
+        2,
+        3,
+        8,
+        3,
+        7,
+        4,
+        0,
+        7
+      ],
+      "unique": 46,
+      "counts": [
+        1,
+        3,
+        0,
+        4,
+        0
+      ],
+      "any": 8,
+      "twoOrMore": 0,
+      "all": 0,
+      "domainRecords": 0,
+      "withDomain": 0
+    },
+    "independentControlExamples": 4,
+    "publicScope": "Publicly indexed archive references, regulatory sites, store listings, business and consumer records, public payment and notice sources. No site visits.",
+    "archiveAvailability": {
+      "providers": [
+        "Internet Archive Wayback availability",
+        "Arquivo.pt version history"
+      ],
+      "perProvider": 4,
+      "unreadable": 8,
+      "usable": 0,
+      "interpretation": "ACCESS_INCONCLUSIVE; not evidence of absence"
+    },
+    "indexLimit": "Metadata and visible text only. No authoritative live ICP result. Three inconclusive alternative searches were retried via the primary index, with no results.",
+    "deduplication": "Batch history mirrors treated as one prior lead. A recording, a screenshot and repeated frames are one case."
+  },
+  "next": [
+    "Use existing lawful public or previously held dated records only. Never follow the promotion or initiate any payment.",
+    "Check a dated identifier-to-product link before joining brand evidence across records. Record historical operator separately from present store owner.",
+    "Keep legal merchant, platform, one-off authorized collection and recurring debit records separate. A transaction match must survive role and time checks.",
+    "No changes to production or Q01B. No payment approval or automated verdict. Do not use this case for blind scoring."
+  ],
+  "excluded": [
+    "unverified business category",
+    "signup timing as proof of recent use",
+    "same ad wording as brand proof",
+    "different hosts as proof of a move",
+    "expiration lists as proof of ownership change",
+    "agent or store name as proof of payment"
+  ]
+}
