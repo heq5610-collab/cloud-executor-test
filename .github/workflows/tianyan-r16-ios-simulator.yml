@@ -1,0 +1,27 @@
+name: R16 independent binary readback and iOS simulator
+on:
+  push:
+    branches: ["research/tianyan-v03-r16-ios-simulator-20261227"]
+    paths: [".github/workflows/tianyan-r16-ios-simulator.yml"]
+permissions:
+  contents: write
+jobs:
+  ios-simulator:
+    runs-on: macos-15
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - name: Read actual package and test installed iOS runtime
+        run: python3 tianyan-v03-r16-ios-simulator/test.py
+      - name: Persist actual independent receipt
+        if: always()
+        run: |
+          dir=tianyan-v03-r16-ios-simulator
+          if [ ! -f "$dir/ios-result.json" ]; then
+            printf '{"status":"BLOCKED_SETUP","run_id":"%s","head_sha":"%s","physical_iphone":"UNTESTED"}\n' "$GITHUB_RUN_ID" "$GITHUB_SHA" > "$dir/ios-result.json"
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add "$dir/ios-result.json"
+          git commit -m "Seal R16 independent iOS simulator receipt [skip ci]"
+          git push origin HEAD:refs/heads/research/tianyan-v03-r16-ios-simulator-20261227
