@@ -1,0 +1,126 @@
+{
+  "base": "0ca0934de0dfa70b6434978d6ccfe236d6563351",
+  "branch": "research/previsit-p02-20261227",
+  "date": "2026-12-27",
+  "status": "NOT_READY",
+  "eligibleReal": 0,
+  "results": {
+    "first": {
+      "missed": [
+        9,
+        4,
+        11,
+        1,
+        6,
+        24
+      ],
+      "falseAlerts": [
+        5,
+        16
+      ],
+      "unknown": 11,
+      "covered": 13,
+      "correctPairs": 3
+    },
+    "baseline": {
+      "missed": [
+        1,
+        4,
+        5,
+        7,
+        10,
+        12,
+        14,
+        17,
+        18,
+        20,
+        21,
+        24
+      ],
+      "falseAlerts": [],
+      "unknown": 24,
+      "covered": 0,
+      "correctPairs": 0
+    },
+    "holdOriginal": {
+      "missed": [
+        1,
+        5,
+        10,
+        17,
+        20,
+        21,
+        24
+      ],
+      "falseAlerts": [
+        13,
+        6,
+        2
+      ],
+      "unknown": 8,
+      "covered": 16,
+      "correctPairs": 3
+    },
+    "holdRevision": {
+      "missed": [
+        1,
+        5,
+        10,
+        17,
+        20,
+        21,
+        24
+      ],
+      "falseAlerts": [
+        13,
+        6,
+        2
+      ],
+      "unknown": 8,
+      "covered": 16,
+      "correctPairs": 3
+    }
+  },
+  "files": [
+    {
+      "path": "previsit-p02/triage.cjs",
+      "sha256": "72603214bb415a3b7761a52a4bc072246eca244c56ebb37c9ceabc03cf78c368",
+      "ref": "58209d843ef83b155537b7a2794d3987e6c93038"
+    },
+    {
+      "path": "previsit-p02/protocol.json",
+      "sha256": "a9bd2ab857d01343bd73f906ee83b624c35e6aa02259c10be4e0a7d24fdcf3ed",
+      "ref": "d72b576bbfe21e15d2681f29dbf27d935abed534"
+    },
+    {
+      "path": "previsit-p02/predictions.json",
+      "sha256": "bad56892da5fd852767c696316ff14370fdd2729c40829199d8c7a5d2ffb78cb",
+      "ref": "6afe36dd437242bb4863c88b849e7813668ab63a"
+    },
+    {
+      "path": "previsit-p02/candidate2.cjs",
+      "sha256": "2b86a657638209a7d593aa572292e9b6876eef3933a59071b47ba2dc57729027",
+      "ref": "1d5c5b9c9a8c58edf4ea30dcba29d20934439bc1"
+    },
+    {
+      "path": "previsit-p02/holdout.json",
+      "sha256": "7c8dee82ab43e9d831a5f8442faa1211dcfd5db06ec8ceb56fe2a10f6c9b4f61",
+      "ref": "5c1d990a06571b676d6c9014520c84483946b32d"
+    },
+    {
+      "path": "previsit-p02/keys.json",
+      "sha256": "73d284dc42b6dde101e50c19df81170a2e724136a7d267f1152c1756bae292c3",
+      "ref": "e9af5e094c3558d35e781a76958e04cfa9008b7b"
+    },
+    {
+      "path": "previsit-p02/score.cjs",
+      "sha256": "8228a64e532866d93f54f9d236c8aa993603095f47e16097f16c8e22b68013ab",
+      "ref": "f6cba785ad2960e7f394ad02a4d899cddce04359"
+    },
+    {
+      "path": "previsit-p02/README.md",
+      "sha256": "13f6673365aef1a1de94e2865ffbbdddd765ffd40d51c3fdeaf7181602dae38c",
+      "ref": "a724bf78f31024a2ed11f840294a832926d3f348"
+    }
+  ]
+}
