@@ -1,0 +1,175 @@
+{
+  "project": "天眼·反诈 V0.3",
+  "track": "Q01D",
+  "dateCN": "2026-12-27",
+  "status": "PARTIAL_IDENTIFICATION",
+  "branch": "research/q01d-attribution-20261227",
+  "base": "5d1eccf1bf87ac552e4cff32046e45a68a099273",
+  "retained": {
+    "Q01B": "369823aa2169fbca010998071252d8bdead41656",
+    "Q01C": "5d1eccf1bf87ac552e4cff32046e45a68a099273"
+  },
+  "onlyAdded": "q01d/",
+  "aliases": "D 为发现批，F 为定向批。记录只公开匿名关系。私人对照见同次会话结论，缺失时不可猜测名称。",
+  "evidence": [
+    {
+      "id": "E0",
+      "basis": "现有原图的文字识别、同源局部录屏及先前离线核验",
+      "nSources": 1,
+      "limits": "未取得原图底栏像素作独立复核。无商户、付款凭证、安装标识或实际跳转观测。"
+    },
+    {
+      "id": "C1",
+      "basis": [
+        "D50=F55",
+        "F54",
+        "F52"
+      ],
+      "group": "U1",
+      "kind": "第三方整理页及同站文档",
+      "support": "五项同序与推广入口相符",
+      "mismatch": "积分兑换与直接给一天且不限次数的文案未对齐",
+      "grade": "C",
+      "identity": "UNKNOWN"
+    },
+    {
+      "id": "ALT",
+      "basis": [
+        "F53"
+      ],
+      "group": "U1",
+      "kind": "同站其他产品说明",
+      "support": "五项仅第三项不同，其他四项相同",
+      "join": false
+    },
+    {
+      "id": "H1",
+      "basis": "F16–F24",
+      "kind": "同一商店标识的不同语言页面",
+      "support": "同名员工通讯工具",
+      "join": false
+    },
+    {
+      "id": "P2",
+      "basis": "F96",
+      "dateOnPage": "2024-11-13",
+      "kind": "第三方目录摘要",
+      "nameKey": "C1",
+      "versionKey": "V",
+      "packageKey": 2,
+      "join": false
+    },
+    {
+      "id": "P1a",
+      "basis": "F84",
+      "dateOnPage": "2026-10-30",
+      "kind": "非官方测评，资料可能同源，缺价格",
+      "nameKey": "C1",
+      "versionKey": "V",
+      "packageKey": 1,
+      "join": false
+    },
+    {
+      "id": "P1b",
+      "basis": "F55",
+      "dateOnPage": "2026-11-17",
+      "kind": "第三方文档更新",
+      "nameKey": "C1",
+      "versionKey": "V",
+      "packageKey": 1,
+      "join": false
+    },
+    {
+      "id": "BATCH",
+      "basis": [
+        "F75",
+        "F76",
+        "F77"
+      ],
+      "dateOnList": "2026-12-13",
+      "kind": "同一批次榜单摘要",
+      "nIndependentAtMost": 1,
+      "limits": "仅码内主域出现，实际到期、删除、迁移及所有权均未核实"
+    }
+  ],
+  "packageComparison": {
+    "labelVersionMatches": true,
+    "packageNameMatches": false,
+    "listedSizeMatches": false,
+    "listedFileDigestMatches": false,
+    "binariesRetrieved": 0,
+    "independentVerificationOfFiles": false,
+    "actualCasePackage": "UNKNOWN"
+  },
+  "unresolved": [
+    [
+      "platform",
+      "UNKNOWN"
+    ],
+    [
+      "app",
+      "UNKNOWN"
+    ],
+    [
+      "operator",
+      "UNKNOWN"
+    ],
+    [
+      "developer",
+      "UNKNOWN"
+    ],
+    [
+      "contractingParty",
+      "UNKNOWN"
+    ],
+    [
+      "payee",
+      "UNKNOWN"
+    ],
+    [
+      "paymentChannel",
+      "UNKNOWN"
+    ],
+    [
+      "paymentOccurred",
+      "UNKNOWN"
+    ],
+    [
+      "collectionOnBehalf",
+      "UNKNOWN"
+    ],
+    [
+      "rename",
+      "UNKNOWN"
+    ],
+    [
+      "migration",
+      "UNKNOWN"
+    ],
+    [
+      "transfer",
+      "UNKNOWN"
+    ],
+    [
+      "impersonation",
+      "UNKNOWN"
+    ],
+    [
+      "continuousOperation",
+      "UNKNOWN"
+    ],
+    [
+      "fraudStatus",
+      "UNKNOWN"
+    ]
+  ],
+  "next": [
+    "优先从已合法持有的私有材料核对第三个底部标签和带产品署名的同屏信息。保留缺失，不向目标取证。",
+    "先找能把同期主域与应用、合同主体绑定的独立公开记录。核对历史版本时逐一验证标识与来源，分开登记网页、应用和商店。",
+    "同一业务的迁移需有日期和连续标识或可核公告。名单和并列双入口均不满足。",
+    "沿用 Q01B 逐笔核实付款状态、实付、商户角色与委托结算材料。只能使用已合法取得的材料。",
+    "不访问目标、不注册、不付款、不下载、不探测、不提交扫描。母版及正式手机入口不变。"
+  ],
+  "includeAsLabeledSample": false,
+  "production": false
+}
