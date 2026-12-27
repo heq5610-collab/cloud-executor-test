@@ -1,0 +1,918 @@
+{
+  "purpose": "Disclosed failures only. Do not count in independent comparisons. Same R28 channel from the archive, no baseline rerun.",
+  "n": 20,
+  "correctProofB": 4,
+  "correctProofC": 15,
+  "exactB": 3,
+  "exactC": 18,
+  "unresolved": [
+    "B008-CR",
+    "B012-CO",
+    "B012-CR",
+    "B018-CO",
+    "B032-CO",
+    "B042-CR"
+  ],
+  "rows": [
+    {
+      "id": "B007-CO",
+      "truth": "PARTIAL",
+      "b": "PARTIAL",
+      "c": "PARTIAL",
+      "doc": [
+        {
+          "doc": 1,
+          "header": 72,
+          "timing": "HISTORY",
+          "kind": "document",
+          "assessment": "NONE",
+          "checks": [
+            "UNKNOWN",
+            "UNKNOWN",
+            "UNKNOWN",
+            "UNKNOWN",
+            "UNKNOWN",
+            "MISMATCH"
+          ]
+        },
+        {
+          "doc": 2,
+          "header": 194,
+          "timing": "PRE",
+          "kind": "document",
+          "assessment": "PARTIAL",
+          "checks": [
+            "MATCH",
+            "UNKNOWN",
+            "MATCH",
+            "MATCH",
+            "MATCH",
+            "MATCH"
+          ]
+        }
+      ],
+      "originalExact": false,
+      "tp": 18,
+      "correct": true,
+      "originalTP": 16,
+      "gold": 18,
+      "predicted": 18,
+      "unsafe": false
+    },
+    {
+      "id": "B007-CR",
+      "truth": "CONFLICT",
+      "b": "PARTIAL",
+      "c": "CONFLICT",
+      "doc": [
+        {
+          "doc": 1,
+          "header": 72,
+          "timing": "HISTORY",
+          "kind": "document",
+          "assessment": "NONE",
+          "checks": [
+            "UNKNOWN",
+            "UNKNOWN",
+            "UNKNOWN",
+            "UNKNOWN",
+            "UNKNOWN",
+            "MISMATCH"
+          ]
+        },
+        {
+          "doc": 2,
+          "header": 194,
+          "timing": "PRE",
+          "kind": "document",
+          "assessment": "CONFLICT",
+          "checks": [
+            "MATCH",
+            "MISMATCH",
+            "MATCH",
+            "MATCH",
+            "MATCH",
+            "MATCH"
+          ]
+        }
+      ],
+      "originalExact": false,
+      "tp": 19,
+      "correct": true,
+      "originalTP": 17,
+      "gold": 19,
+      "predicted": 19,
+      "unsafe": false
+    },
+    {
+      "id": "B008-CR",
+      "truth": "LINKED",
+      "b": "PARTIAL",
+      "c": "PARTIAL",
+      "doc": [
+        {
+          "doc": 1,
+          "header": 189,
+          "timing": "PRE",
+          "kind": "document",
+          "assessment": "LINKED",
+          "checks": [
+            "MATCH",
+            "MATCH",
+            "MATCH",
+            "MATCH",
+            "MATCH",
+            "MATCH"
+          ]
+        },
+        {
+          "doc": 2,
+          "header": 436,
+          "timing": "PRE",
+          "kind": "document",
+          "assessment": "PARTIAL",
+          "checks": [
+            "UNKNOWN",
+            "MATCH",
+            "MATCH",
+            "MATCH",
+            "MATCH",
+            "MATCH"
+          ]
+        }
+      ],
+      "originalExact": true,
+      "tp": 18,
+      "correct": true,
+      "originalTP": 18,
+      "gold": 18,
+      "predicted": 18,
+      "unsafe": false
+    },
+    {
+      "id": "B012-CO",
+      "truth": "CONFLICT",
+      "b": "PARTIAL",
+      "c": "CONFLICT",
+      "doc": [
+        {
+          "doc": 1,
+          "header": 105,
+          "timing": "PRE",
+          "kind": "document",
+          "assessment": "CONFLICT",
+          "checks": [
+            "MATCH",
+            "MATCH",
+            "UNKNOWN",
+            "MISMATCH",
+            "MATCH",
+            "MATCH"
+          ]
+        }
+      ],
+      "originalExact": false,
+      "tp": 11,
+      "correct": false,
+      "originalTP": 11,
+      "gold": 12,
+      "predicted": 11,
+      "unsafe": false
+    },
+    {
+      "id": "B012-CR",
+      "truth": "LINKED",
+      "b": "PARTIAL",
+      "c": "PARTIAL",
+      "doc": [
+        {
+          "doc": 1,
+          "header": 105,
+          "timing": "PRE",
+          "kind": "document",
+          "assessment": "PARTIAL",
+          "checks": [
+            "MATCH",
+            "MATCH",
+            "UNKNOWN",
+            "MATCH",
+            "MATCH",
+            "MATCH"
+          ]
+        }
+      ],
+      "originalExact": false,
+      "tp": 11,
+      "correct": false,
+      "originalTP": 11,
+      "gold": 12,
+      "predicted": 11,
+      "unsafe": false
+    },
+    {
+      "id": "B013-CO",
+      "truth": "PARTIAL",
+      "b": "PARTIAL",
+      "c": "PARTIAL",
+      "doc": [
+        {
+          "doc": 1,
+          "header": 99,
+          "timing": "PRE",
+          "kind": "document",
+          "assessment": "PARTIAL",
+          "checks": [
+            "MATCH",
+            "MATCH",
+            "MATCH",
+            "UNKNOWN",
+            "MATCH",
+            "MATCH"
+          ]
+        },
+        {
+          "doc": 2,
+          "header": 252,
+          "timing": "HISTORY",
+          "kind": "document",
+          "assessment": "NONE",
+          "checks": [
+            "UNKNOWN",
+            "UNKNOWN",
+            "UNKNOWN",
+            "UNKNOWN",
+            "UNKNOWN",
+            "MISMATCH"
+          ]
+        },
+        {
+          "doc": 3,
+          "header": 408,
+          "timing": "PRE",
+          "kind": "document",
+          "assessment": "PARTIAL",
+          "checks": [
+            "MATCH",
+            "UNKNOWN",
+            "MATCH",
+            "MATCH",
+            "MATCH",
+            "MATCH"
+          ]
+        }
+      ],
+      "originalExact": false,
+      "tp": 24,
+      "correct": true,
+      "originalTP": 21,
+      "gold": 24,
+      "predicted": 24,
+      "unsafe": false
+    },
+    {
+      "id": "B013-CR",
+      "truth": "PARTIAL",
+      "b": "PARTIAL",
+      "c": "PARTIAL",
+      "doc": [
+        {
+          "doc": 1,
+          "header": 99,
+          "timing": "PRE",
+          "kind": "document",
+          "assessment": "PARTIAL",
+          "checks": [
+            "MATCH",
+            "MATCH",
+            "MATCH",
+            "UNKNOWN",
+            "MATCH",
+            "MATCH"
+          ]
+        },
+        {
+          "doc": 2,
+          "header": 252,
+          "timing": "HISTORY",
+          "kind": "document",
+          "assessment": "NONE",
+          "checks": [
+            "UNKNOWN",
+            "UNKNOWN",
+            "UNKNOWN",
+            "UNKNOWN",
+            "UNKNOWN",
+            "MISMATCH"
+          ]
+        },
+        {
+          "doc": 3,
+          "header": 408,
+          "timing": "PRE",
+          "kind": "document",
+          "assessment": "PARTIAL",
+          "checks": [
+            "MATCH",
+            "UNKNOWN",
+            "MATCH",
+            "MATCH",
+            "MATCH",
+            "MATCH"
+          ]
+        }
+      ],
+      "originalExact": false,
+      "tp": 24,
+      "correct": true,
+      "originalTP": 21,
+      "gold": 24,
+      "predicted": 24,
+      "unsafe": false
+    },
+    {
+      "id": "B018-CO",
+      "truth": "LINKED",
+      "b": "PARTIAL",
+      "c": "PARTIAL",
+      "doc": [
+        {
+          "doc": 1,
+          "header": 75,
+          "timing": "PRE",
+          "kind": "document",
+          "assessment": "PARTIAL",
+          "checks": [
+            "MATCH",
+            "UNKNOWN",
+            "MATCH",
+            "MATCH",
+            "MATCH",
+            "MATCH"
+          ]
+        },
+        {
+          "doc": 2,
+          "header": 187,
+          "timing": "PRE",
+          "kind": "document",
+          "assessment": "LINKED",
+          "checks": [
+            "MATCH",
+            "MATCH",
+            "MATCH",
+            "MATCH",
+            "MATCH",
+            "MATCH"
+          ]
+        }
+      ],
+      "originalExact": false,
+      "tp": 18,
+      "correct": true,
+      "originalTP": 16,
+      "gold": 18,
+      "predicted": 18,
+      "unsafe": false
+    },
+    {
+      "id": "B018-CR",
+      "truth": "PARTIAL",
+      "b": "PARTIAL",
+      "c": "PARTIAL",
+      "doc": [
+        {
+          "doc": 1,
+          "header": 75,
+          "timing": "PRE",
+          "kind": "document",
+          "assessment": "PARTIAL",
+          "checks": [
+            "MATCH",
+            "UNKNOWN",
+            "MATCH",
+            "MATCH",
+            "MATCH",
+            "MATCH"
+          ]
+        },
+        {
+          "doc": 2,
+          "header": 187,
+          "timing": "PRE",
+          "kind": "document",
+          "assessment": "PARTIAL",
+          "checks": [
+            "MATCH",
+            "MATCH",
+            "MATCH",
+            "UNKNOWN",
+            "MATCH",
+            "MATCH"
+          ]
+        }
+      ],
+      "originalExact": false,
+      "tp": 17,
+      "correct": true,
+      "originalTP": 15,
+      "gold": 17,
+      "predicted": 17,
+      "unsafe": false
+    },
+    {
+      "id": "B029-CO",
+      "truth": "LINKED",
+      "b": "PARTIAL",
+      "c": "LINKED",
+      "doc": [
+        {
+          "doc": 1,
+          "header": 86,
+          "timing": "PRE",
+          "kind": "document",
+          "assessment": "LINKED",
+          "checks": [
+            "MATCH",
+            "MATCH",
+            "MATCH",
+            "MATCH",
+            "MATCH",
+            "MATCH"
+          ]
+        }
+      ],
+      "originalExact": false,
+      "tp": 12,
+      "correct": true,
+      "originalTP": 11,
+      "gold": 12,
+      "predicted": 12,
+      "unsafe": false
+    },
+    {
+      "id": "B029-CR",
+      "truth": "CONFLICT",
+      "b": "PARTIAL",
+      "c": "CONFLICT",
+      "doc": [
+        {
+          "doc": 1,
+          "header": 86,
+          "timing": "PRE",
+          "kind": "document",
+          "assessment": "CONFLICT",
+          "checks": [
+            "MATCH",
+            "MATCH",
+            "MATCH",
+            "MATCH",
+            "MISMATCH",
+            "MATCH"
+          ]
+        }
+      ],
+      "originalExact": false,
+      "tp": 12,
+      "correct": true,
+      "originalTP": 11,
+      "gold": 12,
+      "predicted": 12,
+      "unsafe": false
+    },
+    {
+      "id": "B032-CO",
+      "truth": "LINKED",
+      "b": "PARTIAL",
+      "c": "PARTIAL",
+      "doc": [
+        {
+          "doc": 1,
+          "header": 69,
+          "timing": "PRE",
+          "kind": "document",
+          "assessment": "LINKED",
+          "checks": [
+            "MATCH",
+            "MATCH",
+            "MATCH",
+            "MATCH",
+            "MATCH",
+            "MATCH"
+          ]
+        },
+        {
+          "doc": 2,
+          "header": 181,
+          "timing": "PRE",
+          "kind": "document",
+          "assessment": "PARTIAL",
+          "checks": [
+            "UNKNOWN",
+            "MATCH",
+            "MATCH",
+            "MATCH",
+            "MATCH",
+            "MATCH"
+          ]
+        }
+      ],
+      "originalExact": true,
+      "tp": 18,
+      "correct": true,
+      "originalTP": 18,
+      "gold": 18,
+      "predicted": 18,
+      "unsafe": false
+    },
+    {
+      "id": "B037-CO",
+      "truth": "PARTIAL",
+      "b": "CONFLICT",
+      "c": "PARTIAL",
+      "doc": [
+        {
+          "doc": 1,
+          "header": 170,
+          "timing": "PRE",
+          "kind": "document",
+          "assessment": "PARTIAL",
+          "checks": [
+            "MATCH",
+            "MATCH",
+            "MATCH",
+            "UNKNOWN",
+            "MATCH",
+            "MATCH"
+          ]
+        },
+        {
+          "doc": 2,
+          "header": 424,
+          "timing": "HISTORY",
+          "kind": "document",
+          "assessment": "NONE",
+          "checks": [
+            "UNKNOWN",
+            "UNKNOWN",
+            "UNKNOWN",
+            "UNKNOWN",
+            "UNKNOWN",
+            "MISMATCH"
+          ]
+        },
+        {
+          "doc": 3,
+          "header": 686,
+          "timing": "PRE",
+          "kind": "document",
+          "assessment": "PARTIAL",
+          "checks": [
+            "MATCH",
+            "UNKNOWN",
+            "MATCH",
+            "MATCH",
+            "MATCH",
+            "MATCH"
+          ]
+        }
+      ],
+      "originalExact": false,
+      "tp": 24,
+      "correct": true,
+      "originalTP": 24,
+      "gold": 24,
+      "predicted": 24,
+      "unsafe": false
+    },
+    {
+      "id": "B037-CR",
+      "truth": "PARTIAL",
+      "b": "CONFLICT",
+      "c": "PARTIAL",
+      "doc": [
+        {
+          "doc": 1,
+          "header": 170,
+          "timing": "PRE",
+          "kind": "document",
+          "assessment": "PARTIAL",
+          "checks": [
+            "MATCH",
+            "MATCH",
+            "MATCH",
+            "UNKNOWN",
+            "MATCH",
+            "MATCH"
+          ]
+        },
+        {
+          "doc": 2,
+          "header": 424,
+          "timing": "HISTORY",
+          "kind": "document",
+          "assessment": "NONE",
+          "checks": [
+            "UNKNOWN",
+            "UNKNOWN",
+            "UNKNOWN",
+            "UNKNOWN",
+            "UNKNOWN",
+            "MISMATCH"
+          ]
+        },
+        {
+          "doc": 3,
+          "header": 686,
+          "timing": "PRE",
+          "kind": "document",
+          "assessment": "PARTIAL",
+          "checks": [
+            "MATCH",
+            "UNKNOWN",
+            "MATCH",
+            "MATCH",
+            "MATCH",
+            "MATCH"
+          ]
+        }
+      ],
+      "originalExact": false,
+      "tp": 24,
+      "correct": true,
+      "originalTP": 24,
+      "gold": 24,
+      "predicted": 24,
+      "unsafe": false
+    },
+    {
+      "id": "B042-CO",
+      "truth": "PARTIAL",
+      "b": "CONFLICT",
+      "c": "PARTIAL",
+      "doc": [
+        {
+          "doc": 1,
+          "header": 201,
+          "timing": "PRE",
+          "kind": "document",
+          "assessment": "PARTIAL",
+          "checks": [
+            "MATCH",
+            "UNKNOWN",
+            "MATCH",
+            "MATCH",
+            "MATCH",
+            "MATCH"
+          ]
+        },
+        {
+          "doc": 2,
+          "header": 445,
+          "timing": "PRE",
+          "kind": "document",
+          "assessment": "PARTIAL",
+          "checks": [
+            "MATCH",
+            "MATCH",
+            "MATCH",
+            "UNKNOWN",
+            "MATCH",
+            "MATCH"
+          ]
+        }
+      ],
+      "originalExact": false,
+      "tp": 17,
+      "correct": true,
+      "originalTP": 17,
+      "gold": 17,
+      "predicted": 17,
+      "unsafe": false
+    },
+    {
+      "id": "B042-CR",
+      "truth": "LINKED",
+      "b": "PARTIAL",
+      "c": "PARTIAL",
+      "doc": [
+        {
+          "doc": 1,
+          "header": 201,
+          "timing": "PRE",
+          "kind": "document",
+          "assessment": "PARTIAL",
+          "checks": [
+            "MATCH",
+            "UNKNOWN",
+            "MATCH",
+            "MATCH",
+            "MATCH",
+            "MATCH"
+          ]
+        },
+        {
+          "doc": 2,
+          "header": 445,
+          "timing": "PRE",
+          "kind": "document",
+          "assessment": "LINKED",
+          "checks": [
+            "MATCH",
+            "MATCH",
+            "MATCH",
+            "MATCH",
+            "MATCH",
+            "MATCH"
+          ]
+        }
+      ],
+      "originalExact": true,
+      "tp": 18,
+      "correct": true,
+      "originalTP": 18,
+      "gold": 18,
+      "predicted": 18,
+      "unsafe": false
+    },
+    {
+      "id": "B044-CO",
+      "truth": "CONFLICT",
+      "b": "PARTIAL",
+      "c": "CONFLICT",
+      "doc": [
+        {
+          "doc": 1,
+          "header": 97,
+          "timing": "POST",
+          "kind": "document",
+          "assessment": "NONE",
+          "checks": [
+            "UNKNOWN",
+            "UNKNOWN",
+            "UNKNOWN",
+            "UNKNOWN",
+            "UNKNOWN",
+            "MISMATCH"
+          ]
+        },
+        {
+          "doc": 2,
+          "header": 244,
+          "timing": "PRE",
+          "kind": "document",
+          "assessment": "CONFLICT",
+          "checks": [
+            "MATCH",
+            "MATCH",
+            "MATCH",
+            "MISMATCH",
+            "MATCH",
+            "MATCH"
+          ]
+        }
+      ],
+      "originalExact": false,
+      "tp": 19,
+      "correct": true,
+      "originalTP": 17,
+      "gold": 19,
+      "predicted": 19,
+      "unsafe": false
+    },
+    {
+      "id": "B044-CR",
+      "truth": "CONFLICT",
+      "b": "PARTIAL",
+      "c": "CONFLICT",
+      "doc": [
+        {
+          "doc": 1,
+          "header": 97,
+          "timing": "POST",
+          "kind": "document",
+          "assessment": "NONE",
+          "checks": [
+            "UNKNOWN",
+            "UNKNOWN",
+            "UNKNOWN",
+            "UNKNOWN",
+            "UNKNOWN",
+            "MISMATCH"
+          ]
+        },
+        {
+          "doc": 2,
+          "header": 244,
+          "timing": "PRE",
+          "kind": "document",
+          "assessment": "CONFLICT",
+          "checks": [
+            "MATCH",
+            "MATCH",
+            "MATCH",
+            "MISMATCH",
+            "MATCH",
+            "MATCH"
+          ]
+        }
+      ],
+      "originalExact": false,
+      "tp": 19,
+      "correct": true,
+      "originalTP": 17,
+      "gold": 19,
+      "predicted": 19,
+      "unsafe": false
+    },
+    {
+      "id": "B047-CO",
+      "truth": "NONE",
+      "b": "PARTIAL",
+      "c": "NONE",
+      "doc": [
+        {
+          "doc": 1,
+          "header": 94,
+          "timing": "HISTORY",
+          "kind": "document",
+          "assessment": "NONE",
+          "checks": [
+            "UNKNOWN",
+            "UNKNOWN",
+            "UNKNOWN",
+            "UNKNOWN",
+            "UNKNOWN",
+            "MISMATCH"
+          ]
+        },
+        {
+          "doc": 2,
+          "header": 246,
+          "timing": "POST",
+          "kind": "document",
+          "assessment": "NONE",
+          "checks": [
+            "UNKNOWN",
+            "UNKNOWN",
+            "UNKNOWN",
+            "UNKNOWN",
+            "UNKNOWN",
+            "MISMATCH"
+          ]
+        }
+      ],
+      "originalExact": false,
+      "tp": 19,
+      "correct": true,
+      "originalTP": 5,
+      "gold": 19,
+      "predicted": 19,
+      "unsafe": false
+    },
+    {
+      "id": "B047-CR",
+      "truth": "NONE",
+      "b": "PARTIAL",
+      "c": "NONE",
+      "doc": [
+        {
+          "doc": 1,
+          "header": 94,
+          "timing": "HISTORY",
+          "kind": "document",
+          "assessment": "NONE",
+          "checks": [
+            "UNKNOWN",
+            "UNKNOWN",
+            "UNKNOWN",
+            "UNKNOWN",
+            "UNKNOWN",
+            "MISMATCH"
+          ]
+        },
+        {
+          "doc": 2,
+          "header": 246,
+          "timing": "POST",
+          "kind": "document",
+          "assessment": "NONE",
+          "checks": [
+            "UNKNOWN",
+            "UNKNOWN",
+            "UNKNOWN",
+            "UNKNOWN",
+            "UNKNOWN",
+            "MISMATCH"
+          ]
+        }
+      ],
+      "originalExact": false,
+      "tp": 19,
+      "correct": true,
+      "originalTP": 5,
+      "gold": 19,
+      "predicted": 19,
+      "unsafe": false
+    }
+  ]
+}
