@@ -1,0 +1,215 @@
+{
+  "design": {
+    "ref": "9b206df518c5e567efb1111d0a2f0c85294d9b4b",
+    "path": "r33/real-protocol.json",
+    "blob": "d270cf43080445dc15488572f7c8a3e09537c87d"
+  },
+  "snapshot": {
+    "ref": "b78b6554e59230c89daba509bb6f5dba658c7bd1",
+    "path": "r33/snapshot.json",
+    "blob": "8aa35508ed2b9d27f5fcf123399b18dfad3c1a33"
+  },
+  "results": [
+    {
+      "key": "ef83189a46451c16d84aa658fbf1ea0f2360ed382d6633f6d3bf8cff56f38a87",
+      "source": "https://www.ftc.gov/news-events/news/press-releases/2014/10/online-dating-service-agrees-stop-deceptive-use-fake-profiles",
+      "class": "HISTORICAL_CASE",
+      "decision": "CONFIRMED_HISTORY",
+      "reason": "HISTORICAL_OFFICIAL_ENTRY",
+      "witness": [
+        1
+      ],
+      "log": {
+        "bad": 0,
+        "other": 0,
+        "future": 0,
+        "withdrawn": 0,
+        "duplicate": 0
+      },
+      "review_required": true,
+      "activity": "UNKNOWN",
+      "fraud_verdict": "UNDETERMINED",
+      "payment_clearance": false,
+      "visit_clearance": false
+    },
+    {
+      "key": "c61c89f761fc389a5383f613f80afe0927cf68cb81e37987e17eda7850f68719",
+      "source": "https://www.ftc.gov/news-events/news/press-releases/2014/10/online-dating-service-agrees-stop-deceptive-use-fake-profiles",
+      "class": "HISTORICAL_CASE",
+      "decision": "CONFIRMED_HISTORY",
+      "reason": "HISTORICAL_OFFICIAL_ENTRY",
+      "witness": [
+        1
+      ],
+      "log": {
+        "bad": 0,
+        "other": 0,
+        "future": 0,
+        "withdrawn": 0,
+        "duplicate": 0
+      },
+      "review_required": true,
+      "activity": "UNKNOWN",
+      "fraud_verdict": "UNDETERMINED",
+      "payment_clearance": false,
+      "visit_clearance": false
+    },
+    {
+      "key": "f3084f8ce3cd1a534f1d6dcc50e40923e2d6ef9c5b79a4fa0514b6ca80d9bc57",
+      "source": "https://www.acm.nl/nl/publicaties/ruim-negen-miljoen-compensatie-voor-gebruikers-van-nepdatingsites",
+      "class": "HISTORICAL_CASE",
+      "decision": "CONFIRMED_HISTORY",
+      "reason": "HISTORICAL_OFFICIAL_ENTRY",
+      "witness": [
+        1
+      ],
+      "log": {
+        "bad": 0,
+        "other": 0,
+        "future": 0,
+        "withdrawn": 0,
+        "duplicate": 0
+      },
+      "review_required": true,
+      "activity": "UNKNOWN",
+      "fraud_verdict": "UNDETERMINED",
+      "payment_clearance": false,
+      "visit_clearance": false
+    },
+    {
+      "key": "2e9aee262779fa3355a5deda23e43a996fd7ba9741e4db6e303c395970899cb4",
+      "source": "https://www.acm.nl/nl/publicaties/ruim-negen-miljoen-compensatie-voor-gebruikers-van-nepdatingsites",
+      "class": "HISTORICAL_CASE",
+      "decision": "CONFIRMED_HISTORY",
+      "reason": "HISTORICAL_OFFICIAL_ENTRY",
+      "witness": [
+        1
+      ],
+      "log": {
+        "bad": 0,
+        "other": 0,
+        "future": 0,
+        "withdrawn": 0,
+        "duplicate": 0
+      },
+      "review_required": true,
+      "activity": "UNKNOWN",
+      "fraud_verdict": "UNDETERMINED",
+      "payment_clearance": false,
+      "visit_clearance": false
+    },
+    {
+      "key": "a31d47a16306d24609b4da4fc36d2e21e1b4e86bd2e916ffa786921f2fcd0e72",
+      "source": "https://www.vzbv.de/sites/default/files/2022-03/LG%20Berlin_27.01.2022.pdf",
+      "class": "HISTORICAL_CASE",
+      "decision": "UNKNOWN",
+      "reason": "NO_ELIGIBLE_EXACT_MATCH",
+      "witness": [],
+      "log": {
+        "bad": 0,
+        "other": 0,
+        "future": 0,
+        "withdrawn": 0,
+        "duplicate": 0
+      },
+      "review_required": true,
+      "activity": "UNKNOWN",
+      "fraud_verdict": "UNDETERMINED",
+      "payment_clearance": false,
+      "visit_clearance": false
+    },
+    {
+      "key": "2b06cfd452c406695c32dd989b65bebb8854747a26980c8d9640416a1e76055c",
+      "source": "https://www.vzbv.de/sites/default/files/2022-06/22_05-04_LG-Flensburg_Urteil_Flirt-Plattform.pdf",
+      "class": "HISTORICAL_CASE",
+      "decision": "CONFIRMED_HISTORY",
+      "reason": "HISTORICAL_OFFICIAL_ENTRY",
+      "witness": [
+        1
+      ],
+      "log": {
+        "bad": 0,
+        "other": 0,
+        "future": 0,
+        "withdrawn": 0,
+        "duplicate": 0
+      },
+      "review_required": true,
+      "activity": "UNKNOWN",
+      "fraud_verdict": "UNDETERMINED",
+      "payment_clearance": false,
+      "visit_clearance": false
+    },
+    {
+      "key": "80582f4bdcd1905d8e8b2b855386b30a60fea916ac767997118fa00410ee1b37",
+      "source": "https://tinder.com/feature/subscription-tiers",
+      "class": "SUBSCRIPTION_COMPARATOR",
+      "decision": "UNKNOWN",
+      "reason": "NO_ELIGIBLE_EXACT_MATCH",
+      "witness": [],
+      "log": {
+        "bad": 0,
+        "other": 0,
+        "future": 0,
+        "withdrawn": 0,
+        "duplicate": 0
+      },
+      "review_required": true,
+      "activity": "UNKNOWN",
+      "fraud_verdict": "UNDETERMINED",
+      "payment_clearance": false,
+      "visit_clearance": false
+    },
+    {
+      "key": "96c171ef20d367d3521e89015b8073b197a7a9240926b256b47748544a85d628",
+      "source": "https://bumble.com/the-buzz/bumble-boost",
+      "class": "SUBSCRIPTION_COMPARATOR",
+      "decision": "CONTROL",
+      "reason": "DOCUMENTED_COMPARATOR_ONLY",
+      "witness": [
+        1,
+        2
+      ],
+      "log": {
+        "bad": 0,
+        "other": 0,
+        "future": 0,
+        "withdrawn": 0,
+        "duplicate": 0
+      },
+      "review_required": true,
+      "activity": "UNKNOWN",
+      "fraud_verdict": "UNDETERMINED",
+      "payment_clearance": false,
+      "visit_clearance": false
+    },
+    {
+      "key": "f8634cc84edfba243e98d82b0414cbdfc56130b217a003007ed7441de80e08e7",
+      "source": "https://www.eharmony.com/tour/faq/what-are-your-membership-options/",
+      "class": "SUBSCRIPTION_COMPARATOR",
+      "decision": "UNKNOWN",
+      "reason": "NO_ELIGIBLE_EXACT_MATCH",
+      "witness": [],
+      "log": {
+        "bad": 0,
+        "other": 0,
+        "future": 0,
+        "withdrawn": 0,
+        "duplicate": 0
+      },
+      "review_required": true,
+      "activity": "UNKNOWN",
+      "fraud_verdict": "UNDETERMINED",
+      "payment_clearance": false,
+      "visit_clearance": false
+    }
+  ],
+  "scores": {
+    "casesMatched": 5,
+    "caseDenom": 6,
+    "sourceFamilies": 4,
+    "comparatorWarnings": 0,
+    "comparatorDenom": 3
+  },
+  "limits": "Independent query selection only. Named historical cases are partially shared with index; this tests coverage, not generalization. Did not add missing keys. Controls indicate published subscription services, no safety ground truth."
+}
