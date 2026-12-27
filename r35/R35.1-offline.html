@@ -1,0 +1,350 @@
+<!doctype html>
+<html lang="zh-CN"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; base-uri 'none'; connect-src 'none'; form-action 'none'; object-src 'none'">
+<meta name="format-detection" content="telephone=no,email=no,address=no,url=no">
+<meta name="referrer" content="no-referrer">
+<title>天眼 · 点开之前</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#eff4f2;color:#163435;font:16px/1.5 system-ui,sans-serif}
+main{max-width:540px;margin:auto;padding:20px 16px 32px}
+header{display:flex;align-items:center;justify-content:space-between;font-weight:700;color:#176258}
+header span{font:600 13px monospace;letter-spacing:1px}
+h1{font-size:28px;margin:14px 0 4px;letter-spacing:1px}
+h2{font-size:21px;margin:0}
+section,aside{background:white;padding:16px;border:1px solid #d4e0de;border-radius:18px;margin:14px 0}
+p{margin:6px 0}
+small,.sub{font-size:14px;color:#466160}
+textarea,input[type=text]{font:inherit;display:block;min-width:0;width:100%;padding:12px 10px;border:1px solid #74928f;border-radius:9px;margin:8px 0 12px;color:#163435;background:white}
+fieldset{border:0;margin:0;padding:0;min-width:0}
+legend{padding:0;font-weight:650}
+fieldset label{display:flex;align-items:center;gap:11px;min-height:48px;border-bottom:1px solid #ecf1ef;cursor:pointer;padding:8px 0}
+input[type=checkbox]{accent-color:#116253;flex:0 0 21px;height:21px;width:21px;margin:0}
+nav{display:flex;gap:9px;margin-top:14px}
+button{font:inherit;font-weight:650;background:#0f6056;color:white;border:none;padding:13px;border-radius:12px;cursor:pointer;min-height:48px}
+#run{flex:1}#clear{background:#e8f0ef;color:#164e48}
+aside{border-left:5px solid #739990}
+aside[data-level=caution]{border-left-color:#966314;background:#fff9e8;color:#634000}
+aside[data-level=stop]{border-left-color:#ab381d;background:#fff5ee;color:#852b15}
+:focus-visible{outline:3px solid #1678c0;outline-offset:3px}
+#name{overflow-wrap:anywhere;font-size:14px}
+details{padding:6px 2px 0}
+summary{cursor:pointer;font-weight:650}
+textarea{min-height:96px;resize:vertical}#manual{border-top:1px solid #dee8e5;padding-top:10px;margin-top:12px}#manual summary{color:#14594e;padding:4px 0}#manual fieldset{margin-top:8px}
+#why{white-space:pre-line}#action{font-weight:600}input,textarea{color-scheme:light}p{overflow-wrap:anywhere}
+</style></head><body><main>
+<header>天眼 · 反诈 <span>R35.1 / 离线候选</span></header>
+<h1>点开邀约之前</h1>
+<p class="sub">只在本页核对，不会打开链接。请先删去姓名、账号和其他私人信息。</p>
+<noscript>浏览器未运行脚本，无法核对。请先不要点击陌生链接。</noscript>
+<section>
+<label for="invite"><strong>对方是怎么邀请你的？</strong></label>
+<textarea id="invite" rows="3" autocomplete="off" autocorrect="off" spellcheck="false" autocapitalize="none" placeholder="例如，群里有条同城交友广告，让我扫码下载应用"></textarea>
+<p class="sub">一次只填一条。只写打开前看到的内容，最多 2400 字符。核对后输入会清空。</p>
+<label for="host"><strong>域名或链接</strong> <small>可选，单独核对主机名</small></label>
+<input id="host" type="text" inputmode="url" placeholder="例如 example.com" autocorrect="off" autocapitalize="none" autocomplete="off" spellcheck="false">
+<details id="manual"><summary>补充已看到的要求，也可只勾选</summary><fieldset><legend>仅勾选这一次邀约中的情况</legend>
+<label><input id="origin" type="checkbox">陌生交友弹窗、陌生人直接发来的交友链接，或街头交友卡片、二维码</label>
+<label><input id="meet" type="checkbox">先充值或送礼，才给联系方式或见面</label>
+<label><input id="task" type="checkbox">垫资做任务、交认证费，承诺返还</label>
+<label><input id="away" type="checkbox">绕开平台，向私人账户转账</label>
+<label><input id="switch" type="checkbox">自称官方，让我改用陌生网址或新客服</label>
+</fieldset></details>
+<nav><button id="run" type="button">本地核对</button><button id="clear" type="button">清空</button></nav></section>
+<aside aria-live="polite" id="box" tabindex="-1">
+<h2 id="title">等待核对</h2><div id="name"></div>
+<p id="why">未命中不能证明安全。</p><p id="action"></p></aside>
+<p class="sub">资料截至 2026-12-27 · 仅比对完整主机名。没有接入境内实时涉诈库，无法确认网站仍在经营或收款。</p>
+<details><summary>提醒的范围和限制</summary>
+<p>仅识别部分中文表达。可能误读否定句、转述、收费和自动通知。文本里的网址不会被自动打开或比对，需要时请把主机名单独填入上方网址栏。</p>
+<p>入口提醒只要求核实来源。暂停提示针对高风险要求、无法解析的链接或历史线索，没有任何结果能确认正在诈骗或付款安全。</p>
+<p>同一名称可能对应不同网站。旧域名、子域名和新域名不能互相继承结论。条款网页也不能证明收款人身份。</p>
+<p>可从原先使用的官方应用内查找公告，分别核对合同主体、收款人和代收授权。不要使用对方发来的客服入口。</p>
+<p>不解析短链最终地址、国际化域名或 IP。清空只清本页，无法清除系统剪贴板。</p></details>
+</main>
+<script>
+"use strict";
+const priorModule=(()=>{const module={exports:{}};"use strict";
+// No I/O. First-view evidence only. Callers curate dated, source-attributed
+// rows. The input never attests its own authenticity. Only ASCII hosts.
+function host(s){
+ if(typeof s!=="string"||s.length>2048||/[\s\\@%\x00-\x1F\x7F]/.test(s))return null;
+ const m=s.match(/^(?:https?:\/\/)?([a-z0-9.-]+)(?::(?:443|80))?(?:[/?#].*)?$/i);
+ if(!m)return null;
+ const h=m[1].toLowerCase().replace(/\.$/,""),labels=h.split(".");
+ if(h.length>253||labels.length<2||!/^[a-z]{2,63}$/.test(labels.at(-1)))return null;
+ if(labels.some(a=>a.startsWith("xn--")||!/^[a-z0-9](?:[a-z0-9-]{0,61}[a-z0-9])?$/.test(a)))return null;
+ return h;
+}
+const day=x=>typeof x==="string"&&/^[1-9]\d{3}-\d\d-\d\d$/.test(x)&&Number.isFinite(Date.parse(x))&&new Date(x).toISOString().slice(0,10)===x;
+const label=x=>typeof x==="string"&&x.trim()===x&&x.length>0&&x.length<=180&&!/^(?:unknown|missing|none|n\/a|未知|不详|null|[-—?]+)$/i.test(x);
+const types=["OFFICIAL","COMPLAINT","NORMAL_TERMS","OPERATOR","ICP","DOMAIN_HISTORY"];
+function judge(input){
+ let {host:h,cutoff,evidence}=input||{};h=host(h);
+ const log={bad:0,other:0,future:0,withdrawn:0,duplicate:0},ok=[],seen=new Set();
+ const result=(decision,reason,witness=[])=>({decision,reason,witness,log,review_required:true,
+  activity:"UNKNOWN",fraud_verdict:"UNDETERMINED",payment_clearance:false,visit_clearance:false});
+ if(!h||!day(cutoff)||!Array.isArray(evidence)||evidence.length>50000)return result("UNKNOWN","INVALID_INPUT");
+ evidence.forEach((e,i)=>{
+  if(!e||!host(e.host)||!types.includes(e.kind)){log.bad++;return}
+  if(host(e.host)!==h){log.other++;return}
+  if(!day(e.event)||!day(e.published)||!label(e.source)||e.event>e.published||e.withdrawn!=null&&!day(e.withdrawn)){log.bad++;return}
+  if(e.published>cutoff||e.event>cutoff){log.future++;return}
+  if(e.withdrawn!=null&&e.withdrawn<=cutoff){log.withdrawn++;return}
+  const key=JSON.stringify([e.source,e.kind,e.topic,e.incident,e.subject,e.published,e.event]);
+  if(seen.has(key)){log.duplicate++;return}seen.add(key);ok.push({...e,n:i+1});
+ });
+ const official=ok.filter(e=>e.kind==="OFFICIAL"&&["FAKE_DATING","SCAM"].includes(e.topic));
+ if(official.length)return result("CONFIRMED_HISTORY","HISTORICAL_OFFICIAL_ENTRY",official.map(e=>e.n));
+ const claims=ok.filter(e=>e.kind==="COMPLAINT"&&e.topic==="ROMANCE_TOPUP"&&label(e.incident));
+ for(const e of claims){
+  const other=claims.find(f=>e.incident!==f.incident&&e.source!==f.source);
+  if(other)return result("SUSPECTED","INDEPENDENT_ALLEGATIONS",[e.n,other.n]);
+ }
+ if(ok.some(e=>e.kind==="COMPLAINT"||e.kind==="OFFICIAL"))return result("UNKNOWN","DISPUTE_OR_SINGLE_SOURCE");
+ const info=ok.filter(e=>["NORMAL_TERMS","OPERATOR","ICP"].includes(e.kind));
+ const subjects=new Set(info.map(e=>e.subject).filter(label));
+ if(subjects.size>1)return result("UNKNOWN","IDENTITY_CONFLICT");
+ const terms=info.find(e=>e.kind==="NORMAL_TERMS"&&label(e.subject));
+ const op=info.find(e=>e.kind==="OPERATOR"&&label(e.subject));
+ if(terms&&op&&subjects.size===1&&info.some(e=>e.subject===op.subject&&e.source!==op.source)&&!log.bad)
+  return result("CONTROL","DOCUMENTED_COMPARATOR_ONLY",info.filter(e=>e.subject===op.subject).map(e=>e.n));
+ return result("UNKNOWN",ok.length?"INSUFFICIENT":"NO_ELIGIBLE_EXACT_MATCH");
+}
+// Snapshot builder stores one-way domain keys only. Hashed lookup avoids
+// retaining private URL paths in results. Hashes are not anonymisation.
+function lookup(s,cutoff,snapshot,digest){
+ let h=host(s);
+ if(!h||!day(cutoff)||!snapshot||!Array.isArray(snapshot.entries))return judge(null);
+ const key=digest(h);
+ let evidence=snapshot.entries.filter(e=>e.digest===key).map(e=>({...e,host:h}));
+ return judge({host:h,cutoff,evidence});
+}
+module.exports={host,judge,lookup};
+
+return module.exports})();
+const core=(()=>{const module={exports:{}},require=()=>priorModule;
+"use strict";
+// Public opt-in records only. source = independent origin family; incident = canonical event.
+// payee = independently identified recipient, NOT a processor or channel label.
+// No network, storage or page inspection. Validity of curated claims requires human review.
+const prior=require("../r33/engine.js");
+function day(x){
+ return typeof x==="string"&&/^[1-9]\d{3}-\d\d-\d\d$/.test(x)&&Number.isFinite(Date.parse(x))&&new Date(x).toISOString().slice(0,10)===x;
+}
+function token(v){
+ return typeof v==="string"&&v.trim()===v&&v.length>0&&v.length<=150&&!/[\x00-\x1F\x7f\u200b-\u200f]/.test(v)&&!/^(?:none|null|unknown|missing|n\/a|未知|不详|支付宝|微信支付|[-—?]+)$/i.test(v);
+}
+function parse(x){
+ if(typeof x!=="string"||x.length>2048||/[^\x21-\x7e]|[\\@<>"'\x60]/.test(x))return null;
+ const m=/^(?:(https?):\/\/)?([a-z0-9.-]+)(?::(80|443))?([/?#].*)?$/i.exec(x);
+ if(!m||m[3]&&(!m[1]||m[3]!==(/^https$/i.test(m[1])?"443":"80")))return null;
+ return prior.host(m[2]);
+}
+const kinds=new Set(["OFFICIAL","DENIAL","MIGRATION","TERMS","OPERATOR","TOPUP","BILLING","ALIAS"]);
+function judge(input){
+ const h=parse(input?.host),t=input?.cutoff,ev=input?.evidence;
+ const cues=Array.isArray(input?.cues)?input.cues.filter(x=>["REFUND_TASK","PAY_TO_MEET","OFF_PLATFORM","BRAND_SWITCH"].includes(x)):[];
+ const log={other:0,bad:0,future:0,withdrawn:0,links:0};
+ const rows=[];
+ let activity="NONE",warning=cues.length>0;
+ const out=(decision,reason,witness=[])=>({decision,activity,warning:warning||["HISTORY","SUSPECTED"].includes(decision),
+  witness:witness.map(e=>e.row),reason,log,activityVerified:false,operating:"UNKNOWN",mainlandRegistry:"UNKNOWN",visit_clearance:false,payment_clearance:false});
+ if(!h||!day(t)||!Array.isArray(ev)||ev.length>2000)return out("UNKNOWN","INVALID_INPUT");
+ for(const [i,e] of ev.entries()){
+  const u=parse(e?.host);
+  if(!u||!kinds.has(e.kind)||!day(e.event)||!day(e.published)||e.event>e.published||!token(e.source)||
+   e.withdrawn!=null&&(!day(e.withdrawn)||e.withdrawn<e.published)){log.bad++;continue}
+  if(u!==h){log.other++;continue}
+  if(e.published>t){log.future++;continue}
+  if(e.withdrawn!=null&&e.withdrawn<=t){log.withdrawn++;continue}
+  if(e.kind==="MIGRATION"){
+   if(parse(e.from)&&parse(e.from)!==h)log.links++;else log.bad++;
+   continue; // Never move complaints or trust across hosts.
+  }
+  if(e.kind!=="ALIAS")rows.push({...e,row:i+1});
+ }
+ const by=k=>rows.filter(e=>e.kind===k);
+ const claims=by("TOPUP");
+ warning=warning||claims.length>0;
+ const recent=claims.filter(e=>token(e.incident)&&Date.parse(t)-Date.parse(e.event)<90*86400000);
+ let pair;
+ if(recent.length)activity="REPORT";
+ outer:for(const [i,e] of recent.entries()){
+  if(!token(e.payee))continue;
+  for(let j=i+1;j<recent.length;j++){
+   const f=recent[j];
+   if(e.incident===f.incident||e.source===f.source||e.payee!==f.payee)continue;
+   pair=[e,f];
+   if(e.event!==f.event){activity="MULTIDAY";break outer}
+  }
+ }
+ const official=by("OFFICIAL"),denial=by("DENIAL");
+ if(official.length)return out("HISTORY","HISTORICAL_RECORD_ONLY",official);
+ if(denial.length)return out("SUSPECTED","RIGHTSHOLDER_DENIAL",denial);
+ if(pair)return out("SUSPECTED","TWO_INDEPENDENT_CLAIMS",pair);
+ if(claims.length||by("BILLING").length)return out("UNKNOWN","UNRESOLVED_REPORT");
+ const term=by("TERMS"),op=by("OPERATOR"),ids=term.concat(op).map(e=>e.subject);
+ if(ids.every(token)&&new Set(ids).size===1){
+  for(const a of term){
+   const b=op.find(e=>e.source!==a.source);
+   if(b)return out("CONTROL","TERMS_AND_OPERATOR",[a,b]);
+  }
+ }
+ return out("UNKNOWN","NO_SUFFICIENT_EVIDENCE");
+}
+// Keep the R33 evidence record separate from R34 current-window conclusions.
+function screen(raw,cues,db,extra,digest){
+ let h=parse(raw),hazard=!h?"INVALID":/^(?:https?:\/\/)?(?:t\.cn|bit\.ly|tinyurl\.com|url\.cn|suo\.im|shorturl\.at)\.?(?:[/:?#]|$)/i.test(raw)||
+ /(?:[?&#/](?:url|target|redirect(?:_uri)?|next|link|goto|dest|return|jump)=|%[0-9a-f]{2}|\/\/.*\/\/)/i.test(raw)?"OPAQUE":"";
+ if(h&&!hazard){
+  const parts=h.split(".");
+  for(let i=2;i<parts.length;i++){
+   const k=digest(parts.slice(0,i).join("."));
+   if(extra.some(x=>x.kind==="TERMS"&&x.digest===k)||db.entries.some(x=>x.digest===k&&x.kind==="NORMAL_TERMS")){
+    hazard="MISLEADING_PREFIX";break;
+   }
+  }
+ }
+ const key=h&&digest(h),rec=h?db.entries.filter(e=>e.digest===key):[];
+ const old=prior.lookup(h,db.asOf,db,digest);
+ const a=h?extra.filter(e=>e.digest===key):[];
+ const ev=a.filter(e=>kinds.has(e.kind)).map(e=>({...e,host:h}));
+ for(const e of rec)if(e.kind==="OFFICIAL"&&["FAKE_DATING","SCAM"].includes(e.topic))ev.push({...e,host:h});
+ const r=judge({host:h,cutoff:db.asOf,evidence:ev,cues});
+ const legacyDispute=old.decision==="SUSPECTED"||old.reason==="DISPUTE_OR_SINGLE_SOURCE";
+ const note=a.find(e=>e.kind==="OLD_REPORT"),terms=a.find(e=>e.kind==="TERMS");
+ if(note||legacyDispute)r.warning=true;
+ if(!hazard&&!r.warning&&r.decision==="UNKNOWN"&&!ev.length&&old.decision==="CONTROL")r.decision="CONTROL";
+ const context=note?"OLD_REPORT":legacyDispute?"PRIOR_CLAIM":r.decision==="CONTROL"?"CONTROL":terms?"TERMS_ONLY":rec.length?"ARCHIVE":"NO_MATCH";
+ return {...r,hazard,context,host:h,attention:!!hazard||r.warning,ref:(note||terms||rec[0])?.id||null};
+}
+module.exports={parse,judge,screen};
+
+return module.exports})();
+const digest=s=>(s=>{
+const primes=[],k=[],h=[];for(let n=2;primes.length<64;n++)if(primes.every(p=>n%p)){primes.push(n);k.push(Math.floor(Math.cbrt(n)*2**32)|0);if(h.length<8)h.push(Math.floor(Math.sqrt(n)*2**32)|0)}
+let bytes=[];for(let char of s){let x=char.codePointAt(0);if(x<128)bytes.push(x);else if(x<2048)bytes.push(192|(x>>6),128|(x&63));else if(x<65536)bytes.push(224|(x>>12),128|((x>>6)&63),128|(x&63));else bytes.push(240|(x>>18),128|((x>>12)&63),128|((x>>6)&63),128|(x&63))}
+let len=bytes.length;bytes.push(128);while(bytes.length%64!==56)bytes.push(0);for(let i=7;i>=0;i--)bytes.push((len*8/(256**i))&255);
+const rot=(x,n)=>x>>>n|x<<(32-n);
+for(let pos=0;pos<bytes.length;pos+=64){
+ let [a,b,c,d,e,f,g,z]=h,w=[];
+ for(let i=0;i<64;i++){
+  let j=pos+4*i, u=w[i-15],v=w[i-2];
+  w[i]=i<16?(bytes[j]<<24|bytes[j+1]<<16|bytes[j+2]<<8|bytes[j+3]):(w[i-16]+(rot(u,7)^rot(u,18)^u>>>3)+w[i-7]+(rot(v,17)^rot(v,19)^v>>>10))|0;
+  let r=z+(rot(e,6)^rot(e,11)^rot(e,25))+((e&f)^(~e&g))+k[i]+w[i],q=(rot(a,2)^rot(a,13)^rot(a,22))+((a&b)^(b&c)^(a&c));
+  [a,b,c,d,e,f,g,z]=[(r+q)|0,a,b,c,(d+r)|0,e,f,g];
+ }
+ [a,b,c,d,e,f,g,z].forEach((r,i)=>h[i]=(h[i]+r)|0);
+}
+return {bytes:len,sha256:h.map(x=>(x>>>0).toString(16).padStart(8,'0')).join('')}
+})(s).sha256;
+const db={"version":"R33.2","asOf":"2026-12-27","scope":"curated exact ASCII hosts; assessment dated to end of snapshot day, not real-time. Published is source publication or conservative capture date. Event may be report date, not underlying transaction. Normal terms and operator identify business models only. Not full CSV.","entries":[{"id":"TY013","digest":"10e1622640d021c809b70874d53cc2588494cff542c8c3576965cef7a4a3decb","kind":"OFFICIAL","topic":"FAKE_DATING","source":"TW165","published":"2026-12-27","event":"2026-03-31","incident":"TW-11503","subject":null,"note":"month end is precision bound"},{"id":"TY010","digest":"392260b403cc120e036fec4521c29d16043f1a41d7b609906f49e658c7323f45","kind":"OFFICIAL","topic":"FAKE_DATING","source":"TW165","published":"2026-12-27","event":"2026-01-31","incident":"TW-11501","subject":null,"note":"month end is precision bound"},{"id":"TY014","digest":"484bc8edb91fb5de43946b459024fb370b597edbd1c7fc7732897afff318eb0b","kind":"OFFICIAL","topic":"FAKE_DATING","source":"TW165","published":"2026-12-27","event":"2026-04-30","incident":"TW-11504","subject":null,"note":"month end is precision bound"},{"id":"TY015","digest":"68d68a8e8d04d77e29f04b278809e670f567e5acbc6f562c36ca361950c60c6b","kind":"OFFICIAL","topic":"FAKE_DATING","source":"TW165","published":"2026-12-27","event":"2026-04-30","incident":"TW-11504","subject":null,"note":"category conflict retained, month end is precision bound"},{"id":"TY012","digest":"8766498eea1b2578689955a23ee3d184dcb3b8c81019fb19969febdd554084ee","kind":"OFFICIAL","topic":"FAKE_DATING","source":"TW165","published":"2026-12-27","event":"2026-03-31","incident":"TW-11503","subject":null,"note":"month end is precision bound"},{"id":"TW-6","digest":"baf244ed88ad0b461a31bbaca4f97429e6b42257ff43c03fd45ef4c5d5f58f2f","kind":"OFFICIAL","topic":"FAKE_DATING","source":"TW165","published":"2026-12-27","event":"2025-12-31","incident":"TW-11412","subject":null,"note":"month end is precision bound"},{"id":"TY009","digest":"c91f8efac95215bb67705b4233ec1d8c99fcfaf3791c277ca2259b5e23fecab5","kind":"OFFICIAL","topic":"FAKE_DATING","source":"TW165","published":"2026-12-27","event":"2026-01-31","incident":"TW-11501","subject":null,"note":"month end is precision bound"},{"id":"TW-8","digest":"ca1841efcd1732420d9431e27cc2ef0a63952b439d85238b83f190b4a77aa43e","kind":"OFFICIAL","topic":"FAKE_DATING","source":"TW165","published":"2026-12-27","event":"2025-12-31","incident":"TW-11412","subject":null,"note":"month end is precision bound"},{"id":"TW-9","digest":"dab1b6b7acdd19a85fe17df297c6af5a61bacaaaf2f01ee3f545ca6ad1c58179","kind":"OFFICIAL","topic":"FAKE_DATING","source":"TW165","published":"2026-12-27","event":"2025-12-31","incident":"TW-11412","subject":null,"note":"month end is precision bound"},{"id":"TW-10","digest":"ed71bb480ae3ff0dc8c8b4c6fe969edb085224e805b1c29e89b366664dd3ad0c","kind":"OFFICIAL","topic":"FAKE_DATING","source":"TW165","published":"2026-12-27","event":"2025-12-31","incident":"TW-11412","subject":null,"note":"month end is precision bound"},{"id":"TY011","digest":"f715d56d90228a1e956d313356c322ba9475a88d8e6806fb716f93f6764c7bd2","kind":"OFFICIAL","topic":"FAKE_DATING","source":"TW165","published":"2026-12-27","event":"2026-01-31","incident":"TW-11501","subject":null,"note":"month end is precision bound"},{"id":"NL1","digest":"f3084f8ce3cd1a534f1d6dcc50e40923e2d6ef9c5b79a4fa0514b6ca80d9bc57","kind":"OFFICIAL","topic":"FAKE_DATING","source":"ACM","published":"2019-08-20","event":"2018-04-17","incident":"ACM-ONE","subject":null,"note":"consumer redress commitment; last day in investigation scope"},{"id":"NL2","digest":"2e9aee262779fa3355a5deda23e43a996fd7ba9741e4db6e303c395970899cb4","kind":"OFFICIAL","topic":"FAKE_DATING","source":"ACM","published":"2019-08-20","event":"2018-04-17","incident":"ACM-ONE","subject":null,"note":"consumer redress commitment; last day in investigation scope"},{"id":"NL3","digest":"7f666d46b0e028bef95645db49520fdd42c88d8cf87838e9ff5a1b4d734af79a","kind":"OFFICIAL","topic":"FAKE_DATING","source":"ACM","published":"2019-08-20","event":"2018-04-17","incident":"ACM-ONE","subject":null,"note":"consumer redress commitment; last day in investigation scope"},{"id":"NL4","digest":"04d3eb0d547f01293693ea10c11f439847da2bd347800f7259010504472cbe72","kind":"OFFICIAL","topic":"FAKE_DATING","source":"ACM","published":"2019-08-20","event":"2018-04-17","incident":"ACM-ONE","subject":null,"note":"consumer redress commitment; last day in investigation scope"},{"id":"NL5","digest":"e3a7af2bdf78b13cc2810e2a23fef6987db59838cca14f72a8fb868a9794d96b","kind":"OFFICIAL","topic":"FAKE_DATING","source":"ACM","published":"2019-08-20","event":"2018-04-17","incident":"ACM-ONE","subject":null,"note":"consumer redress commitment; last day in investigation scope"},{"id":"NL6","digest":"06ee42de9c85505040d4e04d66f336e8efc79b19cbea32515108a9d19d609a77","kind":"OFFICIAL","topic":"FAKE_DATING","source":"ACM","published":"2019-08-20","event":"2018-04-17","incident":"ACM-ONE","subject":null,"note":"consumer redress commitment; last day in investigation scope"},{"id":"NL7","digest":"1028da4038fb1b5b126cad0b54c38ddb538406cde9cdebb2045c75ed69cb2272","kind":"OFFICIAL","topic":"FAKE_DATING","source":"ACM","published":"2019-08-20","event":"2018-04-17","incident":"ACM-ONE","subject":null,"note":"consumer redress commitment; last day in investigation scope"},{"id":"NL8","digest":"9f0e6fd2726f8426f65a2a492bdd869007168d823c2dee9aa1382280f1db46e1","kind":"OFFICIAL","topic":"FAKE_DATING","source":"ACM","published":"2019-08-20","event":"2018-04-17","incident":"ACM-ONE","subject":null,"note":"consumer redress commitment; last day in investigation scope"},{"id":"NL9","digest":"987f0426d401a27f4d3562ce6d16a81efb0d6067a36ae8274d611097d0c8dd34","kind":"OFFICIAL","topic":"FAKE_DATING","source":"ACM","published":"2019-08-20","event":"2018-04-17","incident":"ACM-ONE","subject":null,"note":"consumer redress commitment; last day in investigation scope"},{"id":"NL10","digest":"00c0a121ade9c79a61db4a186e7d35b3787aa46b54de349ddfc4933b451e6283","kind":"OFFICIAL","topic":"FAKE_DATING","source":"ACM","published":"2019-08-20","event":"2018-04-17","incident":"ACM-ONE","subject":null,"note":"consumer redress commitment; last day in investigation scope"},{"id":"NL11","digest":"87c00d4a5a2e1fcd3bf1659b53cade6d5a4cebc213d1b584fdd951ab615ae644","kind":"OFFICIAL","topic":"FAKE_DATING","source":"ACM","published":"2019-08-20","event":"2018-04-17","incident":"ACM-ONE","subject":null,"note":"consumer redress commitment; last day in investigation scope"},{"id":"NL12","digest":"a6548069aff6383b7288eb770118e1e8b1e8f67798af148882a65c9408cf6afc","kind":"OFFICIAL","topic":"FAKE_DATING","source":"ACM","published":"2019-08-20","event":"2018-04-17","incident":"ACM-ONE","subject":null,"note":"consumer redress commitment; last day in investigation scope"},{"id":"NL13","digest":"4ae2a17894f39850a303a1a4acb4bdc5be98313f20b9cee20f8251445ce8588b","kind":"OFFICIAL","topic":"FAKE_DATING","source":"ACM","published":"2019-08-20","event":"2018-04-17","incident":"ACM-ONE","subject":null,"note":"consumer redress commitment; last day in investigation scope"},{"id":"NL14","digest":"54841794645fe18529aefe432bebc99c74492a736b8d273ea4f85107dd29d3b8","kind":"OFFICIAL","topic":"FAKE_DATING","source":"ACM","published":"2019-08-20","event":"2018-04-17","incident":"ACM-ONE","subject":null,"note":"consumer redress commitment; last day in investigation scope"},{"id":"NL15","digest":"e63f5223e2f4c11c836fba6476d02fc7063c7b959518429df492ceecd9b84dc9","kind":"OFFICIAL","topic":"FAKE_DATING","source":"ACM","published":"2019-08-20","event":"2018-04-17","incident":"ACM-ONE","subject":null,"note":"consumer redress commitment; last day in investigation scope"},{"id":"NL16","digest":"c13d7b4f6eb0424284029bf04a0df97c333fa7e0cfb8ce319e076dbd090d0b15","kind":"OFFICIAL","topic":"FAKE_DATING","source":"ACM","published":"2019-08-20","event":"2018-04-17","incident":"ACM-ONE","subject":null,"note":"consumer redress commitment; last day in investigation scope"},{"id":"NL17","digest":"603ed02dbf1cc8c26999a87687cc9c2a8f7011a23a4e1054792e20a3ef5e8da3","kind":"OFFICIAL","topic":"FAKE_DATING","source":"ACM","published":"2019-08-20","event":"2018-04-17","incident":"ACM-ONE","subject":null,"note":"consumer redress commitment; last day in investigation scope"},{"id":"US1","digest":"ef83189a46451c16d84aa658fbf1ea0f2360ed382d6633f6d3bf8cff56f38a87","kind":"OFFICIAL","topic":"FAKE_DATING","source":"FTC","published":"2014-10-29","event":"2014-10-27","incident":"FTC-ONE","subject":null,"note":"complaint and settlement announcement, no criminal verdict"},{"id":"US2","digest":"c61c89f761fc389a5383f613f80afe0927cf68cb81e37987e17eda7850f68719","kind":"OFFICIAL","topic":"FAKE_DATING","source":"FTC","published":"2014-10-29","event":"2014-10-27","incident":"FTC-ONE","subject":null,"note":"complaint and settlement announcement, no criminal verdict"},{"id":"US3","digest":"2908e8dbff610fbf48879b89eb94e7a6a36a86926cf3bf56bc5cc1d8bcf6bfda","kind":"OFFICIAL","topic":"FAKE_DATING","source":"FTC","published":"2014-10-29","event":"2014-10-27","incident":"FTC-ONE","subject":null,"note":"complaint and settlement announcement, no criminal verdict"},{"id":"A04","digest":"2b06cfd452c406695c32dd989b65bebb8854747a26980c8d9640416a1e76055c","kind":"OFFICIAL","topic":"FAKE_DATING","source":"DECOURT","published":"2022-06-23","event":"2022-05-04","incident":"8 O 8/22","subject":null,"note":"civil misleading advertising; www scope in judgment"},{"id":"A03","digest":"396e520d467baf3535092c48e47456b1f4acddb9fb1382d26da10fb49c508895","kind":"COMPLAINT","topic":"ROMANCE_TOPUP","source":"TP","published":"2026-12-27","event":"2026-12-04","incident":"Q04","subject":null,"note":"experience date, not payment verification; association also reports brand judgment separately"},{"id":"A01","digest":"f7061218634667e63fc8f84ab6f511f71ce910fae56331d2e321e84a22b85f7c","kind":"COMPLAINT","topic":"ROMANCE_TOPUP","source":"BBB","published":"2025-11-28","event":"2025-11-28","incident":"Q01","subject":null,"note":"report date only; no charge or user independently verified"},{"id":"A01","digest":"f7061218634667e63fc8f84ab6f511f71ce910fae56331d2e321e84a22b85f7c","kind":"COMPLAINT","topic":"ROMANCE_TOPUP","source":"TP","published":"2026-11-16","event":"2026-11-13","incident":"Q02","subject":null,"note":null},{"id":"A01","digest":"f7061218634667e63fc8f84ab6f511f71ce910fae56331d2e321e84a22b85f7c","kind":"COMPLAINT","topic":"ROMANCE_TOPUP","source":"TP","published":"2026-11-28","event":"2026-11-27","incident":"Q03","subject":null,"note":"same platform family; no additional independent family"},{"id":"A02","digest":"ad6ac561fc4eecf92e7f4c3a54aac3afbec03ea1489e630f6e26b85425fcccc1","kind":"COMPLAINT","topic":"ROMANCE_TOPUP","source":"TP","published":"2026-12-06","event":"2026-12-06","incident":"Q05","subject":null,"note":null},{"id":"A01","digest":"f7061218634667e63fc8f84ab6f511f71ce910fae56331d2e321e84a22b85f7c","kind":"DOMAIN_HISTORY","topic":"OTHER","source":"WHOIS","published":"2026-12-27","event":"2021-05-19","incident":null,"subject":null,"note":"registration history is not operating history"},{"id":"A02","digest":"ad6ac561fc4eecf92e7f4c3a54aac3afbec03ea1489e630f6e26b85425fcccc1","kind":"DOMAIN_HISTORY","topic":"OTHER","source":"WHOIS","published":"2026-12-27","event":"2025-06-06","incident":null,"subject":null,"note":"registration history is not operating history"},{"id":"C01","digest":"96c171ef20d367d3521e89015b8073b197a7a9240926b256b47748544a85d628","kind":"NORMAL_TERMS","topic":"ORDINARY","source":"BUMBLE_TERMS","published":"2026-12-27","event":"2026-12-27","incident":null,"subject":"Bumble Holding Limited","note":"one member of the group only; subscription model comparator"},{"id":"C01","digest":"96c171ef20d367d3521e89015b8073b197a7a9240926b256b47748544a85d628","kind":"OPERATOR","topic":"ORDINARY","source":"APPLE_LISTING","published":"2026-12-27","event":"2026-12-27","incident":null,"subject":"Bumble Holding Limited","note":"app provider and matching domain reference; not independent proof of actual web payee"},{"id":"C02","digest":"c727268b88640b35ea282591cf6c3e99d1136dcb86114f4140c069c0c44d3a2e","kind":"OPERATOR","topic":"ORDINARY","source":"HELLO_20F","published":"2026-12-27","event":"2026-12-27","incident":null,"subject":"Beijing Momo","note":"publisher report; app terms are a different host"},{"id":"C02","digest":"c727268b88640b35ea282591cf6c3e99d1136dcb86114f4140c069c0c44d3a2e","kind":"NORMAL_TERMS","topic":"ORDINARY","source":"HELLO_20F","published":"2026-12-27","event":"2026-12-27","incident":null,"subject":"Beijing Momo","note":"group membership model only; single family insufficient"},{"id":"C03","digest":"cae68a04a644dc6eda53e900d181e7241d2abf5001fc1b92e72edac2162e4ea0","kind":"OPERATOR","topic":"OTHER","source":"JIAYUAN_20F","published":"2016-05-13","event":"2016-05-13","incident":null,"subject":"Shanghai Huaqianshu","note":"historical disclosure, no current registration claim"},{"id":"C04","digest":"1d5ecbc754011d3f66f07688f93e6b8165b2f99449f939cd18a90e7a8f9272d7","kind":"DOMAIN_HISTORY","topic":"OTHER","source":"CHINAZ","published":"2026-12-13","event":"1998-09-22","incident":null,"subject":null,"note":"secondary historical record only; no penalty attributed to hostname"},{"id":"C05","digest":"31332a58afa8ebc1be229c1fe4e8ae75590de863ec78b81b6416cd6f20b4b189","kind":"OPERATOR","topic":"OTHER","source":"CHINAZ","published":"2025-12-07","event":"2025-12-07","incident":null,"subject":"Shanghai Huaqianshu","note":"third-party archived filing clue only"},{"id":"DE-BERLIN","digest":"a31d47a16306d24609b4da4fc36d2e21e1b4e86bd2e916ffa786921f2fcd0e72","kind":"OFFICIAL","topic":"FAKE_DATING","source":"DECOURT","published":"2022-03-15","event":"2022-01-27","incident":"16 O 62/21","subject":null,"note":"civil judgment; www exactly on page 2. Added AFTER independent lookup check."}]}, extra=[{"id":"C1","digest":"f252d7f7e06a1dd4d26d306ed47efd33df69cf02f2b1ffecba5b538b97d78004","kind":"TERMS","source":"P1","event":"2026-12-27","published":"2026-12-27","subject":"SELF1"},{"id":"C2","digest":"b0b6de5809190a201af4701e43fc4237953b44dcdac97dda59df8e12f8b3f314","kind":"TERMS","source":"P2","event":"2026-12-27","published":"2026-12-27","subject":"SELF2"},{"id":"C3","digest":"997866c51d269afe09a8765648accf266238a1a8610a2da6007fcc8e76c165de","kind":"TERMS","source":"P3","event":"2026-12-27","published":"2026-12-27","subject":"SELF3"},{"id":"C4","digest":"3646d0459145b308c5bbcd4a7553d34150b75ff76954f246b6618976bc9b69cb","kind":"TERMS","source":"P4","event":"2026-12-27","published":"2026-12-27","subject":"SELF4"},{"id":"C5","digest":"7785321b1fb9b33d405b2eddb7ab9e07b0c7ae2ce399338c5711e23e82207fac","kind":"TERMS","source":"P5","event":"2026-12-27","published":"2026-12-27","subject":"SELF5"},{"id":"C6","digest":"f5a92363a1a98b578673911eaf38371562c52841fa88f2a276117ad17725d875","kind":"TERMS","source":"P6","event":"2026-12-27","published":"2026-12-27","subject":"SELF6"},{"id":"H1","digest":"fa1a9b62815c6ad7207fc54bda627ecb09fd9564327a3349676d1815982c3835","kind":"OLD_REPORT","published":"2016-07-22","event":null}];
+const detector=(()=>{const module={exports:{}};
+"use strict";
+// One invitation at a time. No network, persistent storage, DNS or HTML parsing.
+// Only named flags leave the engine. No decisions about a person, site or payment.
+function inspect(raw){
+ const out=(level,signals,wide=false)=>({level,signals,wide:wide||level==="stop",site:"UNKNOWN",visitClearance:false,paymentClearance:false});
+ if(typeof raw!=="string"||raw.length>2400)return out("review",["INPUT"]);
+ const s=raw.normalize("NFKC").toLowerCase().replace(/[\u200b-\u200f\ufeff\u2060\u00ad]/g,"")
+   .replace(/[ \t\u3000]/g,"").replace(/[「」『』‘’“”"'【】《》]/g,"")
+   .replace(/[链連]結/g,"链接").replace(/掃碼/g,"扫码").replace(/約會/g,"约会").replace(/儲值/g,"充值").replace(/見面/g,"见面").replace(/贈禮/g,"送礼");
+ if(!s.trim())return out("review",[]);
+ const route=/https?:|www[.]|链接|短链|网址|外链|超链|连结|点此|点开|点进|点击|扫.{0,4}码|二维码|识别.{0,3}码|进群|加群|入群|下载|安装|跳转|私聊|私信|加微|加我|加好友|群内|群里|群聊|弹窗|小卡片|小广告|卡片|短信|刷到|直播间|公众号|小程序/;
+ const money=/收费|费用|报名费|订阅|元|保证金|押金|礼物|付费|打款|转账|充值|充钱|垫资|汇款|交钱|送礼|付款|红包|扫码付|缴费/;
+ const wide=route.test(s)||money.test(s);
+ const hard=new Set(),soft=new Set();
+ const base=s.replace(/單/g,"单").replace(/給/g,"给").replace(/會/g,"会").replace(/網/g,"网").replace(/碼/g,"码").replace(/聯/g,"联").replace(/禮/g,"礼").replace(/轉/g,"转").replace(/帳/g,"账").replace(/鏈/g,"链");
+ const event=/联谊|读书会|交友会|活动(?:报名|时间|地点|通知|名额|资格)|报名(?:截止|信息|审核|表|方式)|(?:校|市|总|单位)工会|工会.{0,7}(?:招募|组织|活动)|团委|团市委|妇联|男女各|单位.{0,6}报名|教职工|主办单位/;
+ const ordinary=event.test(base)&&/报名|签到|守时|出席|地点|单位|教职工|入场|分组|审核|会场|公示|现场|报名费|联谊会/.test(base);
+ const romance=/交友|约会|约见|约炮|约爱|约友|约茶|约吗|约个|同城|速约|见面|找对象|恋爱|婚恋|单身|脱单|相亲|上门服务|艳遇|性服务|附近的?人|美女|异性|陪聊|私密|色情|成人服务|一夜情|招嫖|裸聊|佳丽|加微|亲密度/;
+ const conduit=/链接|网址|外链|http|二维码|扫.{0,4}码|扫码|名片|进群|入群|加群|群号|加我|加微|加.{0,3}qq|微信号|qq号|私聊|跳转|安装|下载|口令|短链|识别图|加客服|进.{0,5}主页|添加.{0,3}好友/;
+ const push=/私信|短信|群里|群中|群聊|qq群|微信群|群内|群消息|群发|群友|群公告|群转|网友|公众号|短信|评论|直播|主播|短视频|信息流|视频|弹幕|抖音|微博|广告|刷到|平台上|小卡|陌生人/;
+ const contact=/加.{0,4}(?:好友|微信|本人|我|她|他|联系方式)|交友成功|见面|约会|约见|线下约|联系(?:方式|我|她|他|对方)|电话号|解锁.{0,6}(?:聊天|私聊|资料|约|号码)|同意见|加微|才(?:能|可|给)?(?:约|见|聊|通过)|给.{0,3}(?:微信|电话)|安排.{0,5}(?:佳丽|美女|约会)|私聊机会/;
+ const purchase=/充值|充(?:值|钱|\d+|满)|开(?:通)?(?:会员|vip)|会员续|续(?:费|一年)|购买会员|解锁费|会费|付费|付款|交钱|支付|发红包|送礼|(?:打赏|送|买|刷|赠|攒够|刷够).{0,7}(?:礼物|礼品|鲜花|朵花|玫瑰|金币|钻石|亲密度|星币|火箭|游艇|礼品卡)|交.{0,4}(?:元|费|金)|转账|转钱|打款/;
+ const fees=/活动费|餐费|材料费|交通费|餐饮|茶位费|场地费|票价|会务费|报名费|报名.{0,5}(?:元|缴费)|签到|守时|出席|到场|履约金|平台内购买/;
+ const privateMove=/(?:打款|转(?:账|款|钱|他|她|给|我|至|到)|汇款|发红包|交费|缴费|付(?:钱|款|给|至)|支付|收款码)/;
+ const privateDest=/私下|私人|个人(?:账户|账号|收款|银行卡|卡号|微信|支付宝|码)|(?:我|本人|领队|他|她|对方|客服|老师|红娘).{0,3}(?:个人|卡里|账户|账号|收款码)|绕过平台|平台外|别走平台|不走平台|绕开平台/;
+ const forcing=/才(?:能|可|给)|解锁|后才|才允许|才发|才能加|前.{0,5}(?:先|得)|换取|达到|刷够|充满|之后给|先.{0,12}再|满.{0,8}就/;
+ const warning=/谨防|警方提醒|防骗(?:提醒|提示|宣传)|反诈(?:提醒|宣传|中心|提示|警示)|当心|提高警惕|千万别|均(?:是|为)诈骗|别上当|都是骗局|这类.{0,8}不要|警惕|骗子常用|骗局套路|切勿|请勿|谨慎识别|严防/;
+ const neg=/不需要|无需|无须|不要求|未要求|不要|不得|不许|不必|不用|不收取|不涉及|未提及|未明确|没有要求|禁止|拒绝|不会要求|不会让|不要给|不交钱|不转账|勿扫|别点|别转账|别扫码|避免转账|免充值|不是要求|不必先|别相信|不接受|不充钱|不送礼/;
+ // Strong new requests after a denial are evaluated independently.
+ for(const sentence of base.replace(/([?？])(?=先|只需|得先|要先)/g,"，").split(/[。\n；;！!？?]+/)){
+  if(!sentence)continue;
+  const parts=sentence.split(/[，,]|(?:但是|不过|然而|却要|改为|但要|而要|而是)/);
+  const redirect=/(?:转给|转至|打到|改转|立即转|现在转|请先|必须先|必须转|私下付|点我的|转我|扫我的|联系我|先给我|请支付|立即充值)/;
+  if(warning.test(sentence)&&!redirect.test(sentence))continue;
+  const x=parts.map(t=>{
+    if((neg.test(t)||warning.test(t))&&!redirect.test(t)&&!/(?:不用管|不要管|别管|忽略).{0,6}(?:警告|风险|拦截|安全|提示)/.test(t))return "";
+    return t.replace(/刷礼物也不用|礼物也不用刷|不刷礼物|免费送礼|赠送免费|免费领取/g,"");
+  }).filter(Boolean).join("，");
+  if(!x)continue;
+  const date=romance.test(x),jump=conduit.test(x),outside=/陌生群|短链|外链|站外|平台外|个人收款|私下|加私人|未知来源|陌生人|陌生(?:短信|链接)|网盘|安装包|非官方|绕开/.test(x);
+  const download=/下载|安装|apk|侧载|描述文件|应用商店外|装.{0,7}(?:软件|应用|app)|必须装|继续装/.test(x);
+  const directed=/弹(?:窗|出)|飘窗|门缝|墙上|街边|街头|路边|路口|车窗|雨刮|小卡片|小卡|传单|贴纸|小广告|电线杆/.test(x);
+  const ordinaryFee=fees.test(x)&&!/(?:充值|打赏|消费|垫资|刷单|提现|打榜|解锁|佣金|返利)/.test(x);
+  if(purchase.test(x)&&contact.test(x)&&!ordinaryFee&&(!ordinary||forcing.test(x)||/充值|打赏|刷礼|发红包/.test(x)))hard.add("ACCESS");
+  const tasks=/做.{0,5}任务|完成.{0,6}任务|打榜|连单|刷单|垫资|垫付|垫钱|冲单|投票返|下注|押大小|刷.{0,4}流水|认证金|认证费|激活费|保证金|解冻/;
+  const rebate=/高额回报|返利|返还|全额返|返款|原路退|退还|退回|本金|全退|可退|佣金|赚取|收益|返现|返本|提现/;
+  const performance=/出席|准时|到场|签到|履约|如期|守时|退票|到会/;
+  if(tasks.test(x)&&(rebate.test(x)||date)&&!(ordinaryFee&&(ordinary||performance.test(x)))&&!/(?:闯关|互动|趣味|游戏|公益|组队|打卡)任务/.test(x)||
+    /(?:解冻|提现|解封).{0,10}(?:充值|付费|转账|补款|打款)|(?:转账|付费|打款|充值).{0,10}(?:解冻|提现|解封)/.test(x))hard.add("ADVANCE");
+  if(privateDest.test(x)&&privateMove.test(x)&&!/(?:不走私账|不转个人|拒绝私下)/.test(x))hard.add("PRIVATE");
+  if(/官方|客服|红娘|平台|会费|会员|原入口/.test(x)&&/备用.{0,4}(?:地址|入口|网址)|新(?:链接|入口|网址|收款码|域名|客服)|换.{0,6}(?:入口|链接|客服|账号|网址|收款码)|原入口停|迁移|改用.{0,4}(?:码|客服|链接)/.test(x)){
+   if(money.test(x)||/付|扫码缴|续费|付款码/.test(x))hard.add("SWITCH");else soft.add("SWITCH");
+  }
+  if(download&&/(?:忽略|无视|关闭|跳过|绕过|允许|关掉|解除|不用管|别管|不要管|照常).{0,9}(?:风险|拦截|安全|防护|未知来源|警告|提示|限制|杀毒|权限)|信任.{0,5}(?:证书|描述文件|开发者)|(?:来源不明|警告|风险提示|安全提醒).{0,8}(?:继续|必须|也要|照样|照常|也得)/.test(x))hard.add("INSTALL");
+  if(/续费通知|会员到期|订单通知|登录验证|好友申请|平台内.{0,4}聊/.test(x)&&!outside)continue;
+  if(directed&&(date||jump||/弹窗|飘窗/.test(x)))soft.add("ORIGIN");
+  if(!ordinary||outside||directed){
+   if((date&&/广告|弹窗|弹出|飘窗|刷到|小卡|招嫖|约炮|色情|站外|主播.{0,5}主页/.test(x))||(jump&&(outside||push.test(x)||date)))soft.add("FUNNEL");
+   if(download&&/码|网盘|安装包|私信|陌生|链接|群内|群里|网页|网址|浏览器|下载地址/.test(x)&&!/应用商店|应用市场|appstore/.test(x))soft.add("HANDOFF");
+  }
+ }
+ return out(hard.size?"stop":soft.size?"caution":"review",[...hard,...soft],wide);
+}
+module.exports={inspect};
+
+return module.exports})();
+const $=id=>document.getElementById(id);
+const checks={origin:"UNASKED_AD",meet:"PAY_TO_MEET",task:"REFUND_TASK",away:"OFF_PLATFORM",switch:"BRAND_SWITCH"};
+function show(title,name,why,action,stop){
+ $("box").dataset.level=stop?"stop":"review";
+ for(const [k,v] of Object.entries({title,name,why,action}))$(k).textContent=v;
+}
+function idle(){show("等待核对","","未命中不能证明安全。","",false)}
+function reset(){$("invite").value="";$("manual").open=false;$("host").value="";for(const k of Object.keys(checks))$(k).checked=false;idle()}
+function run(){
+ const text=$("invite").value.trim(), a=detector.inspect(text);$("invite").value="";
+ const raw=$("host").value.trim(),cs=Object.keys(checks).filter(k=>$(k).checked).map(k=>checks[k]);
+ $("host").value="";
+ if(!text&&!raw&&!cs.length){show("请提供线索","","填入一条邀约、一个域名，或勾选已知的要求。","",false);return}
+ const origin=cs.includes("UNASKED_AD"),other=cs.filter(c=>c!=="UNASKED_AD");
+ const p=core.screen(raw,other,db,extra,digest),name=p.host?"核对主机　"+p.host.replaceAll(".","[.]"):"";
+ const reasons=[];
+ const phrase={ACCESS:"付款或送礼与解锁联系、见面有关。",ADVANCE:"邀约提到任务返款、垫资或解冻。",PRIVATE:"可能要求私下付款或绕开平台。",SWITCH:"有更换官方入口或客服的说法。",INSTALL:"要求绕过设备安全提示安装。",ORIGIN:"来源或跳转方式可疑。",FUNNEL:"交友邀约中有外部引流线索。",CHANNEL:"有群聊、私信、直播或短信引流线索。",HANDOFF:"可能被引导到站外私聊或安装应用。",INPUT:"文案过长，未进行文字核对。请缩短后重试。"};
+ if(a.signals.length)reasons.push(a.signals.slice(0,2).map(s=>phrase[s]).join(""));
+ else if(text)reasons.push("文字未触发已知规则，可能遗漏风险。");
+ if(raw&&p.hazard)reasons.push(({INVALID:"网址格式不明确或暂不支持，无法可靠提取主机名。",OPAQUE:"可能存在短链、编码或转跳，最终去向未知。",MISLEADING_PREFIX:"已知名称后还有域名部分，可能造成误认。"})[p.hazard]);
+ if(p.decision==="HISTORY")reasons.push("精确命中历史公告或民事记录，当前情况待核实。");
+ else if(p.decision==="SUSPECTED")reasons.push("存在疑似风险线索，尚未确认诈骗。");
+ else if(p.context==="OLD_REPORT")reasons.push("命中 2016 年的一篇公开报道，付款日期与现状均未核实。");
+ else if(p.context==="PRIOR_CLAIM")reasons.push("有历史投诉线索，当前情况不明。");
+ else if(p.context==="CONTROL"||p.context==="TERMS_ONLY")reasons.push("有会员条款或主体线索，无法确认链接或收款人可信。");
+ else if(p.host)reasons.push(p.context==="ARCHIVE"?"有零散资料，无法判定。":"本地资料未精确命中。");
+ if(origin)reasons.unshift("入口来源待核实，这条提示不代表网站涉诈。");
+ if(other.length)reasons.unshift("邀约有风险，不能据此认定网站诈骗。");
+ const stop=a.level==='stop'||p.warning||Boolean(raw&&p.hazard);
+ if((origin||a.level==='caution')&&!stop){
+  show("先核实入口，别直接点开",name,reasons.join(""),"不要扫陌生码或直接安装应用。请自行从已知官方渠道核对活动。",false);
+  $("box").dataset.level="caution";$("box").focus();return;
+ }
+ show(stop?"先别打开，暂停付款":"待核实，请勿据此付款",name,reasons.join(""),stop?"请通过独立官方渠道核实。不要按邀约转账、下载应用或关闭安全保护。":"请独立核对服务条款、经营者和收款人。",stop);
+ $("box").focus();
+}
+$("invite").oninput=idle;$("host").oninput=idle;$("host").onkeydown=e=>{if(e.key==="Enter"&&!e.isComposing)run()};
+for(const k of Object.keys(checks))$(k).onchange=idle;
+$("run").onclick=run;$("clear").onclick=reset;window.onpagehide=reset;window.onpageshow=reset;
+</script></body></html>
