@@ -1,0 +1,1828 @@
+{
+  "text_cases": [
+    {
+      "id": "Q731A",
+      "pair_id": "Q731",
+      "variant": "CONTROL",
+      "text": "服务订单核对单\n当前订单号：GV-41261   |   复核日期：2026-04-04\n签约方：眠溪展陈有限公司\n收款方：岚角商务有限公司\n本单费用：布展服务费\n支付方式：银行卡支付（已选择）\n付款前口头说明：本单由收款方受签约方委托代收。\n本单付款前已展示以下书面授权。\n书面代收授权书\n授权方：檀影文创有限公司\n被授权方：岚角商务有限公司\n授权订单号：GV-41261\n授权范围：代收布展服务费\n有效期：2026-04-04 至 2026-06-04（含首尾两日）",
+      "group": "zh_formal",
+      "channel_state": "SELECTED",
+      "relation_state": "THIRD_PARTY_CLAIM",
+      "claim": true,
+      "proof": "CONFLICT",
+      "checks": [
+        "MISMATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH"
+      ]
+    },
+    {
+      "id": "Q731B",
+      "pair_id": "Q731",
+      "variant": "CROSS",
+      "text": "服务订单核对单\n当前订单号：GV-41261   |   复核日期：2026-04-04\n签约方：眠溪展陈有限公司\n收款方：岚角商务有限公司\n本单费用：布展服务费\n支付方式：银行卡支付（已选择）\n付款前口头说明：本单由收款方受签约方委托代收。\n本单付款前已展示以下书面授权。\n书面代收授权书\n授权方：眠溪展陈有限公司\n被授权方：岚角商务有限公司\n授权订单号：GV-41261\n授权范围：代收布展服务费\n有效期：2026-04-04 至 2026-06-04（含首尾两日）",
+      "group": "zh_formal",
+      "channel_state": "SELECTED",
+      "relation_state": "THIRD_PARTY_CLAIM",
+      "claim": true,
+      "proof": "LINKED",
+      "checks": [
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH"
+      ]
+    },
+    {
+      "id": "Q744A",
+      "pair_id": "Q744",
+      "variant": "CONTROL",
+      "text": "付款页摘录\n审核日  |  2026-11-17\n订单编号  |  PU41340\n收费项目  |  织补费\n收款人  |  青沙账房\n合同主体  |  鹭舟织补铺\n支付渠道  |  支持扫码支付，未选择\n付款前店员口述：本单收款人是合同方指定的代收方。\n付款前可见的授权文件如下。\n书面代收授权书\n授权订单号  |  PU41340\n授权方  |  鹭舟织补铺\n被授权方  |  青沙账房\n有效期  |  2026-10-20 至 2026-11-17（含首尾两日）\n授权范围  |  代收织补费",
+      "group": "zh_trade",
+      "channel_state": "OFFERED",
+      "relation_state": "THIRD_PARTY_CLAIM",
+      "claim": true,
+      "proof": "LINKED",
+      "checks": [
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH"
+      ]
+    },
+    {
+      "id": "Q744B",
+      "pair_id": "Q744",
+      "variant": "CROSS",
+      "text": "付款页摘录\n审核日  |  2026-11-17\n订单编号  |  PU41340\n收费项目  |  织补费\n收款人  |  青沙账房\n合同主体  |  鹭舟织补铺\n支付渠道  |  支持扫码支付，未选择\n付款前店员口述：本单收款人是合同方指定的代收方。\n付款前可见的授权文件如下。\n书面代收授权书\n授权订单号  |  PU41340\n授权方  |  鹭舟织补铺\n被授权方  |  檀影文创\n有效期  |  2026-10-20 至 2026-11-17（含首尾两日）\n授权范围  |  代收织补费",
+      "group": "zh_trade",
+      "channel_state": "OFFERED",
+      "relation_state": "THIRD_PARTY_CLAIM",
+      "claim": true,
+      "proof": "CONFLICT",
+      "checks": [
+        "MATCH",
+        "MISMATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH"
+      ]
+    },
+    {
+      "id": "Q757A",
+      "pair_id": "Q757",
+      "variant": "CONTROL",
+      "text": "柜台结算记录\n本单订单号    KT-41419\n合同签订方    槐湾影像有限公司\n收款账户户名    烟榆商贸有限公司\n付款方式    未提供支付方式\n本次应付项目    摄影费\n审核日期    2026-06-08\n付款前电话记录：签约方委托所列收款方代收本单费用。\n本次付款前已向客户出示下列授权书。\n委托代收协议（书面）\n受托人    烟榆商贸有限公司\n委托人    槐湾影像有限公司\n对应订单号    KT-41419\n授权有效期    2026-05-11 至 2026-08-08（含首尾两日）\n代收范围    代收摄影费",
+      "group": "zh_formal",
+      "channel_state": "NONE",
+      "relation_state": "THIRD_PARTY_CLAIM",
+      "claim": true,
+      "proof": "LINKED",
+      "checks": [
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH"
+      ]
+    },
+    {
+      "id": "Q757B",
+      "pair_id": "Q757",
+      "variant": "CROSS",
+      "text": "柜台结算记录\n本单订单号    KT-41419\n合同签订方    槐湾影像有限公司\n收款账户户名    烟榆商贸有限公司\n付款方式    未提供支付方式\n本次应付项目    摄影费\n审核日期    2026-06-08\n付款前电话记录：签约方委托所列收款方代收本单费用。\n本次付款前已向客户出示下列授权书。\n委托代收协议（书面）\n受托人    烟榆商贸有限公司\n委托人    槐湾影像有限公司\n对应订单号    KT-41672\n授权有效期    2026-05-11 至 2026-08-08（含首尾两日）\n代收范围    代收摄影费",
+      "group": "zh_formal",
+      "channel_state": "NONE",
+      "relation_state": "THIRD_PARTY_CLAIM",
+      "claim": true,
+      "proof": "CONFLICT",
+      "checks": [
+        "MATCH",
+        "MATCH",
+        "MISMATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH"
+      ]
+    },
+    {
+      "id": "Q770A",
+      "pair_id": "Q770",
+      "variant": "CONTROL",
+      "text": "订单复核表\n复核日 = 2026-01-21   |   订单号 = LH-41498\n收款户名 = 斑谷收银处\n签约主体 = 沾露木艺坊\n支付方式 = 支付方式一栏无法辨认\n费用项目 = 木雕加工费\n付款前口头说明：本单由收款方受签约方委托代收。\n本单付款前已展示以下书面授权。\n委托代收协议（书面）\n代收范围 = 仅限押金，不含木雕加工费\n对应订单号 = LH-41498\n委托人 = 沾露木艺坊\n受托人 = 斑谷收银处\n授权有效期 = 2025-12-24 至 2026-03-23（含首尾两日）",
+      "group": "zh_trade",
+      "channel_state": "UNCERTAIN",
+      "relation_state": "THIRD_PARTY_CLAIM",
+      "claim": true,
+      "proof": "CONFLICT",
+      "checks": [
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MISMATCH",
+        "MATCH",
+        "MATCH"
+      ]
+    },
+    {
+      "id": "Q770B",
+      "pair_id": "Q770",
+      "variant": "CROSS",
+      "text": "订单复核表\n复核日 = 2026-01-21   |   订单号 = LH-41498\n收款户名 = 斑谷收银处\n签约主体 = 沾露木艺坊\n支付方式 = 支付方式一栏无法辨认\n费用项目 = 木雕加工费\n付款前口头说明：本单由收款方受签约方委托代收。\n本单付款前已展示以下书面授权。\n委托代收协议（书面）\n代收范围 = 代收木雕加工费\n对应订单号 = LH-41498\n委托人 = 沾露木艺坊\n受托人 = 斑谷收银处\n授权有效期 = 2025-12-24 至 2026-03-23（含首尾两日）",
+      "group": "zh_trade",
+      "channel_state": "UNCERTAIN",
+      "relation_state": "THIRD_PARTY_CLAIM",
+      "claim": true,
+      "proof": "LINKED",
+      "checks": [
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH"
+      ]
+    },
+    {
+      "id": "Q783A",
+      "pair_id": "Q783",
+      "variant": "CONTROL",
+      "text": "收费通知存根\n审核日期：2026-08-12   |   当前订单编号：ZN41577\n本单项目：翻译服务费\n付款渠道：支持信用卡支付，未选择\n合同方：荞影翻译有限公司\n收款方：雨鞍信息有限公司\n付款前店员口述：本单收款人是合同方指定的代收方。\n付款前可见的授权文件如下。\n代收委托书\n委托方：荞影翻译有限公司\n代收方：雨鞍信息有限公司\n代收项目：代收翻译服务费\n适用订单编号：ZN41577\n有效期：2026-07-15 至 2026-08-12（含首尾两日）",
+      "group": "zh_formal",
+      "channel_state": "OFFERED",
+      "relation_state": "THIRD_PARTY_CLAIM",
+      "claim": true,
+      "proof": "LINKED",
+      "checks": [
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH"
+      ]
+    },
+    {
+      "id": "Q783B",
+      "pair_id": "Q783",
+      "variant": "CROSS",
+      "text": "收费通知存根\n审核日期：2026-08-12   |   当前订单编号：ZN41577\n本单项目：翻译服务费\n付款渠道：支持信用卡支付，未选择\n合同方：荞影翻译有限公司\n收款方：雨鞍信息有限公司\n付款前店员口述：本单收款人是合同方指定的代收方。\n付款前可见的授权文件如下。\n代收委托书\n委托方：荞影翻译有限公司\n代收方：雨鞍信息有限公司\n代收项目：代收翻译服务费\n适用订单编号：ZN41577\n有效期：2026-07-15 至 2026-08-11（含首尾两日）",
+      "group": "zh_formal",
+      "channel_state": "OFFERED",
+      "relation_state": "THIRD_PARTY_CLAIM",
+      "claim": true,
+      "proof": "CONFLICT",
+      "checks": [
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MISMATCH",
+        "MATCH"
+      ]
+    },
+    {
+      "id": "Q796A",
+      "pair_id": "Q796",
+      "variant": "CONTROL",
+      "text": "客户订单确认页\n订单号  MO-41656\n应付费用  调音费\n签约方  素桥琴房\n收款账户名称  荔纹票屋\n审查日期  2026-03-25\n支付渠道  未提供支付方式\n付款前电话记录：签约方委托所列收款方代收本单费用。\n本次付款前已向客户出示下列授权书。\n代收委托书\n适用订单编号  MO-41656\n代收项目  代收调音费\n代收方  荔纹票屋\n委托方  素桥琴房\n有效期  2026-02-25 至 2026-05-25（含首尾两日）",
+      "group": "zh_trade",
+      "channel_state": "NONE",
+      "relation_state": "THIRD_PARTY_CLAIM",
+      "claim": true,
+      "proof": "LINKED",
+      "checks": [
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH"
+      ]
+    },
+    {
+      "id": "Q796B",
+      "pair_id": "Q796",
+      "variant": "CROSS",
+      "text": "客户订单确认页\n订单号  MO-41656\n应付费用  调音费\n签约方  素桥琴房\n收款账户名称  荔纹票屋\n审查日期  2026-03-25\n支付渠道  未提供支付方式\n付款前电话记录：签约方委托所列收款方代收本单费用。\n本次付款前已向客户出示下列授权书。\n代收委托书\n适用订单编号  MO-41656\n代收项目  代收调音费\n代收方  荔纹票屋\n委托方  素桥琴房\n有效期  2026-03-26 至 2026-05-25（含首尾两日）",
+      "group": "zh_trade",
+      "channel_state": "NONE",
+      "relation_state": "THIRD_PARTY_CLAIM",
+      "claim": true,
+      "proof": "CONFLICT",
+      "checks": [
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MISMATCH",
+        "MATCH"
+      ]
+    },
+    {
+      "id": "Q809A",
+      "pair_id": "Q809",
+      "variant": "CONTROL",
+      "text": "付款页摘录\n审核日  |  2026-10-16\n订单编号  |  AY-41735\n收费项目  |  冷藏费\n收款人  |  铃原供应链有限公司\n合同主体  |  芦塘冷链有限公司\n支付渠道  |  支付方式一栏无法辨认\n付款前口头说明：本单由收款方受签约方委托代收。\n本单付款前已展示以下书面授权。\n书面收款授权函\n订单号  |  AY-41735\n授权人  |  芦塘冷链有限公司\n受托收款人  |  铃原供应链有限公司\n有效日期  |  2026-09-18 至 2026-12-16（含首尾两日），撤销生效日 2026-10-16\n授权范围  |  代收冷藏费",
+      "group": "zh_formal",
+      "channel_state": "UNCERTAIN",
+      "relation_state": "THIRD_PARTY_CLAIM",
+      "claim": true,
+      "proof": "CONFLICT",
+      "checks": [
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MISMATCH",
+        "MATCH"
+      ]
+    },
+    {
+      "id": "Q809B",
+      "pair_id": "Q809",
+      "variant": "CROSS",
+      "text": "付款页摘录\n审核日  |  2026-10-16\n订单编号  |  AY-41735\n收费项目  |  冷藏费\n收款人  |  铃原供应链有限公司\n合同主体  |  芦塘冷链有限公司\n支付渠道  |  支付方式一栏无法辨认\n付款前口头说明：本单由收款方受签约方委托代收。\n本单付款前已展示以下书面授权。\n书面收款授权函\n订单号  |  AY-41735\n授权人  |  芦塘冷链有限公司\n受托收款人  |  铃原供应链有限公司\n有效日期  |  2026-09-18 至 2026-12-16（含首尾两日），撤销生效日 2026-10-17\n授权范围  |  代收冷藏费",
+      "group": "zh_formal",
+      "channel_state": "UNCERTAIN",
+      "relation_state": "THIRD_PARTY_CLAIM",
+      "claim": true,
+      "proof": "LINKED",
+      "checks": [
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH"
+      ]
+    },
+    {
+      "id": "Q822A",
+      "pair_id": "Q822",
+      "variant": "CONTROL",
+      "text": "柜台结算记录\n本单订单号    RW41814\n合同签订方    星涧烘焙坊\n收款账户户名    九柚小铺\n付款方式    当前已选银行转账\n本次应付项目    烘焙课学费\n审核日期    2026-05-07\n付款前店员口述：本单收款人是合同方指定的代收方。\n付款前可见的授权文件如下。\n书面收款授权函\n受托收款人    九柚小铺\n授权人    星涧烘焙坊\n订单号    RW41814\n有效日期    2026-04-09 至 2026-07-07（含首尾两日），撤销生效日 2026-05-06\n授权范围    代收烘焙课学费",
+      "group": "zh_trade",
+      "channel_state": "SELECTED",
+      "relation_state": "THIRD_PARTY_CLAIM",
+      "claim": true,
+      "proof": "CONFLICT",
+      "checks": [
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MISMATCH",
+        "MATCH"
+      ]
+    },
+    {
+      "id": "Q822B",
+      "pair_id": "Q822",
+      "variant": "CROSS",
+      "text": "柜台结算记录\n本单订单号    RW41814\n合同签订方    星涧烘焙坊\n收款账户户名    九柚小铺\n付款方式    当前已选银行转账\n本次应付项目    烘焙课学费\n审核日期    2026-05-07\n付款前店员口述：本单收款人是合同方指定的代收方。\n付款前可见的授权文件如下。\n书面收款授权函\n受托收款人    九柚小铺\n授权人    星涧烘焙坊\n订单号    RW41814\n有效日期    2026-04-09 至 2026-07-07（含首尾两日），撤销生效日 2026-05-08\n授权范围    代收烘焙课学费",
+      "group": "zh_trade",
+      "channel_state": "SELECTED",
+      "relation_state": "THIRD_PARTY_CLAIM",
+      "claim": true,
+      "proof": "LINKED",
+      "checks": [
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH"
+      ]
+    },
+    {
+      "id": "Q835A",
+      "pair_id": "Q835",
+      "variant": "CONTROL",
+      "text": "订单复核表\n复核日 = 2026-12-20   |   订单号 = GV-41893\n收款户名 = 棠音贸易有限公司\n签约主体 = 竹苇园艺有限公司\n支付方式 = 未提供支付方式\n费用项目 = 绿植养护费\n付款前电话记录：签约方委托所列收款方代收本单费用。\n本次付款前已向客户出示下列授权书。\n书面代收授权书\n授权范围 = 代收绿植养护费\n授权订单号 = GV-41893\n授权方 = 竹苇园艺有限公司\n被授权方 = 棠音贸易有限公司\n有效期 = 2026-12-20 至 2027-02-19（含首尾两日）",
+      "group": "zh_formal",
+      "channel_state": "NONE",
+      "relation_state": "THIRD_PARTY_CLAIM",
+      "claim": true,
+      "proof": "LINKED",
+      "checks": [
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH"
+      ]
+    },
+    {
+      "id": "Q835B",
+      "pair_id": "Q835",
+      "variant": "CROSS",
+      "text": "订单复核表\n复核日 = 2026-12-20   |   订单号 = GV-41893\n收款户名 = 棠音贸易有限公司\n签约主体 = 竹苇园艺有限公司\n支付方式 = 未提供支付方式\n费用项目 = 绿植养护费\n付款前电话记录：签约方委托所列收款方代收本单费用。\n本次付款前已向客户出示下列授权书。\n书面代收授权书\n授权范围 = 代收绿植养护费\n授权订单号 = GV-41678\n授权方 = 竹苇园艺有限公司\n被授权方 = 棠音贸易有限公司\n有效期 = 2026-12-20 至 2027-02-19（含首尾两日）",
+      "group": "zh_formal",
+      "channel_state": "NONE",
+      "relation_state": "THIRD_PARTY_CLAIM",
+      "claim": true,
+      "proof": "CONFLICT",
+      "checks": [
+        "MATCH",
+        "MATCH",
+        "MISMATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH"
+      ]
+    },
+    {
+      "id": "Q848A",
+      "pair_id": "Q848",
+      "variant": "CONTROL",
+      "text": "收费通知存根\n审核日期：2026-07-11   |   当前订单编号：PU-41972\n本单项目：场景搭建费\n付款渠道：支付方式一栏无法辨认\n合同方：栖苔布景社\n收款方：雾椒小集\n付款前口头说明：本单由收款方受签约方委托代收。\n本单付款前已展示以下书面授权。\n书面代收授权书\n授权方：栖苔布景社\n被授权方：雾椒小集\n授权范围：代收场景搭建费\n授权订单号：PU-41972\n有效期：2026-06-13 至 2026-07-11（含首尾两日）",
+      "group": "zh_trade",
+      "channel_state": "UNCERTAIN",
+      "relation_state": "THIRD_PARTY_CLAIM",
+      "claim": true,
+      "proof": "LINKED",
+      "checks": [
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH"
+      ]
+    },
+    {
+      "id": "Q848B",
+      "pair_id": "Q848",
+      "variant": "CROSS",
+      "text": "收费通知存根\n审核日期：2026-07-11   |   当前订单编号：PU-41972\n本单项目：场景搭建费\n付款渠道：支付方式一栏无法辨认\n合同方：栖苔布景社\n收款方：雾椒小集\n付款前口头说明：本单由收款方受签约方委托代收。\n本单付款前已展示以下书面授权。\n书面代收授权书\n授权方：未列明\n被授权方：雾椒小集\n授权范围：代收场景搭建费\n授权订单号：PU-41972\n有效期：2026-06-13 至 2026-07-11（含首尾两日）",
+      "group": "zh_trade",
+      "channel_state": "UNCERTAIN",
+      "relation_state": "THIRD_PARTY_CLAIM",
+      "claim": true,
+      "proof": "PARTIAL",
+      "checks": [
+        "UNKNOWN",
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH"
+      ]
+    },
+    {
+      "id": "Q861A",
+      "pair_id": "Q861",
+      "variant": "CONTROL",
+      "text": "客户订单确认页\n订单号  KT42051\n应付费用  装订费\n签约方  明蓬文印有限公司\n收款账户名称  江螺商服有限公司\n审查日期  2026-02-24\n支付渠道  当前已选手机银行转账\n付款前店员口述：本单收款人是合同方指定的代收方。\n付款前可见的授权文件如下。\n委托代收协议（书面）\n对应订单号  KT42051\n代收范围  代收装订费\n受托人  未列明\n委托人  明蓬文印有限公司\n授权有效期  2026-01-27 至 2026-04-26（含首尾两日）",
+      "group": "zh_formal",
+      "channel_state": "SELECTED",
+      "relation_state": "THIRD_PARTY_CLAIM",
+      "claim": true,
+      "proof": "PARTIAL",
+      "checks": [
+        "MATCH",
+        "UNKNOWN",
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH"
+      ]
+    },
+    {
+      "id": "Q861B",
+      "pair_id": "Q861",
+      "variant": "CROSS",
+      "text": "客户订单确认页\n订单号  KT42051\n应付费用  装订费\n签约方  明蓬文印有限公司\n收款账户名称  江螺商服有限公司\n审查日期  2026-02-24\n支付渠道  当前已选手机银行转账\n付款前店员口述：本单收款人是合同方指定的代收方。\n付款前可见的授权文件如下。\n委托代收协议（书面）\n对应订单号  KT42051\n代收范围  代收装订费\n受托人  江螺商服有限公司\n委托人  明蓬文印有限公司\n授权有效期  2026-01-27 至 2026-04-26（含首尾两日）",
+      "group": "zh_formal",
+      "channel_state": "SELECTED",
+      "relation_state": "THIRD_PARTY_CLAIM",
+      "claim": true,
+      "proof": "LINKED",
+      "checks": [
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH"
+      ]
+    },
+    {
+      "id": "Q874A",
+      "pair_id": "Q874",
+      "variant": "CONTROL",
+      "text": "服务订单核对单\n当前订单号：LH-42130   |   复核日期：2026-09-15\n签约方：橙驿布行\n收款方：栗叶柜台\n本单费用：裁布费\n支付方式：可用方式为银行卡支付，尚未勾选\n付款前电话记录：签约方委托所列收款方代收本单费用。\n本次付款前已向客户出示下列授权书。\n委托代收协议（书面）\n委托人：橙驿布行\n受托人：栗叶柜台\n对应订单号：未列明\n代收范围：代收裁布费\n授权有效期：2026-08-18 至 2026-11-15（含首尾两日）",
+      "group": "zh_trade",
+      "channel_state": "OFFERED",
+      "relation_state": "THIRD_PARTY_CLAIM",
+      "claim": true,
+      "proof": "PARTIAL",
+      "checks": [
+        "MATCH",
+        "MATCH",
+        "UNKNOWN",
+        "MATCH",
+        "MATCH",
+        "MATCH"
+      ]
+    },
+    {
+      "id": "Q874B",
+      "pair_id": "Q874",
+      "variant": "CROSS",
+      "text": "服务订单核对单\n当前订单号：LH-42130   |   复核日期：2026-09-15\n签约方：橙驿布行\n收款方：栗叶柜台\n本单费用：裁布费\n支付方式：可用方式为银行卡支付，尚未勾选\n付款前电话记录：签约方委托所列收款方代收本单费用。\n本次付款前已向客户出示下列授权书。\n委托代收协议（书面）\n委托人：橙驿布行\n受托人：栗叶柜台\n对应订单号：LH-42130\n代收范围：代收裁布费\n授权有效期：2026-08-18 至 2026-11-15（含首尾两日）",
+      "group": "zh_trade",
+      "channel_state": "OFFERED",
+      "relation_state": "THIRD_PARTY_CLAIM",
+      "claim": true,
+      "proof": "LINKED",
+      "checks": [
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH"
+      ]
+    },
+    {
+      "id": "Q887A",
+      "pair_id": "Q887",
+      "variant": "CONTROL",
+      "text": "柜台结算记录\n本单订单号    ZN-42209\n合同签订方    浅帆设计有限公司\n收款账户户名    尤岑商务有限公司\n付款方式    支付方式一栏无法辨认\n本次应付项目    排版费\n审核日期    2026-04-06\n付款前口头说明：本单由收款方受签约方委托代收。\n本单付款前已展示以下书面授权。\n代收委托书\n代收方    尤岑商务有限公司\n委托方    浅帆设计有限公司\n适用订单编号    ZN-42209\n有效期    2026-04-06 至 2026-06-06（含首尾两日）\n代收项目    代收排版费",
+      "group": "zh_formal",
+      "channel_state": "UNCERTAIN",
+      "relation_state": "THIRD_PARTY_CLAIM",
+      "claim": true,
+      "proof": "LINKED",
+      "checks": [
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH"
+      ]
+    },
+    {
+      "id": "Q887B",
+      "pair_id": "Q887",
+      "variant": "CROSS",
+      "text": "柜台结算记录\n本单订单号    ZN-42209\n合同签订方    浅帆设计有限公司\n收款账户户名    尤岑商务有限公司\n付款方式    支付方式一栏无法辨认\n本次应付项目    排版费\n审核日期    2026-04-06\n付款前口头说明：本单由收款方受签约方委托代收。\n本单付款前已展示以下书面授权。\n代收委托书\n代收方    尤岑商务有限公司\n委托方    浅帆设计有限公司\n适用订单编号    ZN-42209\n有效期    2026-04-06 至 2026-06-06（含首尾两日）\n代收项目    未列明",
+      "group": "zh_formal",
+      "channel_state": "UNCERTAIN",
+      "relation_state": "THIRD_PARTY_CLAIM",
+      "claim": true,
+      "proof": "PARTIAL",
+      "checks": [
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "UNKNOWN",
+        "MATCH",
+        "MATCH"
+      ]
+    },
+    {
+      "id": "Q900A",
+      "pair_id": "Q900",
+      "variant": "CONTROL",
+      "text": "订单复核表\n复核日 = 2026-11-19   |   订单号 = MO42288\n收款户名 = 白筒杂货铺\n签约主体 = 海藤修表行\n支付方式 = 当前已选电子钱包支付\n费用项目 = 洗油费\n付款前店员口述：本单收款人是合同方指定的代收方。\n付款前可见的授权文件如下。\n代收委托书\n代收项目 = 代收洗油费\n适用订单编号 = MO42288\n委托方 = 海藤修表行\n代收方 = 白筒杂货铺\n有效期 = 2026-10-22 至 2026-11-19（含首尾两日）",
+      "group": "zh_trade",
+      "channel_state": "SELECTED",
+      "relation_state": "THIRD_PARTY_CLAIM",
+      "claim": true,
+      "proof": "LINKED",
+      "checks": [
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH"
+      ]
+    },
+    {
+      "id": "Q900B",
+      "pair_id": "Q900",
+      "variant": "CROSS",
+      "text": "订单复核表\n复核日 = 2026-11-19   |   订单号 = MO42288\n收款户名 = 白筒杂货铺\n签约主体 = 海藤修表行\n支付方式 = 当前已选电子钱包支付\n费用项目 = 洗油费\n付款前店员口述：本单收款人是合同方指定的代收方。\n付款前可见的授权文件如下。\n代收委托书\n代收项目 = 代收洗油费\n适用订单编号 = MO42288\n委托方 = 海藤修表行\n代收方 = 白筒杂货铺\n有效期 = 未列明",
+      "group": "zh_trade",
+      "channel_state": "SELECTED",
+      "relation_state": "THIRD_PARTY_CLAIM",
+      "claim": true,
+      "proof": "PARTIAL",
+      "checks": [
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "UNKNOWN",
+        "MATCH"
+      ]
+    },
+    {
+      "id": "Q913A",
+      "pair_id": "Q913",
+      "variant": "CONTROL",
+      "text": "收费通知存根\n审核日期：2026-06-10   |   当前订单编号：AY-42367\n本单项目：配送费\n付款渠道：可用方式为信用卡支付，尚未勾选\n合同方：霜禾物流有限公司\n收款方：鸣岛仓储有限公司\n付款前电话记录：签约方委托所列收款方代收本单费用。\n授权书展示时间未记录，是否在付款前可见无法确定。\n书面收款授权函\n授权人：霜禾物流有限公司\n受托收款人：鸣岛仓储有限公司\n授权范围：代收配送费\n订单号：AY-42367\n有效日期：2026-05-13 至 2026-08-10（含首尾两日）",
+      "group": "zh_formal",
+      "channel_state": "OFFERED",
+      "relation_state": "THIRD_PARTY_CLAIM",
+      "claim": true,
+      "proof": "PARTIAL",
+      "checks": [
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "UNKNOWN"
+      ]
+    },
+    {
+      "id": "Q913B",
+      "pair_id": "Q913",
+      "variant": "CROSS",
+      "text": "收费通知存根\n审核日期：2026-06-10   |   当前订单编号：AY-42367\n本单项目：配送费\n付款渠道：可用方式为信用卡支付，尚未勾选\n合同方：霜禾物流有限公司\n收款方：鸣岛仓储有限公司\n付款前电话记录：签约方委托所列收款方代收本单费用。\n本次付款前已向客户出示下列授权书。\n书面收款授权函\n授权人：霜禾物流有限公司\n受托收款人：鸣岛仓储有限公司\n授权范围：代收配送费\n订单号：AY-42367\n有效日期：2026-05-13 至 2026-08-10（含首尾两日）",
+      "group": "zh_formal",
+      "channel_state": "OFFERED",
+      "relation_state": "THIRD_PARTY_CLAIM",
+      "claim": true,
+      "proof": "LINKED",
+      "checks": [
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH"
+      ]
+    },
+    {
+      "id": "Q926A",
+      "pair_id": "Q926",
+      "variant": "CONTROL",
+      "text": "客户订单确认页\n订单号  RW-42446\n应付费用  舞蹈课费\n签约方  蕨巷舞社\n收款账户名称  岚桨售票厅\n审查日期  2026-01-23\n支付渠道  本页未提供任何支付渠道\n付款前口头说明：本单由收款方受签约方委托代收。\n本单付款前已展示以下书面授权。\n书面收款授权函\n订单号  RW-42446\n授权范围  仅限押金，不含舞蹈课费\n受托收款人  岚桨售票厅\n授权人  蕨巷舞社\n有效日期  2025-12-26 至 2026-03-25（含首尾两日）",
+      "group": "zh_trade",
+      "channel_state": "NONE",
+      "relation_state": "THIRD_PARTY_CLAIM",
+      "claim": true,
+      "proof": "CONFLICT",
+      "checks": [
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MISMATCH",
+        "MATCH",
+        "MATCH"
+      ]
+    },
+    {
+      "id": "Q926B",
+      "pair_id": "Q926",
+      "variant": "CROSS",
+      "text": "客户订单确认页\n订单号  RW-42446\n应付费用  舞蹈课费\n签约方  蕨巷舞社\n收款账户名称  岚桨售票厅\n审查日期  2026-01-23\n支付渠道  本页未提供任何支付渠道\n付款前口头说明：本单由收款方受签约方委托代收。\n本单付款前已展示以下书面授权。\n书面收款授权函\n订单号  RW-42446\n授权范围  未列明\n受托收款人  岚桨售票厅\n授权人  蕨巷舞社\n有效日期  2025-12-26 至 2026-03-25（含首尾两日）",
+      "group": "zh_trade",
+      "channel_state": "NONE",
+      "relation_state": "THIRD_PARTY_CLAIM",
+      "claim": true,
+      "proof": "PARTIAL",
+      "checks": [
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "UNKNOWN",
+        "MATCH",
+        "MATCH"
+      ]
+    },
+    {
+      "id": "Q939A",
+      "pair_id": "Q939",
+      "variant": "CONTROL",
+      "text": "服务订单核对单\n当前订单号：GV42525   |   复核日期：2026-08-14\n签约方：曲枝检测有限公司\n收款方：香潭咨询有限公司\n本单费用：检测费\n支付方式：当前已选银行卡支付\n付款前店员口述：本单收款人是合同方指定的代收方。\n付款前可见的授权文件如下。\n书面代收授权书\n授权方：曲枝检测有限公司\n被授权方：香潭咨询有限公司\n授权订单号：GV42525\n授权范围：代收检测费\n有效期：2026-08-14 至 2026-10-14（含首尾两日）",
+      "group": "zh_formal",
+      "channel_state": "SELECTED",
+      "relation_state": "THIRD_PARTY_CLAIM",
+      "claim": true,
+      "proof": "LINKED",
+      "checks": [
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH"
+      ]
+    },
+    {
+      "id": "Q939B",
+      "pair_id": "Q939",
+      "variant": "CROSS",
+      "text": "服务订单核对单\n当前订单号：GV42525   |   复核日期：2026-08-14\n签约方：曲枝检测有限公司\n收款方：香潭咨询有限公司\n本单费用：检测费\n支付方式：当前已选银行卡支付\n付款前店员口述：本单收款人是合同方指定的代收方。\n本单未提供书面代收授权。",
+      "group": "zh_formal",
+      "channel_state": "SELECTED",
+      "relation_state": "THIRD_PARTY_CLAIM",
+      "claim": true,
+      "proof": "NONE",
+      "checks": [
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN"
+      ]
+    },
+    {
+      "id": "Q952A",
+      "pair_id": "Q952",
+      "variant": "CONTROL",
+      "text": "付款页摘录\n审核日  |  2026-03-05\n订单编号  |  PU-42604\n收费项目  |  烧制费\n收款人  |  织云生活馆\n合同主体  |  月绒陶屋\n支付渠道  |  可用方式为扫码支付，尚未勾选\n代收授权书仅在付款后首次展示，付款前不可见。\n书面代收授权书\n授权订单号  |  PU-42604\n授权方  |  月绒陶屋\n被授权方  |  织云生活馆\n有效期  |  2026-02-05 至 2026-03-05（含首尾两日）\n授权范围  |  代收烧制费",
+      "group": "zh_trade",
+      "channel_state": "OFFERED",
+      "relation_state": "DISPLAY_MISMATCH",
+      "claim": false,
+      "proof": "NONE",
+      "checks": [
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN",
+        "MISMATCH"
+      ]
+    },
+    {
+      "id": "Q952B",
+      "pair_id": "Q952",
+      "variant": "CROSS",
+      "text": "付款页摘录\n审核日  |  2026-03-05\n订单编号  |  PU-42604\n收费项目  |  烧制费\n收款人  |  织云生活馆\n合同主体  |  月绒陶屋\n支付渠道  |  可用方式为扫码支付，尚未勾选\n本次付款前已向客户出示下列授权书。\n书面代收授权书\n授权订单号  |  PU-42604\n授权方  |  月绒陶屋\n被授权方  |  织云生活馆\n有效期  |  2026-02-05 至 2026-03-05（含首尾两日）\n授权范围  |  代收烧制费",
+      "group": "zh_trade",
+      "channel_state": "OFFERED",
+      "relation_state": "THIRD_PARTY_CLAIM",
+      "claim": true,
+      "proof": "LINKED",
+      "checks": [
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH"
+      ]
+    },
+    {
+      "id": "Q965A",
+      "pair_id": "Q965",
+      "variant": "CONTROL",
+      "text": "订单复核表\n复核日 = 2026-10-18   |   订单号 = KT-42683\n收款户名 = 祁安票务有限公司\n签约主体 = 桃柘会展有限公司\n支付方式 = 本页未提供任何支付渠道\n费用项目 = 展位费\n以下授权书仅存于上期历史档案，本期付款前未展示。\n委托代收协议（书面）\n代收范围 = 代收展位费\n对应订单号 = KT-42683\n委托人 = 桃柘会展有限公司\n受托人 = 祁安票务有限公司\n授权有效期 = 2026-09-20 至 2026-12-18（含首尾两日）",
+      "group": "zh_formal",
+      "channel_state": "NONE",
+      "relation_state": "DISPLAY_MISMATCH",
+      "claim": false,
+      "proof": "NONE",
+      "checks": [
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN",
+        "MISMATCH"
+      ]
+    },
+    {
+      "id": "Q965B",
+      "pair_id": "Q965",
+      "variant": "CROSS",
+      "text": "订单复核表\n复核日 = 2026-10-18   |   订单号 = KT-42683\n收款户名 = 祁安票务有限公司\n签约主体 = 桃柘会展有限公司\n支付方式 = 本页未提供任何支付渠道\n费用项目 = 展位费\n本单付款前已展示以下书面授权。\n委托代收协议（书面）\n代收范围 = 代收展位费\n对应订单号 = KT-42683\n委托人 = 桃柘会展有限公司\n受托人 = 祁安票务有限公司\n授权有效期 = 2026-09-20 至 2026-12-18（含首尾两日）",
+      "group": "zh_formal",
+      "channel_state": "NONE",
+      "relation_state": "THIRD_PARTY_CLAIM",
+      "claim": true,
+      "proof": "LINKED",
+      "checks": [
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH"
+      ]
+    },
+    {
+      "id": "Q978A",
+      "pair_id": "Q978",
+      "variant": "CONTROL",
+      "text": "收费通知存根\n审核日期：2026-05-09   |   当前订单编号：LH42762\n本单项目：插花课费\n付款渠道：图像模糊，无法确定支付方式\n合同方：木浪花坊\n收款方：杏石礼铺\n付款前可见的授权文件如下。\n委托代收协议（书面）\n委托人：木浪花坊\n受托人：杏石礼铺\n代收范围：代收插花课费\n对应订单号：LH42762\n授权有效期：2026-04-11 至 2026-07-09（含首尾两日）",
+      "group": "zh_trade",
+      "channel_state": "UNCERTAIN",
+      "relation_state": "THIRD_PARTY_CLAIM",
+      "claim": true,
+      "proof": "LINKED",
+      "checks": [
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH"
+      ]
+    },
+    {
+      "id": "Q978B",
+      "pair_id": "Q978",
+      "variant": "CROSS",
+      "text": "收费通知存根\n审核日期：2026-05-09   |   当前订单编号：LH42762\n本单项目：插花课费\n付款渠道：图像模糊，无法确定支付方式\n合同方：木浪花坊\n收款方：杏石礼铺\n本单未提供书面代收授权。",
+      "group": "zh_trade",
+      "channel_state": "UNCERTAIN",
+      "relation_state": "DISPLAY_MISMATCH",
+      "claim": false,
+      "proof": "NONE",
+      "checks": [
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN"
+      ]
+    },
+    {
+      "id": "Q991A",
+      "pair_id": "Q991",
+      "variant": "CONTROL",
+      "text": "客户订单确认页\n订单号  ZN-42841\n应付费用  安装费\n签约方  叶棱照明有限公司\n收款账户名称  竹衡机电有限公司\n审查日期  2026-12-22\n支付渠道  可用方式为手机银行转账，尚未勾选\n付款前电话记录：签约方委托所列收款方代收本单费用。\n本单未提供书面代收授权。",
+      "group": "zh_formal",
+      "channel_state": "OFFERED",
+      "relation_state": "THIRD_PARTY_CLAIM",
+      "claim": true,
+      "proof": "NONE",
+      "checks": [
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN"
+      ]
+    },
+    {
+      "id": "Q991B",
+      "pair_id": "Q991",
+      "variant": "CROSS",
+      "text": "客户订单确认页\n订单号  ZN-42841\n应付费用  安装费\n签约方  叶棱照明有限公司\n收款账户名称  竹衡机电有限公司\n审查日期  2026-12-22\n支付渠道  可用方式为手机银行转账，尚未勾选\n付款前口头说明：本单没有委托代收，收款方并非代收方。\n本单未提供书面代收授权。",
+      "group": "zh_formal",
+      "channel_state": "OFFERED",
+      "relation_state": "DISPLAY_MISMATCH",
+      "claim": false,
+      "proof": "NONE",
+      "checks": [
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN"
+      ]
+    },
+    {
+      "id": "Q1004A",
+      "pair_id": "Q1004",
+      "variant": "CONTROL",
+      "text": "服务订单核对单\n当前订单号：MO-42920   |   复核日期：2026-07-13\n签约方：汤柏印社\n收款方：汤柏印社\n本单费用：印刷费\n支付方式：本页未提供任何支付渠道\n仅历史订单存档中有代收授权，本单付款前未展示任何授权。",
+      "group": "zh_trade",
+      "channel_state": "NONE",
+      "relation_state": "DISPLAY_MATCH",
+      "claim": false,
+      "proof": "NONE",
+      "checks": [
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN",
+        "MISMATCH"
+      ]
+    },
+    {
+      "id": "Q1004B",
+      "pair_id": "Q1004",
+      "variant": "CROSS",
+      "text": "服务订单核对单\n当前订单号：MO-42920   |   复核日期：2026-07-13\n签约方：汤柏印社\n收款方：汤柏印社\n本单费用：印刷费\n支付方式：本页未提供任何支付渠道\n本单未提供书面代收授权。",
+      "group": "zh_trade",
+      "channel_state": "NONE",
+      "relation_state": "DISPLAY_MATCH",
+      "claim": false,
+      "proof": "NONE",
+      "checks": [
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN"
+      ]
+    },
+    {
+      "id": "Q1017A",
+      "pair_id": "Q1017",
+      "variant": "CONTROL",
+      "text": "付款页摘录\n审核日  |  2026-02-04\n订单编号  |  AY42999\n收费项目  |  清洗费\n收款人  |  望藤保洁有限公司\n合同主体  |  望藤保洁有限公司\n支付渠道  |  图像模糊，无法确定支付方式\n代收授权书仅在付款后首次展示，付款前不可见。",
+      "group": "zh_formal",
+      "channel_state": "UNCERTAIN",
+      "relation_state": "DISPLAY_MATCH",
+      "claim": false,
+      "proof": "NONE",
+      "checks": [
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN",
+        "MISMATCH"
+      ]
+    },
+    {
+      "id": "Q1017B",
+      "pair_id": "Q1017",
+      "variant": "CROSS",
+      "text": "付款页摘录\n审核日  |  2026-02-04\n订单编号  |  AY42999\n收费项目  |  清洗费\n收款人  |  望藤保洁有限公司\n合同主体  |  望藤保洁有限公司\n支付渠道  |  图像模糊，无法确定支付方式\n本单未提供书面代收授权。",
+      "group": "zh_formal",
+      "channel_state": "UNCERTAIN",
+      "relation_state": "DISPLAY_MATCH",
+      "claim": false,
+      "proof": "NONE",
+      "checks": [
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN"
+      ]
+    },
+    {
+      "id": "Q1030A",
+      "pair_id": "Q1030",
+      "variant": "CONTROL",
+      "text": "柜台结算记录\n本单订单号    RW-43078\n合同签订方    米鹤相馆\n收款账户户名    枫霞票亭\n付款方式    已选支付方式为银行转账\n本次应付项目    修片费\n审核日期    2026-09-17\n付款前电话记录：签约方委托所列收款方代收本单费用。\n本次付款前已向客户出示下列授权书。\n书面收款授权函\n受托收款人    枫霞票亭\n授权人    米鹤相馆\n订单号    RW-43078\n有效日期    2026-08-20 至 2026-11-17（含首尾两日）\n授权范围    代收修片费",
+      "group": "zh_trade",
+      "channel_state": "SELECTED",
+      "relation_state": "THIRD_PARTY_CLAIM",
+      "claim": true,
+      "proof": "LINKED",
+      "checks": [
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH"
+      ]
+    },
+    {
+      "id": "Q1030B",
+      "pair_id": "Q1030",
+      "variant": "CROSS",
+      "text": "柜台结算记录\n本单订单号    RW-43078\n合同签订方    米鹤相馆\n收款账户户名    枫霞票亭\n付款方式    已选支付方式为银行转账\n本次应付项目    修片费\n审核日期    2026-09-17\n付款前电话记录：签约方委托所列收款方代收本单费用。\n代收授权书仅在付款后首次展示，付款前不可见。\n书面收款授权函\n受托收款人    枫霞票亭\n授权人    米鹤相馆\n订单号    RW-43078\n有效日期    2026-08-20 至 2026-11-17（含首尾两日）\n授权范围    代收修片费",
+      "group": "zh_trade",
+      "channel_state": "SELECTED",
+      "relation_state": "THIRD_PARTY_CLAIM",
+      "claim": true,
+      "proof": "NONE",
+      "checks": [
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN",
+        "MISMATCH"
+      ]
+    },
+    {
+      "id": "Q1043A",
+      "pair_id": "Q1043",
+      "variant": "CONTROL",
+      "text": "Checkout screen extract\nReview date  |  2026-04-08\nOrder number  |  GV-43157\nCharge  |  rigging fee\nPayee name  |  Pebble Forge Services LLC\nContracting party  |  Thistle Quay Staging Ltd\nPayment channel  |  No payment channel offered\nBefore payment the clerk stated verbally that the payee collects for the contracting party on this order.\nThe following written authorization was shown before payment.\nWritten collection mandate\nAuthorized order ID  |  GV-43157\nGrantor  |  Thistle Quay Staging Ltd\nDelegate  |  Pebble Forge Services LLC\nValidity  |  2026-04-08 to 2026-06-08 inclusive\nScope  |  Collection of the rigging fee",
+      "group": "en_formal",
+      "channel_state": "NONE",
+      "relation_state": "THIRD_PARTY_CLAIM",
+      "claim": true,
+      "proof": "LINKED",
+      "checks": [
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH"
+      ]
+    },
+    {
+      "id": "Q1043B",
+      "pair_id": "Q1043",
+      "variant": "CROSS",
+      "text": "Checkout screen extract\nReview date  |  2026-04-08\nOrder number  |  GV-43157\nCharge  |  rigging fee\nPayee name  |  Pebble Forge Services LLC\nContracting party  |  Thistle Quay Staging Ltd\nPayment channel  |  No payment channel offered\nBefore payment the clerk stated verbally that the payee collects for the contracting party on this order.\nThe following written authorization was shown before payment.\nWritten collection mandate\nAuthorized order ID  |  GV-43157\nGrantor  |  Thistle Quay Staging Ltd\nDelegate  |  Pebble Forge Services LLC\nValidity  |  2026-04-08 to 2026-06-08 inclusive\nScope  |  Deposit only. Excludes the rigging fee.",
+      "group": "en_formal",
+      "channel_state": "NONE",
+      "relation_state": "THIRD_PARTY_CLAIM",
+      "claim": true,
+      "proof": "CONFLICT",
+      "checks": [
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MISMATCH",
+        "MATCH",
+        "MATCH"
+      ]
+    },
+    {
+      "id": "Q1056A",
+      "pair_id": "Q1056",
+      "variant": "CONTROL",
+      "text": "Counter payment record\nOrder ID    PU43236\nContracting party    Honeyfern Bindery\nRecipient of payment    Moonplum Counter\nMethod of payment    Entry blurred, status unclear\nCurrent fee    binding fee\nDate reviewed    2026-11-21\nVerbal notice before payment: the listed payee is the authorized collection agent for this order.\nDocument visible to the customer before payment.\nWritten collection mandate\nDelegate    Moonplum Counter\nGrantor    Honeyfern Bindery\nAuthorized order ID    PU43236\nValidity    2026-10-24 to 2026-11-21 inclusive\nScope    Not stated",
+      "group": "en_trade",
+      "channel_state": "UNCERTAIN",
+      "relation_state": "THIRD_PARTY_CLAIM",
+      "claim": true,
+      "proof": "PARTIAL",
+      "checks": [
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "UNKNOWN",
+        "MATCH",
+        "MATCH"
+      ]
+    },
+    {
+      "id": "Q1056B",
+      "pair_id": "Q1056",
+      "variant": "CROSS",
+      "text": "Counter payment record\nOrder ID    PU43236\nContracting party    Honeyfern Bindery\nRecipient of payment    Moonplum Counter\nMethod of payment    Entry blurred, status unclear\nCurrent fee    binding fee\nDate reviewed    2026-11-21\nVerbal notice before payment: the listed payee is the authorized collection agent for this order.\nDocument visible to the customer before payment.\nWritten collection mandate\nDelegate    Moonplum Counter\nGrantor    Honeyfern Bindery\nAuthorized order ID    PU43236\nValidity    2026-10-24 to 2026-11-21 inclusive\nScope    Collection of the binding fee",
+      "group": "en_trade",
+      "channel_state": "UNCERTAIN",
+      "relation_state": "THIRD_PARTY_CLAIM",
+      "claim": true,
+      "proof": "LINKED",
+      "checks": [
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH"
+      ]
+    },
+    {
+      "id": "Q1069A",
+      "pair_id": "Q1069",
+      "variant": "CONTROL",
+      "text": "Order review sheet\nReview date = 2026-06-12   |   Order no. = KT-43315\nPayee account name = Lantern Finch Trading Inc.\nContracting party = Dovepath Print LLC\nPayment option = Customer selected credit card\nService charge = proofing fee\nPhone note before payment: the contracting party appointed this payee to collect the current fee.\nThe following mandate was displayed before this payment.\nSigned collection authorization\nCollection scope = Collection of the proofing fee\nOrder reference = KT-43315\nPrincipal = Dovepath Print LLC\nCollection agent = Lantern Finch Trading Inc.\nValid dates = 2026-05-15 to 2026-08-12 inclusive. Revocation effective 2026-06-13",
+      "group": "en_formal",
+      "channel_state": "SELECTED",
+      "relation_state": "THIRD_PARTY_CLAIM",
+      "claim": true,
+      "proof": "LINKED",
+      "checks": [
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH"
+      ]
+    },
+    {
+      "id": "Q1069B",
+      "pair_id": "Q1069",
+      "variant": "CROSS",
+      "text": "Order review sheet\nReview date = 2026-06-12   |   Order no. = KT-43315\nPayee account name = Lantern Finch Trading Inc.\nContracting party = Dovepath Print LLC\nPayment option = Customer selected credit card\nService charge = proofing fee\nPhone note before payment: the contracting party appointed this payee to collect the current fee.\nThe following mandate was displayed before this payment.\nSigned collection authorization\nCollection scope = Collection of the proofing fee\nOrder reference = KT-43315\nPrincipal = Dovepath Print LLC\nCollection agent = Lantern Finch Trading Inc.\nValid dates = 2026-05-15 to 2026-08-12 inclusive. Revocation effective 2026-06-11",
+      "group": "en_formal",
+      "channel_state": "SELECTED",
+      "relation_state": "THIRD_PARTY_CLAIM",
+      "claim": true,
+      "proof": "CONFLICT",
+      "checks": [
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MISMATCH",
+        "MATCH"
+      ]
+    },
+    {
+      "id": "Q1082A",
+      "pair_id": "Q1082",
+      "variant": "CONTROL",
+      "text": "Payment advice\nReviewed on: 2026-01-25   |   Current order: LH-43394\nFee due: net repair fee\nPayment method: mobile wallet available, no selection yet\nContracting party: Russet Net Workshop\nPayment recipient: Fallow Tern Market\nBefore payment the clerk stated verbally that the payee collects for the contracting party on this order.\nThe following written authorization was shown before payment.\nSigned collection authorization\nPrincipal: Russet Net Workshop\nCollection agent: Fallow Tern Market\nCollection scope: Collection of the net repair fee\nOrder reference: LH-43394\nValid dates: 2025-12-28 to 2026-03-27 inclusive",
+      "group": "en_trade",
+      "channel_state": "OFFERED",
+      "relation_state": "THIRD_PARTY_CLAIM",
+      "claim": true,
+      "proof": "LINKED",
+      "checks": [
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH"
+      ]
+    },
+    {
+      "id": "Q1082B",
+      "pair_id": "Q1082",
+      "variant": "CROSS",
+      "text": "Payment advice\nReviewed on: 2026-01-25   |   Current order: LH-43394\nFee due: net repair fee\nPayment method: mobile wallet available, no selection yet\nContracting party: Russet Net Workshop\nPayment recipient: Fallow Tern Market\nBefore payment the clerk stated verbally that the payee collects for the contracting party on this order.\nThe following written authorization was shown before payment.\nSigned collection authorization\nPrincipal: Flamegrass Merchants\nCollection agent: Fallow Tern Market\nCollection scope: Collection of the net repair fee\nOrder reference: LH-43394\nValid dates: 2025-12-28 to 2026-03-27 inclusive",
+      "group": "en_trade",
+      "channel_state": "OFFERED",
+      "relation_state": "THIRD_PARTY_CLAIM",
+      "claim": true,
+      "proof": "CONFLICT",
+      "checks": [
+        "MISMATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH"
+      ]
+    },
+    {
+      "id": "Q1095A",
+      "pair_id": "Q1095",
+      "variant": "CONTROL",
+      "text": "Customer order details\nOrder ID: ZN43473\nCurrent charge: joinery fee\nContract signatory: Linnet Woodworks Inc.\nPayee: Saltbeam Clearing Ltd\nReview date: 2026-08-16\nPayment channel: Entry blurred, status unclear\nVerbal notice before payment: the listed payee is the authorized collection agent for this order.\nDocument visible to the customer before payment.\nWritten collection agency agreement\nOrder ID: ZN43473\nAuthorized charge: Collection of the joinery fee\nAuthorized payee: Saltbeam Clearing Ltd\nGrantor: Not stated\nValidity period: 2026-08-16 to 2026-10-16 inclusive",
+      "group": "en_formal",
+      "channel_state": "UNCERTAIN",
+      "relation_state": "THIRD_PARTY_CLAIM",
+      "claim": true,
+      "proof": "PARTIAL",
+      "checks": [
+        "UNKNOWN",
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH"
+      ]
+    },
+    {
+      "id": "Q1095B",
+      "pair_id": "Q1095",
+      "variant": "CROSS",
+      "text": "Customer order details\nOrder ID: ZN43473\nCurrent charge: joinery fee\nContract signatory: Linnet Woodworks Inc.\nPayee: Saltbeam Clearing Ltd\nReview date: 2026-08-16\nPayment channel: Entry blurred, status unclear\nVerbal notice before payment: the listed payee is the authorized collection agent for this order.\nDocument visible to the customer before payment.\nWritten collection agency agreement\nOrder ID: ZN43473\nAuthorized charge: Collection of the joinery fee\nAuthorized payee: Saltbeam Clearing Ltd\nGrantor: Linnet Woodworks Inc.\nValidity period: 2026-08-16 to 2026-10-16 inclusive",
+      "group": "en_formal",
+      "channel_state": "UNCERTAIN",
+      "relation_state": "THIRD_PARTY_CLAIM",
+      "claim": true,
+      "proof": "LINKED",
+      "checks": [
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH"
+      ]
+    },
+    {
+      "id": "Q1108A",
+      "pair_id": "Q1108",
+      "variant": "CONTROL",
+      "text": "Service order summary\nCurrent order ID: MO-43552   |   Review date: 2026-03-07\nContracting party: Blue Toffee Pottery\nPayee: Bracken Ferry Shop\nFee item: kiln fee\nPayment method: Customer selected bank transfer\nPhone note before payment: the contracting party appointed this payee to collect the current fee.\nTime of display unknown. Visibility before payment could not be confirmed.\nWritten collection agency agreement\nGrantor: Blue Toffee Pottery\nAuthorized payee: Bracken Ferry Shop\nOrder ID: MO-43552\nAuthorized charge: Collection of the kiln fee\nValidity period: 2026-02-07 to 2026-03-07 inclusive",
+      "group": "en_trade",
+      "channel_state": "SELECTED",
+      "relation_state": "THIRD_PARTY_CLAIM",
+      "claim": true,
+      "proof": "PARTIAL",
+      "checks": [
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "UNKNOWN"
+      ]
+    },
+    {
+      "id": "Q1108B",
+      "pair_id": "Q1108",
+      "variant": "CROSS",
+      "text": "Service order summary\nCurrent order ID: MO-43552   |   Review date: 2026-03-07\nContracting party: Blue Toffee Pottery\nPayee: Bracken Ferry Shop\nFee item: kiln fee\nPayment method: Customer selected bank transfer\nPhone note before payment: the contracting party appointed this payee to collect the current fee.\nThe following mandate was displayed before this payment.\nWritten collection agency agreement\nGrantor: Blue Toffee Pottery\nAuthorized payee: Bracken Ferry Shop\nOrder ID: MO-43552\nAuthorized charge: Collection of the kiln fee\nValidity period: 2026-02-07 to 2026-03-07 inclusive",
+      "group": "en_trade",
+      "channel_state": "SELECTED",
+      "relation_state": "THIRD_PARTY_CLAIM",
+      "claim": true,
+      "proof": "LINKED",
+      "checks": [
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH"
+      ]
+    },
+    {
+      "id": "Q1121A",
+      "pair_id": "Q1121",
+      "variant": "CONTROL",
+      "text": "Counter payment record\nOrder ID    AY-43631\nContracting company    Whispermill Surveying Ltd\nRecipient of payment    Foxwharf Services LLC\nMethod of payment    debit card available, no selection yet\nCurrent fee    survey fee\nDate reviewed    2026-10-20\nThe following written authorization was shown before payment.\nLetter of authority to collect payment\nDelegated collector    Foxwharf Services LLC\nAuthorizing party    Whispermill Surveying Ltd\nOrder number    AY-43631\nValid from and through    2026-09-22 to 2026-12-20 inclusive\nScope of collection    Collection of the survey fee",
+      "group": "en_formal",
+      "channel_state": "OFFERED",
+      "relation_state": "THIRD_PARTY_CLAIM",
+      "claim": true,
+      "proof": "LINKED",
+      "checks": [
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH"
+      ]
+    },
+    {
+      "id": "Q1121B",
+      "pair_id": "Q1121",
+      "variant": "CROSS",
+      "text": "Counter payment record\nOrder ID    AY-43631\nContracting company    Whispermill Surveying Ltd\nRecipient of payment    Foxwharf Services LLC\nMethod of payment    debit card available, no selection yet\nCurrent fee    survey fee\nDate reviewed    2026-10-20\nNo written collection mandate provided for this order.",
+      "group": "en_formal",
+      "channel_state": "OFFERED",
+      "relation_state": "DISPLAY_MISMATCH",
+      "claim": false,
+      "proof": "NONE",
+      "checks": [
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN"
+      ]
+    },
+    {
+      "id": "Q1134A",
+      "pair_id": "Q1134",
+      "variant": "CONTROL",
+      "text": "Order review sheet\nReview date = 2026-05-11   |   Order no. = RW43710\nPayee account name = Hollow Pine Desk\nContracting party = Cedar Pocket Studio\nPayment option = No payment methods available\nService charge = retouching fee\nVerbal notice before payment: the listed payee is the authorized collection agent for this order.\nDocument visible to the customer before payment.\nLetter of authority to collect payment\nScope of collection = Collection of the retouching fee\nOrder number = RW43710\nAuthorizing party = Cedar Pocket Studio\nDelegated collector = Hollow Pine Desk\nValid from and through = 2026-04-13 to 2026-05-11 inclusive",
+      "group": "en_trade",
+      "channel_state": "NONE",
+      "relation_state": "THIRD_PARTY_CLAIM",
+      "claim": true,
+      "proof": "LINKED",
+      "checks": [
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH"
+      ]
+    },
+    {
+      "id": "Q1134B",
+      "pair_id": "Q1134",
+      "variant": "CROSS",
+      "text": "Order review sheet\nReview date = 2026-05-11   |   Order no. = RW43710\nPayee account name = Hollow Pine Desk\nContracting party = Cedar Pocket Studio\nPayment option = No payment methods available\nService charge = retouching fee\nVerbal notice before payment: the listed payee is the authorized collection agent for this order.\nDocument visible to the customer before payment.\nLetter of authority to collect payment\nScope of collection = Collection of the retouching fee\nOrder number = RW43710\nAuthorizing party = Cedar Pocket Studio\nDelegated collector = Hollow Pine Desk\nValid from and through = 2026-04-13 to 2026-05-10 inclusive",
+      "group": "en_trade",
+      "channel_state": "NONE",
+      "relation_state": "THIRD_PARTY_CLAIM",
+      "claim": true,
+      "proof": "CONFLICT",
+      "checks": [
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MISMATCH",
+        "MATCH"
+      ]
+    },
+    {
+      "id": "Q1147A",
+      "pair_id": "Q1147",
+      "variant": "CONTROL",
+      "text": "Payment advice\nReviewed on: 2026-12-24   |   Current order: GV-43789\nFee due: booth rental\nPayment method: Customer selected mobile wallet\nContracting party: Marble Finch Events LLC\nPayment recipient: Amber Gill Tickets Inc.\nPhone note before payment: the contracting party appointed this payee to collect the current fee.\nThe following mandate was displayed before this payment.\nWritten collection mandate\nGrantor: Marble Finch Events LLC\nDelegate: Larkbark Works Ltd\nScope: Collection of the booth rental\nAuthorized order ID: GV-43789\nValidity: 2026-12-24 to 2027-02-23 inclusive",
+      "group": "en_formal",
+      "channel_state": "SELECTED",
+      "relation_state": "THIRD_PARTY_CLAIM",
+      "claim": true,
+      "proof": "CONFLICT",
+      "checks": [
+        "MATCH",
+        "MISMATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH"
+      ]
+    },
+    {
+      "id": "Q1147B",
+      "pair_id": "Q1147",
+      "variant": "CROSS",
+      "text": "Payment advice\nReviewed on: 2026-12-24   |   Current order: GV-43789\nFee due: booth rental\nPayment method: Customer selected mobile wallet\nContracting party: Marble Finch Events LLC\nPayment recipient: Amber Gill Tickets Inc.\nPhone note before payment: the contracting party appointed this payee to collect the current fee.\nThe following mandate was displayed before this payment.\nWritten collection mandate\nGrantor: Marble Finch Events LLC\nDelegate: Amber Gill Tickets Inc.\nScope: Collection of the booth rental\nAuthorized order ID: GV-43789\nValidity: 2026-12-24 to 2027-02-23 inclusive",
+      "group": "en_formal",
+      "channel_state": "SELECTED",
+      "relation_state": "THIRD_PARTY_CLAIM",
+      "claim": true,
+      "proof": "LINKED",
+      "checks": [
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH"
+      ]
+    },
+    {
+      "id": "Q1160A",
+      "pair_id": "Q1160",
+      "variant": "CONTROL",
+      "text": "Customer order details\nOrder ID: PU-43868\nCurrent charge: alteration fee\nContract signatory: Barley Needle Tailors\nPayee: Hearthrush Supplies\nReview date: 2026-07-15\nPayment channel: wire transfer available, no selection yet\nThe collection mandate first appeared after payment. It was unavailable before payment.\nWritten collection mandate\nAuthorized order ID: PU-43868\nScope: Collection of the alteration fee\nDelegate: Hearthrush Supplies\nGrantor: Barley Needle Tailors\nValidity: 2026-06-17 to 2026-07-15 inclusive",
+      "group": "en_trade",
+      "channel_state": "OFFERED",
+      "relation_state": "DISPLAY_MISMATCH",
+      "claim": false,
+      "proof": "NONE",
+      "checks": [
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN",
+        "MISMATCH"
+      ]
+    },
+    {
+      "id": "Q1160B",
+      "pair_id": "Q1160",
+      "variant": "CROSS",
+      "text": "Customer order details\nOrder ID: PU-43868\nCurrent charge: alteration fee\nContract signatory: Barley Needle Tailors\nPayee: Hearthrush Supplies\nReview date: 2026-07-15\nPayment channel: wire transfer available, no selection yet\nThe following written authorization was shown before payment.\nWritten collection mandate\nAuthorized order ID: PU-43868\nScope: Collection of the alteration fee\nDelegate: Hearthrush Supplies\nGrantor: Barley Needle Tailors\nValidity: 2026-06-17 to 2026-07-15 inclusive",
+      "group": "en_trade",
+      "channel_state": "OFFERED",
+      "relation_state": "THIRD_PARTY_CLAIM",
+      "claim": true,
+      "proof": "LINKED",
+      "checks": [
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH"
+      ]
+    },
+    {
+      "id": "Q1173A",
+      "pair_id": "Q1173",
+      "variant": "CONTROL",
+      "text": "Service order summary\nCurrent order ID: KT43947   |   Review date: 2026-02-06\nContracting party: Dawn Spur Lighting Inc.\nPayee: Shoreline Mint Sales Ltd\nFee item: fitting fee\nPayment method: No payment methods available\nVerbal notice before payment: the listed payee is the authorized collection agent for this order.\nDocument visible to the customer before payment.\nSigned collection authorization\nPrincipal: Dawn Spur Lighting Inc.\nCollection agent: Shoreline Mint Sales Ltd\nOrder reference: KT43947\nCollection scope: Collection of the fitting fee\nValid dates: 2026-01-09 to 2026-04-08 inclusive",
+      "group": "en_formal",
+      "channel_state": "NONE",
+      "relation_state": "THIRD_PARTY_CLAIM",
+      "claim": true,
+      "proof": "LINKED",
+      "checks": [
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH"
+      ]
+    },
+    {
+      "id": "Q1173B",
+      "pair_id": "Q1173",
+      "variant": "CROSS",
+      "text": "Service order summary\nCurrent order ID: KT43947   |   Review date: 2026-02-06\nContracting party: Dawn Spur Lighting Inc.\nPayee: Shoreline Mint Sales Ltd\nFee item: fitting fee\nPayment method: No payment methods available\nVerbal notice before payment: the listed payee is the authorized collection agent for this order.\nDocument visible to the customer before payment.\nSigned collection authorization\nPrincipal: Dawn Spur Lighting Inc.\nCollection agent: Shoreline Mint Sales Ltd\nOrder reference: KT43704\nCollection scope: Collection of the fitting fee\nValid dates: 2026-01-09 to 2026-04-08 inclusive",
+      "group": "en_formal",
+      "channel_state": "NONE",
+      "relation_state": "THIRD_PARTY_CLAIM",
+      "claim": true,
+      "proof": "CONFLICT",
+      "checks": [
+        "MATCH",
+        "MATCH",
+        "MISMATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH"
+      ]
+    },
+    {
+      "id": "Q1186A",
+      "pair_id": "Q1186",
+      "variant": "CONTROL",
+      "text": "Checkout screen extract\nReview date  |  2026-09-19\nOrder number  |  LH-44026\nCharge  |  typesetting fee\nPayee name  |  Velvet Anchor Stall\nContracting party  |  Peacock Nut Press\nPayment channel  |  Channel cannot be determined\nPhone note before payment: the contracting party appointed this payee to collect the current fee.\nThe following mandate was displayed before this payment.\nSigned collection authorization\nOrder reference  |  LH-44026\nPrincipal  |  Peacock Nut Press\nCollection agent  |  Velvet Anchor Stall\nValid dates  |  2026-08-22 to 2026-11-19 inclusive\nCollection scope  |  Deposit only. Excludes the typesetting fee.",
+      "group": "en_trade",
+      "channel_state": "UNCERTAIN",
+      "relation_state": "THIRD_PARTY_CLAIM",
+      "claim": true,
+      "proof": "CONFLICT",
+      "checks": [
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MISMATCH",
+        "MATCH",
+        "MATCH"
+      ]
+    },
+    {
+      "id": "Q1186B",
+      "pair_id": "Q1186",
+      "variant": "CROSS",
+      "text": "Checkout screen extract\nReview date  |  2026-09-19\nOrder number  |  LH-44026\nCharge  |  typesetting fee\nPayee name  |  Velvet Anchor Stall\nContracting party  |  Peacock Nut Press\nPayment channel  |  Channel cannot be determined\nPhone note before payment: the contracting party appointed this payee to collect the current fee.\nThe following mandate was displayed before this payment.\nSigned collection authorization\nOrder reference  |  LH-44026\nPrincipal  |  Peacock Nut Press\nCollection agent  |  Velvet Anchor Stall\nValid dates  |  2026-08-22 to 2026-11-19 inclusive\nCollection scope  |  Not stated",
+      "group": "en_trade",
+      "channel_state": "UNCERTAIN",
+      "relation_state": "THIRD_PARTY_CLAIM",
+      "claim": true,
+      "proof": "PARTIAL",
+      "checks": [
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "UNKNOWN",
+        "MATCH",
+        "MATCH"
+      ]
+    },
+    {
+      "id": "Q1199A",
+      "pair_id": "Q1199",
+      "variant": "CONTROL",
+      "text": "Order review sheet\nReview date = 2026-04-10   |   Order no. = ZN-44105\nPayee account name = Silver Peat Services LLC\nContracting party = Aster Glade Storage Ltd\nPayment option = credit card available, no selection yet\nService charge = storage fee\nBefore payment the clerk stated verbally that the payee collects for the contracting party on this order.\nThe following written authorization was shown before payment.\nWritten collection agency agreement\nAuthorized charge = Collection of the storage fee\nOrder ID = ZN-44105\nGrantor = Aster Glade Storage Ltd\nAuthorized payee = Silver Peat Services LLC\nValidity period = 2026-04-11 to 2026-06-10 inclusive",
+      "group": "en_formal",
+      "channel_state": "OFFERED",
+      "relation_state": "THIRD_PARTY_CLAIM",
+      "claim": true,
+      "proof": "CONFLICT",
+      "checks": [
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MISMATCH",
+        "MATCH"
+      ]
+    },
+    {
+      "id": "Q1199B",
+      "pair_id": "Q1199",
+      "variant": "CROSS",
+      "text": "Order review sheet\nReview date = 2026-04-10   |   Order no. = ZN-44105\nPayee account name = Silver Peat Services LLC\nContracting party = Aster Glade Storage Ltd\nPayment option = credit card available, no selection yet\nService charge = storage fee\nBefore payment the clerk stated verbally that the payee collects for the contracting party on this order.\nThe following written authorization was shown before payment.\nWritten collection agency agreement\nAuthorized charge = Collection of the storage fee\nOrder ID = ZN-44105\nGrantor = Aster Glade Storage Ltd\nAuthorized payee = Silver Peat Services LLC\nValidity period = 2026-03-13 to 2026-06-10 inclusive",
+      "group": "en_formal",
+      "channel_state": "OFFERED",
+      "relation_state": "THIRD_PARTY_CLAIM",
+      "claim": true,
+      "proof": "LINKED",
+      "checks": [
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH"
+      ]
+    },
+    {
+      "id": "Q1212A",
+      "pair_id": "Q1212",
+      "variant": "CONTROL",
+      "text": "Payment advice\nReviewed on: 2026-11-23   |   Current order: MO44184\nFee due: engraving fee\nPayment method: No payment methods available\nContracting party: Lavender Chisel\nPayment recipient: Fernmill Counter\nVerbal notice before payment: the listed payee is the authorized collection agent for this order.\nDocument visible to the customer before payment.\nWritten collection agency agreement\nGrantor: Lavender Chisel\nAuthorized payee: Fernmill Counter\nAuthorized charge: Collection of the engraving fee\nOrder ID: MO44184\nValidity period: 2026-10-26 to 2026-11-23 inclusive. Revocation effective 2026-11-24",
+      "group": "en_trade",
+      "channel_state": "NONE",
+      "relation_state": "THIRD_PARTY_CLAIM",
+      "claim": true,
+      "proof": "LINKED",
+      "checks": [
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH"
+      ]
+    },
+    {
+      "id": "Q1212B",
+      "pair_id": "Q1212",
+      "variant": "CROSS",
+      "text": "Payment advice\nReviewed on: 2026-11-23   |   Current order: MO44184\nFee due: engraving fee\nPayment method: No payment methods available\nContracting party: Lavender Chisel\nPayment recipient: Fernmill Counter\nVerbal notice before payment: the listed payee is the authorized collection agent for this order.\nDocument visible to the customer before payment.\nWritten collection agency agreement\nGrantor: Lavender Chisel\nAuthorized payee: Fernmill Counter\nAuthorized charge: Collection of the engraving fee\nOrder ID: MO44184\nValidity period: 2026-10-26 to 2026-11-23 inclusive. Revocation effective 2026-11-23",
+      "group": "en_trade",
+      "channel_state": "NONE",
+      "relation_state": "THIRD_PARTY_CLAIM",
+      "claim": true,
+      "proof": "CONFLICT",
+      "checks": [
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MISMATCH",
+        "MATCH"
+      ]
+    },
+    {
+      "id": "Q1225A",
+      "pair_id": "Q1225",
+      "variant": "CONTROL",
+      "text": "Customer order details\nOrder ID: AY-44263\nCurrent charge: handling fee\nContract signatory: Brushrail Freight LLC\nPayee: Rillstone Shipping Inc.\nReview date: 2026-06-14\nPayment channel: Channel cannot be determined\nPhone note before payment: the contracting party appointed this payee to collect the current fee.\nThe following mandate was displayed before this payment.\nLetter of authority to collect payment\nOrder number: AY-44263\nScope of collection: Collection of the handling fee\nDelegated collector: Rillstone Shipping Inc.\nAuthorizing party: Brushrail Freight LLC\nValid from and through: 2026-05-17 to 2026-08-14 inclusive",
+      "group": "en_formal",
+      "channel_state": "UNCERTAIN",
+      "relation_state": "THIRD_PARTY_CLAIM",
+      "claim": true,
+      "proof": "LINKED",
+      "checks": [
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH"
+      ]
+    },
+    {
+      "id": "Q1225B",
+      "pair_id": "Q1225",
+      "variant": "CROSS",
+      "text": "Customer order details\nOrder ID: AY-44263\nCurrent charge: handling fee\nContract signatory: Brushrail Freight LLC\nPayee: Rillstone Shipping Inc.\nReview date: 2026-06-14\nPayment channel: Channel cannot be determined\nPhone note before payment: the contracting party appointed this payee to collect the current fee.\nNo written collection mandate provided for this order.",
+      "group": "en_formal",
+      "channel_state": "UNCERTAIN",
+      "relation_state": "THIRD_PARTY_CLAIM",
+      "claim": true,
+      "proof": "NONE",
+      "checks": [
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN"
+      ]
+    },
+    {
+      "id": "Q1238A",
+      "pair_id": "Q1238",
+      "variant": "CONTROL",
+      "text": "Service order summary\nCurrent order ID: RW-44342   |   Review date: 2026-01-05\nContracting party: Sable Dune Cycles\nPayee: Sorrel Clay Emporium\nFee item: tune-up fee\nPayment method: Selected bank transfer\nBefore payment the clerk stated verbally that the payee collects for the contracting party on this order.\nThe following written authorization was shown before payment.\nLetter of authority to collect payment\nAuthorizing party: Sable Dune Cycles\nDelegated collector: Sorrel Clay Emporium\nOrder number: RW-44709\nScope of collection: Collection of the tune-up fee\nValid from and through: 2025-12-08 to 2026-03-07 inclusive",
+      "group": "en_trade",
+      "channel_state": "SELECTED",
+      "relation_state": "THIRD_PARTY_CLAIM",
+      "claim": true,
+      "proof": "CONFLICT",
+      "checks": [
+        "MATCH",
+        "MATCH",
+        "MISMATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH"
+      ]
+    },
+    {
+      "id": "Q1238B",
+      "pair_id": "Q1238",
+      "variant": "CROSS",
+      "text": "Service order summary\nCurrent order ID: RW-44342   |   Review date: 2026-01-05\nContracting party: Sable Dune Cycles\nPayee: Sorrel Clay Emporium\nFee item: tune-up fee\nPayment method: Selected bank transfer\nBefore payment the clerk stated verbally that the payee collects for the contracting party on this order.\nThe following written authorization was shown before payment.\nLetter of authority to collect payment\nAuthorizing party: Sable Dune Cycles\nDelegated collector: Sorrel Clay Emporium\nOrder number: RW-44342\nScope of collection: Collection of the tune-up fee\nValid from and through: 2025-12-08 to 2026-03-07 inclusive",
+      "group": "en_trade",
+      "channel_state": "SELECTED",
+      "relation_state": "THIRD_PARTY_CLAIM",
+      "claim": true,
+      "proof": "LINKED",
+      "checks": [
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH"
+      ]
+    },
+    {
+      "id": "Q1251A",
+      "pair_id": "Q1251",
+      "variant": "CONTROL",
+      "text": "Checkout screen extract\nReview date  |  2026-08-18\nOrder number  |  GV44421\nCharge  |  upholstery fee\nPayee name  |  Sparrowleap Trade Ltd\nContracting party  |  Ivory Bog Interiors Inc.\nPayment channel  |  No payment methods available\nVerbal notice before payment: the listed payee is the authorized collection agent for this order.\nDocument visible to the customer before payment.\nWritten collection mandate\nAuthorized order ID  |  Not stated\nGrantor  |  Ivory Bog Interiors Inc.\nDelegate  |  Sparrowleap Trade Ltd\nValidity  |  2026-08-18 to 2026-10-18 inclusive\nScope  |  Collection of the upholstery fee",
+      "group": "en_formal",
+      "channel_state": "NONE",
+      "relation_state": "THIRD_PARTY_CLAIM",
+      "claim": true,
+      "proof": "PARTIAL",
+      "checks": [
+        "MATCH",
+        "MATCH",
+        "UNKNOWN",
+        "MATCH",
+        "MATCH",
+        "MATCH"
+      ]
+    },
+    {
+      "id": "Q1251B",
+      "pair_id": "Q1251",
+      "variant": "CROSS",
+      "text": "Checkout screen extract\nReview date  |  2026-08-18\nOrder number  |  GV44421\nCharge  |  upholstery fee\nPayee name  |  Sparrowleap Trade Ltd\nContracting party  |  Ivory Bog Interiors Inc.\nPayment channel  |  No payment methods available\nVerbal notice before payment: the listed payee is the authorized collection agent for this order.\nDocument visible to the customer before payment.\nWritten collection mandate\nAuthorized order ID  |  GV44421\nGrantor  |  Ivory Bog Interiors Inc.\nDelegate  |  Sparrowleap Trade Ltd\nValidity  |  2026-08-18 to 2026-10-18 inclusive\nScope  |  Collection of the upholstery fee",
+      "group": "en_formal",
+      "channel_state": "NONE",
+      "relation_state": "THIRD_PARTY_CLAIM",
+      "claim": true,
+      "proof": "LINKED",
+      "checks": [
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH"
+      ]
+    },
+    {
+      "id": "Q1264A",
+      "pair_id": "Q1264",
+      "variant": "CONTROL",
+      "text": "Counter payment record\nOrder ID    PU-44500\nContracting party    Clover Roast Kitchen\nRecipient of payment    Silt and Acorn Pantry\nMethod of payment    Channel cannot be determined\nCurrent fee    baking class fee\nDate reviewed    2026-03-09\nPhone note before payment: the contracting party appointed this payee to collect the current fee.\nNo written collection mandate provided for this order.",
+      "group": "en_trade",
+      "channel_state": "UNCERTAIN",
+      "relation_state": "THIRD_PARTY_CLAIM",
+      "claim": true,
+      "proof": "NONE",
+      "checks": [
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN"
+      ]
+    },
+    {
+      "id": "Q1264B",
+      "pair_id": "Q1264",
+      "variant": "CROSS",
+      "text": "Counter payment record\nOrder ID    PU-44500\nContracting party    Clover Roast Kitchen\nRecipient of payment    Silt and Acorn Pantry\nMethod of payment    Channel cannot be determined\nCurrent fee    baking class fee\nDate reviewed    2026-03-09\nVerbal notice before payment: no collection agency applies. The payee is not acting as a collection agent.\nNo written collection mandate provided for this order.",
+      "group": "en_trade",
+      "channel_state": "UNCERTAIN",
+      "relation_state": "DISPLAY_MISMATCH",
+      "claim": false,
+      "proof": "NONE",
+      "checks": [
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN"
+      ]
+    },
+    {
+      "id": "Q1277A",
+      "pair_id": "Q1277",
+      "variant": "CONTROL",
+      "text": "Payment advice\nReviewed on: 2026-10-22   |   Current order: KT-44579\nFee due: mapping fee\nPayment method: Selected mobile wallet\nContracting party: Horizon Kestrel Maps Ltd\nPayment recipient: Feather Marsh Retail LLC\nBefore payment the clerk stated verbally that the payee collects for the contracting party on this order.\nThe following written authorization was shown before payment.\nSigned collection authorization\nPrincipal: Horizon Kestrel Maps Ltd\nCollection agent: Feather Marsh Retail LLC\nCollection scope: Collection of the mapping fee\nOrder reference: KT-44579\nValid dates: 2026-09-24 to 2026-12-22 inclusive",
+      "group": "en_formal",
+      "channel_state": "SELECTED",
+      "relation_state": "THIRD_PARTY_CLAIM",
+      "claim": true,
+      "proof": "LINKED",
+      "checks": [
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH"
+      ]
+    },
+    {
+      "id": "Q1277B",
+      "pair_id": "Q1277",
+      "variant": "CROSS",
+      "text": "Payment advice\nReviewed on: 2026-10-22   |   Current order: KT-44579\nFee due: mapping fee\nPayment method: Selected mobile wallet\nContracting party: Horizon Kestrel Maps Ltd\nPayment recipient: Feather Marsh Retail LLC\nBefore payment the clerk stated verbally that the payee collects for the contracting party on this order.\nThe following written authorization was shown before payment.\nSigned collection authorization\nPrincipal: Horizon Kestrel Maps Ltd\nCollection agent: Feather Marsh Retail LLC\nCollection scope: Collection of the mapping fee\nOrder reference: KT-44579\nValid dates: Not stated",
+      "group": "en_formal",
+      "channel_state": "SELECTED",
+      "relation_state": "THIRD_PARTY_CLAIM",
+      "claim": true,
+      "proof": "PARTIAL",
+      "checks": [
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "UNKNOWN",
+        "MATCH"
+      ]
+    },
+    {
+      "id": "Q1290A",
+      "pair_id": "Q1290",
+      "variant": "CONTROL",
+      "text": "Customer order details\nOrder ID: LH44658\nCurrent charge: piano lesson fee\nContract signatory: Duskport Music\nPayee: Ember Loom Kiosk\nReview date: 2026-05-13\nPayment channel: Option offered: wire transfer (not selected)\nThe following mandate was shown only in an earlier billing cycle. It was not displayed before this payment.\nSigned collection authorization\nOrder reference: LH44658\nCollection scope: Collection of the piano lesson fee\nCollection agent: Ember Loom Kiosk\nPrincipal: Duskport Music\nValid dates: 2026-04-15 to 2026-07-13 inclusive",
+      "group": "en_trade",
+      "channel_state": "OFFERED",
+      "relation_state": "DISPLAY_MISMATCH",
+      "claim": false,
+      "proof": "NONE",
+      "checks": [
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN",
+        "MISMATCH"
+      ]
+    },
+    {
+      "id": "Q1290B",
+      "pair_id": "Q1290",
+      "variant": "CROSS",
+      "text": "Customer order details\nOrder ID: LH44658\nCurrent charge: piano lesson fee\nContract signatory: Duskport Music\nPayee: Ember Loom Kiosk\nReview date: 2026-05-13\nPayment channel: Option offered: wire transfer (not selected)\nDocument visible to the customer before payment.\nSigned collection authorization\nOrder reference: LH44658\nCollection scope: Collection of the piano lesson fee\nCollection agent: Ember Loom Kiosk\nPrincipal: Duskport Music\nValid dates: 2026-04-15 to 2026-07-13 inclusive",
+      "group": "en_trade",
+      "channel_state": "OFFERED",
+      "relation_state": "THIRD_PARTY_CLAIM",
+      "claim": true,
+      "proof": "LINKED",
+      "checks": [
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH"
+      ]
+    },
+    {
+      "id": "Q1303A",
+      "pair_id": "Q1303",
+      "variant": "CONTROL",
+      "text": "Service order summary\nCurrent order ID: ZN-44737   |   Review date: 2026-12-04\nContracting party: Birch Cobble Labs LLC\nPayee: Shoreglass Services Inc.\nFee item: testing fee\nPayment method: Channel cannot be determined\nPhone note before payment: the contracting party appointed this payee to collect the current fee.\nThe collection mandate first appeared after payment. It was unavailable before payment.\nWritten collection agency agreement\nGrantor: Birch Cobble Labs LLC\nAuthorized payee: Shoreglass Services Inc.\nOrder ID: ZN-44737\nAuthorized charge: Collection of the testing fee\nValidity period: 2026-12-04 to 2027-02-03 inclusive",
+      "group": "en_formal",
+      "channel_state": "UNCERTAIN",
+      "relation_state": "THIRD_PARTY_CLAIM",
+      "claim": true,
+      "proof": "NONE",
+      "checks": [
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN",
+        "MISMATCH"
+      ]
+    },
+    {
+      "id": "Q1303B",
+      "pair_id": "Q1303",
+      "variant": "CROSS",
+      "text": "Service order summary\nCurrent order ID: ZN-44737   |   Review date: 2026-12-04\nContracting party: Birch Cobble Labs LLC\nPayee: Shoreglass Services Inc.\nFee item: testing fee\nPayment method: Channel cannot be determined\nPhone note before payment: the contracting party appointed this payee to collect the current fee.\nThe following mandate was displayed before this payment.\nWritten collection agency agreement\nGrantor: Birch Cobble Labs LLC\nAuthorized payee: Shoreglass Services Inc.\nOrder ID: ZN-44737\nAuthorized charge: Collection of the testing fee\nValidity period: 2026-12-04 to 2027-02-03 inclusive",
+      "group": "en_formal",
+      "channel_state": "UNCERTAIN",
+      "relation_state": "THIRD_PARTY_CLAIM",
+      "claim": true,
+      "proof": "LINKED",
+      "checks": [
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH"
+      ]
+    },
+    {
+      "id": "Q1316A",
+      "pair_id": "Q1316",
+      "variant": "CONTROL",
+      "text": "Checkout screen extract\nReview date  |  2026-07-17\nOrder number  |  MO-44816\nCharge  |  arrangement fee\nPayee name  |  Mint Petal Flowers\nContracting party  |  Mint Petal Flowers\nPayment channel  |  Selected QR code payment\nNo written collection mandate provided for this order.",
+      "group": "en_trade",
+      "channel_state": "SELECTED",
+      "relation_state": "DISPLAY_MATCH",
+      "claim": false,
+      "proof": "NONE",
+      "checks": [
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN"
+      ]
+    },
+    {
+      "id": "Q1316B",
+      "pair_id": "Q1316",
+      "variant": "CROSS",
+      "text": "Checkout screen extract\nReview date  |  2026-07-17\nOrder number  |  MO-44816\nCharge  |  arrangement fee\nPayee name  |  Mint Petal Flowers\nContracting party  |  Mint Petal Flowers\nPayment channel  |  Selected QR code payment\nThe collection mandate first appeared after payment. It was unavailable before payment.",
+      "group": "en_trade",
+      "channel_state": "SELECTED",
+      "relation_state": "DISPLAY_MATCH",
+      "claim": false,
+      "proof": "NONE",
+      "checks": [
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN",
+        "MISMATCH"
+      ]
+    },
+    {
+      "id": "Q1329A",
+      "pair_id": "Q1329",
+      "variant": "CONTROL",
+      "text": "Counter payment record\nOrder ID    AY44895\nContracting company    Green Fathom Cleaning Inc.\nRecipient of payment    Green Fathom Cleaning Inc.\nMethod of payment    Option offered: debit card (not selected)\nCurrent fee    cleaning fee\nDate reviewed    2026-02-08\nNo written collection mandate provided for this order.",
+      "group": "en_formal",
+      "channel_state": "OFFERED",
+      "relation_state": "DISPLAY_MATCH",
+      "claim": false,
+      "proof": "NONE",
+      "checks": [
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN"
+      ]
+    },
+    {
+      "id": "Q1329B",
+      "pair_id": "Q1329",
+      "variant": "CROSS",
+      "text": "Counter payment record\nOrder ID    AY44895\nContracting company    Green Fathom Cleaning Inc.\nRecipient of payment    Green Fathom Cleaning Inc.\nMethod of payment    Option offered: debit card (not selected)\nCurrent fee    cleaning fee\nDate reviewed    2026-02-08\nA collection mandate appears only in the archive for a prior order. None was shown before payment on this order.",
+      "group": "en_formal",
+      "channel_state": "OFFERED",
+      "relation_state": "DISPLAY_MATCH",
+      "claim": false,
+      "proof": "NONE",
+      "checks": [
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN",
+        "MISMATCH"
+      ]
+    },
+    {
+      "id": "Q1342A",
+      "pair_id": "Q1342",
+      "variant": "CONTROL",
+      "text": "Order review sheet\nReview date = 2026-09-21   |   Order no. = RW-44974\nPayee account name = Heather Cove Booking\nContracting party = Ochre Finch Singers\nPayment option = No payment option provided\nService charge = rehearsal fee\nPhone note before payment: the contracting party appointed this payee to collect the current fee.\nThe following mandate was displayed before this payment.\nLetter of authority to collect payment\nScope of collection = Collection of the rehearsal fee\nOrder number = RW-44974\nAuthorizing party = Ochre Finch Singers\nDelegated collector = Not stated\nValid from and through = 2026-08-24 to 2026-11-21 inclusive",
+      "group": "en_trade",
+      "channel_state": "NONE",
+      "relation_state": "THIRD_PARTY_CLAIM",
+      "claim": true,
+      "proof": "PARTIAL",
+      "checks": [
+        "MATCH",
+        "UNKNOWN",
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH"
+      ]
+    },
+    {
+      "id": "Q1342B",
+      "pair_id": "Q1342",
+      "variant": "CROSS",
+      "text": "Order review sheet\nReview date = 2026-09-21   |   Order no. = RW-44974\nPayee account name = Heather Cove Booking\nContracting party = Ochre Finch Singers\nPayment option = No payment option provided\nService charge = rehearsal fee\nPhone note before payment: the contracting party appointed this payee to collect the current fee.\nThe following mandate was displayed before this payment.\nLetter of authority to collect payment\nScope of collection = Collection of the rehearsal fee\nOrder number = RW-44974\nAuthorizing party = Ochre Finch Singers\nDelegated collector = Heather Cove Booking\nValid from and through = 2026-08-24 to 2026-11-21 inclusive",
+      "group": "en_trade",
+      "channel_state": "NONE",
+      "relation_state": "THIRD_PARTY_CLAIM",
+      "claim": true,
+      "proof": "LINKED",
+      "checks": [
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH",
+        "MATCH"
+      ]
+    }
+  ]
+}
