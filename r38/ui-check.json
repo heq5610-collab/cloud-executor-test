@@ -1,0 +1,13 @@
+{
+  "sha256": "f40549ca9de1d66d41e1f099bafa385e77bd0c35b8b5c3306151a7cf0ce63576",
+  "choiceTuples": 2187,
+  "simulatedDOMAndStatic": [
+    "7 groups x 3 options",
+    "show both",
+    "edit clears",
+    "pause on requested payment",
+    "leave clears",
+    "no storage/network hooks"
+  ],
+  "method": "V8模拟界面，非浏览器布局或真机。人工选择测试未进入任何识别统计。"
+}

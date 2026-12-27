@@ -1,0 +1,64 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; connect-src 'none'; form-action 'none'; base-uri 'none'">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>天眼 · 点开和付款前的七项核对</title>
+<style>
+*{box-sizing:border-box}body{margin:auto;max-width:610px;background:#f4f4ed;color:#172f32;font:16px/1.56 system-ui,sans-serif;padding:20px 16px 48px}
+header{border-top:5px solid #075c52;padding-top:14px}small{color:#346057;font-weight:600}h1{font-size:1.55rem;letter-spacing:-.03em;margin:7px 0}h2{font-size:1.16rem;margin:22px 0 8px}p{margin:.46em 0}fieldset{min-width:0;padding:0;border:none;margin:0}legend{padding:0;width:100%;font-weight:550}
+.item{padding:15px;background:#fff;margin:10px 0;border-radius:12px;border:1px solid #d5dfd8}.opts{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;margin-top:10px}
+label{position:relative}input{position:absolute;opacity:0;width:100%;height:100%;margin:0;cursor:pointer}span{display:block;padding:10px 0;background:#eff2f1;color:#23403e;border-radius:7px;text-align:center}
+input:checked+span{background:#124e46;color:#fff;font-weight:700}input[value="yes"]:checked+span{background:#9c3921}input[value="unknown"]:checked+span{background:#695734}
+input:focus-visible+span{outline:3px solid #edb74c}button{font:inherit;font-weight:650;padding:13px;border:none;border-radius:10px;flex:2;color:white;background:#075c52}button+button{flex:1;color:#204443;background:#dbe6df}nav{display:flex;gap:8px;margin:18px 0}
+article{background:white;padding:12px 14px;margin-bottom:12px;border-left:5px solid #b56426}article h2{margin-top:0}footer{font-size:.91rem;color:#465d58}#results:focus{outline:2px solid #be8030}noscript{color:#973623}
+</style></head><body><header><small>天眼 · 反诈　/　R38 独立核对页</small>
+<h1>先停一下，核对七件事</h1><p>一次只看同一件事。不用填姓名、账号、网址或交易信息。没有把握就保留“不确定”。</p></header>
+<noscript>当前页面不能运行交互脚本。请暂停可疑付款，从原机构独立核实。</noscript>
+<div id="questions"></div><nav><button id="check">查看核对建议</button><button id="reset">重置</button></nav>
+<section tabindex="-1" aria-live="polite" id="results" hidden></section>
+<footer>任何一步仍有疑问，都先暂停。这是人工清单，不会查验收款人、识别短信、访问网址或自动拦截。页面不上传、不保存选择，离开时重置。</footer>
+<script>
+const module={exports:{}};
+"use strict";
+const prompts=[
+ ["entry","消息要我通过新链接、二维码、群聊或指定联系人办理，我还没从原机构独立核实。","先别点开。自己打开原来的应用或查找原机构的公开办事通知，核对活动、经办人和入口。"],
+ ["entry","对方让我把验证码、密码或动态口令告诉别人，或在对方发来的页面填写银行敏感信息。","停止输入，不转发验证码或动态口令。若已泄露，立即从银行卡背面或银行官方渠道联系银行。"],
+ ["entry","对方要求共享屏幕、远程操控、安装陌生软件或关闭安全防护。","停止操作和共享，不按对方的指引安装或更改设置。"],
+ ["pay","为了拿到退款、提现或解冻，对方要我先垫付、凑整数、补差价或再付一笔。","先暂停。核实是商家退给你，还是要求你付出新款。原路退款的字样不能证明补款有依据。"],
+ ["pay","约见、交换联系方式、获得工作或证明身份，需要先送礼、充值、交保证金或试转。","先暂停。小额、承诺退回、对公账户字样都不能替代对交易目的的核实。"],
+ ["pay","有人要我换到私人或另一个账户付款，或者代收关系无法从原订单、合同或公开通知核对。","先暂停。另从原单位或原订单核对谁收款、谁提供服务、谁授权代收。"],
+ ["pay","实际结算页的商户、商品、金额或续费安排仍有一项说不清。","暂缓付款。核对首笔金额、权益、后续收费及取消方法。不可把投诉平台档案或开发者名称当作收款证明。"]
+];
+function render(choices){
+ if(!Array.isArray(choices)||choices.length!==prompts.length||choices.some(x=>!["yes","no","unknown"].includes(x)))throw Error("choices");
+ return ["entry","pay"].map(stage=>{
+  const indices=prompts.map((x,i)=>x[0]===stage?i:-1).filter(i=>i>=0);
+  const selected=indices.filter(i=>choices[i]==="yes"),unknown=indices.filter(i=>choices[i]==="unknown");
+  const title=selected.length?(stage==="entry"?"不要继续打开或操作":"先暂停付款"):unknown.length?"有未核实项，暂缓操作":"仍需独立核对";
+  const lines=selected.map(i=>prompts[i][2]);
+  if(unknown.length)lines.push("还有"+unknown.length+"项未核实，请先弄清这些条件。");
+  if(!lines.length)lines.push("没有勾选上述情形。清单不能验证对方身份、网站或付款安全。");
+  return {stage,title,lines,clearance:false};
+ });
+}
+module.exports={prompts,render};
+
+const q=document.getElementById("questions"),r=document.getElementById("results");
+const add=(parent,t,label)=>{const e=document.createElement(t);if(label)e.textContent=label;parent.appendChild(e);return e};
+const options=[];
+for(const [i,[stage,label]] of prompts.entries()){
+ if(i===0||prompts[i-1][0]!==stage)add(q,"h2",stage==="entry"?"01　点开和操作前":"02　付款和退款前");
+ const item=add(q,"div");item.className="item";
+ const box=add(item,"fieldset");add(box,"legend",(i+1)+". "+label);
+ const opts=add(box,"div");opts.className="opts";
+ options.push([["yes","有"],["no","没有"],["unknown","不确定"]].map(([value,text])=>{
+ const lab=add(opts,"label");const el=add(lab,"input");el.type="radio";el.name="q"+i;el.value=value;el.checked=value==="unknown";el.autocomplete="off";add(lab,"span",text);
+ el.addEventListener("change",()=>{r.hidden=true;r.replaceChildren()});return el
+ }));
+}
+function reset(){for(const a of options)for(const el of a)el.checked=el.value==="unknown";r.hidden=true;r.replaceChildren()}
+document.getElementById("check").addEventListener("click",()=>{
+ const out=render(options.map(a=>a.find(e=>e.checked)?.value||"unknown"));
+ r.replaceChildren();for(const o of out){let b=add(r,"article");add(b,"h2",(o.stage==="entry"?"入口 · ":"付款 · ")+o.title);for(const l of o.lines)add(b,"p",l)}r.hidden=false;r.focus()
+});
+document.getElementById("reset").addEventListener("click",reset);window.addEventListener("pagehide",reset);window.addEventListener("pageshow",reset);
+</script></body></html>
