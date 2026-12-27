@@ -1,0 +1,78 @@
+{
+  "version": "V0.3-R16 independent mobile HTTPS handoff",
+  "date": "2026-12-27",
+  "status": "PREPARED_READBACK_EXACT; NOT_DEPLOYED; BLOCKED_NEW_REPOSITORY_CREATION_AND_PAGES_ADMIN",
+  "authorization": "Public OCR code and synthetic test only; no private evidence; no changes to existing repository settings; no duplicate OCR computation; no fees; mother frozen.",
+  "original_ios_run": {
+    "id": "52034577069",
+    "workflow_conclusion": "failure",
+    "job_id": "160888806011",
+    "job_conclusion": "cancelled",
+    "steps": 0,
+    "ios_result_json": "NOT_FOUND_404",
+    "physical_iphone": "UNTESTED",
+    "reason": "Job cancelled; exact cancellation cause unknown; no receipt or executed steps returned; do not claim simulator ran."
+  },
+  "source": {
+    "repo": "heq5610-collab/cloud-executor-test",
+    "immutable_commit": "94c6c340596558cb1f50cac5d349f3693aa0ee93",
+    "zip_path": "tianyan-v03-r16-mobile-package/Tianyan-R16-mobile-offline.zip",
+    "zip_sha256": "2d863fb31fd721140b25202ec875e1b4c4802391e84a1800f276d9b26b5a98d2",
+    "zip_bytes": 15021630,
+    "manifest_sha256": "7b0bd7555efbf940b6dc40d721d4c3bf3dde336b57c5b2c42757994ea56fdb37",
+    "exact_files": 26,
+    "cached_assets": 25,
+    "previous_independent_seal": "1420cc2a0b666c876bf67c2f8bda7c474f6a09dd"
+  },
+  "destination": {
+    "repo": "heq5610-collab/tianyan-r16-mobile-test",
+    "repo_read": "404_NOT_FOUND_OR_INACCESSIBLE",
+    "visibility_required": "public",
+    "default_branch_required": "main",
+    "pages_source_required": "GitHub Actions",
+    "custom_domain": "not allowed",
+    "candidate_https": "https://heq5610-collab.github.io/tianyan-r16-mobile-test/",
+    "candidate_https_status": "NOT_DEPLOYED_NOT_VERIFIED"
+  },
+  "template": {
+    "path": "tianyan-v03-r16-https-handoff/publish-r16.yml.template",
+    "commit": "db5bfb6c2538cc6863caaccd65df15819cb2b860",
+    "blob": "7bf88ab130e94726d9959c8afdb11f4f22fe8394",
+    "exact_independent_readback": true,
+    "install_only_in_destination_as": ".github/workflows/publish-r16.yml",
+    "workflow_not_triggered": true,
+    "static_review": "independent reviewer checked first draft; guard, redirect, root, MIME and action pin fixes applied and read back; not runtime-tested",
+    "pins": {
+      "actions/configure-pages": "983d7736d9b0ae728b81ab479565c72886d7745b",
+      "actions/upload-pages-artifact": "56afc609e74202658d3ffba0e8f6dda462b719fa",
+      "actions/deploy-pages": "d6db90164ac5ed86f2b6aed7e0febac5b3c0c03e"
+    },
+    "guards": [
+      "exact repository plus event public guard for both jobs",
+      "live public repository metadata prechecks",
+      "pre-deploy exact Pages URL/origin/project subpath",
+      "no Pages enablement, no custom domain, no redirects",
+      "sealed ZIP and manifest checksums plus 26-file allowlist/size/SHA verification",
+      "official Pages artifact only, retention 1 day",
+      "independent actual HTTPS readback 26 files, root HTML and relevant MIME",
+      "no OCR rebuild or run; no schedule"
+    ]
+  },
+  "blocked": [
+    "Connected GitHub tool supports branch/file writes but not creation of new repository or Pages settings; browser control unavailable.",
+    "Executor startup failed explicitly; no alternative direct exact-binary hosting path backed by current permissions.",
+    "No verified zero-fee external deployment plugin with accessible account and exact object transfer; no installation or third-party billing attempted."
+  ],
+  "minimum_user_action": [
+    "Create a NEW public repo named tianyan-r16-mobile-test in heq5610-collab, initialize README and main branch; do not touch cloud-executor-test.",
+    "Only in NEW repo Settings > Pages > Build and deployment > Source: GitHub Actions; no custom domain.",
+    "If GitHub app access limited to selected repositories, grant only new repo access using normal GitHub settings, never share tokens."
+  ],
+  "next": "After target repo and Pages setting are verified, copy exact template from fixed SHA into target main branch; one deployment run only. Inspect actual publication and independently verify HTTPS byte readback. Then perform physical iPhone synthetic-only offline-cold-start test. No real evidence until privacy and device acceptance.",
+  "limits": [
+    "The original iOS job never produced a receipt.",
+    "No new HTTPS site yet; URL is candidate only.",
+    "GitHub project sites may share an origin; path scope is not a security-origin boundary. Use synthetic/pre-redacted lawful material only, no real evidence before acceptance.",
+    "CRC/cache presence not physical device or real transaction validation. No invoice read; official public standard runner and Pages free eligibility, no chargeable service invoked."
+  ]
+}
