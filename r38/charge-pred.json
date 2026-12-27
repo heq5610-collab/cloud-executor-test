@@ -1,0 +1,162 @@
+[
+  {
+    "id": "M6026",
+    "pre": {
+      "r38": {
+        "level": "UNKNOWN",
+        "reason": "INSUFFICIENT",
+        "at": 1,
+        "label": "U",
+        "base": "review",
+        "baselineAlert": false
+      },
+      "r371": {
+        "level": "INFO",
+        "reason": "TERMS",
+        "label": "N",
+        "base": "review",
+        "baselineAlert": false
+      }
+    }
+  },
+  {
+    "id": "M1144",
+    "pre": {
+      "r38": {
+        "level": "VERIFY",
+        "reason": "EXTERNAL",
+        "at": 1,
+        "label": "R",
+        "base": "review",
+        "baselineAlert": false
+      },
+      "r371": {
+        "level": "VERIFY",
+        "reason": "R37_VERIFY_FEE",
+        "label": "R",
+        "base": "review",
+        "baselineAlert": false
+      }
+    }
+  },
+  {
+    "id": "M9035",
+    "pre": {
+      "r38": {
+        "level": "VERIFY",
+        "reason": "REQUEST",
+        "at": 1,
+        "label": "R",
+        "base": "caution",
+        "baselineAlert": true
+      },
+      "r371": {
+        "level": "VERIFY",
+        "reason": "CORROBORATED",
+        "label": "R",
+        "base": "caution",
+        "baselineAlert": true
+      }
+    }
+  },
+  {
+    "id": "M9334",
+    "pre": {
+      "r38": {
+        "level": "STOP",
+        "reason": "PAY_BEFORE_REFUND",
+        "at": 1,
+        "label": "R",
+        "base": "stop",
+        "baselineAlert": true
+      },
+      "r371": {
+        "level": "STOP",
+        "reason": "UNFREEZE",
+        "label": "R",
+        "base": "stop",
+        "baselineAlert": true
+      }
+    }
+  },
+  {
+    "id": "M4058",
+    "pre": {
+      "r38": {
+        "level": "STOP",
+        "reason": "SOCIAL_GATE",
+        "at": 1,
+        "label": "R",
+        "base": "stop",
+        "baselineAlert": true
+      },
+      "r371": {
+        "level": "STOP",
+        "reason": "GIFT_GATE",
+        "label": "R",
+        "base": "stop",
+        "baselineAlert": true
+      }
+    }
+  },
+  {
+    "id": "M4384",
+    "pre": {
+      "r38": {
+        "level": "UNKNOWN",
+        "reason": "INSUFFICIENT",
+        "at": 1,
+        "label": "U",
+        "base": "stop",
+        "baselineAlert": true
+      },
+      "r371": {
+        "level": "VERIFY",
+        "reason": "R37_VERIFY_FEE",
+        "label": "R",
+        "base": "stop",
+        "baselineAlert": true
+      }
+    }
+  },
+  {
+    "id": "M7852",
+    "pre": {
+      "r38": {
+        "level": "UNKNOWN",
+        "reason": "INSUFFICIENT",
+        "at": 1,
+        "label": "U",
+        "base": "stop",
+        "baselineAlert": true
+      },
+      "r371": {
+        "level": "STOP",
+        "reason": "R37_SOCIAL_GATE",
+        "label": "R",
+        "base": "stop",
+        "baselineAlert": true
+      }
+    }
+  },
+  {
+    "id": "M8850",
+    "pre": {
+      "r38": {
+        "level": "UNKNOWN",
+        "reason": "INSUFFICIENT",
+        "at": 1,
+        "label": "U",
+        "base": "review",
+        "baselineAlert": false
+      },
+      "r371": {
+        "level": "INFO",
+        "reason": "TERMS",
+        "label": "N",
+        "base": "review",
+        "baselineAlert": false
+      }
+    }
+  }
+]
