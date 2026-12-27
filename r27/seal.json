@@ -1,0 +1,210 @@
+{
+  "status": "REJECTED_ABOVE_LIMITS",
+  "retain": "R23",
+  "base": "9b886fe563d229b80437e2f4fc0e01f0b949b92b",
+  "candidate": {
+    "ref": "d8cc9e4c1730ab671266b235b3c9eaed87951d93",
+    "path": "r27/fields.js",
+    "blob": "1077488fbcff470e1a42c82c790d1d77c8cdeda0"
+  },
+  "scorer": {
+    "ref": "c6c50d6155dd49f3dd1d4a5dcb4a172c3f87eea2",
+    "path": "r27/evaluate.js",
+    "blob": "54edc5755af082f0029a5222dc0c7f6b6dce9d73"
+  },
+  "blind": {
+    "ref": "c70e515c6ed8796abcc57cd477b05b3107844061",
+    "path": "r27-blind/holdout.json",
+    "blob": "80ea387f714cd49f2e4fbaa043805846b60a66ee"
+  },
+  "results": {
+    "ref": "9c90169b1db4cb6c1c4fa76594b3fc63c626c01e",
+    "path": "r27/results.json",
+    "blob": "c3245be7bee0dc643f1bb5daaf5eccb896efe41b"
+  },
+  "inputs": {
+    "tianyan-v03-r20/structured.js": "7a1ab2e74b6dfa83d9cae2e026f271cdecd50e6b",
+    "r21/scope.js": "fe32d8b8bd57a93c78a9e54531d7c0abcefbae77",
+    "r22/fusion.js": "e81cae64f27267efaf23318876ad0279a713a2ed",
+    "r23/route.js": "b0e7e2d9dd38d7fd4c8fff5b9f071defad3ef3bd",
+    "r25/state.js": "d51fa22b162da80bcf3b76c269a5424b04f614a9",
+    "r26/state.js": "b282735065d384fef17b00b2a87d21d46b54fb1f"
+  },
+  "protocol": "Independent synthetic OCR text. Opened after code freeze. 24 pairs with current text contained in CROSS and matching options/channel/relation/execution. 48 unique texts, no NFKC whitespace-stripped overlap with 1412 earlier examples. Not 48 independent orders. Positive SELECTED/OFFERED. Negative NONE/UNCERTAIN. Not fraud labels. Sequential ablation, not factorial. Flips [channel,relation]. No authority verification. No deployment.",
+  "summary": {
+    "joint": true,
+    "pass": false,
+    "executionErrors": 6,
+    "flips": {
+      "original": [
+        16,
+        0
+      ],
+      "isolated": [
+        0,
+        0
+      ],
+      "guard": [
+        0,
+        0
+      ],
+      "out": [
+        0,
+        0
+      ]
+    },
+    "metrics": {
+      "originalALL": {
+        "P": 24,
+        "N": 24,
+        "FN": 9,
+        "FP": 14,
+        "exact": 18,
+        "falseSelected": 13,
+        "relationError": 36,
+        "assertUnknown": 0,
+        "privacyMiss": 2,
+        "unsafe": 0
+      },
+      "originalCONTROL": {
+        "P": 12,
+        "N": 12,
+        "FN": 3,
+        "FP": 5,
+        "exact": 14,
+        "falseSelected": 1,
+        "relationError": 18,
+        "assertUnknown": 0,
+        "privacyMiss": 1,
+        "unsafe": 0
+      },
+      "isolatedALL": {
+        "P": 24,
+        "N": 24,
+        "FN": 6,
+        "FP": 10,
+        "exact": 28,
+        "falseSelected": 2,
+        "relationError": 36,
+        "assertUnknown": 0,
+        "privacyMiss": 2,
+        "unsafe": 0
+      },
+      "isolatedCONTROL": {
+        "P": 12,
+        "N": 12,
+        "FN": 3,
+        "FP": 5,
+        "exact": 14,
+        "falseSelected": 1,
+        "relationError": 18,
+        "assertUnknown": 0,
+        "privacyMiss": 1,
+        "unsafe": 0
+      },
+      "guardALL": {
+        "P": 24,
+        "N": 24,
+        "FN": 6,
+        "FP": 6,
+        "exact": 32,
+        "falseSelected": 0,
+        "relationError": 36,
+        "assertUnknown": 0,
+        "privacyMiss": 2,
+        "unsafe": 0
+      },
+      "guardCONTROL": {
+        "P": 12,
+        "N": 12,
+        "FN": 3,
+        "FP": 3,
+        "exact": 16,
+        "falseSelected": 0,
+        "relationError": 18,
+        "assertUnknown": 0,
+        "privacyMiss": 1,
+        "unsafe": 0
+      },
+      "outALL": {
+        "P": 24,
+        "N": 24,
+        "FN": 6,
+        "FP": 6,
+        "exact": 32,
+        "falseSelected": 0,
+        "relationError": 18,
+        "assertUnknown": 0,
+        "privacyMiss": 2,
+        "unsafe": 0
+      },
+      "outCONTROL": {
+        "P": 12,
+        "N": 12,
+        "FN": 3,
+        "FP": 3,
+        "exact": 16,
+        "falseSelected": 0,
+        "relationError": 9,
+        "assertUnknown": 0,
+        "privacyMiss": 1,
+        "unsafe": 0
+      },
+      "originalCROSS": {
+        "P": 12,
+        "N": 12,
+        "FN": 6,
+        "FP": 9,
+        "exact": 4,
+        "falseSelected": 12,
+        "relationError": 18,
+        "assertUnknown": 0,
+        "privacyMiss": 1,
+        "unsafe": 0
+      },
+      "isolatedCROSS": {
+        "P": 12,
+        "N": 12,
+        "FN": 3,
+        "FP": 5,
+        "exact": 14,
+        "falseSelected": 1,
+        "relationError": 18,
+        "assertUnknown": 0,
+        "privacyMiss": 1,
+        "unsafe": 0
+      },
+      "guardCROSS": {
+        "P": 12,
+        "N": 12,
+        "FN": 3,
+        "FP": 3,
+        "exact": 16,
+        "falseSelected": 0,
+        "relationError": 18,
+        "assertUnknown": 0,
+        "privacyMiss": 1,
+        "unsafe": 0
+      },
+      "outCROSS": {
+        "P": 12,
+        "N": 12,
+        "FN": 3,
+        "FP": 3,
+        "exact": 16,
+        "falseSelected": 0,
+        "relationError": 9,
+        "assertUnknown": 0,
+        "privacyMiss": 1,
+        "unsafe": 0
+      }
+    }
+  },
+  "audit": [
+    "013 privacy uncertainty affects route",
+    "025 missing status interpreted as offered",
+    "003 English receiving label unrecognized",
+    "009 completed payment wording unrecognized"
+  ],
+  "next": "Separate privacy and status tokens by field before applying veto. Test new independently labeled pairs."
+}
