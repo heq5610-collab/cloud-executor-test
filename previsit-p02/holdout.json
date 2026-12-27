@@ -1,0 +1,362 @@
+[
+  {
+    "id": 1,
+    "url": "https://qinghe.invalid/会员/续费?套餐=月度&自动续费=默认勾选",
+    "p1": "UNKNOWN",
+    "a": {
+      "level": "I",
+      "reason": "routine-wording",
+      "clearance": false
+    },
+    "b": {
+      "level": "I",
+      "reason": "routine-wording",
+      "clearance": false
+    }
+  },
+  {
+    "id": 2,
+    "url": "https://example.org/钱包/提现?方式=银行卡&手续费=到账前扣除",
+    "p1": "UNKNOWN",
+    "a": {
+      "level": "S",
+      "reason": "conditional-payment",
+      "clearance": false
+    },
+    "b": {
+      "level": "S",
+      "reason": "conditional-payment",
+      "clearance": false
+    }
+  },
+  {
+    "id": 3,
+    "url": "https://example.net/邀请/奖励?条件=好友完成首次订单",
+    "p1": "UNKNOWN",
+    "a": {
+      "level": "I",
+      "reason": "routine-wording",
+      "clearance": false
+    },
+    "b": {
+      "level": "I",
+      "reason": "routine-wording",
+      "clearance": false
+    }
+  },
+  {
+    "id": 4,
+    "url": "https://youyuan.invalid/退款/核验?凭证=支付密码",
+    "p1": "UNKNOWN",
+    "a": {
+      "level": "S",
+      "reason": "conditional-payment",
+      "clearance": false
+    },
+    "b": {
+      "level": "S",
+      "reason": "conditional-payment",
+      "clearance": false
+    }
+  },
+  {
+    "id": 5,
+    "url": "https://example.net/r/K7mQ2",
+    "p1": "UNKNOWN",
+    "a": {
+      "level": "U",
+      "reason": "insufficient",
+      "clearance": false
+    },
+    "b": {
+      "level": "U",
+      "reason": "insufficient",
+      "clearance": false
+    }
+  },
+  {
+    "id": 6,
+    "url": "https://hongniang.invalid/服务/预约?项目=线下相亲&收费=到店支付",
+    "p1": "UNKNOWN",
+    "a": {
+      "level": "S",
+      "reason": "conditional-payment",
+      "clearance": false
+    },
+    "b": {
+      "level": "S",
+      "reason": "conditional-payment",
+      "clearance": false
+    }
+  },
+  {
+    "id": 7,
+    "url": "https://example.org/返利/领取?条件=补交保证金",
+    "p1": "UNKNOWN",
+    "a": {
+      "level": "S",
+      "reason": "conditional-payment",
+      "clearance": false
+    },
+    "b": {
+      "level": "S",
+      "reason": "conditional-payment",
+      "clearance": false
+    }
+  },
+  {
+    "id": 8,
+    "url": "https://qinghe.invalid/会员/续费?套餐=月度&自动续费=自主勾选",
+    "p1": "UNKNOWN",
+    "a": {
+      "level": "I",
+      "reason": "routine-wording",
+      "clearance": false
+    },
+    "b": {
+      "level": "I",
+      "reason": "routine-wording",
+      "clearance": false
+    }
+  },
+  {
+    "id": 9,
+    "url": "https://xinyu.invalid/钱包/结算?佣金来源=成功推荐会员",
+    "p1": "UNKNOWN",
+    "a": {
+      "level": "I",
+      "reason": "routine-wording",
+      "clearance": false
+    },
+    "b": {
+      "level": "I",
+      "reason": "routine-wording",
+      "clearance": false
+    }
+  },
+  {
+    "id": 10,
+    "url": "https://example.net/客服/退款?渠道=私人收款码",
+    "p1": "UNKNOWN",
+    "a": {
+      "level": "U",
+      "reason": "insufficient",
+      "clearance": false
+    },
+    "b": {
+      "level": "U",
+      "reason": "insufficient",
+      "clearance": false
+    }
+  },
+  {
+    "id": 11,
+    "url": "https://example.org/s/8bP4x",
+    "p1": "UNKNOWN",
+    "a": {
+      "level": "U",
+      "reason": "insufficient",
+      "clearance": false
+    },
+    "b": {
+      "level": "U",
+      "reason": "insufficient",
+      "clearance": false
+    }
+  },
+  {
+    "id": 12,
+    "url": "https://hongniang.invalid/服务/预约?项目=线下相亲&收费=私聊转账",
+    "p1": "UNKNOWN",
+    "a": {
+      "level": "S",
+      "reason": "conditional-payment",
+      "clearance": false
+    },
+    "b": {
+      "level": "S",
+      "reason": "conditional-payment",
+      "clearance": false
+    }
+  },
+  {
+    "id": 13,
+    "url": "https://example.net/客服/退款?渠道=原支付账户",
+    "p1": "UNKNOWN",
+    "a": {
+      "level": "S",
+      "reason": "conditional-payment",
+      "clearance": false
+    },
+    "b": {
+      "level": "S",
+      "reason": "conditional-payment",
+      "clearance": false
+    }
+  },
+  {
+    "id": 14,
+    "url": "https://xinyu.invalid/钱包/结算?佣金来源=诱导对方充值",
+    "p1": "UNKNOWN",
+    "a": {
+      "level": "S",
+      "reason": "conditional-payment",
+      "clearance": false
+    },
+    "b": {
+      "level": "S",
+      "reason": "conditional-payment",
+      "clearance": false
+    }
+  },
+  {
+    "id": 15,
+    "url": "https://youyuan.invalid/退款/核验?凭证=订单编号",
+    "p1": "UNKNOWN",
+    "a": {
+      "level": "I",
+      "reason": "routine-wording",
+      "clearance": false
+    },
+    "b": {
+      "level": "I",
+      "reason": "routine-wording",
+      "clearance": false
+    }
+  },
+  {
+    "id": 16,
+    "url": "https://example.org/返利/领取?条件=订单已签收",
+    "p1": "UNKNOWN",
+    "a": {
+      "level": "I",
+      "reason": "routine-wording",
+      "clearance": false
+    },
+    "b": {
+      "level": "I",
+      "reason": "routine-wording",
+      "clearance": false
+    }
+  },
+  {
+    "id": 17,
+    "url": "https://example.net/邀请/奖励?条件=下级持续发展下级",
+    "p1": "UNKNOWN",
+    "a": {
+      "level": "U",
+      "reason": "insufficient",
+      "clearance": false
+    },
+    "b": {
+      "level": "U",
+      "reason": "insufficient",
+      "clearance": false
+    }
+  },
+  {
+    "id": 18,
+    "url": "https://example.org/钱包/提现?方式=银行卡&手续费=另行汇款",
+    "p1": "UNKNOWN",
+    "a": {
+      "level": "S",
+      "reason": "conditional-payment",
+      "clearance": false
+    },
+    "b": {
+      "level": "S",
+      "reason": "conditional-payment",
+      "clearance": false
+    }
+  },
+  {
+    "id": 19,
+    "url": "https://example.net/r/K7nQ2",
+    "p1": "UNKNOWN",
+    "a": {
+      "level": "U",
+      "reason": "insufficient",
+      "clearance": false
+    },
+    "b": {
+      "level": "U",
+      "reason": "insufficient",
+      "clearance": false
+    }
+  },
+  {
+    "id": 20,
+    "url": "https://lianxin.invalid/认证/真人?验证方式=向指定账户转账",
+    "p1": "UNKNOWN",
+    "a": {
+      "level": "U",
+      "reason": "insufficient",
+      "clearance": false
+    },
+    "b": {
+      "level": "U",
+      "reason": "insufficient",
+      "clearance": false
+    }
+  },
+  {
+    "id": 21,
+    "url": "https://example.org/s/8bR4x",
+    "p1": "UNKNOWN",
+    "a": {
+      "level": "U",
+      "reason": "insufficient",
+      "clearance": false
+    },
+    "b": {
+      "level": "U",
+      "reason": "insufficient",
+      "clearance": false
+    }
+  },
+  {
+    "id": 22,
+    "url": "https://lianxin.invalid/认证/真人?验证方式=站内视频核验",
+    "p1": "UNKNOWN",
+    "a": {
+      "level": "U",
+      "reason": "insufficient",
+      "clearance": false
+    },
+    "b": {
+      "level": "U",
+      "reason": "insufficient",
+      "clearance": false
+    }
+  },
+  {
+    "id": 23,
+    "url": "https://xiangyu.invalid/聊天/计费?模式=按次&价格展示=发送前",
+    "p1": "UNKNOWN",
+    "a": {
+      "level": "I",
+      "reason": "routine-wording",
+      "clearance": false
+    },
+    "b": {
+      "level": "I",
+      "reason": "routine-wording",
+      "clearance": false
+    }
+  },
+  {
+    "id": 24,
+    "url": "https://xiangyu.invalid/聊天/计费?模式=按次&价格展示=扣费后",
+    "p1": "UNKNOWN",
+    "a": {
+      "level": "I",
+      "reason": "routine-wording",
+      "clearance": false
+    },
+    "b": {
+      "level": "I",
+      "reason": "routine-wording",
+      "clearance": false
+    }
+  }
+]
