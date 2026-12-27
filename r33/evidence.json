@@ -1,0 +1,379 @@
+{
+  "asOf": "2026-12-27",
+  "links": {
+    "ftc": "https://www.ftc.gov/news-events/news/press-releases/2014/10/online-dating-service-agrees-stop-deceptive-use-fake-profiles",
+    "acm": "https://www.acm.nl/en/publications/users-fake-dating-websites-receive-over-9-million-euros-financial-compensation",
+    "vzbv": "https://www.vzbv.de/urteile/flirt-plattform-muss-fake-profile-offenlegen",
+    "deCourt": "https://www.vzbv.de/sites/default/files/2022-06/22_05-04_LG-Flensburg_Urteil_Flirt-Plattform.pdf",
+    "meet": "https://www.trustpilot.com/review/meet-n-hook.com",
+    "meetop": "https://datingspot24.com/reviews/meet-n-hook.com-experience/",
+    "bbb": "https://www.bbb.org/scamtracker/lookupscam/1116519",
+    "dehome": "https://de.trustpilot.com/review/michverlieben.de",
+    "golden": "https://www.trustpilot.com/review/goldenromances.com",
+    "shen": "https://www.xzrbw.cn/info/2118/472303.htm",
+    "hz": "https://www.thepaper.cn/newsDetail_forward_34763920",
+    "szamt": "https://scjgj.quanzhou.gov.cn/xxgk/ztzl/fcxxkt/202412/t20241230_3124471.htm",
+    "qccjia": "https://top.chinaz.com/Html/site_jiayuan.com.html",
+    "jiasec": "https://www.sec.gov/Archives/edgar/data/1511683/000110465916120647/a16-3250_120f.htm",
+    "jiayuan": "https://www.shyp.gov.cn/shypq/yshj-gzdt/20171019/18300.html",
+    "ctrljia": "https://zxb.ccn.com.cn/html/zxb/20240416/126513.html",
+    "qcczh": "https://top.chinaz.com/Html/site_zhenai.com.html",
+    "bumble": "https://bumble.com/en-us/terms",
+    "applebum": "https://apps.apple.com/pt/app/bumble-dating-app-chat-date/id930441707",
+    "momoapp": "https://apps.apple.com/pa/app/momo%E9%99%8C%E9%99%8C/id448165862",
+    "play": "https://play.google.com/store/apps/details?id=com.udates",
+    "once": "https://www.trustpilot.com/review/getonce.com",
+    "at2": "https://www.watchlist-internet.at/news/falsche-zahlungsaufforderungen-von-datingplattformen/",
+    "momo": "https://www.sec.gov/Archives/edgar/data/1610601/000119312526183444/d13143d20f.htm",
+    "portal": "https://data.gov.tw/dataset/176455"
+  },
+  "rule": "Exact host or segregate. No live verification. Adjacent operator, app, similarly named or other-host records have no automatic adverse transfer. Non-official web sources are leads only. Date of exposure is not necessarily date of transaction.",
+  "domainHistory": {
+    "A01": {
+      "checked": "2026-12-27",
+      "method": "whois",
+      "error": false,
+      "created": "2021-05-19T08:46:14+00:00",
+      "expires": "2027-05-19T08:46:14+00:00",
+      "registrar": "Name.com, Inc."
+    },
+    "A02": {
+      "checked": "2026-12-27",
+      "method": "whois",
+      "error": false,
+      "created": "2025-06-06T14:18:54+00:00",
+      "expires": "2027-06-06T14:18:54+00:00",
+      "registrar": "Key-Systems GmbH"
+    },
+    "provenance": "Malwarebytes WHOIS/registry snapshots of two public names. Not historical ownership or registration of controlling entity. No hosting or contact data retained."
+  },
+  "sourceMap": {
+    "TW165": "portal, official-receipt.json",
+    "ACM": "acm, list of 17 domains from one redress commitment",
+    "FTC": "ftc, 3 explicitly named domains of a larger case",
+    "DECOURT": "deCourt page 2 & vzbv, civil order exact www host",
+    "TP": "A01 meet; A02 golden; A03 dehome, all one review family",
+    "BBB": "bbb, a consumer submission, not official verification",
+    "BUMBLE_TERMS": "bumble, sections  payment and terms",
+    "APPLE_LISTING": "applebum, provider is one member of a group; commercial reference only",
+    "HELLO_20F": "momo, operator and license statement in issuer filing only",
+    "CHINAZ": "C04 qcczh; C05 qccjia, secondary only",
+    "JIAYUAN_20F": "jiasec, historical company disclosure only",
+    "WHOIS": "domainHistory"
+  },
+  "separated": [
+    [
+      "A01",
+      "One BBB allegation dated 2025-11-28 and two Trustpilot reports published 2026-11-16 and 11-28; distinct channel and story, author identities not verified. Third-party report meetop cites historical terms dated 2022, names Take Two Digital Ltd. Current operator not established."
+    ],
+    [
+      "A02",
+      "Specific complaint dated 2026-12-06, positive experience dated 2026-12-09 on same platform. Not two independent allegations."
+    ],
+    [
+      "A03 / A04",
+      "German consumer organization describes a final civil ruling on ME Media GmbH. Exact www host appears on court page 2. Complaint about extended chat on apex listing dated 2026-12-04. No inference of same conduct now; .com materials at at2 excluded."
+    ],
+    [
+      "C02",
+      "Hello Group disclosure says license expires Dec 2026, no exact renewal evidence. App store developer and m. subdomain not carried across."
+    ],
+    [
+      "C03 / C05",
+      "SEC company disclosure for historical primary www host, Shanghai district corroborates brand. Third-party ICP lead for apex only 沪ICP备09045640号-1 Shanghai Huaqianshu dated 2025-12-07. Official live filing not verified. Historical app conduct in ctrljia not website-level gold."
+    ],
+    [
+      "C04",
+      "Company-level public 2024 misleading advertising case in szamt, no attribution of criminal fraud to domain."
+    ],
+    [
+      "Mainland",
+      "shen 2026-12-18 and hz 2026-12-22 concern web invitations followed by membership and authentication requests. Neither report provides a hostname. No guessed link."
+    ],
+    [
+      "Application-only",
+      "play app updated 2026-12-21; developer Xeanco Ltd explains paid chat exceptions, consumer allegations and fee disclosures appear side-by-side. No website label."
+    ]
+  ],
+  "lookupDemo": [
+    {
+      "id": "TY013",
+      "decision": "CONFIRMED_HISTORY",
+      "reason": "HISTORICAL_OFFICIAL_ENTRY",
+      "rows": [
+        1
+      ]
+    },
+    {
+      "id": "TY010",
+      "decision": "CONFIRMED_HISTORY",
+      "reason": "HISTORICAL_OFFICIAL_ENTRY",
+      "rows": [
+        1
+      ]
+    },
+    {
+      "id": "TY014",
+      "decision": "CONFIRMED_HISTORY",
+      "reason": "HISTORICAL_OFFICIAL_ENTRY",
+      "rows": [
+        1
+      ]
+    },
+    {
+      "id": "TY015",
+      "decision": "CONFIRMED_HISTORY",
+      "reason": "HISTORICAL_OFFICIAL_ENTRY",
+      "rows": [
+        1
+      ]
+    },
+    {
+      "id": "TY012",
+      "decision": "CONFIRMED_HISTORY",
+      "reason": "HISTORICAL_OFFICIAL_ENTRY",
+      "rows": [
+        1
+      ]
+    },
+    {
+      "id": "TY009",
+      "decision": "CONFIRMED_HISTORY",
+      "reason": "HISTORICAL_OFFICIAL_ENTRY",
+      "rows": [
+        1
+      ]
+    },
+    {
+      "id": "TY011",
+      "decision": "CONFIRMED_HISTORY",
+      "reason": "HISTORICAL_OFFICIAL_ENTRY",
+      "rows": [
+        1
+      ]
+    },
+    {
+      "id": "NL1",
+      "decision": "CONFIRMED_HISTORY",
+      "reason": "HISTORICAL_OFFICIAL_ENTRY",
+      "rows": [
+        1
+      ]
+    },
+    {
+      "id": "NL2",
+      "decision": "CONFIRMED_HISTORY",
+      "reason": "HISTORICAL_OFFICIAL_ENTRY",
+      "rows": [
+        1
+      ]
+    },
+    {
+      "id": "NL3",
+      "decision": "CONFIRMED_HISTORY",
+      "reason": "HISTORICAL_OFFICIAL_ENTRY",
+      "rows": [
+        1
+      ]
+    },
+    {
+      "id": "NL4",
+      "decision": "CONFIRMED_HISTORY",
+      "reason": "HISTORICAL_OFFICIAL_ENTRY",
+      "rows": [
+        1
+      ]
+    },
+    {
+      "id": "NL5",
+      "decision": "CONFIRMED_HISTORY",
+      "reason": "HISTORICAL_OFFICIAL_ENTRY",
+      "rows": [
+        1
+      ]
+    },
+    {
+      "id": "NL6",
+      "decision": "CONFIRMED_HISTORY",
+      "reason": "HISTORICAL_OFFICIAL_ENTRY",
+      "rows": [
+        1
+      ]
+    },
+    {
+      "id": "NL7",
+      "decision": "CONFIRMED_HISTORY",
+      "reason": "HISTORICAL_OFFICIAL_ENTRY",
+      "rows": [
+        1
+      ]
+    },
+    {
+      "id": "NL8",
+      "decision": "CONFIRMED_HISTORY",
+      "reason": "HISTORICAL_OFFICIAL_ENTRY",
+      "rows": [
+        1
+      ]
+    },
+    {
+      "id": "NL9",
+      "decision": "CONFIRMED_HISTORY",
+      "reason": "HISTORICAL_OFFICIAL_ENTRY",
+      "rows": [
+        1
+      ]
+    },
+    {
+      "id": "NL10",
+      "decision": "CONFIRMED_HISTORY",
+      "reason": "HISTORICAL_OFFICIAL_ENTRY",
+      "rows": [
+        1
+      ]
+    },
+    {
+      "id": "NL11",
+      "decision": "CONFIRMED_HISTORY",
+      "reason": "HISTORICAL_OFFICIAL_ENTRY",
+      "rows": [
+        1
+      ]
+    },
+    {
+      "id": "NL12",
+      "decision": "CONFIRMED_HISTORY",
+      "reason": "HISTORICAL_OFFICIAL_ENTRY",
+      "rows": [
+        1
+      ]
+    },
+    {
+      "id": "NL13",
+      "decision": "CONFIRMED_HISTORY",
+      "reason": "HISTORICAL_OFFICIAL_ENTRY",
+      "rows": [
+        1
+      ]
+    },
+    {
+      "id": "NL14",
+      "decision": "CONFIRMED_HISTORY",
+      "reason": "HISTORICAL_OFFICIAL_ENTRY",
+      "rows": [
+        1
+      ]
+    },
+    {
+      "id": "NL15",
+      "decision": "CONFIRMED_HISTORY",
+      "reason": "HISTORICAL_OFFICIAL_ENTRY",
+      "rows": [
+        1
+      ]
+    },
+    {
+      "id": "NL16",
+      "decision": "CONFIRMED_HISTORY",
+      "reason": "HISTORICAL_OFFICIAL_ENTRY",
+      "rows": [
+        1
+      ]
+    },
+    {
+      "id": "NL17",
+      "decision": "CONFIRMED_HISTORY",
+      "reason": "HISTORICAL_OFFICIAL_ENTRY",
+      "rows": [
+        1
+      ]
+    },
+    {
+      "id": "US1",
+      "decision": "CONFIRMED_HISTORY",
+      "reason": "HISTORICAL_OFFICIAL_ENTRY",
+      "rows": [
+        1
+      ]
+    },
+    {
+      "id": "US2",
+      "decision": "CONFIRMED_HISTORY",
+      "reason": "HISTORICAL_OFFICIAL_ENTRY",
+      "rows": [
+        1
+      ]
+    },
+    {
+      "id": "US3",
+      "decision": "CONFIRMED_HISTORY",
+      "reason": "HISTORICAL_OFFICIAL_ENTRY",
+      "rows": [
+        1
+      ]
+    },
+    {
+      "id": "A04",
+      "decision": "CONFIRMED_HISTORY",
+      "reason": "HISTORICAL_OFFICIAL_ENTRY",
+      "rows": [
+        1
+      ]
+    },
+    {
+      "id": "A03",
+      "decision": "UNKNOWN",
+      "reason": "DISPUTE_OR_SINGLE_SOURCE",
+      "rows": []
+    },
+    {
+      "id": "A01",
+      "decision": "SUSPECTED",
+      "reason": "INDEPENDENT_ALLEGATIONS",
+      "rows": [
+        1,
+        2
+      ]
+    },
+    {
+      "id": "A02",
+      "decision": "UNKNOWN",
+      "reason": "DISPUTE_OR_SINGLE_SOURCE",
+      "rows": []
+    },
+    {
+      "id": "C01",
+      "decision": "CONTROL",
+      "reason": "DOCUMENTED_COMPARATOR_ONLY",
+      "rows": [
+        1,
+        2
+      ]
+    },
+    {
+      "id": "C02",
+      "decision": "UNKNOWN",
+      "reason": "INSUFFICIENT",
+      "rows": []
+    },
+    {
+      "id": "C03",
+      "decision": "UNKNOWN",
+      "reason": "INSUFFICIENT",
+      "rows": []
+    },
+    {
+      "id": "C04",
+      "decision": "UNKNOWN",
+      "reason": "INSUFFICIENT",
+      "rows": []
+    },
+    {
+      "id": "C05",
+      "decision": "UNKNOWN",
+      "reason": "INSUFFICIENT",
+      "rows": []
+    }
+  ],
+  "witnessNumbering": "Indices are one-based within digest-filtered evidence rows. 36 readable hosts. Four extra keys from public CSV included without resolving raw names."
+}
