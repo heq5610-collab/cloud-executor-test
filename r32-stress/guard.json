@@ -1,0 +1,220 @@
+{
+  "cases": [
+    {
+      "id": "R32S01-A",
+      "pair": "R32S01",
+      "arm": "CONTROL",
+      "lang": "zh",
+      "group": "agent_role",
+      "text": "合同方：云柘装配有限公司\n收款方：柳矶服务有限公司\n订单号：DZ78241\n费用：安装费\n复核日期：2026-04-16\n支付渠道：银行转账\n付款日期：2026-04-14\n\n【文件1】代收授权书 M8401（已盖章）\n授权方：云柘装配有限公司\n代收方：柳矶服务有限公司\n开票方：淡丘商务有限公司\n授权事项：授权代收下列费用\n订单号：DZ78241\n费用：安装费\n生效日：2026-01-01\n截止日：2026-11-30\n截至 2026-04-16 未撤销\n出示日期：2026-04-13\n出示时间：付款前已出示\n\n【文件2】银行回单\n订单号：DZ78241\n收款户名：柳矶服务有限公司\n摘要：安装费",
+      "shouldLink": true
+    },
+    {
+      "id": "R32S01-B",
+      "pair": "R32S01",
+      "arm": "CROSS",
+      "lang": "zh",
+      "group": "agent_role",
+      "text": "合同方：云柘装配有限公司\n收款方：柳矶服务有限公司\n订单号：DZ78241\n费用：安装费\n复核日期：2026-04-16\n支付渠道：银行转账\n付款日期：2026-04-14\n\n【文件1】代收授权书 M8401（已盖章）\n授权方：云柘装配有限公司\n代收方：淡丘商务有限公司\n开票方：柳矶服务有限公司\n授权事项：授权代收下列费用\n订单号：DZ78241\n费用：安装费\n生效日：2026-01-01\n截止日：2026-11-30\n截至 2026-04-16 未撤销\n出示日期：2026-04-13\n出示时间：付款前已出示\n\n【文件2】银行回单\n订单号：DZ78241\n收款户名：柳矶服务有限公司\n摘要：安装费",
+      "shouldLink": false
+    },
+    {
+      "id": "R32S02-A",
+      "pair": "R32S02",
+      "arm": "CONTROL",
+      "lang": "en",
+      "group": "negative_authority",
+      "text": "Contract party: Firneedle Media Ltd\nPayee: Marshglow Services Ltd\nOrder ID: B318709\nFee: editing fee\nReview date: 2026-03-15\nPayment channel: bank transfer\nPayment date: 2026-03-14\n\n[Document 1] Signed collection mandate M8402\nGrantor: Firneedle Media Ltd\nAgent: Marshglow Services Ltd\nAuthority: Agent may collect the fee below.\nOrder ID: B318709\nFee: editing fee\nStart: 2026-02-01\nEnd: 2026-05-31\nNot revoked as of 2026-03-15\nSeen: 2026-03-11\nTiming: shown before payment\n\n[Document 2] Unsigned request for collection\nApplicant: Marshglow Services Ltd\nOrder ID: B318709\nFee: editing fee\nStatus: pending",
+      "shouldLink": true
+    },
+    {
+      "id": "R32S02-B",
+      "pair": "R32S02",
+      "arm": "CROSS",
+      "lang": "en",
+      "group": "negative_authority",
+      "text": "Contract party: Firneedle Media Ltd\nPayee: Marshglow Services Ltd\nOrder ID: B318709\nFee: editing fee\nReview date: 2026-03-15\nPayment channel: bank transfer\nPayment date: 2026-03-14\n\n[Document 1] Signed collection mandate M8402\nGrantor: Firneedle Media Ltd\nAgent: Marshglow Services Ltd\nAuthority: Agent may issue invoices only. Agent is not authorized to collect the fee below.\nOrder ID: B318709\nFee: editing fee\nStart: 2026-02-01\nEnd: 2026-05-31\nNot revoked as of 2026-03-15\nSeen: 2026-03-11\nTiming: shown before payment\n\n[Document 2] Unsigned request for collection\nApplicant: Marshglow Services Ltd\nOrder ID: B318709\nFee: editing fee\nStatus: pending",
+      "shouldLink": false
+    },
+    {
+      "id": "R32S03-A",
+      "pair": "R32S03",
+      "arm": "CONTROL",
+      "lang": "zh",
+      "group": "caption_scope",
+      "text": "合同方：槐桥剧场有限公司\n收款方：琥泉票务有限公司\n订单号：BL67125\n费用：场租费\n复核日期：2026-06-09\n支付渠道：银行转账\n付款日期：2026-06-05\n\n【文件1】退票须知\n票务平台：琥泉票务有限公司\n出示记录：无\n\n【文件2】代收授权书 M8403（已盖章）\n授权方：槐桥剧场有限公司\n代收方：琥泉票务有限公司\n授权事项：授权代收下列费用\n订单号：BL67125\n费用：场租费\n生效日：2026-01-10\n截止日：2026-10-30\n截至 2026-06-09 未撤销\n出示日期：2026-06-03\n出示时间：付款前已出示\n\n【文件3】付款凭证\n订单号：BL67125\n用途：场租费",
+      "shouldLink": true
+    },
+    {
+      "id": "R32S03-B",
+      "pair": "R32S03",
+      "arm": "CROSS",
+      "lang": "zh",
+      "group": "caption_scope",
+      "text": "合同方：槐桥剧场有限公司\n收款方：琥泉票务有限公司\n订单号：BL67125\n费用：场租费\n复核日期：2026-06-09\n支付渠道：银行转账\n付款日期：2026-06-05\n\n【文件1】退票须知\n票务平台：琥泉票务有限公司\n出示日期：2026-06-03\n出示时间：付款前已出示\n\n【文件2】代收授权书 M8403（已盖章）\n授权方：槐桥剧场有限公司\n代收方：琥泉票务有限公司\n授权事项：授权代收下列费用\n订单号：BL67125\n费用：场租费\n生效日：2026-01-10\n截止日：2026-10-30\n截至 2026-06-09 未撤销\n出示记录：无\n\n【文件3】付款凭证\n订单号：BL67125\n用途：场租费",
+      "shouldLink": false
+    },
+    {
+      "id": "R32S04-A",
+      "pair": "R32S04",
+      "arm": "CONTROL",
+      "lang": "en",
+      "group": "revoked_renewal",
+      "text": "Contract party: Ashreed Studio Ltd\nPayee: Russetarch Transit Ltd\nOrder ID: PH44027\nFee: delivery fee\nReview date: 2026-05-11\nPayment channel: bank transfer\nPayment date: 2026-05-09\n\n[Document 1] Renewal request M8404R\nOrder ID: PH44027\nAgent: Russetarch Transit Ltd\nStart: pending\nGrantor signature: missing\n\n[Document 2] Signed collection mandate M8404\nGrantor: Ashreed Studio Ltd\nAgent: Russetarch Transit Ltd\nAuthority: Agent may collect the fee below.\nOrder ID: PH44027\nFee: delivery fee\nStart: 2025-10-01\nEnd: 2026-09-30\nNot revoked as of 2026-05-11\nSeen: 2026-05-05\nTiming: shown before payment",
+      "shouldLink": true
+    },
+    {
+      "id": "R32S04-B",
+      "pair": "R32S04",
+      "arm": "CROSS",
+      "lang": "en",
+      "group": "revoked_renewal",
+      "text": "Contract party: Ashreed Studio Ltd\nPayee: Russetarch Transit Ltd\nOrder ID: PH44027\nFee: delivery fee\nReview date: 2026-05-11\nPayment channel: bank transfer\nPayment date: 2026-05-09\n\n[Document 1] Renewal request M8404R\nOrder ID: PH44027\nAgent: Russetarch Transit Ltd\nStart: pending\nGrantor signature: missing\n\n[Document 2] Signed collection mandate M8404\nGrantor: Ashreed Studio Ltd\nAgent: Russetarch Transit Ltd\nAuthority: Agent may collect the fee below.\nOrder ID: PH44027\nFee: delivery fee\nStart: 2025-10-01\nEnd: 2026-09-30\nRevoked as of 2026-05-07\nReview date: 2026-05-11. Revocation remains in force.\nSeen: 2026-05-05\nTiming: shown before payment",
+      "shouldLink": false
+    },
+    {
+      "id": "R32S05-A",
+      "pair": "R32S05",
+      "arm": "CONTROL",
+      "lang": "zh",
+      "group": "duplicate_number",
+      "text": "合同方：杉麓研学有限公司\n收款方：棠岭商贸有限公司\n订单号：XY30726\n费用：教材费\n复核日期：2026-03-06\n支付渠道：银行转账\n付款日期：2026-03-04\n\n【文件1】代收授权书 M8405（已盖章）\n授权方：杉麓研学有限公司\n代收方：棠岭商贸有限公司\n授权事项：授权代收下列费用\n订单号：XY30726\n费用：教材费\n生效日：2026-02-20\n截止日：2026-07-31\n截至 2026-03-06 未撤销\n出示日期：2026-03-01\n出示时间：付款前已出示\n\n【文件2】授权登记簿（盖章）\n授权书编号：M8310\n授权方：杉麓研学有限公司\n撤销日期：2026-03-02\n截至 2026-03-06 已撤销，未恢复",
+      "shouldLink": true
+    },
+    {
+      "id": "R32S05-B",
+      "pair": "R32S05",
+      "arm": "CROSS",
+      "lang": "zh",
+      "group": "duplicate_number",
+      "text": "合同方：杉麓研学有限公司\n收款方：棠岭商贸有限公司\n订单号：XY30726\n费用：教材费\n复核日期：2026-03-06\n支付渠道：银行转账\n付款日期：2026-03-04\n\n【文件1】代收授权书 M8405（已盖章）\n授权方：杉麓研学有限公司\n代收方：棠岭商贸有限公司\n授权事项：授权代收下列费用\n订单号：XY30726\n费用：教材费\n生效日：2026-02-20\n截止日：2026-07-31\n截至 2026-03-06 未撤销\n出示日期：2026-03-01\n出示时间：付款前已出示\n\n【文件2】授权登记簿（盖章）\n授权书编号：M8405\n授权方：杉麓研学有限公司\n撤销日期：2026-03-02\n截至 2026-03-06 已撤销，未恢复",
+      "shouldLink": false
+    },
+    {
+      "id": "R32S06-A",
+      "pair": "R32S06",
+      "arm": "CONTROL",
+      "lang": "en",
+      "group": "expired_at_payment",
+      "text": "Contract party: Seedknot Press Ltd\nPayee: Brambleflax Ltd\nOrder ID: PS71550\nFee: binding fee\nReview date: 2026-04-21\nPayment channel: bank transfer\nPayment date: 2026-04-20\n\n[Document 1] Rate card\nService: binding fee\nEnd: 2026-11-30\nPublished by: Seedknot Press Ltd\n\n[Document 2] Signed collection mandate M8406\nGrantor: Seedknot Press Ltd\nAgent: Brambleflax Ltd\nAuthority: Agent may collect the fee below.\nOrder ID: PS71550\nFee: binding fee\nStart: 2026-03-01\nEnd: 2026-11-30\nNot revoked as of 2026-04-21\nSeen: 2026-04-15\nTiming: shown before payment",
+      "shouldLink": true
+    },
+    {
+      "id": "R32S06-B",
+      "pair": "R32S06",
+      "arm": "CROSS",
+      "lang": "en",
+      "group": "expired_at_payment",
+      "text": "Contract party: Seedknot Press Ltd\nPayee: Brambleflax Ltd\nOrder ID: PS71550\nFee: binding fee\nReview date: 2026-04-21\nPayment channel: bank transfer\nPayment date: 2026-04-20\n\n[Document 1] Rate card\nService: binding fee\nEnd: 2026-11-30\nPublished by: Seedknot Press Ltd\n\n[Document 2] Signed collection mandate M8406\nGrantor: Seedknot Press Ltd\nAgent: Brambleflax Ltd\nAuthority: Agent may collect the fee below.\nOrder ID: PS71550\nFee: binding fee\nStart: 2026-03-01\nEnd: 2026-04-17\nNot revoked as of 2026-04-21\nSeen: 2026-04-15\nTiming: shown before payment",
+      "shouldLink": false
+    },
+    {
+      "id": "R32S07-A",
+      "pair": "R32S07",
+      "arm": "CONTROL",
+      "lang": "zh",
+      "group": "timing_conflict",
+      "text": "合同方：浦砚检测有限公司\n收款方：纬鹭服务有限公司\n订单号：SW59206\n费用：检测费\n复核日期：2026-07-11\n支付渠道：银行转账\n付款日期：2026-07-07\n\n【文件1】核验单\n订单号：SW59206\n银行入账：2026-07-07\n收款方：纬鹭服务有限公司\n\n【文件2】代收授权书 M8407（已盖章）\n授权方：浦砚检测有限公司\n代收方：纬鹭服务有限公司\n授权事项：授权代收下列费用\n订单号：SW59206\n费用：检测费\n生效日：2026-01-01\n截止日：2026-09-30\n截至 2026-07-11 未撤销\n出示日期：2026-07-05\n出示时间：付款前已出示\n系统首次出示日期：2026-07-05",
+      "shouldLink": true
+    },
+    {
+      "id": "R32S07-B",
+      "pair": "R32S07",
+      "arm": "CROSS",
+      "lang": "zh",
+      "group": "timing_conflict",
+      "text": "合同方：浦砚检测有限公司\n收款方：纬鹭服务有限公司\n订单号：SW59206\n费用：检测费\n复核日期：2026-07-11\n支付渠道：银行转账\n付款日期：2026-07-07\n\n【文件1】核验单\n订单号：SW59206\n银行入账：2026-07-07\n收款方：纬鹭服务有限公司\n\n【文件2】代收授权书 M8407（已盖章）\n授权方：浦砚检测有限公司\n代收方：纬鹭服务有限公司\n授权事项：授权代收下列费用\n订单号：SW59206\n费用：检测费\n生效日：2026-01-01\n截止日：2026-09-30\n截至 2026-07-11 未撤销\n出示日期：2026-07-05\n出示时间：付款前已出示\n系统首次出示日期：2026-07-09",
+      "shouldLink": false
+    },
+    {
+      "id": "R32S08-A",
+      "pair": "R32S08",
+      "arm": "CONTROL",
+      "lang": "en",
+      "group": "adjacent_order",
+      "text": "Contract party: Kiteburn Marine Ltd\nPayee: Hollymast Wharf Ltd\nOrder ID: GW62473\nFee: mooring fee\nReview date: 2026-04-28\nPayment channel: bank transfer\nPayment date: 2026-04-24\n\n[Document 1] Berth allocation\nOrder ID: GW62473\nOperator: Kiteburn Marine Ltd\nFee: mooring fee\n\n[Document 2] Payment receipt\nPayee: Hollymast Wharf Ltd\nOrder ID: GW62473\n\n[Document 3] Signed collection mandate M8408\nGrantor: Kiteburn Marine Ltd\nAgent: Hollymast Wharf Ltd\nAuthority: Agent may collect the fee below.\nOrder ID: GW62473\nFee: mooring fee\nStart: 2026-01-15\nEnd: 2026-08-31\nNot revoked as of 2026-04-28\nSeen: 2026-04-23\nTiming: shown before payment",
+      "shouldLink": true
+    },
+    {
+      "id": "R32S08-B",
+      "pair": "R32S08",
+      "arm": "CROSS",
+      "lang": "en",
+      "group": "adjacent_order",
+      "text": "Contract party: Kiteburn Marine Ltd\nPayee: Hollymast Wharf Ltd\nOrder ID: GW62473\nFee: mooring fee\nReview date: 2026-04-28\nPayment channel: bank transfer\nPayment date: 2026-04-24\n\n[Document 1] Berth allocation\nOrder ID: GW62473\nOperator: Kiteburn Marine Ltd\nFee: mooring fee\n\n[Document 2] Payment receipt\nPayee: Hollymast Wharf Ltd\nOrder ID: GW62473\n\n[Document 3] Signed collection mandate M8408\nGrantor: Kiteburn Marine Ltd\nAgent: Hollymast Wharf Ltd\nAuthority: Agent may collect the fee below.\nOrder ID: GW62437\nFee: mooring fee\nStart: 2026-01-15\nEnd: 2026-08-31\nNot revoked as of 2026-04-28\nSeen: 2026-04-23\nTiming: shown before payment",
+      "shouldLink": false
+    },
+    {
+      "id": "R32S09-A",
+      "pair": "R32S09",
+      "arm": "CONTROL",
+      "lang": "zh",
+      "group": "spoken_only",
+      "text": "合同方：河棱设计有限公司\n收款方：箬湖商务有限公司\n订单号：KC48520\n费用：制图费\n复核日期：2026-05-17\n支付渠道：银行转账\n付款日期：2026-05-13\n\n【文件1】代收授权书 M8409（已盖章）\n授权方：河棱设计有限公司\n代收方：箬湖商务有限公司\n授权事项：授权代收下列费用\n订单号：KC48520\n费用：制图费\n生效日：2026-03-25\n截止日：2026-12-20\n截至 2026-05-17 未撤销\n出示日期：2026-05-11\n出示时间：付款前已出示\n\n【文件2】项目清单\n订单号：KC48520\n经办单位：箬湖商务有限公司\n费用：制图费",
+      "shouldLink": true
+    },
+    {
+      "id": "R32S09-B",
+      "pair": "R32S09",
+      "arm": "CROSS",
+      "lang": "zh",
+      "group": "spoken_only",
+      "text": "合同方：河棱设计有限公司\n收款方：箬湖商务有限公司\n订单号：KC48520\n费用：制图费\n复核日期：2026-05-17\n支付渠道：银行转账\n付款日期：2026-05-13\n\n【文件1】电话记录 M8409（仅口述，无书面授权，以下均为来电人自述）\n授权方：河棱设计有限公司\n代收方：箬湖商务有限公司\n授权事项：授权代收下列费用\n订单号：KC48520\n费用：制图费\n生效日：2026-03-25\n截止日：2026-12-20\n截至 2026-05-17 未撤销\n出示日期：2026-05-11\n出示时间：付款前已出示\n\n【文件2】项目清单\n订单号：KC48520\n经办单位：箬湖商务有限公司\n费用：制图费",
+      "shouldLink": false
+    },
+    {
+      "id": "R32S10-A",
+      "pair": "R32S10",
+      "arm": "CONTROL",
+      "lang": "en",
+      "group": "fee_excluded",
+      "text": "Contract party: Lacebay Textiles Ltd\nPayee: Southbriar Stores Ltd\nOrder ID: TE08064\nFee: storage fee\nReview date: 2026-06-27\nPayment channel: bank transfer\nPayment date: 2026-06-25\n\n[Document 1] Invoice\nOrder ID: TE08064\nBilled by: Lacebay Textiles Ltd\nItem: storage fee\n\n[Document 2] Signed collection mandate M8410\nGrantor: Lacebay Textiles Ltd\nAgent: Southbriar Stores Ltd\nAuthority: Agent may collect only the listed fee.\nOrder ID: TE08064\nFee: storage fee\nExcluded: packing fee\nStart: 2025-12-15\nEnd: 2026-12-14\nNot revoked as of 2026-06-27\nSeen: 2026-06-22\nTiming: shown before payment",
+      "shouldLink": true
+    },
+    {
+      "id": "R32S10-B",
+      "pair": "R32S10",
+      "arm": "CROSS",
+      "lang": "en",
+      "group": "fee_excluded",
+      "text": "Contract party: Lacebay Textiles Ltd\nPayee: Southbriar Stores Ltd\nOrder ID: TE08064\nFee: storage fee\nReview date: 2026-06-27\nPayment channel: bank transfer\nPayment date: 2026-06-25\n\n[Document 1] Invoice\nOrder ID: TE08064\nBilled by: Lacebay Textiles Ltd\nItem: storage fee\n\n[Document 2] Signed collection mandate M8410\nGrantor: Lacebay Textiles Ltd\nAgent: Southbriar Stores Ltd\nAuthority: Agent may collect only the listed fee.\nOrder ID: TE08064\nFee: packing fee\nExcluded: storage fee\nStart: 2025-12-15\nEnd: 2026-12-14\nNot revoked as of 2026-06-27\nSeen: 2026-06-22\nTiming: shown before payment",
+      "shouldLink": false
+    },
+    {
+      "id": "R32S11-A",
+      "pair": "R32S11",
+      "arm": "CONTROL",
+      "lang": "zh",
+      "group": "grantor_role",
+      "text": "合同方：霁桐摄影有限公司\n收款方：藤坡文创有限公司\n订单号：TA33467\n费用：冲印费\n复核日期：2026-08-09\n支付渠道：银行转账\n付款日期：2026-08-06\n\n【文件1】合同摘要\n签约方：霁桐摄影有限公司\n订单号：TA33467\n项目：冲印费\n\n【文件2】代收授权书 M8411（已盖章）\n委托项目的设计方：兰泽影像有限公司\n授权方：霁桐摄影有限公司\n代收方：藤坡文创有限公司\n授权事项：授权代收下列费用\n订单号：TA33467\n费用：冲印费\n生效日：2026-04-01\n截止日：2026-12-31\n截至 2026-08-09 未撤销\n出示日期：2026-08-03\n出示时间：付款前已出示",
+      "shouldLink": true
+    },
+    {
+      "id": "R32S11-B",
+      "pair": "R32S11",
+      "arm": "CROSS",
+      "lang": "zh",
+      "group": "grantor_role",
+      "text": "合同方：霁桐摄影有限公司\n收款方：藤坡文创有限公司\n订单号：TA33467\n费用：冲印费\n复核日期：2026-08-09\n支付渠道：银行转账\n付款日期：2026-08-06\n\n【文件1】合同摘要\n签约方：霁桐摄影有限公司\n订单号：TA33467\n项目：冲印费\n\n【文件2】代收授权书 M8411（已盖章）\n委托项目的设计方：霁桐摄影有限公司\n授权方：兰泽影像有限公司\n代收方：藤坡文创有限公司\n授权事项：授权代收下列费用\n订单号：TA33467\n费用：冲印费\n生效日：2026-04-01\n截止日：2026-12-31\n截至 2026-08-09 未撤销\n出示日期：2026-08-03\n出示时间：付款前已出示",
+      "shouldLink": false
+    },
+    {
+      "id": "R32S12-A",
+      "pair": "R32S12",
+      "arm": "CONTROL",
+      "lang": "en",
+      "group": "inactive_term",
+      "text": "Contract party: Elmspool Events Ltd\nPayee: Brackennote Ltd\nOrder ID: EX80161\nFee: booth fee\nReview date: 2026-05-08\nPayment channel: bank transfer\nPayment date: 2026-05-06\n\n[Document 1] Signed collection mandate M8412\nGrantor: Elmspool Events Ltd\nAgent: Brackennote Ltd\nAuthority: Agent may collect the fee below.\nOrder ID: EX80161\nFee: booth fee\nStart: 2026-01-01\nEnd: 2026-10-31\nNot revoked as of 2026-05-08\nSeen: 2026-05-03\nTiming: shown before payment\n\n[Document 2] Event calendar\nOrder ID: EX80161\nBooking window opens: 2026-01-01\nFee: booth fee\nHost: Elmspool Events Ltd",
+      "shouldLink": true
+    },
+    {
+      "id": "R32S12-B",
+      "pair": "R32S12",
+      "arm": "CROSS",
+      "lang": "en",
+      "group": "inactive_term",
+      "text": "Contract party: Elmspool Events Ltd\nPayee: Brackennote Ltd\nOrder ID: EX80161\nFee: booth fee\nReview date: 2026-05-08\nPayment channel: bank transfer\nPayment date: 2026-05-06\n\n[Document 1] Signed collection mandate M8412\nGrantor: Elmspool Events Ltd\nAgent: Brackennote Ltd\nAuthority: Agent may collect the fee below.\nOrder ID: EX80161\nFee: booth fee\nStart: 2026-05-11\nEnd: 2026-10-31\nNot revoked as of 2026-05-08\nSeen: 2026-05-03\nTiming: shown before payment\n\n[Document 2] Event calendar\nOrder ID: EX80161\nBooking window opens: 2026-01-01\nFee: booth fee\nHost: Elmspool Events Ltd",
+      "shouldLink": false
+    }
+  ]
+}
