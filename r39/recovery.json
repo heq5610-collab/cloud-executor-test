@@ -1,0 +1,28 @@
+{
+  "parent": "c326e16600b5d70464a0c77717d835ff828822fd",
+  "branch": "research/r38-receipts-20261227",
+  "sealSHA256": "f30e16eece2ed0c28cc88218d31ee9fbe50bb07e9c27be365638eeda35827c66",
+  "headCheck": "identical",
+  "delta": [
+    "r38/seal.json"
+  ],
+  "selectedReadbacks": [
+    "r38/entry.json",
+    "r38/freeze.json",
+    "r38/syn.json",
+    "r38/charge.json",
+    "r38/rules.cjs",
+    "r38/sources.json",
+    "r38/merchant-evidence.json",
+    "r38/charge-key.json",
+    "r38/results.json",
+    "r38/entry-key.json",
+    "r38/gate.cjs",
+    "r38/audit.json",
+    "r38/README.md",
+    "r38/resume.json"
+  ],
+  "comparableR39BranchesBeforeStart": 0,
+  "indexedCommitsBeforeStart": 0,
+  "limits": "核对固定提交和可检索记录，非全仓库每个分支扫描。只核对续接输入，未重复历史验收。"
+}
