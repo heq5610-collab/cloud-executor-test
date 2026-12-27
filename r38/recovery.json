@@ -1,0 +1,37 @@
+{
+  "parent": "2f0576d47e3b64207f73bac46b7710f119be0d1e",
+  "branch": "research/r37-payee-20261227",
+  "identical": true,
+  "sha256": "1817b2b6113272af97007acecc2adef0fc7397f16282fdc11b60ec533d315205",
+  "onlyChangeVsContentRef": "r37/seal.json",
+  "sourceHashChecks": {
+    "r37/rules.cjs": true,
+    "r37/score.cjs": true,
+    "r37/real.json": true,
+    "r37/syn.json": true,
+    "r37/real-key.json": true,
+    "r37/rules-1.cjs": true,
+    "r37/syn-1.json": true,
+    "r37/real-1.json": true,
+    "r37/real-1-key.json": true,
+    "r37/timing.json": true,
+    "r37/evidence.json": true,
+    "r37/controls-open.json": true,
+    "r37/R37.1-offline.html": true,
+    "r37/cross-audit.json": true,
+    "r37/README.md": true,
+    "r37/resume.json": true,
+    "r37/ui-check.json": true,
+    "r37/results-1.json": true
+  },
+  "legacyChecked": [
+    "r36/engine-1.js",
+    "r36/cases.json"
+  ],
+  "emptyBeforeStart": [
+    "R38 commits",
+    "38 branches",
+    "r38 branches"
+  ],
+  "limits": "只覆盖可检索记录，不排除其他命名。未重跑旧验收。"
+}
