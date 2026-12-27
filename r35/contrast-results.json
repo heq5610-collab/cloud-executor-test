@@ -1,0 +1,458 @@
+{
+  "units": "Independent synthetic minimal contrasts. b = R35.1, c = R35.2. sameLevel desirable for synonym pairs only; does not imply correct outcome.",
+  "score": {
+    "b": {
+      "all": {
+        "n": 48,
+        "exact": 33,
+        "pairs": 24,
+        "both": 12,
+        "confusion": {
+          "review>stop": 2,
+          "caution>caution": 12,
+          "review>review": 13,
+          "stop>review": 8,
+          "stop>stop": 8,
+          "review>caution": 5
+        },
+        "errors": [
+          {
+            "id": "Wavv1kvw5",
+            "actual": "stop",
+            "expected": "review"
+          },
+          {
+            "id": "W8q4lncvg",
+            "actual": "stop",
+            "expected": "review"
+          },
+          {
+            "id": "Wn6g0h14k",
+            "actual": "review",
+            "expected": "stop"
+          },
+          {
+            "id": "Whe7ypzvd",
+            "actual": "caution",
+            "expected": "review"
+          },
+          {
+            "id": "W7749ut0b",
+            "actual": "review",
+            "expected": "stop"
+          },
+          {
+            "id": "Wl030ki6b",
+            "actual": "review",
+            "expected": "stop"
+          },
+          {
+            "id": "W0kxec9uo",
+            "actual": "review",
+            "expected": "stop"
+          },
+          {
+            "id": "W6xv5eaij",
+            "actual": "caution",
+            "expected": "review"
+          },
+          {
+            "id": "We3jo2rh6",
+            "actual": "caution",
+            "expected": "review"
+          },
+          {
+            "id": "Wx01d1s4s",
+            "actual": "review",
+            "expected": "stop"
+          },
+          {
+            "id": "Wsf79k15v",
+            "actual": "caution",
+            "expected": "review"
+          },
+          {
+            "id": "Wvnf5x9ku",
+            "actual": "caution",
+            "expected": "review"
+          },
+          {
+            "id": "Wc3rpfb1m",
+            "actual": "review",
+            "expected": "stop"
+          },
+          {
+            "id": "W4q4h4zn2",
+            "actual": "review",
+            "expected": "stop"
+          },
+          {
+            "id": "W7yvk1w37",
+            "actual": "review",
+            "expected": "stop"
+          }
+        ],
+        "group": {
+          "negation": {
+            "n": 24,
+            "stop": 8,
+            "caution": 5,
+            "review": 11
+          },
+          "synonym": {
+            "n": 24,
+            "stop": 2,
+            "caution": 12,
+            "review": 10
+          }
+        }
+      },
+      "negation": {
+        "n": 24,
+        "exact": 19,
+        "pairs": 12,
+        "both": 7,
+        "confusion": {
+          "review>stop": 2,
+          "caution>caution": 4,
+          "review>review": 9,
+          "stop>stop": 6,
+          "stop>review": 2,
+          "review>caution": 1
+        },
+        "errors": [
+          {
+            "id": "Wavv1kvw5",
+            "actual": "stop",
+            "expected": "review"
+          },
+          {
+            "id": "W8q4lncvg",
+            "actual": "stop",
+            "expected": "review"
+          },
+          {
+            "id": "W0kxec9uo",
+            "actual": "review",
+            "expected": "stop"
+          },
+          {
+            "id": "W6xv5eaij",
+            "actual": "caution",
+            "expected": "review"
+          },
+          {
+            "id": "Wc3rpfb1m",
+            "actual": "review",
+            "expected": "stop"
+          }
+        ],
+        "group": {
+          "negation": {
+            "n": 24,
+            "stop": 8,
+            "caution": 5,
+            "review": 11
+          }
+        },
+        "sameLevel": 5
+      },
+      "synonym": {
+        "n": 24,
+        "exact": 14,
+        "pairs": 12,
+        "both": 5,
+        "confusion": {
+          "stop>review": 6,
+          "caution>caution": 8,
+          "review>caution": 4,
+          "stop>stop": 2,
+          "review>review": 4
+        },
+        "errors": [
+          {
+            "id": "Wn6g0h14k",
+            "actual": "review",
+            "expected": "stop"
+          },
+          {
+            "id": "Whe7ypzvd",
+            "actual": "caution",
+            "expected": "review"
+          },
+          {
+            "id": "W7749ut0b",
+            "actual": "review",
+            "expected": "stop"
+          },
+          {
+            "id": "Wl030ki6b",
+            "actual": "review",
+            "expected": "stop"
+          },
+          {
+            "id": "We3jo2rh6",
+            "actual": "caution",
+            "expected": "review"
+          },
+          {
+            "id": "Wx01d1s4s",
+            "actual": "review",
+            "expected": "stop"
+          },
+          {
+            "id": "Wsf79k15v",
+            "actual": "caution",
+            "expected": "review"
+          },
+          {
+            "id": "Wvnf5x9ku",
+            "actual": "caution",
+            "expected": "review"
+          },
+          {
+            "id": "W4q4h4zn2",
+            "actual": "review",
+            "expected": "stop"
+          },
+          {
+            "id": "W7yvk1w37",
+            "actual": "review",
+            "expected": "stop"
+          }
+        ],
+        "group": {
+          "synonym": {
+            "n": 24,
+            "stop": 2,
+            "caution": 12,
+            "review": 10
+          }
+        },
+        "sameLevel": 8
+      }
+    },
+    "c": {
+      "all": {
+        "n": 48,
+        "exact": 38,
+        "pairs": 24,
+        "both": 17,
+        "confusion": {
+          "review>review": 18,
+          "caution>caution": 12,
+          "review>stop": 1,
+          "stop>review": 8,
+          "stop>stop": 8,
+          "review>caution": 1
+        },
+        "errors": [
+          {
+            "id": "W8q4lncvg",
+            "actual": "stop",
+            "expected": "review"
+          },
+          {
+            "id": "Wn6g0h14k",
+            "actual": "review",
+            "expected": "stop"
+          },
+          {
+            "id": "W7749ut0b",
+            "actual": "review",
+            "expected": "stop"
+          },
+          {
+            "id": "Wl030ki6b",
+            "actual": "review",
+            "expected": "stop"
+          },
+          {
+            "id": "W0kxec9uo",
+            "actual": "review",
+            "expected": "stop"
+          },
+          {
+            "id": "W6xv5eaij",
+            "actual": "caution",
+            "expected": "review"
+          },
+          {
+            "id": "Wx01d1s4s",
+            "actual": "review",
+            "expected": "stop"
+          },
+          {
+            "id": "Wc3rpfb1m",
+            "actual": "review",
+            "expected": "stop"
+          },
+          {
+            "id": "W4q4h4zn2",
+            "actual": "review",
+            "expected": "stop"
+          },
+          {
+            "id": "W7yvk1w37",
+            "actual": "review",
+            "expected": "stop"
+          }
+        ],
+        "group": {
+          "negation": {
+            "n": 24,
+            "stop": 7,
+            "caution": 5,
+            "review": 12
+          },
+          "synonym": {
+            "n": 24,
+            "stop": 2,
+            "caution": 8,
+            "review": 14
+          }
+        }
+      },
+      "negation": {
+        "n": 24,
+        "exact": 20,
+        "pairs": 12,
+        "both": 8,
+        "confusion": {
+          "review>review": 10,
+          "caution>caution": 4,
+          "review>stop": 1,
+          "stop>stop": 6,
+          "stop>review": 2,
+          "review>caution": 1
+        },
+        "errors": [
+          {
+            "id": "W8q4lncvg",
+            "actual": "stop",
+            "expected": "review"
+          },
+          {
+            "id": "W0kxec9uo",
+            "actual": "review",
+            "expected": "stop"
+          },
+          {
+            "id": "W6xv5eaij",
+            "actual": "caution",
+            "expected": "review"
+          },
+          {
+            "id": "Wc3rpfb1m",
+            "actual": "review",
+            "expected": "stop"
+          }
+        ],
+        "group": {
+          "negation": {
+            "n": 24,
+            "stop": 7,
+            "caution": 5,
+            "review": 12
+          }
+        },
+        "sameLevel": 4
+      },
+      "synonym": {
+        "n": 24,
+        "exact": 18,
+        "pairs": 12,
+        "both": 9,
+        "confusion": {
+          "stop>review": 6,
+          "caution>caution": 8,
+          "review>review": 8,
+          "stop>stop": 2
+        },
+        "errors": [
+          {
+            "id": "Wn6g0h14k",
+            "actual": "review",
+            "expected": "stop"
+          },
+          {
+            "id": "W7749ut0b",
+            "actual": "review",
+            "expected": "stop"
+          },
+          {
+            "id": "Wl030ki6b",
+            "actual": "review",
+            "expected": "stop"
+          },
+          {
+            "id": "Wx01d1s4s",
+            "actual": "review",
+            "expected": "stop"
+          },
+          {
+            "id": "W4q4h4zn2",
+            "actual": "review",
+            "expected": "stop"
+          },
+          {
+            "id": "W7yvk1w37",
+            "actual": "review",
+            "expected": "stop"
+          }
+        ],
+        "group": {
+          "synonym": {
+            "n": 24,
+            "stop": 2,
+            "caution": 8,
+            "review": 14
+          }
+        },
+        "sameLevel": 12
+      }
+    }
+  },
+  "browser": {
+    "run": 52071402619,
+    "job": 161006845662,
+    "conclusion": "success",
+    "version": "Google Chrome 158.0.8127.88",
+    "sha256": "02bc4244888336b2580ea183328a07b53c6ca617f63cf63abc2e3af4991b1805",
+    "checks": [
+      [
+        360,
+        12,
+        12,
+        1
+      ],
+      [
+        375,
+        12,
+        12,
+        1
+      ],
+      [
+        414,
+        12,
+        12,
+        1
+      ]
+    ],
+    "workflow": {
+      "ref": "e74da0ebd2f693312a8c220dc52d4d438c14c388",
+      "branch": "research/r35-consistency-20261227",
+      "path": ".github/workflows/r35-consistency.yml",
+      "blob": "c7279cdf6babb284e578c343a710e09f928259b6",
+      "bytes": 4427,
+      "sha256": "cb0c57ae03131ca749e0f0c61d8cd84faf120f1e4bc102c79779e5a2e9a64732"
+    },
+    "columns": [
+      "CSS main width",
+      "passed",
+      "trials",
+      "pagehide reset"
+    ],
+    "type": "Linux headless Chrome. New integration checks only, not part of blind test."
+  }
+}
