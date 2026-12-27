@@ -1,0 +1,33 @@
+{
+  "track": "Q01",
+  "base": "e1a4a24eead7a4a0f1541a92c105f8223b66f331",
+  "branch": "research/qr-q01-20261227",
+  "contentCommit": "d0e1379a6ac4331be14e89d23219c4b868861122",
+  "format": "SHA-256 UTF-8, seal excluded",
+  "files": [
+    {
+      "path": "q01/verify.cjs",
+      "ref": "836ee7a995bbf14925def1de1d16a08cfba16706",
+      "sha256": "ee10760efe0eb68202e5a02a0084b7a7c1afdab7dcd2e5b82c1307aeb211fe68",
+      "bytes": 6951
+    },
+    {
+      "path": "q01/record.json",
+      "ref": "6b659df173fa9ccc97b567dd6b3be4a4a22f02b2",
+      "sha256": "217f4ad0ab3da6a2ad6beb7ce5472bfa87f8b1571782da147300d66820e14f40",
+      "bytes": 4623
+    },
+    {
+      "path": "q01/README.md",
+      "ref": "d0e1379a6ac4331be14e89d23219c4b868861122",
+      "sha256": "7c9b17f009a2f5f22ea0c9017a1a3730f983972dd5525bc5ed3fc4f9aac8fa35",
+      "bytes": 2716
+    }
+  ],
+  "synthetic": {
+    "host": 3,
+    "singleModuleMutationsRejected": 1089,
+    "unsupportedRejected": 5
+  },
+  "neverPromote": true
+}
