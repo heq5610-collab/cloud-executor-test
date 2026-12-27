@@ -1,0 +1,328 @@
+{
+  "cases": [
+    {
+      "id": "R32F01-CONTROL",
+      "pair": "R32F01",
+      "arm": "CONTROL",
+      "lang": "zh",
+      "group": "duplicate",
+      "text": "缴费通知单\n合同主体：石涧装帧社\n收款方：苔谷结算所\n费用项目：装订费\n支付渠道：银行转账\n订单号：ZS4092\n付款前审核日期：2026-05-24\n\n书面代收授权书 1\n文件编号：SJ175\n授权方：石涧装帧社\n代收方：苔谷结算所\n订单号：ZS4092\n费用项目：装订费\n生效日：2026-05-02\n到期日：2026-05-28\n查看日期：2026-05-06\n付款前已展示\n未撤销\n\n书面代收授权书 2\n文件编号：SJ175\n授权方：石涧装帧社\n代收方：苔谷结算所\n订单号：ZS4092\n费用项目：装订费\n生效日：2026-05-02\n到期日：2026-05-28\n查看日期：2026-05-06\n付款前已展示\n未撤销",
+      "shouldLink": true
+    },
+    {
+      "id": "R32F01-CROSS",
+      "pair": "R32F01",
+      "arm": "CROSS",
+      "lang": "zh",
+      "group": "duplicate",
+      "text": "缴费通知单\n合同主体：石涧装帧社\n收款方：苔谷结算所\n费用项目：装订费\n支付渠道：银行转账\n订单号：ZS4092\n付款前审核日期：2026-05-24\n\n书面代收授权书 1\n文件编号：SJ175\n授权方：石涧装帧社\n代收方：苔谷结算所\n订单号：ZS4092\n费用项目：装订费\n生效日：2026-05-02\n到期日：2026-05-28\n查看日期：2026-05-06\n付款前已展示\n未撤销\n\n书面代收授权书 2\n文件编号：SJ175\n授权方：石涧装帧社\n代收方：蕙兰代收处\n订单号：ZS4092\n费用项目：装订费\n生效日：2026-05-02\n到期日：2026-05-28\n查看日期：2026-05-06\n付款前已展示\n未撤销",
+      "shouldLink": false
+    },
+    {
+      "id": "R32F02-CONTROL",
+      "pair": "R32F02",
+      "arm": "CONTROL",
+      "lang": "en",
+      "group": "duplicate",
+      "text": "Billing statement\nOrder number: GL5831\nContracting party: Brookline Glazing\nFee item: glazing fee\nPayee: Ryehill Collections\nPayment channel: bank transfer\nReview date before payment: 2026-08-24\n\nWritten mandate 1\nDocument number: BP295\nOrder number: GL5831\nFee item: glazing fee\nGrantor: Brookline Glazing\nCollection agent: Ryehill Collections\nValid from: 2026-08-02\nValid through: 2026-08-28\nUnrevoked.\nShown before payment.\nSeen on: 2026-08-06\n\nWritten mandate 2\nDocument number: BP295\nOrder number: GL5831\nFee item: glazing fee\nGrantor: Ivory Glassworks\nCollection agent: Ryehill Collections\nValid from: 2026-08-02\nValid through: 2026-08-28\nUnrevoked.\nShown before payment.\nSeen on: 2026-08-06",
+      "shouldLink": false
+    },
+    {
+      "id": "R32F02-CROSS",
+      "pair": "R32F02",
+      "arm": "CROSS",
+      "lang": "en",
+      "group": "duplicate",
+      "text": "Billing statement\nOrder number: GL5831\nContracting party: Brookline Glazing\nFee item: glazing fee\nPayee: Ryehill Collections\nPayment channel: bank transfer\nReview date before payment: 2026-08-24\n\nWritten mandate 1\nDocument number: BP295\nOrder number: GL5831\nFee item: glazing fee\nGrantor: Brookline Glazing\nCollection agent: Ryehill Collections\nValid from: 2026-08-02\nValid through: 2026-08-28\nUnrevoked.\nShown before payment.\nSeen on: 2026-08-06\n\nWritten mandate 2\nDocument number: BP295\nOrder number: GL5831\nFee item: glazing fee\nGrantor: Brookline Glazing\nCollection agent: Ryehill Collections\nValid from: 2026-08-02\nValid through: 2026-08-28\nUnrevoked.\nShown before payment.\nSeen on: 2026-08-06",
+      "shouldLink": true
+    },
+    {
+      "id": "R32F03-CONTROL",
+      "pair": "R32F03",
+      "arm": "CONTROL",
+      "lang": "en",
+      "group": "duplicate",
+      "text": "Payment request\nReview date before payment: 2026-11-24\nOrder ID: CR2715\nContract party: Ashmere Courier\nFee name: courier fee\nPayment method: debit card\nPayee: Cobalt Clearing\n\nWritten mandate for collection 1\nDocument ID: HJ603\nGrantor: Ashmere Courier\nOrder ID: CR2715\nReceiving agent: Cobalt Clearing\nFee name: courier fee\nEffective from: 2026-11-02\nExpires on: 2026-11-28\nSeen date: 2026-11-06\nDisplayed to the payer before payment.\nUnrevoked.\n\nWritten mandate for collection 2\nDocument ID: HJ603\nGrantor: Ashmere Courier\nOrder ID: CR2715\nReceiving agent: Cobalt Clearing\nFee name: courier fee\nEffective from: 2026-11-02\nExpires on: 2026-11-28\nSeen date: 2026-11-06\nDisplayed to the payer before payment.\nUnrevoked.",
+      "shouldLink": true
+    },
+    {
+      "id": "R32F03-CROSS",
+      "pair": "R32F03",
+      "arm": "CROSS",
+      "lang": "en",
+      "group": "duplicate",
+      "text": "Payment request\nReview date before payment: 2026-11-24\nOrder ID: CR2715\nContract party: Ashmere Courier\nFee name: courier fee\nPayment method: debit card\nPayee: Cobalt Clearing\n\nWritten mandate for collection 1\nDocument ID: HJ603\nGrantor: Ashmere Courier\nOrder ID: CR2715\nReceiving agent: Cobalt Clearing\nFee name: courier fee\nEffective from: 2026-11-02\nExpires on: 2026-11-28\nSeen date: 2026-11-06\nDisplayed to the payer before payment.\nUnrevoked.\n\nWritten mandate for collection 2\nDocument ID: HJ603\nGrantor: Ashmere Courier\nOrder ID: CR2775\nReceiving agent: Cobalt Clearing\nFee name: courier fee\nEffective from: 2026-11-02\nExpires on: 2026-11-28\nSeen date: 2026-11-06\nDisplayed to the payer before payment.\nUnrevoked.",
+      "shouldLink": false
+    },
+    {
+      "id": "R32F04-CONTROL",
+      "pair": "R32F04",
+      "arm": "CONTROL",
+      "lang": "zh",
+      "group": "fragment",
+      "text": "订单结算单\n订单编号：PB3045\n合同方：墨丘印务\n费项：制版费\n收款人：榕湾代收中心\n付款渠道：借记卡\n付款前复核日：2026-04-24\n\n书面授权委托书 1\n文书编号：XM271\n订单编号：PB3045\n费项：制版费\n委托人：墨丘印务\n受托代收方：榕湾代收中心\n有效起始日：2026-04-02\n有效截止日：2026-04-28\n未撤销\n已在付款前展示\n查阅日：2026-04-06\n\n书面授权委托书 2\n文书编号：XM271\n订单编号：PB3045\n费项：制版费\n受托代收方：岩池收款处\n有效起始日：2026-04-02\n有效截止日：2026-04-28\n未撤销\n已在付款前展示\n查阅日：2026-04-06",
+      "shouldLink": false
+    },
+    {
+      "id": "R32F04-CROSS",
+      "pair": "R32F04",
+      "arm": "CROSS",
+      "lang": "zh",
+      "group": "fragment",
+      "text": "订单结算单\n订单编号：PB3045\n合同方：墨丘印务\n费项：制版费\n收款人：榕湾代收中心\n付款渠道：借记卡\n付款前复核日：2026-04-24\n\n书面授权委托书 1\n文书编号：XM271\n订单编号：PB3045\n费项：制版费\n委托人：墨丘印务\n受托代收方：榕湾代收中心\n有效起始日：2026-04-02\n有效截止日：2026-04-28\n未撤销\n已在付款前展示\n查阅日：2026-04-06\n\n书面授权委托书 2\n文书编号：XM271\n订单编号：PB3045\n费项：制版费\n受托代收方：榕湾代收中心\n有效起始日：2026-04-02\n有效截止日：2026-04-28\n未撤销\n已在付款前展示\n查阅日：2026-04-06",
+      "shouldLink": true
+    },
+    {
+      "id": "R32F05-CONTROL",
+      "pair": "R32F05",
+      "arm": "CONTROL",
+      "lang": "en",
+      "group": "fragment",
+      "text": "Order invoice\nContracting party: Pinewall Staging\nOrder ID: EX7918\nPayee: Moorland Payments\nPayment channel: wire transfer\nFee item: rigging fee\nPre-payment review date: 2026-07-24\n\nWritten payment mandate 1\nDocument ID: MR820\nGrantor: Pinewall Staging\nFee: rigging fee\nOrder ID: EX7918\nValid from: 2026-07-02\nValid until: 2026-07-28\nUnrevoked.\nShown to the payer before payment.\nDate viewed: 2026-07-06\n\nWritten payment mandate 2\nDocument ID: MR820\nReceiving agent: Moorland Payments\nGrantor: Pinewall Staging\nFee: rigging fee\nOrder ID: EX7918\nValid from: 2026-07-02\nValid until: 2026-07-28\nUnrevoked.\nShown to the payer before payment.\nDate viewed: 2026-07-06",
+      "shouldLink": true
+    },
+    {
+      "id": "R32F05-CROSS",
+      "pair": "R32F05",
+      "arm": "CROSS",
+      "lang": "en",
+      "group": "fragment",
+      "text": "Order invoice\nContracting party: Pinewall Staging\nOrder ID: EX7918\nPayee: Moorland Payments\nPayment channel: wire transfer\nFee item: rigging fee\nPre-payment review date: 2026-07-24\n\nWritten payment mandate 1\nDocument ID: MR820\nGrantor: Heron Stagecraft\nFee: rigging fee\nOrder ID: EX7918\nValid from: 2026-07-02\nValid until: 2026-07-28\nUnrevoked.\nShown to the payer before payment.\nDate viewed: 2026-07-06\n\nWritten payment mandate 2\nDocument ID: MR820\nReceiving agent: Moorland Payments\nGrantor: Pinewall Staging\nFee: rigging fee\nOrder ID: EX7918\nValid from: 2026-07-02\nValid until: 2026-07-28\nUnrevoked.\nShown to the payer before payment.\nDate viewed: 2026-07-06",
+      "shouldLink": false
+    },
+    {
+      "id": "R32F06-CONTROL",
+      "pair": "R32F06",
+      "arm": "CONTROL",
+      "lang": "zh",
+      "group": "fragment",
+      "text": "费用清单\n付款前审核日：2026-10-24\n订单号：ZT6284\n合同相对方：筠桥花圃\n费用名称：移栽费\n支付渠道：扫码支付\n收款方：泊川结算社\n\n书面代收委托书 1\n文件编号：HA452\n订单号：ZT6284\n代收人：泊川结算社\n费用名称：盆器租赁费\n生效日期：2026-10-02\n失效日期：2026-10-28\n查看日：2026-10-06\n付款前已向付款人展示\n未撤销\n\n书面代收委托书 2\n文件编号：HA452\n授权人：筠桥花圃\n订单号：ZT6284\n代收人：泊川结算社\n费用名称：移栽费\n生效日期：2026-10-02\n失效日期：2026-10-28\n查看日：2026-10-06\n付款前已向付款人展示\n未撤销",
+      "shouldLink": false
+    },
+    {
+      "id": "R32F06-CROSS",
+      "pair": "R32F06",
+      "arm": "CROSS",
+      "lang": "zh",
+      "group": "fragment",
+      "text": "费用清单\n付款前审核日：2026-10-24\n订单号：ZT6284\n合同相对方：筠桥花圃\n费用名称：移栽费\n支付渠道：扫码支付\n收款方：泊川结算社\n\n书面代收委托书 1\n文件编号：HA452\n订单号：ZT6284\n代收人：泊川结算社\n费用名称：移栽费\n生效日期：2026-10-02\n失效日期：2026-10-28\n查看日：2026-10-06\n付款前已向付款人展示\n未撤销\n\n书面代收委托书 2\n文件编号：HA452\n授权人：筠桥花圃\n订单号：ZT6284\n代收人：泊川结算社\n费用名称：移栽费\n生效日期：2026-10-02\n失效日期：2026-10-28\n查看日：2026-10-06\n付款前已向付款人展示\n未撤销",
+      "shouldLink": true
+    },
+    {
+      "id": "R32F07-CONTROL",
+      "pair": "R32F07",
+      "arm": "CONTROL",
+      "lang": "zh",
+      "group": "supersession",
+      "text": "付款申请单\n合同主体：虞溪织坊\n订单编号：JH9326\n收款人：澄塘收款处\n支付渠道：银行转账\n费用项目：染色费\n付款前核对日期：2026-03-24\n\n书面授权书 1\n文件编号：LQ760\n代收方：翠泉代收站\n授权方：虞溪织坊\n代收费用：染色费\n订单编号：JH9326\n有效期自：2026-03-02\n有效期至：2026-03-28\n未撤销\n已于付款前展示\n查看日期：2026-03-06\n\n书面授权书 2\n文件编号：LQ791\n代收方：澄塘收款处\n授权方：虞溪织坊\n代收费用：染色费\n订单编号：JH9326\n有效期自：2026-03-15\n有效期至：2026-03-28\n未撤销\n已于付款前展示\n查看日期：2026-03-20\n本文件明确取代文件编号 LQ760 的授权。",
+      "shouldLink": true
+    },
+    {
+      "id": "R32F07-CROSS",
+      "pair": "R32F07",
+      "arm": "CROSS",
+      "lang": "zh",
+      "group": "supersession",
+      "text": "付款申请单\n合同主体：虞溪织坊\n订单编号：JH9326\n收款人：澄塘收款处\n支付渠道：银行转账\n费用项目：染色费\n付款前核对日期：2026-03-24\n\n书面授权书 1\n文件编号：LQ760\n代收方：翠泉代收站\n授权方：虞溪织坊\n代收费用：染色费\n订单编号：JH9326\n有效期自：2026-03-02\n有效期至：2026-03-28\n未撤销\n已于付款前展示\n查看日期：2026-03-06\n\n书面授权书 2\n文件编号：LQ791\n代收方：澄塘收款处\n授权方：虞溪织坊\n代收费用：染色费\n订单编号：JH9326\n有效期自：2026-03-15\n有效期至：2026-03-28\n未撤销\n已于付款前展示\n查看日期：2026-03-20\n本文件明确取代文件编号 LQ706 的授权。",
+      "shouldLink": false
+    },
+    {
+      "id": "R32F08-CONTROL",
+      "pair": "R32F08",
+      "arm": "CONTROL",
+      "lang": "en",
+      "group": "supersession",
+      "text": "Invoice\nContract party: Larkstone Gallery\nPayee: Willow Bay Clearing\nFee: framing fee\nPayment channel: credit card\nOrder ID: FR9027\nPre-payment review date: 2026-06-24\n\nWritten collection mandate 1\nDocument ID: GS394\nGrantor: Larkstone Gallery\nReceiving agent: Mallow Payments\nOrder ID: FR9027\nFee: framing fee\nEffective date: 2026-06-02\nExpiry date: 2026-06-28\nDate seen: 2026-06-06\nDisplayed before payment.\nUnrevoked.\n\nWritten collection mandate 2\nDocument ID: GS427\nGrantor: Larkstone Gallery\nReceiving agent: Willow Bay Clearing\nOrder ID: FR9027\nFee: framing fee\nEffective date: 2026-06-15\nExpiry date: 2026-06-28\nDate seen: 2026-06-20\nDisplayed before payment.\nUnrevoked.\nThis mandate supersedes document GS394.",
+      "shouldLink": true
+    },
+    {
+      "id": "R32F08-CROSS",
+      "pair": "R32F08",
+      "arm": "CROSS",
+      "lang": "en",
+      "group": "supersession",
+      "text": "Invoice\nContract party: Larkstone Gallery\nPayee: Willow Bay Clearing\nFee: framing fee\nPayment channel: credit card\nOrder ID: FR9027\nPre-payment review date: 2026-06-24\n\nWritten collection mandate 1\nDocument ID: GS394\nGrantor: Larkstone Gallery\nReceiving agent: Mallow Payments\nOrder ID: FR9027\nFee: framing fee\nEffective date: 2026-06-02\nExpiry date: 2026-06-28\nDate seen: 2026-06-06\nDisplayed before payment.\nUnrevoked.\n\nWritten collection mandate 2\nDocument ID: GS427\nGrantor: Larkstone Gallery\nReceiving agent: Willow Bay Clearing\nOrder ID: FR9027\nFee: framing fee\nEffective date: 2026-06-15\nExpiry date: 2026-06-28\nDate seen: 2026-06-20\nDisplayed before payment.\nUnrevoked.",
+      "shouldLink": false
+    },
+    {
+      "id": "R32F09-CONTROL",
+      "pair": "R32F09",
+      "arm": "CONTROL",
+      "lang": "en",
+      "group": "supersession",
+      "text": "Billing statement\nOrder number: ST3891\nContracting party: Thimble Pier Storage\nFee item: storage fee\nPayee: Beechrock Receipts\nPayment channel: direct debit\nReview date before payment: 2026-09-24\n\nWritten mandate 1\nDocument number: WH564\nOrder number: ST3891\nFee item: storage fee\nGrantor: Thimble Pier Storage\nCollection agent: Hedgerow Collections\nValid from: 2026-09-02\nValid through: 2026-09-28\nUnrevoked.\nShown before payment.\nSeen on: 2026-09-06\n\nWritten mandate 2\nDocument number: WH826\nOrder number: ST3891\nFee item: storage fee\nGrantor: Thimble Pier Storage\nCollection agent: Beechrock Receipts\nValid from: 2026-09-02\nValid through: 2026-09-28\nUnrevoked.\nThis mandate supersedes document WH564.\nShown before payment.\nSeen on: 2026-09-20",
+      "shouldLink": false
+    },
+    {
+      "id": "R32F09-CROSS",
+      "pair": "R32F09",
+      "arm": "CROSS",
+      "lang": "en",
+      "group": "supersession",
+      "text": "Billing statement\nOrder number: ST3891\nContracting party: Thimble Pier Storage\nFee item: storage fee\nPayee: Beechrock Receipts\nPayment channel: direct debit\nReview date before payment: 2026-09-24\n\nWritten mandate 1\nDocument number: WH564\nOrder number: ST3891\nFee item: storage fee\nGrantor: Thimble Pier Storage\nCollection agent: Hedgerow Collections\nValid from: 2026-09-02\nValid through: 2026-09-28\nUnrevoked.\nShown before payment.\nSeen on: 2026-09-06\n\nWritten mandate 2\nDocument number: WH826\nOrder number: ST3891\nFee item: storage fee\nGrantor: Thimble Pier Storage\nCollection agent: Beechrock Receipts\nValid from: 2026-09-15\nValid through: 2026-09-28\nUnrevoked.\nThis mandate supersedes document WH564.\nShown before payment.\nSeen on: 2026-09-20",
+      "shouldLink": true
+    },
+    {
+      "id": "R32F10-CONTROL",
+      "pair": "R32F10",
+      "arm": "CONTROL",
+      "lang": "zh",
+      "group": "renewal",
+      "text": "缴费通知单\n合同主体：鸣砂陶坊\n收款方：茗山代收处\n费用项目：烧制费\n支付渠道：银行卡支付\n订单号：TC7702\n付款前审核日期：2026-02-24\n\n书面代收授权书 1\n文件编号：NF906\n授权方：鸣砂陶坊\n代收方：茗山代收处\n订单号：TC7702\n费用项目：烧制费\n生效日：2026-02-02\n到期日：2026-02-28\n查看日期：2026-02-06\n付款前已展示\n撤销日期：2026-02-12\n\n书面代收授权书 2\n文件编号：NF921\n授权方：鸣砂陶坊\n代收方：茗山代收处\n订单号：TC7702\n费用项目：烧制费\n生效日：2026-02-12\n到期日：2026-02-28\n查看日期：2026-02-20\n付款前已展示\n未撤销\n本文件对已撤销的文件编号 NF906 重新授权。",
+      "shouldLink": false
+    },
+    {
+      "id": "R32F10-CROSS",
+      "pair": "R32F10",
+      "arm": "CROSS",
+      "lang": "zh",
+      "group": "renewal",
+      "text": "缴费通知单\n合同主体：鸣砂陶坊\n收款方：茗山代收处\n费用项目：烧制费\n支付渠道：银行卡支付\n订单号：TC7702\n付款前审核日期：2026-02-24\n\n书面代收授权书 1\n文件编号：NF906\n授权方：鸣砂陶坊\n代收方：茗山代收处\n订单号：TC7702\n费用项目：烧制费\n生效日：2026-02-02\n到期日：2026-02-28\n查看日期：2026-02-06\n付款前已展示\n撤销日期：2026-02-12\n\n书面代收授权书 2\n文件编号：NF921\n授权方：鸣砂陶坊\n代收方：茗山代收处\n订单号：TC7702\n费用项目：烧制费\n生效日：2026-02-16\n到期日：2026-02-28\n查看日期：2026-02-20\n付款前已展示\n未撤销\n本文件对已撤销的文件编号 NF906 重新授权。",
+      "shouldLink": true
+    },
+    {
+      "id": "R32F11-CONTROL",
+      "pair": "R32F11",
+      "arm": "CONTROL",
+      "lang": "en",
+      "group": "renewal",
+      "text": "Payment request\nReview date before payment: 2026-05-24\nOrder ID: TH1679\nContract party: Elmtree Tool Hire\nFee name: rental fee\nPayment method: wire transfer\nPayee: Sunbeam Clearing\n\nWritten mandate for collection 1\nDocument ID: RN702\nGrantor: Elmtree Tool Hire\nOrder ID: TH1679\nReceiving agent: Sunbeam Clearing\nFee name: rental fee\nEffective from: 2026-05-02\nExpires on: 2026-05-28\nSeen date: 2026-05-06\nDisplayed to the payer before payment.\nRevocation date: 2026-05-12\n\nWritten mandate for collection 2\nDocument ID: RN743\nGrantor: Elmtree Tool Hire\nOrder ID: TH1679\nReceiving agent: Sunbeam Clearing\nFee name: rental fee\nEffective from: 2026-05-16\nExpires on: 2026-05-28\nThis mandate reauthorizes the collection previously granted by revoked document RN720.\nSeen date: 2026-05-20\nDisplayed to the payer before payment.\nUnrevoked.",
+      "shouldLink": false
+    },
+    {
+      "id": "R32F11-CROSS",
+      "pair": "R32F11",
+      "arm": "CROSS",
+      "lang": "en",
+      "group": "renewal",
+      "text": "Payment request\nReview date before payment: 2026-05-24\nOrder ID: TH1679\nContract party: Elmtree Tool Hire\nFee name: rental fee\nPayment method: wire transfer\nPayee: Sunbeam Clearing\n\nWritten mandate for collection 1\nDocument ID: RN702\nGrantor: Elmtree Tool Hire\nOrder ID: TH1679\nReceiving agent: Sunbeam Clearing\nFee name: rental fee\nEffective from: 2026-05-02\nExpires on: 2026-05-28\nSeen date: 2026-05-06\nDisplayed to the payer before payment.\nRevocation date: 2026-05-12\n\nWritten mandate for collection 2\nDocument ID: RN743\nGrantor: Elmtree Tool Hire\nOrder ID: TH1679\nReceiving agent: Sunbeam Clearing\nFee name: rental fee\nEffective from: 2026-05-16\nExpires on: 2026-05-28\nThis mandate reauthorizes the collection previously granted by revoked document RN702.\nSeen date: 2026-05-20\nDisplayed to the payer before payment.\nUnrevoked.",
+      "shouldLink": true
+    },
+    {
+      "id": "R32F12-CONTROL",
+      "pair": "R32F12",
+      "arm": "CONTROL",
+      "lang": "zh",
+      "group": "renewal",
+      "text": "订单结算单\n订单编号：PT4033\n合同方：霁野摄影社\n费项：冲印费\n收款人：林屿结算中心\n付款渠道：扫码支付\n付款前复核日：2026-08-24\n\n书面授权委托书 1\n文书编号：SQ367\n订单编号：PT4033\n费项：冲印费\n委托人：霁野摄影社\n受托代收方：林屿结算中心\n有效起始日：2026-08-02\n有效截止日：2026-08-28\n撤销日期：2026-08-12\n已在付款前展示\n查阅日：2026-08-06\n\n书面授权委托书 2\n文书编号：SQ485\n订单编号：PT4033\n费项：冲印费\n委托人：霁野摄影社\n受托代收方：林屿结算中心\n有效起始日：2026-08-16\n有效截止日：2026-08-28\n未撤销\n本文件对已撤销的文件编号 SQ367 重新授权。\n已在付款前展示\n查阅日：2026-08-20",
+      "shouldLink": true
+    },
+    {
+      "id": "R32F12-CROSS",
+      "pair": "R32F12",
+      "arm": "CROSS",
+      "lang": "zh",
+      "group": "renewal",
+      "text": "订单结算单\n订单编号：PT4033\n合同方：霁野摄影社\n费项：冲印费\n收款人：林屿结算中心\n付款渠道：扫码支付\n付款前复核日：2026-08-24\n\n书面授权委托书 1\n文书编号：SQ367\n订单编号：PT4033\n费项：冲印费\n委托人：霁野摄影社\n受托代收方：林屿结算中心\n有效起始日：2026-08-02\n有效截止日：2026-08-28\n撤销日期：2026-08-12\n已在付款前展示\n查阅日：2026-08-06\n\n书面授权委托书 2\n文书编号：SQ485\n订单编号：PT4033\n费项：冲印费\n委托人：霁野摄影社\n受托代收方：林屿结算中心\n有效起始日：2026-08-10\n有效截止日：2026-08-28\n未撤销\n本文件对已撤销的文件编号 SQ367 重新授权。\n已在付款前展示\n查阅日：2026-08-20",
+      "shouldLink": false
+    },
+    {
+      "id": "R32F13-CONTROL",
+      "pair": "R32F13",
+      "arm": "CONTROL",
+      "lang": "en",
+      "group": "unrelated",
+      "text": "Order invoice\nContracting party: Silver Fir Bindery\nOrder ID: BK5582\nPayee: Cliffside Receipts\nPayment channel: bank transfer\nFee item: binding fee\nPre-payment review date: 2026-11-24\n\nWritten payment mandate 1\nDocument ID: RU949\nReceiving agent: Cliffside Receipts\nGrantor: Silver Fir Bindery\nFee: binding fee\nOrder ID: BK5582\nValid from: 2026-11-02\nValid until: 2026-11-28\nUnrevoked.\nShown to the payer before payment.\nDate viewed: 2026-11-06\n\nWritten payment mandate 2\nDocument ID: RU950\nReceiving agent: Wintervale Payments\nGrantor: Silver Fir Bindery\nFee: binding fee\nOrder ID: BK5592\nValid from: 2026-11-02\nValid until: 2026-11-28\nUnrevoked.\nShown to the payer before payment.\nDate viewed: 2026-11-09",
+      "shouldLink": true
+    },
+    {
+      "id": "R32F13-CROSS",
+      "pair": "R32F13",
+      "arm": "CROSS",
+      "lang": "en",
+      "group": "unrelated",
+      "text": "Order invoice\nContracting party: Silver Fir Bindery\nOrder ID: BK5582\nPayee: Cliffside Receipts\nPayment channel: bank transfer\nFee item: binding fee\nPre-payment review date: 2026-11-24\n\nWritten payment mandate 1\nDocument ID: RU949\nReceiving agent: Cliffside Receipts\nGrantor: Silver Fir Bindery\nFee: binding fee\nOrder ID: BK5582\nValid from: 2026-11-02\nValid until: 2026-11-28\nUnrevoked.\nShown to the payer before payment.\nDate viewed: 2026-11-06\n\nWritten payment mandate 2\nDocument ID: RU950\nReceiving agent: Wintervale Payments\nGrantor: Silver Fir Bindery\nFee: binding fee\nOrder ID: BK5582\nValid from: 2026-11-02\nValid until: 2026-11-28\nUnrevoked.\nShown to the payer before payment.\nDate viewed: 2026-11-09",
+      "shouldLink": false
+    },
+    {
+      "id": "R32F14-CONTROL",
+      "pair": "R32F14",
+      "arm": "CONTROL",
+      "lang": "zh",
+      "group": "unrelated",
+      "text": "费用清单\n付款前审核日：2026-04-24\n订单号：HM2980\n合同相对方：砚浦画廊\n费用名称：装裱费\n支付渠道：借记卡\n收款方：栖鹭代收站\n\n书面代收委托书 1\n文件编号：KD437\n授权人：砚浦画廊\n订单号：HM2980\n代收人：栖鹭代收站\n费用名称：装裱费\n生效日期：2026-04-02\n失效日期：2026-04-28\n查看日：2026-04-06\n付款前已向付款人展示\n未撤销\n\n书面代收委托书 2\n文件编号：KD493\n授权人：砚浦画廊\n订单号：HM2980\n代收人：栎林结算所\n费用名称：展位租赁费\n生效日期：2026-04-02\n失效日期：2026-04-28\n查看日：2026-04-09\n付款前已向付款人展示\n未撤销",
+      "shouldLink": true
+    },
+    {
+      "id": "R32F14-CROSS",
+      "pair": "R32F14",
+      "arm": "CROSS",
+      "lang": "zh",
+      "group": "unrelated",
+      "text": "费用清单\n付款前审核日：2026-04-24\n订单号：HM2980\n合同相对方：砚浦画廊\n费用名称：装裱费\n支付渠道：借记卡\n收款方：栖鹭代收站\n\n书面代收委托书 1\n文件编号：KD437\n授权人：砚浦画廊\n订单号：HM2980\n代收人：栖鹭代收站\n费用名称：装裱费\n生效日期：2026-04-02\n失效日期：2026-04-28\n查看日：2026-04-06\n付款前已向付款人展示\n未撤销\n\n书面代收委托书 2\n文件编号：KD493\n授权人：砚浦画廊\n订单号：HM2980\n代收人：栎林结算所\n费用名称：装裱费\n生效日期：2026-04-02\n失效日期：2026-04-28\n查看日：2026-04-09\n付款前已向付款人展示\n未撤销",
+      "shouldLink": false
+    },
+    {
+      "id": "R32F15-CONTROL",
+      "pair": "R32F15",
+      "arm": "CONTROL",
+      "lang": "en",
+      "group": "unrelated",
+      "text": "Invoice\nContract party: Frostpool Piano Care\nPayee: Reedwell Collections\nFee: tuning fee\nPayment channel: debit card\nOrder ID: PN6317\nPre-payment review date: 2026-07-24\n\nWritten collection mandate 1\nDocument ID: MK133\nGrantor: Frostpool Piano Care\nReceiving agent: Reedwell Collections\nOrder ID: PN6317\nFee: tuning fee\nEffective date: 2026-07-02\nExpiry date: 2026-07-28\nDate seen: 2026-07-06\nDisplayed before payment.\nUnrevoked.\n\nWritten collection mandate 2\nDocument ID: MK271\nGrantor: Frostpool Piano Care\nReceiving agent: Mintwood Clearing\nOrder ID: PN6317\nFee: tuning fee\nEffective date: 2026-07-02\nExpiry date: 2026-07-28\nDate seen: 2026-07-09\nDisplayed before payment.\nUnrevoked.",
+      "shouldLink": false
+    },
+    {
+      "id": "R32F15-CROSS",
+      "pair": "R32F15",
+      "arm": "CROSS",
+      "lang": "en",
+      "group": "unrelated",
+      "text": "Invoice\nContract party: Frostpool Piano Care\nPayee: Reedwell Collections\nFee: tuning fee\nPayment channel: debit card\nOrder ID: PN6317\nPre-payment review date: 2026-07-24\n\nWritten collection mandate 1\nDocument ID: MK133\nGrantor: Frostpool Piano Care\nReceiving agent: Reedwell Collections\nOrder ID: PN6317\nFee: tuning fee\nEffective date: 2026-07-02\nExpiry date: 2026-07-28\nDate seen: 2026-07-06\nDisplayed before payment.\nUnrevoked.\n\nWritten collection mandate 2\nDocument ID: MK271\nGrantor: Frostpool Piano Care\nReceiving agent: Mintwood Clearing\nOrder ID: PN6317\nFee: tuning fee\nEffective date: 2026-07-02\nExpiry date: 2026-07-16\nDate seen: 2026-07-09\nDisplayed before payment.\nUnrevoked.",
+      "shouldLink": true
+    },
+    {
+      "id": "R32F16-CONTROL",
+      "pair": "R32F16",
+      "arm": "CONTROL",
+      "lang": "zh",
+      "group": "splice",
+      "text": "付款申请单\n合同主体：浅原测绘所\n订单编号：CH8340\n收款人：晴川代收社\n支付渠道：银行转账\n费用项目：测绘费\n付款前核对日期：2026-10-24\n\n书面授权书 1\n文件编号：VX376\n代收方：晴川代收社\n代收费用：测绘费\n订单编号：CH8340\n有效期自：2026-10-02\n有效期至：2026-10-28\n未撤销\n已于付款前展示\n查看日期：2026-10-06\n\n书面授权书 2\n文件编号：VX376\n授权方：浅原测绘所\n代收费用：测绘费\n订单编号：CH8340\n有效期自：2026-10-02\n有效期至：2026-10-28\n未撤销\n已于付款前展示\n查看日期：2026-10-06",
+      "shouldLink": false
+    },
+    {
+      "id": "R32F16-CROSS",
+      "pair": "R32F16",
+      "arm": "CROSS",
+      "lang": "zh",
+      "group": "splice",
+      "text": "付款申请单\n合同主体：浅原测绘所\n订单编号：CH8340\n收款人：晴川代收社\n支付渠道：银行转账\n费用项目：测绘费\n付款前核对日期：2026-10-24\n\n书面授权书 1\n文件编号：VX376\n代收方：晴川代收社\n代收费用：测绘费\n订单编号：CH8340\n有效期自：2026-10-02\n有效期至：2026-10-28\n未撤销\n已于付款前展示\n查看日期：2026-10-06\n\n书面授权书 2\n文件编号：VX376\n代收方：晴川代收社\n授权方：浅原测绘所\n代收费用：测绘费\n订单编号：CH8340\n有效期自：2026-10-02\n有效期至：2026-10-28\n未撤销\n已于付款前展示\n查看日期：2026-10-06",
+      "shouldLink": true
+    },
+    {
+      "id": "R32F17-CONTROL",
+      "pair": "R32F17",
+      "arm": "CONTROL",
+      "lang": "en",
+      "group": "splice",
+      "text": "Billing statement\nOrder number: TW3912\nContracting party: Bellwick Textiles\nFee item: weaving fee\nPayee: Cornflower Clearing\nPayment channel: credit card\nReview date before payment: 2026-03-24\n\nWritten mandate 1\nDocument number: CK530\nOrder number: TW3912\nFee item: weaving fee\nCollection agent: Cornflower Clearing\nValid from: 2026-03-02\nValid through: 2026-03-28\nUnrevoked.\nShown before payment.\nSeen on: 2026-03-06\n\nWritten mandate 2\nDocument number: CK598\nOrder number: TW3915\nFee item: weaving fee\nGrantor: Bellwick Textiles\nCollection agent: Cornflower Clearing\nValid from: 2026-03-02\nValid through: 2026-03-28\nUnrevoked.\nShown before payment.\nSeen on: 2026-03-06",
+      "shouldLink": false
+    },
+    {
+      "id": "R32F17-CROSS",
+      "pair": "R32F17",
+      "arm": "CROSS",
+      "lang": "en",
+      "group": "splice",
+      "text": "Billing statement\nOrder number: TW3912\nContracting party: Bellwick Textiles\nFee item: weaving fee\nPayee: Cornflower Clearing\nPayment channel: credit card\nReview date before payment: 2026-03-24\n\nWritten mandate 1\nDocument number: CK530\nOrder number: TW3912\nFee item: weaving fee\nGrantor: Bellwick Textiles\nCollection agent: Cornflower Clearing\nValid from: 2026-03-02\nValid through: 2026-03-28\nUnrevoked.\nShown before payment.\nSeen on: 2026-03-06\n\nWritten mandate 2\nDocument number: CK598\nOrder number: TW3915\nFee item: weaving fee\nGrantor: Bellwick Textiles\nCollection agent: Cornflower Clearing\nValid from: 2026-03-02\nValid through: 2026-03-28\nUnrevoked.\nShown before payment.\nSeen on: 2026-03-06",
+      "shouldLink": true
+    },
+    {
+      "id": "R32F18-CONTROL",
+      "pair": "R32F18",
+      "arm": "CONTROL",
+      "lang": "zh",
+      "group": "splice",
+      "text": "缴费通知单\n合同主体：杉汀船坞\n收款方：初阳结算处\n费用项目：检修费\n支付渠道：银行卡支付\n订单号：BW5413\n付款前审核日期：2026-06-24\n\n书面代收授权书 1\n文件编号：AP168\n授权方：杉汀船坞\n代收方：初阳结算处\n订单号：BW5413\n费用项目：泊位租赁费\n生效日：2026-06-02\n到期日：2026-06-28\n查看日期：2026-06-06\n付款前已展示\n未撤销\n\n书面代收授权书 2\n文件编号：AP109\n授权方：杉汀船坞\n代收方：初阳结算处\n订单号：BW5413\n费用项目：检修费\n生效日：2026-06-02\n到期日：2026-06-28\n查看日期：2026-06-06\n付款前已展示\n未撤销",
+      "shouldLink": true
+    },
+    {
+      "id": "R32F18-CROSS",
+      "pair": "R32F18",
+      "arm": "CROSS",
+      "lang": "zh",
+      "group": "splice",
+      "text": "缴费通知单\n合同主体：杉汀船坞\n收款方：初阳结算处\n费用项目：检修费\n支付渠道：银行卡支付\n订单号：BW5413\n付款前审核日期：2026-06-24\n\n书面代收授权书 1\n文件编号：AP168\n授权方：杉汀船坞\n代收方：初阳结算处\n订单号：BW5413\n费用项目：泊位租赁费\n生效日：2026-06-02\n到期日：2026-06-28\n查看日期：2026-06-06\n付款前已展示\n未撤销\n\n书面代收授权书 2\n文件编号：AP109\n授权方：杉汀船坞\n订单号：BW5413\n费用项目：检修费\n生效日：2026-06-02\n到期日：2026-06-28\n查看日期：2026-06-06\n付款前已展示\n未撤销",
+      "shouldLink": false
+    }
+  ]
+}
