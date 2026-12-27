@@ -1,0 +1,126 @@
+{
+  "project": "天眼·反诈 V0.3",
+  "track": "Q01",
+  "dateCN": "2026-12-27",
+  "status": "OFFLINE_MATCH_VERIFIED_ATTRIBUTION_OPEN",
+  "base": "e1a4a24eead7a4a0f1541a92c105f8223b66f331",
+  "baseManifest": {
+    "sha256": "a8ffc8717e2f1a20a7207fa4e380d56fc39ad4c8ae0bff930e3f674e72bd5d3c",
+    "bytes": 11033
+  },
+  "baseVerified": {
+    "contents": 31,
+    "pinnedExternal": 8
+  },
+  "branch": "research/qr-q01-20261227",
+  "scope": "单条线索，独立研究。保持母版及正式入口原状，不合并至已公开的历史个案。",
+  "privateSources": "授权原始材料由提供方保管。公开副本不含域名、原始链接、文件标识、邀请码、个人数据、码图及其指纹。",
+  "observations": [
+    {
+      "id": "O1",
+      "type": "页面",
+      "fact": "页面显示主机 A，并呈现邀请奖励。地址取自图中文字。",
+      "limit": "原始 JPEG 像素未能在计算环境中直接提取。"
+    },
+    {
+      "id": "O2",
+      "type": "对应录屏",
+      "fact": "同一会话，页面特征与邀请码一致。六个可辨时间点，解码得到相同的 HTTPS 地址 B。A 与 B 的主机和顶级域均不同。",
+      "limit": "同一录屏的重复抽帧，只计一份线索。未点击，最终落点未知。",
+      "frames": [
+        {
+          "s": 0,
+          "accepted": true,
+          "reason": "exact grid, both BCH distances zero, both RS blocks zero"
+        },
+        {
+          "s": 1,
+          "accepted": true,
+          "reason": "exact grid, both BCH distances zero, both RS blocks zero"
+        },
+        {
+          "s": 1.5,
+          "accepted": true,
+          "reason": "exact grid, both BCH distances zero, both RS blocks zero"
+        },
+        {
+          "s": 2,
+          "accepted": true,
+          "reason": "exact grid, both BCH distances zero, both RS blocks zero"
+        },
+        {
+          "s": 3,
+          "accepted": true,
+          "reason": "exact grid, both BCH distances zero, both RS blocks zero"
+        },
+        {
+          "s": 4,
+          "accepted": true,
+          "reason": "exact grid, both BCH distances zero, both RS blocks zero"
+        },
+        {
+          "s": 5,
+          "accepted": false,
+          "reason": "non-QR frame excluded"
+        }
+      ],
+      "format": "QR v4 M / mask 2 / byte mode",
+      "check": {
+        "verified": true,
+        "verifiedModules": 1089,
+        "exactHostMatch": false,
+        "differentTld": true,
+        "decision": "VERIFY_INDEPENDENTLY",
+        "operator": "UNKNOWN",
+        "payee": "UNKNOWN",
+        "fraud": "UNKNOWN"
+      }
+    },
+    {
+      "id": "O3",
+      "type": "载荷",
+      "fact": "仅见两个来源参数。未见页面邀请码明文、金额、订单号或商户号。",
+      "limit": "静态载荷只说明入口，无从判断后续付费、跳转或跟踪。"
+    }
+  ],
+  "passive": [
+    {
+      "id": "P1",
+      "type": "公开索引",
+      "fact": "主机、主域、交叉检索，涉及工信、政府公告、举报与投诉公开页、企业登记索引和应用商店。未发现可独立归因的支付、运营及投诉记录。",
+      "limit": "未覆盖所有未索引资料。不能将无命中解读成无投诉或已获认证。"
+    },
+    {
+      "id": "P2",
+      "type": "第三方名单",
+      "fact": "入口主域命中一组同源到期名单摘录，以一条弱线索计。",
+      "limit": "不证明期满、持有人变更、停止服务或重新启用。"
+    },
+    {
+      "id": "P3",
+      "type": "登记",
+      "fact": "公开 WHOIS 没有给出可归属的注册实体，注册局 RDAP 记录未能经当前查询通道取得。",
+      "limit": "主体、注册状态和备案状态均未确认。"
+    }
+  ],
+  "grade": "C",
+  "determinations": {
+    "operator": "UNKNOWN",
+    "commonControl": "UNKNOWN",
+    "payee": "UNKNOWN",
+    "price": "UNKNOWN",
+    "method": "UNKNOWN",
+    "membershipContract": "UNKNOWN",
+    "renewal": "UNKNOWN",
+    "complaintAttribution": "UNKNOWN",
+    "fraud": "UNKNOWN",
+    "currentService": "UNKNOWN",
+    "redirect": "UNKNOWN"
+  },
+  "advice": "暂停扫码、推广及支付。使用已有脱敏凭证核对。",
+  "resume": [
+    "按封存清单核对源码与记录，避免重跑既往实验。",
+    "仅在私有上下文对照原有证据。补查已有的会员协议、自动续费条款、账单商户全称等，按同笔业务核对时点、金额及渠道。不得为取证付款或访问目标。",
+    "保留与其他个案的隔离。无新证据继续拒判，不将该样本纳入独立盲测。"
+  ]
+}
