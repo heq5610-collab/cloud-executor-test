@@ -1,0 +1,44 @@
+{
+  "stage": "P21.4-REALFIELD-A",
+  "date": "2026-12-28",
+  "status": "PARTIAL_SEALED",
+  "branch": "research/previsit-p21r4-realfield-20261228",
+  "base": "a8146d6fb3b0e1d4438ee9a4b44bd214b96b0214",
+  "preSealHead": "0301397ff9e6ce81bc1e79996723bfc5b9973a24",
+  "selfExcluded": true,
+  "entryCount": 5,
+  "files": [
+    {
+      "path": "previsit-p21r4-realfield/REPORT-realfield.md",
+      "bytes": 4462,
+      "sha256": "41f59b43e97abc33c949ee30b6f286d1f8059a06e50b25676f0cee2c19b7d427",
+      "gitBlob": "9b46a32ff7c05991f5ee30eacadb5543b14bb44d"
+    },
+    {
+      "path": "previsit-p21r4-realfield/evidence-realfield.json",
+      "bytes": 10558,
+      "sha256": "810d366f4b701c68eaf3cc2b7144bd48a0560b15fadb75db94f9cd6236e6b0ac",
+      "gitBlob": "bb76eef384974f42812bf04599a5061450e48b0c"
+    },
+    {
+      "path": "previsit-p21r4-realfield/audit-realfield.json",
+      "bytes": 3599,
+      "sha256": "3530e1e96bd55f6888649160d353d08118c7ceca65ba9fcd9050e06464777718",
+      "gitBlob": "03bb366207867901f5abf8cc4ea3973c32f2951a"
+    },
+    {
+      "path": "previsit-p21r4-realfield/validate-realfield.cjs",
+      "bytes": 2324,
+      "sha256": "9cb46ee612bc4f9e51aeefa0fff9269cea6fbc8b264f51ba8ca23d7d0f8029a2",
+      "gitBlob": "54df30b548577ba0a4da37605bb6a73980e1e68f"
+    },
+    {
+      "path": "previsit-p21r4-realfield/resume-realfield.json",
+      "bytes": 1244,
+      "sha256": "c522e7656f5582c6ec1fcb5980b8aafcabe6a33fd530ca784cc75a733a3c5a7a",
+      "gitBlob": "59578e2a989dd7668c8ae54556dc80226bf27508"
+    }
+  ],
+  "scope": "Derivative sanitized text artifacts only; raw user media not hashed, not uploaded; visual research and engineering consistency checks, no model or payment verdict.",
+  "readback": "Final commit must be independently reread; this seal's own hash is measured externally."
+}
