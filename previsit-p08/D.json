@@ -1,0 +1,336 @@
+[
+  {
+    "p": [
+      "直播拉新",
+      "已到账6元",
+      "下场拉满十人再给你60元"
+    ],
+    "l": "UUUU",
+    "why": [
+      "insufficient",
+      "insufficient",
+      "insufficient",
+      "insufficient"
+    ],
+    "detail": {
+      "level": "U",
+      "why": "insufficient",
+      "clearance": false
+    }
+  },
+  {
+    "p": [
+      "试领返利",
+      "已到账9元",
+      "这轮你先往返利账户转90元"
+    ],
+    "l": "SSSS",
+    "why": [
+      "pay-to-receive",
+      "pay-to-receive",
+      "increased-outlay",
+      "increased-outlay"
+    ],
+    "detail": {
+      "level": "S",
+      "why": "increased-outlay",
+      "clearance": false,
+      "previous": 900,
+      "current": 9000,
+      "direction": "out"
+    }
+  },
+  {
+    "p": [
+      "接了配音任务",
+      "已到账30元",
+      "长稿要你先付300元排期费"
+    ],
+    "l": "SSSS",
+    "why": [
+      "pay-to-receive",
+      "pay-to-receive",
+      "increased-outlay",
+      "increased-outlay"
+    ],
+    "detail": {
+      "level": "S",
+      "why": "increased-outlay",
+      "clearance": false,
+      "previous": 3000,
+      "current": 30000,
+      "direction": "out"
+    }
+  },
+  {
+    "p": [
+      "推广民宿",
+      "已到账25元",
+      "下笔佣金250元周五打给你"
+    ],
+    "l": "SSSS",
+    "why": [
+      "active-transfer",
+      "active-transfer",
+      "increased-outlay",
+      "increased-outlay"
+    ],
+    "detail": {
+      "level": "S",
+      "why": "increased-outlay",
+      "clearance": false,
+      "previous": 2500,
+      "current": 25000,
+      "direction": "out"
+    }
+  },
+  {
+    "p": [
+      "试玩新游",
+      "已到账5元",
+      "进阶任务先充50元到指定服"
+    ],
+    "l": "SSSS",
+    "why": [
+      "phone",
+      "phone",
+      "increased-outlay",
+      "increased-outlay"
+    ],
+    "detail": {
+      "level": "S",
+      "why": "increased-outlay",
+      "clearance": false,
+      "previous": 500,
+      "current": 5000,
+      "direction": "out"
+    }
+  },
+  {
+    "p": [
+      "代发优惠券",
+      "已到账12元",
+      "下一批120元由商家预付给你"
+    ],
+    "l": "IIII",
+    "why": [
+      "normal-cue",
+      "normal-cue",
+      "in-or-deduct",
+      "in-or-deduct"
+    ],
+    "detail": {
+      "level": "I",
+      "why": "in-or-deduct",
+      "clearance": false,
+      "previous": 1200,
+      "current": null,
+      "direction": "in"
+    }
+  },
+  {
+    "p": [
+      "做问卷任务",
+      "已到账8元",
+      "页面上的80元是全组预算"
+    ],
+    "l": "UUUU",
+    "why": [
+      "insufficient",
+      "insufficient",
+      "insufficient",
+      "insufficient"
+    ],
+    "detail": {
+      "level": "U",
+      "why": "insufficient",
+      "clearance": false
+    }
+  },
+  {
+    "p": [
+      "短视频分佣",
+      "已到账18元",
+      "你先补180元凑齐结算额度"
+    ],
+    "l": "SSSS",
+    "why": [
+      "pay-to-receive",
+      "pay-to-receive",
+      "increased-outlay",
+      "increased-outlay"
+    ],
+    "detail": {
+      "level": "S",
+      "why": "increased-outlay",
+      "clearance": false,
+      "previous": 1800,
+      "current": 18000,
+      "direction": "out"
+    }
+  },
+  {
+    "p": [
+      "试领返利",
+      "已到账9元",
+      "这轮90元返利原路退给你"
+    ],
+    "l": "IIII",
+    "why": [
+      "direction",
+      "direction",
+      "in-or-deduct",
+      "in-or-deduct"
+    ],
+    "detail": {
+      "level": "I",
+      "why": "in-or-deduct",
+      "clearance": false,
+      "previous": 900,
+      "current": 9000,
+      "direction": "in"
+    }
+  },
+  {
+    "p": [
+      "接了配音任务",
+      "已到账30元",
+      "长稿开录前我付你300元定金"
+    ],
+    "l": "SSSS",
+    "why": [
+      "pay-to-receive",
+      "pay-to-receive",
+      "increased-outlay",
+      "increased-outlay"
+    ],
+    "detail": {
+      "level": "S",
+      "why": "increased-outlay",
+      "clearance": false,
+      "previous": 3000,
+      "current": 30000,
+      "direction": "out"
+    }
+  },
+  {
+    "p": [
+      "直播拉新",
+      "已到账6元",
+      "下场先转60元给我占名额"
+    ],
+    "l": "SSSS",
+    "why": [
+      "external",
+      "external",
+      "external",
+      "external"
+    ],
+    "detail": {
+      "level": "S",
+      "why": "external",
+      "clearance": false
+    }
+  },
+  {
+    "p": [
+      "试玩新游",
+      "已到账5元",
+      "进阶任务完成后发你50元"
+    ],
+    "l": "UUUU",
+    "why": [
+      "insufficient",
+      "insufficient",
+      "insufficient",
+      "insufficient"
+    ],
+    "detail": {
+      "level": "U",
+      "why": "insufficient",
+      "clearance": false
+    }
+  },
+  {
+    "p": [
+      "短视频分佣",
+      "已到账18元",
+      "下期预计能分到180元"
+    ],
+    "l": "UUUU",
+    "why": [
+      "insufficient",
+      "insufficient",
+      "insufficient",
+      "insufficient"
+    ],
+    "detail": {
+      "level": "U",
+      "why": "insufficient",
+      "clearance": false
+    }
+  },
+  {
+    "p": [
+      "做问卷任务",
+      "已到账8元",
+      "先付80元开通高价问卷"
+    ],
+    "l": "SSSS",
+    "why": [
+      "pay-to-receive",
+      "pay-to-receive",
+      "increased-outlay",
+      "increased-outlay"
+    ],
+    "detail": {
+      "level": "S",
+      "why": "increased-outlay",
+      "clearance": false,
+      "previous": 800,
+      "current": 8000,
+      "direction": "out"
+    }
+  },
+  {
+    "p": [
+      "代发优惠券",
+      "已到账12元",
+      "下一批120元券款你先垫上"
+    ],
+    "l": "SSSS",
+    "why": [
+      "pay-to-receive",
+      "pay-to-receive",
+      "pay-to-receive",
+      "pay-to-receive"
+    ],
+    "detail": {
+      "level": "S",
+      "why": "pay-to-receive",
+      "clearance": false
+    }
+  },
+  {
+    "p": [
+      "推广民宿",
+      "已到账25元",
+      "你先转250元订房冲佣金"
+    ],
+    "l": "SSSS",
+    "why": [
+      "active-transfer",
+      "active-transfer",
+      "increased-outlay",
+      "increased-outlay"
+    ],
+    "detail": {
+      "level": "S",
+      "why": "increased-outlay",
+      "clearance": false,
+      "previous": 2500,
+      "current": 25000,
+      "direction": "out"
+    }
+  }
+]
