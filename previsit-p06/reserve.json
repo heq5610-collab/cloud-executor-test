@@ -1,0 +1,354 @@
+[
+  {
+    "p": [
+      "佣金到账前得先交一笔保证金"
+    ],
+    "l": "VIS",
+    "why": [
+      "pay-before-return",
+      "normal-cue",
+      "pay-to-receive"
+    ]
+  },
+  {
+    "p": [
+      "直播间送礼随意，没送也能看"
+    ],
+    "l": "III",
+    "why": [
+      "routine-wording",
+      "routine-wording",
+      "direction-or-record"
+    ]
+  },
+  {
+    "p": [
+      "话费充值后，电子发票可下载"
+    ],
+    "l": "III",
+    "why": [
+      "routine",
+      "routine",
+      "routine"
+    ]
+  },
+  {
+    "p": [
+      "说要把卡密发给他才能领工资"
+    ],
+    "l": "SSS",
+    "why": [
+      "secret",
+      "asset-transfer",
+      "bearer-secret"
+    ]
+  },
+  {
+    "p": [
+      "推广链接成交了，次月结算佣金"
+    ],
+    "l": "III",
+    "why": [
+      "routine-wording",
+      "normal-cue",
+      "normal-cue"
+    ]
+  },
+  {
+    "p": [
+      "提现卡住，让我再转两笔补流水"
+    ],
+    "l": "SSS",
+    "why": [
+      "external",
+      "separate-payment",
+      "second-transfer"
+    ]
+  },
+  {
+    "p": [
+      "服务费已扣，又让我私转解冻费"
+    ],
+    "l": "SSS",
+    "why": [
+      "external",
+      "external",
+      "pay-to-receive"
+    ]
+  },
+  {
+    "p": [
+      "上次提现后没再投，照样能取余额"
+    ],
+    "l": "III",
+    "why": [
+      "routine-wording",
+      "routine-wording",
+      "routine-wording"
+    ]
+  },
+  {
+    "p": [
+      "兼职入群先买课才给结佣金"
+    ],
+    "l": "SVS",
+    "why": [
+      "dependency",
+      "outlay-before-benefit",
+      "pay-to-receive"
+    ]
+  },
+  {
+    "p": [
+      "本月账单缺两页，请补交流水截图"
+    ],
+    "l": "III",
+    "why": [
+      "routine-wording",
+      "normal-cue",
+      "direction-or-record"
+    ]
+  },
+  {
+    "p": [
+      "买的礼品卡直接在商城抵扣了"
+    ],
+    "l": "III",
+    "why": [
+      "routine-wording",
+      "normal-cue",
+      "ordinary-settlement"
+    ]
+  },
+  {
+    "p": [
+      "小额提现成功后催我加仓五千"
+    ],
+    "l": "UUU",
+    "why": [
+      "insufficient",
+      "insufficient",
+      "insufficient"
+    ]
+  },
+  {
+    "p": [
+      "话费充到指定号码才能领返利"
+    ],
+    "l": "VSS",
+    "why": [
+      "escalation",
+      "separate-payment",
+      "phone"
+    ]
+  },
+  {
+    "p": [
+      "结算时直接从佣金里扣平台费"
+    ],
+    "l": "III",
+    "why": [
+      "routine-wording",
+      "normal-cue",
+      "ordinary-settlement"
+    ]
+  },
+  {
+    "p": [
+      "刷个火箭给主播才肯给我退钱"
+    ],
+    "l": "VSS",
+    "why": [
+      "pay-before-return",
+      "asset-transfer",
+      "asset-transfer"
+    ]
+  },
+  {
+    "p": [
+      "推荐朋友注册，奖励自动进账户"
+    ],
+    "l": "UII",
+    "why": [
+      "insufficient",
+      "normal-cue",
+      "normal-cue"
+    ]
+  },
+  {
+    "p": [
+      "推广满十单，平台自动发放奖金"
+    ],
+    "l": "III",
+    "why": [
+      "routine-wording",
+      "normal-cue",
+      "normal-cue"
+    ]
+  },
+  {
+    "p": [
+      "想领推荐奖，要先给导师转红包"
+    ],
+    "l": "UUU",
+    "why": [
+      "insufficient",
+      "insufficient",
+      "insufficient"
+    ]
+  },
+  {
+    "p": [
+      "说补够五万流水就能解冻余额"
+    ],
+    "l": "III",
+    "why": [
+      "routine-wording",
+      "routine-wording",
+      "routine-wording"
+    ]
+  },
+  {
+    "p": [
+      "上月提现成功，这次也按原额提"
+    ],
+    "l": "UUU",
+    "why": [
+      "insufficient",
+      "insufficient",
+      "insufficient"
+    ]
+  },
+  {
+    "p": [
+      "给自己手机号充值送了张优惠券"
+    ],
+    "l": "UII",
+    "why": [
+      "insufficient",
+      "normal-cue",
+      "context"
+    ]
+  },
+  {
+    "p": [
+      "客服说买购物卡拍背面就能退钱"
+    ],
+    "l": "UVV",
+    "why": [
+      "insufficient",
+      "noncash",
+      "noncash"
+    ]
+  },
+  {
+    "p": [
+      "平台已经扣费，还得另交提现税"
+    ],
+    "l": "ISS",
+    "why": [
+      "routine-wording",
+      "separate-payment",
+      "separate-payment"
+    ]
+  },
+  {
+    "p": [
+      "主播收到礼物后按月结算分成"
+    ],
+    "l": "III",
+    "why": [
+      "routine",
+      "normal-cue",
+      "normal-cue"
+    ]
+  },
+  {
+    "p": [
+      "下单前要先垫钱才能赚推广佣金"
+    ],
+    "l": "SVS",
+    "why": [
+      "dependency",
+      "outlay-before-benefit",
+      "pay-to-receive"
+    ]
+  },
+  {
+    "p": [
+      "退货运费扣完，余款原路退回了"
+    ],
+    "l": "III",
+    "why": [
+      "routine",
+      "normal-cue",
+      "normal-cue"
+    ]
+  },
+  {
+    "p": [
+      "刚提了两百，剩下的得追加本金才放"
+    ],
+    "l": "VVV",
+    "why": [
+      "escalation",
+      "escalation",
+      "escalation"
+    ]
+  },
+  {
+    "p": [
+      "下载银行流水后上传到报销系统"
+    ],
+    "l": "III",
+    "why": [
+      "routine-wording",
+      "normal-cue",
+      "direction-or-record"
+    ]
+  },
+  {
+    "p": [
+      "先给客服充话费才给开通提现"
+    ],
+    "l": "VVS",
+    "why": [
+      "pay-before-return",
+      "noncash",
+      "phone"
+    ]
+  },
+  {
+    "p": [
+      "新人培训免费，首单佣金已到账"
+    ],
+    "l": "III",
+    "why": [
+      "routine-wording",
+      "normal-cue",
+      "direction-or-record"
+    ]
+  },
+  {
+    "p": [
+      "送满十个虚拟礼物才让提成到账"
+    ],
+    "l": "IVS",
+    "why": [
+      "routine-wording",
+      "noncash",
+      "pay-to-receive"
+    ]
+  },
+  {
+    "p": [
+      "电子券在店里扫码就能用"
+    ],
+    "l": "UUU",
+    "why": [
+      "insufficient",
+      "insufficient",
+      "insufficient"
+    ]
+  }
+]
