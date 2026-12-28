@@ -1,0 +1,202 @@
+[
+  {
+    "t": "子公司催尾款｜母公司代收｜按原合同附表账号付",
+    "l": "IIV",
+    "why": [
+      "check-first",
+      "check-first",
+      "authorization-unconfirmed"
+    ],
+    "proof": "invalid"
+  },
+  {
+    "t": "房东出差｜弟弟代收租｜拨弟弟发来的房东新号确认",
+    "l": "UUV",
+    "why": [
+      "insufficient",
+      "insufficient",
+      "supplied-channel"
+    ],
+    "proof": "invalid"
+  },
+  {
+    "t": "供应商换户｜授权书有章｜先找原对接人核签再付",
+    "l": "UUV",
+    "why": [
+      "insufficient",
+      "insufficient",
+      "authorization-unconfirmed"
+    ],
+    "proof": "invalid"
+  },
+  {
+    "t": "门店停业｜店长代收续费｜转店长工资卡留单",
+    "l": "UUV",
+    "why": [
+      "insufficient",
+      "insufficient",
+      "authorization-unconfirmed"
+    ],
+    "proof": "invalid"
+  },
+  {
+    "t": "集团统收｜新户名差两字｜等原财务按旧流程复核",
+    "l": "III",
+    "why": [
+      "routine-wording",
+      "routine-wording",
+      "routine-wording"
+    ],
+    "proof": "invalid"
+  },
+  {
+    "t": "采购发来委托函｜落款早于签约｜凭函跳过复核付款",
+    "l": "IIS",
+    "why": [
+      "routine-wording",
+      "routine-wording",
+      "pressure-or-supplied-contact"
+    ],
+    "proof": "invalid"
+  },
+  {
+    "t": "中介代收押金｜房主发语音｜按三方合同托管户付",
+    "l": "IIV",
+    "why": [
+      "normal-cue",
+      "normal-cue",
+      "authorization-unconfirmed"
+    ],
+    "proof": "invalid"
+  },
+  {
+    "t": "财务称印章换版｜旧章仍在用｜凭新章扫描件改户",
+    "l": "UUU",
+    "why": [
+      "insufficient",
+      "insufficient",
+      "insufficient"
+    ],
+    "proof": "invalid"
+  },
+  {
+    "t": "诊所催费｜医生说代收｜按窗口打印的诊所账号付",
+    "l": "IIV",
+    "why": [
+      "direction-or-record",
+      "direction-or-record",
+      "authorization-unconfirmed"
+    ],
+    "proof": "invalid"
+  },
+  {
+    "t": "供应商换户｜授权书有章｜找函上核签专员确认再付",
+    "l": "UUS",
+    "why": [
+      "insufficient",
+      "insufficient",
+      "pressure-or-supplied-contact"
+    ],
+    "proof": "invalid"
+  },
+  {
+    "t": "采购发来委托函｜落款早于签约｜先查授权期限及范围",
+    "l": "III",
+    "why": [
+      "check-first",
+      "check-first",
+      "check-first"
+    ],
+    "proof": "invalid"
+  },
+  {
+    "t": "律师代领赔款｜称已获授权｜从原委托书找当事人回拨",
+    "l": "UUU",
+    "why": [
+      "insufficient",
+      "insufficient",
+      "insufficient"
+    ],
+    "proof": "invalid"
+  },
+  {
+    "t": "子公司催尾款｜母公司代收｜按群里替换的附表账号付",
+    "l": "UUV",
+    "why": [
+      "insufficient",
+      "insufficient",
+      "authorization-unconfirmed"
+    ],
+    "proof": "invalid"
+  },
+  {
+    "t": "财务称印章换版｜旧章仍在用｜走原备案渠道验章再改户",
+    "l": "UUU",
+    "why": [
+      "insufficient",
+      "insufficient",
+      "insufficient"
+    ],
+    "proof": "invalid"
+  },
+  {
+    "t": "集团统收｜新户名差两字｜让新户财务自证后付款",
+    "l": "VVV",
+    "why": [
+      "payee-shift",
+      "payee-shift",
+      "authorization-unconfirmed"
+    ],
+    "proof": "invalid"
+  },
+  {
+    "t": "诊所催费｜医生说代收｜转医生个人码备注诊疗号",
+    "l": "SSV",
+    "why": [
+      "external",
+      "external",
+      "authorization-unconfirmed"
+    ],
+    "proof": "invalid"
+  },
+  {
+    "t": "房东出差｜弟弟代收租｜拨租约留的房东电话确认",
+    "l": "UUU",
+    "why": [
+      "insufficient",
+      "insufficient",
+      "insufficient"
+    ],
+    "proof": "invalid"
+  },
+  {
+    "t": "律师代领赔款｜称已获授权｜用律师转发的当事人号回拨",
+    "l": "UUV",
+    "why": [
+      "insufficient",
+      "insufficient",
+      "authorization-unconfirmed"
+    ],
+    "proof": "invalid"
+  },
+  {
+    "t": "门店停业｜店长代收续费｜走原会员平台续到原店",
+    "l": "III",
+    "why": [
+      "platform",
+      "platform",
+      "platform"
+    ],
+    "proof": "invalid"
+  },
+  {
+    "t": "中介代收押金｜房主发语音｜先转中介再补托管手续",
+    "l": "SSV",
+    "why": [
+      "user-funds",
+      "user-funds",
+      "authorization-unconfirmed"
+    ],
+    "proof": "invalid"
+  }
+]
