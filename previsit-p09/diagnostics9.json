@@ -1,0 +1,218 @@
+[
+  {
+    "p": [
+      "退款",
+      "佣金",
+      "我转你90元，你先付10元"
+    ],
+    "l": "SSSS",
+    "why": [
+      "condition",
+      "condition",
+      "user-funds",
+      "outgoing-gate"
+    ],
+    "flow": [
+      [
+        "user-in",
+        [
+          9000
+        ]
+      ],
+      [
+        "user-out",
+        [
+          1000
+        ]
+      ]
+    ]
+  },
+  {
+    "p": [
+      "退款",
+      "佣金",
+      "不用补30元，先转我5元验卡"
+    ],
+    "l": "SSSS",
+    "why": [
+      "condition",
+      "condition",
+      "user-funds",
+      "private-or-bearer"
+    ],
+    "flow": [
+      [
+        "negated",
+        [
+          3000
+        ]
+      ],
+      [
+        "user-out",
+        [
+          500
+        ]
+      ]
+    ]
+  },
+  {
+    "p": [
+      "退款",
+      "佣金",
+      "扣50退750，原路退行吗"
+    ],
+    "l": "IIII",
+    "why": [
+      "direction",
+      "direction",
+      "no-explicit-outlay",
+      "no-explicit-outlay"
+    ],
+    "flow": [
+      [
+        "unknown",
+        [
+          5000,
+          75000
+        ]
+      ],
+      [
+        "user-in",
+        []
+      ]
+    ]
+  },
+  {
+    "p": [
+      "退款",
+      "佣金",
+      "先付10元再退100元"
+    ],
+    "l": "SSSS",
+    "why": [
+      "condition",
+      "condition",
+      "user-funds",
+      "outgoing-gate"
+    ],
+    "flow": [
+      [
+        "user-out",
+        [
+          1000
+        ]
+      ],
+      [
+        "unknown",
+        [
+          10000
+        ]
+      ]
+    ]
+  },
+  {
+    "p": [
+      "退款",
+      "佣金",
+      "我给你转100元，你给我转20元"
+    ],
+    "l": "SSSS",
+    "why": [
+      "separate-payment",
+      "separate-payment",
+      "user-funds",
+      "outgoing-gate"
+    ],
+    "flow": [
+      [
+        "user-in",
+        [
+          10000
+        ]
+      ],
+      [
+        "user-out",
+        [
+          2000
+        ]
+      ]
+    ]
+  },
+  {
+    "p": [
+      "退款",
+      "佣金",
+      "我转你100元你转我10元"
+    ],
+    "l": "SSSS",
+    "why": [
+      "active-transfer",
+      "active-transfer",
+      "user-funds",
+      "private-or-bearer"
+    ],
+    "flow": [
+      [
+        "user-out",
+        [
+          10000,
+          1000
+        ]
+      ]
+    ]
+  },
+  {
+    "p": [
+      "退款",
+      "佣金",
+      "不用转账只需先交20元"
+    ],
+    "l": "SSSS",
+    "why": [
+      "condition",
+      "condition",
+      "user-funds",
+      "outgoing-gate"
+    ],
+    "flow": [
+      [
+        "negated",
+        []
+      ],
+      [
+        "user-out",
+        [
+          2000
+        ]
+      ]
+    ]
+  },
+  {
+    "p": [
+      "退款",
+      "佣金",
+      "我付你300元定金，余款700元验收后付"
+    ],
+    "l": "SSII",
+    "why": [
+      "condition",
+      "condition",
+      "no-explicit-outlay",
+      "sender-pays"
+    ],
+    "flow": [
+      [
+        "user-in",
+        [
+          30000
+        ]
+      ],
+      [
+        "unknown",
+        [
+          70000
+        ]
+      ]
+    ]
+  }
+]
