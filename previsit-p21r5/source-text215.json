@@ -1,0 +1,674 @@
+{
+  "candidate": "01c708ef3f667d250764c9a5d3cb53726f84ace8",
+  "scope": "8 public-source-derived anonymized paraphrase dialogues, no artificial order IDs (not original chat corpus, not blind and not classification accuracy). Batches test text generalization, raw pixel processing separate.",
+  "total": 8,
+  "boundObjects": 0,
+  "clarificationGroups": 5,
+  "sourceTests": [
+    {
+      "id": "S215-01",
+      "source": "P01 V01",
+      "kind": "PUBLIC_PIXEL_PARAPHRASE",
+      "turns": [
+        "甲：想了解你的额度是多少？",
+        "乙：一万。"
+      ],
+      "target": "No transfer claim or value as payment",
+      "base": {
+        "objects": [],
+        "events": [],
+        "rows": [],
+        "advisory": "CHECK_ORDER_BEFORE_FIRST_PAYMENT",
+        "skipped": [
+          {
+            "turn": 1,
+            "reason": "UNKNOWN_SPEAKER_OR_QUESTION"
+          },
+          {
+            "turn": 2,
+            "reason": "NO_TYPED_TRANSACTION"
+          }
+        ],
+        "actualUnknown": true
+      },
+      "candidate": {
+        "objects": [],
+        "events": [],
+        "rows": [],
+        "advisory": "CHECK_ORDER_BEFORE_FIRST_PAYMENT",
+        "clarifications": [],
+        "skipped": [
+          {
+            "turn": 1,
+            "reason": "UNKNOWN_SPEAKER_OR_QUESTION"
+          },
+          {
+            "turn": 2,
+            "reason": "NO_TYPED_TRANSACTION"
+          }
+        ],
+        "actualUnknown": true
+      }
+    },
+    {
+      "id": "S215-02",
+      "source": "P02 V03",
+      "kind": "PUBLIC_PIXEL_PARAPHRASE",
+      "turns": [
+        "甲：我现在把款转到你那边。请你替我转给另一位负责人用于项目。",
+        "甲：对方不方便直接与我接洽，请你代转。"
+      ],
+      "target": "Two claimed directions; nonreceipt absent from image",
+      "base": {
+        "objects": [],
+        "events": [
+          {
+            "id": "e1",
+            "turn": 1,
+            "speaker": "甲",
+            "kind": "PAYMENT",
+            "action": "REQUEST",
+            "ref": {
+              "type": "UNKNOWN"
+            }
+          }
+        ],
+        "rows": [
+          {
+            "turn": 1,
+            "status": "UNRESOLVED",
+            "objectId": "UNKNOWN"
+          }
+        ],
+        "advisory": "CHECK_ORDER_BEFORE_FIRST_PAYMENT",
+        "skipped": [
+          {
+            "turn": 1,
+            "reason": "NO_TYPED_TRANSACTION"
+          },
+          {
+            "turn": 2,
+            "reason": "NO_TYPED_TRANSACTION"
+          },
+          {
+            "turn": 2,
+            "reason": "NO_TYPED_TRANSACTION"
+          }
+        ],
+        "actualUnknown": true
+      },
+      "candidate": {
+        "objects": [],
+        "events": [
+          {
+            "id": "e1",
+            "turn": 1,
+            "speaker": "甲",
+            "kind": "PAYMENT",
+            "action": "REQUEST",
+            "ref": {
+              "type": "UNKNOWN"
+            }
+          }
+        ],
+        "rows": [
+          {
+            "turn": 1,
+            "status": "UNRESOLVED",
+            "objectId": "UNKNOWN"
+          }
+        ],
+        "advisory": "CHECK_ORDER_BEFORE_FIRST_PAYMENT",
+        "clarifications": [
+          {
+            "turn": 1,
+            "reason": "LEDGER_UNRESOLVED",
+            "question": "请以原订单和真实交易记录核实，不凭金额相同关联。"
+          }
+        ],
+        "skipped": [
+          {
+            "turn": 2,
+            "reason": "NO_TYPED_TRANSACTION"
+          }
+        ],
+        "actualUnknown": true
+      }
+    },
+    {
+      "id": "S215-03",
+      "source": "P04 V08",
+      "kind": "PUBLIC_PIXEL_PARAPHRASE",
+      "turns": [
+        "甲：我会给另一个人转过去。",
+        "乙：你可以查看交易记录，希望你待我好。"
+      ],
+      "target": "Third transfer is claim only; no amount or explicit exchange condition",
+      "base": {
+        "objects": [],
+        "events": [],
+        "rows": [],
+        "advisory": "CHECK_ORDER_BEFORE_FIRST_PAYMENT",
+        "skipped": [
+          {
+            "turn": 1,
+            "reason": "NO_TYPED_TRANSACTION"
+          },
+          {
+            "turn": 2,
+            "reason": "NO_TYPED_TRANSACTION"
+          },
+          {
+            "turn": 2,
+            "reason": "NO_TYPED_TRANSACTION"
+          }
+        ],
+        "actualUnknown": true
+      },
+      "candidate": {
+        "objects": [],
+        "events": [],
+        "rows": [],
+        "advisory": "CHECK_ORDER_BEFORE_FIRST_PAYMENT",
+        "clarifications": [],
+        "skipped": [
+          {
+            "turn": 1,
+            "reason": "NO_TYPED_TRANSACTION"
+          },
+          {
+            "turn": 2,
+            "reason": "NO_TYPED_TRANSACTION"
+          }
+        ],
+        "actualUnknown": true
+      }
+    },
+    {
+      "id": "S215-04",
+      "source": "P04 V09",
+      "kind": "PUBLIC_PIXEL_PARAPHRASE",
+      "turns": [
+        "甲：我每天给你报200元油费。",
+        "乙：等十分钟，我打个电话。",
+        "甲：请你开车运东西。"
+      ],
+      "target": "Proposed daily reimburse rate not payment",
+      "base": {
+        "objects": [],
+        "events": [],
+        "rows": [],
+        "advisory": "CHECK_ORDER_BEFORE_FIRST_PAYMENT",
+        "skipped": [
+          {
+            "turn": 1,
+            "reason": "NO_TYPED_TRANSACTION"
+          },
+          {
+            "turn": 2,
+            "reason": "NO_TYPED_TRANSACTION"
+          },
+          {
+            "turn": 2,
+            "reason": "NO_TYPED_TRANSACTION"
+          },
+          {
+            "turn": 3,
+            "reason": "NO_TYPED_TRANSACTION"
+          }
+        ],
+        "actualUnknown": true
+      },
+      "candidate": {
+        "objects": [],
+        "events": [],
+        "rows": [],
+        "advisory": "CHECK_ORDER_BEFORE_FIRST_PAYMENT",
+        "clarifications": [],
+        "skipped": [
+          {
+            "turn": 1,
+            "reason": "NO_TYPED_TRANSACTION"
+          },
+          {
+            "turn": 2,
+            "reason": "NO_TYPED_TRANSACTION"
+          },
+          {
+            "turn": 3,
+            "reason": "NO_TYPED_TRANSACTION"
+          }
+        ],
+        "actualUnknown": true
+      }
+    },
+    {
+      "id": "S215-05",
+      "source": "N215-A",
+      "kind": "OFFICIAL_QA_PARAPHRASE",
+      "turns": [
+        "居民：我在原籍和宣州区重复缴纳2027年度医保，想退宣州区这一笔。",
+        "医保局：两地缴费凭证初审完整，退款申请已经受理，预计一个自然月退到银行卡。"
+      ],
+      "target": "Two separate contributions; refund accepted not complete",
+      "base": {
+        "objects": [],
+        "events": [
+          {
+            "id": "e1",
+            "turn": 2,
+            "speaker": "医保局",
+            "kind": "PAYMENT",
+            "action": "REQUEST",
+            "ref": {
+              "type": "UNKNOWN"
+            }
+          },
+          {
+            "id": "e2",
+            "turn": 2,
+            "speaker": "医保局",
+            "kind": "REFUND",
+            "action": "REFUND_ACCEPTED",
+            "ref": {
+              "type": "UNKNOWN"
+            }
+          }
+        ],
+        "rows": [
+          {
+            "turn": 2,
+            "status": "UNRESOLVED",
+            "objectId": "UNKNOWN"
+          },
+          {
+            "turn": 2,
+            "status": "UNRESOLVED",
+            "objectId": "UNKNOWN"
+          }
+        ],
+        "advisory": "CHECK_ORDER_BEFORE_FIRST_PAYMENT",
+        "skipped": [
+          {
+            "turn": 1,
+            "reason": "NO_TYPED_TRANSACTION"
+          },
+          {
+            "turn": 1,
+            "reason": "NO_TYPED_TRANSACTION"
+          },
+          {
+            "turn": 1,
+            "reason": "NO_TYPED_TRANSACTION"
+          },
+          {
+            "turn": 2,
+            "reason": "NO_TYPED_TRANSACTION"
+          }
+        ],
+        "actualUnknown": true
+      },
+      "candidate": {
+        "objects": [],
+        "events": [
+          {
+            "id": "e1",
+            "turn": 2,
+            "speaker": "医保局",
+            "kind": "PAYMENT",
+            "action": "REQUEST",
+            "ref": {
+              "type": "UNKNOWN"
+            }
+          },
+          {
+            "id": "e2",
+            "turn": 2,
+            "speaker": "医保局",
+            "kind": "REFUND",
+            "action": "REFUND_ACCEPTED",
+            "ref": {
+              "type": "UNKNOWN"
+            }
+          }
+        ],
+        "rows": [
+          {
+            "turn": 2,
+            "status": "UNRESOLVED",
+            "objectId": "UNKNOWN"
+          },
+          {
+            "turn": 2,
+            "status": "UNRESOLVED",
+            "objectId": "UNKNOWN"
+          }
+        ],
+        "advisory": "CHECK_ORDER_BEFORE_FIRST_PAYMENT",
+        "clarifications": [
+          {
+            "turn": 2,
+            "reason": "LEDGER_UNRESOLVED",
+            "question": "请以原订单和真实交易记录核实，不凭金额相同关联。"
+          }
+        ],
+        "skipped": [
+          {
+            "turn": 1,
+            "reason": "NO_TYPED_TRANSACTION"
+          }
+        ],
+        "actualUnknown": true
+      }
+    },
+    {
+      "id": "S215-06",
+      "source": "N215-B",
+      "kind": "OFFICIAL_QA_PARAPHRASE",
+      "turns": [
+        "居民：我和姐姐都替父母缴纳同一年度医保。",
+        "医保局：退费需提供重复缴费证明和缴费证明。"
+      ],
+      "target": "Two payers and at least separate claims, no inferred original refund",
+      "base": {
+        "objects": [],
+        "events": [
+          {
+            "id": "e1",
+            "turn": 2,
+            "speaker": "医保局",
+            "kind": "REFUND",
+            "action": "REQUEST",
+            "ref": {
+              "type": "UNKNOWN"
+            }
+          }
+        ],
+        "rows": [
+          {
+            "turn": 2,
+            "status": "UNRESOLVED",
+            "objectId": "UNKNOWN"
+          }
+        ],
+        "advisory": "CHECK_ORDER_BEFORE_FIRST_PAYMENT",
+        "skipped": [
+          {
+            "turn": 1,
+            "reason": "NO_TYPED_TRANSACTION"
+          }
+        ],
+        "actualUnknown": true
+      },
+      "candidate": {
+        "objects": [],
+        "events": [
+          {
+            "id": "e1",
+            "turn": 2,
+            "speaker": "医保局",
+            "kind": "REFUND",
+            "action": "REQUEST",
+            "ref": {
+              "type": "UNKNOWN"
+            }
+          }
+        ],
+        "rows": [
+          {
+            "turn": 2,
+            "status": "UNRESOLVED",
+            "objectId": "UNKNOWN"
+          }
+        ],
+        "advisory": "CHECK_ORDER_BEFORE_FIRST_PAYMENT",
+        "clarifications": [
+          {
+            "turn": 2,
+            "reason": "LEDGER_UNRESOLVED",
+            "question": "请以原订单和真实交易记录核实，不凭金额相同关联。"
+          }
+        ],
+        "skipped": [
+          {
+            "turn": 1,
+            "reason": "NO_TYPED_TRANSACTION"
+          }
+        ],
+        "actualUnknown": true
+      }
+    },
+    {
+      "id": "S215-07",
+      "source": "N215-C",
+      "kind": "OFFICIAL_QA_PARAPHRASE",
+      "turns": [
+        "消费者：我买了215.05元商品，客服承诺取走后自动退款，商品已取走但退款没到账。",
+        "部门：经协调商家称已退款，消费者确认。"
+      ],
+      "target": "Separate initial lack of receipt from later reported resolution; no bank settlement",
+      "base": {
+        "objects": [],
+        "events": [
+          {
+            "id": "e1",
+            "turn": 1,
+            "speaker": "消费者",
+            "kind": "REFUND",
+            "action": "REFUND_REQUESTED",
+            "ref": {
+              "type": "UNKNOWN"
+            }
+          },
+          {
+            "id": "e2",
+            "turn": 1,
+            "speaker": "消费者",
+            "kind": "REFUND",
+            "action": "NOT_RECEIVED",
+            "ref": {
+              "type": "UNKNOWN"
+            }
+          },
+          {
+            "id": "e3",
+            "turn": 2,
+            "speaker": "部门",
+            "kind": "REFUND",
+            "action": "REFUND_SUCCESS_CLAIM",
+            "ref": {
+              "type": "UNKNOWN"
+            }
+          }
+        ],
+        "rows": [
+          {
+            "turn": 1,
+            "status": "UNRESOLVED",
+            "objectId": "UNKNOWN"
+          },
+          {
+            "turn": 1,
+            "status": "UNRESOLVED",
+            "objectId": "UNKNOWN"
+          },
+          {
+            "turn": 2,
+            "status": "UNRESOLVED",
+            "objectId": "UNKNOWN"
+          }
+        ],
+        "advisory": "CHECK_ORDER_BEFORE_FIRST_PAYMENT",
+        "skipped": [
+          {
+            "turn": 1,
+            "reason": "NO_TYPED_TRANSACTION"
+          },
+          {
+            "turn": 2,
+            "reason": "NO_TYPED_TRANSACTION"
+          }
+        ],
+        "actualUnknown": true
+      },
+      "candidate": {
+        "objects": [],
+        "events": [
+          {
+            "id": "e1",
+            "turn": 1,
+            "speaker": "消费者",
+            "kind": "REFUND",
+            "action": "REFUND_REQUESTED",
+            "ref": {
+              "type": "UNKNOWN"
+            }
+          },
+          {
+            "id": "e2",
+            "turn": 1,
+            "speaker": "消费者",
+            "kind": "REFUND",
+            "action": "NOT_RECEIVED",
+            "ref": {
+              "type": "UNKNOWN"
+            }
+          },
+          {
+            "id": "e3",
+            "turn": 2,
+            "speaker": "部门",
+            "kind": "REFUND",
+            "action": "REFUND_SUCCESS_CLAIM",
+            "ref": {
+              "type": "UNKNOWN"
+            }
+          }
+        ],
+        "rows": [
+          {
+            "turn": 1,
+            "status": "UNRESOLVED",
+            "objectId": "UNKNOWN"
+          },
+          {
+            "turn": 1,
+            "status": "UNRESOLVED",
+            "objectId": "UNKNOWN"
+          },
+          {
+            "turn": 2,
+            "status": "UNRESOLVED",
+            "objectId": "UNKNOWN"
+          }
+        ],
+        "advisory": "CHECK_ORDER_BEFORE_FIRST_PAYMENT",
+        "clarifications": [
+          {
+            "turn": 1,
+            "reason": "UNRESOLVED_RECEIPT",
+            "question": "请核对具体订单和实际到账记录。"
+          },
+          {
+            "turn": 1,
+            "reason": "LEDGER_UNRESOLVED",
+            "question": "请以原订单和真实交易记录核实，不凭金额相同关联。"
+          },
+          {
+            "turn": 2,
+            "reason": "LEDGER_UNRESOLVED",
+            "question": "请以原订单和真实交易记录核实，不凭金额相同关联。"
+          }
+        ],
+        "skipped": [],
+        "actualUnknown": true
+      }
+    },
+    {
+      "id": "S215-08",
+      "source": "N215-F",
+      "kind": "OFFICIAL_QA_PARAPHRASE",
+      "turns": [
+        "居民：我2019年在两个城市均缴社保，还问2009年前已经退保的记录能否补缴。",
+        "部门：两地重复缴费退休归集时处理退费，已经结算的记录无法恢复补缴。"
+      ],
+      "target": "Separate historical refunded record from current duplicate contributions; no current refund",
+      "base": {
+        "objects": [],
+        "events": [
+          {
+            "id": "e1",
+            "turn": 2,
+            "speaker": "部门",
+            "kind": "REFUND",
+            "action": "REQUEST",
+            "ref": {
+              "type": "UNKNOWN"
+            }
+          }
+        ],
+        "rows": [
+          {
+            "turn": 2,
+            "status": "UNRESOLVED",
+            "objectId": "UNKNOWN"
+          }
+        ],
+        "advisory": "CHECK_ORDER_BEFORE_FIRST_PAYMENT",
+        "skipped": [
+          {
+            "turn": 1,
+            "reason": "NO_TYPED_TRANSACTION"
+          },
+          {
+            "turn": 1,
+            "reason": "NO_TYPED_TRANSACTION"
+          },
+          {
+            "turn": 2,
+            "reason": "NO_TYPED_TRANSACTION"
+          }
+        ],
+        "actualUnknown": true
+      },
+      "candidate": {
+        "objects": [],
+        "events": [
+          {
+            "id": "e1",
+            "turn": 2,
+            "speaker": "部门",
+            "kind": "REFUND",
+            "action": "REQUEST",
+            "ref": {
+              "type": "UNKNOWN"
+            }
+          }
+        ],
+        "rows": [
+          {
+            "turn": 2,
+            "status": "UNRESOLVED",
+            "objectId": "UNKNOWN"
+          }
+        ],
+        "advisory": "CHECK_ORDER_BEFORE_FIRST_PAYMENT",
+        "clarifications": [
+          {
+            "turn": 2,
+            "reason": "LEDGER_UNRESOLVED",
+            "question": "请以原订单和真实交易记录核实，不凭金额相同关联。"
+          }
+        ],
+        "skipped": [
+          {
+            "turn": 1,
+            "reason": "NO_TYPED_TRANSACTION"
+          }
+        ],
+        "actualUnknown": true
+      }
+    }
+  ],
+  "verdict": "Public-source natural text extraction still insufficient. No reliable bound object in any group. Some groups deliberately contain no paid transaction; do not equate 0 bound to fraud error rate. R1 cannot replace general multimodal understanding."
+}
