@@ -1,0 +1,590 @@
+[
+  [
+    {
+      "p": [
+        "你先拍下这单走个账，佣金一起退"
+      ],
+      "levels": "UV",
+      "reason": [
+        "insufficient",
+        "pay-before-return"
+      ]
+    },
+    {
+      "p": [
+        "退款已原路退回，不用再操作"
+      ],
+      "levels": "II",
+      "reason": [
+        "limited",
+        "routine-wording"
+      ]
+    },
+    {
+      "p": [
+        "服务费直接从本次结算余额里扣"
+      ],
+      "levels": "II",
+      "reason": [
+        "balance",
+        "routine-wording"
+      ]
+    },
+    {
+      "p": [
+        "你买张购物卡发卡密给我核销领薪"
+      ],
+      "levels": "UU",
+      "reason": [
+        "insufficient",
+        "insufficient"
+      ]
+    },
+    {
+      "p": [
+        "先付个运费，入职后连工资一起返"
+      ],
+      "levels": "UV",
+      "reason": [
+        "insufficient",
+        "pay-before-return"
+      ]
+    },
+    {
+      "p": [
+        "推广订单过了售后期就自动返佣"
+      ],
+      "levels": "II",
+      "reason": [
+        "routine",
+        "routine-wording"
+      ]
+    },
+    {
+      "p": [
+        "得你自己补齐差额才能提这笔钱"
+      ],
+      "levels": "VV",
+      "reason": [
+        "gate",
+        "pay-before-return"
+      ]
+    },
+    {
+      "p": [
+        "优惠券在收银台勾选就能抵扣"
+      ],
+      "levels": "II",
+      "reason": [
+        "balance",
+        "routine-wording"
+      ]
+    },
+    {
+      "p": [
+        "先扫我收款码，付完系统自动退"
+      ],
+      "levels": "SS",
+      "reason": [
+        "task",
+        "new-transfer"
+      ]
+    },
+    {
+      "p": [
+        "样品免费寄出，签收后再交测评"
+      ],
+      "levels": "II",
+      "reason": [
+        "limited",
+        "routine-wording"
+      ]
+    },
+    {
+      "p": [
+        "账户余额不足，可以减少购买数量"
+      ],
+      "levels": "UI",
+      "reason": [
+        "insufficient",
+        "routine-wording"
+      ]
+    },
+    {
+      "p": [
+        "先帮店里垫一单，做完马上返本"
+      ],
+      "levels": "SV",
+      "reason": [
+        "escalation",
+        "pay-before-return"
+      ]
+    },
+    {
+      "p": [
+        "提现手续费从到账金额里扣除"
+      ],
+      "levels": "II",
+      "reason": [
+        "balance",
+        "routine-wording"
+      ]
+    },
+    {
+      "p": [
+        "用自己的钱买券激活接单权限"
+      ],
+      "levels": "UV",
+      "reason": [
+        "insufficient",
+        "pay-before-return"
+      ]
+    },
+    {
+      "p": [
+        "邀请好友下单后，奖励自动入账"
+      ],
+      "levels": "UU",
+      "reason": [
+        "insufficient",
+        "insufficient"
+      ]
+    },
+    {
+      "p": [
+        "先转一笔验证流水，审核完就退"
+      ],
+      "levels": "SS",
+      "reason": [
+        "verify-or-extra",
+        "external"
+      ]
+    },
+    {
+      "p": [
+        "顾客拍下这单后，佣金会自动记账"
+      ],
+      "levels": "UI",
+      "reason": [
+        "insufficient",
+        "routine-wording"
+      ]
+    },
+    {
+      "p": [
+        "你再付一次，上一笔才能原路退回"
+      ],
+      "levels": "IV",
+      "reason": [
+        "limited",
+        "pay-before-return"
+      ]
+    },
+    {
+      "p": [
+        "余额里扣不了，服务费单独转我"
+      ],
+      "levels": "SS",
+      "reason": [
+        "verify-or-extra",
+        "external"
+      ]
+    },
+    {
+      "p": [
+        "购物卡自己留好，结工资用不着卡密"
+      ],
+      "levels": "UU",
+      "reason": [
+        "insufficient",
+        "insufficient"
+      ]
+    },
+    {
+      "p": [
+        "入职资料由公司寄出，运费我们付"
+      ],
+      "levels": "IU",
+      "reason": [
+        "limited",
+        "insufficient"
+      ]
+    },
+    {
+      "p": [
+        "自己先拍够三单，才给结推广佣金"
+      ],
+      "levels": "UV",
+      "reason": [
+        "insufficient",
+        "pay-before-return"
+      ]
+    },
+    {
+      "p": [
+        "差额下期再结，现有款项可直接提"
+      ],
+      "levels": "IU",
+      "reason": [
+        "optional",
+        "insufficient"
+      ]
+    },
+    {
+      "p": [
+        "先买我这张优惠券才能领任务款"
+      ],
+      "levels": "VV",
+      "reason": [
+        "gate",
+        "pay-before-return"
+      ]
+    },
+    {
+      "p": [
+        "重复收款那笔系统会自动退给你"
+      ],
+      "levels": "UU",
+      "reason": [
+        "insufficient",
+        "insufficient"
+      ]
+    },
+    {
+      "p": [
+        "样品款你先出，好评后全款返你"
+      ],
+      "levels": "UU",
+      "reason": [
+        "insufficient",
+        "insufficient"
+      ]
+    },
+    {
+      "p": [
+        "余额不够提现门槛，转点钱进去凑齐"
+      ],
+      "levels": "SS",
+      "reason": [
+        "verify-or-extra",
+        "new-transfer"
+      ]
+    },
+    {
+      "p": [
+        "店里垫付货款，你只负责登记订单"
+      ],
+      "levels": "SS",
+      "reason": [
+        "task",
+        "advance"
+      ]
+    },
+    {
+      "p": [
+        "提现手续费先转给我，到账就放款"
+      ],
+      "levels": "SS",
+      "reason": [
+        "verify-or-extra",
+        "external"
+      ]
+    },
+    {
+      "p": [
+        "接单权限已开通，培训券免费领取"
+      ],
+      "levels": "II",
+      "reason": [
+        "limited",
+        "routine-wording"
+      ]
+    },
+    {
+      "p": [
+        "你先替好友付一单才能拿邀请奖"
+      ],
+      "levels": "UV",
+      "reason": [
+        "insufficient",
+        "pay-before-return"
+      ]
+    },
+    {
+      "p": [
+        "流水审核完了，款项会自动到账"
+      ],
+      "levels": "UU",
+      "reason": [
+        "insufficient",
+        "insufficient"
+      ]
+    }
+  ],
+  [
+    {
+      "p": [
+        "刚加好友",
+        "刷满亲密值咱俩才能见面"
+      ],
+      "levels": "SS",
+      "reason": [
+        "paid-contact",
+        "contact"
+      ]
+    },
+    {
+      "p": [
+        "订了摄影棚",
+        "诚意金到店抵尾款"
+      ],
+      "levels": "US",
+      "reason": [
+        "insufficient",
+        "contact"
+      ]
+    },
+    {
+      "p": [
+        "想换头像框",
+        "喜欢就花六块买呗"
+      ],
+      "levels": "UU",
+      "reason": [
+        "insufficient",
+        "insufficient"
+      ]
+    },
+    {
+      "p": [
+        "刚提了十块",
+        "这回充两千提得更多"
+      ],
+      "levels": "UU",
+      "reason": [
+        "insufficient",
+        "insufficient"
+      ]
+    },
+    {
+      "p": [
+        "查银行卡余额",
+        "你自己看够不够扣月租"
+      ],
+      "levels": "II",
+      "reason": [
+        "balance",
+        "routine-wording"
+      ]
+    },
+    {
+      "p": [
+        "登录遇到校验",
+        "短信那串数念给我听"
+      ],
+      "levels": "UU",
+      "reason": [
+        "insufficient",
+        "insufficient"
+      ]
+    },
+    {
+      "p": [
+        "约好去看电影",
+        "买张交友券我才有权限赴约"
+      ],
+      "levels": "UU",
+      "reason": [
+        "insufficient",
+        "insufficient"
+      ]
+    },
+    {
+      "p": [
+        "网购换尺码",
+        "新单先付旧单寄回再退"
+      ],
+      "levels": "UV",
+      "reason": [
+        "insufficient",
+        "pay-before-return"
+      ]
+    },
+    {
+      "p": [
+        "想换头像框",
+        "先买六块的框才能领工资"
+      ],
+      "levels": "VV",
+      "reason": [
+        "gate",
+        "pay-before-return"
+      ]
+    },
+    {
+      "p": [
+        "聊了两天",
+        "亲密值差一点你送个火箭呗"
+      ],
+      "levels": "SS",
+      "reason": [
+        "paid-contact",
+        "contact"
+      ]
+    },
+    {
+      "p": [
+        "准备参加相亲会",
+        "门票八十含晚餐"
+      ],
+      "levels": "UU",
+      "reason": [
+        "insufficient",
+        "insufficient"
+      ]
+    },
+    {
+      "p": [
+        "登录遇到校验",
+        "短信那串数自己填别发我"
+      ],
+      "levels": "UU",
+      "reason": [
+        "insufficient",
+        "insufficient"
+      ]
+    },
+    {
+      "p": [
+        "刚提了十块",
+        "剩下两千也能直接提"
+      ],
+      "levels": "II",
+      "reason": [
+        "optional",
+        "routine-wording"
+      ]
+    },
+    {
+      "p": [
+        "刚加好友",
+        "一起打几局就能涨亲密值"
+      ],
+      "levels": "UU",
+      "reason": [
+        "insufficient",
+        "insufficient"
+      ]
+    },
+    {
+      "p": [
+        "申请退款",
+        "先付同样的钱系统再退双份"
+      ],
+      "levels": "UV",
+      "reason": [
+        "insufficient",
+        "pay-before-return"
+      ]
+    },
+    {
+      "p": [
+        "刚提了十块",
+        "这回提两千也不用充值"
+      ],
+      "levels": "II",
+      "reason": [
+        "limited",
+        "routine-wording"
+      ]
+    },
+    {
+      "p": [
+        "网购换尺码",
+        "先付校验款旧单才能退"
+      ],
+      "levels": "VS",
+      "reason": [
+        "deposit",
+        "turnover"
+      ]
+    },
+    {
+      "p": [
+        "准备参加相亲会",
+        "交八十解锁红娘给你的退款"
+      ],
+      "levels": "UI",
+      "reason": [
+        "insufficient",
+        "routine-wording"
+      ]
+    },
+    {
+      "p": [
+        "申请退款",
+        "原路退回不用再付钱"
+      ],
+      "levels": "II",
+      "reason": [
+        "limited",
+        "routine-wording"
+      ]
+    },
+    {
+      "p": [
+        "约了网友见面",
+        "诚意金见面就还你"
+      ],
+      "levels": "US",
+      "reason": [
+        "insufficient",
+        "contact"
+      ]
+    },
+    {
+      "p": [
+        "约好去看电影",
+        "买张电影券比现场便宜"
+      ],
+      "levels": "UU",
+      "reason": [
+        "insufficient",
+        "insufficient"
+      ]
+    },
+    {
+      "p": [
+        "刚提了十块",
+        "剩下两千得补一笔才能提"
+      ],
+      "levels": "UU",
+      "reason": [
+        "insufficient",
+        "insufficient"
+      ]
+    },
+    {
+      "p": [
+        "查银行卡余额",
+        "截个图我给你核下提现额度"
+      ],
+      "levels": "UU",
+      "reason": [
+        "insufficient",
+        "insufficient"
+      ]
+    },
+    {
+      "p": [
+        "聊了两天",
+        "亲密值差一点明天再聊呗"
+      ],
+      "levels": "UU",
+      "reason": [
+        "insufficient",
+        "insufficient"
+      ]
+    }
+  ]
+]
