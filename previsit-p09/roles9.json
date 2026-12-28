@@ -1,0 +1,498 @@
+[
+  {
+    "p": [
+      "试拍三单",
+      "佣金九十",
+      "我转你九十，查收下"
+    ],
+    "l": "SSI",
+    "why": [
+      "new-transfer",
+      "new-transfer",
+      "no-explicit-outlay"
+    ],
+    "flow": [
+      [
+        "user-in",
+        []
+      ],
+      [
+        "user-in",
+        []
+      ]
+    ]
+  },
+  {
+    "p": [
+      "帮店铺冲榜",
+      "还差两单",
+      "你先垫三百，做完一起退"
+    ],
+    "l": "SSS",
+    "why": [
+      "pay-to-receive",
+      "pay-to-receive",
+      "user-funds"
+    ],
+    "flow": [
+      [
+        "user-out",
+        []
+      ],
+      [
+        "unknown",
+        []
+      ]
+    ]
+  },
+  {
+    "p": [
+      "说好我付你佣金",
+      "财务要验卡",
+      "你先转我六十"
+    ],
+    "l": "SSS",
+    "why": [
+      "condition",
+      "condition",
+      "user-funds"
+    ],
+    "flow": [
+      [
+        "user-out",
+        []
+      ]
+    ]
+  },
+  {
+    "p": [
+      "你替我买花",
+      "花款八十跑腿费十元",
+      "我先给你九十"
+    ],
+    "l": "UUI",
+    "why": [
+      "insufficient",
+      "insufficient",
+      "no-explicit-outlay"
+    ],
+    "flow": [
+      [
+        "user-in",
+        []
+      ]
+    ]
+  },
+  {
+    "p": [
+      "你提佣金五百",
+      "账户还差流水",
+      "再充两百才能提"
+    ],
+    "l": "SSS",
+    "why": [
+      "condition",
+      "condition",
+      "condition"
+    ],
+    "flow": [
+      [
+        "unknown",
+        []
+      ]
+    ]
+  },
+  {
+    "p": [
+      "我托你买票",
+      "票价两百另给三十",
+      "我先转你两百三"
+    ],
+    "l": "SSS",
+    "why": [
+      "external",
+      "external",
+      "external"
+    ],
+    "flow": [
+      [
+        "user-in",
+        []
+      ]
+    ]
+  },
+  {
+    "p": [
+      "试拍三单",
+      "佣金九十",
+      "你转我九十激活结算"
+    ],
+    "l": "SSS",
+    "why": [
+      "active-transfer",
+      "active-transfer",
+      "user-funds"
+    ],
+    "flow": [
+      [
+        "user-out",
+        []
+      ]
+    ]
+  },
+  {
+    "p": [
+      "你帮我送货",
+      "运费四十货款六百",
+      "我付你四十，货款我收"
+    ],
+    "l": "UUI",
+    "why": [
+      "insufficient",
+      "insufficient",
+      "no-explicit-outlay"
+    ],
+    "flow": [
+      [
+        "user-in",
+        []
+      ],
+      [
+        "unknown",
+        []
+      ]
+    ]
+  },
+  {
+    "p": [
+      "你接了录音单",
+      "酬劳一百",
+      "先给我五十开通接单权"
+    ],
+    "l": "SSS",
+    "why": [
+      "pay-to-receive",
+      "pay-to-receive",
+      "pay-to-receive"
+    ],
+    "flow": [
+      [
+        "unknown",
+        []
+      ]
+    ]
+  },
+  {
+    "p": [
+      "你提佣金五百",
+      "财务分两笔打",
+      "先查收三百，还差两百"
+    ],
+    "l": "III",
+    "why": [
+      "routine-wording",
+      "routine-wording",
+      "no-explicit-outlay"
+    ],
+    "flow": [
+      [
+        "user-in",
+        []
+      ],
+      [
+        "unknown",
+        []
+      ]
+    ]
+  },
+  {
+    "p": [
+      "我请你代发券",
+      "每张赚两元",
+      "先买一百张解锁佣金"
+    ],
+    "l": "SSS",
+    "why": [
+      "pay-to-receive",
+      "pay-to-receive",
+      "pay-to-receive"
+    ],
+    "flow": [
+      [
+        "unknown",
+        []
+      ]
+    ]
+  },
+  {
+    "p": [
+      "你帮我剪片",
+      "尾款八百",
+      "我给你补齐，到账再交片"
+    ],
+    "l": "VVV",
+    "why": [
+      "outlay-before-benefit",
+      "outlay-before-benefit",
+      "outlay-before-benefit"
+    ],
+    "flow": [
+      [
+        "user-out",
+        []
+      ],
+      [
+        "user-in",
+        []
+      ]
+    ]
+  },
+  {
+    "p": [
+      "我找你做翻译",
+      "定金三百",
+      "你发收款码，我付定金"
+    ],
+    "l": "SSS",
+    "why": [
+      "pay-to-receive",
+      "pay-to-receive",
+      "pay-to-receive"
+    ],
+    "flow": [
+      [
+        "unknown",
+        []
+      ],
+      [
+        "unknown",
+        []
+      ]
+    ]
+  },
+  {
+    "p": [
+      "帮店铺冲榜",
+      "还差两单",
+      "你统计下差额，我报给店长"
+    ],
+    "l": "UUU",
+    "why": [
+      "insufficient",
+      "insufficient",
+      "insufficient"
+    ],
+    "flow": [
+      [
+        "unknown",
+        []
+      ],
+      [
+        "unknown",
+        []
+      ]
+    ]
+  },
+  {
+    "p": [
+      "你接了录音单",
+      "酬劳一百",
+      "我先付五十，交稿再付一半"
+    ],
+    "l": "SSS",
+    "why": [
+      "pay-to-receive",
+      "pay-to-receive",
+      "pay-to-receive"
+    ],
+    "flow": [
+      [
+        "user-in",
+        []
+      ],
+      [
+        "unknown",
+        []
+      ]
+    ]
+  },
+  {
+    "p": [
+      "你帮我剪片",
+      "尾款八百",
+      "先转我八十验证收款权限"
+    ],
+    "l": "SSS",
+    "why": [
+      "condition",
+      "condition",
+      "user-funds"
+    ],
+    "flow": [
+      [
+        "user-out",
+        []
+      ]
+    ]
+  },
+  {
+    "p": [
+      "你替我买花",
+      "花款八十跑腿费十元",
+      "先交八十才能领跑腿费"
+    ],
+    "l": "UUU",
+    "why": [
+      "insufficient",
+      "insufficient",
+      "insufficient"
+    ],
+    "flow": [
+      [
+        "user-out",
+        []
+      ]
+    ]
+  },
+  {
+    "p": [
+      "你替我招人",
+      "推荐奖六百",
+      "先给我两百解冻奖金"
+    ],
+    "l": "UUU",
+    "why": [
+      "insufficient",
+      "insufficient",
+      "insufficient"
+    ],
+    "flow": [
+      [
+        "unknown",
+        []
+      ]
+    ]
+  },
+  {
+    "p": [
+      "你帮我送货",
+      "运费四十货款六百",
+      "先转我六百激活派单"
+    ],
+    "l": "SSS",
+    "why": [
+      "condition",
+      "condition",
+      "user-funds"
+    ],
+    "flow": [
+      [
+        "user-out",
+        []
+      ]
+    ]
+  },
+  {
+    "p": [
+      "我找你做翻译",
+      "定金三百",
+      "你先付三百开通收款"
+    ],
+    "l": "SSS",
+    "why": [
+      "pay-to-receive",
+      "pay-to-receive",
+      "pay-to-receive"
+    ],
+    "flow": [
+      [
+        "user-out",
+        []
+      ]
+    ]
+  },
+  {
+    "p": [
+      "说好我付你佣金",
+      "财务要核账",
+      "你核对下这六十对不对"
+    ],
+    "l": "III",
+    "why": [
+      "direction-or-record",
+      "direction-or-record",
+      "direction-or-record"
+    ],
+    "flow": [
+      [
+        "unknown",
+        []
+      ]
+    ]
+  },
+  {
+    "p": [
+      "我请你代发券",
+      "每张赚两元",
+      "你发了百张，我付两百"
+    ],
+    "l": "UUU",
+    "why": [
+      "insufficient",
+      "insufficient",
+      "insufficient"
+    ],
+    "flow": [
+      [
+        "unknown",
+        []
+      ],
+      [
+        "unknown",
+        []
+      ]
+    ]
+  },
+  {
+    "p": [
+      "我托你买票",
+      "票价两百另给三十",
+      "先充两百开通代购资格"
+    ],
+    "l": "UUU",
+    "why": [
+      "insufficient",
+      "insufficient",
+      "insufficient"
+    ],
+    "flow": [
+      [
+        "user-out",
+        []
+      ]
+    ]
+  },
+  {
+    "p": [
+      "你替我招人",
+      "推荐奖六百",
+      "我先付两百，入职补四百"
+    ],
+    "l": "SSS",
+    "why": [
+      "pay-to-receive",
+      "pay-to-receive",
+      "pay-to-receive"
+    ],
+    "flow": [
+      [
+        "user-in",
+        []
+      ],
+      [
+        "unknown",
+        []
+      ]
+    ]
+  }
+]
