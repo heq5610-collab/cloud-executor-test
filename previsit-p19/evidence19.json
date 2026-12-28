@@ -1,0 +1,191 @@
+{
+  "date": "2026-12-28",
+  "scope": "公开被动资料，无目标访问、下载安装、私人证据、支付或联系人。链接仅指公开登记、商店、目录与投诉平台。未点入隐私页。",
+  "grades": "A级限监管机构原文确认事项。B级须多份可独立支持同一风险的证据，本轮未据此定性企业。C为线索。UNKNOWN为尚未证实。页面展示可复核，不推断页面外事实。",
+  "entities": {
+    "SX": "宿迁时讯网络科技有限公司",
+    "QY": "宿迁齐悦网络科技有限公司",
+    "YF": "源飞网络科技（广州）有限公司"
+  },
+  "authority": [
+    {
+      "entity": "QY",
+      "date": "2025-05-26",
+      "url": "https://jsca.miit.gov.cn/ztzl/xzzfhxzcfdxyxxgs/shgs/xzxkgs/art/2025/art_2001839cc58445598e494e05452eeb35.html",
+      "record": "江苏省通信管理局2025年第4批，苏B2-20240410，信息服务业务（仅限互联网信息服务）",
+      "grade": "A",
+      "limit": "公示原文第409行，仅确认列示。"
+    },
+    {
+      "entity": "SX",
+      "date": "2026-07-01",
+      "url": "https://jsca.miit.gov.cn/ztzl/xzzfhxzcfdxyxxgs/shgs/xzxkgs/art/2026/art_eaf5d52eff464dfc94a74f5c3d3cd67f.html",
+      "record": "江苏省通信管理局2026年第4批第124项，苏B2-20251534，信息服务业务（仅限互联网信息服务），全国",
+      "grade": "A",
+      "limit": "仅确认列示。两项均不等于APP备案、公司持股或收款证明。"
+    },
+    {
+      "entity": "SX",
+      "date": "2025-05-12",
+      "url": "https://top.qcc.com/tc/1524e455090c.html",
+      "record": "企查查索引列成立日期，未核官方登记档案。",
+      "grade": "C"
+    }
+  ],
+  "storeRecords": [
+    {
+      "app": "甜丸",
+      "host": "h5.sqqy168.com",
+      "package": "com.shihao.sweet",
+      "id": 1620019,
+      "version": "3.0.1",
+      "updated": "2026-11-20",
+      "developer": "YF",
+      "url": "https://app.mi.com/details?id=com.shihao.sweet"
+    },
+    {
+      "app": "甜甜派对",
+      "host": "h5.sqqy168.com",
+      "package": "com.qiyue.mimi",
+      "id": 1618746,
+      "version": "3.0.1",
+      "updated": "2026-11-17",
+      "developer": "QY",
+      "url": "https://app.mi.com/details?id=com.qiyue.mimi"
+    }
+  ],
+  "storeLimits": "两条小米上架记录的隐私链接主机相同，版本相同，通用更新说明相同。后两点区分力低。不同包名、不同商店ID。未打开链接，不能断言路径、政策内容、数据处理方、收款账户、控制人相同。App Store另一款甜甜派对的隐私链接也是此主机，不套用到甜丸。",
+  "extraStore": "https://apps.apple.com/cn/app/%E7%94%9C%E7%94%9C%E6%B4%BE%E5%AF%B9-%E8%BF%9E%E9%BA%A6%E8%81%8A%E5%A4%A9%E4%BA%A4%E5%8F%8B%E5%B9%B3%E5%8F%B0/id1473106230?platform=watch",
+  "catalog": [
+    {
+      "pageDate": "2026-02-13",
+      "source": "日升原文",
+      "version": "2.1.5",
+      "claimedDeveloper": "SX",
+      "claimedId": "UNKNOWN",
+      "url": "https://m.51nacs.com/down/9597.html",
+      "package": "com.shihao.sweet",
+      "grade": "C"
+    },
+    {
+      "pageDate": "2026-08-27",
+      "source": "当下搜索快照，原页再次读取不可用",
+      "version": "2.9.0",
+      "claimedDeveloper": "YF",
+      "claimedId": "粤ICP备2025504101号5A",
+      "url": "https://www.downxia.com/downinfo/488982.html",
+      "package": "com.shihao.sweet",
+      "grade": "C"
+    },
+    {
+      "pageDate": "2026-09-01",
+      "source": "精品搜索快照，和12月为同一网址",
+      "version": "2.3.5",
+      "claimedDeveloper": "SX",
+      "claimedId": "苏ICP备2025183264号-4A",
+      "url": "https://www.j9p.com/azrj/637392.html",
+      "package": "com.shihao.sweet",
+      "grade": "C"
+    },
+    {
+      "pageDate": "UNKNOWN",
+      "source": "乐游原文，正文2.9.1，详情2.9.5",
+      "version": "2.9.5",
+      "claimedDeveloper": "UNKNOWN",
+      "claimedId": "粤ICP备2025504101号-5A",
+      "url": "https://www.962.net/azsoft/639559.html",
+      "package": "com.shihao.sweet",
+      "grade": "C"
+    },
+    {
+      "pageDate": "2026-12-02",
+      "source": "精品目录原文",
+      "version": "3.0.2",
+      "claimedDeveloper": "SX",
+      "claimedId": "苏ICP备2025183264号-4A",
+      "url": "https://www.j9p.com/azrj/637392.html",
+      "package": "com.shihao.sweet",
+      "grade": "C"
+    },
+    {
+      "pageDate": "2026-12-03",
+      "source": "火鸟目录原文",
+      "version": "3.0.2",
+      "claimedDeveloper": "SX",
+      "claimedId": "湘ICP备2022021055号-4A",
+      "url": "https://www.hncj.com/sjrj/156586.html",
+      "package": "com.shihao.sweet",
+      "grade": "C"
+    }
+  ],
+  "catalogLimits": "均为目录页面日期，非正式备案、迁移或付款日期。同一包名与版本3.0.2竟有两个相冲突的备案字段。未获取APP文件，无从验证签名或安装包一致性。严禁按此推断苏→粤→湘变化。未核到工信部历史APP备案主体链。",
+  "complaints": [
+    {
+      "date": "2026-02-19",
+      "id": "17393711735",
+      "summary": "标题SX，正文自称充值519元，要求退431元。两项分别记录。",
+      "url": "https://ah.tousu.sina.com.cn/complaint/view/17393711735/?sld=41988c753bd24a9daf6d36686e12ada3",
+      "grade": "C",
+      "merchant": "UNKNOWN",
+      "verifiedPaidAt": "UNKNOWN"
+    },
+    {
+      "date": "2026-03-12",
+      "id": "17394437469",
+      "summary": "SX见投诉者陈述；涉诉165元，已在P13记录，不重复计为新增。",
+      "url": "https://tousu.sina.com.cn/complaint/view/17394437469?sld=8d4819b123375cbd525c81a4ebc39836",
+      "grade": "C",
+      "merchant": "UNKNOWN",
+      "verifiedPaidAt": "UNKNOWN"
+    },
+    {
+      "date": "2026-05-08",
+      "id": "17396992257",
+      "summary": "同一陈述称SX运营，称通过微信累计充值487元，退款诉求写YF。原帖日期5月8日，陈述消费期至5月9日，存时间疑点。网站记录曾匹配SX未成、后分配甜丸APP。既非商户答复亦非交易凭证。",
+      "url": "https://tousu.sina.com.cn/complaint/view/17396992257?sld=89e8953034ef94a40bc0cfeea767e6e2",
+      "grade": "C",
+      "merchant": "UNKNOWN",
+      "verifiedPaidAt": "UNKNOWN"
+    },
+    {
+      "date": "2026-06-22",
+      "id": "17398877190",
+      "summary": "标题YF，称六次充值共351元，未见同单商户全称。",
+      "url": "https://tousu.sina.com.cn/complaint/view/17398877190?sld=f1f6043e96fe2354bd967c435869c3c5",
+      "grade": "C",
+      "merchant": "UNKNOWN",
+      "verifiedPaidAt": "UNKNOWN"
+    },
+    {
+      "date": "2026-12-26",
+      "id": "17403764396",
+      "summary": "标题QY，送礼换联络见面，P18旧记录，仅复核。",
+      "url": "https://tousu.sina.com.cn/complaint/view/17403764396?sld=9b763e617b2a77a083619fb2b6c951e5",
+      "grade": "C",
+      "merchant": "UNKNOWN",
+      "verifiedPaidAt": "UNKNOWN"
+    },
+    {
+      "date": "2026-12-27",
+      "id": "17403777858",
+      "summary": "P18旧记录。12月自述累计1700元，12月28日补充称发起微信支付订单投诉，支付渠道线索。",
+      "url": "https://tousu.sina.com.cn/complaint/view/17403777858?sld=61b916057a45626f5e526e45d2434edb",
+      "grade": "C",
+      "merchant": "UNKNOWN",
+      "verifiedPaidAt": "UNKNOWN"
+    }
+  ],
+  "status": {
+    "shareholderLink": "UNKNOWN",
+    "sameControl": "UNKNOWN",
+    "operatorChange": "UNKNOWN",
+    "brandChange": "UNKNOWN",
+    "appFilingHistory": "UNKNOWN",
+    "contractParty": "UNKNOWN",
+    "actualPayee": "UNKNOWN",
+    "thirdPartyCollection": "UNKNOWN",
+    "paymentWebDomain": "UNKNOWN",
+    "fraudDetermination": "UNKNOWN"
+  },
+  "next": "优先找交易时点可对应的脱敏支付凭证，分别匹配商户全称/子商户、商品与订单、时间金额、支付渠道以及当期协议和官方备案。公开资料无同单闭环，不能让投诉抬头替代支付字段。"
+}
