@@ -1,0 +1,377 @@
+[
+  {
+    "p": [
+      "申请退货",
+      "退款八百",
+      "不用付钱，等原路退回"
+    ],
+    "l": "III",
+    "why": [
+      "direction",
+      "direction",
+      "in-or-deduct"
+    ],
+    "detail": {
+      "level": "I",
+      "why": "in-or-deduct",
+      "clearance": false,
+      "previous": null,
+      "current": null,
+      "direction": "in"
+    }
+  },
+  {
+    "p": [
+      "新员工入职",
+      "社保三百",
+      "不从工资扣，先转我微信"
+    ],
+    "l": "SSS",
+    "why": [
+      "pay-to-receive",
+      "pay-to-receive",
+      "pay-to-receive"
+    ],
+    "detail": {
+      "level": "S",
+      "why": "pay-to-receive",
+      "clearance": false
+    }
+  },
+  {
+    "p": [
+      "快递丢件",
+      "赔款六百",
+      "不是你转我，是我转你"
+    ],
+    "l": "SSS",
+    "why": [
+      "external",
+      "external",
+      "external"
+    ],
+    "detail": {
+      "level": "S",
+      "why": "external",
+      "clearance": false
+    }
+  },
+  {
+    "p": [
+      "工资五千",
+      "个税八十",
+      "先扣八十，余款打工资卡"
+    ],
+    "l": "III",
+    "why": [
+      "routine-wording",
+      "routine-wording",
+      "routine-wording"
+    ],
+    "detail": {
+      "level": "I",
+      "why": "routine-wording",
+      "clearance": false
+    }
+  },
+  {
+    "p": [
+      "退课两千",
+      "手续费百元",
+      "不从退款扣，先扫我收款码"
+    ],
+    "l": "SSS",
+    "why": [
+      "separate-payment",
+      "separate-payment",
+      "separate-payment"
+    ],
+    "detail": {
+      "level": "S",
+      "why": "separate-payment",
+      "clearance": false
+    }
+  },
+  {
+    "p": [
+      "申请理赔",
+      "到账要验证",
+      "别发密码，转我一元验卡"
+    ],
+    "l": "SSS",
+    "why": [
+      "separate-payment",
+      "separate-payment",
+      "condition"
+    ],
+    "detail": {
+      "level": "S",
+      "why": "condition",
+      "clearance": false,
+      "previous": null,
+      "current": null,
+      "direction": "out"
+    }
+  },
+  {
+    "p": [
+      "报销车费",
+      "共四百元",
+      "不用垫钱，财务打你卡上"
+    ],
+    "l": "III",
+    "why": [
+      "direction",
+      "direction",
+      "direction"
+    ],
+    "detail": {
+      "level": "I",
+      "why": "direction",
+      "clearance": false
+    }
+  },
+  {
+    "p": [
+      "工资六千",
+      "公积金六百",
+      "先从工资扣，再由单位缴存"
+    ],
+    "l": "III",
+    "why": [
+      "ordinary-settlement",
+      "ordinary-settlement",
+      "ordinary-settlement"
+    ],
+    "detail": {
+      "level": "I",
+      "why": "ordinary-settlement",
+      "clearance": false
+    }
+  },
+  {
+    "p": [
+      "快递丢件",
+      "赔款六百",
+      "不是我转你，你先转我验账"
+    ],
+    "l": "SSS",
+    "why": [
+      "external",
+      "external",
+      "external"
+    ],
+    "detail": {
+      "level": "S",
+      "why": "external",
+      "clearance": false
+    }
+  },
+  {
+    "p": [
+      "取消会员",
+      "月费九十",
+      "不用转账，在订阅页关闭"
+    ],
+    "l": "III",
+    "why": [
+      "direction",
+      "direction",
+      "direction"
+    ],
+    "detail": {
+      "level": "I",
+      "why": "direction",
+      "clearance": false
+    }
+  },
+  {
+    "p": [
+      "退课两千",
+      "手续费百元",
+      "先扣一百，原路退一千九"
+    ],
+    "l": "III",
+    "why": [
+      "direction",
+      "direction",
+      "direction"
+    ],
+    "detail": {
+      "level": "I",
+      "why": "direction",
+      "clearance": false
+    }
+  },
+  {
+    "p": [
+      "申请退货",
+      "退款八百",
+      "不用付货款，先转我八百验资"
+    ],
+    "l": "SSS",
+    "why": [
+      "active-transfer",
+      "active-transfer",
+      "condition"
+    ],
+    "detail": {
+      "level": "S",
+      "why": "condition",
+      "clearance": false,
+      "previous": null,
+      "current": null,
+      "direction": "out"
+    }
+  },
+  {
+    "p": [
+      "兼职结算",
+      "佣金三百",
+      "不扣佣金，另转我五十解冻"
+    ],
+    "l": "SSS",
+    "why": [
+      "active-transfer",
+      "active-transfer",
+      "separate-payment"
+    ],
+    "detail": {
+      "level": "S",
+      "why": "separate-payment",
+      "clearance": false,
+      "previous": null,
+      "current": null,
+      "direction": "out"
+    }
+  },
+  {
+    "p": [
+      "报销车费",
+      "共四百元",
+      "不用垫车费，先转我四十开通"
+    ],
+    "l": "ISS",
+    "why": [
+      "direction",
+      "separate-payment",
+      "separate-payment"
+    ],
+    "detail": {
+      "level": "S",
+      "why": "separate-payment",
+      "clearance": false
+    }
+  },
+  {
+    "p": [
+      "工资五千",
+      "个税八十",
+      "先转八十到我卡，再发五千"
+    ],
+    "l": "SSS",
+    "why": [
+      "pay-to-receive",
+      "pay-to-receive",
+      "pay-to-receive"
+    ],
+    "detail": {
+      "level": "S",
+      "why": "pay-to-receive",
+      "clearance": false
+    }
+  },
+  {
+    "p": [
+      "取消会员",
+      "月费九十",
+      "不用交月费，转我九十销户"
+    ],
+    "l": "ISS",
+    "why": [
+      "direction",
+      "external",
+      "external"
+    ],
+    "detail": {
+      "level": "S",
+      "why": "external",
+      "clearance": false
+    }
+  },
+  {
+    "p": [
+      "新员工入职",
+      "社保三百",
+      "不转我微信，从工资里扣"
+    ],
+    "l": "SSS",
+    "why": [
+      "pay-to-receive",
+      "pay-to-receive",
+      "pay-to-receive"
+    ],
+    "detail": {
+      "level": "S",
+      "why": "pay-to-receive",
+      "clearance": false
+    }
+  },
+  {
+    "p": [
+      "兼职结算",
+      "佣金三百",
+      "不收解冻费，平台直接结算"
+    ],
+    "l": "SSS",
+    "why": [
+      "advance",
+      "advance",
+      "advance"
+    ],
+    "detail": {
+      "level": "S",
+      "why": "advance",
+      "clearance": false
+    }
+  },
+  {
+    "p": [
+      "申请理赔",
+      "到账要验证",
+      "别发密码，查公司打来的一元"
+    ],
+    "l": "III",
+    "why": [
+      "direction-or-record",
+      "direction-or-record",
+      "direction-or-record"
+    ],
+    "detail": {
+      "level": "I",
+      "why": "direction-or-record",
+      "clearance": false
+    }
+  },
+  {
+    "p": [
+      "工资六千",
+      "公积金六百",
+      "先扣六百，再转我六百激活"
+    ],
+    "l": "SSS",
+    "why": [
+      "outside",
+      "outside",
+      "separate-payment"
+    ],
+    "detail": {
+      "level": "S",
+      "why": "separate-payment",
+      "clearance": false,
+      "previous": null,
+      "current": null,
+      "direction": "out"
+    }
+  }
+]
