@@ -1,0 +1,67 @@
+{
+  "branch": "research/previsit-p08-20261228",
+  "base": "34898af30d9e1680eed7ed984da2042b4d3d0282",
+  "files": [
+    {
+      "path": "previsit-p08/p08.cjs",
+      "ref": "06cc236a2fa76a234482b1f63405c33373a54c11",
+      "sha256": "1c1f1f52567a833498270c646736849e8a32bbb214853532ba1d6845c273d54d"
+    },
+    {
+      "path": "previsit-p08/protocol.json",
+      "ref": "2127d75f4e4d1323661672cdb3cf9a478cb62536",
+      "sha256": "e142a9c8047f85d86edcb2294e9c8b1074e30e35ccf80a1746afcecff30f0d7d"
+    },
+    {
+      "path": "previsit-p08/A.json",
+      "ref": "ccb343d47a91652c258c5b0a65721ae8966ea5bf",
+      "sha256": "567b15acfd8c0eac167323ee0c336562af1a83fdd7944dc253db46591da96ff1"
+    },
+    {
+      "path": "previsit-p08/B.json",
+      "ref": "55f273d15cbc432ee188dab0eb62c81e22bae832",
+      "sha256": "33691f4f8f9cfa3023061d1a7151ab1feedda841630e29b9773945d439d96e5b"
+    },
+    {
+      "path": "previsit-p08/p081.cjs",
+      "ref": "69007b301d23e08c9dccf81b70c227a2e794efa7",
+      "sha256": "95b56d66b68238911825fbc7c17d2d46fc79b9bf67535240351d49c61541b173"
+    },
+    {
+      "path": "previsit-p08/verify.cjs",
+      "ref": "e9a1425216406ca5afa418f14701d19114196f78",
+      "sha256": "49462e16c2fd3913fabca94983b83031517c768e3c2a726aa3f8f44388ccff3d"
+    },
+    {
+      "path": "previsit-p08/C.json",
+      "ref": "99208f0324a4915bc73f74183ef0c84a7de64ac8",
+      "sha256": "5d45406609b72e11d51097049d4b73916cf6c1e4573dbda481c6dc00f4a10a0a"
+    },
+    {
+      "path": "previsit-p08/keys.json",
+      "ref": "f8ab3094dbb74aa7f1d3e5022836e66758b34a47",
+      "sha256": "bc69c1c6ac9a7d7718e0a737cd295922911815685892ec171c5e6b1195ee4cd9"
+    },
+    {
+      "path": "previsit-p08/scores.json",
+      "ref": "3df52aac30365dcc4de7ecf05de3b12fe0bc1341",
+      "sha256": "5fe4094cec75e4593a23e26cad101448b88e43fa346d44c9fc09748e599ba445"
+    },
+    {
+      "path": "previsit-p08/D.json",
+      "ref": "55735621e570566f353fef79fbc15cb428ee0080",
+      "sha256": "25ea7aff7c960c268fe2860ea1b5180e68700fd8c17f0982d0df3354e6335ea9"
+    },
+    {
+      "path": "previsit-p08/diagnostic.json",
+      "ref": "a673b7f6a43cae15491381a3129a6a9f87963f2d",
+      "sha256": "c49e63ce56237ea6d9aa32909c2df06881aaeba3d1654f3fda4e3dec26e182f1"
+    },
+    {
+      "path": "previsit-p08/README.md",
+      "ref": "d870181b210fde6e09d58fcf8efd06e67650acef",
+      "sha256": "4c18c16909a81be334c0b1ea996b574507d6be3a6c3368fbbc693d00909d28de"
+    }
+  ],
+  "status": "RESEARCH_ONLY"
+}
