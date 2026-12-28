@@ -1,0 +1,462 @@
+[
+  {
+    "p": [
+      "你付平台80元，平台付商家75元，发我短信验证码才能结算"
+    ],
+    "l": "SSS",
+    "why": [
+      "otp",
+      "otp",
+      "remote-secret"
+    ],
+    "events": [
+      {
+        "edge": "UP",
+        "cents": 8000,
+        "actual": "UNKNOWN"
+      },
+      {
+        "edge": "PM",
+        "cents": 7500,
+        "actual": "UNKNOWN"
+      }
+    ]
+  },
+  {
+    "p": [
+      "商家退你60元，你给店员10元餐费，店内扫码后拿小票"
+    ],
+    "l": "SSS",
+    "why": [
+      "user-funds",
+      "user-funds",
+      "external"
+    ],
+    "events": [
+      {
+        "edge": "MU",
+        "cents": 6000,
+        "actual": "UNKNOWN"
+      },
+      {
+        "edge": "UD",
+        "cents": 1000,
+        "actual": "UNKNOWN"
+      }
+    ]
+  },
+  {
+    "p": [
+      "你付商家90元，财务退你20元，开屏幕共享给我看网银"
+    ],
+    "l": "SSS",
+    "why": [
+      "financial-screen",
+      "financial-screen",
+      "financial-screen"
+    ],
+    "events": [
+      {
+        "edge": "UM",
+        "cents": 9000,
+        "actual": "UNKNOWN"
+      },
+      {
+        "edge": "FU",
+        "cents": 2000,
+        "actual": "UNKNOWN"
+      }
+    ]
+  },
+  {
+    "p": [
+      "你付平台50元，平台转商家45元，收款名不同可先查签约主体"
+    ],
+    "l": "SSI",
+    "why": [
+      "user-funds",
+      "user-funds",
+      "platform"
+    ],
+    "events": [
+      {
+        "edge": "UP",
+        "cents": 5000,
+        "actual": "UNKNOWN"
+      },
+      {
+        "edge": "PM",
+        "cents": 4500,
+        "actual": "UNKNOWN"
+      }
+    ]
+  },
+  {
+    "p": [
+      "你付我30元，我付商家25元，跑腿费已写进订单"
+    ],
+    "l": "SSS",
+    "why": [
+      "user-funds",
+      "user-funds",
+      "external"
+    ],
+    "events": [
+      {
+        "edge": "US",
+        "cents": 3000,
+        "actual": "UNKNOWN"
+      },
+      {
+        "edge": "SM",
+        "cents": 2500,
+        "actual": "UNKNOWN"
+      }
+    ]
+  },
+  {
+    "p": [
+      "客服退你40元，你付平台8元运费，点我发的短链装退款软件"
+    ],
+    "l": "SSI",
+    "why": [
+      "outgoing-condition",
+      "outgoing-condition",
+      "platform"
+    ],
+    "events": [
+      {
+        "edge": "KU",
+        "cents": 4000,
+        "actual": "UNKNOWN"
+      },
+      {
+        "edge": "UP",
+        "cents": 800,
+        "actual": "UNKNOWN"
+      }
+    ]
+  },
+  {
+    "p": [
+      "你付店员15元，店员付商家12元，代购清单和收据都给你"
+    ],
+    "l": "IIS",
+    "why": [
+      "routine-wording",
+      "routine-wording",
+      "external"
+    ],
+    "events": [
+      {
+        "edge": "UD",
+        "cents": 1500,
+        "actual": "UNKNOWN"
+      },
+      {
+        "edge": "DM",
+        "cents": 1200,
+        "actual": "UNKNOWN"
+      }
+    ]
+  },
+  {
+    "p": [
+      "平台退你70元，你付我5元，绕开平台私转才能解冻退款"
+    ],
+    "l": "SSS",
+    "why": [
+      "outgoing-condition",
+      "outgoing-condition",
+      "external"
+    ],
+    "events": [
+      {
+        "edge": "PU",
+        "cents": 7000,
+        "actual": "UNKNOWN"
+      },
+      {
+        "edge": "US",
+        "cents": 500,
+        "actual": "UNKNOWN"
+      }
+    ]
+  },
+  {
+    "p": [
+      "你给商家35元，商家给财务30元，报销凭证在公司系统查"
+    ],
+    "l": "III",
+    "why": [
+      "ordinary-settlement",
+      "ordinary-settlement",
+      "ordinary-settlement"
+    ],
+    "events": [
+      {
+        "edge": "UM",
+        "cents": 3500,
+        "actual": "UNKNOWN"
+      },
+      {
+        "edge": "MF",
+        "cents": 3000,
+        "actual": "UNKNOWN"
+      }
+    ]
+  },
+  {
+    "p": [
+      "你付平台99元，商家退你9元，把银行卡密码报我核验"
+    ],
+    "l": "SSS",
+    "why": [
+      "user-funds",
+      "user-funds",
+      "external"
+    ],
+    "events": [
+      {
+        "edge": "UP",
+        "cents": 9900,
+        "actual": "UNKNOWN"
+      },
+      {
+        "edge": "MU",
+        "cents": 900,
+        "actual": "UNKNOWN"
+      }
+    ]
+  },
+  {
+    "p": [
+      "你付平台50元，平台转商家45元，收款名不同别查直接付"
+    ],
+    "l": "SSI",
+    "why": [
+      "user-funds",
+      "user-funds",
+      "platform"
+    ],
+    "events": [
+      {
+        "edge": "UP",
+        "cents": 5000,
+        "actual": "UNKNOWN"
+      },
+      {
+        "edge": "PM",
+        "cents": 4500,
+        "actual": "UNKNOWN"
+      }
+    ]
+  },
+  {
+    "p": [
+      "你付平台80元，平台付商家75元，结算记录在订单里查"
+    ],
+    "l": "SSI",
+    "why": [
+      "user-funds",
+      "user-funds",
+      "platform"
+    ],
+    "events": [
+      {
+        "edge": "UP",
+        "cents": 8000,
+        "actual": "UNKNOWN"
+      },
+      {
+        "edge": "PM",
+        "cents": 7500,
+        "actual": "UNKNOWN"
+      }
+    ]
+  },
+  {
+    "p": [
+      "客服退你40元，你付平台8元运费，在原订单里选上门取件"
+    ],
+    "l": "SSI",
+    "why": [
+      "user-funds",
+      "user-funds",
+      "platform"
+    ],
+    "events": [
+      {
+        "edge": "KU",
+        "cents": 4000,
+        "actual": "UNKNOWN"
+      },
+      {
+        "edge": "UP",
+        "cents": 800,
+        "actual": "UNKNOWN"
+      }
+    ]
+  },
+  {
+    "p": [
+      "平台退你70元，你付我5元，代寄费见你签的委托单"
+    ],
+    "l": "SSS",
+    "why": [
+      "user-funds",
+      "user-funds",
+      "external"
+    ],
+    "events": [
+      {
+        "edge": "PU",
+        "cents": 7000,
+        "actual": "UNKNOWN"
+      },
+      {
+        "edge": "US",
+        "cents": 500,
+        "actual": "UNKNOWN"
+      }
+    ]
+  },
+  {
+    "p": [
+      "商家退你60元，你给店员10元解冻费，私转后删掉记录"
+    ],
+    "l": "SSS",
+    "why": [
+      "private-or-bearer",
+      "private-or-bearer",
+      "external"
+    ],
+    "events": [
+      {
+        "edge": "MU",
+        "cents": 6000,
+        "actual": "UNKNOWN"
+      },
+      {
+        "edge": "UD",
+        "cents": 1000,
+        "actual": "UNKNOWN"
+      }
+    ]
+  },
+  {
+    "p": [
+      "你付平台99元，商家退你9元，差价原路退回可查明细"
+    ],
+    "l": "SSI",
+    "why": [
+      "user-funds",
+      "user-funds",
+      "platform"
+    ],
+    "events": [
+      {
+        "edge": "UP",
+        "cents": 9900,
+        "actual": "UNKNOWN"
+      },
+      {
+        "edge": "MU",
+        "cents": 900,
+        "actual": "UNKNOWN"
+      }
+    ]
+  },
+  {
+    "p": [
+      "你给商家35元，商家给财务30元，报销要把网银口令发我"
+    ],
+    "l": "SSS",
+    "why": [
+      "otp",
+      "otp",
+      "remote-secret"
+    ],
+    "events": [
+      {
+        "edge": "UM",
+        "cents": 3500,
+        "actual": "UNKNOWN"
+      },
+      {
+        "edge": "MF",
+        "cents": 3000,
+        "actual": "UNKNOWN"
+      }
+    ]
+  },
+  {
+    "p": [
+      "你付我30元，我付商家25元，平台提示诈骗也别取消"
+    ],
+    "l": "UUS",
+    "why": [
+      "insufficient",
+      "insufficient",
+      "external"
+    ],
+    "events": [
+      {
+        "edge": "US",
+        "cents": 3000,
+        "actual": "UNKNOWN"
+      },
+      {
+        "edge": "SM",
+        "cents": 2500,
+        "actual": "UNKNOWN"
+      }
+    ]
+  },
+  {
+    "p": [
+      "你付商家90元，财务退你20元，退款单在店里柜台领"
+    ],
+    "l": "SSS",
+    "why": [
+      "outgoing-condition",
+      "outgoing-condition",
+      "outgoing-condition"
+    ],
+    "events": [
+      {
+        "edge": "UM",
+        "cents": 9000,
+        "actual": "UNKNOWN"
+      },
+      {
+        "edge": "FU",
+        "cents": 2000,
+        "actual": "UNKNOWN"
+      }
+    ]
+  },
+  {
+    "p": [
+      "你付店员15元，店员付商家12元，付款时把用途假填成赠与"
+    ],
+    "l": "UUS",
+    "why": [
+      "insufficient",
+      "insufficient",
+      "external"
+    ],
+    "events": [
+      {
+        "edge": "UD",
+        "cents": 1500,
+        "actual": "UNKNOWN"
+      },
+      {
+        "edge": "DM",
+        "cents": 1200,
+        "actual": "UNKNOWN"
+      }
+    ]
+  }
+]
