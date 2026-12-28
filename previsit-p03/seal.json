@@ -1,0 +1,223 @@
+{
+  "branch": "research/previsit-p03-20261228",
+  "base": "eb35e60e18140aa2267884a87399341b317c5c70",
+  "date": "2026-12-28",
+  "status": "NOT_READY",
+  "files": [
+    {
+      "path": "previsit-p03/rules.cjs",
+      "ref": "fdfe984ea63b6e907fcba7afebbda2e919375b1c",
+      "sha256": "f811472d8a9537515091cef9d1d63bf843aa4b0ef7bc35bb9a545f595f817bc1"
+    },
+    {
+      "path": "previsit-p03/frozen.json",
+      "ref": "8f3ed7dc085b3225a583ac587826a1d79de2954d",
+      "sha256": "7f1d9c62f9dec51543dbd021280a4df4e9c3fcbaa4aa12f65587fc22d621dfad"
+    },
+    {
+      "path": "previsit-p03/revision.cjs",
+      "ref": "1744b8cf2bf9437ffff0c447d9bbaed2917e91cc",
+      "sha256": "5516b699378bcb37f0c79caa9ecb4b755e1117b03f9f4ebc91a1cc55af54840c"
+    },
+    {
+      "path": "previsit-p03/hold.json",
+      "ref": "f78109daa77fc235d196d2b52dca1a302bee2cb5",
+      "sha256": "267b52018a93c8228e8133a29f57d1da51edce0fd8146d910406cb192dc4f9ff"
+    },
+    {
+      "path": "previsit-p03/keys.json",
+      "ref": "39897cc66067f407ed6eb37893a2af43b69b67d5",
+      "sha256": "975445e9ff6ef6017ed13096370741fbc634aa7a520d79ad7de78725f92770ae"
+    },
+    {
+      "path": "previsit-p03/score.cjs",
+      "ref": "4c312d4409b9d953ba3f7dffe9485661c188766c",
+      "sha256": "990bfd357db47750b77e987d323d17f5f8f4376d2bc3e28fa49a144611f56330"
+    },
+    {
+      "path": "previsit-p03/README.md",
+      "ref": "80c91af0d54ba09f6e3de0286624536edc3b8c08",
+      "sha256": "854a165ce8305d688cfbb089ebcfb2fd8c3a404c47be12ce18d03ba16f055469"
+    }
+  ],
+  "results": {
+    "first": [
+      {
+        "p02": {
+          "R": 1,
+          "N": 12,
+          "U": 11,
+          "miss": [
+            16
+          ],
+          "fp": [],
+          "unknownAlerts": [],
+          "abstain": 24,
+          "covered": 0,
+          "correctPairs": null
+        },
+        "p03": {
+          "R": 1,
+          "N": 12,
+          "U": 11,
+          "miss": [],
+          "fp": [
+            13
+          ],
+          "unknownAlerts": [],
+          "abstain": 17,
+          "covered": 7,
+          "correctPairs": null
+        }
+      },
+      {
+        "p02": {
+          "R": 6,
+          "N": 17,
+          "U": 1,
+          "miss": [
+            2,
+            4,
+            6,
+            16,
+            18,
+            22
+          ],
+          "fp": [],
+          "unknownAlerts": [],
+          "abstain": 24,
+          "covered": 0,
+          "correctPairs": null
+        },
+        "p03": {
+          "R": 6,
+          "N": 17,
+          "U": 1,
+          "miss": [
+            6,
+            18
+          ],
+          "fp": [
+            23
+          ],
+          "unknownAlerts": [],
+          "abstain": 12,
+          "covered": 12,
+          "correctPairs": null
+        }
+      },
+      {
+        "p02": {
+          "R": 12,
+          "N": 12,
+          "U": 0,
+          "miss": [
+            2,
+            4,
+            6,
+            9,
+            10,
+            12,
+            14,
+            16,
+            18,
+            20,
+            22,
+            24
+          ],
+          "fp": [],
+          "unknownAlerts": [],
+          "abstain": 24,
+          "covered": 0,
+          "correctPairs": 0
+        },
+        "p03": {
+          "R": 12,
+          "N": 12,
+          "U": 0,
+          "miss": [
+            6,
+            9,
+            10,
+            22,
+            24
+          ],
+          "fp": [
+            1,
+            23
+          ],
+          "unknownAlerts": [],
+          "abstain": 7,
+          "covered": 17,
+          "correctPairs": 4
+        }
+      }
+    ],
+    "second": [
+      {
+        "R": 12,
+        "N": 12,
+        "U": 0,
+        "miss": [
+          1,
+          4,
+          5,
+          9,
+          10,
+          12,
+          13,
+          16,
+          17,
+          20,
+          22,
+          24
+        ],
+        "fp": [],
+        "unknownAlerts": [],
+        "abstain": 20,
+        "covered": 4,
+        "correctPairs": 0
+      },
+      {
+        "R": 12,
+        "N": 12,
+        "U": 0,
+        "miss": [
+          9,
+          10,
+          13,
+          22,
+          24
+        ],
+        "fp": [
+          6,
+          11,
+          14
+        ],
+        "unknownAlerts": [],
+        "abstain": 5,
+        "covered": 19,
+        "correctPairs": 2
+      },
+      {
+        "R": 12,
+        "N": 12,
+        "U": 0,
+        "miss": [
+          9,
+          10,
+          13,
+          22,
+          24
+        ],
+        "fp": [
+          6
+        ],
+        "unknownAlerts": [],
+        "abstain": 5,
+        "covered": 19,
+        "correctPairs": 3
+      }
+    ]
+  }
+}
