@@ -1,0 +1,37 @@
+{
+  "stage": "P21.4-REALFIELD-OSINT-B",
+  "date": "2026-12-28",
+  "status": "PARTIAL_SEALED",
+  "branch": "research/previsit-p21r4-realfield-osint-20261228",
+  "base": "16772db689f62956c91e47bd6a39dbea2c21e359",
+  "preSealHead": "ea2bc4c449a8af6ccf901f34db8d5698a5b9a5b6",
+  "selfExcluded": true,
+  "entryCount": 4,
+  "files": [
+    {
+      "path": "previsit-p21r4-realfield-osint/REPORT-osint.md",
+      "bytes": 4290,
+      "sha256": "16adec4c8db1961108cdecdb741aeffbf03c1fdb700a334c35242872bdf10a88",
+      "gitBlob": "4a296e273e93aa21573de27c3b665af145a81a1a"
+    },
+    {
+      "path": "previsit-p21r4-realfield-osint/evidence-osint.json",
+      "bytes": 11276,
+      "sha256": "5644b88ea4982dda377ad00698417e3d92efff7191ae613b5e69933b41e29a9f",
+      "gitBlob": "6c7ee58dde04b1fa2b1acf974d61f5d736ab77ad"
+    },
+    {
+      "path": "previsit-p21r4-realfield-osint/audit-osint.json",
+      "bytes": 2297,
+      "sha256": "cfde1f07d394747cb1534072d8dad13a41e01479639fc069015af3d873b5b01b",
+      "gitBlob": "6a4749680c86b94e847dabeaaee89a9ef432f1b8"
+    },
+    {
+      "path": "previsit-p21r4-realfield-osint/resume-osint.json",
+      "bytes": 837,
+      "sha256": "a5e5e0c9e214c008a34eb080680c19b5cd07bf17382f2719cd9466d572fa4815",
+      "gitBlob": "c5ee2280b23f0117cccecf17b47f54c7906f9500"
+    }
+  ],
+  "limits": "Evidence identity not unique, no confirmed merchant/payment or final beneficiary; no raw private material, no target contact. Final fixed-commit readback required."
+}
