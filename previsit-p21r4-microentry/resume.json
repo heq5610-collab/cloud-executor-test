@@ -1,0 +1,22 @@
+{
+  "project": "天眼·反诈 V0.3-P21.4",
+  "stage": "MICROENTRY-D",
+  "repo": "heq5610-collab/cloud-executor-test",
+  "branch": "research/previsit-p21r4-microentry-20261228",
+  "base": "fd036cc00659781b4e27411a2bbbb1f88f6bd825",
+  "seal_path": "previsit-p21r4-microentry/seal.json",
+  "status": "PARTIAL_RESEARCH_ONLY",
+  "next": [
+    "用新的独立真实脱敏多轮聊天检验自动条件抽取与视觉动作关联，不能把本次人工结构化当端到端",
+    "针对玩伴界面的真实既有价签、操作触发和已发生的付款/商户凭证，安全只读查证；缺失项保持UNKNOWN",
+    "优先已有正常交易语境；公开政策与真实聊天分开",
+    "不启动P22、不改母版，不重复旧通过项"
+  ],
+  "boundaries": [
+    "不主动访问嫌疑站",
+    "不扫描、不注册、不充值、不接触",
+    "不支出",
+    "不上传私人材料",
+    "不修改其它任务"
+  ]
+}
