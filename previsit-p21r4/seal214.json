@@ -1,0 +1,161 @@
+{
+  "project": "天眼·反诈 V0.3-P21.4",
+  "date": "2026-12-28 Asia/Shanghai",
+  "status": "PARTIAL_RESEARCH_ONLY",
+  "preSealCommit": "a8903f24f339605af93d8d08e216ac170fb2bffc",
+  "baseCommit": "1d664c5299f3b98d701a864a5b30080578dba65d",
+  "entries": [
+    {
+      "path": "previsit-p21r4/protocol214.json",
+      "sha256": "7700d014687d5e284407a537446457a38734653810b3e9df361cae4d9f343f1b",
+      "bytes": 1957,
+      "blob": "a2d4fffe8a4d6b93951a554b42fd28b641a47ae4",
+      "readPass": true
+    },
+    {
+      "path": "previsit-p21r4/blind-commitment214.json",
+      "sha256": "6f803ecf0f1d830f00854edab445e30a8e979a0c00a8c9135d1a177d716ca6f1",
+      "bytes": 307,
+      "blob": "9a3a5f03e01c53c76b08cd6df554ad5ef22d157a",
+      "readPass": true
+    },
+    {
+      "path": "previsit-p21r4/track214.cjs",
+      "sha256": "a0c8a3d5f13d9b839407e89fe28ba7d9f4fe82bc14c14d1dbded370803565170",
+      "bytes": 9006,
+      "blob": "668f96f9c98f557e71c597a1a419c5347b28524b",
+      "readPass": true
+    },
+    {
+      "path": "previsit-p21r4/blind-reveal214.json",
+      "sha256": "aa03dd4ccc25f2ae0cdbcfac9b8cc5fc037c20b65dfb32c12ef9239141bea7f0",
+      "bytes": 15085,
+      "blob": "dc7a7d2ea030dd65def2166535f6c1537048fab6",
+      "readPass": true
+    },
+    {
+      "path": "previsit-p21r4/blind-results214.json",
+      "sha256": "f234daf35400f9b924833788467b4cb4f2d29cd87679b3c8f8e339b9d4d88dba",
+      "bytes": 22753,
+      "blob": "470ac24a652a457a6d8e33755eb5e69d1132430f",
+      "readPass": true
+    },
+    {
+      "path": "previsit-p21r4/text-commitment214.json",
+      "sha256": "c7d66451c156a14b1f1297463e44c91dfba3222ba08f913ff86b52bcf4395e53",
+      "bytes": 195,
+      "blob": "ce528038e5c7db1ac8469b7fa63e026c1383bad5",
+      "readPass": true
+    },
+    {
+      "path": "previsit-p21r4/parse214.cjs",
+      "sha256": "c21c24a5647dc6ddf932e4e2ab0ff4cb583ad71835d3ce7e8606ec697070f9a7",
+      "bytes": 8572,
+      "blob": "e89dda932e9239f6323f73c50c90103379d6901c",
+      "readPass": true
+    },
+    {
+      "path": "previsit-p21r4/text-reveal214.json",
+      "sha256": "6e5f838d2601f06c9c325b90367399becf05e790d660656193b2d520a82432b9",
+      "bytes": 2377,
+      "blob": "577efefefbb15ba7d46a388b121071485ff719d5",
+      "readPass": true
+    },
+    {
+      "path": "previsit-p21r4/text-results214.json",
+      "sha256": "62bcbaa2436a570d5547e03a3b4b995d0a1b957bd3bb0bd3ff9e562b371db142",
+      "bytes": 10012,
+      "blob": "e4fe4d82c3174f69927a8fb64551bb82813c0b7c",
+      "readPass": true
+    },
+    {
+      "path": "previsit-p21r4/text-r1-commitment214.json",
+      "sha256": "a90536052662bfa35293be6c18452e4a210993e7521bc2b19edc29ffdb94fc85",
+      "bytes": 305,
+      "blob": "209d64a89aed41fb7e217ef82f140aab852e31f3",
+      "readPass": true
+    },
+    {
+      "path": "previsit-p21r4/track214r1.cjs",
+      "sha256": "3278d35448d45a971b922eba24708abe0f6e59509cf2de22989b10e6e080e106",
+      "bytes": 9333,
+      "blob": "3a5ca683d0b531712728033891680bf87b94a77e",
+      "readPass": true
+    },
+    {
+      "path": "previsit-p21r4/parse214r1.cjs",
+      "sha256": "011c53b4aafd7c6d0dd68324211180b2da3e48b92ff07477d24b25703e3258be",
+      "bytes": 10386,
+      "blob": "008c6270e0fd927f31f76ae8dc444949b4484922",
+      "readPass": true
+    },
+    {
+      "path": "previsit-p21r4/evidence214.json",
+      "sha256": "1f38d93535e52150f9a9cb3ee528a934936493adea5d0fec525dcb0522646514",
+      "bytes": 53080,
+      "blob": "aabf4706dfe3c86dc650851beb33d5bd6b6134c6",
+      "readPass": true
+    },
+    {
+      "path": "previsit-p21r4/r1-regression214.json",
+      "sha256": "3a600c40d047da2c529b5fc35df76fa19b700eab69b529d0cd956183a1bf648e",
+      "bytes": 7518,
+      "blob": "253a28904b912113d8d15d71a0e2a6e2c806ab53",
+      "readPass": true
+    },
+    {
+      "path": "previsit-p21r4/text-r1-reveal214.json",
+      "sha256": "931a51e18bb18a7284db4d47256017c016f0b8efb018f53dc7c1a973d8224e5d",
+      "bytes": 1614,
+      "blob": "9898afa437be08d4f00a1a3ef1ab4b78ba3a948d",
+      "readPass": true
+    },
+    {
+      "path": "previsit-p21r4/text-r1-blind-results214.json",
+      "sha256": "90cb49cd9073c24a77eeafc667cb0c65a1ebfeb31b084871e71d92cb10e4c32c",
+      "bytes": 14345,
+      "blob": "18625cfde7fdff8a06bdf57c5c9e9d4915b22d4d",
+      "readPass": true
+    },
+    {
+      "path": "previsit-p21r4/parse214r2.cjs",
+      "sha256": "25a715402cfe34d3622e8cf13e357869aaa57ac1b7dab7825fca7f05e38c127b",
+      "bytes": 11282,
+      "blob": "6c9beb7749a4154053aade6c3f876ea7865f961c",
+      "readPass": true
+    },
+    {
+      "path": "previsit-p21r4/r2-regression214.json",
+      "sha256": "5af3b418fc48e63a5e7cfde5656f87331f324fceb02e0a03cffa0c9096c2c07a",
+      "bytes": 22749,
+      "blob": "a42b14763599977016a2dbe6d196d8262931697b",
+      "readPass": true
+    },
+    {
+      "path": "previsit-p21r4/audit214.json",
+      "sha256": "ceabd265675d40d60ee1e4f3f28a74f61393e9189b85b5cddae2f52b7252c7eb",
+      "bytes": 2983,
+      "blob": "2161a41114b287a909b69252a4bbbd4c9f6ada4d",
+      "readPass": true
+    },
+    {
+      "path": "previsit-p21r4/REPORT214.md",
+      "sha256": "dac56e47bdbddec2729edd7379a75c6521da3766c39cadd4fc9b08dbd7a67427",
+      "bytes": 2876,
+      "blob": "8457982bfe264152e5811fc278d742c565d45d1f",
+      "readPass": true
+    },
+    {
+      "path": "previsit-p21r4/resume214.json",
+      "sha256": "c63df6b042f2bac15228432621631b7eb91e93192b47413aef6576d46ddb9144",
+      "bytes": 1360,
+      "blob": "68e946684f31f811a7fd865ef7760560d14178b7",
+      "readPass": true
+    }
+  ],
+  "preSealReadback": "21/21",
+  "excludes": "seal214.json itself (self-referential hash excluded), final manifest separately read back",
+  "promote": false,
+  "rawNewBlindR1": "0/4",
+  "r2DevelopmentOnly": true
+}
