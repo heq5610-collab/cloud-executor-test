@@ -1,0 +1,32 @@
+{
+  "project": "天眼·反诈 V0.3",
+  "phase": "P21.3",
+  "state": "PARTIAL_SEALED_RESEARCH_ONLY",
+  "base": "60152abff1569fce3307b8e84b88fbbce8a0310f",
+  "branch": "research/previsit-p21r3-20261228",
+  "latestResearchCandidate": "626a2a18de02b77ca2e440c16358304588cfa312",
+  "retainedCandidates": [
+    "d857ae401adb4bbfbf8d0086a344edc0df71e756",
+    "c39c7d02ab59bcd1109ac87310a418df7ef876c2",
+    "c8fd8a537e63cfeb65ef10f2680b3acd8df95d3c",
+    "626a2a18de02b77ca2e440c16358304588cfa312"
+  ],
+  "completed": [
+    "P21.2 seal 10/10",
+    "Independent salted blind 15/15",
+    "Independent gate 14/14, 6/6",
+    "R1 held 4/4",
+    "R2 held 2/3 + known 1/1, B601 remaining",
+    "16 public groups, 23 derived no full linked key"
+  ],
+  "resumeFrom": [
+    "B601 order referent variant; structural distinct-order model, not keyword chase",
+    "Recover genuinely authorized full deidentified chat and payment screenshots or recordings by exact project affiliation, no upload to GitHub",
+    "Merchant/submerchant/contract/settlement and payer identity remain UNKNOWN",
+    "Fresh blinded real cases + normal transaction controls; no repeat old known unless code dependency changed"
+  ],
+  "noP22": true,
+  "noProduction": true,
+  "noFees": true,
+  "privacy": "Use local ephemeral deidentified labels, no personal order IDs, screenshots, accounts or raw evidence in repository."
+}
