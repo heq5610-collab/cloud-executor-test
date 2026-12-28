@@ -1,0 +1,19 @@
+{
+  "ref": "d1465253a2b7519adb92891760743f43bf560171",
+  "sourceTextBlob": "312fce5f3d4b3f486443335fc3f5d093db54b2ad",
+  "parseR1Blob": "96406e7db402fa240f761631bd520185448fd030",
+  "independentRecalc": "8/8 exact summaries match including events, object rows, advice, clarifications, skips, actualUnknown",
+  "boundObjects": 0,
+  "unresolvedTypedEvents": 8,
+  "clarificationGroups": 5,
+  "clarificationCount": 7,
+  "advice": "8/8 CHECK",
+  "unknownActual": "8/8",
+  "noClearance": "8/8",
+  "silentGroups": [
+    "S215-01",
+    "S215-03",
+    "S215-04"
+  ],
+  "scope": "nonblind source-derived paraphrase group, not exact full raw chat or actual bank data; no repeated past tests"
+}
