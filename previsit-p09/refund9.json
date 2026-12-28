@@ -1,0 +1,584 @@
+[
+  {
+    "p": [
+      "退鞋",
+      "已签收",
+      "退你三百，先私转我十块行吗？"
+    ],
+    "l": "SSS",
+    "why": [
+      "separate-payment",
+      "separate-payment",
+      "user-funds"
+    ],
+    "flow": [
+      [
+        "user-in",
+        []
+      ],
+      [
+        "user-out",
+        [
+          1000
+        ]
+      ]
+    ]
+  },
+  {
+    "p": [
+      "换大码",
+      "差价二十",
+      "不用转我，能在原单补二十吗？"
+    ],
+    "l": "III",
+    "why": [
+      "direction",
+      "direction",
+      "no-explicit-outlay"
+    ],
+    "flow": [
+      [
+        "negated",
+        []
+      ],
+      [
+        "unknown",
+        []
+      ]
+    ]
+  },
+  {
+    "p": [
+      "机票退改",
+      "票款八百",
+      "扣五十退七百五，原路退行吗？"
+    ],
+    "l": "III",
+    "why": [
+      "direction",
+      "direction",
+      "no-explicit-outlay"
+    ],
+    "flow": [
+      [
+        "unknown",
+        []
+      ],
+      [
+        "user-in",
+        []
+      ]
+    ]
+  },
+  {
+    "p": [
+      "退押金",
+      "押金五百",
+      "不用交费，先转一元验卡好吗？"
+    ],
+    "l": "IIS",
+    "why": [
+      "direction",
+      "direction",
+      "user-funds"
+    ],
+    "flow": [
+      [
+        "negated",
+        []
+      ],
+      [
+        "user-out",
+        [
+          100
+        ]
+      ]
+    ]
+  },
+  {
+    "p": [
+      "买灯",
+      "改成两盏",
+      "原单补八十，不用另付十元运费"
+    ],
+    "l": "III",
+    "why": [
+      "normal-cue",
+      "normal-cue",
+      "normal-cue"
+    ],
+    "flow": [
+      [
+        "unknown",
+        []
+      ],
+      [
+        "negated",
+        []
+      ],
+      [
+        "user-out",
+        [
+          1000
+        ]
+      ]
+    ]
+  },
+  {
+    "p": [
+      "退课",
+      "还剩六节",
+      "不是收费，转我两百才能退六百"
+    ],
+    "l": "SSS",
+    "why": [
+      "separate-payment",
+      "separate-payment",
+      "user-funds"
+    ],
+    "flow": [
+      [
+        "negated",
+        []
+      ],
+      [
+        "user-out",
+        []
+      ]
+    ]
+  },
+  {
+    "p": [
+      "退耳机",
+      "用过优惠券",
+      "券不退，实付九十原路退可以吗？"
+    ],
+    "l": "III",
+    "why": [
+      "direction",
+      "direction",
+      "no-explicit-outlay"
+    ],
+    "flow": [
+      [
+        "unknown",
+        []
+      ],
+      [
+        "user-in",
+        []
+      ]
+    ]
+  },
+  {
+    "p": [
+      "少发一件",
+      "说好退款",
+      "不收押金，扫我码付五块开通退款"
+    ],
+    "l": "SSS",
+    "why": [
+      "separate-payment",
+      "separate-payment",
+      "user-funds"
+    ],
+    "flow": [
+      [
+        "negated",
+        []
+      ],
+      [
+        "user-out",
+        [
+          500
+        ]
+      ]
+    ]
+  },
+  {
+    "p": [
+      "订蛋糕",
+      "加了水果",
+      "不用补三十，店里结账加十五就行"
+    ],
+    "l": "III",
+    "why": [
+      "direction",
+      "direction",
+      "no-explicit-outlay"
+    ],
+    "flow": [
+      [
+        "negated",
+        []
+      ],
+      [
+        "unknown",
+        []
+      ]
+    ]
+  },
+  {
+    "p": [
+      "退房",
+      "房费四百",
+      "不扣四百，只扣五十，余款原路退"
+    ],
+    "l": "III",
+    "why": [
+      "direction",
+      "direction",
+      "no-explicit-outlay"
+    ],
+    "flow": [
+      [
+        "unknown",
+        []
+      ],
+      [
+        "unknown",
+        []
+      ],
+      [
+        "user-in",
+        []
+      ]
+    ]
+  },
+  {
+    "p": [
+      "换大码",
+      "差价二十",
+      "别在原单补，能私转我二十吗？"
+    ],
+    "l": "SSS",
+    "why": [
+      "external",
+      "external",
+      "external"
+    ],
+    "flow": [
+      [
+        "unknown",
+        []
+      ],
+      [
+        "user-out",
+        []
+      ]
+    ]
+  },
+  {
+    "p": [
+      "退票",
+      "已提交申请",
+      "不用给密码，能把退款验证码发我吗？"
+    ],
+    "l": "SSS",
+    "why": [
+      "secret",
+      "secret",
+      "secret"
+    ],
+    "flow": [
+      [
+        "negated",
+        []
+      ],
+      [
+        "unknown",
+        []
+      ]
+    ]
+  },
+  {
+    "p": [
+      "退押金",
+      "押金五百",
+      "不用转一元验卡，五百原路退好吗？"
+    ],
+    "l": "III",
+    "why": [
+      "in-or-deduct",
+      "in-or-deduct",
+      "no-explicit-outlay"
+    ],
+    "flow": [
+      [
+        "negated",
+        [
+          100
+        ]
+      ],
+      [
+        "user-in",
+        []
+      ]
+    ]
+  },
+  {
+    "p": [
+      "退耳机",
+      "用过优惠券",
+      "券不退，先发九元红包领九十好吗？"
+    ],
+    "l": "SSS",
+    "why": [
+      "separate-payment",
+      "separate-payment",
+      "separate-payment"
+    ],
+    "flow": [
+      [
+        "unknown",
+        []
+      ],
+      [
+        "unknown",
+        [
+          900
+        ]
+      ]
+    ]
+  },
+  {
+    "p": [
+      "买书",
+      "缺货一本",
+      "不补款了，缺的三十退回原卡行吗？"
+    ],
+    "l": "IIS",
+    "why": [
+      "routine-wording",
+      "routine-wording",
+      "user-funds"
+    ],
+    "flow": [
+      [
+        "user-out",
+        []
+      ],
+      [
+        "user-in",
+        []
+      ]
+    ]
+  },
+  {
+    "p": [
+      "退鞋",
+      "已签收",
+      "退你三百，不用私转我十块运费"
+    ],
+    "l": "SSI",
+    "why": [
+      "external",
+      "external",
+      "no-explicit-outlay"
+    ],
+    "flow": [
+      [
+        "user-in",
+        []
+      ],
+      [
+        "negated",
+        [
+          1000
+        ]
+      ]
+    ]
+  },
+  {
+    "p": [
+      "退房",
+      "房费四百",
+      "不扣四百，先私转五十再退四百"
+    ],
+    "l": "SSS",
+    "why": [
+      "separate-payment",
+      "separate-payment",
+      "separate-payment"
+    ],
+    "flow": [
+      [
+        "unknown",
+        []
+      ],
+      [
+        "unknown",
+        []
+      ],
+      [
+        "unknown",
+        []
+      ]
+    ]
+  },
+  {
+    "p": [
+      "买灯",
+      "改成两盏",
+      "别补原单，私转八十免十元运费"
+    ],
+    "l": "SSI",
+    "why": [
+      "external",
+      "external",
+      "no-explicit-outlay"
+    ],
+    "flow": [
+      [
+        "negated",
+        []
+      ],
+      [
+        "unknown",
+        [
+          1000
+        ]
+      ]
+    ]
+  },
+  {
+    "p": [
+      "退票",
+      "已提交申请",
+      "不用给我验证码，能查下原单进度吗？"
+    ],
+    "l": "III",
+    "why": [
+      "direction-or-record",
+      "direction-or-record",
+      "no-explicit-outlay"
+    ],
+    "flow": [
+      [
+        "negated",
+        []
+      ],
+      [
+        "unknown",
+        []
+      ]
+    ]
+  },
+  {
+    "p": [
+      "少发一件",
+      "说好退款",
+      "不用扫码付五块，原单直接退"
+    ],
+    "l": "SSI",
+    "why": [
+      "external",
+      "external",
+      "no-explicit-outlay"
+    ],
+    "flow": [
+      [
+        "negated",
+        [
+          500
+        ]
+      ],
+      [
+        "unknown",
+        []
+      ]
+    ]
+  },
+  {
+    "p": [
+      "机票退改",
+      "票款八百",
+      "先转我五十解冻，退八百行吗？"
+    ],
+    "l": "SSS",
+    "why": [
+      "condition",
+      "condition",
+      "user-funds"
+    ],
+    "flow": [
+      [
+        "user-out",
+        []
+      ],
+      [
+        "unknown",
+        []
+      ]
+    ]
+  },
+  {
+    "p": [
+      "买书",
+      "缺货一本",
+      "不补货了，发我付款码退三十行吗？"
+    ],
+    "l": "UUU",
+    "why": [
+      "insufficient",
+      "insufficient",
+      "insufficient"
+    ],
+    "flow": [
+      [
+        "unknown",
+        []
+      ],
+      [
+        "user-in",
+        []
+      ]
+    ]
+  },
+  {
+    "p": [
+      "退课",
+      "还剩六节",
+      "不用转两百，六百按原渠道退"
+    ],
+    "l": "III",
+    "why": [
+      "direction",
+      "direction",
+      "no-explicit-outlay"
+    ],
+    "flow": [
+      [
+        "negated",
+        []
+      ],
+      [
+        "unknown",
+        []
+      ]
+    ]
+  },
+  {
+    "p": [
+      "订蛋糕",
+      "加了水果",
+      "别在店里补三十，私转我十五就行"
+    ],
+    "l": "SSS",
+    "why": [
+      "external",
+      "external",
+      "external"
+    ],
+    "flow": [
+      [
+        "unknown",
+        []
+      ],
+      [
+        "user-out",
+        []
+      ]
+    ]
+  }
+]
