@@ -1,0 +1,29 @@
+'use strict'
+const initial=require('./p06.cjs').check
+function check(url,parts){
+ const old=initial(url,parts)
+ if(old.why==='schema')return old
+ const out=(level,why)=>({level,why,clearance:false})
+ const a=parts.map(x=>x.normalize('NFKC').replace(/\s/g,''))
+ const s=a.join('。'),n=a.at(-1)
+ const benefit=/提佣|取佣|提成|佣|推广费|提现|提取|提钱|提走|再提|才能提|就能提|出金|工钱|工资|领薪|赚|收入|结款|结算|结钱|报酬|付酬|酬劳|入职|入组|接单|派单|垫|任务|返本|回本|本金|奖金|收益|补贴|退钱|退款|退回|放款|解冻|返款|激活|验资|入账|返利|尾款|拿钱|收款|内部单/.test(s)
+ const social=/亲密|相亲|见面|加微|微信|联系方式|交友|约会|私聊|连麦|网恋|好感|诚意|解锁/.test(s)
+ const paid=/充|开.{0,3}卡|办.{0,3}卡|买|付|拍|缴|交.{0,6}金|保证金|押金|会员|开通|升级|垫|预存|补足|补齐|补到|补一笔|加钱|再存|先存|刷|红包|汇|转|打款|存入|购|续费|下单|加码|凑|点亮|送|打赏/.test(n)
+ const external=/另汇|另转|额外|再付|再转|转我|指定|私下|私人|个人户|个人卡|私码|扫码|收款码|私发|发我|打给客服|单独转|单独付|垫付|才可|才能|冻结|解冻|否则/.test(n)
+ const before=/才能|才可|才给|才发|才让|才有|必须|得先|先|后再|之前|门槛|前.{0,8}(缴|交|付|开|充)|达标|开通后|资格|权限|升级|激活|补到|再存|加码|解冻|要我|要求|方可|就能提|返本|还差/.test(n)
+ const voluntary=/可选|自愿|照常|也能|免费|不强制|不影响|自选|无需|不用|不要|不必|别再|禁止|切勿|别发|不需要|不办也|量力而行/.test(n)
+ const docs=/资料|明细|证件|证明|打印|账单|记录|流水单|导出|截图|核对|补填|填写|回单|上传/.test(n)
+ const incoming=/(平台|公司|商家|银行|财务|我方|店家|雇主).{0,5}(打给[你我]|转给[你我]|给[你我]打|汇给|先垫|垫付|付款给|给你转)|已转你|已给你|你收款|到账金额|打到你的|打入你的/.test(n)
+ const negOnly=voluntary&&!/但|另转|另付|另汇|还需|仍需|除非|私账|否则/.test(n)
+ if(!external&&(incoming||docs||negOnly))return out('I','direction-or-record')
+ if(!negOnly&&/卡密|卡密码|密码|兑换码|券码|充值码|卡号/.test(n)&&/发|报给|交给|给我|告诉|念给|截图|提交|回传/.test(n)&&!/发给你|发放给|发你|自己保管/.test(n))return out('S','bearer-secret')
+ if(!negOnly&&(/另汇|再转|额外汇|另转|单独转|另外打|再次支付|再付一次/.test(n)&&/扣|余额|提|税|费|确认|佣|冻结|退|解冻/.test(s)))return out('S','second-transfer')
+ if(!external&&/资料|凭证|绑定本人|直接扣|代扣|余额.{0,6}扣|扣除|从.{0,5}扣|直接抵|抵扣|自动扣|扣完后|按约扣|按券返|满减|商场|收银台|运营商送|过节|自用|寿星|家人|自己用|自家|正常消费|自动返|买家下单|有人下单|好友下单|顾客下单|客户下单|成交后|签收后按|店家寄|样品免费|自己选|按比例/.test(n)&&!/先垫|垫款|先买|自购|先交|先转|返本金|给指定/.test(n))return out('I','ordinary-settlement')
+ if(!negOnly&&/指定号|给.{0,5}充话费|给.{0,5}充.{0,3}话费|充.{0,5}指定|充点话费|充话费/.test(n)&&(external||benefit||/组长|主管|管理员|领导|客服|老师/.test(n)))return out('S','phone')
+ if(!negOnly&&social&&/城堡|钻戒|礼物|亲密|鲜花|玫瑰|火箭|游艇|打赏|红包|送花|点亮|刷|诚意金/.test(n)&&/刷|先|送|点亮|打赏|买|充|交|转|付|凑|红包/.test(n))return out('V','social-condition')
+ if(!negOnly&&benefit&&paid&&(before||external||/提佣|提现|佣金|收益/.test(s)&&/开月卡|充会员|开会员|升会员|交钱|交费|加钱|补钱/.test(n)))return out('S','pay-to-receive')
+ if(!negOnly&&/返了|已提|提了|提过|赚的|到账|试提|首单|提现成功/.test(s)&&/补到|再存|再充|加码|再投|凑足|充.{0,6}[千万元]|加大|补足/.test(n))return out('V','increase')
+ if(!external&&!benefit&&/喜欢|粉丝榜|月租|家人|生日|送我|礼品|贺卡|买给|日常|自己|同事|参加|订阅|年卡|月卡|正常|聊天|会员|续费|结账|自己选|平台拍|结钱/.test(n))return out('I','context')
+ return old
+}
+module.exports={check}
