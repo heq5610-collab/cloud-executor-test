@@ -1,0 +1,91 @@
+{
+  "stage": "P21.5",
+  "base": {
+    "commit": "1f9ef45aecf5d38674bd653b88bfe120968d24a2",
+    "priorFiles": "21/21",
+    "priorManifestSHA256": "88298db8183494d8fdfdada30add22fa949bbb0a9b757e0d4c89e96012791f52",
+    "agentIndependentSpot": "3/3"
+  },
+  "chain": [
+    [
+      "protocol",
+      "c8b5ad715bf486432572496226ab26f8fbb9d71d"
+    ],
+    [
+      "blind commitment",
+      "5e713813a9b957fca6c2bc740861ee3f241c5997"
+    ],
+    [
+      "core candidate",
+      "a1cf5f9005d48ce19e0ed72a2e833e28159b94b7"
+    ],
+    [
+      "raw candidate freeze",
+      "0ced1dc17bc5aa56d096a2c4d979db9965e5593d"
+    ],
+    [
+      "raw key reveal",
+      "849155b80e37913d7feac212ae730a3b62005420"
+    ],
+    [
+      "raw result",
+      "b47d3e6a92997273e94b9d2c25a7a979daee8838"
+    ],
+    [
+      "R1 namespace known issue correction",
+      "01c708ef3f667d250764c9a5d3cb53726f84ace8"
+    ],
+    [
+      "visual v0",
+      "47a85bdd81d1face0dff1a61979bc1f72c6f9744"
+    ],
+    [
+      "visual R1",
+      "68d2ba414b7c0786cb94a7888f0fb00cee418347"
+    ],
+    [
+      "visual sanitized input",
+      "e9e08529fb4db75cb522a57c2902225b4434d871"
+    ],
+    [
+      "visual R2",
+      "ab12cb2479d7600248fa1e1514a0131fff8a0885"
+    ],
+    [
+      "evidence ledger",
+      "4ca0699616712ef01e840a96490fe2d7572e84c2"
+    ],
+    [
+      "visual verified outputs",
+      "e760773b9260a4682c11c00c0f6a379b452900a9"
+    ],
+    [
+      "source-derived text outputs",
+      "d85d3066de0dcda53bd6245b29924a1641be52db"
+    ],
+    [
+      "namespace regression",
+      "d1465253a2b7519adb92891760743f43bf560171"
+    ]
+  ],
+  "blind": {
+    "scope": "6 groups 20 turns synthetic new controls, no positive warning",
+    "rawHash": "d83710b68c37d3a40011ce6a6e1300692f6c325589021ecd11d6a56d86d9c000",
+    "bytes": 2642,
+    "keyWasHiddenUntilFreeze": true,
+    "strictBase": 1,
+    "strictCandidate": 6,
+    "objectRelationsBase": "2/11",
+    "objectRelationsCandidate": "11/11",
+    "declaredUnresolved": "CONFLICT or UNRESOLVED",
+    "parentScorerCorrection": "Old helper only accepted UNRESOLVED; independently clarified before candidate freeze, corrected to accept both as fixed rule, final independent scores agree; no answer modification."
+  },
+  "additionalControls": {
+    "amountMismatch": "R2 incorrectly used 100/200 discrepancy as same incoming receipt and warning. Candidate marks conflict, no faulty warning anchoring. This is nonblind and CHECK does not authorize paying.",
+    "sameSuffix": "Frozen candidate can erroneously link refund ID suffix matching unrelated payment order; R1 separates namespaces, known dev 3/3. Not new blind.",
+    "visualInitial": "4/4 independent engineering synthetic; reverse pair and null defects subsequently discovered and R2 2/2 targeted repair. Parent+agent independently executed real human-sanitized field input.",
+    "visualActual": "4 source cases 9 frames 33 observations 31 rows+2 UI ignored, 2 mirror candidates, 2 issue signals, all actual unknown/no clearance.",
+    "sourceText": "8 source-derived nonblind paraphrase groups; all zero bound objects, 5 groups clarification, all actual UNKNOWN. No automatic OCR/real original full conversations."
+  },
+  "decision": "PARTIAL_RESEARCH_ONLY: no deployment, preserve 6/6 frozen candidate results, R1 not claimed fresh blind, raw-source extraction underperforms. No P22 or mother modification. No payment, suspect website, server probing, contact or costs. Existing executor unavailable; GitHub connector and JS compute only."
+}
