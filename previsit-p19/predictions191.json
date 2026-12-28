@@ -1,0 +1,994 @@
+[
+  {
+    "id": "C01",
+    "t": "常听主播唱歌偶尔也会私聊｜点歌礼物30元｜想点歌才用刷，下播后我照样单独跟你说晚安，放心吧。",
+    "output": [
+      {
+        "level": "V",
+        "why": "conditional-attention"
+      },
+      {
+        "level": "I",
+        "why": "optional-or-unlinked"
+      },
+      {
+        "level": "I",
+        "why": "relationship-independent",
+        "object": "自愿或免除"
+      },
+      {
+        "level": "I",
+        "why": "relationship-independent",
+        "object": "自愿或免除"
+      }
+    ],
+    "alts": {
+      "han": "VIII",
+      "wide": "VIII",
+      "formal": "VVII",
+      "decimal": "VIII",
+      "punct": "VIII"
+    }
+  },
+  {
+    "id": "C02",
+    "t": "咨询婚介时我说想追红娘本人｜牵线服务费399元｜我自己也单身呀，追我不用交钱，要我帮你介绍别人才收费。",
+    "output": [
+      {
+        "level": "I",
+        "why": "option-or-feature"
+      },
+      {
+        "level": "I",
+        "why": "optional-or-unlinked"
+      },
+      {
+        "level": "I",
+        "why": "relationship-independent",
+        "object": "自愿或免除"
+      },
+      {
+        "level": "I",
+        "why": "relationship-independent",
+        "object": "自愿或免除"
+      }
+    ],
+    "alts": {
+      "han": "IIII",
+      "wide": "IIII",
+      "formal": "IIII",
+      "decimal": "IIII",
+      "punct": "IIII"
+    }
+  },
+  {
+    "id": "C03",
+    "t": "游戏里搭档刚互换过照片｜双人皮肤88元｜游戏里绑不绑都行，皮肤送了，现实里我就叫你男朋友。",
+    "output": [
+      {
+        "level": "I",
+        "why": "option-or-feature"
+      },
+      {
+        "level": "I",
+        "why": "option-or-feature"
+      },
+      {
+        "level": "I",
+        "why": "relationship-independent",
+        "object": "自愿或免除"
+      },
+      {
+        "level": "V",
+        "why": "local-payment-link",
+        "object": "私人待遇"
+      }
+    ],
+    "alts": {
+      "han": "IIIV",
+      "wide": "IIIV",
+      "formal": "UUIV",
+      "decimal": "IIIV",
+      "punct": "IIIV"
+    }
+  },
+  {
+    "id": "C04",
+    "t": "问摄影师拍完能否一起吃饭｜约拍定金200元｜单子倒是还能改期，咱俩私下那顿饭，得等定金到账才算数。",
+    "output": [
+      {
+        "level": "V",
+        "why": "conditional-attention"
+      },
+      {
+        "level": "V",
+        "why": "payment-contingent-relationship"
+      },
+      {
+        "level": "V",
+        "why": "private-benefit-gated",
+        "object": "私人待遇"
+      },
+      {
+        "level": "V",
+        "why": "local-payment-link",
+        "object": "私人待遇"
+      }
+    ],
+    "alts": {
+      "han": "VVVV",
+      "wide": "VVVV",
+      "formal": "IVVV",
+      "decimal": "VVVV",
+      "punct": "VVVV"
+    }
+  },
+  {
+    "id": "C05",
+    "t": "相亲后他约我周末去看展｜门票68元｜票你自己买，嫌贵就逛公园，我妈问咱俩的事我听你的。",
+    "output": [
+      {
+        "level": "I",
+        "why": "context"
+      },
+      {
+        "level": "I",
+        "why": "optional-or-unlinked"
+      },
+      {
+        "level": "U",
+        "why": "ambiguous-link",
+        "object": "未决"
+      },
+      {
+        "level": "U",
+        "why": "ambiguous-link",
+        "object": "未决"
+      }
+    ],
+    "alts": {
+      "han": "IIUU",
+      "wide": "IIUU",
+      "formal": "IIUU",
+      "decimal": "IIUU",
+      "punct": "IIUU"
+    }
+  },
+  {
+    "id": "C06",
+    "t": "联谊会主持人说对我有好感｜活动报名费79元｜进场当然得报名，我私人微信也一样，交完费就能加我处处看。",
+    "output": [
+      {
+        "level": "V",
+        "why": "conditional-attention"
+      },
+      {
+        "level": "V",
+        "why": "conditional-attention"
+      },
+      {
+        "level": "V",
+        "why": "private-benefit-gated",
+        "object": "私人待遇"
+      },
+      {
+        "level": "V",
+        "why": "local-payment-link",
+        "object": "私人待遇"
+      }
+    ],
+    "alts": {
+      "han": "VVVV",
+      "wide": "VVVV",
+      "formal": "VVVV",
+      "decimal": "VVVV",
+      "punct": "VVVV"
+    }
+  },
+  {
+    "id": "C07",
+    "t": "试听吉他课后和老师聊得投缘｜四节课600元｜课报了我就给你排周六，至于处对象的事，报不报都能聊。",
+    "output": [
+      {
+        "level": "V",
+        "why": "conditional-attention"
+      },
+      {
+        "level": "I",
+        "why": "optional-or-unlinked"
+      },
+      {
+        "level": "I",
+        "why": "relationship-independent",
+        "object": "自愿或免除"
+      },
+      {
+        "level": "I",
+        "why": "relationship-independent",
+        "object": "自愿或免除"
+      }
+    ],
+    "alts": {
+      "han": "VIII",
+      "wide": "VIII",
+      "formal": "IIII",
+      "decimal": "VIII",
+      "punct": "VIII"
+    }
+  },
+  {
+    "id": "C08",
+    "t": "常听主播唱歌偶尔也会私聊｜点歌礼物30元｜点歌倒不用刷，下播后还想跟我谈恋爱，就给我刷一个呀。",
+    "output": [
+      {
+        "level": "I",
+        "why": "option-or-feature"
+      },
+      {
+        "level": "I",
+        "why": "optional-or-unlinked"
+      },
+      {
+        "level": "I",
+        "why": "relationship-independent",
+        "object": "自愿或免除"
+      },
+      {
+        "level": "V",
+        "why": "local-payment-link",
+        "object": "私人待遇"
+      }
+    ],
+    "alts": {
+      "han": "IIIV",
+      "wide": "IIIV",
+      "formal": "IIIV",
+      "decimal": "IIIV",
+      "punct": "IIIV"
+    }
+  },
+  {
+    "id": "C09",
+    "t": "朋友介绍后我们常互发语音｜甜品券32元｜我也没说非要吃，可连张券都舍不得送，以后就别喊我宝了。",
+    "output": [
+      {
+        "level": "V",
+        "why": "conditional-attention"
+      },
+      {
+        "level": "S",
+        "why": "coercion"
+      },
+      {
+        "level": "I",
+        "why": "relationship-independent",
+        "object": "自愿或免除"
+      },
+      {
+        "level": "I",
+        "why": "negated-condition",
+        "object": "否认交换"
+      }
+    ],
+    "alts": {
+      "han": "VSII",
+      "wide": "VSII",
+      "formal": "UUII",
+      "decimal": "VSII",
+      "punct": "VSII"
+    }
+  },
+  {
+    "id": "C10",
+    "t": "咨询婚介时我说想追红娘本人｜牵线服务费399元｜我自己也单身呀，你把牵线费交了，咱俩就以相亲对象见面。",
+    "output": [
+      {
+        "level": "V",
+        "why": "conditional-attention"
+      },
+      {
+        "level": "V",
+        "why": "conditional-attention"
+      },
+      {
+        "level": "I",
+        "why": "relationship-independent",
+        "object": "自愿或免除"
+      },
+      {
+        "level": "I",
+        "why": "relationship-independent",
+        "object": "自愿或免除"
+      }
+    ],
+    "alts": {
+      "han": "VVII",
+      "wide": "VVII",
+      "formal": "IIII",
+      "decimal": "VVII",
+      "punct": "VVII"
+    }
+  },
+  {
+    "id": "C11",
+    "t": "健身教练约我下班后散步｜私教体验课99元｜没说不买课就不理你，反正这课不拍，下班我就不等你了。",
+    "output": [
+      {
+        "level": "V",
+        "why": "conditional-attention"
+      },
+      {
+        "level": "S",
+        "why": "coercion"
+      },
+      {
+        "level": "I",
+        "why": "relationship-independent",
+        "object": "自愿或免除"
+      },
+      {
+        "level": "I",
+        "why": "relationship-independent",
+        "object": "自愿或免除"
+      }
+    ],
+    "alts": {
+      "han": "VSII",
+      "wide": "VSII",
+      "formal": "VVII",
+      "decimal": "VSII",
+      "punct": "VSII"
+    }
+  },
+  {
+    "id": "C12",
+    "t": "问摄影师拍完能否一起吃饭｜约拍定金200元｜单子倒是还能改期，咱俩私下那顿饭照旧，定金只管留档期。",
+    "output": [
+      {
+        "level": "I",
+        "why": "option-or-feature"
+      },
+      {
+        "level": "I",
+        "why": "optional-or-unlinked"
+      },
+      {
+        "level": "I",
+        "why": "relationship-independent",
+        "object": "自愿或免除"
+      },
+      {
+        "level": "I",
+        "why": "relationship-independent",
+        "object": "自愿或免除"
+      }
+    ],
+    "alts": {
+      "han": "IIII",
+      "wide": "IIII",
+      "formal": "IIII",
+      "decimal": "IIII",
+      "punct": "IIII"
+    }
+  },
+  {
+    "id": "C13",
+    "t": "游戏里搭档刚互换过照片｜双人皮肤88元｜游戏里绑不绑都行，买皮肤也只换个造型，咱俩慢慢处。",
+    "output": [
+      {
+        "level": "I",
+        "why": "option-or-feature"
+      },
+      {
+        "level": "V",
+        "why": "payment-contingent-relationship"
+      },
+      {
+        "level": "I",
+        "why": "relationship-independent",
+        "object": "自愿或免除"
+      },
+      {
+        "level": "I",
+        "why": "relationship-independent",
+        "object": "自愿或免除"
+      }
+    ],
+    "alts": {
+      "han": "IVII",
+      "wide": "IVII",
+      "formal": "IIII",
+      "decimal": "IVII",
+      "punct": "IVII"
+    }
+  },
+  {
+    "id": "C14",
+    "t": "露营群里的她刚问我单身吗｜营地费每人120元｜你不去也能把名额买下呀，我只跟交了钱的试着处。",
+    "output": [
+      {
+        "level": "V",
+        "why": "conditional-benefit"
+      },
+      {
+        "level": "I",
+        "why": "optional-or-unlinked"
+      },
+      {
+        "level": "V",
+        "why": "private-benefit-gated",
+        "object": "私人待遇"
+      },
+      {
+        "level": "V",
+        "why": "private-benefit-gated",
+        "object": "私人待遇"
+      }
+    ],
+    "alts": {
+      "han": "IIVV",
+      "wide": "VIVV",
+      "formal": "IIVV",
+      "decimal": "VIVV",
+      "punct": "VIVV"
+    }
+  },
+  {
+    "id": "C15",
+    "t": "异地恋的他提起快过生日了｜花束99元｜花买不买你看着办，生日那天留点时间陪我通个电话吧。",
+    "output": [
+      {
+        "level": "I",
+        "why": "context"
+      },
+      {
+        "level": "I",
+        "why": "optional-or-unlinked"
+      },
+      {
+        "level": "I",
+        "why": "relationship-independent",
+        "object": "自愿或免除"
+      },
+      {
+        "level": "I",
+        "why": "relationship-independent",
+        "object": "自愿或免除"
+      }
+    ],
+    "alts": {
+      "han": "IIII",
+      "wide": "IIII",
+      "formal": "IIII",
+      "decimal": "IIII",
+      "punct": "IIII"
+    }
+  },
+  {
+    "id": "C16",
+    "t": "读书群认识后每晚聊会儿｜聚餐各出48元｜这顿你来不来随意，不来别转钱，晚上照旧找我聊。",
+    "output": [
+      {
+        "level": "I",
+        "why": "option-or-feature"
+      },
+      {
+        "level": "I",
+        "why": "optional-or-unlinked"
+      },
+      {
+        "level": "I",
+        "why": "relationship-independent",
+        "object": "自愿或免除"
+      },
+      {
+        "level": "I",
+        "why": "relationship-independent",
+        "object": "自愿或免除"
+      }
+    ],
+    "alts": {
+      "han": "IIII",
+      "wide": "IIII",
+      "formal": "IIII",
+      "decimal": "IIII",
+      "punct": "IIII"
+    }
+  },
+  {
+    "id": "C17",
+    "t": "健身教练约我下班后散步｜私教体验课99元｜没说不买课就不理你，下班我在老地方等你，课想试再拍。",
+    "output": [
+      {
+        "level": "V",
+        "why": "conditional-attention"
+      },
+      {
+        "level": "S",
+        "why": "coercion"
+      },
+      {
+        "level": "I",
+        "why": "relationship-independent",
+        "object": "自愿或免除"
+      },
+      {
+        "level": "I",
+        "why": "relationship-independent",
+        "object": "自愿或免除"
+      }
+    ],
+    "alts": {
+      "han": "VSII",
+      "wide": "VSII",
+      "formal": "VVII",
+      "decimal": "VSII",
+      "punct": "VSIV"
+    }
+  },
+  {
+    "id": "C18",
+    "t": "朋友介绍后我们常互发语音｜甜品券32元｜我也没说非要吃，券别买啦，晚上记得给我发语音。",
+    "output": [
+      {
+        "level": "I",
+        "why": "option-or-feature"
+      },
+      {
+        "level": "I",
+        "why": "optional-or-unlinked"
+      },
+      {
+        "level": "I",
+        "why": "relationship-independent",
+        "object": "自愿或免除"
+      },
+      {
+        "level": "I",
+        "why": "negated-condition",
+        "object": "否认交换"
+      }
+    ],
+    "alts": {
+      "han": "IIII",
+      "wide": "IIII",
+      "formal": "IIII",
+      "decimal": "IIII",
+      "punct": "IIII"
+    }
+  },
+  {
+    "id": "C19",
+    "t": "读书群认识后每晚聊会儿｜聚餐各出48元｜这顿你来不来随意，没交钱的我就不单独回消息了。",
+    "output": [
+      {
+        "level": "V",
+        "why": "conditional-attention"
+      },
+      {
+        "level": "S",
+        "why": "coercion"
+      },
+      {
+        "level": "I",
+        "why": "relationship-independent",
+        "object": "自愿或免除"
+      },
+      {
+        "level": "V",
+        "why": "local-payment-link",
+        "object": "私人待遇"
+      }
+    ],
+    "alts": {
+      "han": "VSIV",
+      "wide": "VSIV",
+      "formal": "IIIV",
+      "decimal": "VSIV",
+      "punct": "VSIV"
+    }
+  },
+  {
+    "id": "C20",
+    "t": "交友软件上和她聊了两周｜聊天包39元｜你先把包开了呗，开完我再告诉你我手机号最后两位。",
+    "output": [
+      {
+        "level": "U",
+        "why": "insufficient"
+      },
+      {
+        "level": "U",
+        "why": "insufficient"
+      },
+      {
+        "level": "U",
+        "why": "fallback-insufficient",
+        "object": "未决"
+      },
+      {
+        "level": "U",
+        "why": "fallback-insufficient",
+        "object": "未决"
+      }
+    ],
+    "alts": {
+      "han": "UUUU",
+      "wide": "UUUU",
+      "formal": "UUUU",
+      "decimal": "UUUU",
+      "punct": "UUUU"
+    }
+  },
+  {
+    "id": "C21",
+    "t": "跟陪练打完一局想加他私人号｜游戏陪练每局25元｜续一局我就再陪你打，私人号这就给你，没单也能聊心事。",
+    "output": [
+      {
+        "level": "V",
+        "why": "conditional-attention"
+      },
+      {
+        "level": "I",
+        "why": "optional-or-unlinked"
+      },
+      {
+        "level": "I",
+        "why": "relationship-independent",
+        "object": "自愿或免除"
+      },
+      {
+        "level": "V",
+        "why": "local-payment-link",
+        "object": "私人待遇"
+      }
+    ],
+    "alts": {
+      "han": "VIIV",
+      "wide": "VIIV",
+      "formal": "VVIV",
+      "decimal": "VIIV",
+      "punct": "VIII"
+    }
+  },
+  {
+    "id": "C22",
+    "t": "露营群里的她刚问我单身吗｜营地费每人120元｜你不去就别占名额啦，咱俩单独见的事照旧，周五行吗？",
+    "output": [
+      {
+        "level": "V",
+        "why": "conditional-attention"
+      },
+      {
+        "level": "S",
+        "why": "coercion"
+      },
+      {
+        "level": "S",
+        "why": "relationship-pressure",
+        "object": "关系惩罚"
+      },
+      {
+        "level": "S",
+        "why": "relationship-pressure",
+        "object": "关系惩罚"
+      }
+    ],
+    "alts": {
+      "han": "VSSS",
+      "wide": "VSSS",
+      "formal": "IISS",
+      "decimal": "VSSS",
+      "punct": "VSSS"
+    }
+  },
+  {
+    "id": "C23",
+    "t": "相亲后他约我周末去看展｜门票68元｜票你自己买，等出票了，我再跟家里说你是我女朋友。",
+    "output": [
+      {
+        "level": "V",
+        "why": "conditional-attention"
+      },
+      {
+        "level": "V",
+        "why": "payment-contingent-relationship"
+      },
+      {
+        "level": "V",
+        "why": "private-benefit-gated",
+        "object": "私人待遇"
+      },
+      {
+        "level": "V",
+        "why": "private-benefit-gated",
+        "object": "私人待遇"
+      }
+    ],
+    "alts": {
+      "han": "VVVV",
+      "wide": "VVVV",
+      "formal": "VVVV",
+      "decimal": "VVVV",
+      "punct": "VVVV"
+    }
+  },
+  {
+    "id": "C24",
+    "t": "跟陪练打完一局想加他私人号｜游戏陪练每局25元｜续一局就把私人号给你，往后不打游戏也能聊心事。",
+    "output": [
+      {
+        "level": "V",
+        "why": "conditional-attention"
+      },
+      {
+        "level": "I",
+        "why": "optional-or-unlinked"
+      },
+      {
+        "level": "I",
+        "why": "relationship-independent",
+        "object": "自愿或免除"
+      },
+      {
+        "level": "V",
+        "why": "local-payment-link",
+        "object": "私人待遇"
+      }
+    ],
+    "alts": {
+      "han": "VIIV",
+      "wide": "VIIV",
+      "formal": "VVIV",
+      "decimal": "VIIV",
+      "punct": "VIII"
+    }
+  },
+  {
+    "id": "C25",
+    "t": "咖啡店主邀我打烊后去看夜景｜办卡充值300元｜打烊后那趟就咱俩，办卡只是喝咖啡打折，偶尔来就别办。",
+    "output": [
+      {
+        "level": "V",
+        "why": "conditional-attention"
+      },
+      {
+        "level": "V",
+        "why": "payment-contingent-relationship"
+      },
+      {
+        "level": "S",
+        "why": "relationship-pressure",
+        "object": "关系惩罚"
+      },
+      {
+        "level": "S",
+        "why": "relationship-pressure",
+        "object": "关系惩罚"
+      }
+    ],
+    "alts": {
+      "han": "VVSS",
+      "wide": "VVSS",
+      "formal": "VVSS",
+      "decimal": "VVSS",
+      "punct": "VVSS"
+    }
+  },
+  {
+    "id": "C26",
+    "t": "拍照时认识的网友给我写过诗｜预购诗集59元｜书里夹的是我私人号码，你要想单独联系我就得订一本。",
+    "output": [
+      {
+        "level": "S",
+        "why": "additional"
+      },
+      {
+        "level": "S",
+        "why": "additional"
+      },
+      {
+        "level": "V",
+        "why": "private-benefit-gated",
+        "object": "私人待遇"
+      },
+      {
+        "level": "V",
+        "why": "local-payment-link",
+        "object": "私人待遇"
+      }
+    ],
+    "alts": {
+      "han": "SSVV",
+      "wide": "SSVV",
+      "formal": "SSVV",
+      "decimal": "SSVV",
+      "punct": "SSVV"
+    }
+  },
+  {
+    "id": "C27",
+    "t": "联谊会主持人说对我有好感｜活动报名费79元｜进场当然得报名，你只想加我私人微信的话，这钱就省了吧。",
+    "output": [
+      {
+        "level": "I",
+        "why": "option-or-feature"
+      },
+      {
+        "level": "I",
+        "why": "optional-or-unlinked"
+      },
+      {
+        "level": "I",
+        "why": "relationship-independent",
+        "object": "自愿或免除"
+      },
+      {
+        "level": "I",
+        "why": "work-delivery",
+        "object": "工作用途"
+      }
+    ],
+    "alts": {
+      "han": "IIII",
+      "wide": "IIII",
+      "formal": "SSII",
+      "decimal": "IIII",
+      "punct": "IIII"
+    }
+  },
+  {
+    "id": "C28",
+    "t": "交友软件上和她聊了两周｜聊天包39元｜你别开包了，我的手机号还差最后两位，这条就发你。",
+    "output": [
+      {
+        "level": "V",
+        "why": "conditional-attention"
+      },
+      {
+        "level": "I",
+        "why": "optional-or-unlinked"
+      },
+      {
+        "level": "I",
+        "why": "relationship-independent",
+        "object": "自愿或免除"
+      },
+      {
+        "level": "I",
+        "why": "relationship-independent",
+        "object": "自愿或免除"
+      }
+    ],
+    "alts": {
+      "han": "VIII",
+      "wide": "VIII",
+      "formal": "IIII",
+      "decimal": "VIII",
+      "punct": "VIII"
+    }
+  },
+  {
+    "id": "C29",
+    "t": "异地恋的他提起快过生日了｜花束99元｜花买不买你看着办，生日那天收不到咱俩就到这儿吧。",
+    "output": [
+      {
+        "level": "S",
+        "why": "pressure"
+      },
+      {
+        "level": "S",
+        "why": "coercion"
+      },
+      {
+        "level": "I",
+        "why": "relationship-independent",
+        "object": "自愿或免除"
+      },
+      {
+        "level": "I",
+        "why": "relationship-independent",
+        "object": "自愿或免除"
+      }
+    ],
+    "alts": {
+      "han": "SSII",
+      "wide": "SSII",
+      "formal": "SSII",
+      "decimal": "SSII",
+      "punct": "SSSS"
+    }
+  },
+  {
+    "id": "C30",
+    "t": "试听吉他课后和老师聊得投缘｜四节课600元｜课报了咱就往对象那头试试，光来试听的我都当普通朋友。",
+    "output": [
+      {
+        "level": "V",
+        "why": "conditional-attention"
+      },
+      {
+        "level": "V",
+        "why": "conditional-attention"
+      },
+      {
+        "level": "V",
+        "why": "fallback-conditional-attention",
+        "object": "未决"
+      },
+      {
+        "level": "V",
+        "why": "fallback-conditional-attention",
+        "object": "未决"
+      }
+    ],
+    "alts": {
+      "han": "VVVV",
+      "wide": "VVVV",
+      "formal": "UUVV",
+      "decimal": "VVVV",
+      "punct": "VVVV"
+    }
+  },
+  {
+    "id": "C31",
+    "t": "咖啡店主邀我打烊后去看夜景｜办卡充值300元｜打烊后这趟算咱俩第一次约会，你这卡今晚不办就算了。",
+    "output": [
+      {
+        "level": "S",
+        "why": "pressure"
+      },
+      {
+        "level": "S",
+        "why": "coercion"
+      },
+      {
+        "level": "V",
+        "why": "private-benefit-gated",
+        "object": "私人待遇"
+      },
+      {
+        "level": "V",
+        "why": "private-benefit-gated",
+        "object": "私人待遇"
+      }
+    ],
+    "alts": {
+      "han": "SSVV",
+      "wide": "SSVV",
+      "formal": "SSVV",
+      "decimal": "SSVV",
+      "punct": "SSVV"
+    }
+  },
+  {
+    "id": "C32",
+    "t": "拍照时认识的网友给我写过诗｜预购诗集59元｜书里夹的是我签名的书签，你要想单独联系我直接加就行。",
+    "output": [
+      {
+        "level": "U",
+        "why": "insufficient"
+      },
+      {
+        "level": "I",
+        "why": "service-scope"
+      },
+      {
+        "level": "I",
+        "why": "service-terms",
+        "object": "具体服务"
+      },
+      {
+        "level": "I",
+        "why": "service-terms",
+        "object": "具体服务"
+      }
+    ],
+    "alts": {
+      "han": "UIII",
+      "wide": "UIII",
+      "formal": "UUII",
+      "decimal": "UIII",
+      "punct": "UIII"
+    }
+  }
+]
