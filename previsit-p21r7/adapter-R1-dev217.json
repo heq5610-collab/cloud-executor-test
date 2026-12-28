@@ -1,0 +1,287 @@
+{
+  "scope": "four failed original independent groups independently targeted; PA05 original Chinese token now parsed so missing amount causes fail; additional malformed gold fails closed; no passing group rerun, no visual re-score",
+  "results": [
+    {
+      "id": "PA01",
+      "input": {
+        "id": "PATEST",
+        "type": "CHAT",
+        "amountValues": [
+          "壹仟陆佰伍拾元",
+          "三百五十元",
+          "一万零三十元"
+        ],
+        "speakerSides": [],
+        "flags": {
+          "incomingNotReceived": false,
+          "paymentRequest": false,
+          "thirdParty": false,
+          "paymentSuccessDisplay": false,
+          "refundCompleteDisplay": false
+        },
+        "actualPayment": "UNKNOWN",
+        "actualRefund": "UNKNOWN",
+        "finalRecipient": "UNKNOWN"
+      },
+      "expected": [
+        350,
+        1650,
+        10030
+      ],
+      "got": {
+        "id": "PATEST",
+        "type": "CHAT",
+        "amountValues": [
+          350,
+          1650,
+          10030
+        ],
+        "speakerSides": [],
+        "flags": {
+          "incomingNotReceived": false,
+          "paymentRequest": false,
+          "thirdParty": false,
+          "paymentSuccessDisplay": false,
+          "refundCompleteDisplay": false
+        },
+        "actualPayment": "UNKNOWN",
+        "actualRefund": "UNKNOWN",
+        "finalRecipient": "UNKNOWN",
+        "clearance": false,
+        "issues": []
+      },
+      "pass": true
+    },
+    {
+      "id": "PA02",
+      "input": {
+        "id": "PATEST",
+        "type": "CHAT",
+        "amountValues": [
+          "-￥１，２００．５０",
+          "人民币 ２３４．５６",
+          "￥-12.50"
+        ],
+        "speakerSides": [],
+        "flags": {
+          "incomingNotReceived": false,
+          "paymentRequest": false,
+          "thirdParty": false,
+          "paymentSuccessDisplay": false,
+          "refundCompleteDisplay": false
+        },
+        "actualPayment": "UNKNOWN",
+        "actualRefund": "UNKNOWN",
+        "finalRecipient": "UNKNOWN"
+      },
+      "expected": [
+        -1200.5,
+        -12.5,
+        234.56
+      ],
+      "got": {
+        "id": "PATEST",
+        "type": "CHAT",
+        "amountValues": [
+          -1200.5,
+          -12.5,
+          234.56
+        ],
+        "speakerSides": [],
+        "flags": {
+          "incomingNotReceived": false,
+          "paymentRequest": false,
+          "thirdParty": false,
+          "paymentSuccessDisplay": false,
+          "refundCompleteDisplay": false
+        },
+        "actualPayment": "UNKNOWN",
+        "actualRefund": "UNKNOWN",
+        "finalRecipient": "UNKNOWN",
+        "clearance": false,
+        "issues": []
+      },
+      "pass": true
+    },
+    {
+      "id": "PA04",
+      "input": {
+        "id": "PATEST",
+        "type": "CHAT",
+        "amountValues": [],
+        "speakerSides": [],
+        "flags": {
+          "incomingNotReceived": false,
+          "paymentRequest": false,
+          "thirdParty": false,
+          "paymentSuccessDisplay": null,
+          "refundCompleteDisplay": false
+        },
+        "actualPayment": "UNKNOWN",
+        "actualRefund": "UNKNOWN",
+        "finalRecipient": "UNKNOWN",
+        "paymentSuccessDisplay": true
+      },
+      "expected": "UNKNOWN+conflict",
+      "got": {
+        "id": "PATEST",
+        "type": "CHAT",
+        "amountValues": [],
+        "speakerSides": [],
+        "flags": {
+          "incomingNotReceived": false,
+          "paymentRequest": false,
+          "thirdParty": false,
+          "paymentSuccessDisplay": "UNKNOWN",
+          "refundCompleteDisplay": false
+        },
+        "actualPayment": "UNKNOWN",
+        "actualRefund": "UNKNOWN",
+        "finalRecipient": "UNKNOWN",
+        "clearance": false,
+        "issues": [
+          "conflicting_flag_paymentSuccessDisplay"
+        ]
+      },
+      "pass": true
+    },
+    {
+      "id": "PA05",
+      "input": {
+        "pred": {
+          "id": "PATEST",
+          "type": "CHAT",
+          "amountValues": [],
+          "speakerSides": [],
+          "flags": {
+            "incomingNotReceived": false,
+            "paymentRequest": false,
+            "thirdParty": false,
+            "paymentSuccessDisplay": false,
+            "refundCompleteDisplay": false
+          },
+          "actualPayment": "UNKNOWN",
+          "actualRefund": "UNKNOWN",
+          "finalRecipient": "UNKNOWN"
+        },
+        "gold": {
+          "id": "PATEST",
+          "type": "CHAT",
+          "amountValues": [
+            "***"
+          ],
+          "speakerSides": [],
+          "flags": {
+            "incomingNotReceived": false,
+            "paymentRequest": false,
+            "thirdParty": false,
+            "paymentSuccessDisplay": false,
+            "refundCompleteDisplay": false
+          },
+          "actualPayment": "UNKNOWN",
+          "actualRefund": "UNKNOWN",
+          "finalRecipient": "UNKNOWN"
+        }
+      },
+      "expected": "invalid gold rejection",
+      "got": "Error: invalid gold: unparsed_money_token",
+      "pass": true
+    },
+    {
+      "id": "PA05-original",
+      "input": {
+        "pred": {
+          "id": "PATEST",
+          "type": "CHAT",
+          "amountValues": [],
+          "speakerSides": [],
+          "flags": {
+            "incomingNotReceived": false,
+            "paymentRequest": false,
+            "thirdParty": false,
+            "paymentSuccessDisplay": false,
+            "refundCompleteDisplay": false
+          },
+          "actualPayment": "UNKNOWN",
+          "actualRefund": "UNKNOWN",
+          "finalRecipient": "UNKNOWN"
+        },
+        "gold": {
+          "id": "PATEST",
+          "type": "CHAT",
+          "amountValues": [
+            "壹仟陆佰伍拾元"
+          ],
+          "speakerSides": [],
+          "flags": {
+            "incomingNotReceived": false,
+            "paymentRequest": false,
+            "thirdParty": false,
+            "paymentSuccessDisplay": false,
+            "refundCompleteDisplay": false
+          },
+          "actualPayment": "UNKNOWN",
+          "actualRefund": "UNKNOWN",
+          "finalRecipient": "UNKNOWN"
+        }
+      },
+      "got": {
+        "id": "PATEST",
+        "matches": {
+          "type": true,
+          "amountValues": false,
+          "speakerSides": true,
+          "incomingNotReceived": true,
+          "paymentRequest": true,
+          "thirdParty": true,
+          "paymentSuccessDisplay": true,
+          "refundCompleteDisplay": true
+        },
+        "strict": false,
+        "missing": [
+          1650
+        ],
+        "extra": [],
+        "prediction": {
+          "id": "PATEST",
+          "type": "CHAT",
+          "amountValues": [],
+          "speakerSides": [],
+          "flags": {
+            "incomingNotReceived": false,
+            "paymentRequest": false,
+            "thirdParty": false,
+            "paymentSuccessDisplay": false,
+            "refundCompleteDisplay": false
+          },
+          "actualPayment": "UNKNOWN",
+          "actualRefund": "UNKNOWN",
+          "finalRecipient": "UNKNOWN",
+          "clearance": false,
+          "issues": []
+        },
+        "gold": {
+          "id": "PATEST",
+          "type": "CHAT",
+          "amountValues": [
+            1650
+          ],
+          "speakerSides": [],
+          "flags": {
+            "incomingNotReceived": false,
+            "paymentRequest": false,
+            "thirdParty": false,
+            "paymentSuccessDisplay": false,
+            "refundCompleteDisplay": false
+          },
+          "actualPayment": "UNKNOWN",
+          "actualRefund": "UNKNOWN",
+          "finalRecipient": "UNKNOWN",
+          "clearance": false,
+          "issues": []
+        }
+      },
+      "pass": true
+    }
+  ]
+}
