@@ -1,0 +1,62 @@
+{
+  "stage": "PRESEAL_CONTENT_AUDIT",
+  "prior_seal": "bbc68660a7aeea8f02fb2bfab84f1d93ad0df0ba3359956774c39ea7b1a989a8",
+  "checks": [
+    [
+      "既有封存",
+      "PASS_INHERITED"
+    ],
+    [
+      "本轮用户品牌确认",
+      "PASS_ATTESTATION_ONLY"
+    ],
+    [
+      "root/企业子体/审计子体权限抽取",
+      "PASS_42_42_EQUAL_54_33_63"
+    ],
+    [
+      "公开图像比较",
+      "PASS_VISUAL_OBSERVATION_ONLY"
+    ],
+    [
+      "工商历史",
+      "UNKNOWN"
+    ],
+    [
+      "真实商户",
+      "UNKNOWN"
+    ],
+    [
+      "交易凭证",
+      "NONE_VISIBLE"
+    ],
+    [
+      "原始私密材料写入",
+      "NO"
+    ],
+    [
+      "新盲测",
+      "NOT_RUN"
+    ],
+    [
+      "母版修改",
+      "NO"
+    ]
+  ],
+  "workflow_precheck": "旧19工作流已审计，分支/路径不匹配；所有本轮提交带[skip ci]；最终运行数待回读",
+  "subagents": [
+    "sweet_corporate",
+    "sweet_merchant",
+    "osint_audit"
+  ],
+  "corrections": [
+    "同360ID异主体、目录MD5、许可为既有线索；新增字段/额外来源",
+    "缓存显示日期不作为法律变更日期",
+    "苹果内购与安卓甜丸分离",
+    "投诉人声称有附件不等于可核验原件",
+    "技术关联非共同控制"
+  ],
+  "real_case_count": 1,
+  "new_real_transactions": 0,
+  "permitted_operation": "只增加证据目录"
+}
