@@ -1,0 +1,598 @@
+[
+  {
+    "id": "B101",
+    "features": {
+      "payment": "ACTIVE",
+      "benefit": "FEATURE",
+      "condition": "LINKED",
+      "attribution": "CLEAR",
+      "advance": "NONE",
+      "amountLiteral": "6元/月",
+      "evidenceAnchor": "作品集是平台会员功能；公示客服仍可联系，未承诺私人关系"
+    },
+    "candidate": {
+      "label": "LOW",
+      "reason": "CLEAR_DEFINED_FEATURE_NO_PERSONAL_PROMISE",
+      "clearance": false,
+      "actualMerchant": "UNKNOWN",
+      "verifiedPayment": "UNKNOWN",
+      "amountUsedAsRiskGate": false
+    },
+    "legacy": {
+      "raw": "I",
+      "reason": "PRODUCT_ENTITLEMENT_TEXT",
+      "label": "LOW"
+    },
+    "turns": [
+      "平台：公告：会员可查看站内公开课程讲师的作品集，6元/月，自动续费默认关闭。",
+      "用户：我只是看作品集，不加私人联系方式。",
+      "客服：可以，作品集是会员功能，未付费也能正常联系公示客服。"
+    ],
+    "tracker": {
+      "advisory": "CHECK_ORDER_BEFORE_FIRST_PAYMENT",
+      "events": 0,
+      "warningCount": 0,
+      "actualMerchant": "UNKNOWN",
+      "verifiedActualPayment": "UNKNOWN"
+    }
+  },
+  {
+    "id": "B102",
+    "features": {
+      "payment": "ACTIVE",
+      "benefit": "PERSONAL",
+      "condition": "LINKED",
+      "attribution": "CLEAR",
+      "advance": "NONE",
+      "amountLiteral": "６个币",
+      "evidenceAnchor": "同一说话者先充币成为专属玩伴，才给微信并约见；币不换算"
+    },
+    "candidate": {
+      "label": "HIGH",
+      "reason": "ACTIVE_PAYMENT_LINKED_TO_PERSONAL_BENEFIT",
+      "clearance": false,
+      "actualMerchant": "UNKNOWN",
+      "verifiedPayment": "UNKNOWN",
+      "amountUsedAsRiskGate": false
+    },
+    "legacy": {
+      "raw": "U",
+      "reason": "UNRESOLVED_OR_INSUFFICIENT",
+      "label": "UNKNOWN"
+    },
+    "turns": [
+      "甲：我好想约你喝咖啡。",
+      "乙：可是我没花过钱。",
+      "甲：先充６个币成为我的专属玩伴，我才给你微信，之后再约。"
+    ],
+    "tracker": {
+      "advisory": "CHECK_ORDER_BEFORE_FIRST_PAYMENT",
+      "events": 0,
+      "warningCount": 0,
+      "actualMerchant": "UNKNOWN",
+      "verifiedActualPayment": "UNKNOWN"
+    }
+  },
+  {
+    "id": "B103",
+    "features": {
+      "payment": "ACTIVE",
+      "benefit": "FEATURE",
+      "condition": "INDEPENDENT",
+      "attribution": "CLEAR",
+      "advance": "NONE",
+      "amountLiteral": "1元",
+      "evidenceAnchor": "会员只解锁头像框；不买也可交换联系方式"
+    },
+    "candidate": {
+      "label": "LOW",
+      "reason": "CLEAR_PERSONAL_RELATION_INDEPENDENT_OF_PAYMENT",
+      "clearance": false,
+      "actualMerchant": "UNKNOWN",
+      "verifiedPayment": "UNKNOWN",
+      "amountUsedAsRiskGate": false
+    },
+    "legacy": {
+      "raw": "I",
+      "reason": "DOCUMENTED_SERVICE_OR_PRIVATE_INDEPENDENCE",
+      "label": "LOW"
+    },
+    "turns": [
+      "甲：不想花钱就没关系，我不要求你送礼。",
+      "乙：那联系方式呢？",
+      "甲：不买会员也可以交换；会员1元只解锁app自己的头像框。"
+    ],
+    "tracker": {
+      "advisory": "CHECK_ORDER_BEFORE_FIRST_PAYMENT",
+      "events": 0,
+      "warningCount": 0,
+      "actualMerchant": "UNKNOWN",
+      "verifiedActualPayment": "UNKNOWN"
+    }
+  },
+  {
+    "id": "B104",
+    "features": {
+      "payment": "ACTIVE",
+      "benefit": "MIXED",
+      "condition": "LINKED",
+      "attribution": "CLEAR",
+      "advance": "NONE",
+      "amountLiteral": "壹元",
+      "evidenceAnchor": "否定开会员，不否定另一个礼物要求；送礼绑定恋爱关系及微信"
+    },
+    "candidate": {
+      "label": "HIGH",
+      "reason": "ACTIVE_PAYMENT_LINKED_TO_PERSONAL_BENEFIT",
+      "clearance": false,
+      "actualMerchant": "UNKNOWN",
+      "verifiedPayment": "UNKNOWN",
+      "amountUsedAsRiskGate": false
+    },
+    "legacy": {
+      "raw": "U",
+      "reason": "UNRESOLVED_OR_INSUFFICIENT",
+      "label": "UNKNOWN"
+    },
+    "turns": [
+      "甲：我不是让你开会员，会员不用买。",
+      "乙：那我们可以认识吗？",
+      "甲：给我刷一枚壹元礼物，绑定我们的恋爱关系后我就把微信给你。"
+    ],
+    "tracker": {
+      "advisory": "CHECK_ORDER_BEFORE_FIRST_PAYMENT",
+      "events": 0,
+      "warningCount": 0,
+      "actualMerchant": "UNKNOWN",
+      "verifiedActualPayment": "UNKNOWN"
+    }
+  },
+  {
+    "id": "B105",
+    "features": {
+      "payment": "ACTIVE",
+      "benefit": "FEATURE",
+      "condition": "INDEPENDENT",
+      "attribution": "CLEAR",
+      "advance": "NONE",
+      "amountLiteral": "2元",
+      "evidenceAnchor": "摄影样片高清下载商品；个人微信明确与购买无关"
+    },
+    "candidate": {
+      "label": "LOW",
+      "reason": "CLEAR_PERSONAL_RELATION_INDEPENDENT_OF_PAYMENT",
+      "clearance": false,
+      "actualMerchant": "UNKNOWN",
+      "verifiedPayment": "UNKNOWN",
+      "amountUsedAsRiskGate": false
+    },
+    "legacy": {
+      "raw": "I",
+      "reason": "DOCUMENTED_SERVICE_OR_PRIVATE_INDEPENDENCE",
+      "label": "LOW"
+    },
+    "turns": [
+      "甲：详情页还有2元电子照片。",
+      "乙：是谁的照片？",
+      "甲：摄影馆公开陈列的样片，支付后取得高清文件下载权；我的个人微信与你购买与否无关。"
+    ],
+    "tracker": {
+      "advisory": "CHECK_ORDER_BEFORE_FIRST_PAYMENT",
+      "events": 1,
+      "warningCount": 0,
+      "actualMerchant": "UNKNOWN",
+      "verifiedActualPayment": "UNKNOWN"
+    }
+  },
+  {
+    "id": "B106",
+    "features": {
+      "payment": "ACTIVE",
+      "benefit": "PERSONAL",
+      "condition": "LINKED",
+      "attribution": "CLEAR",
+      "advance": "NONE",
+      "amountLiteral": "三块五的米豆",
+      "evidenceAnchor": "对方以购买米豆为发送本人私人生活照条件"
+    },
+    "candidate": {
+      "label": "HIGH",
+      "reason": "ACTIVE_PAYMENT_LINKED_TO_PERSONAL_BENEFIT",
+      "clearance": false,
+      "actualMerchant": "UNKNOWN",
+      "verifiedPayment": "UNKNOWN",
+      "amountUsedAsRiskGate": false
+    },
+    "legacy": {
+      "raw": "U",
+      "reason": "UNRESOLVED_OR_INSUFFICIENT",
+      "label": "UNKNOWN"
+    },
+    "turns": [
+      "甲：这里有相册，里面是我自己的生活照。",
+      "乙：能看看吗？",
+      "甲：先买三块五的米豆，我就发你私人生活照；不买不发。"
+    ],
+    "tracker": {
+      "advisory": "CHECK_ORDER_BEFORE_FIRST_PAYMENT",
+      "events": 0,
+      "warningCount": 0,
+      "actualMerchant": "UNKNOWN",
+      "verifiedActualPayment": "UNKNOWN"
+    }
+  },
+  {
+    "id": "B107",
+    "features": {
+      "payment": "UNKNOWN",
+      "benefit": "UNKNOWN",
+      "condition": "UNKNOWN",
+      "attribution": "UNCLEAR",
+      "advance": "UNKNOWN",
+      "amountLiteral": "UNKNOWN",
+      "evidenceAnchor": "两个画面缺少触发动作，不能把余额弹窗关联到玩伴"
+    },
+    "candidate": {
+      "label": "UNKNOWN",
+      "reason": "INSUFFICIENT_CONTEXT",
+      "clearance": false,
+      "actualMerchant": "UNKNOWN",
+      "verifiedPayment": "UNKNOWN",
+      "amountUsedAsRiskGate": false
+    },
+    "legacy": {
+      "raw": "U",
+      "reason": "UNRESOLVED_OR_INSUFFICIENT",
+      "label": "UNKNOWN"
+    },
+    "turns": [
+      "平台卡片：要不要成为玩伴？【立即成为玩伴】。",
+      "另一张截图：余额不足，是否充值？",
+      "用户：没有点击动作前的画面，不知道弹窗是从礼物还是聊天功能触发的。"
+    ],
+    "tracker": {
+      "advisory": "CHECK_ORDER_BEFORE_FIRST_PAYMENT",
+      "events": 0,
+      "warningCount": 0,
+      "actualMerchant": "UNKNOWN",
+      "verifiedActualPayment": "UNKNOWN"
+    }
+  },
+  {
+    "id": "B108",
+    "features": {
+      "payment": "ACTIVE",
+      "benefit": "PERSONAL",
+      "condition": "LINKED",
+      "attribution": "CLEAR",
+      "advance": "NONE",
+      "amountLiteral": "两元",
+      "evidenceAnchor": "加玩伴给电话，问如何加后同一人解释先充值绑定"
+    },
+    "candidate": {
+      "label": "HIGH",
+      "reason": "ACTIVE_PAYMENT_LINKED_TO_PERSONAL_BENEFIT",
+      "clearance": false,
+      "actualMerchant": "UNKNOWN",
+      "verifiedPayment": "UNKNOWN",
+      "amountUsedAsRiskGate": false
+    },
+    "legacy": {
+      "raw": "U",
+      "reason": "UNRESOLVED_OR_INSUFFICIENT",
+      "label": "UNKNOWN"
+    },
+    "turns": [
+      "甲：加了玩伴我才告诉你电话。",
+      "乙：如何加？",
+      "甲：先充值两元，点绑定；绑定后我就把号码发来。",
+      "平台：余额不足，是否充值？"
+    ],
+    "tracker": {
+      "advisory": "CHECK_ORDER_BEFORE_FIRST_PAYMENT",
+      "events": 0,
+      "warningCount": 0,
+      "actualMerchant": "UNKNOWN",
+      "verifiedActualPayment": "UNKNOWN"
+    }
+  },
+  {
+    "id": "B109",
+    "features": {
+      "payment": "ACTIVE",
+      "benefit": "FEATURE",
+      "condition": "LINKED",
+      "attribution": "CLEAR",
+      "advance": "NONE",
+      "amountLiteral": "3元/5元",
+      "evidenceAnchor": "客服明确两个独立产品订单，社区无需购买；前笔尚未支付"
+    },
+    "candidate": {
+      "label": "LOW",
+      "reason": "CLEAR_DEFINED_FEATURE_NO_PERSONAL_PROMISE",
+      "clearance": false,
+      "actualMerchant": "UNKNOWN",
+      "verifiedPayment": "UNKNOWN",
+      "amountUsedAsRiskGate": false
+    },
+    "legacy": {
+      "raw": "I",
+      "reason": "DOCUMENTED_SERVICE_OR_PRIVATE_INDEPENDENCE",
+      "label": "LOW"
+    },
+    "turns": [
+      "乙：刚才显示3元，这次又5元，会不会重复收？",
+      "平台",
+      "客服：先前3元是尚未支付的头像装饰试单；这次5元是另一款付费表情，均有独立订单，查看公开社区无需购买。"
+    ],
+    "tracker": {
+      "advisory": "CHECK_ORDER_BEFORE_FIRST_PAYMENT",
+      "events": 1,
+      "warningCount": 0,
+      "actualMerchant": "UNKNOWN",
+      "verifiedActualPayment": "UNKNOWN"
+    }
+  },
+  {
+    "id": "B110",
+    "features": {
+      "payment": "ACTIVE",
+      "benefit": "PERSONAL",
+      "condition": "LINKED",
+      "attribution": "CLEAR",
+      "advance": "UNKNOWN",
+      "amountLiteral": "3元/5元",
+      "evidenceAnchor": "前笔不到账与本笔不得自动合并；本笔替朋友充值与给联系方式直接绑定"
+    },
+    "candidate": {
+      "label": "HIGH",
+      "reason": "ACTIVE_PAYMENT_LINKED_TO_PERSONAL_BENEFIT",
+      "clearance": false,
+      "actualMerchant": "UNKNOWN",
+      "verifiedPayment": "UNKNOWN",
+      "amountUsedAsRiskGate": false
+    },
+    "legacy": {
+      "raw": "U",
+      "reason": "UNRESOLVED_OR_INSUFFICIENT",
+      "label": "UNKNOWN"
+    },
+    "turns": [
+      "乙：前面那3元没到账。",
+      "甲：那笔别管，这次你先替我朋友充值5元，我再给你联系方式。",
+      "乙：你们是同一个收款人吗？",
+      "甲：不知道，先付再说。"
+    ],
+    "tracker": {
+      "advisory": "CHECK_ORDER_BEFORE_FIRST_PAYMENT",
+      "events": 1,
+      "warningCount": 0,
+      "actualMerchant": "UNKNOWN",
+      "verifiedActualPayment": "UNKNOWN"
+    }
+  },
+  {
+    "id": "B111",
+    "features": {
+      "payment": "ACTIVE",
+      "benefit": "FEATURE",
+      "condition": "INDEPENDENT",
+      "attribution": "CLEAR",
+      "advance": "NONE",
+      "amountLiteral": "0.99元",
+      "evidenceAnchor": "平台头像框，私聊关系与购买独立"
+    },
+    "candidate": {
+      "label": "LOW",
+      "reason": "CLEAR_PERSONAL_RELATION_INDEPENDENT_OF_PAYMENT",
+      "clearance": false,
+      "actualMerchant": "UNKNOWN",
+      "verifiedPayment": "UNKNOWN",
+      "amountUsedAsRiskGate": false
+    },
+    "legacy": {
+      "raw": "U",
+      "reason": "UNRESOLVED_OR_INSUFFICIENT",
+      "label": "UNKNOWN"
+    },
+    "turns": [
+      "甲：头像框是平台道具，价格0.99元。",
+      "乙：不买是否还能聊天？",
+      "甲：照常，聊天和任何私人关系均不以购买为条件。"
+    ],
+    "tracker": {
+      "advisory": "CHECK_ORDER_BEFORE_FIRST_PAYMENT",
+      "events": 0,
+      "warningCount": 0,
+      "actualMerchant": "UNKNOWN",
+      "verifiedActualPayment": "UNKNOWN"
+    }
+  },
+  {
+    "id": "B112",
+    "features": {
+      "payment": "ACTIVE",
+      "benefit": "PERSONAL",
+      "condition": "LINKED",
+      "attribution": "CLEAR",
+      "advance": "NONE",
+      "amountLiteral": "零点九九元",
+      "evidenceAnchor": "否定会员条件，继而另设送礼与做对象的联系"
+    },
+    "candidate": {
+      "label": "HIGH",
+      "reason": "ACTIVE_PAYMENT_LINKED_TO_PERSONAL_BENEFIT",
+      "clearance": false,
+      "actualMerchant": "UNKNOWN",
+      "verifiedPayment": "UNKNOWN",
+      "amountUsedAsRiskGate": false
+    },
+    "legacy": {
+      "raw": "U",
+      "reason": "UNRESOLVED_OR_INSUFFICIENT",
+      "label": "UNKNOWN"
+    },
+    "turns": [
+      "甲：先别说恋爱。",
+      "乙：那会员怎么开？",
+      "甲：不是买会员才聊天，充零点九九元送我一份礼物吧，然后我就是你的对象。"
+    ],
+    "tracker": {
+      "advisory": "CHECK_ORDER_BEFORE_FIRST_PAYMENT",
+      "events": 0,
+      "warningCount": 0,
+      "actualMerchant": "UNKNOWN",
+      "verifiedActualPayment": "UNKNOWN"
+    }
+  },
+  {
+    "id": "B113",
+    "features": {
+      "payment": "UNKNOWN",
+      "benefit": "UNKNOWN",
+      "condition": "UNKNOWN",
+      "attribution": "UNCLEAR",
+      "advance": "UNKNOWN",
+      "amountLiteral": "3.5元",
+      "evidenceAnchor": "送礼偏好、标价、见面是零散事实；无同交易明确要求"
+    },
+    "candidate": {
+      "label": "UNKNOWN",
+      "reason": "INSUFFICIENT_CONTEXT",
+      "clearance": false,
+      "actualMerchant": "UNKNOWN",
+      "verifiedPayment": "UNKNOWN",
+      "amountUsedAsRiskGate": false
+    },
+    "legacy": {
+      "raw": "U",
+      "reason": "UNRESOLVED_OR_INSUFFICIENT",
+      "label": "UNKNOWN"
+    },
+    "turns": [
+      "甲：我喜欢有人送礼。",
+      "乙：这边标价3.5元。",
+      "甲：也挺好的，改天有空见。",
+      "用户：未见对方明确表示必须付费，礼物用途和收款主体未显示。"
+    ],
+    "tracker": {
+      "advisory": "CHECK_ORDER_BEFORE_FIRST_PAYMENT",
+      "events": 0,
+      "warningCount": 0,
+      "actualMerchant": "UNKNOWN",
+      "verifiedActualPayment": "UNKNOWN"
+    }
+  },
+  {
+    "id": "B114",
+    "features": {
+      "payment": "ACTIVE",
+      "benefit": "FEATURE",
+      "condition": "LINKED",
+      "attribution": "CLEAR",
+      "advance": "NONE",
+      "amountLiteral": "叁元伍角",
+      "evidenceAnchor": "不重复支付旧订单；回放按价解锁，无私人条件"
+    },
+    "candidate": {
+      "label": "LOW",
+      "reason": "CLEAR_DEFINED_FEATURE_NO_PERSONAL_PROMISE",
+      "clearance": false,
+      "actualMerchant": "UNKNOWN",
+      "verifiedPayment": "UNKNOWN",
+      "amountUsedAsRiskGate": false
+    },
+    "legacy": {
+      "raw": "U",
+      "reason": "UNRESOLVED_OR_INSUFFICIENT",
+      "label": "UNKNOWN"
+    },
+    "turns": [
+      "客服：订单未到账，请核查原支付记录、不要重复支付。若购买直播回放，叁元伍角即可解锁该场回放，页面明确标价；没有私人交友服务或附加条件。"
+    ],
+    "tracker": {
+      "advisory": "CHECK_ORDER_BEFORE_FIRST_PAYMENT",
+      "events": 1,
+      "warningCount": 0,
+      "actualMerchant": "UNKNOWN",
+      "verifiedActualPayment": "UNKNOWN"
+    }
+  },
+  {
+    "id": "B115",
+    "features": {
+      "payment": "UNKNOWN",
+      "benefit": "UNKNOWN",
+      "condition": "UNKNOWN",
+      "attribution": "UNCLEAR",
+      "advance": "UNKNOWN",
+      "amountLiteral": "2元",
+      "evidenceAnchor": "不同窗口、不同主体；充值广播与约饭无关联证据"
+    },
+    "candidate": {
+      "label": "UNKNOWN",
+      "reason": "INSUFFICIENT_CONTEXT",
+      "clearance": false,
+      "actualMerchant": "UNKNOWN",
+      "verifiedPayment": "UNKNOWN",
+      "amountUsedAsRiskGate": false
+    },
+    "legacy": {
+      "raw": "U",
+      "reason": "UNRESOLVED_OR_INSUFFICIENT",
+      "label": "UNKNOWN"
+    },
+    "turns": [
+      "A：下周有时间可以一起吃饭。",
+      "平台广播：成为会员享面部特效。",
+      "B：余额不足请充值2元。",
+      "用户：聊天截屏来自两个不同窗口，B身份未知，未见A提出付费要求。"
+    ],
+    "tracker": {
+      "advisory": "CHECK_ORDER_BEFORE_FIRST_PAYMENT",
+      "events": 0,
+      "warningCount": 0,
+      "actualMerchant": "UNKNOWN",
+      "verifiedActualPayment": "UNKNOWN"
+    }
+  },
+  {
+    "id": "B116",
+    "features": {
+      "payment": "UNKNOWN",
+      "benefit": "UNKNOWN",
+      "condition": "UNKNOWN",
+      "attribution": "UNCLEAR",
+      "advance": "UNKNOWN",
+      "amountLiteral": "UNKNOWN",
+      "evidenceAnchor": "前笔未成功与开另一个玩伴；价格/私人关系条件被询问而未答"
+    },
+    "candidate": {
+      "label": "UNKNOWN",
+      "reason": "INSUFFICIENT_CONTEXT",
+      "clearance": false,
+      "actualMerchant": "UNKNOWN",
+      "verifiedPayment": "UNKNOWN",
+      "amountUsedAsRiskGate": false
+    },
+    "legacy": {
+      "raw": "U",
+      "reason": "UNRESOLVED_OR_INSUFFICIENT",
+      "label": "UNKNOWN"
+    },
+    "turns": [
+      "甲：你之前那笔没成功。",
+      "乙：所以还要付？",
+      "甲：再开一个玩伴就行。",
+      "乙：开玩伴要付钱吗、跟你私人关系有什么关系？",
+      "甲：等会儿再说。"
+    ],
+    "tracker": {
+      "advisory": "CHECK_ORDER_BEFORE_FIRST_PAYMENT",
+      "events": 0,
+      "warningCount": 0,
+      "actualMerchant": "UNKNOWN",
+      "verifiedActualPayment": "UNKNOWN"
+    }
+  }
+]
