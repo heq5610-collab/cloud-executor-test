@@ -1,0 +1,20 @@
+{
+  "project": "天眼·反诈 V0.3",
+  "completed": "P20",
+  "date": "2026-12-28",
+  "status": "RESEARCH_ONLY_DOUBLE_DROP_FAILED",
+  "repository": "heq5610-collab/cloud-executor-test",
+  "branch": "research/previsit-p20-20261228",
+  "baseP19": "9ea27727db27f3df33cc65a7f884c4fb9c182a0a",
+  "recoveredHead": "71bdaa2c167975ac5acdbcdbf57cdf10cb1d5ce4",
+  "resumeInstruction": "从branch最新实际seal20和HEAD恢复，校对全部SHA-256。不得修改P20原冻结预测、标签、规则；旧无盐key源档仍UNKNOWN，承诺唯一预映像确认。新加盐16题工程复验和56原合成测试分别统计。不要重复已完成研究。",
+  "nextRecommended": "P21真实付款前会话/交易条件结构化专项；暂不开始。先定义说话者/消息时序/否定对象/服务范围/私人利益/条件方向/资金流向/合同与支付主体字段，保留UNKNOWN，建立解释输出及采集规范。优先已有合法、脱敏真实付款前截图录屏与正常对照，取得授权再实际抽帧试听；真实聊天不足明确0，不用合成冒充。新合成只用于小量工程边界，不做无止境关键词或盲测。必要时使用CSPRNG加盐或独立受控答案保存，预测先持久化回读，再揭盲。修复多轮直接回退问题后才独立验证。",
+  "open": [
+    "A11/A12/B05新增风险漏报、B27普通服务误警和A24否定对象错误；解析路线为研究而非简单关键词修补。",
+    "甜丸四公司工商变更、会员合同主体、商户号、支付凭证、代收及资金归属、苏湘粤备案官方历史、真实近期付款仍UNKNOWN。",
+    "不得主动访问嫌疑网站、扫描、注册、转账、联系、公开私人信息、不新增费用、不改母版或手机入口、不影响其他任务；不恢复Q01。"
+  ],
+  "deploy": false,
+  "realPrivateBlind": 0,
+  "readback": "读取本分支最后一次seal20；最终提交的实际哈希以GitHub读取为准（不能自指）。"
+}
