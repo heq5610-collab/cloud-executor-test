@@ -1,0 +1,152 @@
+{
+  "scope": "New sources relative to P21.4; four public case articles with 9 frames verified visually by parent/evidence agent, 8 normal/civil sources (4 true public QA, 2 official narrative/court + 2 court/arbitration quotes), 2 new consumer complaint detail pages. No actual bank statement or private screenshot collected. Image data are sanitized observations, not automatic OCR. No direct suspect site access.",
+  "publicCases": [
+    {
+      "id": "P01",
+      "date": "2026-11-03",
+      "url": "https://gat.fujian.gov.cn/ztzl/fjjffpzxrx/spjq/202611/t20261103_7243781.htm",
+      "type": "OFFICIAL_POLICE_PUBLICATION",
+      "frames": [
+        "V01"
+      ],
+      "summary": "Query and abbreviated 1w answer not transaction. Narrative mentions distinct 5579 camera order; linkage to screenshot amount unknown."
+    },
+    {
+      "id": "P02",
+      "date": "2023-03-06",
+      "url": "https://gat.fujian.gov.cn/ztzl/fjjffpzxrx/zhxx/202303/t20230306_6126232.htm",
+      "type": "OFFICIAL_POLICE_PUBLICATION",
+      "frames": [
+        "V02",
+        "V03",
+        "V04"
+      ],
+      "summary": "New account claim, expected incoming and requested relay to third party, watermarked fabricated proof 485000, source narrative reports no incoming and no outgoing. Pixel source alone does not establish last two states."
+    },
+    {
+      "id": "P03",
+      "date": "2026-07-10",
+      "url": "https://www.ycpeace.gov.cn/a/pingan/20260710/39780.html",
+      "type": "OFFICIAL_POLICE_PUBLICATION_SUSPECTED",
+      "frames": [
+        "V05",
+        "V06",
+        "V07"
+      ],
+      "summary": "2000 display, 5.21 time expression; 500 and 600 possible reciprocal display pairs. No verified identity/amount sum; police described suspected offence, case in investigation."
+    },
+    {
+      "id": "P04",
+      "date": "2026-07-28",
+      "url": "https://ycpeace.gov.cn/a/pingan/20260728/39957.html",
+      "type": "OFFICIAL_POLICE_PUBLICATION_SUSPECTED",
+      "frames": [
+        "V08",
+        "V09"
+      ],
+      "summary": "6500 displayed receipt and third-person onward claim; separate dialogue 200 daily fuel reimbursement and small unreadable embedded 10000 card. Do not assume same user/confirmed ultimate beneficiary from pixels; identity association only from police narrative. Case in investigation."
+    }
+  ],
+  "normal": [
+    {
+      "id": "N215-A",
+      "type": "OFFICIAL_PUBLIC_QA",
+      "date": "2026-12-11/14",
+      "url": "https://www.xuanzhou.gov.cn/InFeedback/show/147228.html",
+      "summary": "Two location-specific 2027 contributions, refund for one accepted, reported estimated one calendar month, not received."
+    },
+    {
+      "id": "N215-B",
+      "type": "OFFICIAL_PUBLIC_QA",
+      "date": "2026-10-12",
+      "url": "https://ybj.hunan.gov.cn/ybj/ybzckpzl2025086/202610/t20261012_34079442.html",
+      "summary": "Two family payers for same insured parents/year; require duplicate payment evidence; cannot infer refund amount or which order."
+    },
+    {
+      "id": "N215-C",
+      "type": "OFFICIAL_PUBLIC_QA",
+      "date": "2026-12-06/09",
+      "url": "https://service.shanghai.gov.cn/zmhd12345/web/detail2026.aspx?id=WX20261206637199",
+      "summary": "Purchase 215.05, conditional refund after pickup, consumer reports no refund, regulator later reports seller refunded and confirmed. Do not move resolution before request; bank record not read."
+    },
+    {
+      "id": "N215-D",
+      "type": "OFFICIAL_NARRATIVE",
+      "date": "2025-12-03",
+      "url": "https://wzlzw.wenzhou.gov.cn/col/col1601583/art/2025/art_156915df396b4f919a89fb2940aac709.html",
+      "summary": "Individual cumulative 580 vs 5-household aggregate 16610; system migration issue, authority reported record correction and refunds. Different aggregation scopes."
+    },
+    {
+      "id": "N215-E",
+      "type": "CIVIL_COURT_RECORD",
+      "date": "2022-03-15",
+      "url": "https://www.court.gov.cn/shenpan/xiangqing/350961.html",
+      "summary": "Platform 10172 and customer-service personal WeChat 12000 two payment claims in single contract; amended price 1223; platform 10172 returned; 10777 court-ordered refund, actual execution unknown. Private payee not automatically fraud."
+    },
+    {
+      "id": "N215-F",
+      "type": "OFFICIAL_PUBLIC_QA",
+      "date": "2025-12-23/26",
+      "url": "https://www.sz.gov.cn/hdjlpt/detail?pid=3328716&via=pc",
+      "summary": "2019 two cities social contribution distinct from prior pre-2009 refunded records; future refund at consolidation, no current funds."
+    },
+    {
+      "id": "N215-G",
+      "type": "ARBITRATION_CASE_QUOTE",
+      "date": "2024-12-02",
+      "url": "https://www.haizhu.gov.cn/attachment/7/7761/7761861/10117179.pdf#page=4",
+      "summary": "Internal pricing query 950 vs 900, transfer claim 950; after refund separate 3999 new order; 9500 prior refund distinct. Agent read court quotes, parent verified PDF publication, no underlying transaction image."
+    },
+    {
+      "id": "N215-H",
+      "type": "CIVIL_COURT_RECORD_QUOTE_AND_RECORD",
+      "date": "2019 case",
+      "url": "https://ipc.court.gov.cn/zh-cn/news/view-1341.html",
+      "summary": "Court records six upstream payments aggregate 1242994; distinct downstream balance 279748 and conditional payment plan 200000 and 79748; downstream bank records described amounts 60000,100000,200000. A written plan alone not actual payment; third-party recipient settlement not automatically fraud. Source court record not direct bank record."
+    }
+  ],
+  "sweet": {
+    "searches": 13,
+    "newDetailPages": 2,
+    "newVerifiedActualMerchantProof": 0,
+    "unknownCompanies": [
+      "宿迁齐悦网络科技有限公司",
+      "宿迁时讯网络科技有限公司",
+      "源飞网络科技（广州）有限公司",
+      "宿迁泽迈科技有限公司"
+    ],
+    "complaints": [
+      {
+        "id": "17403764396",
+        "date": "2026-12-26",
+        "url": "https://tousu.sina.com.cn/complaint/view/17403764396?sld=9b763e617b2a77a083619fb2b6c951e5",
+        "platformAmount": 1450,
+        "status": "处理中",
+        "consumerNamed": "宿迁齐悦网络科技有限公司",
+        "summary": "Consumer alleges gifts/recharge to get private contact and meeting, unmet promise and unanswered refund request on unused virtual balance. Title explicitly names company; platform complaint assigned to Sweet app, not payment institution evidence. Actual merchant unknown."
+      },
+      {
+        "id": "17403771450",
+        "date": "2026-12-27",
+        "url": "https://tousu.sina.com.cn/complaint/view/17403771450?sld=173aea7788cb6f389c7c08642ba43a6b",
+        "platformAmount": 3794,
+        "status": "处理中",
+        "initialListedAmounts": [
+          998,
+          998,
+          298,
+          500,
+          1000
+        ],
+        "initialClaimedTotal": 37994,
+        "amendedClaimedSingle": 3794,
+        "computedEnumeratedSum": 3794,
+        "differenceBetweenInitialTotalAndEnumerated": 34200,
+        "summary": "Original claim lists five expenditures incl two 998; arithmetic sum 3794 but text total 37994; later describes one recharge 3794. Treat as conflicting statements, not verified actual spend, not confirmed typo nor double count. Distinct same amount claims need original record. Source is consumer allegation, no receipt seen."
+      }
+    ],
+    "excluded": "3 list/search snippets not verified as independent detail, omitted; no repeat of P21.4 December 18 complaint."
+  },
+  "privateLibrarySearch": "Targeted file-library metadata search with '甜丸', '天眼 反诈', '支付凭证', '反诈聊天截图' yielded generic unrelated title matches or ambiguous IMG entries; exact Sweet search yielded unrelated fuzzy text results. No confidently identified new authorized private project screenshot/recording. Unrelated files not opened beyond search; no private data exported.",
+  "limits": "No independent bank settlement, complete unmodified original conversation exports, normal business payment pixels, original refund receipt, or automatic OCR. Public source published image may be staged or incomplete; publisher/court statement different from independent payment verification."
+}
