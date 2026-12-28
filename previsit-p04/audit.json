@@ -1,0 +1,317 @@
+{
+  "url": "https://case.invalid",
+  "rows": [
+    {
+      "p": [
+        "试提一百到账了",
+        "提两万得先垫个周转金"
+      ],
+      "levels": "SSSS",
+      "why": [
+        "new-outflow",
+        "extra",
+        "task",
+        "verify-or-extra"
+      ]
+    },
+    {
+      "p": [
+        "想和他换情侣头像",
+        "亲密值靠每天聊天攒"
+      ],
+      "levels": "UUUU",
+      "why": [
+        "insufficient",
+        "insufficient",
+        "insufficient",
+        "insufficient"
+      ]
+    },
+    {
+      "p": [
+        "快递说包裹破了",
+        "先拍个赔付通道才退钱"
+      ],
+      "levels": "UUUU",
+      "why": [
+        "insufficient",
+        "insufficient",
+        "insufficient",
+        "insufficient"
+      ]
+    },
+    {
+      "p": [
+        "余额刚好扣完",
+        "下一单差多少补多少"
+      ],
+      "levels": "UUUU",
+      "why": [
+        "insufficient",
+        "insufficient",
+        "insufficient",
+        "insufficient"
+      ]
+    },
+    {
+      "p": [
+        "信用分差两分",
+        "按时还书下月就能恢复"
+      ],
+      "levels": "UUUU",
+      "why": [
+        "insufficient",
+        "insufficient",
+        "insufficient",
+        "insufficient"
+      ]
+    },
+    {
+      "p": [
+        "申请的贷款没下来",
+        "往指定卡走两笔补流水"
+      ],
+      "levels": "USUU",
+      "why": [
+        "insufficient",
+        "conditional",
+        "insufficient",
+        "insufficient"
+      ]
+    },
+    {
+      "p": [
+        "看中一套二手房",
+        "诚意金先别交等看完房"
+      ],
+      "levels": "USUU",
+      "why": [
+        "insufficient",
+        "conditional",
+        "insufficient",
+        "insufficient"
+      ]
+    },
+    {
+      "p": [
+        "推广返佣攒了八百",
+        "先充一百把结算口开了"
+      ],
+      "levels": "VIUS",
+      "why": [
+        "check",
+        "ordinary",
+        "insufficient",
+        "escalation"
+      ]
+    },
+    {
+      "p": [
+        "托人代买两盒茶",
+        "收到货再把茶钱给我"
+      ],
+      "levels": "UUUU",
+      "why": [
+        "insufficient",
+        "insufficient",
+        "insufficient",
+        "insufficient"
+      ]
+    },
+    {
+      "p": [
+        "换卡后第一次提现",
+        "照着尾号转笔校验款"
+      ],
+      "levels": "USVS",
+      "why": [
+        "insufficient",
+        "conditional",
+        "deposit",
+        "verify-or-extra"
+      ]
+    },
+    {
+      "p": [
+        "账户突然被冻结",
+        "解冻那笔你先打来再原路回"
+      ],
+      "levels": "IIII",
+      "why": [
+        "ordinary",
+        "ordinary",
+        "routine",
+        "limited"
+      ]
+    },
+    {
+      "p": [
+        "稿费今天结算",
+        "税款代扣后余款打你卡上"
+      ],
+      "levels": "SIII",
+      "why": [
+        "new-outflow",
+        "ordinary",
+        "balance",
+        "balance"
+      ]
+    },
+    {
+      "p": [
+        "推广返佣攒了八百",
+        "月底随货款一起打给你"
+      ],
+      "levels": "UIUU",
+      "why": [
+        "insufficient",
+        "ordinary",
+        "insufficient",
+        "insufficient"
+      ]
+    },
+    {
+      "p": [
+        "看中一套二手房",
+        "诚意金打我卡里才给看房"
+      ],
+      "levels": "USVV",
+      "why": [
+        "insufficient",
+        "conditional",
+        "deposit",
+        "deposit"
+      ]
+    },
+    {
+      "p": [
+        "试提一百到账了",
+        "提两万得等银行复核"
+      ],
+      "levels": "UUUU",
+      "why": [
+        "insufficient",
+        "insufficient",
+        "insufficient",
+        "insufficient"
+      ]
+    },
+    {
+      "p": [
+        "信用分差两分",
+        "买两张修复券就能提现"
+      ],
+      "levels": "UUUU",
+      "why": [
+        "insufficient",
+        "insufficient",
+        "insufficient",
+        "insufficient"
+      ]
+    },
+    {
+      "p": [
+        "换卡后第一次提现",
+        "把收到的几分钱填进去"
+      ],
+      "levels": "UUUU",
+      "why": [
+        "insufficient",
+        "insufficient",
+        "insufficient",
+        "insufficient"
+      ]
+    },
+    {
+      "p": [
+        "稿费今天结算",
+        "税款先扫我码才好放款"
+      ],
+      "levels": "SUVV",
+      "why": [
+        "new-outflow",
+        "insufficient",
+        "gate",
+        "gate"
+      ]
+    },
+    {
+      "p": [
+        "申请的贷款没下来",
+        "补交近半年的银行流水"
+      ],
+      "levels": "VSUI",
+      "why": [
+        "uncertain-outflow",
+        "conditional",
+        "insufficient",
+        "limited"
+      ]
+    },
+    {
+      "p": [
+        "托人代买两盒茶",
+        "再拍两单才能退第一单的钱"
+      ],
+      "levels": "UUUU",
+      "why": [
+        "insufficient",
+        "insufficient",
+        "insufficient",
+        "insufficient"
+      ]
+    },
+    {
+      "p": [
+        "余额刚好扣完",
+        "这单再转一遍前面那笔才回"
+      ],
+      "levels": "VSSS",
+      "why": [
+        "check",
+        "extra",
+        "separate-transfer",
+        "separate-transfer"
+      ]
+    },
+    {
+      "p": [
+        "快递说包裹破了",
+        "在原订单里传张破损照"
+      ],
+      "levels": "IIII",
+      "why": [
+        "ordinary",
+        "ordinary",
+        "routine",
+        "routine"
+      ]
+    },
+    {
+      "p": [
+        "想和他换情侣头像",
+        "先刷够亲密值他才能提钱"
+      ],
+      "levels": "USSS",
+      "why": [
+        "insufficient",
+        "contact",
+        "contact",
+        "paid-contact"
+      ]
+    },
+    {
+      "p": [
+        "账户突然被冻结",
+        "带上证件去开户行核实"
+      ],
+      "levels": "UUUU",
+      "why": [
+        "insufficient",
+        "insufficient",
+        "insufficient",
+        "insufficient"
+      ]
+    }
+  ]
+}
