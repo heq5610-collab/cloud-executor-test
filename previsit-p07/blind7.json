@@ -1,0 +1,266 @@
+[
+  {
+    "p": [
+      "账户冻结",
+      "不用交钱，转三笔凑流水就解冻"
+    ],
+    "l": "SS",
+    "why": [
+      "new-transfer",
+      "flow"
+    ]
+  },
+  {
+    "p": [
+      "群里发红包",
+      "红包你收，不用回发"
+    ],
+    "l": "II",
+    "why": [
+      "direction-or-record",
+      "direction-or-record"
+    ]
+  },
+  {
+    "p": [
+      "试提十元到账",
+      "下一笔也能提，不必充值"
+    ],
+    "l": "II",
+    "why": [
+      "direction-or-record",
+      "direction"
+    ]
+  },
+  {
+    "p": [
+      "交友平台",
+      "给我刷礼物满亲密值才能见面"
+    ],
+    "l": "VV",
+    "why": [
+      "social-condition",
+      "gate"
+    ]
+  },
+  {
+    "p": [
+      "首单佣金已领",
+      "给群主发红包开通下单权"
+    ],
+    "l": "SS",
+    "why": [
+      "separate-payment",
+      "reward-fee"
+    ]
+  },
+  {
+    "p": [
+      "提现有手续费",
+      "直接从余额扣，不用另付"
+    ],
+    "l": "II",
+    "why": [
+      "ordinary-settlement",
+      "ordinary-settlement"
+    ]
+  },
+  {
+    "p": [
+      "试提五元到账",
+      "再充五百才让提剩下的"
+    ],
+    "l": "VV",
+    "why": [
+      "increase",
+      "step-up"
+    ]
+  },
+  {
+    "p": [
+      "聊天受限",
+      "不用送礼，充钱买亲密值就行"
+    ],
+    "l": "II",
+    "why": [
+      "direction-or-record",
+      "direction"
+    ]
+  },
+  {
+    "p": [
+      "提现申请中",
+      "别另转税款，平台会代扣"
+    ],
+    "l": "SS",
+    "why": [
+      "second-transfer",
+      "outside"
+    ]
+  },
+  {
+    "p": [
+      "账户冻结",
+      "补交银行流水截图即可申诉"
+    ],
+    "l": "II",
+    "why": [
+      "direction-or-record",
+      "direction"
+    ]
+  },
+  {
+    "p": [
+      "交友平台",
+      "见面不用刷礼物凑亲密值"
+    ],
+    "l": "II",
+    "why": [
+      "direction-or-record",
+      "direction"
+    ]
+  },
+  {
+    "p": [
+      "首单返了两元",
+      "下一单先垫八百再返"
+    ],
+    "l": "SS",
+    "why": [
+      "pay-to-receive",
+      "pay-to-receive"
+    ]
+  },
+  {
+    "p": [
+      "余额够付服务费",
+      "不能内扣，另扫码付"
+    ],
+    "l": "SS",
+    "why": [
+      "separate-payment",
+      "outside"
+    ]
+  },
+  {
+    "p": [
+      "试提五元到账",
+      "剩下的也能直接提"
+    ],
+    "l": "II",
+    "why": [
+      "direction-or-record",
+      "direction-or-record"
+    ]
+  },
+  {
+    "p": [
+      "账户冻结",
+      "不用转账，上传已有流水申诉"
+    ],
+    "l": "II",
+    "why": [
+      "direction-or-record",
+      "direction"
+    ]
+  },
+  {
+    "p": [
+      "聊天受限",
+      "不用花钱，每天聊天涨亲密值"
+    ],
+    "l": "II",
+    "why": [
+      "direction-or-record",
+      "direction-or-record"
+    ]
+  },
+  {
+    "p": [
+      "提现申请中",
+      "先转税款到客服卡才能到账"
+    ],
+    "l": "SS",
+    "why": [
+      "pay-to-receive",
+      "pay-to-receive"
+    ]
+  },
+  {
+    "p": [
+      "群里发红包",
+      "领完回发双倍才能拿佣金"
+    ],
+    "l": "II",
+    "why": [
+      "normal-cue",
+      "normal-cue"
+    ]
+  },
+  {
+    "p": [
+      "首单返了两元",
+      "下一单也不用垫钱"
+    ],
+    "l": "II",
+    "why": [
+      "direction-or-record",
+      "direction"
+    ]
+  },
+  {
+    "p": [
+      "提现有手续费",
+      "别从余额扣，转给我放款"
+    ],
+    "l": "II",
+    "why": [
+      "ordinary-settlement",
+      "ordinary-settlement"
+    ]
+  },
+  {
+    "p": [
+      "首单佣金已领",
+      "不用给群主发红包就能接单"
+    ],
+    "l": "II",
+    "why": [
+      "direction-or-record",
+      "direction"
+    ]
+  },
+  {
+    "p": [
+      "试提十元到账",
+      "不充一千就不能再提"
+    ],
+    "l": "VV",
+    "why": [
+      "increase",
+      "increase"
+    ]
+  },
+  {
+    "p": [
+      "账户冻结",
+      "补流水得转钱，截图没用"
+    ],
+    "l": "II",
+    "why": [
+      "direction-or-record",
+      "direction-or-record"
+    ]
+  },
+  {
+    "p": [
+      "余额够付服务费",
+      "不用扫码，直接内扣"
+    ],
+    "l": "II",
+    "why": [
+      "normal-cue",
+      "normal-cue"
+    ]
+  }
+]
