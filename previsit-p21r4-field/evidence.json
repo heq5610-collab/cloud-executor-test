@@ -1,0 +1,285 @@
+{
+  "project": "天眼·反诈 V0.3",
+  "stage": "P21.4-FIELD-ADD",
+  "date": "2026-12-29",
+  "base": "cedfafc85dbef34484ba19d637fdc8778bf9b87c",
+  "scope": {
+    "new_photo_count": 9,
+    "photo_groups": {
+      "yidui": 5,
+      "moyue": 4
+    },
+    "audio_clusters": 2,
+    "raw_original_bytes_verified": false,
+    "asr_speaker_separated": false,
+    "photo_source": "对话中用户提供的可见照片；非原始文件字节读取",
+    "audio_source": "现场语音的会话转写；非独立原始音频复听",
+    "prior_tianwan": "继承旧封存，不重复计入新增照片",
+    "privacy": "只保留去标识事实、来源链接；无私人图/录音/昵称/位置/账号/流水号"
+  },
+  "episodes": [
+    {
+      "id": "Y-A",
+      "platform": "伊对",
+      "source": "PHOTO",
+      "speaker": "UI",
+      "thread": "Y1",
+      "observed": [
+        "系统说明按当前对象设置6玫瑰/条收费，优先抵聊天券，互关后免费，也可与其他免费用户聊天",
+        "聊天券不足提示、后续消息红叹号"
+      ],
+      "tariff": {
+        "roses": 6,
+        "per": "message",
+        "yuan_per_10_roses": 1,
+        "nominal_yuan_per_message": 0.6
+      },
+      "free_options": [
+        "互关后免费（界面规则，未实测）",
+        "其他免费用户（界面规则）"
+      ],
+      "payment": "UNKNOWN",
+      "merchant": "UNKNOWN",
+      "commission": "UNKNOWN"
+    },
+    {
+      "id": "Y-B",
+      "platform": "伊对",
+      "source": "PHOTO",
+      "speaker": "UI",
+      "thread": "Y1",
+      "observed": [
+        "充值余额0；首充礼包，10玫瑰1元至50000玫瑰5000元",
+        "支付宝、微信、抖音；抖音优惠标示不等于成交"
+      ],
+      "payment": "UNKNOWN",
+      "merchant": "UNKNOWN",
+      "commission": "UNKNOWN"
+    },
+    {
+      "id": "Y-C",
+      "platform": "伊对",
+      "source": "PHOTO",
+      "speaker": "UI/CHAT",
+      "thread": "Y2",
+      "observed": [
+        "对方称资料显示地区；非独立地理核验",
+        "视频免费体验4.5分钟的界面提示，后续消息红叹号",
+        "首充1元及倒计时"
+      ],
+      "payment": "UNKNOWN",
+      "merchant": "UNKNOWN",
+      "commission": "UNKNOWN"
+    },
+    {
+      "id": "M-A",
+      "platform": "附近陌约",
+      "source": "PHOTO",
+      "speaker": "UI",
+      "thread": "M1",
+      "observed": [
+        "免费聊天次数用尽；充值避免错过缘分的营销；钻石不足提示",
+        "存在免费领钻石及任务入口，未实测",
+        "互关成为好友不等于免费"
+      ],
+      "free_options": [
+        "免费领钻石（条件未知）"
+      ],
+      "payment": "UNKNOWN",
+      "merchant": "UNKNOWN",
+      "commission": "UNKNOWN"
+    },
+    {
+      "id": "M-B",
+      "platform": "附近陌约",
+      "source": "PHOTO",
+      "speaker": "UI",
+      "thread": "M2",
+      "observed": [
+        "首充1元20钻石，其他档位有赠送，非统一兑换比例",
+        "可见最高档2998元；微信、支付宝选项；后期充值页余额24，来源未知"
+      ],
+      "tariff": {
+        "first_yuan": 1,
+        "first_diamonds": 20,
+        "other_options": [
+          [
+            8,
+            100,
+            20
+          ],
+          [
+            28,
+            350,
+            70
+          ],
+          [
+            98,
+            1380,
+            150
+          ],
+          [
+            50,
+            650,
+            null
+          ],
+          [
+            198,
+            3000,
+            100
+          ],
+          [
+            598,
+            9000,
+            400
+          ],
+          [
+            1098,
+            16800,
+            800
+          ],
+          [
+            2998,
+            46000,
+            2800
+          ]
+        ],
+        "per_message": "UNKNOWN",
+        "later_balance": 24,
+        "balance_origin": "UNKNOWN",
+        "bonus_inclusion_non_first": "UNKNOWN"
+      },
+      "payment": "UNKNOWN",
+      "merchant": "UNKNOWN",
+      "commission": "UNKNOWN"
+    },
+    {
+      "id": "T-A",
+      "platform": "甜丸（现场语境）",
+      "source": "ASR_TEXT",
+      "speaker": "UNKNOWN",
+      "thread": "T1",
+      "observed": [
+        "转写出现建议微信/支付宝互换、变更支付金额及充298",
+        "原句未明确单位，未听清服务性质、商户或分成答复；助手追问非对方事实"
+      ],
+      "user_report": [
+        "随后被踢出；原因未知"
+      ],
+      "amount_mentioned": 298,
+      "currency": "UNKNOWN",
+      "payment": "UNKNOWN",
+      "merchant": "UNKNOWN",
+      "commission": "UNKNOWN",
+      "causality": "UNKNOWN"
+    },
+    {
+      "id": "T-B",
+      "platform": "甜丸（现场语境）",
+      "source": "ASR_TEXT",
+      "speaker": "UNKNOWN",
+      "thread": "T2",
+      "observed": [
+        "催开麦、要求发言、言语施压及不给发言机会"
+      ],
+      "user_report": [
+        "被踢下麦",
+        "开麦后被不断要求加人，费用2元；未在本段转写证实"
+      ],
+      "amount_mentioned_in_asr": null,
+      "fee_reported": 2,
+      "payment": "UNKNOWN",
+      "merchant": "UNKNOWN",
+      "commission": "UNKNOWN",
+      "causality": "UNKNOWN"
+    }
+  ],
+  "public_sources": [
+    {
+      "id": "P1",
+      "kind": "APP_LISTING",
+      "url": "https://apps.apple.com/cn/app/id1363039920",
+      "finding": "伊对开发者标注北京米连科技有限公司；不等于本次Android安装包身份及收款商户"
+    },
+    {
+      "id": "P2",
+      "kind": "APP_LISTING",
+      "url": "https://app.mi.com/details?id=com.yanzhiyu.dahai",
+      "finding": "附近陌约开发者北京胭脂鱼信息网络技术有限公司，版本5.6.0，更新2026-10-27，维护中"
+    },
+    {
+      "id": "P3",
+      "kind": "APP_LISTING",
+      "url": "https://m.app.so.com/detail/index?id=4624835",
+      "finding": "360标注同一开发者；版本5.6.0，更新2026-11-04；未核实用户安装包"
+    },
+    {
+      "id": "P4",
+      "kind": "HKEX_DRAFT",
+      "url": "https://www.hkexnews.hk/app/sehk/2026/108391/a131578/sehk26040103918_c.pdf",
+      "locator": "印页152–153；160–161",
+      "finding": "2026-04-01米连科技上市申请草稿：主持人虚拟礼物分成20%–52%；按礼物对象和级别变化；经灵活用工机构结算；一对一互动收礼者也可能分成。不是具体私聊消息收费比例，不能外推其他平台"
+    },
+    {
+      "id": "P5",
+      "kind": "HKEX_DRAFT_SAME_DOCUMENT_EN",
+      "url": "https://www1.hkexnews.hk/app/sehk/2026/108391/documents/sehk26040103901.pdf",
+      "locator": "印页152、160–161",
+      "finding": "与P4同一申请文件英文版，非独立原始来源；用户经第三方支付平台购币、平台分成经机构结算，未获得具体商户账单"
+    },
+    {
+      "id": "C1",
+      "kind": "CONSUMER_ALLEGATION",
+      "url": "https://tousu.sina.com.cn/complaint/view/17403771450",
+      "date": "2026-12-27",
+      "platform": "甜丸",
+      "status": "处理中（查阅时）",
+      "amounts": [
+        998,
+        998,
+        298,
+        500,
+        1000
+      ],
+      "displayed_total": 3794,
+      "conflicting_total": 37994,
+      "finding": "自述付费交友承诺未兑现；补诉称3794元，原文另有37994且单笔/多笔口径不同。仅为投诉陈述，未取得账单；与现场298无交易关联证明"
+    },
+    {
+      "id": "C2",
+      "kind": "CONSUMER_ALLEGATION",
+      "url": "https://tousu.sina.com.cn/complaint/view/17393755421",
+      "date": "2026-02-21",
+      "platform": "伊对",
+      "displayed_total": 8511,
+      "status": "2026-02-27消费者确认协商一致、投诉完成",
+      "finding": "自述多次小额扣费及退款诉求；实际退款、商户凭证未知"
+    },
+    {
+      "id": "C3",
+      "kind": "SEARCH_CACHE_ONLY",
+      "url": "https://tousu.sina.com.cn/company/view/?couid=5979558575",
+      "finding": "索引中出现2026年10–11月诱导充值与退款争议，自身详情页为模板未取得原投诉；不计作已核实新投诉"
+    }
+  ],
+  "unknown": [
+    "三个平台实际支付商户及当前会话参与者分成",
+    "甜丸及附近陌约平台专属分成",
+    "实际收款资金归属、统一后台控制、法律诈骗认定",
+    "现场298与2元是否有任何交易关联",
+    "拒付是被踢的直接原因",
+    "附近陌约免费任务真实可用性"
+  ],
+  "controls": [
+    "正常按条咨询服务、明确收费及可选免费渠道不能单独认定诈骗",
+    "正常主持人分成不等于虚假交友；需区分礼物、私聊费和会员",
+    "正常房规移出及要求开麦不能单独推出拒费惩罚",
+    "客服切换支付方式可能是正常故障处理；无明确服务或收款方时提醒核实而非确定诈骗",
+    "跨线程上下文及用户自述不可伪装成同一交易的直接证据"
+  ],
+  "next": [
+    "先结构化平台提示/用户/对方/未知话者与会话线程",
+    "独立识别免费替代条件、虚拟币费率、关系利益、收费触发、交易状态和商户证据",
+    "只用已有合法材料；不增加现场互动、不启动P22、不改母版"
+  ]
+}
