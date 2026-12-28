@@ -1,0 +1,148 @@
+{
+  "stage": "天眼·反诈 V0.3-P21.5",
+  "status": "PARTIAL_RESEARCH_ONLY",
+  "date": "2026-12-28 Asia/Shanghai",
+  "baseCommit": "1f9ef45aecf5d38674bd653b88bfe120968d24a2",
+  "preSealCommit": "f0247040444d173938c04216a1ecc387176b69a7",
+  "entries": [
+    {
+      "path": "previsit-p21r5/protocol215.json",
+      "sha256": "6fbe2c511cb3a3695219653431f2b14a34e3bdb7f54d301c76418248f8d485a9",
+      "bytes": 2206,
+      "blob": "4d424e3a9504118e79407f08c304d9981d01a07e",
+      "readPass": true
+    },
+    {
+      "path": "previsit-p21r5/blind-commitment215.json",
+      "sha256": "a0f99f75047225a48dfe8e6c5ead7a02e90145a624d66561a9da9cead287686c",
+      "bytes": 450,
+      "blob": "9ee65c722fa2ce6a59249d31017d475474055d51",
+      "readPass": true
+    },
+    {
+      "path": "previsit-p21r5/track215.cjs",
+      "sha256": "6b22359a6c9bffb453271d4f7bc7f98ad802c918ecc8ecdafcd1e7f98dbfea54",
+      "bytes": 9683,
+      "blob": "ab9a5c9aecdb8c840ada2264dfeca4575093f0ed",
+      "readPass": true
+    },
+    {
+      "path": "previsit-p21r5/parse215.cjs",
+      "sha256": "5581634a5518cdfc81e03be06b508270bd2537b3fa134b504499b584b385a3e7",
+      "bytes": 10020,
+      "blob": "b6ecca868df42a8d2a8ab1b496d1850515abc83a",
+      "readPass": true
+    },
+    {
+      "path": "previsit-p21r5/blind-reveal215.json",
+      "sha256": "d83710b68c37d3a40011ce6a6e1300692f6c325589021ecd11d6a56d86d9c000",
+      "bytes": 2642,
+      "blob": "892f358aa3cb3f84a0d61dd76604a3c74d5a751f",
+      "readPass": true
+    },
+    {
+      "path": "previsit-p21r5/blind-results215.json",
+      "sha256": "b9cf49b7d7e5de5b47dc5304efbc65f3873baae837e63ae9b866167020e19625",
+      "bytes": 36199,
+      "blob": "91688fb287b6992582735dcb40e694e0c48af17a",
+      "readPass": true
+    },
+    {
+      "path": "previsit-p21r5/parse215r1.cjs",
+      "sha256": "709b5c468769e4997ec51a49d8b42a2c53aa08bc18bc1992dd7844e5f4ffcfb6",
+      "bytes": 10896,
+      "blob": "96406e7db402fa240f761631bd520185448fd030",
+      "readPass": true
+    },
+    {
+      "path": "previsit-p21r5/visual215.cjs",
+      "sha256": "cec8d548b155f7dcbc865e31b873a87b20a40e5d33dcdd18af3b09be273c03e4",
+      "bytes": 3658,
+      "blob": "4b9ae01691179dc941b38e4667ec1cca5778ec91",
+      "readPass": true
+    },
+    {
+      "path": "previsit-p21r5/visual215r1.cjs",
+      "sha256": "a90b586753bbfd8d0264d1b47fe9a8d0170a2701630b1e4cc4bf02eef9ab599e",
+      "bytes": 3729,
+      "blob": "8f56bbd01a7661785140c1e5002563ae3bfcbc24",
+      "readPass": true
+    },
+    {
+      "path": "previsit-p21r5/visual-input215.json",
+      "sha256": "8cf17aba8f172fe7bae137c4b1e4809358b6c1eb25f0dc5962ba5cd52bf11b80",
+      "bytes": 8462,
+      "blob": "1c566a78c3528e69850a70f9885848be2775b2b3",
+      "readPass": true
+    },
+    {
+      "path": "previsit-p21r5/visual215r2.cjs",
+      "sha256": "224615d8e6576f3d37d005bf82e238fe5c30ddb3f50456d8eda95b435b01b7ee",
+      "bytes": 4070,
+      "blob": "59aaabdf4998b5dc0e6540902d12ea96dac5307c",
+      "readPass": true
+    },
+    {
+      "path": "previsit-p21r5/evidence215.json",
+      "sha256": "ea9b1ca245031760aa7c0563eb23d9ba46fbc03317a1307f51bac4c17adbfe39",
+      "bytes": 8200,
+      "blob": "dd98d62c19dff5f379a2a81799790292ad535963",
+      "readPass": true
+    },
+    {
+      "path": "previsit-p21r5/visual-results215.json",
+      "sha256": "29b86a0154e24d5c7eae52c0f350aa580633dc09cf6abc643dbc90d2d20c51cd",
+      "bytes": 20657,
+      "blob": "b1f44f5006147218780fc2525b211d7aed165173",
+      "readPass": true
+    },
+    {
+      "path": "previsit-p21r5/source-text215.json",
+      "sha256": "11d70050d1e1a2a738c0b5787e85373e026d871773111c7bf1d38286a014404f",
+      "bytes": 17534,
+      "blob": "312fce5f3d4b3f486443335fc3f5d093db54b2ad",
+      "readPass": true
+    },
+    {
+      "path": "previsit-p21r5/r1-regression215.json",
+      "sha256": "68dea34999560b7571ad91e7769663f066f337c75aa796b8c4ad6ce185fd2504",
+      "bytes": 20493,
+      "blob": "8275daf05a2802b90ede06fa75dfa0e132ded0bb",
+      "readPass": true
+    },
+    {
+      "path": "previsit-p21r5/audit215.json",
+      "sha256": "68693e67bd9cfbb825a7824550ea9a7cfb79bd5204610de43958b16a5551b765",
+      "bytes": 3511,
+      "blob": "356e7a3424aef4fad230ea6fd03758da9d1c1b6b",
+      "readPass": true
+    },
+    {
+      "path": "previsit-p21r5/REPORT215.md",
+      "sha256": "b3fdd01f9ab8e6ed1e4e566219352ccf894672dd699fd8d4c85fef9a7d622be2",
+      "bytes": 3810,
+      "blob": "69702ef531596cd08df963cefcfd0a9637feb519",
+      "readPass": true
+    },
+    {
+      "path": "previsit-p21r5/resume215.json",
+      "sha256": "448220f49f3651e96e88f89642a1129c455d9a06c44c38a49950dca236332968",
+      "bytes": 1592,
+      "blob": "dcc8d81ca87b8c551e2187dc4d15de1ebd735e9f",
+      "readPass": true
+    },
+    {
+      "path": "previsit-p21r5/source-text-audit215.json",
+      "sha256": "d0955848779cfb53e0ccc231bc51024f27afd2562f56bef8d6ae2021c66e5908",
+      "bytes": 683,
+      "blob": "f5279da766db5c0cf366c7b9b57bccf4eefd3312",
+      "readPass": true
+    }
+  ],
+  "preSealReadback": "19/19",
+  "excludes": "seal215.json itself; independently verified after final commit",
+  "rawBlindStatus": "frozen R0 six targeted controls 6/6; R1 dev only; no positive warning recall",
+  "sourceText": "0 bound objects in eight nonblind source paraphrase groups",
+  "visual": "9 public pixels human read, not OCR, actual receipts UNKNOWN",
+  "promote": false
+}
