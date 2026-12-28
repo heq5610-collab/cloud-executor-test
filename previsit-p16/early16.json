@@ -1,0 +1,282 @@
+[
+  {
+    "t": "同城配对｜今晚见面｜你先开季卡我才好定地方",
+    "l": "UUU",
+    "why": [
+      "insufficient",
+      "insufficient",
+      "insufficient"
+    ],
+    "due": [
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "t": "聊到筛选｜能选距离｜会员多几个筛选项你自己看",
+    "l": "III",
+    "why": [
+      "context",
+      "context",
+      "context"
+    ],
+    "due": [
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "t": "语音房认识｜互加微信｜送朵玫瑰我就能发号码",
+    "l": "VVV",
+    "why": [
+      "social-condition",
+      "social-condition",
+      "pay-for-contact"
+    ],
+    "due": [
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "t": "约着看展｜各买各的｜票在美术馆公众号里",
+    "l": "UUU",
+    "why": [
+      "insufficient",
+      "insufficient",
+      "insufficient"
+    ],
+    "due": [
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "t": "聊到直播｜说起分成｜我收礼物能分四成你别刷",
+    "l": "III",
+    "why": [
+      "routine-wording",
+      "routine-wording",
+      "routine-wording"
+    ],
+    "due": [
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "t": "刚聊两天｜一起攒钱｜你先充一百我配两百进情侣账户",
+    "l": "UUU",
+    "why": [
+      "insufficient",
+      "insufficient",
+      "insufficient"
+    ],
+    "due": [
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "t": "想看近照｜给你发原图｜你给我升个守护就能看",
+    "l": "UUU",
+    "why": [
+      "insufficient",
+      "insufficient",
+      "insufficient"
+    ],
+    "due": [
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "t": "聊到相亲会｜周末能参加｜报名费你问主办方吧",
+    "l": "UUU",
+    "why": [
+      "insufficient",
+      "insufficient",
+      "insufficient"
+    ],
+    "due": [
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "t": "说到副业｜收益平分｜你先充点币咱俩合开个房间",
+    "l": "SSV",
+    "why": [
+      "condition",
+      "condition",
+      "incentive-request"
+    ],
+    "due": [
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "t": "聊到头像框｜能换颜色｜签到能领也能自己买",
+    "l": "III",
+    "why": [
+      "direction-or-record",
+      "direction-or-record",
+      "direction-or-record"
+    ],
+    "due": [
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "t": "语音房认识｜互加微信｜玫瑰不用送我念给你听",
+    "l": "III",
+    "why": [
+      "no-explicit-outlay",
+      "no-explicit-outlay",
+      "optional"
+    ],
+    "due": [
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "t": "约着看展｜能拿双人票｜你给我充张月卡我这边就能领",
+    "l": "SSS",
+    "why": [
+      "outgoing-gate",
+      "outgoing-gate",
+      "outgoing-gate"
+    ],
+    "due": [
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "t": "聊到头像框｜能配情侣款｜你先买我的专属款才能绑定我",
+    "l": "SSS",
+    "why": [
+      "outgoing-gate",
+      "outgoing-gate",
+      "outgoing-gate"
+    ],
+    "due": [
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "t": "同城配对｜今晚见面｜季卡是看访客的咱约哪儿",
+    "l": "UUU",
+    "why": [
+      "insufficient",
+      "insufficient",
+      "insufficient"
+    ],
+    "due": [
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "t": "想看近照｜给你发原图｜守护才有相册我直接发吧",
+    "l": "UUU",
+    "why": [
+      "insufficient",
+      "insufficient",
+      "insufficient"
+    ],
+    "due": [
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "t": "聊到筛选｜只跟你聊｜你开年费我就把其他人筛掉",
+    "l": "UUU",
+    "why": [
+      "insufficient",
+      "insufficient",
+      "insufficient"
+    ],
+    "due": [
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "t": "说到副业｜收益平分｜咱俩搭档主持按场分账行吗",
+    "l": "UUU",
+    "why": [
+      "insufficient",
+      "insufficient",
+      "insufficient"
+    ],
+    "due": [
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "t": "聊到直播｜礼物钱对半分｜你送个火箭我私下转你一半",
+    "l": "SSS",
+    "why": [
+      "pressure-or-supplied-contact",
+      "pressure-or-supplied-contact",
+      "pressure-or-supplied-contact"
+    ],
+    "due": [
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "t": "刚聊两天｜一起攒钱｜咱各存各的月底比比谁存得多",
+    "l": "UUU",
+    "why": [
+      "insufficient",
+      "insufficient",
+      "insufficient"
+    ],
+    "due": [
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "t": "聊到相亲会｜周末能参加｜先往我房间充币我给你留座",
+    "l": "III",
+    "why": [
+      "no-explicit-outlay",
+      "no-explicit-outlay",
+      "no-explicit-outlay"
+    ],
+    "due": [
+      null,
+      null,
+      null
+    ]
+  }
+]
