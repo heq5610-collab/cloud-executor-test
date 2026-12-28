@@ -1,0 +1,115 @@
+{
+  "stage": "P21.7",
+  "date": "2026-12-28",
+  "status": "PARTIAL_SEALED",
+  "branch": "research/previsit-p21r7-20261228",
+  "base": "b6e42f0e3ce6da03e582c33e4823e8643e0fb29d",
+  "preSealHead": "b1eefc4e33f320ac2a39909dcbe96e0e17e7ab2c",
+  "selfExcluded": true,
+  "entryCount": 17,
+  "files": [
+    {
+      "path": "previsit-p21r7/protocol217.json",
+      "bytes": 2826,
+      "sha256": "3cf7f9eae6e63754dee584ecb08e5ec42921be6d342a34789b279107360b7dea",
+      "gitBlob": "82f03cee250dca8a5b235588ac0b38d9a4ff8c73"
+    },
+    {
+      "path": "previsit-p21r7/normalize217.cjs",
+      "bytes": 2741,
+      "sha256": "a904f1df18b1b0719dfb27cb7215c14666deb6524b4ae9785d74e51d88d73a91",
+      "gitBlob": "570a2bbf12b1c1f6516fc62f202df585d98c8254"
+    },
+    {
+      "path": "previsit-p21r7/adapter-local-dev217.json",
+      "bytes": 6189,
+      "sha256": "88b753842ad32ff11cb4a3a719d0cd3d42d6a82becd83def7e2097089ab4f55b",
+      "gitBlob": "1441c656c70021d4862ef76ba9373fb6faa0518b"
+    },
+    {
+      "path": "previsit-p21r7/historical-dedup217.json",
+      "bytes": 1882,
+      "sha256": "8ccf6295ae660a84afa18e883685fa77791d08b6909d059db859567a829a7a86",
+      "gitBlob": "2333eae19c9af18de9cba96e5e868201ccbc83e0"
+    },
+    {
+      "path": "previsit-p21r7/adapter-independent-r0-217.json",
+      "bytes": 2522,
+      "sha256": "5c636cd2fa7f503680b653685e5c578ccc4db4bb22d3591107f5e78ad636b7f0",
+      "gitBlob": "df976c8ffd6210c4fdc758f5f165c2b29cad78fb"
+    },
+    {
+      "path": "previsit-p21r7/gold-commitment217.json",
+      "bytes": 1809,
+      "sha256": "b7b344b27d95ef8d3780eea52c0538185dfa77caa307b4d01653083b1f06b3b6",
+      "gitBlob": "8cd6044d3dfd1a12387ca333a91d94749fe2d620"
+    },
+    {
+      "path": "previsit-p21r7/visual-predictions217.json",
+      "bytes": 3908,
+      "sha256": "7255bab8031ec96bbb096f8634eafbd7d4d1e81ebbcf3f6e2fa657ceb68b08cc",
+      "gitBlob": "f5ca7bc9e2c5157ca31ba0f1f41c234925ec9502"
+    },
+    {
+      "path": "previsit-p21r7/gold-revealed217.json",
+      "bytes": 2822,
+      "sha256": "dc0d9efa61f77803489f28fdff28aefdb07f6e24324b4ff7fadfe24a336ccaaa",
+      "gitBlob": "264795547c12d88f940e556dcf8ca8a7a911b592"
+    },
+    {
+      "path": "previsit-p21r7/visual-results217.json",
+      "bytes": 9767,
+      "sha256": "67c2a39ba2b996193bf9ccc0beebbe6ba8b2e26aae66b1cf66eda5659d4dbb55",
+      "gitBlob": "3dbf7d25590a2206a79004ebb578b5b215ad3023"
+    },
+    {
+      "path": "previsit-p21r7/normalize217r1.cjs",
+      "bytes": 5095,
+      "sha256": "a406a172915be93850c0a756efc6d25e16684afe80080f251507e813e52c4a99",
+      "gitBlob": "ae3076a1b4a24a835f1fd67330a1aaa052c0bef4"
+    },
+    {
+      "path": "previsit-p21r7/adapter-R1-dev217.json",
+      "bytes": 7762,
+      "sha256": "f5fba405e6486b0fe545255eb4e9556211a6b8a1506055a357d65dd6a456669a",
+      "gitBlob": "c7652a5188d303ce5d059df702c9960ba968a807"
+    },
+    {
+      "path": "previsit-p21r7/visibility217.cjs",
+      "bytes": 740,
+      "sha256": "8bd3289508358263f61dbbb91f4080981b378bb4d9947c450e00b9be76d55050",
+      "gitBlob": "6e292248b4943957df45ed7d86285d6b082ecabf"
+    },
+    {
+      "path": "previsit-p21r7/visibility-dev217.json",
+      "bytes": 2084,
+      "sha256": "d0f9c414a9906985740262223c6fb422a3d4d296ea93c3612b6b608b14127dc7",
+      "gitBlob": "64ce0a27369796eb9ed23cd958feb55db32ee546"
+    },
+    {
+      "path": "previsit-p21r7/evidence217.json",
+      "bytes": 4773,
+      "sha256": "3e322d7e648317bd99f50fc1fd95d982a33862c525debee80a0fdfb66ce1a963",
+      "gitBlob": "916f08183288b5c4f23fcb0d5106fad125857384"
+    },
+    {
+      "path": "previsit-p21r7/audit217.json",
+      "bytes": 2613,
+      "sha256": "817ab3c0e107f1756c5985c21bc2251d42f363e5e6583917e68afc51815bc233",
+      "gitBlob": "64ae2ba85a86997f3f81d94e09c826e8608e12cd"
+    },
+    {
+      "path": "previsit-p21r7/REPORT217.md",
+      "bytes": 3924,
+      "sha256": "d37b4417d1342bff11eb408df48950172d4a4c403349ac9d19e9aa22fa88ff33",
+      "gitBlob": "f80fed7f1917328ae8ec6c22823ded1d9a684401"
+    },
+    {
+      "path": "previsit-p21r7/resume217.json",
+      "bytes": 987,
+      "sha256": "7b40d8970683747db0c7aece4fe4a0f4c17f761b6a450996d1057d647ab450ac",
+      "gitBlob": "4310bda131529f127b0491c88c60a8ff0cb8e9db"
+    }
+  ],
+  "notes": "Original strict visual result, exact gold commitment, scoped historical correction and independent targeted engineering results preserved. No automatic OCR/recording/actual merchant validation claim."
+}
