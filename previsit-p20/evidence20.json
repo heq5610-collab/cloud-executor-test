@@ -1,0 +1,99 @@
+{
+  "asOf": "2026-12-28",
+  "scope": "Passive public records only, follow-up to evidence19. Confirm page field, not legal or funds conclusion. A=official record of displayed item; confirmed store field=direct observation, not corporate registry. C=lead or consumer report. UNKNOWN unresolved. No suspect domain/site/links accessed, app download, registration, payment, testing, person contact.",
+  "prior": "previsit-p19/evidence19.json (P19 final 9ea27727db27f3df33cc65a7f884c4fb9c182a0a)",
+  "delta": [
+    {
+      "id": "E20-01",
+      "entity": "宿迁泽迈科技有限公司",
+      "date": "2026-07-01",
+      "source": "江苏省通信管理局2026年第5批行政许可公示，第203项",
+      "url": "https://jsca.miit.gov.cn/ztzl/xzzfhxzcfdxyxxgs/shgs/xzxkgs/art/2026/art_98e8945d02f24df1900e6969e0bdbf27.html",
+      "observed": "苏B2-20261720；全国互联网信息服务",
+      "grade": "A",
+      "limit": "仅证明列示许可，不等于APP备案、现行许可状态、实际支付、股东关联"
+    },
+    {
+      "id": "E20-02",
+      "entity": "宿迁泽迈科技有限公司",
+      "date": "2026-11-30 16:56:11 (商店更新字段)",
+      "source": "360应用商店应用ID 4686211",
+      "url": "https://m.app.so.com/detail/index?id=4686211",
+      "observed": "甜丸3.0.2；当前展示开发者宿迁泽迈；隐私政策链接目标主机h5.sqqy168.com，未跟随；该页未展示包名",
+      "grade": "CONFIRMED_STORE_FIELD",
+      "limit": "网页字段非安装包签名、法律运营主体或收款证明"
+    },
+    {
+      "id": "E20-03",
+      "entity": "源飞网络科技（广州）有限公司",
+      "date": "UNKNOWN (索引相对时间，不推断变更日)",
+      "source": "360同一应用商店ID搜索缓存，当前原文另列泽迈",
+      "url": "https://m.app.so.com/detail/index?id=4686211",
+      "observed": "搜索缓存曾列源飞；当前原文列泽迈",
+      "grade": "C",
+      "limit": "缓存字段可能陈旧，不等于真实法定主体变更或正式交接"
+    },
+    {
+      "id": "E20-04",
+      "entity": "宿迁齐悦网络科技有限公司",
+      "date": "2026-11-20",
+      "source": "魅族官方软件商店",
+      "url": "https://app.meizu.com/apps/public/detail?package_name=com.qiyue.mimi",
+      "observed": "甜甜派对，com.qiyue.mimi，3.0.1，212.75MB，开发者齐悦",
+      "grade": "CONFIRMED_STORE_FIELD",
+      "limit": "独立商店显示佐证，不证明甜丸关联、付款"
+    },
+    {
+      "id": "E20-05",
+      "entity": "宿迁泽迈科技有限公司",
+      "date": "2026-12-26 (列表快照)",
+      "source": "黑猫投诉搜索索引，全国及广东列表可能同一案",
+      "url": "https://tousu.sina.com.cn/?wm=4007%2C4007%2C4007%2F%2F%2F%2F%3Fvt",
+      "observed": "投诉标题列泽迈，消费者自述甜丸分四笔充值9、58、98、58元合计223元，提出退款",
+      "grade": "C_CONSUMER_UNVERIFIED",
+      "limit": "未定位详情号；动态列表原文已不显示；不能确认身份、未成年情况、金额真实性、实际付款商户。不得作为两件投诉统计"
+    },
+    {
+      "id": "E20-06",
+      "entity": "宿迁时讯网络科技有限公司",
+      "date": "2026-03-15",
+      "source": "济南时报/舜网记者报道赵桂凯",
+      "url": "https://news.e23.cn/guonei/2026-03-15/2026031500015.html",
+      "observed": "报道转述消费者2月接触甜丸并分期礼物消费2400余元；消费者称被允诺加QQ和推进关系、平台以自愿消费拒退；报道将时讯列为主办",
+      "grade": "C_REPORTED_CONSUMER_ACCOUNT",
+      "limit": "媒体实测对象为另两款软件，甜丸为转述；不是新发生付款，不是原始聊天/支付凭证或独立的支付商户证据"
+    },
+    {
+      "id": "E20-07",
+      "entity": "宿迁齐悦网络科技有限公司",
+      "date": "2026-09-22（缓存）/2026-12-25（目录）",
+      "source": "当下软件园米米语音与乐游甜甜派对两目录",
+      "urls": [
+        "https://www.downxia.com/downinfo/488611.html",
+        "https://www.962.net/azsoft/635605.html"
+      ],
+      "observed": "二者目录描述同com.qiyue.mimi、2.9.5、苏ICP备2024066227号12A（连字符展示差异）、MD5 EEABE98674A33AC6AFF0501568C2609F；后者标题版本2.9.0与详情冲突",
+      "grade": "C",
+      "limit": "目录字段非实际文件MD5或签名；缓存原文不可读，不认定正式更名或与甜丸同一包"
+    },
+    {
+      "id": "E20-08",
+      "entity": "宿迁齐悦网络科技有限公司",
+      "date": "2026-10-28",
+      "source": "火鸟甜甜派对第三方目录",
+      "url": "https://www.hncj.com/sjrj/157946.html",
+      "observed": "2.9.8，苏ICP备2024066227号-12A，列同一主机截断网址",
+      "grade": "C",
+      "limit": "同站旧缓存不能作独立来源；不是官方ICP备案"
+    }
+  ],
+  "unchanged": "小米甜丸源飞3.0.1（11-20），甜甜派对齐悦3.0.1（11-17），两条链接指向h5.sqqy168.com；P19已记录，本轮复核一致。P19时讯/齐悦许可公示继续有效作为历史证据。",
+  "unknown": [
+    "四企业法定工商历史、控制人、股权/技术委托合同、真正APP备案迁移链。",
+    "苏、粤、湘甜丸备案字段冲突尚不能用官方历史记录解释。",
+    "真实微信/支付宝商户全称、子商户、支付订单及款项归属、会员合同主体、第三方代收。",
+    "未见同笔原始付款凭证，不能定性诈骗。"
+  ],
+  "dedup": "检查P10–P19可读旧报告及P18/P19台账，未找到泽迈/360/济南时报/米米语音新增记录；更早P01–09以及部分中期证据文件未完整恢复，不声称全历史去重。未重复大规模旧投诉检索。",
+  "continuation": "仅将正式订单、账单商户名、隐私政策/会员合同甲方、监管历史记录作为未来待核字段；若用户已持有凭证，仅在脱敏/授权环境分析，禁止公开仓库上传。"
+}
