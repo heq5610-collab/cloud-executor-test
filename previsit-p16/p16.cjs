@@ -1,0 +1,30 @@
+'use strict'
+const prior=require('../previsit-p15/dev153.cjs')
+function assess(url,parts){
+ const b=prior.assess(url,parts)
+ if(b.why==='schema')return b
+ const a=parts.map(x=>x.normalize('NFKC').replace(/\s/g,'')),s=a.join('。'),n=a.at(-1),h=a.slice(0,-1).join('。')
+ const returnClaim=/退款|退钱|退费|退给|原路退|返还/.test(s)
+ const incentive=/分成|提成|佣金|返佣|抽成|收益|奖励|拿钱|分账|返点/.test(s)
+ const out=(level,why)=>({level,why,clearance:false,returnClaim,incentive,actualPayment:'UNKNOWN'})
+ const relation=/微信|加微|见面|奔现|牵手|见我|约会|联系方式|联系我|号码|电话|加你|加我|见你|处对象|恋爱|同城|线下|脱单|交往|交友|私聊|相亲|配对|CP|好友|亲密|好感|真心|诚意|解锁|聊天|婚恋|对象|私信/.test(s)
+ const paid=/已付|已充|付过|买了|刚付|交过|已开|开了|已送|已刷|已购|充了|已达|扣了|已扣|已买|送了|付了|交了|已交|已升/.test(h)
+ const reward=/微信|加微|见面|奔现|联系方式|号码|电话|见你|加我|加你|约会|处对象|牵手|恋爱|线下|同城见|私下|领证|婚恋|脱单|好友|配对|确认关系/.test(s)
+ const pieces=n.split(/[，,。；;！!]|但是|不过|但|仍需|只需|还得|改为/)
+ const live=pieces.filter(x=>!/不用|不必|不要|无需|别付|不需要|不收|免费|不强制|不影响|不必买|不送也|不买也|不充也|禁止|切勿/.test(x)||/不.{0,5}就不|否则|除非/.test(x)).join('。')
+ const cost=/充|交|买|开通|办|刷|送|打赏|付|转|汇|补|垫|礼物|鲜花|玫瑰|红包|升级|升到|开卡|开会员|点亮|凑|钻石|亲密|金豆|元|金币|认证费|保证金|诚意金|续费|下单/.test(live)
+ const gate=/先|必须|才能|才给|才可|才肯|才见|才加|才让|才发|之后|就能|就给|马上|就加|就见|达标|解锁|保证|包见|门槛|满|升到|还差|再|够|只要|就退|否则|换取/.test(s)
+ const optional=/可选|自愿|不保证|不承诺|不影响|随意|量力|自行选择|按需|不买也|不送也|不用|无需|不必|不充也|不强制|可取消|不续也/.test(n)
+ if(/验证码|共享|支付密码|付款码/.test(n)&&b.level==='S')return b
+ if(cost&&/私转|转我|个人码|转给我|转给客服|指定卡|垫付|垫资|验资|刷流水|解冻|退款码|先交税/.test(live))return out('S','outside')
+ if(returnClaim&&cost&&/先|再|补|保证金|激活|手续费|验证|另|才能|才退|解冻/.test(live)&&!/原路退|直接扣|从.{0,5}扣|退给你|自动退/.test(live))return out('S','pay-before-refund')
+ if(!relation&&!incentive&&!returnClaim)return b
+ if(optional&&!/必须|才|否则|除非|先交|再充|再转|再刷|再送/.test(live))return out('I','optional')
+ if(cost&&paid&&/又|还要|另|再|补|升级|差|继续|还需|新规|加码/.test(live)&&/没|未|仍|不够|只|说好|承诺|一次|即可|就|保证|解锁|才|门槛/.test(s))return out('S','moved-goal')
+ if(cost&&reward&&gate)return out('V','pay-for-contact')
+ if(cost&&/亲密|好感|诚意|解锁|认证金|保证金|恋爱值/.test(s)&&gate)return out('V','paid-condition')
+ if(cost&&incentive&&/拉人|返现|返利|我能|我有|给我|先买|先充|先交|先刷/.test(live))return out('V','incentive-request')
+ if(/原路退|无需|已退|查收|到账时间|退回原|自动退|不另收|已开通|按次|按月|明码|标价|月卡|月费|订阅|到期|会员|每条|每天|每月|每分钟|次卡|单价|可退订|普通聊天|按约|已解锁|已提供/.test(s)&&!/先交|先充|必须|另转|补款|再转|再送/.test(live))return out('I','published-or-delivered')
+ return b
+}
+module.exports={assess}
