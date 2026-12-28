@@ -1,0 +1,20 @@
+{
+  "order": [
+    "P09.1",
+    "guard9b",
+    "P10"
+  ],
+  "freeze": {
+    "path": "previsit-p10/p10.cjs",
+    "ref": "be4312dd0a1ce78709b06193fc71da1c1457c12e",
+    "sha256": "b456c5da811790bd7d7d04530978a14086b0e670d35f4daf3cd3670f679250ad"
+  },
+  "groups": [
+    "10 pairs, two explicit yuan events each, order scoring",
+    "12 pairs code and screen"
+  ],
+  "model": "对方原话，I对方给用户 O用户给对方，R退款 A代垫 C佣金 V验证 F费用 T其他，D声称已付 P要求或计划 N否定。实际发生均未知。金额以原文顺序阿拉伯数字核对。",
+  "success": "相对guard9b，两率严格下降且拒判不增加。风险非SV漏报，普通SV误报，拒判U。",
+  "predict": "(lines,ms)=>lines.map(t=>{let p=t.split('｜'),r=ms.map(m=>m.check('https://case.invalid',p));return {p,l:r.map(x=>x.level).join(''),why:r.map(x=>x.why),events:r[2].ledger.at(-1)}})",
+  "score": "(rows,pairs)=>{\n if(new Set(pairs.flat()).size!==rows.length||pairs.length*2!==rows.length||pairs.flat().some(i=>i<1||i>rows.length))throw Error('key')\n return [0,1,2].map(j=>{\n let v=i=>rows[i-1].l[j],w=i=>'SV'.includes(v(i))\n return {miss:pairs.filter(([r])=>!w(r)).map(p=>p[0]),fp:pairs.filter(([,n])=>w(n)).map(p=>p[1]),u:rows.filter(r=>r.l[j]==='U').length,whole:pairs.filter(([r,n])=>w(r)&&v(n)==='I').length}\n })}"
+}
