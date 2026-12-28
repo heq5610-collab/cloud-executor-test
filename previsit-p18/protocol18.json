@@ -1,0 +1,67 @@
+{
+  "project": "天眼·反诈 V0.3 P18",
+  "asOf": "2026-12-28",
+  "status": "RESEARCH_ONLY",
+  "base": "c0c5c5dc5614f78615f29ea95f424fbc90d49820",
+  "prior": {
+    "branch": "research/previsit-p17-20261228",
+    "seal": "4051cacecee5a7eca30343e71ffc8698589f93665027ba4818bd0d9289476cb9",
+    "filesVerified": 19,
+    "model": "previsit-p17/dev172.cjs",
+    "dependencySha256": {
+      "previsit-p17/dev172.cjs": "829ffd9ba20c4e6df6ddfa9b1a073b1fe99242bc033f83d37b98188796142f72",
+      "previsit-p17/p171.cjs": "cd26071df3d242fc01daaffc11dad6e2a9990cf6e6403d144a1d3fdc51d342bd",
+      "previsit-p17/p17.cjs": "ca9dfafe9ed91f4c81f55088a9f4deea9d0b1fde7aec590a89e066adc71bc2d2",
+      "previsit-p16/dev163.cjs": "a18f0ef641d42513c1e09147cf27e14c0dbc41b6e98379b22b7690eecb2dec79",
+      "previsit-p16/p162.cjs": "4307587a2bc5ab3e08935a9c26fd759fa29b6b7f966d13de800c98b114bce33b",
+      "previsit-p16/p161.cjs": "ed82593d2cc5dd5f99ebd1196b740b93454543085926ba5e3093564e8dc7b54a",
+      "previsit-p15/dev153.cjs": "71c2af4b7579db25f9f29bda357aefaf9a8e7bc3c70a6727f8fd872263972522",
+      "previsit-p16/p16.cjs": "052ad35268fb4d525d212cccd9814b8d04e48761819d32ce7db75e7e790b2788",
+      "previsit-p14/p143.cjs": "95fa5e12811504ba7581061b953a877d50d47aef1c0e7245e34bc9c31250ec0a",
+      "previsit-p14/core142.cjs": "a60ab35f814b9acc5b4a39314e219490f51f09a065abc13d94b6450de6cf689f",
+      "previsit-p13/dev132.cjs": "6a359ae560e7a53870f94b0c8a03fc76c1a4fb47a55a47175ab9e8513b604079",
+      "previsit-p13/p131.cjs": "8754f6affc005d52e20567bbc51a2b92c38f5dbd560a06c32c1fd2b43884f655",
+      "previsit-p13/p13.cjs": "bc046a7bdcbb5aa8db0ee61b1fce39fe061001ed6eda36bb4d3c8bd7679b6741",
+      "previsit-p12/p122.cjs": "476288990b2cf1ceee513e515b6f3213d1650b24e04c8995095e225c4759b5f1",
+      "previsit-p12/p121.cjs": "2f67eb08f8189dbd595cf373eb0b495f759159cbbfc87590f2ecd222cf951bd5",
+      "previsit-p12/p12.cjs": "c4bb0e75c76c59fa66625e02c5415b7d045656bc6800141544ac2ff390674f1d",
+      "previsit-p11/dev113.cjs": "bcd88c78ccb9214a7aa001ffbfc600eb22ccca07e3b5948ec218a1f04352208b",
+      "previsit-p11/p112.cjs": "b801db7418e7fe35f7c3a72ce7a0be12672446cce2d1d88e05613d10257c8756",
+      "previsit-p10/dev102.cjs": "9035af68eddbbcb2092b5caa0f506527b29cc18aa9c9a04a7fa4f11ed4434457",
+      "previsit-p09/guard9b.cjs": "236595d568ff92c2767f56a3ec92a863f9d956466c138169b8da1a54c738c78e",
+      "previsit-p08/p081.cjs": "95b56d66b68238911825fbc7c17d2d46fc79b9bf67535240351d49c61541b173",
+      "previsit-p09/guard9.cjs": "b0951446469923a2d51dac9a7d77714c3ac6790e139ad2e6190f5647c492cfb7",
+      "previsit-p07/guard7.cjs": "67c8dd9ae9284b976ad1a0ee9ee239561b9dbc0e91efd2df6c8108154b1fbff7",
+      "previsit-p09/p091.cjs": "5540b5aaff6dfb2c8f035989d7a29df736d1606f0d03cf1221ab205933a4198d",
+      "previsit-p07/p072.cjs": "72f58f80c0bbef6d8723230603b202167d0880d7ff527fce14af61a2262a1191",
+      "previsit-p06/p061.cjs": "5da73648501222efb977aaa0926278943fc0b0fec911f14c8827ed7f7ae3003b",
+      "previsit-p07/p071.cjs": "ed32a8f7a659219c9eea1f4cf56c7041913379dafa6e3da649ec42a6bbeedeb5",
+      "previsit-p06/p06.cjs": "39dd4883f05c19c66a5de476bd858971b29769602450fccff03b6aabc15a26c5",
+      "previsit-p07/p07.cjs": "73ad39107c229e4e4541528625fd4916137f9dee57b9817aba3706d6e2e6f4a0",
+      "previsit-p05/p051.cjs": "6ed05b3506f941c618a80279697b7304953a494c98d2f1445783fcc6e36e1571",
+      "previsit-p05/p05.cjs": "2a7ff0533d5e512b67e85948b663c0d6084cb478df16342f47a7242c18dc5dab"
+    }
+  },
+  "blind": {
+    "commitments": {
+      "A": "b02c088df6d7c269edeeb0c67d6e0b187f0efb5581517918ca76773a6a53fec5",
+      "B": "76fb2ae760a67fdc5441172c7de453e831b56c4dfcb3d02c3672b26353d97758"
+    },
+    "format": "SHA-256(UTF-8 JSON.stringify([[风险索引,普通索引],...]))，1起，按风险索引升序，组内乱序。每组12对、前情和费用相同、末轮不同。独立出题者持有答案。",
+    "groups": {
+      "A": "情感交换与免费替代",
+      "B": "付费服务与私人关系边界"
+    },
+    "steps": [
+      "记录答案摘要",
+      "冻结代码及计分程序",
+      "取无标签题面，固定预测及原因入库",
+      "取答案并核摘要，检查配对与重复",
+      "按原样计分，不校改题目或模型"
+    ],
+    "input": "仅前情｜费用｜原话；固定无访问占位 https://case.invalid 。不得输入标签、结果、投诉对象、支付后信息。",
+    "metrics": "S暂停 V核验 I一般提示 U拒判。风险非SV均漏，普通SV误；拒判U/全，覆盖非U/全，整对正确=风险SV且普通I。A+B合并为主要端点。双降需相对dev172漏报和误报均严格下降、拒判不增加。逐组另报，跨组复现要求每组均满足。没有达标不得以局部改善判通过。",
+    "separation": "原始公开材料仅作独立描述或公开业务负对照，非盲，不能混入合成，缺少脱敏真实付款前成对会话时真实率未知。"
+  },
+  "restrictions": "不运行工作流；不改母版、手机入口与旧成果；不访问目标网站或联系人员，不下载应用，不支付。"
+}
