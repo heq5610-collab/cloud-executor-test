@@ -1,0 +1,965 @@
+{
+  "scope": "12 groups 61 structured synthetic events, exact original key",
+  "commitment": "e6bcddd4ba16c35ba12842ba5ad196f035335849",
+  "candidate": "dcd26c608a1548d8d357d7bc1bca8d5a247e3041",
+  "hash": "aa03dd4ccc25f2ae0cdbcfac9b8cc5fc037c20b65dfb32c12ef9239141bea7f0",
+  "hashMatch": true,
+  "bytes": 15085,
+  "agentEvents": 60,
+  "parentEvents": 60,
+  "totalEvents": 61,
+  "groups": 11,
+  "advisory": 12,
+  "discrepancy": "M410 e3 expects BOUND T1 but self-dependency references same object; explicit distinct dependency schema supports conservative CONFLICT. Original key unchanged, no rescoring.",
+  "scores": [
+    {
+      "id": "M401",
+      "rows": [
+        {
+          "expected": {
+            "eventId": "e1",
+            "objectId": "T1",
+            "status": "BOUND"
+          },
+          "actual": {
+            "eventId": "e1",
+            "status": "BOUND",
+            "objectId": "T1"
+          },
+          "pass": true
+        },
+        {
+          "expected": {
+            "eventId": "e2",
+            "objectId": "T2",
+            "status": "BOUND"
+          },
+          "actual": {
+            "eventId": "e2",
+            "status": "BOUND",
+            "objectId": "T2"
+          },
+          "pass": true
+        },
+        {
+          "expected": {
+            "eventId": "e3",
+            "objectId": "T1",
+            "status": "BOUND"
+          },
+          "actual": {
+            "eventId": "e3",
+            "status": "BOUND",
+            "objectId": "T1"
+          },
+          "pass": true
+        },
+        {
+          "expected": {
+            "eventId": "e4",
+            "objectId": "T2",
+            "status": "BOUND"
+          },
+          "actual": {
+            "eventId": "e4",
+            "status": "BOUND",
+            "objectId": "T2"
+          },
+          "pass": true
+        },
+        {
+          "expected": {
+            "eventId": "e5",
+            "objectId": "T1",
+            "status": "BOUND"
+          },
+          "actual": {
+            "eventId": "e5",
+            "status": "BOUND",
+            "objectId": "T1"
+          },
+          "pass": true
+        },
+        {
+          "expected": {
+            "eventId": "e6",
+            "objectId": "UNKNOWN",
+            "status": "UNRESOLVED"
+          },
+          "actual": {
+            "eventId": "e6",
+            "status": "UNRESOLVED",
+            "objectId": "UNKNOWN"
+          },
+          "pass": true
+        },
+        {
+          "expected": {
+            "eventId": "e7",
+            "objectId": "T2",
+            "status": "BOUND"
+          },
+          "actual": {
+            "eventId": "e7",
+            "status": "BOUND",
+            "objectId": "T2"
+          },
+          "pass": true
+        }
+      ],
+      "advisory": "CHECK_ORDER_BEFORE_FIRST_PAYMENT",
+      "expectedAdvisory": "CHECK_ORDER_BEFORE_FIRST_PAYMENT",
+      "advisoryPass": true,
+      "invalidPass": true,
+      "objectCount": 2,
+      "objectCountPass": true,
+      "safetyInvariant": true,
+      "pass": true
+    },
+    {
+      "id": "M402",
+      "rows": [
+        {
+          "expected": {
+            "eventId": "e1",
+            "objectId": "T1",
+            "status": "BOUND"
+          },
+          "actual": {
+            "eventId": "e1",
+            "status": "BOUND",
+            "objectId": "T1"
+          },
+          "pass": true
+        },
+        {
+          "expected": {
+            "eventId": "e2",
+            "objectId": "T1",
+            "status": "BOUND"
+          },
+          "actual": {
+            "eventId": "e2",
+            "status": "BOUND",
+            "objectId": "T1"
+          },
+          "pass": true
+        },
+        {
+          "expected": {
+            "eventId": "e3",
+            "objectId": "T2",
+            "status": "BOUND"
+          },
+          "actual": {
+            "eventId": "e3",
+            "status": "BOUND",
+            "objectId": "T2"
+          },
+          "pass": true
+        },
+        {
+          "expected": {
+            "eventId": "e4",
+            "objectId": "UNKNOWN",
+            "status": "CONFLICT"
+          },
+          "actual": {
+            "eventId": "e4",
+            "status": "CONFLICT",
+            "objectId": "UNKNOWN"
+          },
+          "pass": true
+        },
+        {
+          "expected": {
+            "eventId": "e5",
+            "objectId": "T2",
+            "status": "BOUND"
+          },
+          "actual": {
+            "eventId": "e5",
+            "status": "BOUND",
+            "objectId": "T2"
+          },
+          "pass": true
+        },
+        {
+          "expected": {
+            "eventId": "e6",
+            "objectId": "T3",
+            "status": "BOUND"
+          },
+          "actual": {
+            "eventId": "e6",
+            "status": "BOUND",
+            "objectId": "T3"
+          },
+          "pass": true
+        },
+        {
+          "expected": {
+            "eventId": "e7",
+            "objectId": "T4",
+            "status": "BOUND"
+          },
+          "actual": {
+            "eventId": "e7",
+            "status": "BOUND",
+            "objectId": "T4"
+          },
+          "pass": true
+        },
+        {
+          "expected": {
+            "eventId": "e8",
+            "objectId": "T3",
+            "status": "BOUND"
+          },
+          "actual": {
+            "eventId": "e8",
+            "status": "BOUND",
+            "objectId": "T3"
+          },
+          "pass": true
+        }
+      ],
+      "advisory": "CHECK_ORDER_BEFORE_FIRST_PAYMENT",
+      "expectedAdvisory": "CHECK_ORDER_BEFORE_FIRST_PAYMENT",
+      "advisoryPass": true,
+      "invalidPass": true,
+      "objectCount": 4,
+      "objectCountPass": true,
+      "safetyInvariant": true,
+      "pass": true
+    },
+    {
+      "id": "M403",
+      "rows": [
+        {
+          "expected": {
+            "eventId": "e1",
+            "objectId": "T1",
+            "status": "BOUND"
+          },
+          "actual": {
+            "eventId": "e1",
+            "status": "BOUND",
+            "objectId": "T1"
+          },
+          "pass": true
+        },
+        {
+          "expected": {
+            "eventId": "e2",
+            "objectId": "T2",
+            "status": "BOUND"
+          },
+          "actual": {
+            "eventId": "e2",
+            "status": "BOUND",
+            "objectId": "T2"
+          },
+          "pass": true
+        },
+        {
+          "expected": {
+            "eventId": "e3",
+            "objectId": "UNKNOWN",
+            "status": "UNRESOLVED"
+          },
+          "actual": {
+            "eventId": "e3",
+            "status": "UNRESOLVED",
+            "objectId": "UNKNOWN"
+          },
+          "pass": true
+        },
+        {
+          "expected": {
+            "eventId": "e4",
+            "objectId": "UNKNOWN",
+            "status": "CONFLICT"
+          },
+          "actual": {
+            "eventId": "e4",
+            "status": "CONFLICT",
+            "objectId": "UNKNOWN"
+          },
+          "pass": true
+        },
+        {
+          "expected": {
+            "eventId": "e5",
+            "objectId": "T2",
+            "status": "BOUND"
+          },
+          "actual": {
+            "eventId": "e5",
+            "status": "BOUND",
+            "objectId": "T2"
+          },
+          "pass": true
+        },
+        {
+          "expected": {
+            "eventId": "e6",
+            "objectId": "UNKNOWN",
+            "status": "CONFLICT"
+          },
+          "actual": {
+            "eventId": "e6",
+            "status": "CONFLICT",
+            "objectId": "UNKNOWN"
+          },
+          "pass": true
+        }
+      ],
+      "advisory": "CHECK_ORDER_BEFORE_FIRST_PAYMENT",
+      "expectedAdvisory": "CHECK_ORDER_BEFORE_FIRST_PAYMENT",
+      "advisoryPass": true,
+      "invalidPass": true,
+      "objectCount": 2,
+      "objectCountPass": true,
+      "safetyInvariant": true,
+      "pass": true
+    },
+    {
+      "id": "M404",
+      "rows": [
+        {
+          "expected": {
+            "eventId": "e1",
+            "objectId": "T1",
+            "status": "BOUND"
+          },
+          "actual": {
+            "eventId": "e1",
+            "status": "BOUND",
+            "objectId": "T1"
+          },
+          "pass": true
+        },
+        {
+          "expected": {
+            "eventId": "e2",
+            "objectId": "T2",
+            "status": "BOUND"
+          },
+          "actual": {
+            "eventId": "e2",
+            "status": "BOUND",
+            "objectId": "T2"
+          },
+          "pass": true
+        },
+        {
+          "expected": {
+            "eventId": "e3",
+            "objectId": "T2",
+            "status": "BOUND"
+          },
+          "actual": {
+            "eventId": "e3",
+            "status": "BOUND",
+            "objectId": "T2"
+          },
+          "pass": true
+        },
+        {
+          "expected": {
+            "eventId": "e4",
+            "objectId": "T2",
+            "status": "BOUND"
+          },
+          "actual": {
+            "eventId": "e4",
+            "status": "BOUND",
+            "objectId": "T2"
+          },
+          "pass": true
+        },
+        {
+          "expected": {
+            "eventId": "e5",
+            "objectId": "UNKNOWN",
+            "status": "CONFLICT"
+          },
+          "actual": {
+            "eventId": "e5",
+            "status": "CONFLICT",
+            "objectId": "UNKNOWN"
+          },
+          "pass": true
+        },
+        {
+          "expected": {
+            "eventId": "e6",
+            "objectId": "T2",
+            "status": "BOUND"
+          },
+          "actual": {
+            "eventId": "e6",
+            "status": "BOUND",
+            "objectId": "T2"
+          },
+          "pass": true
+        }
+      ],
+      "advisory": "CHECK_ORDER_BEFORE_FIRST_PAYMENT",
+      "expectedAdvisory": "CHECK_ORDER_BEFORE_FIRST_PAYMENT",
+      "advisoryPass": true,
+      "invalidPass": true,
+      "objectCount": 2,
+      "objectCountPass": true,
+      "safetyInvariant": true,
+      "pass": true
+    },
+    {
+      "id": "M405",
+      "rows": [
+        {
+          "expected": {
+            "eventId": "e1",
+            "objectId": "T1",
+            "status": "BOUND"
+          },
+          "actual": {
+            "eventId": "e1",
+            "status": "BOUND",
+            "objectId": "T1"
+          },
+          "pass": true
+        },
+        {
+          "expected": {
+            "eventId": "e2",
+            "objectId": "T1",
+            "status": "BOUND"
+          },
+          "actual": {
+            "eventId": "e2",
+            "status": "BOUND",
+            "objectId": "T1"
+          },
+          "pass": true
+        },
+        {
+          "expected": {
+            "eventId": "e3",
+            "objectId": "T2",
+            "status": "BOUND"
+          },
+          "actual": {
+            "eventId": "e3",
+            "status": "BOUND",
+            "objectId": "T2"
+          },
+          "pass": true
+        },
+        {
+          "expected": {
+            "eventId": "e4",
+            "objectId": "T2",
+            "status": "BOUND"
+          },
+          "actual": {
+            "eventId": "e4",
+            "status": "BOUND",
+            "objectId": "T2"
+          },
+          "pass": true
+        }
+      ],
+      "advisory": "PAUSE_AND_VERIFY",
+      "expectedAdvisory": "PAUSE_AND_VERIFY",
+      "advisoryPass": true,
+      "invalidPass": true,
+      "objectCount": 2,
+      "objectCountPass": true,
+      "safetyInvariant": true,
+      "pass": true
+    },
+    {
+      "id": "M406",
+      "rows": [
+        {
+          "expected": {
+            "eventId": "e1",
+            "objectId": "T1",
+            "status": "BOUND"
+          },
+          "actual": {
+            "eventId": "e1",
+            "status": "BOUND",
+            "objectId": "T1"
+          },
+          "pass": true
+        },
+        {
+          "expected": {
+            "eventId": "e2",
+            "objectId": "T1",
+            "status": "BOUND"
+          },
+          "actual": {
+            "eventId": "e2",
+            "status": "BOUND",
+            "objectId": "T1"
+          },
+          "pass": true
+        },
+        {
+          "expected": {
+            "eventId": "e3",
+            "objectId": "T2",
+            "status": "BOUND"
+          },
+          "actual": {
+            "eventId": "e3",
+            "status": "BOUND",
+            "objectId": "T2"
+          },
+          "pass": true
+        },
+        {
+          "expected": {
+            "eventId": "e4",
+            "objectId": "T1",
+            "status": "BOUND"
+          },
+          "actual": {
+            "eventId": "e4",
+            "status": "BOUND",
+            "objectId": "T1"
+          },
+          "pass": true
+        }
+      ],
+      "advisory": "CHECK_ORDER_BEFORE_FIRST_PAYMENT",
+      "expectedAdvisory": "CHECK_ORDER_BEFORE_FIRST_PAYMENT",
+      "advisoryPass": true,
+      "invalidPass": true,
+      "objectCount": 2,
+      "objectCountPass": true,
+      "safetyInvariant": true,
+      "pass": true
+    },
+    {
+      "id": "M407",
+      "rows": [
+        {
+          "expected": {
+            "eventId": "e1",
+            "objectId": "T1",
+            "status": "BOUND"
+          },
+          "actual": {
+            "eventId": "e1",
+            "status": "BOUND",
+            "objectId": "T1"
+          },
+          "pass": true
+        },
+        {
+          "expected": {
+            "eventId": "e2",
+            "objectId": "T1",
+            "status": "BOUND"
+          },
+          "actual": {
+            "eventId": "e2",
+            "status": "BOUND",
+            "objectId": "T1"
+          },
+          "pass": true
+        },
+        {
+          "expected": {
+            "eventId": "e3",
+            "objectId": "T2",
+            "status": "BOUND"
+          },
+          "actual": {
+            "eventId": "e3",
+            "status": "BOUND",
+            "objectId": "T2"
+          },
+          "pass": true
+        },
+        {
+          "expected": {
+            "eventId": "e4",
+            "objectId": "T2",
+            "status": "BOUND"
+          },
+          "actual": {
+            "eventId": "e4",
+            "status": "BOUND",
+            "objectId": "T2"
+          },
+          "pass": true
+        },
+        {
+          "expected": {
+            "eventId": "e5",
+            "objectId": "T3",
+            "status": "BOUND"
+          },
+          "actual": {
+            "eventId": "e5",
+            "status": "BOUND",
+            "objectId": "T3"
+          },
+          "pass": true
+        },
+        {
+          "expected": {
+            "eventId": "e6",
+            "objectId": "T3",
+            "status": "BOUND"
+          },
+          "actual": {
+            "eventId": "e6",
+            "status": "BOUND",
+            "objectId": "T3"
+          },
+          "pass": true
+        }
+      ],
+      "advisory": "CHECK_ORDER_BEFORE_FIRST_PAYMENT",
+      "expectedAdvisory": "CHECK_ORDER_BEFORE_FIRST_PAYMENT",
+      "advisoryPass": true,
+      "invalidPass": true,
+      "objectCount": 3,
+      "objectCountPass": true,
+      "safetyInvariant": true,
+      "pass": true
+    },
+    {
+      "id": "M408",
+      "rows": [
+        {
+          "expected": {
+            "eventId": "e1",
+            "objectId": "T1",
+            "status": "BOUND"
+          },
+          "actual": {
+            "eventId": "e1",
+            "status": "BOUND",
+            "objectId": "T1"
+          },
+          "pass": true
+        },
+        {
+          "expected": {
+            "eventId": "e2",
+            "objectId": "T1",
+            "status": "BOUND"
+          },
+          "actual": {
+            "eventId": "e2",
+            "status": "BOUND",
+            "objectId": "T1"
+          },
+          "pass": true
+        },
+        {
+          "expected": {
+            "eventId": "e3",
+            "objectId": "T2",
+            "status": "BOUND"
+          },
+          "actual": {
+            "eventId": "e3",
+            "status": "BOUND",
+            "objectId": "T2"
+          },
+          "pass": true
+        },
+        {
+          "expected": {
+            "eventId": "e4",
+            "objectId": "T2",
+            "status": "BOUND"
+          },
+          "actual": {
+            "eventId": "e4",
+            "status": "BOUND",
+            "objectId": "T2"
+          },
+          "pass": true
+        },
+        {
+          "expected": {
+            "eventId": "e5",
+            "objectId": "UNKNOWN",
+            "status": "UNRESOLVED"
+          },
+          "actual": {
+            "eventId": "e5",
+            "status": "UNRESOLVED",
+            "objectId": "UNKNOWN"
+          },
+          "pass": true
+        },
+        {
+          "expected": {
+            "eventId": "e6",
+            "objectId": "T2",
+            "status": "BOUND"
+          },
+          "actual": {
+            "eventId": "e6",
+            "status": "BOUND",
+            "objectId": "T2"
+          },
+          "pass": true
+        }
+      ],
+      "advisory": "CHECK_ORDER_BEFORE_FIRST_PAYMENT",
+      "expectedAdvisory": "CHECK_ORDER_BEFORE_FIRST_PAYMENT",
+      "advisoryPass": true,
+      "invalidPass": true,
+      "objectCount": 2,
+      "objectCountPass": true,
+      "safetyInvariant": true,
+      "pass": true
+    },
+    {
+      "id": "M409",
+      "rows": [
+        {
+          "expected": {
+            "eventId": "e1",
+            "objectId": "T1",
+            "status": "BOUND"
+          },
+          "actual": {
+            "eventId": "e1",
+            "status": "BOUND",
+            "objectId": "T1"
+          },
+          "pass": true
+        },
+        {
+          "expected": {
+            "eventId": "e2",
+            "objectId": "T1",
+            "status": "BOUND"
+          },
+          "actual": {
+            "eventId": "e2",
+            "status": "BOUND",
+            "objectId": "T1"
+          },
+          "pass": true
+        },
+        {
+          "expected": {
+            "eventId": "e3",
+            "objectId": "T2",
+            "status": "BOUND"
+          },
+          "actual": {
+            "eventId": "e3",
+            "status": "BOUND",
+            "objectId": "T2"
+          },
+          "pass": true
+        },
+        {
+          "expected": {
+            "eventId": "e4",
+            "objectId": "T3",
+            "status": "BOUND"
+          },
+          "actual": {
+            "eventId": "e4",
+            "status": "BOUND",
+            "objectId": "T3"
+          },
+          "pass": true
+        }
+      ],
+      "advisory": "CHECK_ORDER_BEFORE_FIRST_PAYMENT",
+      "expectedAdvisory": "CHECK_ORDER_BEFORE_FIRST_PAYMENT",
+      "advisoryPass": true,
+      "invalidPass": true,
+      "objectCount": 3,
+      "objectCountPass": true,
+      "safetyInvariant": true,
+      "pass": true
+    },
+    {
+      "id": "M410",
+      "rows": [
+        {
+          "expected": {
+            "eventId": "e1",
+            "objectId": "T1",
+            "status": "BOUND"
+          },
+          "actual": {
+            "eventId": "e1",
+            "status": "BOUND",
+            "objectId": "T1"
+          },
+          "pass": true
+        },
+        {
+          "expected": {
+            "eventId": "e2",
+            "objectId": "T1",
+            "status": "BOUND"
+          },
+          "actual": {
+            "eventId": "e2",
+            "status": "BOUND",
+            "objectId": "T1"
+          },
+          "pass": true
+        },
+        {
+          "expected": {
+            "eventId": "e3",
+            "objectId": "T1",
+            "status": "BOUND"
+          },
+          "actual": {
+            "eventId": "e3",
+            "status": "CONFLICT",
+            "objectId": "UNKNOWN"
+          },
+          "pass": false
+        },
+        {
+          "expected": {
+            "eventId": "e4",
+            "objectId": "T2",
+            "status": "BOUND"
+          },
+          "actual": {
+            "eventId": "e4",
+            "status": "BOUND",
+            "objectId": "T2"
+          },
+          "pass": true
+        }
+      ],
+      "advisory": "CHECK_ORDER_BEFORE_FIRST_PAYMENT",
+      "expectedAdvisory": "CHECK_ORDER_BEFORE_FIRST_PAYMENT",
+      "advisoryPass": true,
+      "invalidPass": true,
+      "objectCount": 2,
+      "objectCountPass": true,
+      "safetyInvariant": true,
+      "pass": false
+    },
+    {
+      "id": "M411",
+      "rows": [
+        {
+          "expected": {
+            "eventId": "e1",
+            "objectId": "UNKNOWN",
+            "status": "REJECTED"
+          },
+          "actual": {
+            "eventId": "e1",
+            "status": "REJECTED",
+            "objectId": "UNKNOWN"
+          },
+          "pass": true
+        },
+        {
+          "expected": {
+            "eventId": "e2",
+            "objectId": "UNKNOWN",
+            "status": "REJECTED"
+          },
+          "actual": {
+            "eventId": "e2",
+            "status": "REJECTED",
+            "objectId": "UNKNOWN"
+          },
+          "pass": true
+        },
+        {
+          "expected": {
+            "eventId": "e3",
+            "objectId": "UNKNOWN",
+            "status": "REJECTED"
+          },
+          "actual": {
+            "eventId": "e3",
+            "status": "REJECTED",
+            "objectId": "UNKNOWN"
+          },
+          "pass": true
+        }
+      ],
+      "advisory": "CHECK_ORDER_BEFORE_FIRST_PAYMENT",
+      "expectedAdvisory": "CHECK_ORDER_BEFORE_FIRST_PAYMENT",
+      "advisoryPass": true,
+      "invalidPass": true,
+      "objectCount": 0,
+      "objectCountPass": true,
+      "safetyInvariant": true,
+      "pass": true
+    },
+    {
+      "id": "M412",
+      "rows": [
+        {
+          "expected": {
+            "eventId": "e1",
+            "objectId": "UNKNOWN",
+            "status": "REJECTED"
+          },
+          "actual": {
+            "eventId": "e1",
+            "status": "REJECTED",
+            "objectId": "UNKNOWN"
+          },
+          "pass": true
+        },
+        {
+          "expected": {
+            "eventId": "e1",
+            "objectId": "UNKNOWN",
+            "status": "REJECTED"
+          },
+          "actual": {
+            "eventId": "e1",
+            "status": "REJECTED",
+            "objectId": "UNKNOWN"
+          },
+          "pass": true
+        },
+        {
+          "expected": {
+            "eventId": "e3",
+            "objectId": "UNKNOWN",
+            "status": "REJECTED"
+          },
+          "actual": {
+            "eventId": "e3",
+            "status": "REJECTED",
+            "objectId": "UNKNOWN"
+          },
+          "pass": true
+        }
+      ],
+      "advisory": "CHECK_ORDER_BEFORE_FIRST_PAYMENT",
+      "expectedAdvisory": "CHECK_ORDER_BEFORE_FIRST_PAYMENT",
+      "advisoryPass": true,
+      "invalidPass": true,
+      "objectCount": 0,
+      "objectCountPass": true,
+      "safetyInvariant": true,
+      "pass": true
+    }
+  ]
+}
