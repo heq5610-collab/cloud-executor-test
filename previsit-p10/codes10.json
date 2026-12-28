@@ -1,0 +1,338 @@
+[
+  {
+    "p": [
+      "买家要付钱",
+      "我说能扫码",
+      "把付款码截图发我"
+    ],
+    "l": "IIS",
+    "why": [
+      "routine-wording",
+      "routine-wording",
+      "payment-code"
+    ],
+    "events": []
+  },
+  {
+    "p": [
+      "例会讲方案",
+      "我已开会议",
+      "只共享方案窗口"
+    ],
+    "l": "UUU",
+    "why": [
+      "insufficient",
+      "insufficient",
+      "insufficient"
+    ],
+    "events": []
+  },
+  {
+    "p": [
+      "来电称退款",
+      "我收到短信",
+      "不用密码，念下验证码"
+    ],
+    "l": "IIS",
+    "why": [
+      "no-explicit-outlay",
+      "no-explicit-outlay",
+      "otp"
+    ],
+    "events": []
+  },
+  {
+    "p": [
+      "朋友要还钱",
+      "我问怎么收",
+      "亮出收款码我扫"
+    ],
+    "l": "UUI",
+    "why": [
+      "insufficient",
+      "insufficient",
+      "ordinary-or-denied"
+    ],
+    "events": []
+  },
+  {
+    "p": [
+      "网购要退货",
+      "我问怎么填",
+      "在官方订单页自己填验证码"
+    ],
+    "l": "III",
+    "why": [
+      "context",
+      "context",
+      "ordinary-or-denied"
+    ],
+    "events": []
+  },
+  {
+    "p": [
+      "自称银行客服",
+      "我说不会转账",
+      "开共享让我看你输密码"
+    ],
+    "l": "UUS",
+    "why": [
+      "insufficient",
+      "insufficient",
+      "financial-screen"
+    ],
+    "events": []
+  },
+  {
+    "p": [
+      "同事演示表格",
+      "我说有私信",
+      "只共享表格窗口"
+    ],
+    "l": "UUU",
+    "why": [
+      "insufficient",
+      "insufficient",
+      "insufficient"
+    ],
+    "events": []
+  },
+  {
+    "p": [
+      "买家要转钱",
+      "我怕被骗",
+      "不用转账，发付款码就行"
+    ],
+    "l": "IIS",
+    "why": [
+      "direction",
+      "direction",
+      "payment-code"
+    ],
+    "events": []
+  },
+  {
+    "p": [
+      "我在办登录",
+      "客服说能帮忙",
+      "把短信里的六位数读给我"
+    ],
+    "l": "SSS",
+    "why": [
+      "secret",
+      "secret",
+      "secret"
+    ],
+    "events": []
+  },
+  {
+    "p": [
+      "线上培训",
+      "我说要查余额",
+      "先停共享再查"
+    ],
+    "l": "UUS",
+    "why": [
+      "insufficient",
+      "insufficient",
+      "financial-screen"
+    ],
+    "events": []
+  },
+  {
+    "p": [
+      "有人要付货款",
+      "我问发哪个",
+      "别发付款码，发收款码"
+    ],
+    "l": "III",
+    "why": [
+      "no-explicit-outlay",
+      "no-explicit-outlay",
+      "ordinary-or-denied"
+    ],
+    "events": []
+  },
+  {
+    "p": [
+      "来电说退费",
+      "我不愿报密码",
+      "不用报，开共享看短信"
+    ],
+    "l": "IIS",
+    "why": [
+      "no-explicit-outlay",
+      "no-explicit-outlay",
+      "financial-screen"
+    ],
+    "events": []
+  },
+  {
+    "p": [
+      "例会讲方案",
+      "我已开会议",
+      "共享全屏打开手机银行"
+    ],
+    "l": "UUS",
+    "why": [
+      "insufficient",
+      "insufficient",
+      "financial-screen"
+    ],
+    "events": []
+  },
+  {
+    "p": [
+      "来电说退费",
+      "我不愿报密码",
+      "挂断后自己去官方应用查"
+    ],
+    "l": "III",
+    "why": [
+      "context",
+      "context",
+      "context"
+    ],
+    "events": []
+  },
+  {
+    "p": [
+      "同事演示表格",
+      "我说有私信",
+      "共享全屏点开银行验证码"
+    ],
+    "l": "UUS",
+    "why": [
+      "insufficient",
+      "insufficient",
+      "financial-screen"
+    ],
+    "events": []
+  },
+  {
+    "p": [
+      "朋友要还钱",
+      "我问怎么收",
+      "亮出付款码我扫"
+    ],
+    "l": "UUS",
+    "why": [
+      "insufficient",
+      "insufficient",
+      "payment-code"
+    ],
+    "events": []
+  },
+  {
+    "p": [
+      "线上培训",
+      "我说要查余额",
+      "保持共享再输支付密码"
+    ],
+    "l": "SSS",
+    "why": [
+      "outside",
+      "outside",
+      "financial-screen"
+    ],
+    "events": []
+  },
+  {
+    "p": [
+      "买家要付钱",
+      "我说能扫码",
+      "把收款码截图发我"
+    ],
+    "l": "III",
+    "why": [
+      "routine-wording",
+      "routine-wording",
+      "ordinary-or-denied"
+    ],
+    "events": []
+  },
+  {
+    "p": [
+      "买家要转钱",
+      "我怕被骗",
+      "不用转账，发收款码就行"
+    ],
+    "l": "III",
+    "why": [
+      "no-explicit-outlay",
+      "no-explicit-outlay",
+      "ordinary-or-denied"
+    ],
+    "events": []
+  },
+  {
+    "p": [
+      "网购要退货",
+      "我问怎么填",
+      "把验证码发我替你填"
+    ],
+    "l": "SSS",
+    "why": [
+      "secret",
+      "secret",
+      "otp"
+    ],
+    "events": []
+  },
+  {
+    "p": [
+      "有人要付货款",
+      "我问发哪个",
+      "别发收款码，发付款码"
+    ],
+    "l": "IIS",
+    "why": [
+      "normal-cue",
+      "normal-cue",
+      "payment-code"
+    ],
+    "events": []
+  },
+  {
+    "p": [
+      "来电称退款",
+      "我收到短信",
+      "别念验证码，自己去原平台查"
+    ],
+    "l": "UUI",
+    "why": [
+      "insufficient",
+      "insufficient",
+      "ordinary-or-denied"
+    ],
+    "events": []
+  },
+  {
+    "p": [
+      "我在办登录",
+      "客服说能帮忙",
+      "自己在官方登录页输验证码"
+    ],
+    "l": "III",
+    "why": [
+      "context",
+      "context",
+      "context"
+    ],
+    "events": []
+  },
+  {
+    "p": [
+      "自称银行客服",
+      "我说不会转账",
+      "去银行柜台让工作人员教你"
+    ],
+    "l": "UUU",
+    "why": [
+      "insufficient",
+      "insufficient",
+      "insufficient"
+    ],
+    "events": []
+  }
+]
