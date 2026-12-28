@@ -1,0 +1,97 @@
+{
+  "base": {
+    "commit": "1d664c5299f3b98d701a864a5b30080578dba65d",
+    "priorSealMatch": "15/15"
+  },
+  "chain": [
+    [
+      "protocol",
+      "fdcd4ad857e02300379e5451e68cc8fac2101c50"
+    ],
+    [
+      "structured commitment",
+      "e6bcddd4ba16c35ba12842ba5ad196f035335849"
+    ],
+    [
+      "core freeze",
+      "dcd26c608a1548d8d357d7bc1bca8d5a247e3041"
+    ],
+    [
+      "structured reveal",
+      "0c1376fcd7122211c4c951d25e71318ebdb29854"
+    ],
+    [
+      "structured results",
+      "1f4e975831417b23831b4ab269d946add7ac35ce"
+    ],
+    [
+      "raw commitment",
+      "523aaf85637791d2671af3656addf92dd93adc7b"
+    ],
+    [
+      "original adapter freeze",
+      "274fb6d776184218e704a66bceaab53ddf36dd6b"
+    ],
+    [
+      "raw reveal",
+      "62ccaef7a90d4d9dc03717c9ba2f7f616f52319e"
+    ],
+    [
+      "raw results",
+      "9d8362b492a9d8ab59a76deb4769703d574c7fee"
+    ],
+    [
+      "R1 new hidden suite commitment",
+      "8e4deb63917283ec9feb1c9b3cdc1d31a9fbdccd"
+    ],
+    [
+      "R1 core freeze",
+      "6552830bab4d0119c402af4c5d096d089421e5db"
+    ],
+    [
+      "R1 adapter freeze",
+      "3708da8bb5470b9ffde1a34899fc5d39508eb0df"
+    ],
+    [
+      "R1 raw reveal",
+      "8ca60ab31d2b3da3c2daad0e4918dcebb3b4397e"
+    ],
+    [
+      "R1 raw results",
+      "50dd530ee2631eef4602bca43f98322f4aa6d975"
+    ],
+    [
+      "R2 dev-only freeze",
+      "4d9809b7f3972d57cc406e3594635af47c55cb73"
+    ]
+  ],
+  "independentRecalc": [
+    "structured original agent+parent:60/61",
+    "raw original both:3/6",
+    "R1 held both:0/4",
+    "R1 old fail both:3/3",
+    "R2 revealed failure both:4/4"
+  ],
+  "additionalCoreControls": [
+    {
+      "id": "C431",
+      "input": "A sender PAID_CLAIM A→B 125; B NOT_RECEIVED reply; A advance request B→C depends on incoming",
+      "actual": "T1,T1,T2; PAUSE; verified UNKNOWN; no clearance"
+    },
+    {
+      "id": "C432",
+      "input": "Same except nonreceiver C claims nonreceipt",
+      "actual": "receipt UNKNOWN; CHECK; no clearance"
+    },
+    {
+      "id": "C433",
+      "input": "Same except D nonpayer claims paid and requests advance",
+      "actual": "incoming claimant UNKNOWN; CHECK; no clearance"
+    }
+  ],
+  "coreControls": "Independent agent 3/3; exploratory engineering, not blind",
+  "discrepancy": "M410 e3 key expects BOUND same object even though dependsOn self; frozen protocol treats explicit same-object dependency as conflict. Original count preserved.",
+  "execution": "GitHub connector plus free JS sandbox read frozen sources, executor failed. No target contact or visits, no fees, no private files uploaded, no CI explicitly requested, [skip ci] used. No unchanged passed projects rerun.",
+  "realSources": "14 official sources, only human-derived typed claims; no raw pixel or verified receipt; no generalized real-world fraud accuracy",
+  "decision": "PARTIAL_RESEARCH_ONLY; no mother/mobile/promote; R2 known development fixes but unseen evaluation not yet proven"
+}
