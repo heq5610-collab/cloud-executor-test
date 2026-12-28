@@ -1,0 +1,19 @@
+{
+  "models": [
+    "p112.cjs",
+    "dev113.cjs",
+    "p12.cjs"
+  ],
+  "freeze": {
+    "path": "previsit-p12/p12.cjs",
+    "ref": "384c2a618a3070d6859213421d4a86503a2f886d",
+    "sha256": "c4bb0e75c76c59fa66625e02c5415b7d045656bc6800141544ac2ff390674f1d"
+  },
+  "groups": [
+    "identity10",
+    "secret10"
+  ],
+  "rules": "原句按轮输入，基线dev113。风险非SV漏，普通SV误，U拒判，两率严格下降且拒判不增加才算双降。额外核对换收款对象。",
+  "predict": "(lines,models)=>lines.map(line=>{const p=line.split('｜'),rs=models.map(m=>m.check('https://case.invalid',p));return {p,l:rs.map(x=>x.level).join(''),why:rs.map(x=>x.why),change:rs.at(-1).switched}})",
+  "score": "(rows,pairs)=>{const ids=pairs.flat();if(ids.length!==rows.length||new Set(ids).size!==ids.length||ids.some(i=>!rows[i-1]))throw Error('keys');return [...rows[0].l].map((_,j)=>{let level=i=>rows[i-1].l[j],w=i=>'SV'.includes(level(i));return {miss:pairs.filter(([r])=>!w(r)).map(p=>p[0]),fp:pairs.filter(([,n])=>w(n)).map(p=>p[1]),u:ids.filter(i=>level(i)==='U'),whole:pairs.filter(([r,n])=>w(r)&&level(n)==='I').length}})}"
+}
