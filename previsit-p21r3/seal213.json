@@ -1,0 +1,104 @@
+{
+  "project": "天眼·反诈 V0.3 P21.3",
+  "state": "PARTIAL_SEALED_RESEARCH_ONLY",
+  "date": "2026-12-28",
+  "branch": "research/previsit-p21r3-20261228",
+  "base": "60152abff1569fce3307b8e84b88fbbce8a0310f",
+  "preSealCommit": "212e9cf727f372482c4ecf17152eb56d0d8ff29e",
+  "finalResearchCode": "626a2a18de02b77ca2e440c16358304588cfa312",
+  "algorithm": "SHA-256 exact UTF-8 GitHub file bytes; seal excludes itself. Independent fetch preseal and final commit after manifest.",
+  "files": [
+    {
+      "path": "previsit-p21r3/protocol213.json",
+      "bytes": 1848,
+      "sha256": "caa8fed3216a244cd4b0bb5c39ec570d86cb2d7497ffcccd0cb2936a748fbbb3",
+      "blob": "0492368753267b08a34f3b62919a25514e36ad6b"
+    },
+    {
+      "path": "previsit-p21r3/blind-commitment213.json",
+      "bytes": 325,
+      "sha256": "c26c9c5143f861bd2680062938a8d5585fa9adb506d7f55484487d2955b771c8",
+      "blob": "3a00639b05945e389011a53f7081eee4c93ef607"
+    },
+    {
+      "path": "previsit-p21r3/link213.cjs",
+      "bytes": 6510,
+      "sha256": "bc60aac559b1c7091169a9635fd2b48973190e6bb4df857f99d68932bb0ba414",
+      "blob": "52e06095c8df5d6aa17733f5f6a07a27f1a0ba7e"
+    },
+    {
+      "path": "previsit-p21r3/blind-reveal213.json",
+      "bytes": 9697,
+      "sha256": "cf4e695a3bc47006d829400a131963ae849dcddab6ee0a3100a39cea55f7d76a",
+      "blob": "a9870c26ba4086b787e98cd89aba4ea9aec56f12"
+    },
+    {
+      "path": "previsit-p21r3/blind-results213.json",
+      "bytes": 5586,
+      "sha256": "a9d425434d60e2059baa96bb3f2c1b40a7ace30ee7c2e41cddbb75eab0fa9643",
+      "blob": "4065cc166bba528d13566939beeac17eede0b684"
+    },
+    {
+      "path": "previsit-p21r3/review213.cjs",
+      "bytes": 4457,
+      "sha256": "4f44aa3551d60692e886ed2dc525b301b06abc77b02a1028a603c8bb28574f54",
+      "blob": "1cb5ba922173ef70020bbc8c7a7f5bba70e7c844"
+    },
+    {
+      "path": "previsit-p21r3/gate-commitment213.json",
+      "bytes": 326,
+      "sha256": "bf0569fb8a1ce813745264c00635e21990710d4e35920fe22aa4af121c21fd2e",
+      "blob": "d5cbf559e11773d68741dd36af0586895d512c53"
+    },
+    {
+      "path": "previsit-p21r3/review213r1.cjs",
+      "bytes": 3273,
+      "sha256": "4c0d5c51a9291926a455c95b0af2609ffaad41a6a079f0e1e72ab2f041054c32",
+      "blob": "c7b66cf10718c62f87b2d4577e36e49063b0d9ec"
+    },
+    {
+      "path": "previsit-p21r3/review213r2.cjs",
+      "bytes": 2956,
+      "sha256": "81ef71a8d2888a732ce7fb50c6b7bfb562b72fc6db8b9213d5cb86fb572f6d42",
+      "blob": "bde45e63d71e3da36273d7f137c255cac3a8ca31"
+    },
+    {
+      "path": "previsit-p21r3/gate-reveal213.json",
+      "bytes": 6571,
+      "sha256": "cebb194cd8cd2d151b894b7e4ff75abf08005a52968a3d149740dc315ce3dd43",
+      "blob": "bbfa507cc37c0b7216e7de1653badaf8cbcbde2a"
+    },
+    {
+      "path": "previsit-p21r3/gate-results213.json",
+      "bytes": 4241,
+      "sha256": "737d2dbf4b2aa35159f1891d88102f09ea8d37db449c03737c187586d7484f32",
+      "blob": "1dad050061a7cfd9c0d5724c36e839949808a28b"
+    },
+    {
+      "path": "previsit-p21r3/evidence213.json",
+      "bytes": 34527,
+      "sha256": "74b8d7bdb0cab8cf173becec81392b635b9c8c184a01a73ab85c2751892895ab",
+      "blob": "0e3cf477209df57e14c3d9efde36bbb9a2b22a57"
+    },
+    {
+      "path": "previsit-p21r3/audit213.json",
+      "bytes": 9764,
+      "sha256": "32513fa883e44e335fe853e17e657dd1313a8fc0f3b8dbff37a1c15c4f288bf2",
+      "blob": "c06e8840fc4d17b54350d21098911fbcc6139933"
+    },
+    {
+      "path": "previsit-p21r3/REPORT213.md",
+      "bytes": 4378,
+      "sha256": "77995f4c67fad3d0e86d740a89eb1efb5272a4f48b209031cb7ca3fabb4e999b",
+      "blob": "f2e3739019bb22319a85403d15992e1081e8fbb6"
+    },
+    {
+      "path": "previsit-p21r3/RESUME213.json",
+      "bytes": 1382,
+      "sha256": "9439762885a41c21d3973154358e07a34c11b84b2d7c9ce346f316a263629061",
+      "blob": "565ec1fc6e4d28ebb0b1fbbb8aa33522765496a8"
+    }
+  ],
+  "presealMatched": 15,
+  "qualification": "Synthetic link 15/15, gate 14/14 + 6/6, R1 4/4, R2 2/3. No full real order pair, no real actual payment verification, one conservative false warning. Research only, do not start P22/modify mother."
+}
