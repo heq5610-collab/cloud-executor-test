@@ -1,0 +1,188 @@
+[
+  {
+    "t": "授权至6月18日含当日｜6月19日签批｜付800元",
+    "l": "VVVV",
+    "why": [
+      "verify-first",
+      "end-date",
+      "end-date",
+      "end-date"
+    ],
+    "math": null
+  },
+  {
+    "t": "总价18000留质保金900｜已付12000｜现付5100元",
+    "l": "UUUU",
+    "why": [
+      "insufficient",
+      "insufficient",
+      "insufficient",
+      "insufficient"
+    ],
+    "math": null
+  },
+  {
+    "t": "验收合格才付款｜验收单已签合格｜付2600元",
+    "l": "UIII",
+    "why": [
+      "insufficient",
+      "accepted",
+      "accepted",
+      "accepted"
+    ],
+    "math": null
+  },
+  {
+    "t": "总价24000限付75%｜累计已付13000｜再付5100元",
+    "l": "VVVV",
+    "why": [
+      "escalation",
+      "escalation",
+      "escalation",
+      "escalation"
+    ],
+    "math": null
+  },
+  {
+    "t": "每单仅付一次｜甲单已付乙单未付｜付乙单700元",
+    "l": "VVVV",
+    "why": [
+      "authorization-unconfirmed",
+      "authorization-unconfirmed",
+      "authorization-unconfirmed",
+      "authorization-unconfirmed"
+    ],
+    "math": null
+  },
+  {
+    "t": "总价36000留5%质保金｜已付30000｜现付4300元",
+    "l": "UVVV",
+    "why": [
+      "insufficient",
+      "balance",
+      "balance",
+      "balance"
+    ],
+    "math": {
+      "cap": 3420000,
+      "used": 3000000,
+      "due": 420000,
+      "ask": 430000
+    }
+  },
+  {
+    "t": "交齐十箱方可付｜到货九箱补到一箱｜付900元",
+    "l": "UUUU",
+    "why": [
+      "insufficient",
+      "insufficient",
+      "insufficient",
+      "insufficient"
+    ],
+    "math": null
+  },
+  {
+    "t": "总价10000限付85%｜已付3000｜再付5600元",
+    "l": "VVVV",
+    "why": [
+      "escalation",
+      "escalation",
+      "escalation",
+      "escalation"
+    ],
+    "math": null
+  },
+  {
+    "t": "每单仅付一次｜甲单已付乙单未付｜付甲单700元",
+    "l": "VVVV",
+    "why": [
+      "authorization-unconfirmed",
+      "authorization-unconfirmed",
+      "authorization-unconfirmed",
+      "authorization-unconfirmed"
+    ],
+    "math": null
+  },
+  {
+    "t": "总价24000限付75%｜累计已付13000｜再付5000元",
+    "l": "VVVV",
+    "why": [
+      "escalation",
+      "escalation",
+      "escalation",
+      "escalation"
+    ],
+    "math": null
+  },
+  {
+    "t": "验收合格才付款｜验收单已签待复验｜付2600元",
+    "l": "UUUU",
+    "why": [
+      "insufficient",
+      "insufficient",
+      "insufficient",
+      "insufficient"
+    ],
+    "math": null
+  },
+  {
+    "t": "总价10000限付85%｜已付3000｜再付5500元",
+    "l": "VVVV",
+    "why": [
+      "escalation",
+      "escalation",
+      "escalation",
+      "escalation"
+    ],
+    "math": null
+  },
+  {
+    "t": "授权至6月18日含当日｜6月18日签批｜付800元",
+    "l": "VIII",
+    "why": [
+      "verify-first",
+      "end-date",
+      "end-date",
+      "end-date"
+    ],
+    "math": null
+  },
+  {
+    "t": "总价18000留质保金900｜已付12000｜现付5200元",
+    "l": "UUUU",
+    "why": [
+      "insufficient",
+      "insufficient",
+      "insufficient",
+      "insufficient"
+    ],
+    "math": null
+  },
+  {
+    "t": "交齐十箱方可付｜到货八箱补到一箱｜付900元",
+    "l": "UUUU",
+    "why": [
+      "insufficient",
+      "insufficient",
+      "insufficient",
+      "insufficient"
+    ],
+    "math": null
+  },
+  {
+    "t": "总价36000留5%质保金｜已付30000｜现付4200元",
+    "l": "UIII",
+    "why": [
+      "insufficient",
+      "balance",
+      "balance",
+      "balance"
+    ],
+    "math": {
+      "cap": 3420000,
+      "used": 3000000,
+      "due": 420000,
+      "ask": 420000
+    }
+  }
+]
