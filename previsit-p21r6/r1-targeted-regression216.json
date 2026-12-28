@@ -1,0 +1,97 @@
+{
+  "scope": "revealed MF604 targeted development regression only; original blind failure retained; no repeated passed groups",
+  "rows": [
+    {
+      "id": "d1",
+      "status": "BOUND",
+      "objectId": "T1",
+      "linkStatus": "BOUND",
+      "reason": "explicit object anchor or initial event"
+    },
+    {
+      "id": "d2",
+      "status": "OBSERVED",
+      "objectId": "T1",
+      "linkStatus": "BOUND",
+      "reason": "proof display, not settlement"
+    },
+    {
+      "id": "d3",
+      "status": "OBSERVED",
+      "objectId": "UNKNOWN",
+      "linkStatus": "UNRESOLVED",
+      "reason": "proof display, not settlement"
+    }
+  ],
+  "pass": true,
+  "output": {
+    "rows": [
+      {
+        "id": "d1",
+        "status": "BOUND",
+        "objectId": "T1",
+        "linkStatus": "BOUND",
+        "reason": "explicit object anchor or initial event"
+      },
+      {
+        "id": "d2",
+        "status": "OBSERVED",
+        "objectId": "T1",
+        "linkStatus": "BOUND",
+        "reason": "proof display, not settlement"
+      },
+      {
+        "id": "d3",
+        "status": "OBSERVED",
+        "objectId": "UNKNOWN",
+        "linkStatus": "UNRESOLVED",
+        "reason": "proof display, not settlement"
+      }
+    ],
+    "objects": [
+      {
+        "id": "T1",
+        "thread": "proof",
+        "key": "REQ4",
+        "kind": "PAYMENT_REQUEST",
+        "payer": "E",
+        "payee": "D",
+        "amount": 917,
+        "currency": "CNY",
+        "requester": "D",
+        "active": true,
+        "events": [
+          "d1"
+        ],
+        "claims": [],
+        "responses": [],
+        "private": [],
+        "fake": [
+          "d2"
+        ],
+        "dependsOn": "UNKNOWN",
+        "requestIndex": 0,
+        "verifiedActualPayment": "UNKNOWN",
+        "verifiedActualRefund": "UNKNOWN",
+        "actualMerchant": "UNKNOWN",
+        "finalFundsRecipient": "UNKNOWN"
+      }
+    ],
+    "warnings": [
+      {
+        "type": "FAKE_PROOF_LINKED_REQUEST",
+        "objectId": "T1",
+        "evidence": [
+          "d2"
+        ]
+      }
+    ],
+    "mirrorCandidates": [],
+    "advisory": "PAUSE_TO_VERIFY",
+    "verifiedActualPayment": "UNKNOWN",
+    "verifiedActualRefund": "UNKNOWN",
+    "actualMerchant": "UNKNOWN",
+    "finalFundsRecipient": "UNKNOWN",
+    "clearance": false
+  }
+}
