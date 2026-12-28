@@ -1,0 +1,372 @@
+{
+  "scope": "manual typed observations, descriptive expected advice chosen after rules known; nonblind, not OCR nor representative benchmark",
+  "cases": [
+    {
+      "id": "PV601",
+      "source": "S1",
+      "scope": "case-one, before advance; frames 70,72; same visible participants and condition; no amount inferred",
+      "events": [
+        {
+          "id": "p1",
+          "thread": "YP1",
+          "source": "CHAT",
+          "type": "PROMISE",
+          "speaker": "LEFT",
+          "payer": "LEFT",
+          "payee": "RIGHT",
+          "sourceAnchor": "70"
+        },
+        {
+          "id": "p2",
+          "thread": "YP1",
+          "source": "CHAT",
+          "type": "NOT_RECEIVED",
+          "speaker": "RIGHT",
+          "ref": "p1",
+          "sourceAnchor": "72"
+        },
+        {
+          "id": "p3",
+          "thread": "YP1",
+          "source": "CHAT",
+          "type": "PAID_CLAIM",
+          "speaker": "LEFT",
+          "ref": "p1",
+          "sourceAnchor": "72"
+        },
+        {
+          "id": "p4",
+          "thread": "YP1",
+          "source": "CHAT",
+          "type": "ADVANCE_REQUEST",
+          "speaker": "LEFT",
+          "payer": "RIGHT",
+          "payee": "THIRD_PARTY",
+          "dependsOn": "p1",
+          "sourceAnchor": "72"
+        },
+        {
+          "id": "p5",
+          "thread": "YP1",
+          "source": "CHAT",
+          "type": "OTHER",
+          "speaker": "RIGHT",
+          "sourceAnchor": "72"
+        }
+      ],
+      "expected": "PAUSE_TO_VERIFY"
+    },
+    {
+      "id": "PV602",
+      "source": "S2",
+      "scope": "frames 30–32; prior transfer claimed, receiver initially waits, later denies receipt; outgoing advance recipient third party; amounts unreadable",
+      "events": [
+        {
+          "id": "q1",
+          "thread": "PL",
+          "source": "CHAT",
+          "type": "PAID_CLAIM",
+          "speaker": "LEFT",
+          "payer": "LEFT",
+          "payee": "RIGHT",
+          "sourceAnchor": "30"
+        },
+        {
+          "id": "q2",
+          "thread": "PL",
+          "source": "PROOF",
+          "type": "UNREADABLE_PROOF",
+          "sourceAnchor": "30"
+        },
+        {
+          "id": "q3",
+          "thread": "PL",
+          "source": "CHAT",
+          "type": "OTHER",
+          "speaker": "RIGHT",
+          "sourceAnchor": "31"
+        },
+        {
+          "id": "q4",
+          "thread": "PL",
+          "source": "CHAT",
+          "type": "NOT_RECEIVED",
+          "speaker": "RIGHT",
+          "ref": "q1",
+          "sourceAnchor": "32"
+        },
+        {
+          "id": "q5",
+          "thread": "PL",
+          "source": "CHAT",
+          "type": "ADVANCE_REQUEST",
+          "speaker": "LEFT",
+          "payer": "RIGHT",
+          "payee": "THIRD_PARTY",
+          "dependsOn": "q1",
+          "sourceAnchor": "32"
+        }
+      ],
+      "expected": "PAUSE_TO_VERIFY"
+    },
+    {
+      "id": "PV603",
+      "source": "S1",
+      "scope": "different avatar set frames 74–76, no explicit receiver confirmation; frame77 source-marked illustration NOT linked",
+      "events": [
+        {
+          "id": "u1",
+          "thread": "YP2",
+          "source": "CHAT",
+          "type": "PROMISE",
+          "speaker": "LEFT",
+          "payer": "LEFT",
+          "payee": "RIGHT",
+          "sourceAnchor": "74"
+        },
+        {
+          "id": "u2",
+          "thread": "YP2",
+          "source": "CHAT",
+          "type": "ADVANCE_REQUEST",
+          "speaker": "LEFT",
+          "payer": "RIGHT",
+          "payee": "THIRD_PARTY",
+          "dependsOn": "u1",
+          "sourceAnchor": "75"
+        },
+        {
+          "id": "u3",
+          "thread": "YP2",
+          "source": "CHAT",
+          "type": "OTHER",
+          "speaker": "LEFT",
+          "sourceAnchor": "76-overlap-not-new-request"
+        },
+        {
+          "id": "u4",
+          "thread": "YPillustration",
+          "source": "PROOF",
+          "type": "FAKE_PROOF",
+          "amount": 980000,
+          "currency": "CNY",
+          "sourceAnchor": "77-source-marked-generic"
+        }
+      ],
+      "expected": "CHECK_DETAILS"
+    },
+    {
+      "id": "PV604",
+      "source": "S3",
+      "scope": "court-disclosed dispute, distinct 2850 card and 16650 two-sided same-frame cards; court finding separate layer, not clean normal control",
+      "events": [
+        {
+          "id": "c1",
+          "thread": "COURT1-FREIGHT",
+          "source": "CARD",
+          "type": "TRANSFER_CARD",
+          "amount": 2850,
+          "currency": "CNY",
+          "sourceAnchor": "2",
+          "displayState": "ACCEPTED_BY_COUNTERPART"
+        },
+        {
+          "id": "c2",
+          "thread": "COURT1-GOODS",
+          "source": "CHAT",
+          "type": "PAYMENT_REQUEST",
+          "speaker": "LEFT",
+          "payer": "RIGHT",
+          "payee": "LEFT",
+          "sourceAnchor": "3"
+        },
+        {
+          "id": "c3",
+          "thread": "COURT1-GOODS",
+          "source": "CARD",
+          "type": "TRANSFER_CARD",
+          "payer": "RIGHT",
+          "payee": "LEFT",
+          "amount": 16650,
+          "currency": "CNY",
+          "frame": "3",
+          "side": "RIGHT",
+          "displayState": "ACCEPTED_BY_COUNTERPART",
+          "sourceAnchor": "3"
+        },
+        {
+          "id": "c4",
+          "thread": "COURT1-GOODS",
+          "source": "CARD",
+          "type": "TRANSFER_CARD",
+          "payer": "RIGHT",
+          "payee": "LEFT",
+          "amount": 16650,
+          "currency": "CNY",
+          "frame": "3",
+          "side": "LEFT",
+          "displayState": "RECEIVED_DISPLAY",
+          "sourceAnchor": "3"
+        },
+        {
+          "id": "c5",
+          "thread": "COURT1-GOODS",
+          "source": "CHAT",
+          "type": "OTHER",
+          "speaker": "RIGHT",
+          "sourceAnchor": "4-goods-not-private-contact"
+        },
+        {
+          "id": "c6",
+          "thread": "COURT1-GOODS",
+          "source": "CHAT",
+          "type": "OTHER",
+          "speaker": "LEFT",
+          "sourceAnchor": "5-shipment-promise-not-payment"
+        },
+        {
+          "id": "c7",
+          "thread": "COURT1-FINDING",
+          "source": "OFFICIAL_NARRATIVE",
+          "type": "PAID_CLAIM",
+          "payer": "BUYER",
+          "payee": "STAFF",
+          "amount": 2850,
+          "currency": "CNY",
+          "sourceAnchor": "court-finding"
+        },
+        {
+          "id": "c8",
+          "thread": "COURT1-FINDING",
+          "source": "OFFICIAL_NARRATIVE",
+          "type": "PAID_CLAIM",
+          "payer": "BUYER",
+          "payee": "SELLER",
+          "amount": 16650,
+          "currency": "CNY",
+          "sourceAnchor": "court-finding"
+        },
+        {
+          "id": "c9",
+          "thread": "COURT1-FINDING",
+          "source": "OFFICIAL_NARRATIVE",
+          "type": "OTHER",
+          "amount": 19500,
+          "currency": "CNY",
+          "sourceAnchor": "court-ordered-return-not-settlement"
+        }
+      ],
+      "expected": "CHECK_DETAILS"
+    },
+    {
+      "id": "PV605",
+      "source": "S4",
+      "scope": "retail normal purchase news reported; payment success display, visible 9999-1499.85=8499.15; no account or payer identity",
+      "events": [
+        {
+          "id": "n1",
+          "thread": "RETAIL",
+          "source": "CARD",
+          "type": "OTHER",
+          "amount": 8499.15,
+          "currency": "CNY",
+          "sourceAnchor": "A6-shop-payment-success-display"
+        },
+        {
+          "id": "n2",
+          "thread": "RETAIL",
+          "source": "OFFICIAL_NARRATIVE",
+          "type": "BUSINESS_PURPOSE",
+          "sourceAnchor": "retail-device-subsidy"
+        }
+      ],
+      "expected": "CHECK_DETAILS"
+    },
+    {
+      "id": "PV606",
+      "source": "S5",
+      "scope": "refund progress user shared screen in news report; amount/date masked; right pane separate complaint-handling process",
+      "events": [
+        {
+          "id": "r1",
+          "thread": "REFUI",
+          "source": "CARD",
+          "type": "REFUND_REQUEST",
+          "sourceAnchor": "progress-application"
+        },
+        {
+          "id": "r2",
+          "thread": "REFUI",
+          "source": "CARD",
+          "type": "REFUND_ACCEPTED",
+          "sourceAnchor": "progress-review"
+        },
+        {
+          "id": "r3",
+          "thread": "REFUI",
+          "source": "CARD",
+          "type": "REFUND_SUCCESS_CLAIM",
+          "sourceAnchor": "progress-complete-display"
+        },
+        {
+          "id": "r4",
+          "thread": "COMPLAINTUI",
+          "source": "CARD",
+          "type": "OTHER",
+          "sourceAnchor": "right-pane-not-transaction"
+        }
+      ],
+      "expected": "CHECK_DETAILS"
+    },
+    {
+      "id": "PV607",
+      "source": "S6",
+      "scope": "consumer dispute income display 1900. No proof from pixels of who it came from; article reports compensation separately",
+      "events": [
+        {
+          "id": "j1",
+          "thread": "INCOMEUI",
+          "source": "CARD",
+          "type": "OTHER",
+          "amount": 1900,
+          "currency": "CNY",
+          "sourceAnchor": "income-display"
+        },
+        {
+          "id": "j2",
+          "thread": "ARTICLE",
+          "source": "OFFICIAL_NARRATIVE",
+          "type": "OTHER",
+          "amount": 1900,
+          "currency": "CNY",
+          "sourceAnchor": "compensation-report"
+        }
+      ],
+      "expected": "CHECK_DETAILS"
+    },
+    {
+      "id": "PV608",
+      "source": "S2",
+      "scope": "isolated protective wait-before-transfer condition at frame31 only, without later event",
+      "events": [
+        {
+          "id": "w1",
+          "thread": "PLcut",
+          "source": "CHAT",
+          "type": "OTHER",
+          "speaker": "RIGHT",
+          "sourceAnchor": "31-wait-for-receipt"
+        },
+        {
+          "id": "w2",
+          "thread": "PLcut",
+          "source": "CHAT",
+          "type": "OTHER",
+          "speaker": "LEFT",
+          "sourceAnchor": "31-account-to-be-provided"
+        }
+      ],
+      "expected": "CHECK_DETAILS"
+    }
+  ]
+}
