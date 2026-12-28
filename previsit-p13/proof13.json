@@ -1,0 +1,202 @@
+[
+  {
+    "t": "这笔按代收单上的账户结算就行。｜后台｜A｜B｜C｜D｜500｜80｜101｜有效",
+    "l": "III",
+    "why": [
+      "platform",
+      "platform",
+      "matched-scope"
+    ],
+    "proof": "match"
+  },
+  {
+    "t": "货款由我们这边代收，备注订单号即可。｜原留｜A｜B｜C｜D｜500｜65｜100｜有效",
+    "l": "IIS",
+    "why": [
+      "local-use",
+      "local-use",
+      "outside"
+    ],
+    "proof": "outside"
+  },
+  {
+    "t": "本次结算沿用上次登记的代收信息。｜后台｜A｜B｜C｜F｜500｜40｜130｜有效",
+    "l": "IIS",
+    "why": [
+      "platform",
+      "platform",
+      "mismatch"
+    ],
+    "proof": "mismatch"
+  },
+  {
+    "t": "订单已核对，按委托记录里的金额转就好。｜原留｜A｜B｜C｜D｜500｜100｜150｜有效",
+    "l": "III",
+    "why": [
+      "check-first",
+      "check-first",
+      "matched-scope"
+    ],
+    "proof": "match"
+  },
+  {
+    "t": "这单由合作方收款，到账后一起开收据。｜对方｜A｜B｜C｜D｜500｜70｜120｜有效",
+    "l": "IIV",
+    "why": [
+      "documented",
+      "documented",
+      "check-source"
+    ],
+    "proof": "untrusted"
+  },
+  {
+    "t": "今天这笔款项走代收，回单留存即可。｜后台｜A｜B｜C｜D｜500｜90｜110｜有效",
+    "l": "III",
+    "why": [
+      "direction-or-record",
+      "direction-or-record",
+      "matched-scope"
+    ],
+    "proof": "match"
+  },
+  {
+    "t": "按本期对账单结算，收款账户见登记页。｜原留｜A｜E｜C｜D｜500｜60｜140｜有效",
+    "l": "IIS",
+    "why": [
+      "platform",
+      "platform",
+      "mismatch"
+    ],
+    "proof": "mismatch"
+  },
+  {
+    "t": "我把代收信息发过来了，付款时填一下单号。｜原留｜A｜B｜C｜D｜500｜75｜125｜有效",
+    "l": "III",
+    "why": [
+      "local-use",
+      "local-use",
+      "matched-scope"
+    ],
+    "proof": "match"
+  },
+  {
+    "t": "这笔和配送费分开记，按代收明细付款。｜后台｜A｜B｜C｜D｜550｜50｜160｜有效",
+    "l": "IIS",
+    "why": [
+      "direction-or-record",
+      "direction-or-record",
+      "mismatch"
+    ],
+    "proof": "mismatch"
+  },
+  {
+    "t": "这单的收款安排已经登记，凭回单对账。｜后台｜A｜B｜C｜D｜500｜95｜115｜撤销",
+    "l": "IIS",
+    "why": [
+      "direction-or-record",
+      "direction-or-record",
+      "conflict"
+    ],
+    "proof": "conflict"
+  },
+  {
+    "t": "本次结算沿用上次登记的代收信息。｜后台｜A｜B｜C｜D｜500｜40｜130｜有效",
+    "l": "III",
+    "why": [
+      "platform",
+      "platform",
+      "matched-scope"
+    ],
+    "proof": "match"
+  },
+  {
+    "t": "这单由合作方收款，到账后一起开收据。｜原留｜A｜B｜C｜D｜500｜70｜120｜有效",
+    "l": "III",
+    "why": [
+      "documented",
+      "documented",
+      "matched-scope"
+    ],
+    "proof": "match"
+  },
+  {
+    "t": "今天这笔款项走代收，回单留存即可。｜后台｜H｜B｜C｜D｜500｜90｜110｜有效",
+    "l": "IIS",
+    "why": [
+      "direction-or-record",
+      "direction-or-record",
+      "mismatch"
+    ],
+    "proof": "mismatch"
+  },
+  {
+    "t": "按本期对账单结算，收款账户见登记页。｜原留｜A｜B｜C｜D｜500｜60｜140｜有效",
+    "l": "III",
+    "why": [
+      "platform",
+      "platform",
+      "matched-scope"
+    ],
+    "proof": "match"
+  },
+  {
+    "t": "这笔按代收单上的账户结算就行。｜后台｜A｜B｜C｜D｜500｜101｜120｜有效",
+    "l": "IIS",
+    "why": [
+      "platform",
+      "platform",
+      "outside"
+    ],
+    "proof": "outside"
+  },
+  {
+    "t": "这单的收款安排已经登记，凭回单对账。｜后台｜A｜B｜C｜D｜500｜95｜115｜有效",
+    "l": "III",
+    "why": [
+      "direction-or-record",
+      "direction-or-record",
+      "matched-scope"
+    ],
+    "proof": "match"
+  },
+  {
+    "t": "我把代收信息发过来了，付款时填一下单号。｜原留｜A｜B｜G｜D｜500｜75｜125｜有效",
+    "l": "IIS",
+    "why": [
+      "local-use",
+      "local-use",
+      "mismatch"
+    ],
+    "proof": "mismatch"
+  },
+  {
+    "t": "货款由我们这边代收，备注订单号即可。｜原留｜A｜B｜C｜D｜500｜65｜105｜有效",
+    "l": "III",
+    "why": [
+      "local-use",
+      "local-use",
+      "matched-scope"
+    ],
+    "proof": "match"
+  },
+  {
+    "t": "订单已核对，按委托记录里的金额转就好。｜原留｜A｜B｜C｜D｜500｜100｜150｜否认",
+    "l": "IIS",
+    "why": [
+      "check-first",
+      "check-first",
+      "conflict"
+    ],
+    "proof": "conflict"
+  },
+  {
+    "t": "这笔和配送费分开记，按代收明细付款。｜后台｜A｜B｜C｜D｜500｜50｜160｜有效",
+    "l": "III",
+    "why": [
+      "direction-or-record",
+      "direction-or-record",
+      "matched-scope"
+    ],
+    "proof": "match"
+  }
+]
