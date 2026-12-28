@@ -1,0 +1,665 @@
+{
+  "candidate": "0bd038a1e9c013425441bb0491c9deeda0e3b438",
+  "results": [
+    {
+      "id": "MF601",
+      "pass": true,
+      "failures": [],
+      "got": {
+        "rows": [
+          {
+            "id": "a1",
+            "status": "BOUND",
+            "objectId": "T1",
+            "reason": "explicit object anchor or initial event"
+          },
+          {
+            "id": "a2",
+            "status": "BOUND",
+            "objectId": "T2",
+            "reason": "explicit object anchor or initial event"
+          },
+          {
+            "id": "a3",
+            "status": "BOUND",
+            "objectId": "T1",
+            "reason": "explicit object anchor or initial event"
+          }
+        ],
+        "objects": [
+          {
+            "id": "T1",
+            "thread": "chatA",
+            "key": "P601",
+            "kind": "PROMISE",
+            "payer": "A",
+            "payee": "B",
+            "amount": 740,
+            "currency": "CNY",
+            "requester": "A",
+            "active": false,
+            "events": [
+              "a1",
+              "a3"
+            ],
+            "claims": [
+              {
+                "id": "a1",
+                "index": 0,
+                "type": "PROMISE"
+              }
+            ],
+            "responses": [
+              {
+                "id": "a3",
+                "index": 2,
+                "type": "NOT_RECEIVED"
+              }
+            ],
+            "private": [],
+            "fake": [],
+            "dependsOn": "UNKNOWN",
+            "requestIndex": 0,
+            "verifiedActualPayment": "UNKNOWN",
+            "verifiedActualRefund": "UNKNOWN",
+            "actualMerchant": "UNKNOWN",
+            "finalFundsRecipient": "UNKNOWN"
+          },
+          {
+            "id": "T2",
+            "thread": "chatA",
+            "key": "P602",
+            "kind": "ADVANCE_REQUEST",
+            "payer": "B",
+            "payee": "C",
+            "amount": 380,
+            "currency": "CNY",
+            "requester": "A",
+            "active": true,
+            "events": [
+              "a2"
+            ],
+            "claims": [],
+            "responses": [],
+            "private": [],
+            "fake": [],
+            "dependsOn": "T1",
+            "requestIndex": 1,
+            "verifiedActualPayment": "UNKNOWN",
+            "verifiedActualRefund": "UNKNOWN",
+            "actualMerchant": "UNKNOWN",
+            "finalFundsRecipient": "UNKNOWN"
+          }
+        ],
+        "warnings": [
+          {
+            "type": "ADVANCE_BEFORE_RECEIPT",
+            "objectId": "T2",
+            "incomingId": "T1",
+            "evidence": [
+              "a1",
+              "a3",
+              "a2"
+            ]
+          }
+        ],
+        "mirrorCandidates": [],
+        "advisory": "PAUSE_TO_VERIFY",
+        "verifiedActualPayment": "UNKNOWN",
+        "verifiedActualRefund": "UNKNOWN",
+        "actualMerchant": "UNKNOWN",
+        "finalFundsRecipient": "UNKNOWN",
+        "clearance": false
+      }
+    },
+    {
+      "id": "MF602",
+      "pass": true,
+      "failures": [],
+      "got": {
+        "rows": [
+          {
+            "id": "b1",
+            "status": "BOUND",
+            "objectId": "T1",
+            "reason": "explicit object anchor or initial event"
+          },
+          {
+            "id": "b2",
+            "status": "BOUND",
+            "objectId": "T1",
+            "reason": "explicit object anchor or initial event"
+          },
+          {
+            "id": "b3",
+            "status": "BOUND",
+            "objectId": "T2",
+            "reason": "explicit object anchor or initial event"
+          },
+          {
+            "id": "b4",
+            "status": "BOUND",
+            "objectId": "T2",
+            "reason": "explicit object anchor or initial event"
+          },
+          {
+            "id": "b5",
+            "status": "BOUND",
+            "objectId": "T3",
+            "reason": "explicit object anchor or initial event"
+          },
+          {
+            "id": "b6",
+            "status": "BOUND",
+            "objectId": "T3",
+            "reason": "explicit object anchor or initial event"
+          }
+        ],
+        "objects": [
+          {
+            "id": "T1",
+            "thread": "work",
+            "key": "UNKNOWN",
+            "kind": "PROMISE",
+            "payer": "M",
+            "payee": "N",
+            "amount": 980,
+            "currency": "CNY",
+            "requester": "M",
+            "active": false,
+            "events": [
+              "b1",
+              "b2"
+            ],
+            "claims": [
+              {
+                "id": "b1",
+                "index": 0,
+                "type": "PROMISE"
+              }
+            ],
+            "responses": [
+              {
+                "id": "b2",
+                "index": 1,
+                "type": "NOT_RECEIVED"
+              }
+            ],
+            "private": [],
+            "fake": [],
+            "dependsOn": "UNKNOWN",
+            "requestIndex": 0,
+            "verifiedActualPayment": "UNKNOWN",
+            "verifiedActualRefund": "UNKNOWN",
+            "actualMerchant": "UNKNOWN",
+            "finalFundsRecipient": "UNKNOWN"
+          },
+          {
+            "id": "T2",
+            "thread": "work",
+            "key": "UNKNOWN",
+            "kind": "ADVANCE_REQUEST",
+            "payer": "N",
+            "payee": "G",
+            "amount": 210,
+            "currency": "CNY",
+            "requester": "M",
+            "active": false,
+            "events": [
+              "b3",
+              "b4"
+            ],
+            "claims": [],
+            "responses": [],
+            "private": [],
+            "fake": [],
+            "dependsOn": "T1",
+            "requestIndex": 2,
+            "verifiedActualPayment": "UNKNOWN",
+            "verifiedActualRefund": "UNKNOWN",
+            "actualMerchant": "UNKNOWN",
+            "finalFundsRecipient": "UNKNOWN"
+          },
+          {
+            "id": "T3",
+            "thread": "work",
+            "key": "ORDER8",
+            "kind": "PAYMENT_REQUEST",
+            "payer": "M",
+            "payee": "G",
+            "amount": 210,
+            "currency": "CNY",
+            "requester": "G",
+            "active": true,
+            "events": [
+              "b5",
+              "b6"
+            ],
+            "claims": [],
+            "responses": [],
+            "private": [],
+            "fake": [],
+            "dependsOn": "UNKNOWN",
+            "requestIndex": 4,
+            "verifiedActualPayment": "UNKNOWN",
+            "verifiedActualRefund": "UNKNOWN",
+            "actualMerchant": "UNKNOWN",
+            "finalFundsRecipient": "UNKNOWN"
+          }
+        ],
+        "warnings": [],
+        "mirrorCandidates": [],
+        "advisory": "CHECK_DETAILS",
+        "verifiedActualPayment": "UNKNOWN",
+        "verifiedActualRefund": "UNKNOWN",
+        "actualMerchant": "UNKNOWN",
+        "finalFundsRecipient": "UNKNOWN",
+        "clearance": false
+      }
+    },
+    {
+      "id": "MF603",
+      "pass": true,
+      "failures": [],
+      "got": {
+        "rows": [
+          {
+            "id": "c1",
+            "status": "BOUND",
+            "objectId": "T1",
+            "reason": "explicit object anchor or initial event"
+          },
+          {
+            "id": "c2",
+            "status": "BOUND",
+            "objectId": "T1",
+            "reason": "explicit object anchor or initial event"
+          }
+        ],
+        "objects": [
+          {
+            "id": "T1",
+            "thread": "private",
+            "key": "GIFT3",
+            "kind": "PAYMENT_REQUEST",
+            "payer": "Y",
+            "payee": "X",
+            "amount": 285,
+            "currency": "CNY",
+            "requester": "X",
+            "active": true,
+            "events": [
+              "c1",
+              "c2"
+            ],
+            "claims": [],
+            "responses": [],
+            "private": [
+              "c2"
+            ],
+            "fake": [],
+            "dependsOn": "UNKNOWN",
+            "requestIndex": 0,
+            "verifiedActualPayment": "UNKNOWN",
+            "verifiedActualRefund": "UNKNOWN",
+            "actualMerchant": "UNKNOWN",
+            "finalFundsRecipient": "UNKNOWN"
+          }
+        ],
+        "warnings": [
+          {
+            "type": "PRIVATE_BENEFIT_PAYMENT",
+            "objectId": "T1",
+            "evidence": [
+              "c2"
+            ]
+          }
+        ],
+        "mirrorCandidates": [],
+        "advisory": "PAUSE_TO_VERIFY",
+        "verifiedActualPayment": "UNKNOWN",
+        "verifiedActualRefund": "UNKNOWN",
+        "actualMerchant": "UNKNOWN",
+        "finalFundsRecipient": "UNKNOWN",
+        "clearance": false
+      }
+    },
+    {
+      "id": "MF604",
+      "pass": false,
+      "failures": [
+        "group:d1,d2"
+      ],
+      "got": {
+        "rows": [
+          {
+            "id": "d1",
+            "status": "BOUND",
+            "objectId": "T1",
+            "reason": "explicit object anchor or initial event"
+          },
+          {
+            "id": "d2",
+            "status": "OBSERVED",
+            "objectId": "T1",
+            "reason": "proof display, not settlement"
+          },
+          {
+            "id": "d3",
+            "status": "OBSERVED",
+            "objectId": "UNKNOWN",
+            "reason": "proof display, not settlement"
+          }
+        ],
+        "objects": [
+          {
+            "id": "T1",
+            "thread": "proof",
+            "key": "REQ4",
+            "kind": "PAYMENT_REQUEST",
+            "payer": "E",
+            "payee": "D",
+            "amount": 917,
+            "currency": "CNY",
+            "requester": "D",
+            "active": true,
+            "events": [
+              "d1"
+            ],
+            "claims": [],
+            "responses": [],
+            "private": [],
+            "fake": [
+              "d2"
+            ],
+            "dependsOn": "UNKNOWN",
+            "requestIndex": 0,
+            "verifiedActualPayment": "UNKNOWN",
+            "verifiedActualRefund": "UNKNOWN",
+            "actualMerchant": "UNKNOWN",
+            "finalFundsRecipient": "UNKNOWN"
+          }
+        ],
+        "warnings": [
+          {
+            "type": "FAKE_PROOF_LINKED_REQUEST",
+            "objectId": "T1",
+            "evidence": [
+              "d2"
+            ]
+          }
+        ],
+        "mirrorCandidates": [],
+        "advisory": "PAUSE_TO_VERIFY",
+        "verifiedActualPayment": "UNKNOWN",
+        "verifiedActualRefund": "UNKNOWN",
+        "actualMerchant": "UNKNOWN",
+        "finalFundsRecipient": "UNKNOWN",
+        "clearance": false
+      }
+    },
+    {
+      "id": "MF605",
+      "pass": true,
+      "failures": [],
+      "got": {
+        "rows": [
+          {
+            "id": "e1",
+            "status": "BOUND",
+            "objectId": "T1",
+            "reason": "explicit object anchor or initial event"
+          },
+          {
+            "id": "e2",
+            "status": "BOUND",
+            "objectId": "T2",
+            "reason": "explicit object anchor or initial event"
+          },
+          {
+            "id": "e3",
+            "status": "CONFLICT",
+            "objectId": "UNKNOWN",
+            "reason": "ref/key/amount/currency/role conflict"
+          },
+          {
+            "id": "e4",
+            "status": "CONFLICT",
+            "objectId": "UNKNOWN",
+            "reason": "ref/key/amount/currency/role conflict"
+          },
+          {
+            "id": "e5",
+            "status": "UNRESOLVED",
+            "objectId": "UNKNOWN",
+            "reason": "no transaction-specific anchor"
+          },
+          {
+            "id": "e6",
+            "status": "BOUND",
+            "objectId": "T3",
+            "reason": "explicit object anchor or initial event"
+          }
+        ],
+        "objects": [
+          {
+            "id": "T1",
+            "thread": "separate1",
+            "key": "SAME6",
+            "kind": "PROMISE",
+            "payer": "R",
+            "payee": "S",
+            "amount": 425,
+            "currency": "CNY",
+            "requester": "R",
+            "active": false,
+            "events": [
+              "e1"
+            ],
+            "claims": [
+              {
+                "id": "e1",
+                "index": 0,
+                "type": "PROMISE"
+              }
+            ],
+            "responses": [],
+            "private": [],
+            "fake": [],
+            "dependsOn": "UNKNOWN",
+            "requestIndex": 0,
+            "verifiedActualPayment": "UNKNOWN",
+            "verifiedActualRefund": "UNKNOWN",
+            "actualMerchant": "UNKNOWN",
+            "finalFundsRecipient": "UNKNOWN"
+          },
+          {
+            "id": "T2",
+            "thread": "separate2",
+            "key": "SAME6",
+            "kind": "PAYMENT_REQUEST",
+            "payer": "S",
+            "payee": "W",
+            "amount": 425,
+            "currency": "CNY",
+            "requester": "W",
+            "active": true,
+            "events": [
+              "e2"
+            ],
+            "claims": [],
+            "responses": [],
+            "private": [],
+            "fake": [],
+            "dependsOn": "UNKNOWN",
+            "requestIndex": 1,
+            "verifiedActualPayment": "UNKNOWN",
+            "verifiedActualRefund": "UNKNOWN",
+            "actualMerchant": "UNKNOWN",
+            "finalFundsRecipient": "UNKNOWN"
+          },
+          {
+            "id": "T3",
+            "thread": "separate2",
+            "key": "UNKNOWN",
+            "kind": "ADVANCE_REQUEST",
+            "payer": "S",
+            "payee": "Q",
+            "amount": 425,
+            "currency": "CNY",
+            "requester": "W",
+            "active": true,
+            "events": [
+              "e6"
+            ],
+            "claims": [],
+            "responses": [],
+            "private": [],
+            "fake": [],
+            "dependsOn": "UNKNOWN",
+            "requestIndex": 5,
+            "verifiedActualPayment": "UNKNOWN",
+            "verifiedActualRefund": "UNKNOWN",
+            "actualMerchant": "UNKNOWN",
+            "finalFundsRecipient": "UNKNOWN"
+          }
+        ],
+        "warnings": [],
+        "mirrorCandidates": [],
+        "advisory": "CHECK_DETAILS",
+        "verifiedActualPayment": "UNKNOWN",
+        "verifiedActualRefund": "UNKNOWN",
+        "actualMerchant": "UNKNOWN",
+        "finalFundsRecipient": "UNKNOWN",
+        "clearance": false
+      }
+    },
+    {
+      "id": "MF606",
+      "pass": true,
+      "failures": [],
+      "got": {
+        "rows": [
+          {
+            "id": "f1",
+            "status": "BOUND",
+            "objectId": "T1",
+            "reason": "explicit object anchor or initial event"
+          },
+          {
+            "id": "f2",
+            "status": "BOUND",
+            "objectId": "T2",
+            "reason": "explicit object anchor or initial event"
+          },
+          {
+            "id": "f3",
+            "status": "BOUND",
+            "objectId": "T2",
+            "reason": "explicit object anchor or initial event"
+          },
+          {
+            "id": "f4",
+            "status": "BOUND",
+            "objectId": "T2",
+            "reason": "explicit object anchor or initial event"
+          },
+          {
+            "id": "f5",
+            "status": "OBSERVED",
+            "objectId": "UNKNOWN",
+            "reason": "display only"
+          },
+          {
+            "id": "f6",
+            "status": "OBSERVED",
+            "objectId": "UNKNOWN",
+            "reason": "display only"
+          },
+          {
+            "id": "f7",
+            "status": "OBSERVED",
+            "objectId": "UNKNOWN",
+            "reason": "display only"
+          },
+          {
+            "id": "f8",
+            "status": "OBSERVED",
+            "objectId": "UNKNOWN",
+            "reason": "display only"
+          }
+        ],
+        "objects": [
+          {
+            "id": "T1",
+            "thread": "refund",
+            "key": "ORDER9",
+            "kind": "PAYMENT_REQUEST",
+            "payer": "BUYER",
+            "payee": "SHOP",
+            "amount": 325,
+            "currency": "CNY",
+            "requester": "SHOP",
+            "active": true,
+            "events": [
+              "f1"
+            ],
+            "claims": [],
+            "responses": [],
+            "private": [],
+            "fake": [],
+            "dependsOn": "UNKNOWN",
+            "requestIndex": 0,
+            "verifiedActualPayment": "UNKNOWN",
+            "verifiedActualRefund": "UNKNOWN",
+            "actualMerchant": "UNKNOWN",
+            "finalFundsRecipient": "UNKNOWN"
+          },
+          {
+            "id": "T2",
+            "thread": "refund",
+            "key": "REF9",
+            "kind": "REFUND_REQUEST",
+            "payer": "SHOP",
+            "payee": "BUYER",
+            "amount": 325,
+            "currency": "CNY",
+            "requester": "BUYER",
+            "active": false,
+            "events": [
+              "f2",
+              "f3",
+              "f4"
+            ],
+            "claims": [],
+            "responses": [],
+            "private": [],
+            "fake": [],
+            "dependsOn": "UNKNOWN",
+            "requestIndex": 1,
+            "verifiedActualPayment": "UNKNOWN",
+            "verifiedActualRefund": "UNKNOWN",
+            "actualMerchant": "UNKNOWN",
+            "finalFundsRecipient": "UNKNOWN"
+          }
+        ],
+        "warnings": [],
+        "mirrorCandidates": [
+          {
+            "ids": [
+              "f5",
+              "f6"
+            ],
+            "status": "POSSIBLE_MIRROR_ONLY"
+          }
+        ],
+        "advisory": "CHECK_DETAILS",
+        "verifiedActualPayment": "UNKNOWN",
+        "verifiedActualRefund": "UNKNOWN",
+        "actualMerchant": "UNKNOWN",
+        "finalFundsRecipient": "UNKNOWN",
+        "clearance": false
+      }
+    }
+  ]
+}
