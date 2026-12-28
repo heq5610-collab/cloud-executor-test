@@ -1,0 +1,9 @@
+{
+  "question_sha256": "b7729c1be2a16396f8542f142f976fb67f5780ebf63603b2fff5ed3abd11556e",
+  "question_bytes": 7937,
+  "answer_sha256": "ce53de59f355d9147e3fa25e400a17f22133a451c74609a42f040b6fbdb744d1",
+  "answer_bytes": 3227,
+  "serialization": "JSON.stringify, UTF-8, no trailing newline; salted answer incl reason. Independent author randomized IDs replacing original ID set; no predictions on original set, algorithm uses only turns",
+  "chronology": "Candidate stored before asynchronous question message, GitHub candidate committed after question message but before blind predictions; code unchanged; answer not seen.",
+  "answer": "NOT_REVEALED"
+}
