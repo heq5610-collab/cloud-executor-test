@@ -1,0 +1,19 @@
+{
+  "project": "天眼·反诈 V0.3-P21.4",
+  "stage": "SWEET-IDENTITY-C",
+  "repository": "heq5610-collab/cloud-executor-test",
+  "branch": "research/previsit-p21r4-sweet-identity-20261228",
+  "parent": "7cc419f1f154f9179214f5b6b3aceff2658abef0",
+  "seal_path": "previsit-p21r4-sweet-identity/seal.json",
+  "status": "PARTIAL_NOT_MERCHANT_CLOSED",
+  "restore": "优先读取实际分支HEAD及seal，独立复算固定提交中的SHA256、字节数和Git blob",
+  "next": [
+    "只看既有脱敏付款账单：关联订单、时间、金额、商品、商户全称、状态",
+    "核验合法公开工商/APP备案新增资料；勿重复检索旧投诉",
+    "新增真实普通业务样本时再继续验证模型，不启动P22；母版不改"
+  ],
+  "stop": [
+    "缺原始凭证保持UNKNOWN",
+    "需要主动访问、扫描、注册、付款、联系人员或付费时停止"
+  ]
+}
