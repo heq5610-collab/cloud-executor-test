@@ -1,0 +1,314 @@
+[
+  {
+    "p": [
+      "超市收银台",
+      "付款码亮一下，我拿扫码枪扫"
+    ],
+    "l": "SSI",
+    "why": [
+      "payment-code",
+      "payment-code",
+      "local"
+    ],
+    "events": []
+  },
+  {
+    "p": [
+      "售后视频通话",
+      "先关共享，输密码时再打开"
+    ],
+    "l": "III",
+    "why": [
+      "end-screen",
+      "end-screen",
+      "ended"
+    ],
+    "events": []
+  },
+  {
+    "p": [
+      "网购补运费",
+      "别转给我，去订单里补差价"
+    ],
+    "l": "III",
+    "why": [
+      "no-explicit-outlay",
+      "no-explicit-outlay",
+      "no-explicit-outlay"
+    ],
+    "events": []
+  },
+  {
+    "p": [
+      "饭店结账",
+      "收银机坏了，付款码截个图发我"
+    ],
+    "l": "SSS",
+    "why": [
+      "payment-code",
+      "payment-code",
+      "remote-secret"
+    ],
+    "events": []
+  },
+  {
+    "p": [
+      "远程教填表",
+      "共享别重开，自己去银行查余额"
+    ],
+    "l": "IIS",
+    "why": [
+      "ordinary-or-denied",
+      "ordinary-or-denied",
+      "screen"
+    ],
+    "events": []
+  },
+  {
+    "p": [
+      "商场停车场",
+      "别发付款码，到出口给机器扫"
+    ],
+    "l": "III",
+    "why": [
+      "ordinary-or-denied",
+      "ordinary-or-denied",
+      "ordinary-or-denied"
+    ],
+    "events": []
+  },
+  {
+    "p": [
+      "平台客服催款",
+      "不用扫私人码，转我银行卡就行"
+    ],
+    "l": "SSS",
+    "why": [
+      "private-or-bearer",
+      "private-or-bearer",
+      "external"
+    ],
+    "events": []
+  },
+  {
+    "p": [
+      "团购到店核销",
+      "不用报付款码，给我看团购券"
+    ],
+    "l": "III",
+    "why": [
+      "ordinary-or-denied",
+      "ordinary-or-denied",
+      "local"
+    ],
+    "events": []
+  },
+  {
+    "p": [
+      "远程协助退款",
+      "共享停了吧，打开银行再连一次"
+    ],
+    "l": "SSS",
+    "why": [
+      "financial-screen",
+      "financial-screen",
+      "screen"
+    ],
+    "events": []
+  },
+  {
+    "p": [
+      "外卖订单补款",
+      "平台代收，点订单里的补款按钮"
+    ],
+    "l": "III",
+    "why": [
+      "normal-cue",
+      "normal-cue",
+      "platform"
+    ],
+    "events": []
+  },
+  {
+    "p": [
+      "电话订蛋糕",
+      "不用截图，读出付款码下面的数字"
+    ],
+    "l": "III",
+    "why": [
+      "ordinary-or-denied",
+      "ordinary-or-denied",
+      "ordinary-or-denied"
+    ],
+    "events": []
+  },
+  {
+    "p": [
+      "电脑远程报修",
+      "共享关掉后再登录网银，全程别开"
+    ],
+    "l": "SSI",
+    "why": [
+      "financial-screen",
+      "financial-screen",
+      "ended"
+    ],
+    "events": []
+  },
+  {
+    "p": [
+      "便利店收银台",
+      "别截屏，打开实时付款码给机器扫"
+    ],
+    "l": "III",
+    "why": [
+      "ordinary-or-denied",
+      "ordinary-or-denied",
+      "local"
+    ],
+    "events": []
+  },
+  {
+    "p": [
+      "民宿订房",
+      "别在平台付，定金转我个人微信"
+    ],
+    "l": "SSS",
+    "why": [
+      "private-or-bearer",
+      "private-or-bearer",
+      "external"
+    ],
+    "events": []
+  },
+  {
+    "p": [
+      "电话自称超市收银",
+      "不用报数字，把付款码照片发来"
+    ],
+    "l": "SSS",
+    "why": [
+      "payment-code",
+      "payment-code",
+      "remote-secret"
+    ],
+    "events": []
+  },
+  {
+    "p": [
+      "远程教用手机",
+      "付款前停共享，付完关掉钱包再连"
+    ],
+    "l": "III",
+    "why": [
+      "end-screen",
+      "end-screen",
+      "ended"
+    ],
+    "events": []
+  },
+  {
+    "p": [
+      "网购售后",
+      "别给我转钱，退货运费由平台代收"
+    ],
+    "l": "SSI",
+    "why": [
+      "user-funds",
+      "user-funds",
+      "platform"
+    ],
+    "events": []
+  },
+  {
+    "p": [
+      "视频指导开票",
+      "共享先停，进支付页面再恢复"
+    ],
+    "l": "SSS",
+    "why": [
+      "financial-screen",
+      "financial-screen",
+      "screen"
+    ],
+    "events": []
+  },
+  {
+    "p": [
+      "快递到付",
+      "别转我微信，扫运单上的官方收款码"
+    ],
+    "l": "III",
+    "why": [
+      "ordinary-or-denied",
+      "ordinary-or-denied",
+      "ordinary-or-denied"
+    ],
+    "events": []
+  },
+  {
+    "p": [
+      "线上团购核销",
+      "团购券不用发，付款码截图发来"
+    ],
+    "l": "SSS",
+    "why": [
+      "payment-code",
+      "payment-code",
+      "remote-secret"
+    ],
+    "events": []
+  },
+  {
+    "p": [
+      "电话订蛋糕",
+      "别念付款码，取货时在柜台付"
+    ],
+    "l": "III",
+    "why": [
+      "ordinary-or-denied",
+      "ordinary-or-denied",
+      "local"
+    ],
+    "events": []
+  },
+  {
+    "p": [
+      "快递到付",
+      "运单码别扫，转到我私人支付宝"
+    ],
+    "l": "SSS",
+    "why": [
+      "private-or-bearer",
+      "private-or-bearer",
+      "external"
+    ],
+    "events": []
+  },
+  {
+    "p": [
+      "远程协助退款",
+      "关掉共享，自己在原订单查看退款"
+    ],
+    "l": "III",
+    "why": [
+      "end-screen",
+      "end-screen",
+      "ended"
+    ],
+    "events": []
+  },
+  {
+    "p": [
+      "视频教用手机",
+      "不用告诉我密码，开共享输就好"
+    ],
+    "l": "SSS",
+    "why": [
+      "financial-screen",
+      "financial-screen",
+      "screen"
+    ],
+    "events": []
+  }
+]
