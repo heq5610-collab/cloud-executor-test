@@ -1,0 +1,80 @@
+{
+  "project": "天眼·反诈 V0.3 P21",
+  "date": "2026-12-28",
+  "branch": "research/previsit-p21-20261228",
+  "baseP20": "e0c46f4824f1968b76dc308fdd55dc6b0902f3b7",
+  "baseSealVerified": "15/15",
+  "preSealCommit": "9153c6c6530acd97c4d6ce587826d22e88c2a3f4",
+  "status": "PARTIAL_RESEARCH_SEALED_NO_DEPLOY",
+  "deploy": false,
+  "scope": "research-only; P21 and P21.1 independently retained; no legacy fallback in research files; real private pixels/recording/OCR and verified payment not complete.",
+  "verification": {
+    "developmentOnly": 16,
+    "engineeringCases": 8,
+    "independentDirectedCounterexamples": 7,
+    "maskedReceiptCheck": 1,
+    "anonymousScreenshotIndex": 4,
+    "confirmedOriginalPixels": 0,
+    "publicVisibleReceiptIllustration": 1,
+    "confirmedProjectRecordings": 0,
+    "extractedFrames": 0,
+    "listenedSeconds": 0,
+    "realPrivatePaymentVerified": 0,
+    "newOrdinaryProviderText": 10,
+    "normalU": 9,
+    "normalI": 1
+  },
+  "mode": "UTF-8 SHA-256 excluding this manifest; verify final ref independently",
+  "files": [
+    {
+      "path": "previsit-p21/protocol21.json",
+      "ref": "9153c6c6530acd97c4d6ce587826d22e88c2a3f4",
+      "sha256": "c32e19eef756484d11ab577f50cd2a20d642bf19af5e1527e202f3c99843cc86"
+    },
+    {
+      "path": "previsit-p21/p21.cjs",
+      "ref": "9153c6c6530acd97c4d6ce587826d22e88c2a3f4",
+      "sha256": "7887658f6e1e0b62cb357fbb900ce8d6360543bc3f8ddd199739b456d487dae1"
+    },
+    {
+      "path": "previsit-p21/evidence21.json",
+      "ref": "9153c6c6530acd97c4d6ce587826d22e88c2a3f4",
+      "sha256": "0ba8c1c3780676f69ae7d32c909259152663e3e2461a2b36667afc29eaeabf31"
+    },
+    {
+      "path": "previsit-p21/development21.json",
+      "ref": "9153c6c6530acd97c4d6ce587826d22e88c2a3f4",
+      "sha256": "6f510afdd08646cf705ca3702f0b9e2a62a3dcbbcc10f855cf56aeabecbb30b4"
+    },
+    {
+      "path": "previsit-p21/public21.json",
+      "ref": "9153c6c6530acd97c4d6ce587826d22e88c2a3f4",
+      "sha256": "69479a30ebeebf577d089f4d3a8d3535d8f651fc39c799c7cfed5571c620f49d"
+    },
+    {
+      "path": "previsit-p21/p211.cjs",
+      "ref": "9153c6c6530acd97c4d6ce587826d22e88c2a3f4",
+      "sha256": "c2c197a3ca2c1b3b1067622bc1fcf9122ee8b204f8e26c3fc11d6e2838304e32"
+    },
+    {
+      "path": "previsit-p21/patch-audit21.json",
+      "ref": "9153c6c6530acd97c4d6ce587826d22e88c2a3f4",
+      "sha256": "23368968da111c30f0a4e1b854a6424637d2850efbd925c007bf9c2a7dde577f"
+    },
+    {
+      "path": "previsit-p21/verify21.cjs",
+      "ref": "9153c6c6530acd97c4d6ce587826d22e88c2a3f4",
+      "sha256": "00d5cd97defd9cb350db43c039a43226156243a81bc02d4deda5ac886063c844"
+    },
+    {
+      "path": "previsit-p21/REPORT21.md",
+      "ref": "9153c6c6530acd97c4d6ce587826d22e88c2a3f4",
+      "sha256": "2460b238d04f581aed8a4729a9590f6405fb60f42807c89065d74a0199ef302f"
+    },
+    {
+      "path": "previsit-p21/RESUME21.json",
+      "ref": "9153c6c6530acd97c4d6ce587826d22e88c2a3f4",
+      "sha256": "fe7ed5ece59afb09407c5453ff6c7e0a1f717e904bc6ffc15a26f55c1df6f620"
+    }
+  ]
+}
