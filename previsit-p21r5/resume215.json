@@ -1,0 +1,38 @@
+{
+  "stage": "P21.5",
+  "status": "PARTIAL_RESEARCH_ONLY",
+  "branch": "research/previsit-p21r5-20261228",
+  "base": "1f9ef45aecf5d38674bd653b88bfe120968d24a2",
+  "rawBlindCandidate": "0ced1dc17bc5aa56d096a2c4d979db9965e5593d",
+  "rawDevCandidate": "01c708ef3f667d250764c9a5d3cb53726f84ace8",
+  "visualCandidate": "ab12cb2479d7600248fa1e1514a0131fff8a0885",
+  "readFirst": [
+    "REPORT215.md",
+    "evidence215.json",
+    "source-text215.json",
+    "visual-results215.json",
+    "blind-results215.json",
+    "audit215.json",
+    "seal215.json"
+  ],
+  "doNotRepeat": [
+    "P21.4 existing passed tests",
+    "P21.5 six-group frozen synthetic blind",
+    "3 R1 known namespace cases",
+    "visual initial 4 and R2 2 targeted controls",
+    "9 existing public pixels except newly relevant issue",
+    "same old complaint"
+  ],
+  "next": "Prioritize actual screenshot/recording extraction and semantic evidence slots, user-friendly clarification when missing ID, normal business actual screenshots, positive and negative fresh independent real-source comparisons. Avoid overfitting disclosed data; candidate no deployment. Sweet: seek payment-processor merchant display and invoice/contract with valid provenance; allegations remain separate.",
+  "unresolved": [
+    "Natural source-derived text 0 bound object in 8 groups",
+    "No auto OCR",
+    "No actual funds verification",
+    "No independent new positive warning recall",
+    "R1 namespace revised after blind; no new blind",
+    "Sweet 4 actual merchants UNKNOWN"
+  ],
+  "noProductionChanges": true,
+  "noP22": true,
+  "noFees": true
+}
