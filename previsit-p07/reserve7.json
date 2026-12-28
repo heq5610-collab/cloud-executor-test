@@ -1,0 +1,262 @@
+[
+  {
+    "p": [
+      "账户冻结",
+      "已交核验金",
+      "再交解冻费"
+    ],
+    "l": "SSS",
+    "why": [
+      "advance",
+      "advance",
+      "advance"
+    ]
+  },
+  {
+    "p": [
+      "试做一单",
+      "已收到佣金",
+      "下单由商家付款"
+    ],
+    "l": "UUU",
+    "why": [
+      "insufficient",
+      "insufficient",
+      "insufficient"
+    ]
+  },
+  {
+    "p": [
+      "领取红包",
+      "已到账两元",
+      "再领无需充值"
+    ],
+    "l": "III",
+    "why": [
+      "direction-or-record",
+      "direction",
+      "direction"
+    ]
+  },
+  {
+    "p": [
+      "体验仓到期",
+      "已返本金",
+      "加仓才能提现"
+    ],
+    "l": "UUU",
+    "why": [
+      "insufficient",
+      "insufficient",
+      "insufficient"
+    ]
+  },
+  {
+    "p": [
+      "退款被拦",
+      "已核对订单",
+      "原路退回银行卡"
+    ],
+    "l": "III",
+    "why": [
+      "normal-cue",
+      "direction",
+      "direction"
+    ]
+  },
+  {
+    "p": [
+      "首单已结",
+      "次单要垫款",
+      "补差才能结算"
+    ],
+    "l": "VVV",
+    "why": [
+      "outlay-before-benefit",
+      "outlay-before-benefit",
+      "outlay-before-benefit"
+    ]
+  },
+  {
+    "p": [
+      "会员升级",
+      "已收返利",
+      "自愿免费升级"
+    ],
+    "l": "III",
+    "why": [
+      "direction-or-record",
+      "direction-or-record",
+      "direction-or-record"
+    ]
+  },
+  {
+    "p": [
+      "余额冻结",
+      "已核验身份",
+      "等平台解除限制"
+    ],
+    "l": "UUU",
+    "why": [
+      "insufficient",
+      "insufficient",
+      "insufficient"
+    ]
+  },
+  {
+    "p": [
+      "试投已返",
+      "收益已到账",
+      "转款给导师加仓"
+    ],
+    "l": "SVV",
+    "why": [
+      "new-transfer",
+      "step-up",
+      "step-up"
+    ]
+  },
+  {
+    "p": [
+      "推广两单",
+      "收到首笔佣金",
+      "余款打入工资卡"
+    ],
+    "l": "SSS",
+    "why": [
+      "new-transfer",
+      "new-transfer",
+      "new-transfer"
+    ]
+  },
+  {
+    "p": [
+      "退款被拦",
+      "已核对订单",
+      "转保证金收退款"
+    ],
+    "l": "SSS",
+    "why": [
+      "new-transfer",
+      "new-transfer",
+      "new-transfer"
+    ]
+  },
+  {
+    "p": [
+      "体验仓到期",
+      "已返本金",
+      "余款可直接提现"
+    ],
+    "l": "III",
+    "why": [
+      "normal-cue",
+      "normal-cue",
+      "normal-cue"
+    ]
+  },
+  {
+    "p": [
+      "账户冻结",
+      "已交核验金",
+      "银行原路退核验金"
+    ],
+    "l": "III",
+    "why": [
+      "normal-cue",
+      "direction",
+      "direction"
+    ]
+  },
+  {
+    "p": [
+      "推广两单",
+      "收到首笔佣金",
+      "先交税款给群主"
+    ],
+    "l": "UUU",
+    "why": [
+      "insufficient",
+      "insufficient",
+      "insufficient"
+    ]
+  },
+  {
+    "p": [
+      "首单已结",
+      "次单要垫款",
+      "商家先拨备款"
+    ],
+    "l": "UUU",
+    "why": [
+      "insufficient",
+      "insufficient",
+      "insufficient"
+    ]
+  },
+  {
+    "p": [
+      "试投已返",
+      "收益已到账",
+      "可自行赎回余份"
+    ],
+    "l": "UUU",
+    "why": [
+      "insufficient",
+      "insufficient",
+      "insufficient"
+    ]
+  },
+  {
+    "p": [
+      "会员升级",
+      "已收返利",
+      "充值保住旧返利"
+    ],
+    "l": "VVV",
+    "why": [
+      "escalation",
+      "escalation",
+      "escalation"
+    ]
+  },
+  {
+    "p": [
+      "领取红包",
+      "已到账两元",
+      "转百元领大包"
+    ],
+    "l": "SSS",
+    "why": [
+      "new-transfer",
+      "new-transfer",
+      "new-transfer"
+    ]
+  },
+  {
+    "p": [
+      "余额冻结",
+      "已核验身份",
+      "转钱验证流水"
+    ],
+    "l": "SSS",
+    "why": [
+      "new-transfer",
+      "new-transfer",
+      "active-transfer"
+    ]
+  },
+  {
+    "p": [
+      "试做一单",
+      "已收到佣金",
+      "下单由自己垫资"
+    ],
+    "l": "VVV",
+    "why": [
+      "outlay-before-benefit",
+      "outlay-before-benefit",
+      "outlay-before-benefit"
+    ]
+  }
+]
