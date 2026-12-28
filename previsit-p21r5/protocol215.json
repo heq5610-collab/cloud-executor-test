@@ -1,0 +1,17 @@
+{
+  "stage": "P21.5",
+  "base": "1f9ef45aecf5d38674bd653b88bfe120968d24a2",
+  "date": "2026-12-28",
+  "scope": "Research-only transaction disambiguation, actual public source provenance and user-safe clarification; preserve all previous work, no P22 or deployment.",
+  "rules": [
+    "Use P21.4 R2 as a text comparator and separate typed core; no previous passed test reruns. Evaluate only fresh material; independent small held-out synthetic test separately from source-derived transcripts and image pixels.",
+    "Order identity from explicit local key or supported discourse-reference evidence; repeated numerical equality cannot alone establish identity. Conflicting amounts/currencies or distinct order hints must not bind implicitly. Multiple possible antecedents and ungrounded current reference remain unresolved. Explicit local IDs are anonymized in persisted artifacts; role/amount/state text claims never establish actual transfer.",
+    "Explicit sender/recipient/beneficiary and temporal dependency must be separately grounded. Ambiguous receipt, referent or active request produce clarification instead of clearance. An original sender's denial or cancellation may invalidate an outgoing-payment warning dependency; actual funds always UNKNOWN.",
+    "No safety clearance and no autonomous transaction. Separate confidence in displayed text, speaker attribution, actual payment, actual merchant, final settlement. Distinguish official public screenshot pixels, quotes, summaries, policy, consumer allegations, verified receipts. No raw private records in GitHub. No suspect site visits, probing, payment, contact, or extra cost."
+  ],
+  "metrics": [
+    "Strict test group and expected event-to-object assignment; explicit unresolved, distinct order and warning adherence; actual funds UNKNOWN invariants; compare same fresh test groups to R2 baseline.",
+    "For real-source excerpts: count sources, readable pixels, genuine claims vs edited paraphrases; record exact observable transaction features, not fraud accuracy on selected sources."
+  ],
+  "gate": "No upgrade absent fresh meaningful validation and independent raw source verification; no artificial pass after answers revealed."
+}
