@@ -1,0 +1,48 @@
+{
+  "summary": {
+    "detail_ids": 4,
+    "by_date": {
+      "2026-12-26": 1,
+      "2026-12-27": 3
+    },
+    "previously_sealed": 2,
+    "new_detail_ids": 2,
+    "listed_only": 3,
+    "user_relay": 3,
+    "unmatched_reported_count": 7,
+    "all_processing": true,
+    "amount_field_arithmetic_only": 7691,
+    "feature_counts_detail_only": {
+      "gift_contact": 4,
+      "meeting": 4,
+      "unfulfilled": 4,
+      "unused_balance": 1,
+      "support_no_reply": 2,
+      "relationship": 3,
+      "virtual_item_refusal": 1,
+      "payment_dispute_claim": 1,
+      "12315_claim": 1
+    },
+    "verified_merchants": 0,
+    "verified_refunds": 0,
+    "unique_people": "UNKNOWN",
+    "unique_transaction_loss": "UNKNOWN"
+  },
+  "checks": {
+    "unique_ids": true,
+    "new_ids": true,
+    "days": true,
+    "no_hint_ids": true,
+    "amount_arithmetic": true,
+    "conflict_arithmetic": true,
+    "hint_count": true,
+    "no_false_refund": true,
+    "no_false_merchant": true,
+    "no_inferred_people": true,
+    "no_hints_in_detail_count": true,
+    "all_processing": true
+  },
+  "pass": 12,
+  "total": 12,
+  "scope": "engineering aggregation only, no classifier accuracy or fraud determination"
+}
