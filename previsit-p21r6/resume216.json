@@ -1,0 +1,21 @@
+{
+  "stage": "P21.6",
+  "status": "PARTIAL_SEALED",
+  "branch": "research/previsit-p21r6-20261228",
+  "base": "ec37a8c5d12d5e2c852d1e6412689e3199b4a3d9",
+  "candidate": "fusion216r2.cjs",
+  "blind": "5/6 strict; 3/3 pause controls, 3/3 check controls, do not rerun",
+  "r1": "1/1 targeted",
+  "r2": "3/3 targeted",
+  "public": "6 sources,20 images,8 manually typed contexts,33 events",
+  "merchant": "UNKNOWN",
+  "recording": "NOT_RECOVERED",
+  "next": "P21.x only, no P22; recover authorized recordings and genuine non-dispute full chat; test actual OCR/speaker/condition extraction with independent human annotations and holdout; private material never publicly uploaded; preserve prior files; no repeated passing projects",
+  "entry": [
+    "REPORT216.md",
+    "evidence216.json",
+    "audit216.json",
+    "seal216.json"
+  ],
+  "stop": "No deployment, no suspect visits, no fees; seal commit to be located via branch head and manifest readback."
+}
