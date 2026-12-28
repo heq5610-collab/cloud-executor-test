@@ -1,0 +1,318 @@
+{
+  "stage": "P21.5",
+  "project": "天眼·反诈 V0.3",
+  "date": "2026-12-29",
+  "base": "8278eb9522421c74ad7bbed32d501f2ee320946d",
+  "baseline": {
+    "source": "USER_SCREENSHOT",
+    "library_file_reference": "IMG_7126.png",
+    "displayed_time": "00:54",
+    "window_label": "近30天",
+    "complaints": 104,
+    "replied": 5,
+    "completed": 5,
+    "exact_window_start_end": "UNKNOWN",
+    "membership": "UNKNOWN",
+    "note": "从会话所附截图人工判读；未独立回读文件原件或计算原图hash；不上传原图。按页面指标分别计算，不推断两集合重叠或实际退款。"
+  },
+  "details": [
+    {
+      "id": "17403764396",
+      "date": "2026-12-26",
+      "time": "23:56:14",
+      "amount": 1450,
+      "stage": "处理中",
+      "inherited": true,
+      "features": [
+        "gift_contact",
+        "meeting",
+        "unfulfilled",
+        "unused_balance",
+        "support_no_reply"
+      ],
+      "subject_claim": "宿迁齐悦网络科技有限公司",
+      "note": "原页显示分配商家。未取得退款凭证。",
+      "url": "https://tousu.sina.com.cn/complaint/view/17403764396",
+      "merchant": "UNKNOWN",
+      "refund": "UNKNOWN",
+      "person_transaction_identity": "UNKNOWN",
+      "source": "BLACKCAT_DETAIL",
+      "inherited_from_cluster": true
+    },
+    {
+      "id": "17403771450",
+      "date": "2026-12-27",
+      "time": "13:34:45",
+      "amount": 3794,
+      "stage": "处理中",
+      "inherited": true,
+      "features": [
+        "gift_contact",
+        "meeting",
+        "relationship",
+        "unfulfilled"
+      ],
+      "note": "补充称12-27 01:19:24一笔3794；原正文37994与列款998×2+298+500+1000=3794冲突；不得叠加或推定单笔订单存在。",
+      "url": "https://tousu.sina.com.cn/complaint/view/17403771450",
+      "merchant": "UNKNOWN",
+      "refund": "UNKNOWN",
+      "person_transaction_identity": "UNKNOWN",
+      "source": "BLACKCAT_DETAIL",
+      "inherited_from_cluster": true
+    },
+    {
+      "id": "17403774016",
+      "date": "2026-12-27",
+      "time": "15:54:39",
+      "amount": 747,
+      "stage": "处理中",
+      "inherited": false,
+      "features": [
+        "gift_contact",
+        "meeting",
+        "relationship",
+        "unfulfilled",
+        "virtual_item_refusal"
+      ],
+      "note": "原页元数据回读，正文来自搜索索引快照；拒退为投诉者陈述。",
+      "url": "https://tousu.sina.com.cn/complaint/view/17403774016",
+      "merchant": "UNKNOWN",
+      "refund": "UNKNOWN",
+      "person_transaction_identity": "UNKNOWN",
+      "source": "BLACKCAT_DETAIL",
+      "inherited_from_cluster": true
+    },
+    {
+      "id": "17403777858",
+      "date": "2026-12-27",
+      "time": "21:10:47",
+      "amount": 1700,
+      "stage": "处理中",
+      "inherited": false,
+      "features": [
+        "gift_contact",
+        "meeting",
+        "relationship",
+        "unfulfilled",
+        "support_no_reply",
+        "payment_dispute_claim",
+        "12315_claim"
+      ],
+      "note": "12-28 10:11:04补充称发起微信订单投诉及12315投诉；无受理回执，无退款凭证。",
+      "url": "https://tousu.sina.com.cn/complaint/view/17403777858",
+      "merchant": "UNKNOWN",
+      "refund": "UNKNOWN",
+      "person_transaction_identity": "UNKNOWN",
+      "source": "BLACKCAT_DETAIL",
+      "inherited_from_cluster": true
+    },
+    {
+      "id": "17403544812",
+      "date": "2026-12-15",
+      "time": "22:44:58",
+      "amount": 475,
+      "stage": "处理中",
+      "source": "BLACKCAT_DETAIL",
+      "url": "https://gd.tousu.sina.com.cn/complaint/view/17403544812/",
+      "inherited_from_cluster": false,
+      "features": [
+        "chat_inducement_claim"
+      ],
+      "note": "本专项相对P21.4-CLUSTER新增ID，未宣称整个项目首次检出；原页标题和元数据，正文空白，列表索引称逐步引导",
+      "merchant": "UNKNOWN",
+      "refund": "UNKNOWN"
+    }
+  ],
+  "groups": [
+    {
+      "id": "G17403544812",
+      "personal_id": "17403544812",
+      "date": "2026-12-15",
+      "state": "已关闭",
+      "count": 1,
+      "processing_rate": 0,
+      "source": "BLACKCAT_DETAIL",
+      "url": "https://gd.tousu.sina.com.cn/grp_comp/view/G17403544812",
+      "note": "发起集体投诉自动产生个人记录；不重复计入；关闭不等于完成、退款；关闭原因未知"
+    }
+  ],
+  "new_hints": [
+    {
+      "key": "D03",
+      "date": "2026-12-03",
+      "amount_text": "5000多",
+      "url": "https://tousu.sina.com.cn/?wm=1892%3Fsrchtxt",
+      "note": "索引自述办证书及黄金相关礼物诱导，具体金额/编号未知",
+      "source": "BLACKCAT_LIST_SNAPSHOT",
+      "id": null,
+      "refund": "UNKNOWN",
+      "merchant": "UNKNOWN",
+      "status": "UNKNOWN"
+    },
+    {
+      "key": "D04",
+      "date": "2026-12-04",
+      "amount_text": "1000多",
+      "url": "https://sc.tousu.sina.com.cn/?wm=3292_9020",
+      "note": "索引自述绑关系后连续送礼，编号未知",
+      "source": "BLACKCAT_LIST_SNAPSHOT",
+      "id": null,
+      "refund": "UNKNOWN",
+      "merchant": "UNKNOWN",
+      "status": "UNKNOWN"
+    },
+    {
+      "key": "D18",
+      "date": "2026-12-18",
+      "amount_text": null,
+      "url": "https://zj.tousu.sina.com.cn/?wm=3292_9010",
+      "note": "列表缓存标题含宿迁创盛网络科技有限公司，消费者称照片及房间送礼层层引导；未取得编号，不证经营方",
+      "source": "BLACKCAT_LIST_SNAPSHOT",
+      "id": null,
+      "refund": "UNKNOWN",
+      "merchant": "UNKNOWN",
+      "status": "UNKNOWN"
+    },
+    {
+      "key": "D20",
+      "date": "2026-12-20",
+      "amount_text": null,
+      "url": "https://tousu.sina.com.cn/complaint/view/17403637203",
+      "note": "列表索引提及12月19日诱导赠礼及退款，声称上传凭证；该URL为列表宿主非投诉编号，未见凭证",
+      "source": "BLACKCAT_LIST_SNAPSHOT",
+      "id": null,
+      "refund": "UNKNOWN",
+      "merchant": "UNKNOWN",
+      "status": "UNKNOWN"
+    },
+    {
+      "key": "D25",
+      "date": "2026-12-25",
+      "amount_text": "293",
+      "url": "https://tousu.sina.com.cn/complaint/view/17403670648",
+      "note": "列表索引提及12月24日绑定关系；该URL为列表宿主非投诉编号",
+      "source": "BLACKCAT_LIST_SNAPSHOT",
+      "id": null,
+      "refund": "UNKNOWN",
+      "merchant": "UNKNOWN",
+      "status": "UNKNOWN"
+    }
+  ],
+  "prior_hints_reference": "previsit-p21r4-cluster/evidence.json；12-02 7044.56元列表线索前轮已排除详情ID，不重复计数",
+  "blackcat_rules": [
+    {
+      "url": "https://tousu.sina.com.cn/articles/view/11692",
+      "source": "BLACKCAT_OWN_RULE",
+      "note": "单条已完成可由消费者确认或系统自动结束；红黑榜完成量仅手动确认；截图商家检索指标是否同一统计规则未独立验证；已回复未必退款；黑猫不干涉具体方案。"
+    },
+    {
+      "url": "https://tousu.sina.com.cn/company/view/?couid=1005231",
+      "source": "BLACKCAT_OWN_PAGE",
+      "note": "页面可回读商家名称与统计/列表占位、已回复未完成及已完成标签，但无渲染记录、分页和104/5/5值；直开失败、由详情跳转成功。不猜接口，不绕过权限。"
+    },
+    {
+      "url": "https://tousu.sina.com.cn/",
+      "source": "BLACKCAT_HOME",
+      "note": "用户提供移动首页重定向到普通首页；不是单条记录或商家全量列表。"
+    }
+  ],
+  "entities": [
+    {
+      "name": "宿迁创盛网络科技有限公司",
+      "source": "OFFICIAL_LICENSE",
+      "number": "苏B2-20250390",
+      "date": "2025-04-10",
+      "url": "https://jsca.miit.gov.cn/ztzl/xzzfhxzcfdxyxxgs/shgs/xzxkgs/art/2025/art_020afbf2a3e34af48e4df12c6b8c184f.html",
+      "note": "第178行；仅互联网信息服务许可，不是具体APP备案或商户"
+    },
+    {
+      "name": "宿迁创盛网络科技有限公司",
+      "source": "XIAOMI_STORE_METADATA",
+      "app": "初恋星球",
+      "package": "com.chuangsheng.tianu",
+      "version": "1.8.9",
+      "date": "2026-11-18",
+      "url": "https://app.mi.com/details?id=com.chuangsheng.tianu",
+      "privacy_host": "h5.sqqy168.com",
+      "note": "仅第三方商店元数据，未访问隐私链接；与先前甜丸隐私主机相同不证明共用后台、控制人、合同或收款；索引旧版1.8.5不视为主体变化"
+    },
+    {
+      "name": "宿迁时讯网络科技有限公司",
+      "source": "OFFICIAL_LICENSE",
+      "number": "苏B2-20251534",
+      "date": "2026-07-01",
+      "url": "https://jsca.miit.gov.cn/ztzl/xzzfhxzcfdxyxxgs/shgs/xzxkgs/art/2026/art_eaf5d52eff464dfc94a74f5c3d3cd67f.html",
+      "note": "序124 全国互联网信息服务，较P21.4索引升级直接官方原文；未证明具体变更或整改"
+    }
+  ],
+  "media": [
+    {
+      "id": "M1",
+      "source": "MEDIA_REPORT_CONSUMER_ACCOUNT",
+      "origin": "新黄河",
+      "date": "2026-03-14",
+      "url": "https://www.ctdsb.net/c1716_202603/2686286.html",
+      "mirror": "https://news.e23.cn/guonei/2026-03-15/2026031500015.html",
+      "note": "甜丸部分为采访消费者回忆：2026年2月称被月老引导连续送礼，约2400余元后联系降温、退款被拒；报道当时标注主办宿迁时讯；非订单凭证、原始录音或执法定性。两转载同一新闻系列不作独立受害人证据。是否此前项目已使用未知。"
+    },
+    {
+      "id": "M2",
+      "source": "MEDIA_INDUSTRY_CONTEXT",
+      "origin": "新黄河",
+      "url": "https://www.ctdsb.net/c1716_202603/2686286.html",
+      "note": "报道行业代理招聘、工会结算与按收益分配；具体平台举例非甜丸，不能移植比例；甜丸提成、雇佣、提现文件未取得。M1与M2同源。"
+    }
+  ],
+  "flow": [
+    {
+      "from": "用户",
+      "to": "支付渠道",
+      "state": "USER_CLAIMS_OR_UI_ONLY"
+    },
+    {
+      "from": "支付渠道",
+      "to": "实际收款商户",
+      "state": "UNKNOWN"
+    },
+    {
+      "from": "商户",
+      "to": "平台结算主体",
+      "state": "UNKNOWN"
+    },
+    {
+      "from": "结算主体",
+      "to": "公会/代理",
+      "state": "UNKNOWN"
+    },
+    {
+      "from": "公会/代理",
+      "to": "月老/主播",
+      "state": "UNKNOWN"
+    },
+    {
+      "from": "平台",
+      "to": "用户退款",
+      "state": "UNKNOWN"
+    }
+  ],
+  "oversight": {
+    "payment_receipts": "UNKNOWN",
+    "commission_contract": "UNKNOWN",
+    "merchant": "UNKNOWN",
+    "refund_receipts": "UNKNOWN",
+    "regulator_disposition": "UNKNOWN",
+    "previous_12315_claim": "inherited P21.4 consumer account only",
+    "public_portal": {
+      "url": "https://tsgs.12315.cn/",
+      "status": "NOT_ACCESSIBLE",
+      "official_notice": "https://www.samr.gov.cn/xw/zj/art/2023/art_32d884af3c7d4f9fbb1e5d2bb5f50aa9.html",
+      "note": "全国消费投诉公示可按经营者查询；本轮工具无法读取，未获得监管处置记录，不能推断不存在。国家企业信用信息公示系统独立调查亦不可读。"
+    }
+  },
+  "boundaries": "不主动访问嫌疑网站、无登录注册、无支付、无联系、无费用、不上传私人素材、母版不改、不启动P22",
+  "crosschecks": {
+    "complaints": "独立代理确认5个个人详情（相对P21.4新增1个，非全项目新发现）、关联集体投诉1、已完成详情0；动态加载阻断；未编号线索独立复现",
+    "commission": "独立检索未获甜丸真实分成/提现/收款证据；创盛许可与商店信息双人核对",
+    "regulatory": "独立核实创盛许可、时讯原页及初恋星球商店元数据；未得监管直接处置原件"
+  }
+}
