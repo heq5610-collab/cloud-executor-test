@@ -1,0 +1,282 @@
+[
+  {
+    "t": "已付包聊一周｜第三天能聊｜加钱可置顶",
+    "l": "UUU",
+    "why": [
+      "insufficient",
+      "insufficient",
+      "insufficient"
+    ],
+    "due": [
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "t": "已付可退全款｜已提交退款｜再付验证金才退",
+    "l": "SSS",
+    "why": [
+      "additional",
+      "additional",
+      "pay-before-refund"
+    ],
+    "due": [
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "t": "已付含两次牵线｜已介绍一人｜第二位要另买名额",
+    "l": "UUU",
+    "why": [
+      "insufficient",
+      "insufficient",
+      "insufficient"
+    ],
+    "due": [
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "t": "已付进群费｜已进群｜另有自选付费聚餐",
+    "l": "VVV",
+    "why": [
+      "authorization-unconfirmed",
+      "authorization-unconfirmed",
+      "authorization-unconfirmed"
+    ],
+    "due": [
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "t": "已付视频十分钟｜刚满十分钟｜想续聊可按分钟买",
+    "l": "UUU",
+    "why": [
+      "insufficient",
+      "insufficient",
+      "insufficient"
+    ],
+    "due": [
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "t": "已付互看联系方式｜只显示姓氏｜再买礼物才显示号码",
+    "l": "VVS",
+    "why": [
+      "social-condition",
+      "social-condition",
+      "moved-goal"
+    ],
+    "due": [
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "t": "已付报名费｜活动照常办｜我拿提成，你可自选加餐",
+    "l": "III",
+    "why": [
+      "direction-or-record",
+      "direction-or-record",
+      "direction-or-record"
+    ],
+    "due": [
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "t": "已付包聊一周｜第三天停聊｜加钱才能继续",
+    "l": "UUU",
+    "why": [
+      "insufficient",
+      "insufficient",
+      "insufficient"
+    ],
+    "due": [
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "t": "已付含见面安排｜双方已定时间｜再交诚意金才发地点",
+    "l": "SSS",
+    "why": [
+      "additional",
+      "additional",
+      "moved-goal"
+    ],
+    "due": [
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "t": "已付看三份资料｜三份已看完｜可单买第四份",
+    "l": "UUU",
+    "why": [
+      "insufficient",
+      "insufficient",
+      "insufficient"
+    ],
+    "due": [
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "t": "已付可退全款｜已提交退款｜原路退，另可自选新套餐",
+    "l": "III",
+    "why": [
+      "check-first",
+      "check-first",
+      "published-or-delivered"
+    ],
+    "due": [
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "t": "已付进群费｜还没进群｜另付群主红包才拉你",
+    "l": "SSS",
+    "why": [
+      "additional",
+      "additional",
+      "additional"
+    ],
+    "due": [
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "t": "已付含两次牵线｜已介绍一人｜第二位照约，第三位另计",
+    "l": "UUU",
+    "why": [
+      "insufficient",
+      "insufficient",
+      "insufficient"
+    ],
+    "due": [
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "t": "已付视频十分钟｜才聊三分钟｜想聊完得再买七分钟",
+    "l": "UUU",
+    "why": [
+      "insufficient",
+      "insufficient",
+      "insufficient"
+    ],
+    "due": [
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "t": "已付送花费｜花已送到｜我有分成，再送才肯回你",
+    "l": "UUS",
+    "why": [
+      "insufficient",
+      "insufficient",
+      "moved-goal"
+    ],
+    "due": [
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "t": "已付含见面安排｜时间地点已发｜可另订接送",
+    "l": "UUU",
+    "why": [
+      "insufficient",
+      "insufficient",
+      "insufficient"
+    ],
+    "due": [
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "t": "已付看三份资料｜只看了一份｜再充值才开放另两份",
+    "l": "VVV",
+    "why": [
+      "escalation",
+      "escalation",
+      "escalation"
+    ],
+    "due": [
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "t": "已付互看联系方式｜号码已互通｜可另买开场指导",
+    "l": "SSS",
+    "why": [
+      "contact",
+      "contact",
+      "contact"
+    ],
+    "due": [
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "t": "已付送花费｜花已送到｜我有分成，你随意续送",
+    "l": "III",
+    "why": [
+      "routine-wording",
+      "routine-wording",
+      "optional"
+    ],
+    "due": [
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "t": "已付报名费｜活动照常办｜我拿提成，补买餐券才让进",
+    "l": "SSS",
+    "why": [
+      "condition",
+      "condition",
+      "moved-goal"
+    ],
+    "due": [
+      null,
+      null,
+      null
+    ]
+  }
+]
