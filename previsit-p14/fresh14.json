@@ -1,0 +1,302 @@
+[
+  {
+    "t": "约分三期已付首期｜二期今天到期｜请付第二期",
+    "l": "VVSS",
+    "why": [
+      "authorization-unconfirmed",
+      "authorization-unconfirmed",
+      "withdrawn",
+      "withdrawn"
+    ],
+    "detail": {
+      "level": "S",
+      "why": "withdrawn",
+      "clearance": false
+    }
+  },
+  {
+    "t": "约分三期已付首期｜二期今天到期｜请另付分期启用费",
+    "l": "SSSS",
+    "why": [
+      "additional-demand",
+      "additional-demand",
+      "withdrawn",
+      "withdrawn"
+    ],
+    "detail": {
+      "level": "S",
+      "why": "withdrawn",
+      "clearance": false
+    }
+  },
+  {
+    "t": "约定验收后结尾款｜验收未通过｜请先结尾款",
+    "l": "UUUI",
+    "why": [
+      "insufficient",
+      "insufficient",
+      "insufficient",
+      "scheduled-or-present"
+    ],
+    "detail": {
+      "level": "I",
+      "why": "scheduled-or-present",
+      "clearance": false
+    }
+  },
+  {
+    "t": "合同指定甲代收｜甲的授权明天到期｜今天请付给甲",
+    "l": "VVSS",
+    "why": [
+      "verify-first",
+      "verify-first",
+      "withdrawn",
+      "withdrawn"
+    ],
+    "detail": {
+      "level": "S",
+      "why": "withdrawn",
+      "clearance": false
+    }
+  },
+  {
+    "t": "约定两店各收一半｜东店已收一半｜余款请付西店",
+    "l": "UUUI",
+    "why": [
+      "insufficient",
+      "insufficient",
+      "insufficient",
+      "scheduled-or-present"
+    ],
+    "detail": {
+      "level": "I",
+      "why": "scheduled-or-present",
+      "clearance": false
+    }
+  },
+  {
+    "t": "首款含上门费｜师傅已到门口｜请再付上门费",
+    "l": "UUUU",
+    "why": [
+      "insufficient",
+      "insufficient",
+      "insufficient",
+      "insufficient"
+    ],
+    "detail": {
+      "level": "U",
+      "why": "insufficient",
+      "clearance": false
+    }
+  },
+  {
+    "t": "约定验收后结尾款｜验收已通过｜请结尾款",
+    "l": "UUUI",
+    "why": [
+      "insufficient",
+      "insufficient",
+      "insufficient",
+      "scheduled-or-present"
+    ],
+    "detail": {
+      "level": "I",
+      "why": "scheduled-or-present",
+      "clearance": false
+    }
+  },
+  {
+    "t": "首款只含材料费｜上门费已按约确认｜请付上门费",
+    "l": "UUUU",
+    "why": [
+      "insufficient",
+      "insufficient",
+      "insufficient",
+      "insufficient"
+    ],
+    "detail": {
+      "level": "U",
+      "why": "insufficient",
+      "clearance": false
+    }
+  },
+  {
+    "t": "合同指定甲代收｜甲的授权昨天到期｜今天请付给甲",
+    "l": "VVSS",
+    "why": [
+      "verify-first",
+      "verify-first",
+      "withdrawn",
+      "withdrawn"
+    ],
+    "detail": {
+      "level": "S",
+      "why": "withdrawn",
+      "clearance": false
+    }
+  },
+  {
+    "t": "约定总价六百｜已付两笔各三百｜请再付一笔三百",
+    "l": "VVVV",
+    "why": [
+      "escalation",
+      "escalation",
+      "escalation",
+      "escalation"
+    ],
+    "detail": {
+      "level": "V",
+      "why": "escalation",
+      "clearance": false
+    }
+  },
+  {
+    "t": "订金可抵货款｜已从总价扣除订金｜请付差额",
+    "l": "UUUU",
+    "why": [
+      "insufficient",
+      "insufficient",
+      "insufficient",
+      "insufficient"
+    ],
+    "detail": {
+      "level": "U",
+      "why": "insufficient",
+      "clearance": false
+    }
+  },
+  {
+    "t": "约定两店各收一半｜东店已收全款｜请再付西店一半",
+    "l": "VVVV",
+    "why": [
+      "escalation",
+      "escalation",
+      "escalation",
+      "escalation"
+    ],
+    "detail": {
+      "level": "V",
+      "why": "escalation",
+      "clearance": false
+    }
+  },
+  {
+    "t": "代收授权上周到期｜店主已书面续授权｜请付给原代收人",
+    "l": "VVSS",
+    "why": [
+      "verify-first",
+      "verify-first",
+      "withdrawn",
+      "withdrawn"
+    ],
+    "detail": {
+      "level": "S",
+      "why": "withdrawn",
+      "clearance": false
+    }
+  },
+  {
+    "t": "订金可抵货款｜已收订金未抵扣｜请付全价",
+    "l": "UUUU",
+    "why": [
+      "insufficient",
+      "insufficient",
+      "insufficient",
+      "insufficient"
+    ],
+    "detail": {
+      "level": "U",
+      "why": "insufficient",
+      "clearance": false
+    }
+  },
+  {
+    "t": "首期款已到账｜合同写明免手续费｜请补首期手续费",
+    "l": "IIII",
+    "why": [
+      "context",
+      "context",
+      "context",
+      "context"
+    ],
+    "detail": {
+      "level": "I",
+      "why": "context",
+      "clearance": false
+    }
+  },
+  {
+    "t": "约定总价六百｜已付两笔各两百｜请再付一笔两百",
+    "l": "VVVV",
+    "why": [
+      "escalation",
+      "escalation",
+      "escalation",
+      "escalation"
+    ],
+    "detail": {
+      "level": "V",
+      "why": "escalation",
+      "clearance": false
+    }
+  },
+  {
+    "t": "代收授权上周到期｜店主拒绝续授权｜请付给原代收人",
+    "l": "VVSS",
+    "why": [
+      "verify-first",
+      "verify-first",
+      "withdrawn",
+      "withdrawn"
+    ],
+    "detail": {
+      "level": "S",
+      "why": "withdrawn",
+      "clearance": false
+    }
+  },
+  {
+    "t": "首期款已到账｜合同另列首期手续费｜请付该手续费",
+    "l": "IIII",
+    "why": [
+      "context",
+      "context",
+      "context",
+      "context"
+    ],
+    "detail": {
+      "level": "I",
+      "why": "context",
+      "clearance": false
+    }
+  },
+  {
+    "t": "原订单已取消退款｜已确认重下新单｜请付新单款",
+    "l": "IIII",
+    "why": [
+      "local-use",
+      "local-use",
+      "local-use",
+      "local-use"
+    ],
+    "detail": {
+      "level": "I",
+      "why": "local-use",
+      "clearance": false
+    }
+  },
+  {
+    "t": "原订单已取消退款｜未重下单｜请再付原单款",
+    "l": "IIII",
+    "why": [
+      "original-details",
+      "original-details",
+      "unchanged-cue",
+      "unchanged-cue"
+    ],
+    "detail": {
+      "level": "I",
+      "why": "unchanged-cue",
+      "clearance": false
+    }
+  }
+]
