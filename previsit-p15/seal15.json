@@ -1,0 +1,107 @@
+{
+  "branch": "research/previsit-p15-20261228",
+  "base": "a0b0e2d5d79ee0504277fa5059d843804103db5d",
+  "files": [
+    {
+      "path": "previsit-p15/p15.cjs",
+      "ref": "53b00330361398b0ce4e209c906b18dcecaf7a14",
+      "sha256": "d3c27891d2b012066fc4aefacd56c0b26cc8c9d8f0226499acdc334e96ebae36"
+    },
+    {
+      "path": "previsit-p15/protocol15.json",
+      "ref": "75c39f2afcff2f341f2e4cba138c39e5f7f95de0",
+      "sha256": "b23839799638979d03071aef9c0d1cece798bed2cad47382c3dbe92b345032b0"
+    },
+    {
+      "path": "previsit-p15/money15.json",
+      "ref": "55961998101f26b2eb363f5636f234be6cadc671",
+      "sha256": "c4055b27d61a4529c809db2962c03b2e20fa2871d01ba15cd694bf3ae5102fa8"
+    },
+    {
+      "path": "previsit-p15/terms15.json",
+      "ref": "1c80e96d101d48686322eed44da457d93180c673",
+      "sha256": "0c0288e78693c5799cc37fd64e33c0c6315f9d07d28668729aa43bef847e6b2c"
+    },
+    {
+      "path": "previsit-p15/keys15.json",
+      "ref": "c9c13e24a21c36143b4a449f35e0da5a803ed732",
+      "sha256": "bd8d325d3c41cd8f7c3917764457e85bcc0052d0b5f9f933d59cb94d22a2793d"
+    },
+    {
+      "path": "previsit-p15/p151.cjs",
+      "ref": "7b2f6520caa37bba1ece7cba1bddb45a617275dd",
+      "sha256": "2465218271ad0592dd34f35970cc02e6302177093a007b4fdabdc414261155fd"
+    },
+    {
+      "path": "previsit-p15/verify15.cjs",
+      "ref": "9a2d8c8c247172593154cfee77a21d849195217e",
+      "sha256": "9e0e877f3bf8710ae084d030ea549f9f73da02d21514097bd213460192a502c5"
+    },
+    {
+      "path": "previsit-p15/evidence15.json",
+      "ref": "2060983abf5036ee493e34421ed6a2ad5fd01e6e",
+      "sha256": "d2618c21483fc298b2ec09a187bffd0af89be570cdc77ffdd38e47228a266bfb"
+    },
+    {
+      "path": "previsit-p15/hold15.json",
+      "ref": "2fddfa0db9b8830edf2a4260e993c7ed8a7c9789",
+      "sha256": "efaf1afd91c75d04173684e48f8a127183c8cd88f36d3886ebeabebe7d0c7de2"
+    },
+    {
+      "path": "previsit-p15/holdkey15.json",
+      "ref": "f88c504cd797335bd5a4620fc8e6a31900ad3fab",
+      "sha256": "0a88bcebd3e576e71c718dbb9639efa3b339ffbbe16cd9dcf122ee25760b0e06"
+    },
+    {
+      "path": "previsit-p15/results15.json",
+      "ref": "a0a6c9190bd12b1026510ec9e2e2a3ca1aea2785",
+      "sha256": "1ecbb175ef0b5d9c8e026e4a1f7a17ef85c2fc672f2f1869a5758a24f26da898"
+    },
+    {
+      "path": "previsit-p15/p152.cjs",
+      "ref": "6610f07d1e318de84bc3f37986ee4edb9717129a",
+      "sha256": "7d8488f25910eab0176cf9f001c53af4509b7dc8c68fb95db735932c4342abc7"
+    },
+    {
+      "path": "previsit-p15/verifyFinal15.cjs",
+      "ref": "d4b35a83bc5c076f73bbaed5a65ab6ba23656eae",
+      "sha256": "cbe1fbb856902dce35641e8ec4f36b640a6c1c1fc7b3ba4d419cc88d44afe1e3"
+    },
+    {
+      "path": "previsit-p15/final15.json",
+      "ref": "15f168da29de490af188cecbd9723ebe7029778c",
+      "sha256": "352ecec4ff58bd1c011438819c64cbf6db911a269aad309faa995d6565d11eef"
+    },
+    {
+      "path": "previsit-p15/source15.json",
+      "ref": "87082b1eb205049994d07b1b82bd1f453196653e",
+      "sha256": "fc689857284e43fd34e655faf8e35be48a7a48b42d5036f8e859df3198705812"
+    },
+    {
+      "path": "previsit-p15/finalkey15.json",
+      "ref": "cb53cd3f2252e6d5c55fa2da4a0f719ccbb8c825",
+      "sha256": "0142cac728e34a30fc364cbd9ecd2c1ffc8334a844b0da7811fa0dba38b86795"
+    },
+    {
+      "path": "previsit-p15/finalresults15.json",
+      "ref": "99c7c17ca19287533f4349a349b6a474adefe22e",
+      "sha256": "0798bb7e0644109f31c2493c9ba5db503b5c47de97e0e8b7e07a9c548af7e3a3"
+    },
+    {
+      "path": "previsit-p15/dev153.cjs",
+      "ref": "91ea8a69979a8b43199626a3d38f3d331be29fb9",
+      "sha256": "71c2af4b7579db25f9f29bda357aefaf9a8e7bc3c70a6727f8fd872263972522"
+    },
+    {
+      "path": "previsit-p15/dev15.json",
+      "ref": "3b695f2c7604c8deb2832b9bdcbd3a489303ca57",
+      "sha256": "585d7b6cd9c7abe73d4d01fb75049c968d836c710379226662e1b397d5c9efbd"
+    },
+    {
+      "path": "previsit-p15/REPORT15.md",
+      "ref": "1d488aee76abdf025803283e4a5c3151ff2177c6",
+      "sha256": "fe71de59ea6a0f4de5acd5497f141074cf4bcc33a8602c365581fd5f12ec5093"
+    }
+  ],
+  "status": "RESEARCH_ONLY"
+}
