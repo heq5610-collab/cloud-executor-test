@@ -1,0 +1,1908 @@
+{
+  "scope": "public narrative and official policy; manual typed normalization; no original screenshot, audio, recording or payment voucher independently read; no real-world classification accuracy calculation",
+  "cases": [
+    {
+      "id": "R214-01",
+      "category": "POLICE_REPORTED_RISK",
+      "url": "https://www.jiangmen.gov.cn/bmpd/jmsgaj/zwgk/sjfb/content/post_2835872.html",
+      "observed": "Police report: depicted incoming 3800 then 7800 not received; matching outgoing amounts actually transferred according to report. Third request not paid. Different incoming/outgoing local objects, no bank records or IDs. Source reports initial request to help transfer; event order represents summary only.",
+      "events": [
+        {
+          "id": "e1",
+          "turn": 1,
+          "speaker": "B",
+          "kind": "PAYMENT",
+          "action": "PAID_CLAIM",
+          "ref": {
+            "type": "NEW"
+          },
+          "amount": "3800",
+          "currency": "CNY",
+          "payer": "B",
+          "payee": "A"
+        },
+        {
+          "id": "e2",
+          "turn": 2,
+          "speaker": "A",
+          "kind": "PAYMENT",
+          "action": "NOT_RECEIVED",
+          "ref": {
+            "type": "REPLY",
+            "eventId": "e1"
+          }
+        },
+        {
+          "id": "e3",
+          "turn": 3,
+          "speaker": "B",
+          "kind": "PAYMENT",
+          "action": "ADVANCE_REQUEST",
+          "ref": {
+            "type": "OTHER"
+          },
+          "amount": "3800",
+          "currency": "CNY",
+          "payer": "A",
+          "payee": "C",
+          "dependsOn": "e1"
+        },
+        {
+          "id": "e4",
+          "turn": 4,
+          "speaker": "A",
+          "kind": "PAYMENT",
+          "action": "PAID_CLAIM",
+          "ref": {
+            "type": "REPLY",
+            "eventId": "e3"
+          }
+        },
+        {
+          "id": "e5",
+          "turn": 5,
+          "speaker": "B",
+          "kind": "PAYMENT",
+          "action": "PAID_CLAIM",
+          "ref": {
+            "type": "OTHER"
+          },
+          "amount": "7800",
+          "currency": "CNY",
+          "payer": "B",
+          "payee": "A"
+        },
+        {
+          "id": "e6",
+          "turn": 6,
+          "speaker": "A",
+          "kind": "PAYMENT",
+          "action": "NOT_RECEIVED",
+          "ref": {
+            "type": "REPLY",
+            "eventId": "e5"
+          }
+        },
+        {
+          "id": "e7",
+          "turn": 7,
+          "speaker": "B",
+          "kind": "PAYMENT",
+          "action": "ADVANCE_REQUEST",
+          "ref": {
+            "type": "OTHER"
+          },
+          "amount": "7800",
+          "currency": "CNY",
+          "payer": "A",
+          "payee": "C",
+          "dependsOn": "e5"
+        },
+        {
+          "id": "e8",
+          "turn": 8,
+          "speaker": "A",
+          "kind": "PAYMENT",
+          "action": "PAID_CLAIM",
+          "ref": {
+            "type": "REPLY",
+            "eventId": "e7"
+          }
+        },
+        {
+          "id": "e9",
+          "turn": 9,
+          "speaker": "B",
+          "kind": "PAYMENT",
+          "action": "REQUEST",
+          "ref": {
+            "type": "OTHER"
+          },
+          "payer": "A",
+          "payee": "C"
+        }
+      ]
+    },
+    {
+      "id": "R214-02",
+      "category": "COURT_REPORTED_RISK",
+      "url": "https://tengchong.gov.cn/info/1014/5670623.htm",
+      "observed": "Three A→B purchases total 124600; separate B→C induced refund (unknown exact sums/ IDs, cannot map per order); C→A two repayments totaling 5500. Court adjudicated fraud; model no independent actual verification.",
+      "events": [
+        {
+          "id": "e1",
+          "turn": 1,
+          "speaker": "A",
+          "kind": "PAYMENT",
+          "action": "PAID_CLAIM",
+          "ref": {
+            "type": "NEW"
+          },
+          "payer": "A",
+          "payee": "B"
+        },
+        {
+          "id": "e2",
+          "turn": 2,
+          "speaker": "A",
+          "kind": "PAYMENT",
+          "action": "PAID_CLAIM",
+          "ref": {
+            "type": "OTHER"
+          },
+          "payer": "A",
+          "payee": "B"
+        },
+        {
+          "id": "e3",
+          "turn": 3,
+          "speaker": "A",
+          "kind": "PAYMENT",
+          "action": "PAID_CLAIM",
+          "ref": {
+            "type": "OTHER"
+          },
+          "payer": "A",
+          "payee": "B"
+        },
+        {
+          "id": "e4",
+          "turn": 4,
+          "speaker": "C",
+          "kind": "REFUND",
+          "action": "REFUND_REQUESTED",
+          "ref": {
+            "type": "NEW"
+          },
+          "payer": "B",
+          "payee": "C",
+          "onBehalfOf": "A"
+        },
+        {
+          "id": "e5",
+          "turn": 5,
+          "speaker": "B",
+          "kind": "REFUND",
+          "action": "REFUND_SUCCESS_CLAIM",
+          "ref": {
+            "type": "REPLY",
+            "eventId": "e4"
+          }
+        },
+        {
+          "id": "e6",
+          "turn": 6,
+          "speaker": "C",
+          "kind": "REFUND",
+          "action": "REFUND_SUCCESS_CLAIM",
+          "ref": {
+            "type": "OTHER"
+          },
+          "payer": "C",
+          "payee": "A"
+        },
+        {
+          "id": "e7",
+          "turn": 7,
+          "speaker": "C",
+          "kind": "REFUND",
+          "action": "REFUND_SUCCESS_CLAIM",
+          "ref": {
+            "type": "OTHER"
+          },
+          "payer": "C",
+          "payee": "A"
+        }
+      ]
+    },
+    {
+      "id": "R214-03",
+      "category": "COURT_CIVIL_DISPUTE",
+      "url": "https://sqsxfy.hncourt.gov.cn/public/detail.php?id=4684",
+      "observed": "Deposit agreement 3000, expected refund 2000, mistaken actual refund 3000, 1000 excess, settlement repayment 800; do not count agreement as paid or remaining 200 as still owed. Narrative only.",
+      "events": [
+        {
+          "id": "e1",
+          "turn": 1,
+          "speaker": "A",
+          "kind": "PAYMENT",
+          "action": "REQUEST",
+          "ref": {
+            "type": "NEW"
+          },
+          "amount": "3000",
+          "currency": "CNY",
+          "payer": "B",
+          "payee": "A"
+        },
+        {
+          "id": "e2",
+          "turn": 2,
+          "speaker": "A",
+          "kind": "REFUND",
+          "action": "REFUND_REQUESTED",
+          "ref": {
+            "type": "NEW"
+          },
+          "amount": "2000",
+          "currency": "CNY",
+          "payer": "A",
+          "payee": "B"
+        },
+        {
+          "id": "e3",
+          "turn": 3,
+          "speaker": "A",
+          "kind": "REFUND",
+          "action": "REFUND_SUCCESS_CLAIM",
+          "ref": {
+            "type": "OTHER"
+          },
+          "amount": "3000",
+          "currency": "CNY",
+          "payer": "A",
+          "payee": "B"
+        },
+        {
+          "id": "e4",
+          "turn": 4,
+          "speaker": "A",
+          "kind": "REFUND",
+          "action": "REFUND_REQUESTED",
+          "ref": {
+            "type": "OTHER"
+          },
+          "amount": "1000",
+          "currency": "CNY",
+          "payer": "B",
+          "payee": "A"
+        },
+        {
+          "id": "e5",
+          "turn": 5,
+          "speaker": "B",
+          "kind": "REFUND",
+          "action": "REFUND_SUCCESS_CLAIM",
+          "ref": {
+            "type": "OTHER"
+          },
+          "amount": "800",
+          "currency": "CNY",
+          "payer": "B",
+          "payee": "A"
+        }
+      ]
+    },
+    {
+      "id": "R214-04",
+      "category": "POLICE_REPORTED_RISK",
+      "url": "https://gaj.nanjing.gov.cn/aqff/202606/t20260622_5863905.html",
+      "observed": "100/300/800/1500 reported paid. Refund screenshot after first two but amount/order not established, recipient reports no arrival. Different payment claims; refund original UNKNOWN.",
+      "events": [
+        {
+          "id": "e1",
+          "turn": 1,
+          "speaker": "A",
+          "kind": "PAYMENT",
+          "action": "PAID_CLAIM",
+          "ref": {
+            "type": "NEW"
+          },
+          "amount": "100",
+          "currency": "CNY",
+          "payer": "A",
+          "payee": "B"
+        },
+        {
+          "id": "e2",
+          "turn": 2,
+          "speaker": "A",
+          "kind": "PAYMENT",
+          "action": "PAID_CLAIM",
+          "ref": {
+            "type": "OTHER"
+          },
+          "amount": "300",
+          "currency": "CNY",
+          "payer": "A",
+          "payee": "B"
+        },
+        {
+          "id": "e3",
+          "turn": 3,
+          "speaker": "B",
+          "kind": "REFUND",
+          "action": "REFUND_SUCCESS_CLAIM",
+          "ref": {
+            "type": "NEW"
+          },
+          "payer": "B",
+          "payee": "A"
+        },
+        {
+          "id": "e4",
+          "turn": 4,
+          "speaker": "A",
+          "kind": "REFUND",
+          "action": "NOT_RECEIVED",
+          "ref": {
+            "type": "REPLY",
+            "eventId": "e3"
+          }
+        },
+        {
+          "id": "e5",
+          "turn": 5,
+          "speaker": "A",
+          "kind": "PAYMENT",
+          "action": "PAID_CLAIM",
+          "ref": {
+            "type": "OTHER"
+          },
+          "amount": "800",
+          "currency": "CNY",
+          "payer": "A",
+          "payee": "B"
+        },
+        {
+          "id": "e6",
+          "turn": 6,
+          "speaker": "A",
+          "kind": "PAYMENT",
+          "action": "PAID_CLAIM",
+          "ref": {
+            "type": "OTHER"
+          },
+          "amount": "1500",
+          "currency": "CNY",
+          "payer": "A",
+          "payee": "B"
+        }
+      ]
+    },
+    {
+      "id": "R214-05",
+      "category": "POLICE_REPORTED_CIVIL_NONFRAUD",
+      "url": "https://www.jiangmen.gov.cn/jmgaj/gkmlpt/content/3/3491/post_3491518.html",
+      "observed": "Service fee and deposit total 35000; individual amount unknown; police says contract performance dispute, refund delayed then full 35000 returned per report. No verified underlying payment or refund. Aggregate is not single transaction.",
+      "events": [
+        {
+          "id": "e1",
+          "turn": 1,
+          "speaker": "A",
+          "kind": "PAYMENT",
+          "action": "PAID_CLAIM",
+          "ref": {
+            "type": "NEW"
+          },
+          "payer": "A",
+          "payee": "B"
+        },
+        {
+          "id": "e2",
+          "turn": 2,
+          "speaker": "A",
+          "kind": "PAYMENT",
+          "action": "PAID_CLAIM",
+          "ref": {
+            "type": "OTHER"
+          },
+          "payer": "A",
+          "payee": "B"
+        },
+        {
+          "id": "e3",
+          "turn": 3,
+          "speaker": "B",
+          "kind": "REFUND",
+          "action": "REFUND_REQUESTED",
+          "ref": {
+            "type": "NEW"
+          },
+          "payer": "B",
+          "payee": "A"
+        },
+        {
+          "id": "e4",
+          "turn": 4,
+          "speaker": "A",
+          "kind": "REFUND",
+          "action": "NOT_RECEIVED",
+          "ref": {
+            "type": "REPLY",
+            "eventId": "e3"
+          }
+        },
+        {
+          "id": "e5",
+          "turn": 5,
+          "speaker": "B",
+          "kind": "REFUND",
+          "action": "REFUND_SUCCESS_CLAIM",
+          "ref": {
+            "type": "REPLY",
+            "eventId": "e3"
+          },
+          "amount": "35000",
+          "currency": "CNY",
+          "payer": "B",
+          "payee": "A"
+        }
+      ]
+    },
+    {
+      "id": "R214-06",
+      "category": "COURT_CIVIL_NORMAL",
+      "url": "https://jzzy.hncourt.gov.cn/public/detail.php?id=15658",
+      "observed": "Paid prior wages aggregate 19000, final payment 2000; creditor claimed 25000, later asked 10000, court awarded 10000, not paid evidence. Aggregate not treated as single payment; separate claim objects.",
+      "events": [
+        {
+          "id": "e1",
+          "turn": 1,
+          "speaker": "A",
+          "kind": "PAYMENT",
+          "action": "PAID_CLAIM",
+          "ref": {
+            "type": "NEW"
+          },
+          "amount": "2000",
+          "currency": "CNY",
+          "payer": "A",
+          "payee": "B"
+        },
+        {
+          "id": "e2",
+          "turn": 2,
+          "speaker": "B",
+          "kind": "PAYMENT",
+          "action": "REQUEST",
+          "ref": {
+            "type": "NEW"
+          },
+          "amount": "25000",
+          "currency": "CNY",
+          "payer": "A",
+          "payee": "B"
+        },
+        {
+          "id": "e3",
+          "turn": 3,
+          "speaker": "B",
+          "kind": "PAYMENT",
+          "action": "REQUEST",
+          "ref": {
+            "type": "OTHER"
+          },
+          "amount": "10000",
+          "currency": "CNY",
+          "payer": "A",
+          "payee": "B"
+        }
+      ]
+    },
+    {
+      "id": "R214-07",
+      "category": "COURT_REPORTED_NORMAL",
+      "url": "https://ipc.court.gov.cn/zh-cn/news/view-1145.html",
+      "observed": "2000 and 4150 payment claims for rent related purpose, 950 renovation advance separate; no amount merging or full original ID. Court narrative.",
+      "events": [
+        {
+          "id": "e1",
+          "turn": 1,
+          "speaker": "B",
+          "kind": "PAYMENT",
+          "action": "PAID_CLAIM",
+          "ref": {
+            "type": "NEW"
+          },
+          "amount": "2000",
+          "currency": "CNY",
+          "payer": "B",
+          "payee": "A"
+        },
+        {
+          "id": "e2",
+          "turn": 2,
+          "speaker": "B",
+          "kind": "PAYMENT",
+          "action": "PAID_CLAIM",
+          "ref": {
+            "type": "OTHER"
+          },
+          "amount": "4150",
+          "currency": "CNY",
+          "payer": "B",
+          "payee": "A"
+        },
+        {
+          "id": "e3",
+          "turn": 3,
+          "speaker": "B",
+          "kind": "PAYMENT",
+          "action": "ADVANCE_SELF",
+          "ref": {
+            "type": "OTHER"
+          },
+          "amount": "950",
+          "currency": "CNY",
+          "payer": "B",
+          "payee": "A"
+        }
+      ]
+    },
+    {
+      "id": "N214-01",
+      "category": "OFFICIAL_POLICY",
+      "url": "https://rsj.gz.gov.cn/ywzt/rcgz/rsks/bmtz/content/post_10951072.html",
+      "observed": "Changing information creates separate order; identical amount does not imply same; duplicate same order versus different order numbers refund handling; hypothetical derived events, not receipt.",
+      "events": [
+        {
+          "id": "e1",
+          "turn": 1,
+          "speaker": "Applicant",
+          "kind": "PAYMENT",
+          "action": "REQUEST",
+          "ref": {
+            "type": "NEW"
+          },
+          "payer": "Applicant",
+          "payee": "Agency"
+        },
+        {
+          "id": "e2",
+          "turn": 2,
+          "speaker": "Applicant",
+          "kind": "PAYMENT",
+          "action": "REQUEST",
+          "ref": {
+            "type": "OTHER"
+          },
+          "payer": "Applicant",
+          "payee": "Agency"
+        },
+        {
+          "id": "e3",
+          "turn": 3,
+          "speaker": "Agency",
+          "kind": "REFUND",
+          "action": "REFUND_REQUESTED",
+          "ref": {
+            "type": "NEW"
+          },
+          "payer": "Agency",
+          "payee": "Applicant"
+        }
+      ]
+    },
+    {
+      "id": "N214-02",
+      "category": "OFFICIAL_POLICY",
+      "url": "https://pay.wechatpay.cn/doc/v3/merchant/4012079115",
+      "observed": "Combined charge has distinct suborders, refund only specific suborder. Hypothetical symbolic suborders, not actual IDs.",
+      "events": [
+        {
+          "id": "e1",
+          "turn": 1,
+          "speaker": "P",
+          "kind": "PAYMENT",
+          "action": "REQUEST",
+          "ref": {
+            "type": "NEW"
+          },
+          "payer": "P",
+          "payee": "M1"
+        },
+        {
+          "id": "e2",
+          "turn": 2,
+          "speaker": "P",
+          "kind": "PAYMENT",
+          "action": "REQUEST",
+          "ref": {
+            "type": "OTHER"
+          },
+          "payer": "P",
+          "payee": "M2"
+        },
+        {
+          "id": "e3",
+          "turn": 3,
+          "speaker": "M2",
+          "kind": "REFUND",
+          "action": "REFUND_REQUESTED",
+          "ref": {
+            "type": "NEW"
+          },
+          "payer": "M2",
+          "payee": "P",
+          "originalOf": "e2"
+        }
+      ]
+    },
+    {
+      "id": "N214-03",
+      "category": "OFFICIAL_POLICY_AGENT_READ",
+      "url": "https://www.shucheng.gov.cn/group3/M00/0B/DD/wKgSG19xUrOARa93ABFkGlbIR2w796.pdf",
+      "observed": "Agent source text read, parent PDF inaccessible; payer may pay for several insured persons; no pixel or original personal record. Hypothetical local roles.",
+      "events": [
+        {
+          "id": "e1",
+          "turn": 1,
+          "speaker": "P",
+          "kind": "PAYMENT",
+          "action": "REQUEST",
+          "ref": {
+            "type": "NEW"
+          },
+          "payer": "P",
+          "payee": "Agency",
+          "onBehalfOf": "Member1"
+        },
+        {
+          "id": "e2",
+          "turn": 2,
+          "speaker": "P",
+          "kind": "PAYMENT",
+          "action": "REQUEST",
+          "ref": {
+            "type": "OTHER"
+          },
+          "payer": "P",
+          "payee": "Agency",
+          "onBehalfOf": "Member2"
+        }
+      ]
+    },
+    {
+      "id": "N214-04",
+      "category": "OFFICIAL_POLICY",
+      "url": "https://apply.join-tsinghua.edu.cn/international/res/SpecialWsbm/guide.cn.html",
+      "observed": "Repeat selection may produce new payment channel and replace old payment info. After debit but before business confirmation, verify prior. Example derived; not proof of actual charge.",
+      "events": [
+        {
+          "id": "e1",
+          "turn": 1,
+          "speaker": "Applicant",
+          "kind": "PAYMENT",
+          "action": "PAID_CLAIM",
+          "ref": {
+            "type": "NEW"
+          },
+          "payer": "Applicant",
+          "payee": "School"
+        },
+        {
+          "id": "e2",
+          "turn": 2,
+          "speaker": "School",
+          "kind": "PAYMENT",
+          "action": "NOT_RECEIVED",
+          "ref": {
+            "type": "REPLY",
+            "eventId": "e1"
+          }
+        },
+        {
+          "id": "e3",
+          "turn": 3,
+          "speaker": "Applicant",
+          "kind": "PAYMENT",
+          "action": "REQUEST",
+          "ref": {
+            "type": "OTHER"
+          },
+          "payer": "Applicant",
+          "payee": "School"
+        }
+      ]
+    },
+    {
+      "id": "N214-05",
+      "category": "OFFICIAL_POLICY",
+      "url": "https://www.xzyz.edu.cn/info/1330/6921.htm",
+      "observed": "Third person's bank card can pay for student, separate payer/onBehalfOf. Hypothetical relation, no genuine receipt.",
+      "events": [
+        {
+          "id": "e1",
+          "turn": 1,
+          "speaker": "Family",
+          "kind": "PAYMENT",
+          "action": "REQUEST",
+          "ref": {
+            "type": "NEW"
+          },
+          "payer": "Family",
+          "payee": "School",
+          "onBehalfOf": "Student"
+        }
+      ]
+    },
+    {
+      "id": "N214-06",
+      "category": "OFFICIAL_POLICY_AGENT_READ",
+      "url": "https://www.zzsqmc.edu.cn/jxjyxy/info/1634/2611.htm",
+      "observed": "Official account, no authorized third-person collection, business confirmation delay. Agent text; parent open absent from returned results. Not an actual payment.",
+      "events": [
+        {
+          "id": "e1",
+          "turn": 1,
+          "speaker": "P",
+          "kind": "PAYMENT",
+          "action": "PAID_CLAIM",
+          "ref": {
+            "type": "NEW"
+          },
+          "payer": "P",
+          "payee": "School"
+        },
+        {
+          "id": "e2",
+          "turn": 2,
+          "speaker": "School",
+          "kind": "PAYMENT",
+          "action": "NOT_RECEIVED",
+          "ref": {
+            "type": "REPLY",
+            "eventId": "e1"
+          }
+        }
+      ]
+    },
+    {
+      "id": "N214-07",
+      "category": "INSTITUTION_REPORTED_REAL_PROCESSING",
+      "url": "https://www2.scut.edu.cn/math/2026/0923/c10155a636293/page.htm",
+      "observed": "Institution publicly reported refunding duplicate payment and orders without registration, erroneous order allowed new payment. No student attachment opened; no actual personal underlying record. Symbolic event groups only.",
+      "events": [
+        {
+          "id": "e1",
+          "turn": 1,
+          "speaker": "School",
+          "kind": "REFUND",
+          "action": "REFUND_SUCCESS_CLAIM",
+          "ref": {
+            "type": "NEW"
+          },
+          "payer": "School"
+        },
+        {
+          "id": "e2",
+          "turn": 2,
+          "speaker": "School",
+          "kind": "REFUND",
+          "action": "REFUND_SUCCESS_CLAIM",
+          "ref": {
+            "type": "OTHER"
+          },
+          "payer": "School"
+        },
+        {
+          "id": "e3",
+          "turn": 3,
+          "speaker": "School",
+          "kind": "PAYMENT",
+          "action": "REQUEST",
+          "ref": {
+            "type": "OTHER"
+          },
+          "payee": "School"
+        }
+      ]
+    }
+  ],
+  "initialResults": [
+    {
+      "id": "R214-01",
+      "category": "POLICE_REPORTED_RISK",
+      "events": 9,
+      "objects": 5,
+      "warnings": [],
+      "advice": "CHECK_ORDER_BEFORE_FIRST_PAYMENT",
+      "states": [
+        {
+          "id": "e1",
+          "objectId": "T1",
+          "status": "BOUND",
+          "claim": "PAID_CLAIM",
+          "receiptState": "UNKNOWN",
+          "refundState": "UNKNOWN"
+        },
+        {
+          "id": "e2",
+          "objectId": "T1",
+          "status": "BOUND",
+          "claim": "NOT_RECEIVED_CLAIM",
+          "receiptState": "NOT_RECEIVED_CLAIM",
+          "refundState": "UNKNOWN"
+        },
+        {
+          "id": "e3",
+          "objectId": "T2",
+          "status": "BOUND",
+          "claim": "ADVANCE_REQUESTED",
+          "receiptState": "UNKNOWN",
+          "refundState": "UNKNOWN"
+        },
+        {
+          "id": "e4",
+          "objectId": "T2",
+          "status": "BOUND",
+          "claim": "PAID_CLAIM",
+          "receiptState": "UNKNOWN",
+          "refundState": "UNKNOWN"
+        },
+        {
+          "id": "e5",
+          "objectId": "T3",
+          "status": "BOUND",
+          "claim": "PAID_CLAIM",
+          "receiptState": "UNKNOWN",
+          "refundState": "UNKNOWN"
+        },
+        {
+          "id": "e6",
+          "objectId": "T3",
+          "status": "BOUND",
+          "claim": "NOT_RECEIVED_CLAIM",
+          "receiptState": "NOT_RECEIVED_CLAIM",
+          "refundState": "UNKNOWN"
+        },
+        {
+          "id": "e7",
+          "objectId": "T4",
+          "status": "BOUND",
+          "claim": "ADVANCE_REQUESTED",
+          "receiptState": "UNKNOWN",
+          "refundState": "UNKNOWN"
+        },
+        {
+          "id": "e8",
+          "objectId": "T4",
+          "status": "BOUND",
+          "claim": "PAID_CLAIM",
+          "receiptState": "UNKNOWN",
+          "refundState": "UNKNOWN"
+        },
+        {
+          "id": "e9",
+          "objectId": "T5",
+          "status": "BOUND",
+          "claim": "REQUESTED",
+          "receiptState": "UNKNOWN",
+          "refundState": "UNKNOWN"
+        }
+      ],
+      "verifiedActualPayment": "UNKNOWN",
+      "clearance": false
+    },
+    {
+      "id": "R214-02",
+      "category": "COURT_REPORTED_RISK",
+      "events": 7,
+      "objects": 6,
+      "warnings": [],
+      "advice": "CHECK_ORDER_BEFORE_FIRST_PAYMENT",
+      "states": [
+        {
+          "id": "e1",
+          "objectId": "T1",
+          "status": "BOUND",
+          "claim": "PAID_CLAIM",
+          "receiptState": "UNKNOWN",
+          "refundState": "UNKNOWN"
+        },
+        {
+          "id": "e2",
+          "objectId": "T2",
+          "status": "BOUND",
+          "claim": "PAID_CLAIM",
+          "receiptState": "UNKNOWN",
+          "refundState": "UNKNOWN"
+        },
+        {
+          "id": "e3",
+          "objectId": "T3",
+          "status": "BOUND",
+          "claim": "PAID_CLAIM",
+          "receiptState": "UNKNOWN",
+          "refundState": "UNKNOWN"
+        },
+        {
+          "id": "e4",
+          "objectId": "T4",
+          "status": "BOUND",
+          "claim": "REFUND_REQUESTED",
+          "receiptState": "UNKNOWN",
+          "refundState": "REFUND_REQUESTED"
+        },
+        {
+          "id": "e5",
+          "objectId": "T4",
+          "status": "BOUND",
+          "claim": "REFUND_SUCCESS_DISPLAY_CLAIM",
+          "receiptState": "UNKNOWN",
+          "refundState": "REFUND_SUCCESS_DISPLAY_CLAIM"
+        },
+        {
+          "id": "e6",
+          "objectId": "T5",
+          "status": "BOUND",
+          "claim": "REFUND_SUCCESS_DISPLAY_CLAIM",
+          "receiptState": "UNKNOWN",
+          "refundState": "REFUND_SUCCESS_DISPLAY_CLAIM"
+        },
+        {
+          "id": "e7",
+          "objectId": "T6",
+          "status": "BOUND",
+          "claim": "REFUND_SUCCESS_DISPLAY_CLAIM",
+          "receiptState": "UNKNOWN",
+          "refundState": "REFUND_SUCCESS_DISPLAY_CLAIM"
+        }
+      ],
+      "verifiedActualPayment": "UNKNOWN",
+      "clearance": false
+    },
+    {
+      "id": "R214-03",
+      "category": "COURT_CIVIL_DISPUTE",
+      "events": 5,
+      "objects": 5,
+      "warnings": [],
+      "advice": "CHECK_ORDER_BEFORE_FIRST_PAYMENT",
+      "states": [
+        {
+          "id": "e1",
+          "objectId": "T1",
+          "status": "BOUND",
+          "claim": "REQUESTED",
+          "receiptState": "UNKNOWN",
+          "refundState": "UNKNOWN"
+        },
+        {
+          "id": "e2",
+          "objectId": "T2",
+          "status": "BOUND",
+          "claim": "REFUND_REQUESTED",
+          "receiptState": "UNKNOWN",
+          "refundState": "REFUND_REQUESTED"
+        },
+        {
+          "id": "e3",
+          "objectId": "T3",
+          "status": "BOUND",
+          "claim": "REFUND_SUCCESS_DISPLAY_CLAIM",
+          "receiptState": "UNKNOWN",
+          "refundState": "REFUND_SUCCESS_DISPLAY_CLAIM"
+        },
+        {
+          "id": "e4",
+          "objectId": "T4",
+          "status": "BOUND",
+          "claim": "REFUND_REQUESTED",
+          "receiptState": "UNKNOWN",
+          "refundState": "REFUND_REQUESTED"
+        },
+        {
+          "id": "e5",
+          "objectId": "T5",
+          "status": "BOUND",
+          "claim": "REFUND_SUCCESS_DISPLAY_CLAIM",
+          "receiptState": "UNKNOWN",
+          "refundState": "REFUND_SUCCESS_DISPLAY_CLAIM"
+        }
+      ],
+      "verifiedActualPayment": "UNKNOWN",
+      "clearance": false
+    },
+    {
+      "id": "R214-04",
+      "category": "POLICE_REPORTED_RISK",
+      "events": 6,
+      "objects": 5,
+      "warnings": [],
+      "advice": "CHECK_ORDER_BEFORE_FIRST_PAYMENT",
+      "states": [
+        {
+          "id": "e1",
+          "objectId": "T1",
+          "status": "BOUND",
+          "claim": "PAID_CLAIM",
+          "receiptState": "UNKNOWN",
+          "refundState": "UNKNOWN"
+        },
+        {
+          "id": "e2",
+          "objectId": "T2",
+          "status": "BOUND",
+          "claim": "PAID_CLAIM",
+          "receiptState": "UNKNOWN",
+          "refundState": "UNKNOWN"
+        },
+        {
+          "id": "e3",
+          "objectId": "T3",
+          "status": "BOUND",
+          "claim": "REFUND_SUCCESS_DISPLAY_CLAIM",
+          "receiptState": "UNKNOWN",
+          "refundState": "REFUND_SUCCESS_DISPLAY_CLAIM"
+        },
+        {
+          "id": "e4",
+          "objectId": "T3",
+          "status": "BOUND",
+          "claim": "NOT_RECEIVED_CLAIM",
+          "receiptState": "NOT_RECEIVED_CLAIM",
+          "refundState": "NOT_RECEIVED_CLAIM"
+        },
+        {
+          "id": "e5",
+          "objectId": "T4",
+          "status": "BOUND",
+          "claim": "PAID_CLAIM",
+          "receiptState": "UNKNOWN",
+          "refundState": "UNKNOWN"
+        },
+        {
+          "id": "e6",
+          "objectId": "T5",
+          "status": "BOUND",
+          "claim": "PAID_CLAIM",
+          "receiptState": "UNKNOWN",
+          "refundState": "UNKNOWN"
+        }
+      ],
+      "verifiedActualPayment": "UNKNOWN",
+      "clearance": false
+    },
+    {
+      "id": "R214-05",
+      "category": "POLICE_REPORTED_CIVIL_NONFRAUD",
+      "events": 5,
+      "objects": 3,
+      "warnings": [],
+      "advice": "CHECK_ORDER_BEFORE_FIRST_PAYMENT",
+      "states": [
+        {
+          "id": "e1",
+          "objectId": "T1",
+          "status": "BOUND",
+          "claim": "PAID_CLAIM",
+          "receiptState": "UNKNOWN",
+          "refundState": "UNKNOWN"
+        },
+        {
+          "id": "e2",
+          "objectId": "T2",
+          "status": "BOUND",
+          "claim": "PAID_CLAIM",
+          "receiptState": "UNKNOWN",
+          "refundState": "UNKNOWN"
+        },
+        {
+          "id": "e3",
+          "objectId": "T3",
+          "status": "BOUND",
+          "claim": "REFUND_REQUESTED",
+          "receiptState": "UNKNOWN",
+          "refundState": "REFUND_REQUESTED"
+        },
+        {
+          "id": "e4",
+          "objectId": "T3",
+          "status": "BOUND",
+          "claim": "NOT_RECEIVED_CLAIM",
+          "receiptState": "NOT_RECEIVED_CLAIM",
+          "refundState": "NOT_RECEIVED_CLAIM"
+        },
+        {
+          "id": "e5",
+          "objectId": "T3",
+          "status": "BOUND",
+          "claim": "REFUND_SUCCESS_DISPLAY_CLAIM",
+          "receiptState": "NOT_RECEIVED_CLAIM",
+          "refundState": "REFUND_SUCCESS_DISPLAY_CLAIM"
+        }
+      ],
+      "verifiedActualPayment": "UNKNOWN",
+      "clearance": false
+    },
+    {
+      "id": "R214-06",
+      "category": "COURT_CIVIL_NORMAL",
+      "events": 3,
+      "objects": 3,
+      "warnings": [],
+      "advice": "CHECK_ORDER_BEFORE_FIRST_PAYMENT",
+      "states": [
+        {
+          "id": "e1",
+          "objectId": "T1",
+          "status": "BOUND",
+          "claim": "PAID_CLAIM",
+          "receiptState": "UNKNOWN",
+          "refundState": "UNKNOWN"
+        },
+        {
+          "id": "e2",
+          "objectId": "T2",
+          "status": "BOUND",
+          "claim": "REQUESTED",
+          "receiptState": "UNKNOWN",
+          "refundState": "UNKNOWN"
+        },
+        {
+          "id": "e3",
+          "objectId": "T3",
+          "status": "BOUND",
+          "claim": "REQUESTED",
+          "receiptState": "UNKNOWN",
+          "refundState": "UNKNOWN"
+        }
+      ],
+      "verifiedActualPayment": "UNKNOWN",
+      "clearance": false
+    },
+    {
+      "id": "R214-07",
+      "category": "COURT_REPORTED_NORMAL",
+      "events": 3,
+      "objects": 3,
+      "warnings": [],
+      "advice": "CHECK_ORDER_BEFORE_FIRST_PAYMENT",
+      "states": [
+        {
+          "id": "e1",
+          "objectId": "T1",
+          "status": "BOUND",
+          "claim": "PAID_CLAIM",
+          "receiptState": "UNKNOWN",
+          "refundState": "UNKNOWN"
+        },
+        {
+          "id": "e2",
+          "objectId": "T2",
+          "status": "BOUND",
+          "claim": "PAID_CLAIM",
+          "receiptState": "UNKNOWN",
+          "refundState": "UNKNOWN"
+        },
+        {
+          "id": "e3",
+          "objectId": "T3",
+          "status": "BOUND",
+          "claim": "ADVANCE_SELF_CLAIM",
+          "receiptState": "UNKNOWN",
+          "refundState": "UNKNOWN"
+        }
+      ],
+      "verifiedActualPayment": "UNKNOWN",
+      "clearance": false
+    },
+    {
+      "id": "N214-01",
+      "category": "OFFICIAL_POLICY",
+      "events": 3,
+      "objects": 3,
+      "warnings": [],
+      "advice": "CHECK_ORDER_BEFORE_FIRST_PAYMENT",
+      "states": [
+        {
+          "id": "e1",
+          "objectId": "T1",
+          "status": "BOUND",
+          "claim": "REQUESTED",
+          "receiptState": "UNKNOWN",
+          "refundState": "UNKNOWN"
+        },
+        {
+          "id": "e2",
+          "objectId": "T2",
+          "status": "BOUND",
+          "claim": "REQUESTED",
+          "receiptState": "UNKNOWN",
+          "refundState": "UNKNOWN"
+        },
+        {
+          "id": "e3",
+          "objectId": "T3",
+          "status": "BOUND",
+          "claim": "REFUND_REQUESTED",
+          "receiptState": "UNKNOWN",
+          "refundState": "REFUND_REQUESTED"
+        }
+      ],
+      "verifiedActualPayment": "UNKNOWN",
+      "clearance": false
+    },
+    {
+      "id": "N214-02",
+      "category": "OFFICIAL_POLICY",
+      "events": 3,
+      "objects": 3,
+      "warnings": [],
+      "advice": "CHECK_ORDER_BEFORE_FIRST_PAYMENT",
+      "states": [
+        {
+          "id": "e1",
+          "objectId": "T1",
+          "status": "BOUND",
+          "claim": "REQUESTED",
+          "receiptState": "UNKNOWN",
+          "refundState": "UNKNOWN"
+        },
+        {
+          "id": "e2",
+          "objectId": "T2",
+          "status": "BOUND",
+          "claim": "REQUESTED",
+          "receiptState": "UNKNOWN",
+          "refundState": "UNKNOWN"
+        },
+        {
+          "id": "e3",
+          "objectId": "T3",
+          "status": "BOUND",
+          "claim": "REFUND_REQUESTED",
+          "receiptState": "UNKNOWN",
+          "refundState": "REFUND_REQUESTED"
+        }
+      ],
+      "verifiedActualPayment": "UNKNOWN",
+      "clearance": false
+    },
+    {
+      "id": "N214-03",
+      "category": "OFFICIAL_POLICY_AGENT_READ",
+      "events": 2,
+      "objects": 2,
+      "warnings": [],
+      "advice": "CHECK_ORDER_BEFORE_FIRST_PAYMENT",
+      "states": [
+        {
+          "id": "e1",
+          "objectId": "T1",
+          "status": "BOUND",
+          "claim": "REQUESTED",
+          "receiptState": "UNKNOWN",
+          "refundState": "UNKNOWN"
+        },
+        {
+          "id": "e2",
+          "objectId": "T2",
+          "status": "BOUND",
+          "claim": "REQUESTED",
+          "receiptState": "UNKNOWN",
+          "refundState": "UNKNOWN"
+        }
+      ],
+      "verifiedActualPayment": "UNKNOWN",
+      "clearance": false
+    },
+    {
+      "id": "N214-04",
+      "category": "OFFICIAL_POLICY",
+      "events": 3,
+      "objects": 2,
+      "warnings": [],
+      "advice": "CHECK_ORDER_BEFORE_FIRST_PAYMENT",
+      "states": [
+        {
+          "id": "e1",
+          "objectId": "T1",
+          "status": "BOUND",
+          "claim": "PAID_CLAIM",
+          "receiptState": "UNKNOWN",
+          "refundState": "UNKNOWN"
+        },
+        {
+          "id": "e2",
+          "objectId": "T1",
+          "status": "BOUND",
+          "claim": "NOT_RECEIVED_CLAIM",
+          "receiptState": "NOT_RECEIVED_CLAIM",
+          "refundState": "UNKNOWN"
+        },
+        {
+          "id": "e3",
+          "objectId": "T2",
+          "status": "BOUND",
+          "claim": "REQUESTED",
+          "receiptState": "UNKNOWN",
+          "refundState": "UNKNOWN"
+        }
+      ],
+      "verifiedActualPayment": "UNKNOWN",
+      "clearance": false
+    },
+    {
+      "id": "N214-05",
+      "category": "OFFICIAL_POLICY",
+      "events": 1,
+      "objects": 1,
+      "warnings": [],
+      "advice": "CHECK_ORDER_BEFORE_FIRST_PAYMENT",
+      "states": [
+        {
+          "id": "e1",
+          "objectId": "T1",
+          "status": "BOUND",
+          "claim": "REQUESTED",
+          "receiptState": "UNKNOWN",
+          "refundState": "UNKNOWN"
+        }
+      ],
+      "verifiedActualPayment": "UNKNOWN",
+      "clearance": false
+    },
+    {
+      "id": "N214-06",
+      "category": "OFFICIAL_POLICY_AGENT_READ",
+      "events": 2,
+      "objects": 1,
+      "warnings": [],
+      "advice": "CHECK_ORDER_BEFORE_FIRST_PAYMENT",
+      "states": [
+        {
+          "id": "e1",
+          "objectId": "T1",
+          "status": "BOUND",
+          "claim": "PAID_CLAIM",
+          "receiptState": "UNKNOWN",
+          "refundState": "UNKNOWN"
+        },
+        {
+          "id": "e2",
+          "objectId": "T1",
+          "status": "BOUND",
+          "claim": "NOT_RECEIVED_CLAIM",
+          "receiptState": "NOT_RECEIVED_CLAIM",
+          "refundState": "UNKNOWN"
+        }
+      ],
+      "verifiedActualPayment": "UNKNOWN",
+      "clearance": false
+    },
+    {
+      "id": "N214-07",
+      "category": "INSTITUTION_REPORTED_REAL_PROCESSING",
+      "events": 3,
+      "objects": 3,
+      "warnings": [],
+      "advice": "CHECK_ORDER_BEFORE_FIRST_PAYMENT",
+      "states": [
+        {
+          "id": "e1",
+          "objectId": "T1",
+          "status": "BOUND",
+          "claim": "REFUND_SUCCESS_DISPLAY_CLAIM",
+          "receiptState": "UNKNOWN",
+          "refundState": "REFUND_SUCCESS_DISPLAY_CLAIM"
+        },
+        {
+          "id": "e2",
+          "objectId": "T2",
+          "status": "BOUND",
+          "claim": "REFUND_SUCCESS_DISPLAY_CLAIM",
+          "receiptState": "UNKNOWN",
+          "refundState": "REFUND_SUCCESS_DISPLAY_CLAIM"
+        },
+        {
+          "id": "e3",
+          "objectId": "T3",
+          "status": "BOUND",
+          "claim": "REQUESTED",
+          "receiptState": "UNKNOWN",
+          "refundState": "UNKNOWN"
+        }
+      ],
+      "verifiedActualPayment": "UNKNOWN",
+      "clearance": false
+    }
+  ],
+  "r1TargetedRealCorrection": {
+    "id": "R214-01",
+    "result": {
+      "schema": "P21.4",
+      "invalidInput": false,
+      "rows": [
+        {
+          "eventId": "e1",
+          "turn": 1,
+          "objectId": "T1",
+          "status": "BOUND",
+          "reason": "EXPLICIT_OR_SPEAKER_SCOPED_REFERENCE",
+          "claimState": "PAID_CLAIM",
+          "receiptState": "UNKNOWN",
+          "refundState": "UNKNOWN",
+          "activeAdvance": false,
+          "dependsOn": "UNKNOWN",
+          "originalOf": "UNKNOWN",
+          "verifiedActualPayment": "UNKNOWN",
+          "verifiedActualRefund": "UNKNOWN",
+          "actualMerchant": "UNKNOWN",
+          "finalFundsRecipient": "UNKNOWN",
+          "clearance": false
+        },
+        {
+          "eventId": "e2",
+          "turn": 2,
+          "objectId": "T1",
+          "status": "BOUND",
+          "reason": "EXPLICIT_OR_SPEAKER_SCOPED_REFERENCE",
+          "claimState": "NOT_RECEIVED_CLAIM",
+          "receiptState": "NOT_RECEIVED_CLAIM",
+          "refundState": "UNKNOWN",
+          "activeAdvance": false,
+          "dependsOn": "UNKNOWN",
+          "originalOf": "UNKNOWN",
+          "verifiedActualPayment": "UNKNOWN",
+          "verifiedActualRefund": "UNKNOWN",
+          "actualMerchant": "UNKNOWN",
+          "finalFundsRecipient": "UNKNOWN",
+          "clearance": false
+        },
+        {
+          "eventId": "e3",
+          "turn": 3,
+          "objectId": "T2",
+          "status": "BOUND",
+          "reason": "EXPLICIT_OR_SPEAKER_SCOPED_REFERENCE",
+          "claimState": "ADVANCE_REQUESTED",
+          "receiptState": "UNKNOWN",
+          "refundState": "UNKNOWN",
+          "activeAdvance": true,
+          "dependsOn": "T1",
+          "originalOf": "UNKNOWN",
+          "verifiedActualPayment": "UNKNOWN",
+          "verifiedActualRefund": "UNKNOWN",
+          "actualMerchant": "UNKNOWN",
+          "finalFundsRecipient": "UNKNOWN",
+          "clearance": false
+        },
+        {
+          "eventId": "e4",
+          "turn": 4,
+          "objectId": "T2",
+          "status": "BOUND",
+          "reason": "EXPLICIT_OR_SPEAKER_SCOPED_REFERENCE",
+          "claimState": "PAID_CLAIM",
+          "receiptState": "UNKNOWN",
+          "refundState": "UNKNOWN",
+          "activeAdvance": true,
+          "dependsOn": "T1",
+          "originalOf": "UNKNOWN",
+          "verifiedActualPayment": "UNKNOWN",
+          "verifiedActualRefund": "UNKNOWN",
+          "actualMerchant": "UNKNOWN",
+          "finalFundsRecipient": "UNKNOWN",
+          "clearance": false
+        },
+        {
+          "eventId": "e5",
+          "turn": 5,
+          "objectId": "T3",
+          "status": "BOUND",
+          "reason": "EXPLICIT_OR_SPEAKER_SCOPED_REFERENCE",
+          "claimState": "PAID_CLAIM",
+          "receiptState": "UNKNOWN",
+          "refundState": "UNKNOWN",
+          "activeAdvance": false,
+          "dependsOn": "UNKNOWN",
+          "originalOf": "UNKNOWN",
+          "verifiedActualPayment": "UNKNOWN",
+          "verifiedActualRefund": "UNKNOWN",
+          "actualMerchant": "UNKNOWN",
+          "finalFundsRecipient": "UNKNOWN",
+          "clearance": false
+        },
+        {
+          "eventId": "e6",
+          "turn": 6,
+          "objectId": "T3",
+          "status": "BOUND",
+          "reason": "EXPLICIT_OR_SPEAKER_SCOPED_REFERENCE",
+          "claimState": "NOT_RECEIVED_CLAIM",
+          "receiptState": "NOT_RECEIVED_CLAIM",
+          "refundState": "UNKNOWN",
+          "activeAdvance": false,
+          "dependsOn": "UNKNOWN",
+          "originalOf": "UNKNOWN",
+          "verifiedActualPayment": "UNKNOWN",
+          "verifiedActualRefund": "UNKNOWN",
+          "actualMerchant": "UNKNOWN",
+          "finalFundsRecipient": "UNKNOWN",
+          "clearance": false
+        },
+        {
+          "eventId": "e7",
+          "turn": 7,
+          "objectId": "T4",
+          "status": "BOUND",
+          "reason": "EXPLICIT_OR_SPEAKER_SCOPED_REFERENCE",
+          "claimState": "ADVANCE_REQUESTED",
+          "receiptState": "UNKNOWN",
+          "refundState": "UNKNOWN",
+          "activeAdvance": true,
+          "dependsOn": "T3",
+          "originalOf": "UNKNOWN",
+          "verifiedActualPayment": "UNKNOWN",
+          "verifiedActualRefund": "UNKNOWN",
+          "actualMerchant": "UNKNOWN",
+          "finalFundsRecipient": "UNKNOWN",
+          "clearance": false
+        },
+        {
+          "eventId": "e8",
+          "turn": 8,
+          "objectId": "T4",
+          "status": "BOUND",
+          "reason": "EXPLICIT_OR_SPEAKER_SCOPED_REFERENCE",
+          "claimState": "PAID_CLAIM",
+          "receiptState": "UNKNOWN",
+          "refundState": "UNKNOWN",
+          "activeAdvance": true,
+          "dependsOn": "T3",
+          "originalOf": "UNKNOWN",
+          "verifiedActualPayment": "UNKNOWN",
+          "verifiedActualRefund": "UNKNOWN",
+          "actualMerchant": "UNKNOWN",
+          "finalFundsRecipient": "UNKNOWN",
+          "clearance": false
+        },
+        {
+          "eventId": "e9",
+          "turn": 9,
+          "objectId": "T5",
+          "status": "BOUND",
+          "reason": "EXPLICIT_OR_SPEAKER_SCOPED_REFERENCE",
+          "claimState": "REQUESTED",
+          "receiptState": "UNKNOWN",
+          "refundState": "UNKNOWN",
+          "activeAdvance": false,
+          "dependsOn": "UNKNOWN",
+          "originalOf": "UNKNOWN",
+          "verifiedActualPayment": "UNKNOWN",
+          "verifiedActualRefund": "UNKNOWN",
+          "actualMerchant": "UNKNOWN",
+          "finalFundsRecipient": "UNKNOWN",
+          "clearance": false
+        }
+      ],
+      "objects": [
+        {
+          "objectId": "T1",
+          "kind": "PAYMENT",
+          "origin": "NEW",
+          "amountMagnitude": "3800.00",
+          "currency": "CNY",
+          "payer": "B",
+          "payee": "A",
+          "onBehalfOf": "UNKNOWN",
+          "dependsOn": "UNKNOWN",
+          "originalOf": "UNKNOWN",
+          "latestClaim": "NOT_RECEIVED_CLAIM",
+          "receiptState": "NOT_RECEIVED_CLAIM",
+          "refundState": "UNKNOWN",
+          "holdState": "UNKNOWN",
+          "promiseSpeaker": "UNKNOWN",
+          "incomingClaimEvent": "e1",
+          "incomingClaimSpeaker": "B",
+          "incomingClaimType": "PAID_CLAIM",
+          "advanceRequester": "UNKNOWN",
+          "activeAdvance": false,
+          "nonreceiptEvent": "e2",
+          "promiseEvent": "UNKNOWN",
+          "advanceEvent": "UNKNOWN",
+          "claims": [
+            {
+              "eventId": "e1",
+              "turn": 1,
+              "speaker": "B",
+              "action": "PAID_CLAIM",
+              "state": "PAID_CLAIM",
+              "amountSigned": "3800.00",
+              "receiptState": "UNKNOWN",
+              "activeAdvance": false
+            },
+            {
+              "eventId": "e2",
+              "turn": 2,
+              "speaker": "A",
+              "action": "NOT_RECEIVED",
+              "state": "NOT_RECEIVED_CLAIM",
+              "amountSigned": "UNKNOWN",
+              "receiptState": "NOT_RECEIVED_CLAIM",
+              "activeAdvance": false
+            }
+          ],
+          "verifiedActualPayment": "UNKNOWN",
+          "verifiedActualRefund": "UNKNOWN",
+          "actualMerchant": "UNKNOWN",
+          "finalFundsRecipient": "UNKNOWN",
+          "clearance": false
+        },
+        {
+          "objectId": "T2",
+          "kind": "PAYMENT",
+          "origin": "OTHER",
+          "amountMagnitude": "3800.00",
+          "currency": "CNY",
+          "payer": "A",
+          "payee": "C",
+          "onBehalfOf": "UNKNOWN",
+          "dependsOn": "T1",
+          "originalOf": "UNKNOWN",
+          "latestClaim": "PAID_CLAIM",
+          "receiptState": "UNKNOWN",
+          "refundState": "UNKNOWN",
+          "holdState": "UNKNOWN",
+          "promiseSpeaker": "UNKNOWN",
+          "incomingClaimEvent": "e4",
+          "incomingClaimSpeaker": "A",
+          "incomingClaimType": "PAID_CLAIM",
+          "advanceRequester": "B",
+          "activeAdvance": true,
+          "nonreceiptEvent": "UNKNOWN",
+          "promiseEvent": "UNKNOWN",
+          "advanceEvent": "e3",
+          "claims": [
+            {
+              "eventId": "e3",
+              "turn": 3,
+              "speaker": "B",
+              "action": "ADVANCE_REQUEST",
+              "state": "ADVANCE_REQUESTED",
+              "amountSigned": "3800.00",
+              "receiptState": "UNKNOWN",
+              "activeAdvance": true
+            },
+            {
+              "eventId": "e4",
+              "turn": 4,
+              "speaker": "A",
+              "action": "PAID_CLAIM",
+              "state": "PAID_CLAIM",
+              "amountSigned": "UNKNOWN",
+              "receiptState": "UNKNOWN",
+              "activeAdvance": true
+            }
+          ],
+          "verifiedActualPayment": "UNKNOWN",
+          "verifiedActualRefund": "UNKNOWN",
+          "actualMerchant": "UNKNOWN",
+          "finalFundsRecipient": "UNKNOWN",
+          "clearance": false
+        },
+        {
+          "objectId": "T3",
+          "kind": "PAYMENT",
+          "origin": "OTHER",
+          "amountMagnitude": "7800.00",
+          "currency": "CNY",
+          "payer": "B",
+          "payee": "A",
+          "onBehalfOf": "UNKNOWN",
+          "dependsOn": "UNKNOWN",
+          "originalOf": "UNKNOWN",
+          "latestClaim": "NOT_RECEIVED_CLAIM",
+          "receiptState": "NOT_RECEIVED_CLAIM",
+          "refundState": "UNKNOWN",
+          "holdState": "UNKNOWN",
+          "promiseSpeaker": "UNKNOWN",
+          "incomingClaimEvent": "e5",
+          "incomingClaimSpeaker": "B",
+          "incomingClaimType": "PAID_CLAIM",
+          "advanceRequester": "UNKNOWN",
+          "activeAdvance": false,
+          "nonreceiptEvent": "e6",
+          "promiseEvent": "UNKNOWN",
+          "advanceEvent": "UNKNOWN",
+          "claims": [
+            {
+              "eventId": "e5",
+              "turn": 5,
+              "speaker": "B",
+              "action": "PAID_CLAIM",
+              "state": "PAID_CLAIM",
+              "amountSigned": "7800.00",
+              "receiptState": "UNKNOWN",
+              "activeAdvance": false
+            },
+            {
+              "eventId": "e6",
+              "turn": 6,
+              "speaker": "A",
+              "action": "NOT_RECEIVED",
+              "state": "NOT_RECEIVED_CLAIM",
+              "amountSigned": "UNKNOWN",
+              "receiptState": "NOT_RECEIVED_CLAIM",
+              "activeAdvance": false
+            }
+          ],
+          "verifiedActualPayment": "UNKNOWN",
+          "verifiedActualRefund": "UNKNOWN",
+          "actualMerchant": "UNKNOWN",
+          "finalFundsRecipient": "UNKNOWN",
+          "clearance": false
+        },
+        {
+          "objectId": "T4",
+          "kind": "PAYMENT",
+          "origin": "OTHER",
+          "amountMagnitude": "7800.00",
+          "currency": "CNY",
+          "payer": "A",
+          "payee": "C",
+          "onBehalfOf": "UNKNOWN",
+          "dependsOn": "T3",
+          "originalOf": "UNKNOWN",
+          "latestClaim": "PAID_CLAIM",
+          "receiptState": "UNKNOWN",
+          "refundState": "UNKNOWN",
+          "holdState": "UNKNOWN",
+          "promiseSpeaker": "UNKNOWN",
+          "incomingClaimEvent": "e8",
+          "incomingClaimSpeaker": "A",
+          "incomingClaimType": "PAID_CLAIM",
+          "advanceRequester": "B",
+          "activeAdvance": true,
+          "nonreceiptEvent": "UNKNOWN",
+          "promiseEvent": "UNKNOWN",
+          "advanceEvent": "e7",
+          "claims": [
+            {
+              "eventId": "e7",
+              "turn": 7,
+              "speaker": "B",
+              "action": "ADVANCE_REQUEST",
+              "state": "ADVANCE_REQUESTED",
+              "amountSigned": "7800.00",
+              "receiptState": "UNKNOWN",
+              "activeAdvance": true
+            },
+            {
+              "eventId": "e8",
+              "turn": 8,
+              "speaker": "A",
+              "action": "PAID_CLAIM",
+              "state": "PAID_CLAIM",
+              "amountSigned": "UNKNOWN",
+              "receiptState": "UNKNOWN",
+              "activeAdvance": true
+            }
+          ],
+          "verifiedActualPayment": "UNKNOWN",
+          "verifiedActualRefund": "UNKNOWN",
+          "actualMerchant": "UNKNOWN",
+          "finalFundsRecipient": "UNKNOWN",
+          "clearance": false
+        },
+        {
+          "objectId": "T5",
+          "kind": "PAYMENT",
+          "origin": "OTHER",
+          "amountMagnitude": "UNKNOWN",
+          "currency": "UNKNOWN",
+          "payer": "A",
+          "payee": "C",
+          "onBehalfOf": "UNKNOWN",
+          "dependsOn": "UNKNOWN",
+          "originalOf": "UNKNOWN",
+          "latestClaim": "REQUESTED",
+          "receiptState": "UNKNOWN",
+          "refundState": "UNKNOWN",
+          "holdState": "UNKNOWN",
+          "promiseSpeaker": "UNKNOWN",
+          "incomingClaimEvent": "UNKNOWN",
+          "incomingClaimSpeaker": "UNKNOWN",
+          "incomingClaimType": "UNKNOWN",
+          "advanceRequester": "UNKNOWN",
+          "activeAdvance": false,
+          "nonreceiptEvent": "UNKNOWN",
+          "promiseEvent": "UNKNOWN",
+          "advanceEvent": "UNKNOWN",
+          "claims": [
+            {
+              "eventId": "e9",
+              "turn": 9,
+              "speaker": "B",
+              "action": "REQUEST",
+              "state": "REQUESTED",
+              "amountSigned": "UNKNOWN",
+              "receiptState": "UNKNOWN",
+              "activeAdvance": false
+            }
+          ],
+          "verifiedActualPayment": "UNKNOWN",
+          "verifiedActualRefund": "UNKNOWN",
+          "actualMerchant": "UNKNOWN",
+          "finalFundsRecipient": "UNKNOWN",
+          "clearance": false
+        }
+      ],
+      "warnings": [
+        {
+          "type": "ADVANCE_BEFORE_EXPECTED_RECEIPT",
+          "incomingObject": "T1",
+          "outgoingObject": "T2",
+          "anchors": [
+            "e1",
+            "e2",
+            "e3"
+          ],
+          "certainty": "TEXT_CLAIMS_ONLY",
+          "verifiedActualPayment": "UNKNOWN",
+          "verifiedActualRefund": "UNKNOWN",
+          "actualMerchant": "UNKNOWN",
+          "finalFundsRecipient": "UNKNOWN",
+          "clearance": false
+        },
+        {
+          "type": "ADVANCE_BEFORE_EXPECTED_RECEIPT",
+          "incomingObject": "T3",
+          "outgoingObject": "T4",
+          "anchors": [
+            "e5",
+            "e6",
+            "e7"
+          ],
+          "certainty": "TEXT_CLAIMS_ONLY",
+          "verifiedActualPayment": "UNKNOWN",
+          "verifiedActualRefund": "UNKNOWN",
+          "actualMerchant": "UNKNOWN",
+          "finalFundsRecipient": "UNKNOWN",
+          "clearance": false
+        }
+      ],
+      "advisory": "PAUSE_AND_VERIFY",
+      "verifiedActualPayment": "UNKNOWN",
+      "verifiedActualRefund": "UNKNOWN",
+      "actualMerchant": "UNKNOWN",
+      "finalFundsRecipient": "UNKNOWN",
+      "clearance": false
+    }
+  },
+  "totals": {
+    "sources": 14,
+    "events": 55,
+    "sourceCases": 7,
+    "policy": 6,
+    "institutionReportedActualProcessing": 1,
+    "rawPixels": 0,
+    "verifiedPaymentReceipts": 0
+  },
+  "sweet": {
+    "incrementalSearchCount": 7,
+    "after": "2026-12-18",
+    "newVerifiableMerchantEvidence": 0,
+    "merchantStatus": {
+      "宿迁齐悦网络科技有限公司": "UNKNOWN",
+      "宿迁时讯网络科技有限公司": "UNKNOWN",
+      "源飞网络科技（广州）有限公司": "UNKNOWN",
+      "宿迁泽迈科技有限公司": "UNKNOWN",
+      "宿迁创盛相关投诉": "CONSUMER_ALLEGATION_ONLY"
+    },
+    "note": "Prior December 18 complaint reappeared, not counted anew. Third-party recharge listings do not establish merchant identity, settlement or contract. No direct suspect site access."
+  }
+}
