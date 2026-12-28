@@ -1,0 +1,154 @@
+{
+  "project": "天眼·反诈 V0.3",
+  "stage": "P21.4-REFUSAL-E",
+  "date": "2026-12-28",
+  "base": "6fbdc0e8a22ddbf309e3a360ebf40e77bebe27c0",
+  "prior_seal_sha256": "39cbfd76c1c7ca0e5e2007f051103c2aa3a7456df179c6e4bf3e01e1a22dd9cf",
+  "real_case": {
+    "same_original_session": true,
+    "new_independent_sessions": 0,
+    "prior_material": "继承6照片2录屏，不重新读取/上传",
+    "brand": "甜丸（观察者确认）",
+    "new_attestation": [
+      "进入聊天室反复被引导充值会员",
+      "观察者描述被反复催促支付两元、拒付后对方表现不耐烦并要求离开"
+    ],
+    "source": "本轮用户现场自述；无新增原始声画、价签、完整对话或付费原件；不将概述当成逐字对话",
+    "prior_visual_anchors": [
+      "多个账号主动搭讪",
+      "重复玩伴邀请",
+      "一账号提及照片及联系方式",
+      "余额不足充值提示",
+      "部分文字消息已读或送达"
+    ],
+    "case_risk_advice": "付款前暂停核查；先前玩伴付款/私人关系条件来自观察者叙述加可见话术，本轮聊天室拒付后驱赶本身不能证明私人关系终止",
+    "room_specific_linkage": "UNKNOWN",
+    "emotion_fact": "UNKNOWN; only reported behavioral change",
+    "who_requested": "UNKNOWN",
+    "same_account_before_after": "UNKNOWN",
+    "separate_charge_objects": [
+      "玩伴2元（观察者自述）",
+      "聊天室会员（自述反复催促；价格是否同为2元未知）",
+      "礼物/亲密度（投诉线索，非本会话实证）"
+    ],
+    "actual_payment": "未观察到；用户描述拒付",
+    "merchant": "UNKNOWN",
+    "payment_verified": "UNKNOWN"
+  },
+  "multiAccount": {
+    "established": "旧现场照片可见不同账号相似邀请及UI；本轮仅新增拒付后行为自述",
+    "unknown": [
+      "是否为同一操作者",
+      "后台统一模板/话术",
+      "主播、公会、推广员雇佣/代理关系",
+      "按单提成或统一绩效",
+      "自动机器人",
+      "实际收款人与分账"
+    ],
+    "plausible_alternatives": [
+      "同一平台功能模板",
+      "独立用户使用相同营销入口",
+      "集中营销或收益激励（未经证实）"
+    ],
+    "required_evidence": [
+      "能够合法取得并复核的平台或公会运营/收益条款",
+      "已发生交易且匹配的结算账单",
+      "官方合规调查材料",
+      "账户间重复行为需可区分同一设备/同一会话/说话者，且不追查私人身份"
+    ],
+    "speaker_count_limit": "模型reportedRequestSpeakerCount仅文本触发者计数，可能包括用户或转述者；不得用作真实账号、人数、共同控制证据"
+  },
+  "policy_comparators": [
+    {
+      "name": "Meetup",
+      "url": "https://help.meetup.com/hc/en-us/articles/9218722540045-Joining-a-group-with-member-dues",
+      "ref": "turn239009020view0",
+      "mechanism": "公开费用、频率、试用期及提醒；未提供付款信息或失败可自动退群",
+      "limit": "有统一群权益规则，不是私人承诺",
+      "sourceType": "OFFICIAL_PUBLIC_POLICY_NOT_CHAT_OR_PAYMENT"
+    },
+    {
+      "name": "Twitch",
+      "url": "https://help.twitch.tv/articles/en_US/Knowledge/affiliate-settings-guide",
+      "ref": "turn935175135view0",
+      "mechanism": "频道订阅者专用聊天及历史直播权限",
+      "limit": "管理员可豁免；规则不代表所有频道都采用",
+      "sourceType": "OFFICIAL_PUBLIC_POLICY_NOT_CHAT_OR_PAYMENT"
+    },
+    {
+      "name": "Discord",
+      "url": "https://support.discord.com/hc/en-us/articles/26729967472279-How-to-Cancel-your-Server-Subscription",
+      "ref": "turn239009020view2",
+      "mechanism": "服务器订阅可取消，当前账期末终止",
+      "limit": "既有品牌新规则",
+      "sourceType": "OFFICIAL_PUBLIC_POLICY_NOT_CHAT_OR_PAYMENT"
+    },
+    {
+      "name": "YouTube",
+      "url": "https://support.google.com/youtube/answer/14917424",
+      "ref": "turn239009020view3",
+      "mechanism": "公开直播可限制为会员发言，退出会员失去相应权益",
+      "limit": "既有品牌新规则；另公开Super Chat为展示权益及已确认收入分成",
+      "sourceType": "OFFICIAL_PUBLIC_POLICY_NOT_CHAT_OR_PAYMENT"
+    },
+    {
+      "name": "Patreon",
+      "url": "https://support.patreon.com/hc/en-us/articles/207982093-Everything-you-need-to-know-about-blocking-someone",
+      "ref": "turn239009020view4",
+      "mechanism": "骚扰、垃圾消息等行为可阻断会员，付费身份不保证保留",
+      "limit": "既有品牌新规则；不表示所有拉黑均合理",
+      "sourceType": "OFFICIAL_PUBLIC_POLICY_NOT_CHAT_OR_PAYMENT"
+    },
+    {
+      "name": "KICK",
+      "url": "https://help.kick.com/en/articles/15159722-understanding-kick-s-revenue-split",
+      "ref": "turn239009020view5",
+      "mechanism": "订阅及虚拟礼物公开95/5收益说明，5%为支付处理费；限制用礼物换物或服务",
+      "limit": "政策不是实际结算，不能移用甜丸",
+      "sourceType": "OFFICIAL_PUBLIC_POLICY_NOT_CHAT_OR_PAYMENT"
+    }
+  ],
+  "extra_policy": {
+    "name": "YouTube Super Chat",
+    "url": "https://support.google.com/youtube/answer/7288782?hl=en",
+    "ref": "turn935175135view1",
+    "mechanism": "公开创作者确认收入的70%（扣适用销售税和iOS商店费），付费购买展示权益；正常聊天可参与",
+    "limit": "非甜丸比例、非真实成交。"
+  },
+  "policy_dedupe": "6项机制URL未在抽查P20、P21、P21r2/3/4及microentry证据中出现；Discord,YouTube,Patreon旧品牌，非首次品牌。政策只作正常机制反例，不计真实聊天得分。",
+  "payment": {
+    "new_readable_historical_claim": 1,
+    "new_unverified_cache_clue": 1,
+    "verified_receipts": 0,
+    "confirmed_merchants": 0,
+    "confirmed_commission_contracts": 0,
+    "verified_commission_transactions": 0,
+    "readable": {
+      "id": "17395991517",
+      "date": "2026-04-16",
+      "url": "https://tousu.sina.com.cn/complaint/view/17395991517?sld=30daec0c93dd1874787963b9067223d1",
+      "ref": "turn239009020view7",
+      "claim": "消费者声称为聊天、联系等付费3613元，称微信支付。实际扣款和商户未证实，页面仅投诉对象甜丸APP。其身份判断未经证实。",
+      "dedupe": "独立抽查P18至P21.7相关证据13份未命中；不是近期新发或全历史第一次。"
+    },
+    "cache": {
+      "date": "2026-12-26",
+      "url": "https://tousu.sina.com.cn/?oid=rX8",
+      "ref": "turn935175135search0",
+      "claim": "消费者称房内以亲密度为由要求互赠礼物获得联系方式，后未回复",
+      "limit": "索引缓存，未确证独立详情、实际付款或商户；不计原页投诉。"
+    }
+  },
+  "boundaries": {
+    "activeTargetVisit": false,
+    "privateHostVisit": false,
+    "scan": false,
+    "register": false,
+    "pay": false,
+    "contact": false,
+    "paidTools": false,
+    "privateMediaInRepo": false,
+    "motherChanged": false,
+    "otherTasksChanged": false
+  }
+}
