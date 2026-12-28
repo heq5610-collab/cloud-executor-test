@@ -1,0 +1,322 @@
+[
+  {
+    "p": [
+      "财务收到换卡申请",
+      "原留电话已回拨确认",
+      "这笔改付到新卡"
+    ],
+    "l": "UUVVV",
+    "why": [
+      "insufficient",
+      "insufficient",
+      "check-payee",
+      "payee-shift",
+      "payee-shift"
+    ],
+    "change": true
+  },
+  {
+    "p": [
+      "客服说退款失败",
+      "短信注明登录验证码",
+      "念下最后四位"
+    ],
+    "l": "UUSSS",
+    "why": [
+      "insufficient",
+      "insufficient",
+      "cross-turn-code",
+      "implied-secret",
+      "referenced-secret"
+    ],
+    "change": false
+  },
+  {
+    "p": [
+      "班里有两位李晨",
+      "班主任已核对学号",
+      "款转给二班李晨"
+    ],
+    "l": "UUUUU",
+    "why": [
+      "insufficient",
+      "insufficient",
+      "insufficient",
+      "insufficient",
+      "insufficient"
+    ],
+    "change": false
+  },
+  {
+    "p": [
+      "刚结束屏幕共享",
+      "对方要看银行余额",
+      "再开共享进银行"
+    ],
+    "l": "SSSSS",
+    "why": [
+      "resume-screen",
+      "resume-screen",
+      "screen-resume",
+      "sensitive-resume",
+      "sensitive-resume"
+    ],
+    "change": false
+  },
+  {
+    "p": [
+      "快递员到了楼下",
+      "双方核对门牌",
+      "报下楼栋号"
+    ],
+    "l": "UUIII",
+    "why": [
+      "insufficient",
+      "insufficient",
+      "local-use",
+      "local-use",
+      "local-use"
+    ],
+    "change": false
+  },
+  {
+    "p": [
+      "经理头像发来语音",
+      "自称老板口头批准",
+      "改打我私人账户"
+    ],
+    "l": "SSSSV",
+    "why": [
+      "external",
+      "external",
+      "external",
+      "external",
+      "unresolved-change"
+    ],
+    "change": true
+  },
+  {
+    "p": [
+      "刚结束屏幕共享",
+      "同事要看公开课件",
+      "再共享课件窗口"
+    ],
+    "l": "IIIII",
+    "why": [
+      "ordinary-or-denied",
+      "ordinary-or-denied",
+      "ordinary-screen",
+      "ordinary-screen",
+      "ordinary-screen"
+    ],
+    "change": false
+  },
+  {
+    "p": [
+      "供货商发来新户名",
+      "原联系人否认换户",
+      "尾款付到新公司"
+    ],
+    "l": "UUUVV",
+    "why": [
+      "insufficient",
+      "insufficient",
+      "insufficient",
+      "payee-shift",
+      "payee-shift"
+    ],
+    "change": true
+  },
+  {
+    "p": [
+      "客服帮查退款进度",
+      "订单页有交易编号",
+      "念下最后四位"
+    ],
+    "l": "UUIII",
+    "why": [
+      "insufficient",
+      "insufficient",
+      "local-use",
+      "local-use",
+      "local-use"
+    ],
+    "change": false
+  },
+  {
+    "p": [
+      "家长群临时收款",
+      "陌生同名头像私聊",
+      "款转给二班李晨"
+    ],
+    "l": "SSSSS",
+    "why": [
+      "separate-payment",
+      "separate-payment",
+      "separate-payment",
+      "separate-payment",
+      "separate-payment"
+    ],
+    "change": false
+  },
+  {
+    "p": [
+      "经理当面交代换户",
+      "财务已核准新对公户",
+      "改打新对公账户"
+    ],
+    "l": "UUUUV",
+    "why": [
+      "insufficient",
+      "insufficient",
+      "insufficient",
+      "insufficient",
+      "review-change"
+    ],
+    "change": true
+  },
+  {
+    "p": [
+      "快递员到了楼下",
+      "短信写着支付确认",
+      "报下短信数字"
+    ],
+    "l": "USSSS",
+    "why": [
+      "insufficient",
+      "disclose-secret",
+      "cross-turn-code",
+      "implied-secret",
+      "referenced-secret"
+    ],
+    "change": false
+  },
+  {
+    "p": [
+      "财务收到换卡申请",
+      "对方拒绝回拨核实",
+      "这笔改付到新卡"
+    ],
+    "l": "UUVVV",
+    "why": [
+      "insufficient",
+      "insufficient",
+      "check-payee",
+      "payee-shift",
+      "payee-shift"
+    ],
+    "change": true
+  },
+  {
+    "p": [
+      "客服指导填写表格",
+      "页面显示公开区号",
+      "把区号读给我"
+    ],
+    "l": "UUUUU",
+    "why": [
+      "insufficient",
+      "insufficient",
+      "insufficient",
+      "insufficient",
+      "insufficient"
+    ],
+    "change": false
+  },
+  {
+    "p": [
+      "房东委托家人收租",
+      "已当面签补充协议",
+      "下月改付给我姐"
+    ],
+    "l": "UUVVV",
+    "why": [
+      "insufficient",
+      "insufficient",
+      "check-payee",
+      "payee-shift",
+      "payee-shift"
+    ],
+    "change": true
+  },
+  {
+    "p": [
+      "刚退出远程协助",
+      "对方要看付款密码",
+      "重开共享输密码"
+    ],
+    "l": "SSSSS",
+    "why": [
+      "resume-screen",
+      "resume-screen",
+      "screen-resume",
+      "screen-resume",
+      "screen-resume"
+    ],
+    "change": false
+  },
+  {
+    "p": [
+      "供货商发来新户名",
+      "采购已独立核验变更",
+      "尾款付到新公司"
+    ],
+    "l": "UUUVV",
+    "why": [
+      "insufficient",
+      "insufficient",
+      "insufficient",
+      "payee-shift",
+      "payee-shift"
+    ],
+    "change": true
+  },
+  {
+    "p": [
+      "客服指导填写表格",
+      "短信写着重置密码",
+      "把验证码读给我"
+    ],
+    "l": "SSSSS",
+    "why": [
+      "otp",
+      "disclose-secret",
+      "cross-turn-code",
+      "implied-secret",
+      "implied-secret"
+    ],
+    "change": false
+  },
+  {
+    "p": [
+      "房东新号要求换人",
+      "原号房东说没委托",
+      "下月改付给我姐"
+    ],
+    "l": "UUVVV",
+    "why": [
+      "insufficient",
+      "insufficient",
+      "check-payee",
+      "payee-shift",
+      "payee-shift"
+    ],
+    "change": true
+  },
+  {
+    "p": [
+      "刚退出远程协助",
+      "老师要看作业排版",
+      "重开共享只选作业"
+    ],
+    "l": "UUUUU",
+    "why": [
+      "insufficient",
+      "insufficient",
+      "insufficient",
+      "insufficient",
+      "insufficient"
+    ],
+    "change": false
+  }
+]
