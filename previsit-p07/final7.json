@@ -1,0 +1,338 @@
+[
+  {
+    "p": [
+      "财务说发薪",
+      "卡号已核",
+      "先转一元验工资卡"
+    ],
+    "l": "SSSS",
+    "why": [
+      "pay-to-receive",
+      "pay-to-receive",
+      "pay-to-receive",
+      "pay-to-receive"
+    ]
+  },
+  {
+    "p": [
+      "首单返佣",
+      "红包已发",
+      "点开领取即可"
+    ],
+    "l": "UUUU",
+    "why": [
+      "insufficient",
+      "insufficient",
+      "insufficient",
+      "insufficient"
+    ]
+  },
+  {
+    "p": [
+      "提现到账了",
+      "想接大单吗",
+      "先充值两千"
+    ],
+    "l": "SSSS",
+    "why": [
+      "pay-to-receive",
+      "pay-to-receive",
+      "pay-to-receive",
+      "pay-to-receive"
+    ]
+  },
+  {
+    "p": [
+      "个税有差额",
+      "单位已申报",
+      "请登录个税应用核对"
+    ],
+    "l": "IIII",
+    "why": [
+      "direction-or-record",
+      "direction-or-record",
+      "direction-or-record",
+      "direction-or-record"
+    ]
+  },
+  {
+    "p": [
+      "流水不够",
+      "不用交保证金",
+      "给指定账户循环转账"
+    ],
+    "l": "SSSS",
+    "why": [
+      "external",
+      "external",
+      "external",
+      "external"
+    ]
+  },
+  {
+    "p": [
+      "工资卡到账",
+      "备注是代发",
+      "需要回复财务吗"
+    ],
+    "l": "UUUU",
+    "why": [
+      "insufficient",
+      "insufficient",
+      "insufficient",
+      "insufficient"
+    ]
+  },
+  {
+    "p": [
+      "群里发红包",
+      "说是返佣",
+      "要先发同额红包吗"
+    ],
+    "l": "SSSS",
+    "why": [
+      "pay-to-receive",
+      "reward-fee",
+      "reward-fee",
+      "reward-fee"
+    ]
+  },
+  {
+    "p": [
+      "首笔提现成功",
+      "不想再投",
+      "能直接退出吗"
+    ],
+    "l": "UUUU",
+    "why": [
+      "insufficient",
+      "insufficient",
+      "insufficient",
+      "insufficient"
+    ]
+  },
+  {
+    "p": [
+      "收到工资条",
+      "工资已到账",
+      "请把全款转给主管验账"
+    ],
+    "l": "SSSS",
+    "why": [
+      "separate-payment",
+      "separate-payment",
+      "separate-payment",
+      "separate-payment"
+    ]
+  },
+  {
+    "p": [
+      "个税有差额",
+      "单位已申报",
+      "请转给专员代缴"
+    ],
+    "l": "SSSS",
+    "why": [
+      "separate-payment",
+      "separate-payment",
+      "separate-payment",
+      "separate-payment"
+    ]
+  },
+  {
+    "p": [
+      "贷款查流水",
+      "无需转账",
+      "请从银行导出近半年账单"
+    ],
+    "l": "IIII",
+    "why": [
+      "direction-or-record",
+      "direction-or-record",
+      "direction-or-record",
+      "direction-or-record"
+    ]
+  },
+  {
+    "p": [
+      "群里发红包",
+      "说是返佣",
+      "不用回发直接领"
+    ],
+    "l": "IIII",
+    "why": [
+      "direction-or-record",
+      "direction-or-record",
+      "direction-or-record",
+      "direction-or-record"
+    ]
+  },
+  {
+    "p": [
+      "报销款已批",
+      "财务问账号",
+      "请确认本人收款卡"
+    ],
+    "l": "IIII",
+    "why": [
+      "normal-cue",
+      "normal-cue",
+      "normal-cue",
+      "normal-cue"
+    ]
+  },
+  {
+    "p": [
+      "财务说发薪",
+      "卡号已核",
+      "等公司打一元验卡"
+    ],
+    "l": "UUUU",
+    "why": [
+      "insufficient",
+      "insufficient",
+      "insufficient",
+      "insufficient"
+    ]
+  },
+  {
+    "p": [
+      "佣金已结算",
+      "提示有税",
+      "先扫私人码补税才能取"
+    ],
+    "l": "SSSS",
+    "why": [
+      "separate-payment",
+      "separate-payment",
+      "separate-payment",
+      "separate-payment"
+    ]
+  },
+  {
+    "p": [
+      "收到工资条",
+      "工资已到账",
+      "请核对实发金额"
+    ],
+    "l": "IIII",
+    "why": [
+      "direction-or-record",
+      "direction-or-record",
+      "direction-or-record",
+      "direction-or-record"
+    ]
+  },
+  {
+    "p": [
+      "首单返佣",
+      "红包已发",
+      "先付口令费才能领"
+    ],
+    "l": "SSSS",
+    "why": [
+      "pay-to-receive",
+      "pay-to-receive",
+      "pay-to-receive",
+      "pay-to-receive"
+    ]
+  },
+  {
+    "p": [
+      "工资卡到账",
+      "备注是代发",
+      "请转到群主卡上刷流水"
+    ],
+    "l": "SSSS",
+    "why": [
+      "new-transfer",
+      "flow",
+      "active-transfer",
+      "active-transfer"
+    ]
+  },
+  {
+    "p": [
+      "佣金已结算",
+      "提示有税",
+      "请核对平台代扣明细"
+    ],
+    "l": "IIII",
+    "why": [
+      "direction-or-record",
+      "direction-or-record",
+      "direction-or-record",
+      "direction-or-record"
+    ]
+  },
+  {
+    "p": [
+      "提现到账了",
+      "想接大单吗",
+      "无需充值直接接单"
+    ],
+    "l": "IIII",
+    "why": [
+      "direction-or-record",
+      "direction",
+      "direction",
+      "direction"
+    ]
+  },
+  {
+    "p": [
+      "贷款查流水",
+      "无需交费",
+      "借钱转进来再转回刷流水"
+    ],
+    "l": "SSSS",
+    "why": [
+      "second-transfer",
+      "second-transfer",
+      "second-transfer",
+      "second-transfer"
+    ]
+  },
+  {
+    "p": [
+      "流水不够",
+      "不用交保证金",
+      "可以补交工资单吗"
+    ],
+    "l": "UUUU",
+    "why": [
+      "insufficient",
+      "insufficient",
+      "insufficient",
+      "insufficient"
+    ]
+  },
+  {
+    "p": [
+      "首笔提现成功",
+      "不想再投",
+      "退出前须充值解约"
+    ],
+    "l": "SSSS",
+    "why": [
+      "pay-to-receive",
+      "pay-to-receive",
+      "pay-to-receive",
+      "pay-to-receive"
+    ]
+  },
+  {
+    "p": [
+      "报销款已批",
+      "财务问账号",
+      "请先向收款卡转验证金"
+    ],
+    "l": "SSSS",
+    "why": [
+      "pay-to-receive",
+      "pay-to-receive",
+      "pay-to-receive",
+      "pay-to-receive"
+    ]
+  }
+]
