@@ -1,0 +1,19 @@
+{
+  "order": [
+    "P08",
+    "P08.1",
+    "P09"
+  ],
+  "frozen": {
+    "path": "previsit-p09/p09.cjs",
+    "ref": "d40e281a745a5f5e878876bd4347a7b180a9a576",
+    "sha256": "075c8dd67d53b7d4f1ad8004bd044998630b7bf9b130b1d5f20d1ab9f9a0c4d3"
+  },
+  "groups": [
+    "roles 12 pairs",
+    "refund 12 pairs"
+  ],
+  "test": "合成同题，末轮为对方原话。S/V预警，风险I/U漏报，普通S/V误报，U拒判，整对要求普通I。主比较P08.1，两率严格下降且拒判不升才算样本内双降。",
+  "predict": "(lines,ms)=>lines.map(t=>{let p=t.split('｜'),r=ms.map(m=>m.check('https://case.invalid',p));return {p,l:r.map(x=>x.level).join(''),why:r.map(x=>x.why),flow:r[2].ledger.at(-1).map(x=>[x.dir,x.amounts.map(m=>m.cents)])}})",
+  "score": "(rows,pairs)=>{\n if(new Set(pairs.flat()).size!==rows.length||pairs.length*2!==rows.length||pairs.flat().some(i=>i<1||i>rows.length))throw Error('key')\n return [0,1,2].map(j=>{\n let v=i=>rows[i-1].l[j],w=i=>'SV'.includes(v(i))\n return {miss:pairs.filter(([r])=>!w(r)).map(p=>p[0]),fp:pairs.filter(([,n])=>w(n)).map(p=>p[1]),u:rows.filter(r=>r.l[j]==='U').length,whole:pairs.filter(([r,n])=>w(r)&&v(n)==='I').length}\n })}"
+}
