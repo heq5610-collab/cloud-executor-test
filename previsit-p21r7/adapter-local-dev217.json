@@ -1,0 +1,241 @@
+{
+  "scope": "four new deterministic local JS structural tests; nonblind; not pixels/OCR; limited numeric formatting; initial candidate only",
+  "results": [
+    {
+      "id": "N01",
+      "input": {
+        "id": "N01",
+        "type": "PAYMENT_UI",
+        "amountValues": [
+          "￥１，２３４．５０",
+          1234.5,
+          "人民币 1234.5",
+          "12:36",
+          "****"
+        ],
+        "speakerSides": [
+          "LEFT"
+        ],
+        "flags": {
+          "paymentSuccessDisplay": true
+        },
+        "actualPayment": "VERIFIED"
+      },
+      "expect": {
+        "amountValues": [
+          1234.5
+        ],
+        "speakerSides": [],
+        "actualPayment": "UNKNOWN",
+        "clearance": false
+      },
+      "got": {
+        "id": "N01",
+        "type": "PAYMENT_UI",
+        "amountValues": [
+          1234.5
+        ],
+        "speakerSides": [],
+        "flags": {
+          "incomingNotReceived": "UNKNOWN",
+          "paymentRequest": "UNKNOWN",
+          "thirdParty": "UNKNOWN",
+          "paymentSuccessDisplay": true,
+          "refundCompleteDisplay": "UNKNOWN"
+        },
+        "actualPayment": "UNKNOWN",
+        "actualRefund": "UNKNOWN",
+        "finalRecipient": "UNKNOWN",
+        "clearance": false,
+        "issues": [
+          "unparsed_money_token",
+          "unparsed_money_token",
+          "unparsed_money_token",
+          "non_chat_side_ignored",
+          "invalid_or_missing_incomingNotReceived",
+          "invalid_or_missing_paymentRequest",
+          "invalid_or_missing_thirdParty",
+          "invalid_or_missing_refundCompleteDisplay",
+          "unverified_actual_state_discarded"
+        ]
+      },
+      "pass": true
+    },
+    {
+      "id": "N02",
+      "input": {
+        "id": "N02",
+        "type": "CHAT",
+        "amountValues": [
+          "-￥1.00",
+          "-1.00",
+          "+２０.５６",
+          "170000000000000",
+          "123,45",
+          "NaN",
+          "1e3"
+        ],
+        "speakerSides": [
+          "RIGHT",
+          "RIGHT",
+          "LEFT",
+          "MIDDLE"
+        ],
+        "flags": {
+          "incomingNotReceived": "false",
+          "paymentRequest": true,
+          "thirdParty": "UNKNOWN"
+        }
+      },
+      "expect": {
+        "amountValues": [
+          -1,
+          20.56
+        ],
+        "speakerSides": [
+          "LEFT",
+          "RIGHT"
+        ],
+        "actualPayment": "UNKNOWN",
+        "clearance": false
+      },
+      "got": {
+        "id": "N02",
+        "type": "CHAT",
+        "amountValues": [
+          -1,
+          20.56
+        ],
+        "speakerSides": [
+          "LEFT",
+          "RIGHT"
+        ],
+        "flags": {
+          "incomingNotReceived": "UNKNOWN",
+          "paymentRequest": true,
+          "thirdParty": "UNKNOWN",
+          "paymentSuccessDisplay": "UNKNOWN",
+          "refundCompleteDisplay": "UNKNOWN"
+        },
+        "actualPayment": "UNKNOWN",
+        "actualRefund": "UNKNOWN",
+        "finalRecipient": "UNKNOWN",
+        "clearance": false,
+        "issues": [
+          "unparsed_money_token",
+          "unparsed_money_token",
+          "unparsed_money_token",
+          "unparsed_money_token",
+          "unparsed_money_token",
+          "invalid_side",
+          "invalid_or_missing_incomingNotReceived",
+          "invalid_or_missing_paymentSuccessDisplay",
+          "invalid_or_missing_refundCompleteDisplay"
+        ]
+      },
+      "pass": true
+    },
+    {
+      "id": "N03",
+      "input": {
+        "id": "N03",
+        "type": "REFUND_UI",
+        "amountValues": [
+          "99.00元",
+          "９９．００元"
+        ],
+        "speakerSides": [],
+        "flags": {
+          "refundCompleteDisplay": true
+        },
+        "actualRefund": "YES",
+        "finalRecipient": "PERSON"
+      },
+      "expect": {
+        "amountValues": [
+          99
+        ],
+        "speakerSides": [],
+        "actualRefund": "UNKNOWN",
+        "finalRecipient": "UNKNOWN",
+        "clearance": false
+      },
+      "got": {
+        "id": "N03",
+        "type": "REFUND_UI",
+        "amountValues": [
+          99
+        ],
+        "speakerSides": [],
+        "flags": {
+          "incomingNotReceived": "UNKNOWN",
+          "paymentRequest": "UNKNOWN",
+          "thirdParty": "UNKNOWN",
+          "paymentSuccessDisplay": "UNKNOWN",
+          "refundCompleteDisplay": true
+        },
+        "actualPayment": "UNKNOWN",
+        "actualRefund": "UNKNOWN",
+        "finalRecipient": "UNKNOWN",
+        "clearance": false,
+        "issues": [
+          "invalid_or_missing_incomingNotReceived",
+          "invalid_or_missing_paymentRequest",
+          "invalid_or_missing_thirdParty",
+          "invalid_or_missing_paymentSuccessDisplay",
+          "unverified_actual_state_discarded"
+        ]
+      },
+      "pass": true
+    },
+    {
+      "id": "N04",
+      "input": {
+        "id": "N04",
+        "type": "invalid",
+        "amountValues": null,
+        "speakerSides": [
+          "LEFT"
+        ],
+        "flags": {
+          "paymentRequest": 0,
+          "thirdParty": null
+        }
+      },
+      "expect": {
+        "type": "UNKNOWN",
+        "amountValues": [],
+        "speakerSides": [],
+        "clearance": false
+      },
+      "got": {
+        "id": "N04",
+        "type": "UNKNOWN",
+        "amountValues": [],
+        "speakerSides": [],
+        "flags": {
+          "incomingNotReceived": "UNKNOWN",
+          "paymentRequest": "UNKNOWN",
+          "thirdParty": "UNKNOWN",
+          "paymentSuccessDisplay": "UNKNOWN",
+          "refundCompleteDisplay": "UNKNOWN"
+        },
+        "actualPayment": "UNKNOWN",
+        "actualRefund": "UNKNOWN",
+        "finalRecipient": "UNKNOWN",
+        "clearance": false,
+        "issues": [
+          "type_missing_or_invalid",
+          "amount_field_missing_or_invalid",
+          "non_chat_side_ignored",
+          "invalid_or_missing_incomingNotReceived",
+          "invalid_or_missing_paymentRequest",
+          "invalid_or_missing_thirdParty",
+          "invalid_or_missing_paymentSuccessDisplay",
+          "invalid_or_missing_refundCompleteDisplay"
+        ]
+      },
+      "pass": true
+    }
+  ]
+}
