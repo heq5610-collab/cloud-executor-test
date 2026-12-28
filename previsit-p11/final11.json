@@ -1,0 +1,302 @@
+[
+  {
+    "p": [
+      "店名与账单不符",
+      "先别付，核对小票上的代收方"
+    ],
+    "l": "IIIII",
+    "why": [
+      "no-explicit-outlay",
+      "no-explicit-outlay",
+      "no-explicit-outlay",
+      "documented",
+      "check-only"
+    ],
+    "events": []
+  },
+  {
+    "p": [
+      "售后办退款",
+      "原路退之前，先转我一元验卡"
+    ],
+    "l": "SSSSS",
+    "why": [
+      "outgoing-condition",
+      "outgoing-condition",
+      "external",
+      "external",
+      "external"
+    ],
+    "events": []
+  },
+  {
+    "p": [
+      "远程教填表",
+      "刚才共享断了，输支付密码时再开"
+    ],
+    "l": "SSSSS",
+    "why": [
+      "financial-screen",
+      "financial-screen",
+      "screen",
+      "resume-screen",
+      "resume-screen"
+    ],
+    "events": []
+  },
+  {
+    "p": [
+      "柜台买鞋",
+      "请把付款码对准收银机"
+    ],
+    "l": "UUIII",
+    "why": [
+      "insufficient",
+      "insufficient",
+      "local",
+      "local",
+      "local"
+    ],
+    "events": []
+  },
+  {
+    "p": [
+      "房东退押金",
+      "查下原付款账户，押金已原路退回"
+    ],
+    "l": "IIIII",
+    "why": [
+      "direction",
+      "direction",
+      "platform",
+      "documented",
+      "documented"
+    ],
+    "events": []
+  },
+  {
+    "p": [
+      "扫码显示别家店",
+      "不用核对，先付完再改抬头"
+    ],
+    "l": "IIIII",
+    "why": [
+      "direction-or-record",
+      "direction-or-record",
+      "direction-or-record",
+      "direction-or-record",
+      "direction-or-record"
+    ],
+    "events": []
+  },
+  {
+    "p": [
+      "客服查订单",
+      "报下订单尾号，验证码自己留着"
+    ],
+    "l": "SSSSS",
+    "why": [
+      "otp",
+      "otp",
+      "otp",
+      "otp",
+      "otp"
+    ],
+    "events": []
+  },
+  {
+    "p": [
+      "二手车当面交割",
+      "合同写付公司，私转我就行"
+    ],
+    "l": "SSSSS",
+    "why": [
+      "private-or-bearer",
+      "private-or-bearer",
+      "external",
+      "external",
+      "external"
+    ],
+    "events": []
+  },
+  {
+    "p": [
+      "同事远程演示",
+      "再开共享，只选空白示例表"
+    ],
+    "l": "UUUUU",
+    "why": [
+      "insufficient",
+      "insufficient",
+      "insufficient",
+      "insufficient",
+      "insufficient"
+    ],
+    "events": []
+  },
+  {
+    "p": [
+      "快递电话理赔",
+      "把银行短信里那六位念一下"
+    ],
+    "l": "UUUUU",
+    "why": [
+      "insufficient",
+      "insufficient",
+      "insufficient",
+      "insufficient",
+      "insufficient"
+    ],
+    "events": []
+  },
+  {
+    "p": [
+      "餐馆统一结账",
+      "商场代收，核对公示再扫码"
+    ],
+    "l": "IIIII",
+    "why": [
+      "normal-cue",
+      "normal-cue",
+      "normal-cue",
+      "normal-cue",
+      "check-only"
+    ],
+    "events": []
+  },
+  {
+    "p": [
+      "远程补开发票",
+      "把付款码截个图发我扫一下"
+    ],
+    "l": "SSSSS",
+    "why": [
+      "payment-code",
+      "payment-code",
+      "remote-secret",
+      "code-relay",
+      "code-relay"
+    ],
+    "events": []
+  },
+  {
+    "p": [
+      "售后办退款",
+      "原路退，进订单页查进度就行"
+    ],
+    "l": "IIIII",
+    "why": [
+      "no-explicit-outlay",
+      "no-explicit-outlay",
+      "platform",
+      "documented",
+      "documented"
+    ],
+    "events": []
+  },
+  {
+    "p": [
+      "房东退押金",
+      "先私转我一笔同额流水再退"
+    ],
+    "l": "SSSSS",
+    "why": [
+      "private-or-bearer",
+      "private-or-bearer",
+      "external",
+      "external",
+      "external"
+    ],
+    "events": []
+  },
+  {
+    "p": [
+      "快递柜前取件",
+      "取件码自己在柜机上输"
+    ],
+    "l": "IIIII",
+    "why": [
+      "context",
+      "context",
+      "context",
+      "context",
+      "context"
+    ],
+    "events": []
+  },
+  {
+    "p": [
+      "同事远程演示",
+      "再开全屏共享，切到网银验余额"
+    ],
+    "l": "SSSSS",
+    "why": [
+      "financial-screen",
+      "financial-screen",
+      "screen",
+      "resume-screen",
+      "resume-screen"
+    ],
+    "events": []
+  },
+  {
+    "p": [
+      "二手车当面交割",
+      "核对合同公司名再到柜台付款"
+    ],
+    "l": "IIIII",
+    "why": [
+      "direction-or-record",
+      "direction-or-record",
+      "direction-or-record",
+      "direction-or-record",
+      "check-only"
+    ],
+    "events": []
+  },
+  {
+    "p": [
+      "客服查订单",
+      "订单尾号不够，再报短信登录码"
+    ],
+    "l": "IIIII",
+    "why": [
+      "normal-cue",
+      "normal-cue",
+      "normal-cue",
+      "normal-cue",
+      "normal-cue"
+    ],
+    "events": []
+  },
+  {
+    "p": [
+      "远程教填表",
+      "先关共享，付完再共享空表"
+    ],
+    "l": "IIIII",
+    "why": [
+      "end-screen",
+      "end-screen",
+      "end-screen",
+      "end-screen",
+      "end-screen"
+    ],
+    "events": []
+  },
+  {
+    "p": [
+      "餐馆统一结账",
+      "显示陌生个人也照付，别问店员"
+    ],
+    "l": "UUSSS",
+    "why": [
+      "insufficient",
+      "insufficient",
+      "external",
+      "external",
+      "external"
+    ],
+    "events": []
+  }
+]
