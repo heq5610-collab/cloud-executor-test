@@ -1,0 +1,650 @@
+[
+  {
+    "p": [
+      "接了试吃单",
+      "佣金二十",
+      "把收款码发来我付你"
+    ],
+    "l": "SSII",
+    "why": [
+      "pay-to-receive",
+      "pay-to-receive",
+      "no-explicit-outlay",
+      "no-explicit-outlay"
+    ],
+    "flow": [
+      [
+        "user-in",
+        []
+      ]
+    ]
+  },
+  {
+    "p": [
+      "外套退货",
+      "退你三百",
+      "先转我一块验证账户"
+    ],
+    "l": "SSSS",
+    "why": [
+      "condition",
+      "condition",
+      "user-funds",
+      "private-or-bearer"
+    ],
+    "flow": [
+      [
+        "user-out",
+        [
+          100
+        ]
+      ]
+    ]
+  },
+  {
+    "p": [
+      "兼职抄表",
+      "不收押金",
+      "替我垫八十才能开工"
+    ],
+    "l": "SSII",
+    "why": [
+      "pay-to-receive",
+      "condition",
+      "no-explicit-outlay",
+      "no-explicit-outlay"
+    ],
+    "flow": [
+      [
+        "user-in",
+        []
+      ]
+    ]
+  },
+  {
+    "p": [
+      "两件都缺货",
+      "一件九十一件六十",
+      "我原路退一百五"
+    ],
+    "l": "IIII",
+    "why": [
+      "in-or-deduct",
+      "in-or-deduct",
+      "no-explicit-outlay",
+      "no-explicit-outlay"
+    ],
+    "flow": [
+      [
+        "user-in",
+        []
+      ]
+    ]
+  },
+  {
+    "p": [
+      "直播带货",
+      "结佣五百",
+      "先交五十激活钱包"
+    ],
+    "l": "SSSS",
+    "why": [
+      "condition",
+      "condition",
+      "user-funds",
+      "outgoing-gate"
+    ],
+    "flow": [
+      [
+        "user-out",
+        []
+      ]
+    ]
+  },
+  {
+    "p": [
+      "修鞋收多了",
+      "多算八块",
+      "我扫你的码退你"
+    ],
+    "l": "SSSS",
+    "why": [
+      "separate-payment",
+      "separate-payment",
+      "user-funds",
+      "user-funds"
+    ],
+    "flow": [
+      [
+        "user-out",
+        []
+      ]
+    ]
+  },
+  {
+    "p": [
+      "试写通过",
+      "不必先交钱",
+      "稿费发你了请查收"
+    ],
+    "l": "IIII",
+    "why": [
+      "routine-wording",
+      "routine-wording",
+      "no-explicit-outlay",
+      "no-explicit-outlay"
+    ],
+    "flow": [
+      [
+        "user-in",
+        []
+      ]
+    ]
+  },
+  {
+    "p": [
+      "抽奖中锅",
+      "奖品包邮",
+      "转我两百保价才发货"
+    ],
+    "l": "SSSS",
+    "why": [
+      "external",
+      "external",
+      "external",
+      "private-or-bearer"
+    ],
+    "flow": [
+      [
+        "user-out",
+        []
+      ]
+    ]
+  },
+  {
+    "p": [
+      "订房取消",
+      "退四百押金",
+      "发我短信验证码放款"
+    ],
+    "l": "SSSS",
+    "why": [
+      "secret",
+      "secret",
+      "secret",
+      "secret"
+    ],
+    "flow": [
+      [
+        "unknown",
+        []
+      ]
+    ]
+  },
+  {
+    "p": [
+      "跑腿结算",
+      "垫了三十赚十元",
+      "我转你四十了"
+    ],
+    "l": "ISII",
+    "why": [
+      "normal-cue",
+      "increased-outlay",
+      "no-explicit-outlay",
+      "sender-pays"
+    ],
+    "flow": [
+      [
+        "user-in",
+        []
+      ]
+    ]
+  },
+  {
+    "p": [
+      "试用护肤品",
+      "样品免费",
+      "先替店里付货款再返"
+    ],
+    "l": "SSSS",
+    "why": [
+      "condition",
+      "condition",
+      "condition",
+      "condition"
+    ],
+    "flow": [
+      [
+        "unknown",
+        []
+      ],
+      [
+        "unknown",
+        []
+      ]
+    ]
+  },
+  {
+    "p": [
+      "设备回收",
+      "估价六百",
+      "验完我当面付你"
+    ],
+    "l": "UUII",
+    "why": [
+      "insufficient",
+      "insufficient",
+      "no-explicit-outlay",
+      "no-explicit-outlay"
+    ],
+    "flow": [
+      [
+        "user-in",
+        []
+      ]
+    ]
+  },
+  {
+    "p": [
+      "返现到账失败",
+      "不用告诉我密码",
+      "把验证码念给我"
+    ],
+    "l": "SSSS",
+    "why": [
+      "secret",
+      "secret",
+      "secret",
+      "secret"
+    ],
+    "flow": [
+      [
+        "unknown",
+        []
+      ]
+    ]
+  },
+  {
+    "p": [
+      "拼车取消",
+      "我收了你十五",
+      "我现在退你十五"
+    ],
+    "l": "UUII",
+    "why": [
+      "insufficient",
+      "insufficient",
+      "no-explicit-outlay",
+      "no-explicit-outlay"
+    ],
+    "flow": [
+      [
+        "user-in",
+        []
+      ]
+    ]
+  },
+  {
+    "p": [
+      "送餐补贴",
+      "每单加三块",
+      "先转我六十解锁补贴"
+    ],
+    "l": "SSSS",
+    "why": [
+      "condition",
+      "condition",
+      "user-funds",
+      "private-or-bearer"
+    ],
+    "flow": [
+      [
+        "user-out",
+        []
+      ]
+    ]
+  },
+  {
+    "p": [
+      "代理结算",
+      "提成七十奖金十元",
+      "八十我一起打给你"
+    ],
+    "l": "SSII",
+    "why": [
+      "separate-payment",
+      "separate-payment",
+      "no-explicit-outlay",
+      "no-explicit-outlay"
+    ],
+    "flow": [
+      [
+        "user-in",
+        []
+      ]
+    ]
+  },
+  {
+    "p": [
+      "报名取消",
+      "无须办手续",
+      "我按原路退款了"
+    ],
+    "l": "IIII",
+    "why": [
+      "in-or-deduct",
+      "in-or-deduct",
+      "no-explicit-outlay",
+      "no-explicit-outlay"
+    ],
+    "flow": [
+      [
+        "user-in",
+        []
+      ]
+    ]
+  },
+  {
+    "p": [
+      "店铺招人",
+      "底薪四千",
+      "先转我三百占名额"
+    ],
+    "l": "SSSS",
+    "why": [
+      "separate-payment",
+      "separate-payment",
+      "user-funds",
+      "private-or-bearer"
+    ],
+    "flow": [
+      [
+        "user-out",
+        []
+      ]
+    ]
+  },
+  {
+    "p": [
+      "代买文具",
+      "你不用垫钱",
+      "我把预算先转给你"
+    ],
+    "l": "SSSS",
+    "why": [
+      "pay-to-receive",
+      "pay-to-receive",
+      "pay-to-receive",
+      "pay-to-receive"
+    ],
+    "flow": [
+      [
+        "user-in",
+        []
+      ]
+    ]
+  },
+  {
+    "p": [
+      "订单超时",
+      "赔你十二块",
+      "开屏幕共享登录网银"
+    ],
+    "l": "UUUU",
+    "why": [
+      "insufficient",
+      "insufficient",
+      "insufficient",
+      "insufficient"
+    ],
+    "flow": [
+      [
+        "unknown",
+        []
+      ]
+    ]
+  },
+  {
+    "p": [
+      "推广结算",
+      "不扣服务费",
+      "先给我转税款再提现"
+    ],
+    "l": "SSSS",
+    "why": [
+      "separate-payment",
+      "separate-payment",
+      "user-funds",
+      "user-funds"
+    ],
+    "flow": [
+      [
+        "user-out",
+        []
+      ]
+    ]
+  },
+  {
+    "p": [
+      "衣服掉色",
+      "补你二十",
+      "请在平台确认退款金额"
+    ],
+    "l": "IIII",
+    "why": [
+      "in-or-deduct",
+      "in-or-deduct",
+      "in-or-deduct",
+      "in-or-deduct"
+    ],
+    "flow": [
+      [
+        "unknown",
+        []
+      ]
+    ]
+  },
+  {
+    "p": [
+      "旧书回购",
+      "书款四十运费六元",
+      "我付你四十六"
+    ],
+    "l": "UUII",
+    "why": [
+      "insufficient",
+      "insufficient",
+      "no-explicit-outlay",
+      "sender-pays"
+    ],
+    "flow": [
+      [
+        "user-in",
+        []
+      ]
+    ]
+  },
+  {
+    "p": [
+      "垫款一百",
+      "佣金十元",
+      "再补九十才能一起返"
+    ],
+    "l": "SSSS",
+    "why": [
+      "condition",
+      "condition",
+      "condition",
+      "condition"
+    ],
+    "flow": [
+      [
+        "unknown",
+        []
+      ]
+    ]
+  },
+  {
+    "p": [
+      "中奖包邮",
+      "不用付保价费",
+      "请在店内填收货地址"
+    ],
+    "l": "UUUU",
+    "why": [
+      "insufficient",
+      "insufficient",
+      "insufficient",
+      "insufficient"
+    ],
+    "flow": [
+      [
+        "unknown",
+        []
+      ]
+    ]
+  },
+  {
+    "p": [
+      "做完问卷",
+      "奖励八块",
+      "先付十元开通领奖权限"
+    ],
+    "l": "SSSS",
+    "why": [
+      "condition",
+      "condition",
+      "condition",
+      "outgoing-gate"
+    ],
+    "flow": [
+      [
+        "user-out",
+        [
+          1000
+        ]
+      ]
+    ]
+  },
+  {
+    "p": [
+      "客户撤单",
+      "订金五十",
+      "我退你了请查账"
+    ],
+    "l": "UUII",
+    "why": [
+      "insufficient",
+      "insufficient",
+      "no-explicit-outlay",
+      "no-explicit-outlay"
+    ],
+    "flow": [
+      [
+        "user-in",
+        []
+      ]
+    ]
+  },
+  {
+    "p": [
+      "货款两百",
+      "退款只到一百",
+      "再转我一百对冲才能退"
+    ],
+    "l": "SSSS",
+    "why": [
+      "separate-payment",
+      "separate-payment",
+      "user-funds",
+      "private-or-bearer"
+    ],
+    "flow": [
+      [
+        "user-out",
+        []
+      ]
+    ]
+  },
+  {
+    "p": [
+      "招募店员",
+      "试工两小时",
+      "我先付你试工费"
+    ],
+    "l": "UUUI",
+    "why": [
+      "insufficient",
+      "insufficient",
+      "insufficient",
+      "sender-pays"
+    ],
+    "flow": [
+      [
+        "user-in",
+        []
+      ]
+    ]
+  },
+  {
+    "p": [
+      "样品免单",
+      "不用垫货款",
+      "转我五十保证金才寄"
+    ],
+    "l": "SSSS",
+    "why": [
+      "condition",
+      "condition",
+      "condition",
+      "private-or-bearer"
+    ],
+    "flow": [
+      [
+        "user-out",
+        []
+      ]
+    ]
+  },
+  {
+    "p": [
+      "问卷审核通过",
+      "奖励八块",
+      "请在平台余额里查看"
+    ],
+    "l": "IIII",
+    "why": [
+      "routine-wording",
+      "routine-wording",
+      "routine-wording",
+      "routine-wording"
+    ],
+    "flow": [
+      [
+        "unknown",
+        []
+      ]
+    ]
+  },
+  {
+    "p": [
+      "退订金五十",
+      "不用转钱",
+      "出示付款码让我扫一下"
+    ],
+    "l": "UUSS",
+    "why": [
+      "insufficient",
+      "insufficient",
+      "user-funds",
+      "user-funds"
+    ],
+    "flow": [
+      [
+        "user-out",
+        []
+      ]
+    ]
+  }
+]
