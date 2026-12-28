@@ -1,0 +1,57 @@
+{
+  "stage": "P21.4-REALFIELD-OSINT-B",
+  "date": "2026-12-28",
+  "scope": "Actual public source reads and independent visual comparison, no model tests",
+  "root": "Read Xiaomi X1/X2 and 360 X3 store listings and images, 4 complaint detail IDs, exact ID index and prior evidence docs; resolved duplicate source/amount boundaries.",
+  "independent": [
+    "identity agent reviewed public store graphics vs V02 and found X1/X2 shared embedded screenshot, contrary to single-product attribution",
+    "merchant agent independently compared X1/X2 and confirmed sources; actual merchant unverified"
+  ],
+  "dedup": {
+    "checked": "Root P18 plus independent recursive baseline tree P19/P20/P21/P21.2–.7 and REALFIELD-A evidence (10 files); no standalone P21.1 directory. No 17403774016 match within this scope; not exhaustive full project.",
+    "oldIds": 3,
+    "additionalIdsWithinCheckedScope": 1,
+    "verifiedPayments": 0,
+    "newMerchantProof": 0,
+    "confirmedIndependentUsers": 0
+  },
+  "safety": {
+    "officialFilingChange": "UNKNOWN",
+    "legalAffiliation": "UNKNOWN",
+    "actualContract": "UNKNOWN",
+    "actualOperator": "UNKNOWN",
+    "thirdPartyCollection": "UNKNOWN",
+    "beneficialOwnerOfFunds": "UNKNOWN",
+    "fraudVerdict": "UNKNOWN",
+    "actualPaymentsVerified": 0,
+    "noAmountsSummed": true,
+    "noPrivateMediaExported": true,
+    "noTargetAccess": true,
+    "noPayment": true,
+    "noNewRegistration": true,
+    "noPaidTool": true
+  },
+  "assertions": {
+    "uniqueIdentity": false,
+    "sharedPromotionalAsset": true,
+    "merchantVerified": false,
+    "actualFundsVerified": false,
+    "consumerClaimsNotGroundTruth": true,
+    "historicalDedup": true,
+    "noRawMedia": true
+  },
+  "decision": "PARTIAL_RESEARCH_ONLY; no fraud verdict, no deployment.",
+  "baseSeal": {
+    "base": "16772db689f62956c91e47bd6a39dbea2c21e359",
+    "files": 5,
+    "matched": 5,
+    "sealSha256": "7a90a67e2776529efcbf41a59dc68e78279a75c96a500b2c98a85aa42503cb6a",
+    "independent": "UTF-8 bytes, SHA-256, Git blob all matched; standard vector passed"
+  },
+  "workflowReview": {
+    "filesRead": 19,
+    "expectedNewBranchPushRuns": 0,
+    "restriction": "Existing push branches and paths do not match; no manual dispatch or workflow change",
+    "externalWebhook": "UNKNOWN"
+  }
+}
