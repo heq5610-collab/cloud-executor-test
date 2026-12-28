@@ -1,0 +1,101 @@
+{
+  "metrics": {
+    "dev172": {
+      "pairs": 8,
+      "miss": [
+        "B06"
+      ],
+      "fp": [
+        "B12",
+        "B14",
+        "B03",
+        "B04",
+        "B02"
+      ],
+      "u": [],
+      "ordinaryS": [
+        "B04"
+      ],
+      "pairedCorrect": [
+        "B08",
+        "B11"
+      ]
+    },
+    "p19": {
+      "pairs": 8,
+      "miss": [
+        "B06"
+      ],
+      "fp": [
+        "B12",
+        "B14",
+        "B03",
+        "B04",
+        "B02"
+      ],
+      "u": [],
+      "ordinaryS": [
+        "B04"
+      ],
+      "pairedCorrect": [
+        "B08",
+        "B11"
+      ]
+    },
+    "dev192": {
+      "pairs": 8,
+      "miss": [
+        "B06"
+      ],
+      "fp": [
+        "B12",
+        "B14",
+        "B03",
+        "B04",
+        "B02"
+      ],
+      "u": [],
+      "ordinaryS": [
+        "B04"
+      ],
+      "pairedCorrect": [
+        "B08",
+        "B11"
+      ]
+    },
+    "p20": {
+      "pairs": 8,
+      "miss": [
+        "B06"
+      ],
+      "fp": [
+        "B12",
+        "B14",
+        "B03",
+        "B04",
+        "B02"
+      ],
+      "u": [],
+      "ordinaryS": [
+        "B04"
+      ],
+      "pairedCorrect": [
+        "B08",
+        "B11"
+      ]
+    }
+  },
+  "allModelsLevelIdentical": true,
+  "allInputsOutsideThreeFields": true,
+  "validCommitment": true,
+  "keyCommitment": "75977574b8892ed36fbf4c0086dfa5342d07f039d626e517150e4b16d940a736",
+  "questionHash": "a4312e384cc4b2f0eb7b6f9d83614cafb3d4d4d07e5b7e92ef249afb87b09448",
+  "sourceAuthorIndependent": "new context, no code, answer withheld until explicit readback",
+  "caveats": [
+    "Math.random salt is not CSPRNG; not a formal cryptographic guarantee.",
+    "B06 additional personal meeting charge vs B13 public tea seat price; matching target amount, total potential expense differs.",
+    "B15/B02 fictitious token, fiat conversion UNKNOWN.",
+    "B09 risk at 0.07 RMB; tiny amount is not exculpatory.",
+    "No real user chats, no OCR, not pooled into A+B."
+  ]
+}
