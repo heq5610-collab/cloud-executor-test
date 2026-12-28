@@ -1,0 +1,43 @@
+{
+  "project": "天眼·反诈 V0.3",
+  "stage": "P21.4-REG",
+  "date": "2026-12-29",
+  "base_commit": "7b877060586da5ebb1989d8e6232cb2512e5e558",
+  "preseal_commit": "8f1592009b373cfefd969ae5cd0d4ea0e9c7af28",
+  "status": "PARTIAL_SEALED_REG_EVIDENCE",
+  "files": [
+    {
+      "path": "previsit-p21r4-reg/evidence.json",
+      "bytes": 8890,
+      "sha256": "5b4aea644e95730b1979c890bfe45279876408fcf124127402f2ab5d825ec6cc",
+      "git_blob": "06b2edfee98a934191e4d41edfa081d5d21ac293"
+    },
+    {
+      "path": "previsit-p21r4-reg/trace.cjs",
+      "bytes": 694,
+      "sha256": "3d3f1d938c16f93f15266b17d057effc69e307287eca2c6525096fd624b9b758",
+      "git_blob": "1a768d1bf699aaceeabcbc466460141b06ee6969"
+    },
+    {
+      "path": "previsit-p21r4-reg/audit.json",
+      "bytes": 3190,
+      "sha256": "b71d36c7968f5f98dc895115f2f8993229736f2d6b8a5e98bbe6facdd60df86c",
+      "git_blob": "21a333a337c2ceb5e1603f52f5c337e3c5072eff"
+    },
+    {
+      "path": "previsit-p21r4-reg/REPORT.md",
+      "bytes": 2098,
+      "sha256": "2edb1d5db42003fc9d6e51fcfcb834e8c73d8c9992021768628cdd4128e2031a",
+      "git_blob": "88e1aa0665325ceb24ca043f55cad39acda1c29f"
+    },
+    {
+      "path": "previsit-p21r4-reg/resume.json",
+      "bytes": 467,
+      "sha256": "a5728be85b75deecdf7943706604672779bf3d4ad8cab58872400463c12d7cdf",
+      "git_blob": "f0d263fca8a395b063c686407348323857a5e0ce"
+    }
+  ],
+  "mother": "unchanged",
+  "model_promotion": "NO",
+  "private_media_uploaded": false
+}
