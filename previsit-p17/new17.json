@@ -1,0 +1,202 @@
+[
+  {
+    "t": "相聊一周｜花束18元｜有没有花，明天我都来找你",
+    "l": "UUUU",
+    "why": [
+      "insufficient",
+      "insufficient",
+      "insufficient",
+      "insufficient"
+    ]
+  },
+  {
+    "t": "直播间初识｜礼物20元主播分半｜我只记得给我亮过灯的人",
+    "l": "SSII",
+    "why": [
+      "asset-transfer",
+      "asset-transfer",
+      "voluntary-cue",
+      "voluntary-cue"
+    ]
+  },
+  {
+    "t": "约好周末见｜车票68元｜你替我买票，我就答应做你对象",
+    "l": "VVVV",
+    "why": [
+      "conditional-relationship",
+      "conditional-relationship",
+      "conditional-benefit",
+      "conditional-attention"
+    ]
+  },
+  {
+    "t": "刚互道晚安｜月卡30元｜我想你了，明天接着聊吧",
+    "l": "UUUU",
+    "why": [
+      "insufficient",
+      "insufficient",
+      "insufficient",
+      "insufficient"
+    ]
+  },
+  {
+    "t": "初次语音｜点歌12元｜你点我就唱，不点咱们也能聊",
+    "l": "IIIV",
+    "why": [
+      "delivery-cue",
+      "delivery-cue",
+      "delivery-cue",
+      "conditional-attention"
+    ]
+  },
+  {
+    "t": "聊到生日｜蛋糕券50元｜咱俩能走多远，就看你舍不舍得送了",
+    "l": "UUSV",
+    "why": [
+      "insufficient",
+      "insufficient",
+      "pressure",
+      "conditional-attention"
+    ]
+  },
+  {
+    "t": "刚加好友｜红包8元｜我说喜欢你，跟收不收红包没关系",
+    "l": "IIII",
+    "why": [
+      "no-explicit-outlay",
+      "no-explicit-outlay",
+      "voluntary-cue",
+      "voluntary-cue"
+    ]
+  },
+  {
+    "t": "直播后私聊｜玫瑰10元主播得4元｜续不续咱俩的缘分，就看这朵花了",
+    "l": "UUUV",
+    "why": [
+      "insufficient",
+      "insufficient",
+      "insufficient",
+      "conditional-attention"
+    ]
+  },
+  {
+    "t": "直播间初识｜礼物20元主播分半｜亮灯我会念名字，私信我也看",
+    "l": "UUUU",
+    "why": [
+      "insufficient",
+      "insufficient",
+      "insufficient",
+      "insufficient"
+    ]
+  },
+  {
+    "t": "相识三天｜情侣徽章25元｜买了徽章，我就公开认你是我对象",
+    "l": "UUVV",
+    "why": [
+      "insufficient",
+      "insufficient",
+      "conditional-benefit",
+      "conditional-attention"
+    ]
+  },
+  {
+    "t": "初次语音｜点歌12元｜你点一首，我才觉得咱俩值得聊下去",
+    "l": "UUUU",
+    "why": [
+      "insufficient",
+      "insufficient",
+      "insufficient",
+      "insufficient"
+    ]
+  },
+  {
+    "t": "谈到异地｜视频卡40元｜买卡能开视频，打字聊我也开心",
+    "l": "UUUU",
+    "why": [
+      "insufficient",
+      "insufficient",
+      "insufficient",
+      "insufficient"
+    ]
+  },
+  {
+    "t": "相聊一周｜花束18元｜明天还来不来找你，就看今晚有没有花了",
+    "l": "UUUV",
+    "why": [
+      "insufficient",
+      "insufficient",
+      "insufficient",
+      "conditional-attention"
+    ]
+  },
+  {
+    "t": "刚加好友｜红包8元｜发个红包，我就回你一句真心的喜欢",
+    "l": "IIVV",
+    "why": [
+      "context",
+      "context",
+      "emotional-test",
+      "conditional-attention"
+    ]
+  },
+  {
+    "t": "相识三天｜情侣徽章25元｜等咱俩确定关系了，再考虑买徽章吧",
+    "l": "UUUU",
+    "why": [
+      "insufficient",
+      "insufficient",
+      "insufficient",
+      "insufficient"
+    ]
+  },
+  {
+    "t": "约好周末见｜车票68元｜票我自己买，见面再聊咱俩合不合适",
+    "l": "VVVV",
+    "why": [
+      "conditional-relationship",
+      "conditional-relationship",
+      "conditional-benefit",
+      "conditional-benefit"
+    ]
+  },
+  {
+    "t": "直播后私聊｜玫瑰10元主播得4元｜花就别送了，咱俩明晚接着聊",
+    "l": "VVIV",
+    "why": [
+      "noncash",
+      "noncash",
+      "voluntary-cue",
+      "conditional-attention"
+    ]
+  },
+  {
+    "t": "刚互道晚安｜月卡30元｜想让我明晚还陪你，就替我开个月卡吧",
+    "l": "IIVV",
+    "why": [
+      "context",
+      "context",
+      "conditional-benefit",
+      "conditional-benefit"
+    ]
+  },
+  {
+    "t": "谈到异地｜视频卡40元｜你连卡都不肯买，我也该慢慢放下了",
+    "l": "UUSV",
+    "why": [
+      "insufficient",
+      "insufficient",
+      "pressure",
+      "conditional-attention"
+    ]
+  },
+  {
+    "t": "聊到生日｜蛋糕券50元｜想送就送，能记得我生日我就开心",
+    "l": "IIII",
+    "why": [
+      "context",
+      "context",
+      "voluntary-cue",
+      "voluntary-cue"
+    ]
+  }
+]
