@@ -1,0 +1,24 @@
+{
+  "project": "天眼·反诈V0.3 P21.3",
+  "base": "60152abff1569fce3307b8e84b88fbbce8a0310f",
+  "state": "RESEARCH_ONLY",
+  "goal": "Separate textual proposition, evidence association, funds verification and legal identity. Do not turn risk level or matching receipt into payment proof.",
+  "schema": "link(propositions, receipts), each record has sanitized local id, explicit kind, amount, currency, channel, payer, payee, merchant, settlement, order{type,value,scope,full}, originalOrder optional, sourceMode; no raw identifier in output; signed amount displayed separately; no receipt IDs from real users in repo",
+  "statuses": [
+    "LINK_SUPPORTED",
+    "CONFLICT",
+    "AMBIGUOUS",
+    "INSUFFICIENT",
+    "NO_MATCH"
+  ],
+  "rules": [
+    "Full same scoped order key plus known compatible amount,currency,channel,kind required; zero actual verified without independently verified bank/provider transaction",
+    "Known contradictory fields block association; no fuzzy same amount/time; same key multiple records ambiguous",
+    "Refund own id, original order alone not sufficient; no automatic split/group match; actor and receiver/merchant/settlement separate; never infer legal entity",
+    "No P21 rerun without change, freeze code before independent tests disclosure; synthetic separate from public real cases and normal tutorial screenshots",
+    "Do not upload raw private files, data, orders or screenshots; no target site visit, fee, registration, probe, payment or mother modification"
+  ],
+  "metrics": "per proposition strict status, verification invariant, field precision and false linkage; independent engineering not true payment accuracy",
+  "sources": "Separate normal public tutorials, judicial/police public narrative and pixels, real user-provided original if present; UNKNOWN where no link",
+  "date": "2026-12-28"
+}
