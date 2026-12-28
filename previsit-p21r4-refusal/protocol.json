@@ -1,0 +1,17 @@
+{
+  "stage": "P21.4-REFUSAL-E",
+  "date": "2026-12-28",
+  "base": "6fbdc0e8a22ddbf309e3a360ebf40e77bebe27c0",
+  "scope": "Automatic raw text turn-level research adapter; no OCR/audio inference, human speaker attribution metadata only.",
+  "labels": {
+    "HIGH": "明示私人关系付款约束/拒付后同主体明确私人排斥，需暂停核查",
+    "LOW": "明确定义的正常服务权益或明确私人关系独立；不是安全放行",
+    "UNKNOWN": "关系/付款/对象/主体/条件不明；态度差、赶出收费房间、多个账号相似单独不足"
+  },
+  "rules": "No amount threshold; local explicit private gate or ordered same requester payment -> other speaker refusal -> same requester personal withdrawal with causal marker. Explicit non-binding or bounded service can be LOW if no unresolved private conflict. No inferred cross-window links or real emotion.",
+  "baseline": "P21.2R3 mapped S/V HIGH I LOW U UNKNOWN; same raw turns; previous MICROENTRY-D only structured-rule manual input is not an automated baseline. P21.4 tracker reported separately if available.",
+  "test_order": "Commit candidate and protocol before independent text and answer SHA; questions/commitment before frozen predictions, reveal afterwards; no retraining or rerunning old samples. Report 3-way counts, precision/recall and unknown; postreveal corrections separate.",
+  "limits": "not real relationship proof, merchant/commission/control all UNKNOWN, no safety clearance, no inferred platform automation; same real case not independent sample",
+  "boundaries": "No target website, registration, recharge, scanning, contacting, paid resources, production or unrelated tasks.",
+  "chronology_note": "候选代码在工具单元中完整保存于收到独立题面之前；当时尚未提交GitHub。子体题面与承诺异步到达，随后原样提交候选，题面、预测、揭盲再依次提交。不是严格GitHub题面前预提交；规则未按题面改动。题号随机改写仅为避免顺序泄漏，算法只消费turns。"
+}
