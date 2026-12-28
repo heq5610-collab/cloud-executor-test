@@ -1,0 +1,14 @@
+{
+  "frozen": {
+    "path": "previsit-p07/p07.cjs",
+    "ref": "c4ccf79cbba19477eea5797f84b233d81a04aed0",
+    "sha256": "73ad39107c229e4e4541528625fd4916137f9dee57b9817aba3706d6e2e6f4a0"
+  },
+  "models": [
+    "P06.1",
+    "P07"
+  ],
+  "url": "https://case.invalid",
+  "batch": "12 independent synthetic pairs, risk first in key. S/V alerts, risk I/U miss, normal S/V false, coverage non-U, both correct requires normal I. No retuning.",
+  "score": "(function score(rows,pairs){\n if(rows.length!==pairs.length*2||new Set(pairs.flat()).size!==rows.length||pairs.flat().some(x=>x<1||x>rows.length))throw Error('pairs')\n return [...rows[0].l].map((_,j)=>{\n const v=i=>rows[i-1].l[j],warn=i=>['V','S'].includes(v(i))\n const misses=pairs.filter(([r])=>!warn(r)).map(p=>p[0]),fp=pairs.filter(([,n])=>warn(n)).map(p=>p[1])\n const u=rows.filter(x=>x.l[j]==='U').length\n return {misses,fp,u,covered:rows.length-u,normalU:pairs.filter(([,n])=>v(n)==='U').length,whole:pairs.filter(([r,n])=>warn(r)&&v(n)==='I').length}\n })\n})"
+}
