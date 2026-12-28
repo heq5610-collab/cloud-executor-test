@@ -1,0 +1,142 @@
+{
+  "asOf": "2026-12-28",
+  "time": "页面显示时间；不以发帖时间代替支付时间",
+  "boundary": "仅公开索引、官方商店、投诉页面和政府材料。没有打开涉查平台及隐私链接、下载安装包、注册、接触人员或付款。",
+  "levels": "A仅权威确认事项；B多源独立印证的具体疑点；C单方陈述或弱关联；UNKNOWN证据不足。资料页可核验事实限于页面呈现。多份投诉可能共用模板，不以条数自动提级。",
+  "grouping": {
+    "name": "甜丸APP",
+    "couid": "1005231",
+    "url": "https://tousu.sina.com.cn/company/view/?couid=1005231",
+    "limit": "平台内投诉对象归类键，不能代替支付商户号。投诉号去重，不当作独立真实用户计数。"
+  },
+  "complaints": [
+    {
+      "id": "17402534798",
+      "posted": "2026-10-28 06:39",
+      "complaintAmountCNY": 67,
+      "summary": "自述10月28日约6时交友方以互加联系及见面为由要求送虚拟礼物、继续送礼。",
+      "timeClaim": "自述10月28日事件；无逐笔支付日",
+      "channel": "UNKNOWN",
+      "url": "https://tousu.sina.com.cn/complaint/view/17402534798?sld=ed2c1ed108ffe429f14bb8e53948e857",
+      "grade": "C",
+      "merchant": "UNKNOWN",
+      "verifiedPayment": "UNKNOWN",
+      "packageLink": "UNKNOWN",
+      "webPayment": "UNKNOWN"
+    },
+    {
+      "id": "17403544812",
+      "posted": "2026-12-15 22:44",
+      "complaintAmountCNY": 475,
+      "summary": "标题称聊天引导充值，页面无可读详情，不补写服务承诺。",
+      "timeClaim": "UNKNOWN",
+      "channel": "UNKNOWN",
+      "url": "https://gd.tousu.sina.com.cn/complaint/view/17403544812/?sld=7fdde2e12d36495a058287717256eb61",
+      "grade": "C",
+      "merchant": "UNKNOWN",
+      "verifiedPayment": "UNKNOWN",
+      "packageLink": "UNKNOWN",
+      "webPayment": "UNKNOWN"
+    },
+    {
+      "id": "17403764396",
+      "posted": "2026-12-26 23:56",
+      "complaintAmountCNY": 1450,
+      "summary": "标题点名宿迁齐悦网络科技有限公司；正文称刷礼换微信及见面，尚余米豆。与P17索引2000元分开。",
+      "timeClaim": "UNKNOWN",
+      "channel": "UNKNOWN",
+      "url": "https://tousu.sina.com.cn/complaint/view/17403764396?sld=9b763e617b2a77a083619fb2b6c951e5",
+      "grade": "C",
+      "merchant": "UNKNOWN",
+      "verifiedPayment": "UNKNOWN",
+      "packageLink": "UNKNOWN",
+      "webPayment": "UNKNOWN"
+    },
+    {
+      "id": "17403777858",
+      "posted": "2026-12-27 21:10",
+      "complaintAmountCNY": 1700,
+      "summary": "称以米豆和亲密度换关系与联络。12-28 10:11补充称已发起微信支付订单投诉。未见可对应同单的商户抬头。",
+      "timeClaim": "2026年12月，自述累计",
+      "channel": "微信支付渠道线索，未核实",
+      "url": "https://tousu.sina.com.cn/complaint/view/17403777858?sld=61b916057a45626f5e526e45d2434edb",
+      "grade": "C",
+      "merchant": "UNKNOWN",
+      "verifiedPayment": "UNKNOWN",
+      "packageLink": "UNKNOWN",
+      "webPayment": "UNKNOWN"
+    },
+    {
+      "id": "17403771450",
+      "posted": "2026-12-27 13:34",
+      "complaintAmountCNY": 3794,
+      "summary": "题名糖豆，投诉对象与正文甜丸。正文称12月26日晚多笔，2×998+298+500+1000=3794，退款栏正文另写37994。补充称12月27日01:19单笔3794。排除金额合计，不推断品牌更名。",
+      "timeClaim": "CONFLICT",
+      "channel": "UNKNOWN",
+      "url": "https://tousu.sina.com.cn/complaint/view/17403771450?sld=173aea7788cb6f389c7c08642ba43a6b",
+      "grade": "C",
+      "merchant": "UNKNOWN",
+      "verifiedPayment": "UNKNOWN",
+      "packageLink": "UNKNOWN",
+      "webPayment": "UNKNOWN"
+    }
+  ],
+  "links": [
+    {
+      "key": "com.shihao.sweet",
+      "source": "小米应用商店",
+      "url": "https://app.mi.com/details?id=com.shihao.sweet",
+      "appID": "1620019",
+      "observed": "甜丸-轻松语音社交，源飞网络科技（广州）有限公司。检索缓存2.9.5更新2026-09-22；本次页面3.0.1更新2026-11-20，显示维护中。隐私链接仅记录主机 h5.sqqy168.com。",
+      "limits": "同一页面两个快照，非独立商户证明。维护状态不证明停运。隐私链接不算聊天充值入口。未证实投诉所用版本。"
+    },
+    {
+      "key": "com.shihao.sweet",
+      "source": "精品下载第三方索引，未进入下载页",
+      "url": "https://www.j9p.com/azrj/637392.html",
+      "observed": "条目2.3.5，页面时间2026-09-01，厂商宿迁时讯网络科技有限公司，苏ICP备2025183264号-4A。",
+      "grade": "C",
+      "limits": "第三方转载可能过期或错配；与宿迁齐悦为不同名称。"
+    },
+    {
+      "key": "com.shihao.sweet",
+      "source": "当下软件园第三方索引，未进入下载页",
+      "url": "https://www.downxia.com/downinfo/488982.html",
+      "observed": "条目2.9.0，页面更新2026-09-10，厂商源飞网络科技（广州）有限公司，原标注粤ICP备2025504101号5A。",
+      "grade": "C",
+      "limits": "原文标点照录，不自行补备案号连字符；这两页日期均不是法定变更日期。"
+    },
+    {
+      "key": "宿迁齐悦网络科技有限公司",
+      "source": "江苏省通信管理局行政许可公示（2024）第2批检索摘录，正文读取未成功",
+      "url": "https://jsca.miit.gov.cn/ztzl/xzzfhxzcfdxyxxgs/shgs/xzxkgs/art/2024/art_b1eb1a9ba3284a5fb634692f36f0867b.html",
+      "observed": "官方索引出现苏B2-20240410，信息服务业务（仅限互联网信息服务）。",
+      "limits": "仅证索引出现该名称和许可，未核现行状态，非该App的备案记录、运营合同或收款凭证。"
+    },
+    {
+      "source": "诚搜网公开页",
+      "url": "https://www.ca315.com/portal/article/328286",
+      "observed": "含直接复制并填写投诉对象的模板措辞。",
+      "limits": "同名重复不一定独立；不计新证据。"
+    },
+    {
+      "source": "河北网信网转载，2026-12-09",
+      "url": "https://www.caheb.gov.cn/system/2026/12/09/030404757.shtml",
+      "observed": "其他交友应用聊天奖励及充币机制背景。",
+      "limits": "不可归属甜丸；无同域网页支付闭环。"
+    }
+  ],
+  "result": {
+    "merchant": "UNKNOWN",
+    "contractParty": "UNKNOWN",
+    "actualOperator": "UNKNOWN",
+    "licenseChange": "UNKNOWN",
+    "domainChange": "UNKNOWN",
+    "thirdPartyCollection": "UNKNOWN",
+    "renaming": "UNKNOWN",
+    "fraudDetermination": "UNKNOWN",
+    "eligibleWeb": [],
+    "webCriteria": "境内中文、同一域网页可聊天和充值、近30天可核网页实付、涉诱导线索且未检出明确官方定性。未找到符合项不代表不存在。",
+    "next": "优先匹配同笔脱敏支付商户全称、渠道、金额、时间和订单关联字段，同时核查支付时点的包名、正式协议与备案历史。缺任一环节分别标未知。"
+  }
+}
