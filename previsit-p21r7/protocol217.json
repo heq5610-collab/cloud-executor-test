@@ -1,0 +1,38 @@
+{
+  "stage": "P21.7",
+  "base": "b6e42f0e3ce6da03e582c33e4823e8643e0fb29d",
+  "date": "2026-12-28",
+  "scope": "Actual new public deidentified screenshot pixels -> native multimodal model field prediction -> deterministic validation/normalization; independent image annotator, gold commitment and prediction freeze before reveal. No standalone OCR/runtime claim.",
+  "fields": {
+    "type": [
+      "CHAT",
+      "PAYMENT_UI",
+      "REFUND_UI",
+      "OTHER"
+    ],
+    "amountValues": "distinct readable monetary amounts numeric (not clock, order number, balance unless clearly monetary; masked/ambiguous excluded; no cross-panel completion)",
+    "speakerSides": "visible left/right chat-message sides only; non-chat []",
+    "flags": [
+      "incomingNotReceived",
+      "paymentRequest",
+      "thirdParty",
+      "paymentSuccessDisplay",
+      "refundCompleteDisplay"
+    ],
+    "flagValue": "true explicitly present, false absent in readable relevant image, UNKNOWN if unreadable/ambiguous; no inference from headline",
+    "actualPayment": "UNKNOWN",
+    "actualRefund": "UNKNOWN",
+    "finalRecipient": "UNKNOWN"
+  },
+  "rubric": "Exact per-image type, numeric set, speaker side set, each of five explicit evidence flags; strict entire image only when all match. Report exact counts by field, missing/extra amounts, confusion counts for flags, no fraud classification accuracy. Explicit UNKNOWN is allowed; no automatic user safety clearance. Images may be source-related; no representative rates. Separate synthetic adapter tests (no pixel OCR). Gold independent annotator sees image; predictor sees only image/locator, not gold answers; source curation hints may leak category, report. No restaging earlier images as new.",
+  "rules": [
+    "Gold JSON bytes/SHA256 committed before predictions or reveal; then predictions persisted; reveal exact salted JSON and verify; score before corrections.",
+    "Record provenance image link/page public, no raw screenshots/identifiers in repository. Use public official/court/report only, no target-site access or private screenshots uploaded. Source title/article context not used as image fact.",
+    "Do not turn displayed payment/refund success into actual settlement. Distinct amounts are not transaction IDs. Native visual fields not run as full text classification. Unknown if images unavailable.",
+    "No new costs, no other tasks, no mother/mobile changes, no P22. Preserve P21.6 and no repetition of passed checks. No external paid OCR or unverified trial."
+  ],
+  "gates": [
+    "New actual public image pixels independently annotated, freeze, exact score.",
+    "Real recording directly accessible and authorized or report missing; private materials not committed. End-to-end automated extraction remains limited if no OCR engine or deployable pipeline."
+  ]
+}
