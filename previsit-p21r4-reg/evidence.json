@@ -1,0 +1,221 @@
+{
+  "project": "天眼·反诈 V0.3",
+  "stage": "P21.4-REG",
+  "date": "2026-12-29",
+  "base": "7b877060586da5ebb1989d8e6232cb2512e5e558",
+  "records": [
+    {
+      "id": "T1",
+      "app": "甜丸",
+      "kind": "STORE",
+      "url": "https://app.mi.com/details?id=com.shihao.sweet",
+      "date": "2026-11-20",
+      "version": "3.0.1",
+      "subject": "源飞网络科技（广州）有限公司",
+      "detail": "包com.shihao.sweet；主机h5.sqqy168.com；维护中"
+    },
+    {
+      "id": "T2",
+      "app": "甜丸",
+      "kind": "STORE",
+      "url": "https://m.app.so.com/detail/index?id=4686211",
+      "date": "2026-11-30",
+      "version": "3.0.2",
+      "subject": "宿迁泽迈科技有限公司",
+      "detail": "主机h5.sqqy168.com；未取得包签名"
+    },
+    {
+      "id": "T3",
+      "app": "甜丸",
+      "kind": "FILING_HINT",
+      "url": "https://www.j9p.com/azrj/637392.html",
+      "date": "2026-12-02",
+      "version": "3.0.2",
+      "subject": "宿迁时讯网络科技有限公司",
+      "detail": "苏ICP备2025183264号-4A；包com.shihao.sweet"
+    },
+    {
+      "id": "T4",
+      "app": "甜丸",
+      "kind": "FILING_HINT",
+      "url": "https://www.hncj.com/sjrj/156586.html",
+      "date": "2026-12-03",
+      "version": "3.0.2",
+      "subject": "宿迁时讯网络科技有限公司",
+      "detail": "湘ICP备2022021055号-4A；未见包名"
+    },
+    {
+      "id": "T5",
+      "app": "甜丸",
+      "kind": "FILING_HINT",
+      "url": "https://www.962.net/azsoft/639559.html",
+      "date": "UNKNOWN",
+      "version": "2.9.5",
+      "subject": "UNKNOWN",
+      "detail": "粤ICP备2025504101号-5A；包com.shihao.sweet；现读版本与缓存不同"
+    },
+    {
+      "id": "T6",
+      "app": "甜丸",
+      "kind": "COMPLAINT",
+      "url": "https://tousu.sina.com.cn/complaint/view/17403764396",
+      "date": "2026-12-26",
+      "version": "UNKNOWN",
+      "subject": "宿迁齐悦网络科技有限公司（投诉标题）",
+      "detail": "1450元；处理中；已分配；自述承诺未兑现、退款无回复；未见商户实际答复或退款凭证"
+    },
+    {
+      "id": "T7",
+      "app": "甜丸",
+      "kind": "COMPLAINT",
+      "url": "https://tousu.sina.com.cn/complaint/view/17403771450",
+      "date": "2026-12-27",
+      "version": "UNKNOWN",
+      "subject": "甜丸APP",
+      "detail": "旧证据仅更新状态：3794元，处理中；原总额及笔数冲突仍存"
+    },
+    {
+      "id": "Y1",
+      "app": "伊对",
+      "kind": "STORE",
+      "url": "https://apps.apple.com/cn/app/id1363039920",
+      "date": "2026-12-29",
+      "version": "UNKNOWN",
+      "subject": "北京米连科技有限公司（版权/开发者标签）",
+      "detail": "提供者Beijing Milian Technology & Trade Co., Ltd；统一社会信用代码911101011012816490"
+    },
+    {
+      "id": "Y2",
+      "app": "伊对",
+      "kind": "FILING_HINT",
+      "url": "https://shouji.baidu.com/software/26667983.html",
+      "date": "UNKNOWN",
+      "version": "6.8.8",
+      "subject": "北京米连科技有限公司",
+      "detail": "京ICP备16006599号-13A；商店标注非官方备案"
+    },
+    {
+      "id": "Y3",
+      "app": "伊对",
+      "kind": "RECTIFICATION",
+      "url": "https://www.miit.gov.cn/xwdt/gxdt/sjdt/art/2022/art_1490f43e095340bab57f5c3b9b827d9d.html",
+      "date": "2022-04-20",
+      "version": "7.4.800",
+      "subject": "北京米连科技有限公司",
+      "detail": "工信微报转载表序2 https://m.cqn.com.cn/cj/content/2022-04/20/content_8810241.htm ：OPPO商店、超范围收集个人信息；4月26整改期限；原DOCX获取失败；整改结案未知；非处罚决定"
+    },
+    {
+      "id": "Y4",
+      "app": "伊对",
+      "kind": "HISTORIC_LICENSE",
+      "url": "https://gdj.beijing.gov.cn/xzxkxxgsNEW/2024/202401/t20240131_3551805.html",
+      "date": "2024-01-25",
+      "version": "UNKNOWN",
+      "subject": "北京米连科技有限公司",
+      "detail": "代码9111010535794096XW；京广行许字[2024]00312024012300083；广播电视节目制作经营许可；有效期限2026-01-25；续期未知"
+    },
+    {
+      "id": "Y5",
+      "app": "伊对",
+      "kind": "COMPLAINT",
+      "url": "https://tousu.sina.com.cn/complaint/view/17393755421",
+      "date": "2026-02-21",
+      "version": "UNKNOWN",
+      "subject": "北京米连科技有限公司",
+      "detail": "旧记录仅处理状态：8511元；消费者2月27日确认协商一致并完成；实际退款未知"
+    },
+    {
+      "id": "Y6",
+      "app": "伊对",
+      "kind": "COMPANY_DISCLOSURE",
+      "url": "https://www1.hkexnews.hk/app/sehk/2026/108391/documents/sehk26040103901.pdf",
+      "date": "2026-04-01",
+      "version": "UNKNOWN",
+      "subject": "米连科技",
+      "detail": "草拟申请印页164–166、170；自述截至2025年底自有客服27人加外包，投诉核查及业绩期无重大投诉/欺诈相关重大处罚；并非零投诉或独立监管验收"
+    },
+    {
+      "id": "Y7",
+      "app": "伊对",
+      "kind": "USER_CRIME_CASE",
+      "url": "https://www.cac.gov.cn/2021-08/27/c_1631652510157165.htm",
+      "date": "2021-08-29",
+      "version": "UNKNOWN",
+      "subject": "涉案用户（非平台）",
+      "detail": "官方公布典型案例四，用户利用该APP接触受害者并转向其他虚假投资渠道；不认定运营方违法"
+    },
+    {
+      "id": "M1",
+      "app": "附近陌约",
+      "kind": "STORE",
+      "url": "https://app.mi.com/details?id=com.yanzhiyu.dahai",
+      "date": "2026-10-27",
+      "version": "5.6.0",
+      "subject": "北京胭脂鱼信息网络技术有限公司",
+      "detail": "包com.yanzhiyu.dahai；继承旧证据"
+    },
+    {
+      "id": "M2",
+      "app": "附近陌约",
+      "kind": "STORE",
+      "url": "https://m.app.so.com/detail/index?id=4624835",
+      "date": "2026-11-04",
+      "version": "5.6.0",
+      "subject": "北京胭脂鱼信息网络技术有限公司",
+      "detail": "继承旧证据；两商店主体名称一致"
+    },
+    {
+      "id": "M3",
+      "app": "附近陌约",
+      "kind": "FILING_HINT",
+      "url": "https://app.ali213.net/android/708449.html",
+      "date": "2025-11-17",
+      "version": "5.1.1",
+      "subject": "北京胭脂鱼信息网络技术有限公司",
+      "detail": "京ICP备2021005638号-5A；包com.yanzhiyu.dahai；第三方标注"
+    }
+  ],
+  "regulation": [
+    [
+      "https://www.cac.gov.cn/2022-06/14/c_1656821626455324.htm",
+      "移动互联网应用程序信息服务管理规定19–22条：实名核验、审核更新、日常处置、投诉渠道"
+    ],
+    [
+      "https://www.miit.gov.cn/zwgk/zcwj/wjfb/tz/art/2023/art_920db564162e4312916a01bed6540ad8.html",
+      "工信部信管〔2023〕105号：主办者备案、省级通信管理局监督；官方备案系统打开失败"
+    ],
+    [
+      "https://www.samr.gov.cn/zw/zfxxgk/fdzdgknr/fgs/art/2026/art_85b474fc5a08494bb60ca6a280b98d7d.html",
+      "令116号：符合第3条网络交易平台角色的社交直播服务适用，18–21条纠纷及申诉；具体适用需查业务"
+    ],
+    [
+      "https://www.miit.gov.cn/xwfb/gxdt/sjdt/art/2026/art_63d2c22fa59c47beb6ed56026fa42b22.html",
+      "2026-12-16第4批涉诈突出APP 26款；此前3批103款，其中25款约谈或取消备案等；附件未读取、三平台成员未知"
+    ],
+    [
+      "https://jsca.miit.gov.cn/gzcy/gggs/art/2026/art_d06c0b69ad0249e1a7bff9d73dd05a62.html",
+      "2026年第7批16款隐私整改；有限名单"
+    ],
+    [
+      "https://jsca.miit.gov.cn/gzcy/gggs/art/2026/art_0d22273af1e441a0b5a1f765d4968d05.html",
+      "2026年第8批4款隐私整改；有限名单"
+    ],
+    [
+      "https://dev.mi.com/xiaomihyperos/documentation/detail?pId=1983",
+      "小米2024-11-01生效：应核对同一APP主办单位、名称、包名与备案系统一致；实际审核记录未取得"
+    ],
+    [
+      "https://developer.apple.com/cn/app-store/review/guidelines/",
+      "苹果5.6及5.6.2：不得诱导非自愿交易，提供者身份真实且更新；实际审核记录未取得"
+    ]
+  ],
+  "clarification": "用户新增澄清：声音好听的评价发生在争执语境，不是为了诱导加好友；具体付款措辞未独立复听、否定对象不明，不将其认定为付款条件。",
+  "limitations": [
+    "官方逐条APP备案原件未取得：beian.miit.gov.cn不可访问",
+    "三平台当前内部上架审核明细、整改验收、实际收款商户均UNKNOWN",
+    "有限检索未获直接行政处罚决定，不等于无处罚",
+    "附近陌约未获可核验具体投诉原页，非零投诉",
+    "不认定平台诈骗、监管失职或主体违法转移"
+  ],
+  "policy": "不主动访问目标、不支付、不联系、不上传原始私人素材、不改母版、不启动P22"
+}
