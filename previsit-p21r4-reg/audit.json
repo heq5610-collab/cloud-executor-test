@@ -1,0 +1,143 @@
+{
+  "checks": [
+    {
+      "id": "total_unique",
+      "pass": true
+    },
+    {
+      "id": "three_app_profiles",
+      "pass": true
+    },
+    {
+      "id": "filing_not_confirmed",
+      "pass": true
+    },
+    {
+      "id": "no_merchant_inference",
+      "pass": true
+    },
+    {
+      "id": "penalty_not_notice",
+      "pass": true
+    },
+    {
+      "id": "user_case_not_operator",
+      "pass": true
+    },
+    {
+      "id": "complaint_not_refund",
+      "pass": true
+    },
+    {
+      "id": "no_regulator_fault_inference",
+      "pass": true
+    },
+    {
+      "id": "filing_conflict_preserved",
+      "pass": true
+    },
+    {
+      "id": "store_mismatch_preserved",
+      "pass": true
+    },
+    {
+      "id": "sha_vectors",
+      "pass": true
+    },
+    {
+      "id": "old_seal",
+      "pass": true
+    }
+  ],
+  "results": [
+    {
+      "app": "甜丸",
+      "storeRows": [
+        "T1",
+        "T2"
+      ],
+      "filingHints": [
+        "T3",
+        "T4",
+        "T5"
+      ],
+      "officialFiling": "UNKNOWN",
+      "reviewProcess": "UNKNOWN",
+      "rectificationNotices": [],
+      "penaltyDecision": "UNKNOWN",
+      "rectificationClosure": "UNKNOWN",
+      "historicLicenses": [],
+      "complaints": [
+        "T6",
+        "T7"
+      ],
+      "actualRefund": "UNKNOWN",
+      "companyDisclosure": [],
+      "userCrimeCases": [],
+      "merchant": "UNKNOWN",
+      "companyFraud": "NOT_DETERMINED",
+      "regulatoryFault": "NOT_DETERMINED"
+    },
+    {
+      "app": "伊对",
+      "storeRows": [
+        "Y1"
+      ],
+      "filingHints": [
+        "Y2"
+      ],
+      "officialFiling": "UNKNOWN",
+      "reviewProcess": "UNKNOWN",
+      "rectificationNotices": [
+        "Y3"
+      ],
+      "penaltyDecision": "UNKNOWN",
+      "rectificationClosure": "UNKNOWN",
+      "historicLicenses": [
+        "Y4"
+      ],
+      "complaints": [
+        "Y5"
+      ],
+      "actualRefund": "UNKNOWN",
+      "companyDisclosure": [
+        "Y6"
+      ],
+      "userCrimeCases": [
+        "Y7"
+      ],
+      "merchant": "UNKNOWN",
+      "companyFraud": "NOT_DETERMINED",
+      "regulatoryFault": "NOT_DETERMINED"
+    },
+    {
+      "app": "附近陌约",
+      "storeRows": [
+        "M1",
+        "M2"
+      ],
+      "filingHints": [
+        "M3"
+      ],
+      "officialFiling": "UNKNOWN",
+      "reviewProcess": "UNKNOWN",
+      "rectificationNotices": [],
+      "penaltyDecision": "UNKNOWN",
+      "rectificationClosure": "UNKNOWN",
+      "historicLicenses": [],
+      "complaints": [],
+      "actualRefund": "UNKNOWN",
+      "companyDisclosure": [],
+      "userCrimeCases": [],
+      "merchant": "UNKNOWN",
+      "companyFraud": "NOT_DETERMINED",
+      "regulatoryFault": "NOT_DETERMINED"
+    }
+  ],
+  "independent_reviews": [
+    "regulatory: 官方法规、历史名单、备案查询失败及处罚检索范围",
+    "platforms: 商店、投诉、披露与审核规则；未取得内部审核材料"
+  ],
+  "type": "engineering evidence classification checks only; no blind/model accuracy test",
+  "limits": "trace是只读资料表分类器，不是自动合规认证或诈骗检测算法。没有官方备案、处罚、退款或商户确认时保持UNKNOWN。"
+}
