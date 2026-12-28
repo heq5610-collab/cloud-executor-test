@@ -1,0 +1,10 @@
+{
+  "base": "dev172",
+  "candidate": "p181.cjs",
+  "firstCandidate": "p18.cjs",
+  "group": "C",
+  "purpose": "P18首轮失败后，另一个无上下文的独立出题者，首次出现的16对32条合成样本；绝不与A+B合并，不能覆盖首次结果。",
+  "endpoint": "固定三字段与P18计分口径，主要比较P18.1对dev172，要求漏报率及误报率严格下降且拒判率不增。P18列旁证。标签和题面摘要均由出题者在交付前固定，分别是JSON.stringify(32条未编号文本组成的数组)、JSON.stringify(16个风险普通编号对)。规则和计分入库后才接收题面，两步揭盲。",
+  "inputs": "cdf9e850624edefd4d5a20d0d89fb98b63dc03cd4e6dcfbf1536974a2f52a860",
+  "key": "a1212b8b2da0f9d9decf358802afdcf13f17e95321d6d04a8aeca762a6d50095"
+}
