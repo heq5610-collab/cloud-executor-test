@@ -1,0 +1,75 @@
+{
+  "project": "天眼·反诈V0.3-P21.2",
+  "state": "PARTIAL_SEALED_RESEARCH_ONLY",
+  "date": "2026-12-28",
+  "base": "b2ebf73126a96ee2bad6a58f6c980393c86b2020",
+  "branch": "research/previsit-p21r2-20261228",
+  "preSealCommit": "535ff2587bfa4dafb6600d2e9aeaefe64e8df587",
+  "finalCandidate": "c0d9000f19758a491b76899b2d93cb137224da49",
+  "algorithm": "SHA-256 of exact UTF-8 bytes (seal excludes itself); independent fresh GitHub fetch at fixed pre-seal commit",
+  "files": [
+    {
+      "path": "previsit-p21r2/protocol212.json",
+      "sha256": "329a9c2d435deb575c287cd14ca5733f26736945928be11cbe6c36cc502c94ec",
+      "bytes": 1400,
+      "blob": "9d7543037ea106e2e06413e74dc0e8b34436a240"
+    },
+    {
+      "path": "previsit-p21r2/p212.cjs",
+      "sha256": "37b8ea7dc84e72ac6191c76f9264bf84be8720b54c0a852518d2fa41d563bdff",
+      "bytes": 18416,
+      "blob": "c4e3b4d43a0fdf578d2cd7709145950ef657bc63"
+    },
+    {
+      "path": "previsit-p21r2/p212r1.cjs",
+      "sha256": "ac720c7e23a43eca2a2c8fa165bf913643c949fd26e65a8b06d380e42e8539e8",
+      "bytes": 22907,
+      "blob": "6c08a715a1bfeef97cf208dd08708f5b8eba19ca"
+    },
+    {
+      "path": "previsit-p21r2/p212r2.cjs",
+      "sha256": "acbf65e68ad768525172614a5398cecb3fb9942e98754f431d0ba7f3f5828a16",
+      "bytes": 25686,
+      "blob": "4415186ac4076bce9d8addc735ba90dd2ab769bc"
+    },
+    {
+      "path": "previsit-p21r2/p212r3.cjs",
+      "sha256": "b8b0e3567246c5aa0cab68cafa5b93a4deba73b138ab3afc23faea00ede461e6",
+      "bytes": 26555,
+      "blob": "4933ef1914204cfe588d4bb72c1f1eaa20cf25b8"
+    },
+    {
+      "path": "previsit-p21r2/evidence212.json",
+      "sha256": "657b749ce3541e17ff5e2b7da783205cc8c56df3dd7caf9fb9fabcd5efb05327",
+      "bytes": 19183,
+      "blob": "141281c5a693b1474efed51502316e0a50c95eff"
+    },
+    {
+      "path": "previsit-p21r2/results212.json",
+      "sha256": "380d7615e0387f7f0c138970eb200310b79bfa611ac77d03f148b31c1ebf196c",
+      "bytes": 245578,
+      "blob": "8b500c0a5a39bdfe3ba9307aa3ee9df5241cbf4a"
+    },
+    {
+      "path": "previsit-p21r2/REPORT212.md",
+      "sha256": "769c3cb5d54eaaa455c26a569aea5d25e35aa66089c583ce6852ce05f440fb13",
+      "bytes": 3228,
+      "blob": "2272c8d31ac251ed6b3a372d949881baa76500f7"
+    },
+    {
+      "path": "previsit-p21r2/RESUME212.json",
+      "sha256": "abd830a95dc5c65c1b0b9ee448cb7c2a426c7064741842223f0fbba826fee5e9",
+      "bytes": 1104,
+      "blob": "8132f17bbb8b30b0b6f54d05fa005166da29a0d5"
+    },
+    {
+      "path": "previsit-p21r2/audit212.json",
+      "sha256": "6bd775a6ce8dd89e10d259c5bfc7df8f2284e2a511a465a3f8cac61103e0f525",
+      "bytes": 3962,
+      "blob": "6615c8ef34e0be60dcb6e9e2f27f19a5f1f79a52"
+    }
+  ],
+  "preSealReadback": "10/10 exact and SHA-256 matched",
+  "qualification": "Research artifacts sealed; test effectiveness PARTIAL. No P22, no mother write. R3 no new independent blind real chat.",
+  "finalReadback": "Must be performed at seal commit, not claimed here."
+}
