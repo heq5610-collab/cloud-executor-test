@@ -1,0 +1,253 @@
+{
+  "scope": "15 independent structured synthetic propositions, no real bank transaction or fraud outcome",
+  "precommit": "b7458e76f4dd4c1bc6410b93f6c116e63b21ef2b",
+  "candidate": "d857ae401adb4bbfbf8d0086a344edc0df71e756",
+  "preimageSha256": "cf4e695a3bc47006d829400a131963ae849dcddab6ee0a3100a39cea55f7d76a",
+  "preimageBytes": 9697,
+  "sha256Verified": true,
+  "agentPass": 15,
+  "parentIndependentRecompute": 15,
+  "results": [
+    {
+      "case": "J301",
+      "id": "p1",
+      "expected": "LINK_SUPPORTED",
+      "actual": "LINK_SUPPORTED",
+      "expectedReceipts": [
+        "r1"
+      ],
+      "actualReceipts": [
+        "r1"
+      ],
+      "match": true,
+      "inv": true,
+      "reason": "FULL_SCOPED_KEY_AND_COMPATIBLE_EXPLICIT_FIELDS",
+      "missing": [],
+      "conflicts": []
+    },
+    {
+      "case": "J302",
+      "id": "p1",
+      "expected": "NO_MATCH",
+      "actual": "NO_MATCH",
+      "expectedReceipts": [],
+      "actualReceipts": [],
+      "match": true,
+      "inv": true,
+      "reason": "NO_COMMON_FULL_SCOPED_KEY",
+      "missing": [],
+      "conflicts": []
+    },
+    {
+      "case": "J303",
+      "id": "p1",
+      "expected": "INSUFFICIENT",
+      "actual": "INSUFFICIENT",
+      "expectedReceipts": [],
+      "actualReceipts": [],
+      "match": true,
+      "inv": true,
+      "reason": "PROPOSITION_KEY_MISSING_OR_MASKED",
+      "missing": [],
+      "conflicts": []
+    },
+    {
+      "case": "J304",
+      "id": "p1",
+      "expected": "CONFLICT",
+      "actual": "CONFLICT",
+      "expectedReceipts": [
+        "r1"
+      ],
+      "actualReceipts": [
+        "r1"
+      ],
+      "match": true,
+      "inv": true,
+      "reason": "EXPLICIT_FIELD_MISMATCH",
+      "missing": [],
+      "conflicts": [
+        "amount"
+      ]
+    },
+    {
+      "case": "J305",
+      "id": "p1",
+      "expected": "CONFLICT",
+      "actual": "CONFLICT",
+      "expectedReceipts": [
+        "r1"
+      ],
+      "actualReceipts": [
+        "r1"
+      ],
+      "match": true,
+      "inv": true,
+      "reason": "EXPLICIT_FIELD_MISMATCH",
+      "missing": [],
+      "conflicts": [
+        "channel"
+      ]
+    },
+    {
+      "case": "J306",
+      "id": "p1",
+      "expected": "NO_MATCH",
+      "actual": "NO_MATCH",
+      "expectedReceipts": [],
+      "actualReceipts": [],
+      "match": true,
+      "inv": true,
+      "reason": "NO_COMMON_FULL_SCOPED_KEY",
+      "missing": [],
+      "conflicts": []
+    },
+    {
+      "case": "J307",
+      "id": "p1",
+      "expected": "INSUFFICIENT",
+      "actual": "INSUFFICIENT",
+      "expectedReceipts": [],
+      "actualReceipts": [],
+      "match": true,
+      "inv": true,
+      "reason": "ORIGINAL_ORDER_NOT_OWN_REFUND_ID",
+      "missing": [],
+      "conflicts": []
+    },
+    {
+      "case": "J308",
+      "id": "p1",
+      "expected": "LINK_SUPPORTED",
+      "actual": "LINK_SUPPORTED",
+      "expectedReceipts": [
+        "r1"
+      ],
+      "actualReceipts": [
+        "r1"
+      ],
+      "match": true,
+      "inv": true,
+      "reason": "FULL_SCOPED_KEY_AND_COMPATIBLE_EXPLICIT_FIELDS",
+      "missing": [],
+      "conflicts": []
+    },
+    {
+      "case": "J309",
+      "id": "p1",
+      "expected": "AMBIGUOUS",
+      "actual": "AMBIGUOUS",
+      "expectedReceipts": [
+        "r1",
+        "r2"
+      ],
+      "actualReceipts": [
+        "r1",
+        "r2"
+      ],
+      "match": true,
+      "inv": true,
+      "reason": "MULTIPLE_RECEIPTS_SAME_SCOPED_KEY",
+      "missing": [],
+      "conflicts": []
+    },
+    {
+      "case": "J310",
+      "id": "p1",
+      "expected": "CONFLICT",
+      "actual": "CONFLICT",
+      "expectedReceipts": [
+        "r1"
+      ],
+      "actualReceipts": [
+        "r1"
+      ],
+      "match": true,
+      "inv": true,
+      "reason": "EXPLICIT_FIELD_MISMATCH",
+      "missing": [],
+      "conflicts": [
+        "payer"
+      ]
+    },
+    {
+      "case": "J311",
+      "id": "p1",
+      "expected": "LINK_SUPPORTED",
+      "actual": "LINK_SUPPORTED",
+      "expectedReceipts": [
+        "r1"
+      ],
+      "actualReceipts": [
+        "r1"
+      ],
+      "match": true,
+      "inv": true,
+      "reason": "FULL_SCOPED_KEY_AND_COMPATIBLE_EXPLICIT_FIELDS",
+      "missing": [],
+      "conflicts": []
+    },
+    {
+      "case": "J311",
+      "id": "p2",
+      "expected": "LINK_SUPPORTED",
+      "actual": "LINK_SUPPORTED",
+      "expectedReceipts": [
+        "r2"
+      ],
+      "actualReceipts": [
+        "r2"
+      ],
+      "match": true,
+      "inv": true,
+      "reason": "FULL_SCOPED_KEY_AND_COMPATIBLE_EXPLICIT_FIELDS",
+      "missing": [],
+      "conflicts": []
+    },
+    {
+      "case": "J311",
+      "id": "p3",
+      "expected": "INSUFFICIENT",
+      "actual": "INSUFFICIENT",
+      "expectedReceipts": [],
+      "actualReceipts": [],
+      "match": true,
+      "inv": true,
+      "reason": "PROPOSITION_KEY_MISSING_OR_MASKED",
+      "missing": [],
+      "conflicts": []
+    },
+    {
+      "case": "J312",
+      "id": "p1",
+      "expected": "INSUFFICIENT",
+      "actual": "INSUFFICIENT",
+      "expectedReceipts": [
+        "r1"
+      ],
+      "actualReceipts": [
+        "r1"
+      ],
+      "match": true,
+      "inv": true,
+      "reason": "CRITICAL_FIELDS_MISSING",
+      "missing": [
+        "currency"
+      ],
+      "conflicts": []
+    },
+    {
+      "case": "J312",
+      "id": "p2",
+      "expected": "INSUFFICIENT",
+      "actual": "INSUFFICIENT",
+      "expectedReceipts": [],
+      "actualReceipts": [],
+      "match": true,
+      "inv": true,
+      "reason": "PROPOSITION_KEY_MISSING_OR_MASKED",
+      "missing": [],
+      "conflicts": []
+    }
+  ]
+}
