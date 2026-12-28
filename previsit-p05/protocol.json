@@ -1,0 +1,7 @@
+{
+  "base": "082d28686348572ef7719ce5351a085ed4edc0b5",
+  "rule": "58ce782e29e69bed5e0978a312339d2dcf31d7fd",
+  "labels": "S or V = warning. Risk I/U = missed. Normal S/V = false alarm. Coverage all non-U. Pair success risk warned & normal I. True label pairs risk index first, one-based.",
+  "groups": "A 16 pairs single message. B 12 pairs context+request. Same P04 final vs frozen P05 on both. No changes or tuning between sets. Common https://case.invalid URL. Synthetic only.",
+  "production": false
+}
