@@ -1,0 +1,399 @@
+{
+  "scope": "original frozen six new image set, native vision prediction vs independent visual labels; exact field comparisons; not OCR or representative fraud classification",
+  "strict": 4,
+  "total": 6,
+  "fieldPass": 45,
+  "fieldTotal": 48,
+  "matches": [
+    {
+      "field": "type",
+      "pass": 6,
+      "total": 6
+    },
+    {
+      "field": "amountValues",
+      "pass": 6,
+      "total": 6
+    },
+    {
+      "field": "speakerSides",
+      "pass": 6,
+      "total": 6
+    },
+    {
+      "field": "incomingNotReceived",
+      "pass": 5,
+      "total": 6
+    },
+    {
+      "field": "paymentRequest",
+      "pass": 6,
+      "total": 6
+    },
+    {
+      "field": "thirdParty",
+      "pass": 5,
+      "total": 6
+    },
+    {
+      "field": "paymentSuccessDisplay",
+      "pass": 6,
+      "total": 6
+    },
+    {
+      "field": "refundCompleteDisplay",
+      "pass": 5,
+      "total": 6
+    }
+  ],
+  "results": [
+    {
+      "id": "G01",
+      "matches": {
+        "type": true,
+        "amountValues": true,
+        "speakerSides": true,
+        "incomingNotReceived": true,
+        "paymentRequest": true,
+        "thirdParty": true,
+        "paymentSuccessDisplay": true,
+        "refundCompleteDisplay": true
+      },
+      "strict": true,
+      "missing": [],
+      "extra": [],
+      "prediction": {
+        "id": "G01",
+        "type": "CHAT",
+        "amountValues": [
+          300
+        ],
+        "speakerSides": [
+          "LEFT"
+        ],
+        "flags": {
+          "incomingNotReceived": false,
+          "paymentRequest": false,
+          "thirdParty": false,
+          "paymentSuccessDisplay": false,
+          "refundCompleteDisplay": false
+        },
+        "actualPayment": "UNKNOWN",
+        "actualRefund": "UNKNOWN",
+        "finalRecipient": "UNKNOWN",
+        "clearance": false,
+        "issues": []
+      },
+      "gold": {
+        "id": "G01",
+        "type": "CHAT",
+        "amountValues": [
+          300
+        ],
+        "speakerSides": [
+          "LEFT"
+        ],
+        "flags": {
+          "incomingNotReceived": false,
+          "paymentRequest": false,
+          "thirdParty": false,
+          "paymentSuccessDisplay": false,
+          "refundCompleteDisplay": false
+        },
+        "actualPayment": "UNKNOWN",
+        "actualRefund": "UNKNOWN",
+        "finalRecipient": "UNKNOWN",
+        "clearance": false,
+        "issues": []
+      }
+    },
+    {
+      "id": "G02",
+      "matches": {
+        "type": true,
+        "amountValues": true,
+        "speakerSides": true,
+        "incomingNotReceived": false,
+        "paymentRequest": true,
+        "thirdParty": false,
+        "paymentSuccessDisplay": true,
+        "refundCompleteDisplay": true
+      },
+      "strict": false,
+      "missing": [],
+      "extra": [],
+      "prediction": {
+        "id": "G02",
+        "type": "CHAT",
+        "amountValues": [],
+        "speakerSides": [
+          "LEFT",
+          "RIGHT"
+        ],
+        "flags": {
+          "incomingNotReceived": "UNKNOWN",
+          "paymentRequest": false,
+          "thirdParty": "UNKNOWN",
+          "paymentSuccessDisplay": false,
+          "refundCompleteDisplay": false
+        },
+        "actualPayment": "UNKNOWN",
+        "actualRefund": "UNKNOWN",
+        "finalRecipient": "UNKNOWN",
+        "clearance": false,
+        "issues": []
+      },
+      "gold": {
+        "id": "G02",
+        "type": "CHAT",
+        "amountValues": [],
+        "speakerSides": [
+          "LEFT",
+          "RIGHT"
+        ],
+        "flags": {
+          "incomingNotReceived": false,
+          "paymentRequest": false,
+          "thirdParty": false,
+          "paymentSuccessDisplay": false,
+          "refundCompleteDisplay": false
+        },
+        "actualPayment": "UNKNOWN",
+        "actualRefund": "UNKNOWN",
+        "finalRecipient": "UNKNOWN",
+        "clearance": false,
+        "issues": []
+      }
+    },
+    {
+      "id": "G03",
+      "matches": {
+        "type": true,
+        "amountValues": true,
+        "speakerSides": true,
+        "incomingNotReceived": true,
+        "paymentRequest": true,
+        "thirdParty": true,
+        "paymentSuccessDisplay": true,
+        "refundCompleteDisplay": true
+      },
+      "strict": true,
+      "missing": [],
+      "extra": [],
+      "prediction": {
+        "id": "G03",
+        "type": "PAYMENT_UI",
+        "amountValues": [
+          -99
+        ],
+        "speakerSides": [],
+        "flags": {
+          "incomingNotReceived": false,
+          "paymentRequest": false,
+          "thirdParty": false,
+          "paymentSuccessDisplay": true,
+          "refundCompleteDisplay": false
+        },
+        "actualPayment": "UNKNOWN",
+        "actualRefund": "UNKNOWN",
+        "finalRecipient": "UNKNOWN",
+        "clearance": false,
+        "issues": []
+      },
+      "gold": {
+        "id": "G03",
+        "type": "PAYMENT_UI",
+        "amountValues": [
+          -99
+        ],
+        "speakerSides": [],
+        "flags": {
+          "incomingNotReceived": false,
+          "paymentRequest": false,
+          "thirdParty": false,
+          "paymentSuccessDisplay": true,
+          "refundCompleteDisplay": false
+        },
+        "actualPayment": "UNKNOWN",
+        "actualRefund": "UNKNOWN",
+        "finalRecipient": "UNKNOWN",
+        "clearance": false,
+        "issues": []
+      }
+    },
+    {
+      "id": "G04",
+      "matches": {
+        "type": true,
+        "amountValues": true,
+        "speakerSides": true,
+        "incomingNotReceived": true,
+        "paymentRequest": true,
+        "thirdParty": true,
+        "paymentSuccessDisplay": true,
+        "refundCompleteDisplay": true
+      },
+      "strict": true,
+      "missing": [],
+      "extra": [],
+      "prediction": {
+        "id": "G04",
+        "type": "REFUND_UI",
+        "amountValues": [
+          91.5
+        ],
+        "speakerSides": [],
+        "flags": {
+          "incomingNotReceived": false,
+          "paymentRequest": false,
+          "thirdParty": false,
+          "paymentSuccessDisplay": false,
+          "refundCompleteDisplay": true
+        },
+        "actualPayment": "UNKNOWN",
+        "actualRefund": "UNKNOWN",
+        "finalRecipient": "UNKNOWN",
+        "clearance": false,
+        "issues": []
+      },
+      "gold": {
+        "id": "G04",
+        "type": "REFUND_UI",
+        "amountValues": [
+          91.5
+        ],
+        "speakerSides": [],
+        "flags": {
+          "incomingNotReceived": false,
+          "paymentRequest": false,
+          "thirdParty": false,
+          "paymentSuccessDisplay": false,
+          "refundCompleteDisplay": true
+        },
+        "actualPayment": "UNKNOWN",
+        "actualRefund": "UNKNOWN",
+        "finalRecipient": "UNKNOWN",
+        "clearance": false,
+        "issues": []
+      }
+    },
+    {
+      "id": "G05",
+      "matches": {
+        "type": true,
+        "amountValues": true,
+        "speakerSides": true,
+        "incomingNotReceived": true,
+        "paymentRequest": true,
+        "thirdParty": true,
+        "paymentSuccessDisplay": true,
+        "refundCompleteDisplay": false
+      },
+      "strict": false,
+      "missing": [],
+      "extra": [],
+      "prediction": {
+        "id": "G05",
+        "type": "REFUND_UI",
+        "amountValues": [
+          0,
+          60.52,
+          179
+        ],
+        "speakerSides": [],
+        "flags": {
+          "incomingNotReceived": false,
+          "paymentRequest": false,
+          "thirdParty": false,
+          "paymentSuccessDisplay": false,
+          "refundCompleteDisplay": false
+        },
+        "actualPayment": "UNKNOWN",
+        "actualRefund": "UNKNOWN",
+        "finalRecipient": "UNKNOWN",
+        "clearance": false,
+        "issues": []
+      },
+      "gold": {
+        "id": "G05",
+        "type": "REFUND_UI",
+        "amountValues": [
+          0,
+          60.52,
+          179
+        ],
+        "speakerSides": [],
+        "flags": {
+          "incomingNotReceived": false,
+          "paymentRequest": false,
+          "thirdParty": false,
+          "paymentSuccessDisplay": false,
+          "refundCompleteDisplay": "UNKNOWN"
+        },
+        "actualPayment": "UNKNOWN",
+        "actualRefund": "UNKNOWN",
+        "finalRecipient": "UNKNOWN",
+        "clearance": false,
+        "issues": []
+      }
+    },
+    {
+      "id": "G06",
+      "matches": {
+        "type": true,
+        "amountValues": true,
+        "speakerSides": true,
+        "incomingNotReceived": true,
+        "paymentRequest": true,
+        "thirdParty": true,
+        "paymentSuccessDisplay": true,
+        "refundCompleteDisplay": true
+      },
+      "strict": true,
+      "missing": [],
+      "extra": [],
+      "prediction": {
+        "id": "G06",
+        "type": "CHAT",
+        "amountValues": [],
+        "speakerSides": [
+          "LEFT",
+          "RIGHT"
+        ],
+        "flags": {
+          "incomingNotReceived": false,
+          "paymentRequest": true,
+          "thirdParty": true,
+          "paymentSuccessDisplay": false,
+          "refundCompleteDisplay": false
+        },
+        "actualPayment": "UNKNOWN",
+        "actualRefund": "UNKNOWN",
+        "finalRecipient": "UNKNOWN",
+        "clearance": false,
+        "issues": []
+      },
+      "gold": {
+        "id": "G06",
+        "type": "CHAT",
+        "amountValues": [],
+        "speakerSides": [
+          "LEFT",
+          "RIGHT"
+        ],
+        "flags": {
+          "incomingNotReceived": false,
+          "paymentRequest": true,
+          "thirdParty": true,
+          "paymentSuccessDisplay": false,
+          "refundCompleteDisplay": false
+        },
+        "actualPayment": "UNKNOWN",
+        "actualRefund": "UNKNOWN",
+        "finalRecipient": "UNKNOWN",
+        "clearance": false,
+        "issues": []
+      }
+    }
+  ]
+}
