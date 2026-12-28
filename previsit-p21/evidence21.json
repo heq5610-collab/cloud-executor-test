@@ -1,0 +1,213 @@
+{
+  "scope": "P21 incremental real-data evidence, no private source assets, exact private text, identifiers or file IDs saved to repository.",
+  "date": "2026-12-28",
+  "base": "previsit-p20/evidence20.json",
+  "counts": {
+    "realRecruitingImageNativeReads": 4,
+    "libraryIndexOcrStructured": 4,
+    "privateOriginalPixelVerified": 0,
+    "confirmedSweetPrivateChats": 0,
+    "targetRecording": 0,
+    "actualExtractedFrames": 0,
+    "actualListenedSeconds": 0,
+    "realPaymentVerified": 0,
+    "publicPaymentIllustrationVisuallyRead": 1,
+    "normalOfficialHelpNew": 10
+  },
+  "realScreenshotIndex": {
+    "scope": "Recruitment chat screenshot candidate comparisons; not identified as fraud, not verified normal negative samples. Native Library image read 4/4 returned image_asset_pointer but no image pixel block; index Caption/Summary/OCR used, noisy native OCR not independently checked. Derived anonymous categorical fields, not raw transcript or truth labels.",
+    "rows": [
+      {
+        "id": "R01",
+        "speakerRoles": [
+          "job applicant",
+          "recruiter (self-claimed)"
+        ],
+        "denialObject": "job qualification",
+        "transactionCondition": "employment eligibility response",
+        "paymentCondition": "not observed in index",
+        "direction": "UNKNOWN",
+        "privateBenefit": "not observed",
+        "merchant": "UNKNOWN"
+      },
+      {
+        "id": "R02",
+        "speakerRoles": [
+          "job applicant",
+          "recruiter (self-claimed)"
+        ],
+        "denialObject": "onboarding fee",
+        "transactionCondition": "recruiting arrangement",
+        "paymentCondition": "claim onboarding fee waived; rental/deposit/wage withholding not proven waived",
+        "direction": "UNKNOWN",
+        "privateBenefit": "not observed",
+        "merchant": "UNKNOWN"
+      },
+      {
+        "id": "R03",
+        "speakerRoles": [
+          "job applicant",
+          "recruiter (self-claimed)"
+        ],
+        "denialObject": "UNKNOWN",
+        "transactionCondition": "other contact channel before disclosing job information",
+        "paymentCondition": "no payment condition in indexed text; information exchange not financial gate",
+        "direction": "UNKNOWN",
+        "privateBenefit": "not observed",
+        "merchant": "UNKNOWN"
+      },
+      {
+        "id": "R04",
+        "speakerRoles": [
+          "job applicant",
+          "recruiter (self-claimed)"
+        ],
+        "denialObject": "recruitment fee scope insufficiently segmented",
+        "transactionCondition": "labour remuneration, not private relationship",
+        "paymentCondition": "claimed no fee; exact scope not proven",
+        "direction": "UNKNOWN",
+        "privateBenefit": "not observed",
+        "merchant": "UNKNOWN",
+        "conflict": "source summary and OCR disagree on work arrangement timing; UNKNOWN"
+      }
+    ]
+  },
+  "recordingRecovery": {
+    "searched": "six generic Library recording metadata; one Q01 excluded, five unconfirmed; 33+ prior repository reports/receipts, Pack64 R2-R10 synthetic/video transport references did not match.",
+    "decision": "No verified project recording, no pixel/frame/voice claim. Video tool bootstrap available, no confirmed input; do not open unrelated projects. Need precise Library file name or user-provided redacted original."
+  },
+  "normalSources": [
+    {
+      "id": "N21-01",
+      "source": "https://www.help.tinder.com/hc/zh-cn/articles/115004647686-Tinder-%E6%A6%82%E8%BF%B0",
+      "date": "2026-10-22",
+      "text": "我们的免费版支持你在平台上配对、聊天和交友。",
+      "context": "公开平台功能说明，非特定人答复承诺。"
+    },
+    {
+      "id": "N21-02",
+      "source": "https://support.bumble.com/hc/zh-cn/articles/32668790872733-%E4%BA%86%E8%A7%A3Bumble%E7%9A%84%E4%BB%98%E8%B4%B9%E5%8A%9F%E8%83%BD%E5%92%8C%E8%AE%A2%E9%98%85%E8%AE%A1%E5%88%92",
+      "date": "2026-08-29",
+      "text": "使用付费功能完全由您决定。即使不使用付费功能，您也可以获得优质的Bumble体验。",
+      "context": "可选功能，不是特定私人关系保证。"
+    },
+    {
+      "id": "N21-03",
+      "source": "https://www.help.tinder.com/hc/zh-cn/articles/115004487406-Tinder-%E8%AE%A2%E9%98%85",
+      "date": "2026-12-15",
+      "text": "每周订阅无法领取每月免费 Boost。",
+      "context": "产品权益限定。"
+    },
+    {
+      "id": "N21-04",
+      "source": "https://support.discord.com/hc/zh-tw/articles/360042410272-Nitro-%E5%85%8D%E8%B2%BB%E8%A9%A6%E7%94%A8%E5%84%AA%E6%83%A0%E5%B8%B8%E8%A6%8B%E5%95%8F%E9%A1%8C",
+      "date": "2026-06-12",
+      "text": "選擇取消後，您仍能繼續使用至完成試用期限，而我們不會在續訂日期向您收取費用。",
+      "context": "初始试用，额外购买可独立续订。"
+    },
+    {
+      "id": "N21-05",
+      "source": "https://support.discord.com/hc/zh-tw/articles/360020877112-Nitro-%E7%A6%AE%E7%89%A9%E8%B4%88%E4%BA%88",
+      "date": "2026-12-14",
+      "text": "您在結帳時支付第一筆禮物，只有在好友接受禮物之後，才會開始收取定期費用。",
+      "context": "赠礼订阅实验功能，平台订阅权益。"
+    },
+    {
+      "id": "N21-06",
+      "source": "https://support.google.com/youtube/answer/6304294?co=GENIE.Platform%3DDesktop&hl=zh-Hans",
+      "date": "UNKNOWN",
+      "text": "您只要按月付费即可加入创作者的频道会员计划。",
+      "context": "会员权益。"
+    },
+    {
+      "id": "N21-07",
+      "source": "https://support.google.com/youtube/answer/12016111?hl=zh-Hans",
+      "date": "UNKNOWN",
+      "text": "取消后，您无需再支付相关费用。在您的结算周期结束前，您仍然可以继续享受福利。",
+      "context": "取消频道会员后的剩余服务周期。"
+    },
+    {
+      "id": "N21-08",
+      "source": "https://help.x.com/en/using-x/subscriptions",
+      "date": "UNKNOWN",
+      "text": "Creators on 𝕏 can opt to allow messages from their subscribers, however this feature is off by default",
+      "derived": "创作者可选择允许订阅者发消息；此功能默认关闭。",
+      "context": "产品私信功能。不是私人交往保证。派生译文单列。"
+    },
+    {
+      "id": "N21-09",
+      "source": "https://slack.com/intl/zh-cn/help/articles/27204752526611-%E5%85%8D%E8%B4%B9%E7%89%88-Slack-%E7%9A%84%E5%8A%9F%E8%83%BD%E9%99%90%E5%88%B6",
+      "date": "UNKNOWN",
+      "text": "从付费套餐降级后，你将只能通过私信进行一对一的交流。",
+      "context": "群抱团功能限制，非所有聊天、私人关系。"
+    },
+    {
+      "id": "N21-10",
+      "source": "https://support.zoom.com/hc/zh/article?id=zm_kb&sysparm_article=KB0061220",
+      "date": "UNKNOWN",
+      "text": "如果您需要召开超过 40 分钟的会议，您的账户所有人或管理员必须为您分配一个付费许可证。",
+      "context": "会议时长及许可，分配者不必是付款者。"
+    }
+  ],
+  "publicPaymentExample": {
+    "source": "https://jxjyyjyc.cukm.edu.cn/rootfiles/2025/01/10/1736829426414053-1736829436235456.pdf",
+    "page": 5,
+    "method": "independent agent + parent visual PDF screenshot",
+    "observed": "official manual illustration: displayState payment success, education expenses, merchant 昆明传媒学院; acquirer 财付通支付科技有限公司; channel 零钱; amount/time/order masked.",
+    "verifiedActualPayment": "UNKNOWN",
+    "scope": "Not verified live payment or Sweet app, no OCR or order matching. The illustration is not counted as true private chat."
+  },
+  "entityDelta": [
+    {
+      "id": "E21-01",
+      "source": "https://tousu.sina.com.cn/?oid=5_htlm",
+      "capture": "2026-12-09 indexed list",
+      "claim": "consumer reported 2026-12-05 60 yuan coin recharge for 甜甜派对; complaint object 宿迁齐悦",
+      "grade": "C_INDEX_CONSUMER_ACCOUNT",
+      "limit": "no complaint detail ID, order, payment merchant or contract; no independently verified transaction; prior P18-P20 ledgers checked, full older dedup not complete."
+    }
+  ],
+  "paymentMethodsEvidence": [
+    {
+      "url": "https://pay.wechatpay.cn/doc/v3/partner/4013080599",
+      "fact": "official merchant and special merchant/child merchant fields separate; payment platform order number vs merchant order number.",
+      "limit": "not specific to Sweet; not actual merchant verification."
+    },
+    {
+      "url": "https://cschannel.alipay.com/mobile/helpDetail.htm?help_id=201602058759",
+      "fact": "official consumer help shows transaction number in account bill detail.",
+      "limit": "no access to user account or payment data."
+    }
+  ],
+  "entities": [
+    {
+      "name": "宿迁齐悦网络科技有限公司",
+      "actualPaymentMerchant": "UNKNOWN",
+      "contractParty": "UNKNOWN",
+      "finalFundsRecipient": "UNKNOWN",
+      "officialHistory": "UNKNOWN"
+    },
+    {
+      "name": "宿迁时讯网络科技有限公司",
+      "actualPaymentMerchant": "UNKNOWN",
+      "contractParty": "UNKNOWN",
+      "finalFundsRecipient": "UNKNOWN",
+      "officialHistory": "UNKNOWN"
+    },
+    {
+      "name": "源飞网络科技（广州）有限公司",
+      "actualPaymentMerchant": "UNKNOWN",
+      "contractParty": "UNKNOWN",
+      "finalFundsRecipient": "UNKNOWN",
+      "officialHistory": "UNKNOWN"
+    },
+    {
+      "name": "宿迁泽迈科技有限公司",
+      "actualPaymentMerchant": "UNKNOWN",
+      "contractParty": "UNKNOWN",
+      "finalFundsRecipient": "UNKNOWN",
+      "officialHistory": "UNKNOWN"
+    }
+  ],
+  "restrictions": "No target site, apps, contacts, payment, scanning, private screenshots or receipts in repository; no chargeable service called."
+}
