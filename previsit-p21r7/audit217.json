@@ -1,0 +1,64 @@
+{
+  "stage": "P21.7",
+  "base": {
+    "sha": "b6e42f0e3ce6da03e582c33e4823e8643e0fb29d",
+    "sealSHA256": "2e5c406c2325b0ac5b86a38358afdab29986fcb5a9019272833e848fc9330e95",
+    "verified": 16,
+    "total": 16
+  },
+  "chronology": {
+    "protocol": "8dd8a6bfed5cd9779f9c8d9d4f8c5787528d4367",
+    "scorerFrozen": "bfa217faed35c63608f75e9fc63df1dcb95c6aac",
+    "goldCommitment": "571d5b65f90499357440d508fee3e0d4f2cd9dd4",
+    "predictionsFrozen": "902d8fe80d93ba1d889e39b29c077e5b84ef1363",
+    "goldReveal": "ba1b5993b672da61b1c67fcbc718f7ae5a185ce8",
+    "strictResults": "8ecd60f642f3977615262da0babaa942119a8bfe",
+    "R1": "2d3b89f85926829415db4c9d30c2ff86fa02070b",
+    "R1targeted": "bff82d5575b18185bf4a6b1cbb7837717b5e2a17",
+    "visibility": "14585d7512a19bc06197cd33c1ffcd210dcb71fb"
+  },
+  "gold": {
+    "bytes": 2822,
+    "sha256": "dc0d9efa61f77803489f28fdff28aefdb07f6e24324b4ff7fadfe24a336ccaaa",
+    "exactMatch": true,
+    "annotatorIndependent": true,
+    "sealedSourceCount": 5,
+    "images": 6
+  },
+  "originalVisual": {
+    "strictPass": 4,
+    "total": 6,
+    "fieldPass": 45,
+    "fieldTotal": 48,
+    "includingInvariantsPass": 63,
+    "includingInvariantsTotal": 66,
+    "invariantsUnknownPass": 18,
+    "invariantsUnknownTotal": 18,
+    "amountSets": 6,
+    "imageType": 6,
+    "speakerSides": 6,
+    "flagsPass": 27,
+    "flagsTotal": 30,
+    "unknownPredictionCount": 2,
+    "unknownGoldCount": 1,
+    "wrongFalseWhenUnknown": 1,
+    "unknownWhenGoldFalse": 2,
+    "independentReadbackAgree": true,
+    "independentPredictionBlob": "f5ca7bc9e2c5157ca31ba0f1f41c234925ec9502",
+    "notAFraudBenchmark": true,
+    "failed": [
+      "G02 incomingNotReceived false vs UNKNOWN",
+      "G02 thirdParty false vs UNKNOWN",
+      "G05 refundCompleteDisplay UNKNOWN vs false"
+    ]
+  },
+  "engineering": {
+    "localInitial": "4/4 nonblind",
+    "independentInitial": "1/5 new development counterexamples",
+    "R1": "4/4 original failed targeted groups; 1/1 added malformed gold rejection; independent agree; no previous successful cases or visual re-score",
+    "R1blob": "ae3076a1b4a24a835f1fd67330a1aaa052c0bef4",
+    "visibility": "5/5 local inputs: 3 revealed-field development and 2 synthetic guard checks, manual scope labels, not fresh visual tests"
+  },
+  "dedup": "P21.6 S2 and images31/32 exact prior duplicates; upper bound 5 new docs/18 new images in P21.6 against checked prior records, not invalidate all other work",
+  "safety": "No mother, phone entry, automation or other project changed; no external API fees, no suspect site visit, no private artifact copied; no P22."
+}
