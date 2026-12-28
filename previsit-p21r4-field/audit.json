@@ -1,0 +1,55 @@
+{
+  "date": "2026-12-29",
+  "independent_review": {
+    "field": "独立子体复核9图及转写，确认线程区分、非统一币价、互关免费差异、ASR无说话者分离、付款状态未知",
+    "public": "独立子体检索港交所草稿、应用商店、两投诉原页；主体另作实际回读。公共资料与现场证据分层。历史许可主体回读失败，不纳入确认。"
+  },
+  "checks": [
+    {
+      "id": "photo_count",
+      "pass": true
+    },
+    {
+      "id": "threads_kept_separate",
+      "pass": true
+    },
+    {
+      "id": "yidui_nominal_fee",
+      "pass": true
+    },
+    {
+      "id": "first_offer_not_universal",
+      "pass": true
+    },
+    {
+      "id": "moyue_actual_fee_unknown",
+      "pass": true
+    },
+    {
+      "id": "audio_amount_not_merged",
+      "pass": true
+    },
+    {
+      "id": "financial_status_unknown",
+      "pass": true
+    },
+    {
+      "id": "no_causal_claim",
+      "pass": true
+    },
+    {
+      "id": "complaint_sum_and_conflict",
+      "pass": true
+    },
+    {
+      "id": "no_audio_original_claim",
+      "pass": true
+    },
+    {
+      "id": "sha256_vectors",
+      "pass": true
+    }
+  ],
+  "validation": "证据结构一致性检查；非盲测、非模型准确率；7条结构化片段不等于7个独立案例。未重新运行既有通过项目。",
+  "limits": "原图字节、音频原件、真实支付凭证及实际商户未核验；未新增自动分类器或正式正常业务样本，反例仅研究约束。"
+}
