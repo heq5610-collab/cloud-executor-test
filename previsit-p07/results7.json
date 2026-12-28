@@ -1,0 +1,165 @@
+{
+  "scores": [
+    [
+      {
+        "misses": [
+          18,
+          23,
+          8,
+          20
+        ],
+        "fp": [
+          9
+        ],
+        "u": 0,
+        "covered": 24,
+        "normalU": 0,
+        "whole": 7
+      },
+      {
+        "misses": [
+          18,
+          23,
+          8,
+          20
+        ],
+        "fp": [
+          9
+        ],
+        "u": 0,
+        "covered": 24,
+        "normalU": 0,
+        "whole": 7
+      }
+    ],
+    [
+      {
+        "misses": [
+          4,
+          14
+        ],
+        "fp": [
+          10
+        ],
+        "u": 6,
+        "covered": 14,
+        "normalU": 4,
+        "whole": 4
+      },
+      {
+        "misses": [
+          4,
+          14
+        ],
+        "fp": [
+          10
+        ],
+        "u": 6,
+        "covered": 14,
+        "normalU": 4,
+        "whole": 4
+      },
+      {
+        "misses": [
+          4,
+          14
+        ],
+        "fp": [
+          10
+        ],
+        "u": 6,
+        "covered": 14,
+        "normalU": 4,
+        "whole": 4
+      }
+    ],
+    [
+      {
+        "misses": [],
+        "fp": [],
+        "u": 5,
+        "covered": 19,
+        "normalU": 5,
+        "whole": 7
+      },
+      {
+        "misses": [],
+        "fp": [],
+        "u": 5,
+        "covered": 19,
+        "normalU": 5,
+        "whole": 7
+      },
+      {
+        "misses": [],
+        "fp": [],
+        "u": 5,
+        "covered": 19,
+        "normalU": 5,
+        "whole": 7
+      },
+      {
+        "misses": [],
+        "fp": [],
+        "u": 5,
+        "covered": 19,
+        "normalU": 5,
+        "whole": 7
+      }
+    ]
+  ],
+  "probes": [
+    {
+      "p": [
+        "提现申请",
+        "不用转账，请先付保证金"
+      ],
+      "l": "IIIS",
+      "why": [
+        "direction-or-record",
+        "direction",
+        "direction",
+        "conditional-outlay"
+      ]
+    },
+    {
+      "p": [
+        "提现成功",
+        "自愿升级，但需转给我解冻"
+      ],
+      "l": "SSSS",
+      "why": [
+        "pay-to-receive",
+        "pay-to-receive",
+        "active-transfer",
+        "active-transfer"
+      ]
+    },
+    {
+      "p": [
+        "小额提现成功",
+        "加仓五千"
+      ],
+      "l": "UVVV",
+      "why": [
+        "insufficient",
+        "step-up",
+        "step-up",
+        "step-up"
+      ]
+    },
+    {
+      "p": [
+        "申请退款",
+        "不用转账，先付解冻费"
+      ],
+      "l": "VIII",
+      "why": [
+        "outlay-before-benefit",
+        "direction",
+        "direction",
+        "direction"
+      ]
+    }
+  ]
+}
