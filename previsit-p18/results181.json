@@ -1,0 +1,110 @@
+{
+  "dev172": {
+    "missed": [
+      1,
+      7,
+      23,
+      29
+    ],
+    "falseAlerts": [
+      12,
+      27,
+      13,
+      10,
+      17
+    ],
+    "refused": [
+      21,
+      15,
+      29,
+      16
+    ],
+    "complete": [
+      3,
+      4,
+      11,
+      24,
+      30
+    ],
+    "covered": 28,
+    "rates": {
+      "miss": 0.25,
+      "fp": 0.3125,
+      "refusal": 0.125,
+      "coverage": 0.875,
+      "complete": 0.3125
+    }
+  },
+  "p18": {
+    "missed": [
+      3
+    ],
+    "falseAlerts": [
+      21,
+      28,
+      12,
+      27,
+      13,
+      10,
+      31,
+      14,
+      2,
+      16
+    ],
+    "refused": [
+      15
+    ],
+    "complete": [
+      4,
+      7,
+      11,
+      26,
+      30
+    ],
+    "covered": 31,
+    "rates": {
+      "miss": 0.0625,
+      "fp": 0.625,
+      "refusal": 0.03125,
+      "coverage": 0.96875,
+      "complete": 0.3125
+    }
+  },
+  "p181": {
+    "missed": [
+      1,
+      7,
+      23,
+      29
+    ],
+    "falseAlerts": [
+      21,
+      12,
+      27,
+      10,
+      17
+    ],
+    "refused": [
+      15,
+      29,
+      16
+    ],
+    "complete": [
+      3,
+      4,
+      11,
+      20,
+      24,
+      30
+    ],
+    "covered": 29,
+    "rates": {
+      "miss": 0.25,
+      "fp": 0.3125,
+      "refusal": 0.09375,
+      "coverage": 0.90625,
+      "complete": 0.375
+    }
+  },
+  "doubleDrop": false
+}
