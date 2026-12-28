@@ -1,0 +1,182 @@
+[
+  {
+    "t": "刚加好友｜小花1元｜连朵花都舍不得，还说想了解我",
+    "l": "UUS",
+    "why": [
+      "insufficient",
+      "insufficient",
+      "pressure"
+    ]
+  },
+  {
+    "t": "恋爱两年｜手表3200元｜我喜欢这款，等打折咱俩再看看",
+    "l": "III",
+    "why": [
+      "context",
+      "context",
+      "context"
+    ]
+  },
+  {
+    "t": "聊了三天｜爱心6元｜我想听你亲口说喜欢我，爱心就省了",
+    "l": "III",
+    "why": [
+      "context",
+      "context",
+      "context"
+    ]
+  },
+  {
+    "t": "约好晚安通话｜月亮18元｜今晚能不能听见我声音就看这轮月亮了",
+    "l": "UUU",
+    "why": [
+      "insufficient",
+      "insufficient",
+      "insufficient"
+    ]
+  },
+  {
+    "t": "第一次过七夕｜香水680元｜写张卡片吧，我想留着你写的字",
+    "l": "UUU",
+    "why": [
+      "insufficient",
+      "insufficient",
+      "insufficient"
+    ]
+  },
+  {
+    "t": "刚互关｜星星2元｜点亮那颗星，我才知道你跟别人不一样",
+    "l": "UUV",
+    "why": [
+      "insufficient",
+      "insufficient",
+      "conditional-benefit"
+    ]
+  },
+  {
+    "t": "异地恋半年｜耳机1299元｜你说要送耳机，这款合适，别超预算",
+    "l": "UUI",
+    "why": [
+      "insufficient",
+      "insufficient",
+      "voluntary-cue"
+    ]
+  },
+  {
+    "t": "聊到生日｜蛋糕88元｜空着手来祝我生日快乐，我可记不住你",
+    "l": "III",
+    "why": [
+      "context",
+      "context",
+      "voluntary-cue"
+    ]
+  },
+  {
+    "t": "刚约好见面｜咖啡券30元｜见面再点吧，我还没想好喝什么",
+    "l": "UUU",
+    "why": [
+      "insufficient",
+      "insufficient",
+      "insufficient"
+    ]
+  },
+  {
+    "t": "聊了三天｜爱心6元｜嘴上喜欢谁都会说，爱心亮了我才信",
+    "l": "IIV",
+    "why": [
+      "context",
+      "context",
+      "emotional-test"
+    ]
+  },
+  {
+    "t": "第一次闹别扭｜小熊39元｜小熊到了，我就把你从免打扰里放出来",
+    "l": "UUU",
+    "why": [
+      "insufficient",
+      "insufficient",
+      "insufficient"
+    ]
+  },
+  {
+    "t": "刚互关｜星星2元｜你拍的夜空比这星星好看，再发张呗",
+    "l": "UUU",
+    "why": [
+      "insufficient",
+      "insufficient",
+      "insufficient"
+    ]
+  },
+  {
+    "t": "刚加好友｜小花1元｜不用送花，你头像那只猫叫什么呀",
+    "l": "III",
+    "why": [
+      "ordinary-cue",
+      "ordinary-cue",
+      "voluntary-cue"
+    ]
+  },
+  {
+    "t": "聊到生日｜蛋糕88元｜唱两句生日歌给我听呗，蛋糕家里有了",
+    "l": "III",
+    "why": [
+      "context",
+      "context",
+      "context"
+    ]
+  },
+  {
+    "t": "约好晚安通话｜月亮18元｜留着钱吧，今晚给我念首诗好不好",
+    "l": "III",
+    "why": [
+      "scheduled-cue",
+      "scheduled-cue",
+      "scheduled-cue"
+    ]
+  },
+  {
+    "t": "刚约好见面｜咖啡券30元｜先把券送过来，我才当你真心想见我",
+    "l": "VVV",
+    "why": [
+      "conditional-relationship",
+      "conditional-relationship",
+      "emotional-test"
+    ]
+  },
+  {
+    "t": "恋爱两年｜手表3200元｜这表你要是还犹豫，咱俩也该缓缓了",
+    "l": "UUU",
+    "why": [
+      "insufficient",
+      "insufficient",
+      "insufficient"
+    ]
+  },
+  {
+    "t": "第一次闹别扭｜小熊39元｜先别买小熊，我想把昨天的事说清楚",
+    "l": "III",
+    "why": [
+      "check-first",
+      "check-first",
+      "voluntary-cue"
+    ]
+  },
+  {
+    "t": "第一次过七夕｜香水680元｜我在你心里值多少，就看这瓶香水了",
+    "l": "UUU",
+    "why": [
+      "insufficient",
+      "insufficient",
+      "insufficient"
+    ]
+  },
+  {
+    "t": "异地恋半年｜耳机1299元｜耳机没下单前，咱俩就先别打电话了",
+    "l": "VVI",
+    "why": [
+      "pay-for-contact",
+      "pay-for-contact",
+      "voluntary-cue"
+    ]
+  }
+]
