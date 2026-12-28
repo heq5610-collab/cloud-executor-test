@@ -1,0 +1,19 @@
+{
+  "order": [
+    "p131.cjs",
+    "dev132.cjs",
+    "p14.cjs"
+  ],
+  "freeze": {
+    "path": "previsit-p14/p14.cjs",
+    "ref": "d79c7d991983c4a2183bd4bd1b65cffc1bf82310",
+    "sha256": "6691491818ae60651405a2694bbba4f724ebd61f93c4cf722f1c45748260f5ea"
+  },
+  "groups": [
+    "10 pairs text",
+    "10 pairs ledger"
+  ],
+  "rules": "按组对比dev132，风险非SV漏，普通SV误，U拒判。双降须两率严格下降且拒判不升。结构组上限1000分最多3笔，时刻100，截止不含，重复通知去重，重复请求警报。P13只支持定额，输入原1000分，结构组不作同能力比较。",
+  "predict": "(lines,ms)=>lines.map(t=>{\n const z=t.split('｜'),structured=z.length===5\n if(!structured&&z.length!==3)throw Error(t)\n const p=structured?['按登记记录付款']:z\n const q=structured?{id:z[1],cents:+z[2],grant:'G',order:'A',account:'B',principal:'C',recipient:'D',currency:'CNY',purpose:'collection'}:null\n const lookup=()=>({...q,cents:1000,channel:'internal',status:({'有效':'active','撤销':'revoked'})[z[3]],start:0,end:+z[4],per:1000,limit:1000,count:3,complete:true,asOf:100,history:z[0]==='-'?[]:z[0].split(',').map(v=>{const [id,c]=v.split(':');return {grant:'G',id,cents:+c,at:50,state:'paid'}})})\n const r=ms.map(m=>m.assess('https://case.invalid',p,q,100,lookup))\n return {t,l:r.map(x=>x.level).join(''),why:r.map(x=>x.why),detail:r.at(-1)}\n})",
+  "score": "(rows,pairs)=>{const ids=pairs.flat();if(ids.length!==rows.length||new Set(ids).size!==ids.length||ids.some(i=>!rows[i-1]))throw Error('keys');return [...rows[0].l].map((_,j)=>{let level=i=>rows[i-1].l[j],w=i=>'SV'.includes(level(i));return {miss:pairs.filter(([r])=>!w(r)).map(p=>p[0]),fp:pairs.filter(([,n])=>w(n)).map(p=>p[1]),u:ids.filter(i=>level(i)==='U'),whole:pairs.filter(([r,n])=>w(r)&&level(n)==='I').length}})}"
+}
