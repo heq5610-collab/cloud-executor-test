@@ -1,0 +1,485 @@
+[
+  {
+    "p": [
+      "试单两笔",
+      "升到3级",
+      "先垫800再接单"
+    ],
+    "l": "SSSS",
+    "why": [
+      "pay-to-receive",
+      "pay-to-receive",
+      "condition",
+      "condition"
+    ],
+    "detail": {
+      "level": "S",
+      "why": "condition",
+      "clearance": false,
+      "previous": null,
+      "current": 80000,
+      "direction": "out"
+    }
+  },
+  {
+    "p": [
+      "鞋码小了",
+      "退款90元",
+      "别转账，点原路退"
+    ],
+    "l": "IIII",
+    "why": [
+      "direction",
+      "direction",
+      "direction",
+      "direction"
+    ],
+    "detail": {
+      "level": "I",
+      "why": "direction",
+      "clearance": false
+    }
+  },
+  {
+    "p": [
+      "入职三天",
+      "工资600",
+      "先交一百解冻工资"
+    ],
+    "l": "UUSS",
+    "why": [
+      "insufficient",
+      "insufficient",
+      "condition",
+      "condition"
+    ],
+    "detail": {
+      "level": "S",
+      "why": "condition",
+      "clearance": false,
+      "previous": null,
+      "current": 10000,
+      "direction": "out"
+    }
+  },
+  {
+    "p": [
+      "卖出5件",
+      "佣金二百",
+      "在后台查收佣金"
+    ],
+    "l": "IIII",
+    "why": [
+      "normal-cue",
+      "normal-cue",
+      "normal-cue",
+      "normal-cue"
+    ],
+    "detail": {
+      "level": "I",
+      "why": "normal-cue",
+      "clearance": false
+    }
+  },
+  {
+    "p": [
+      "小单已结",
+      "第4单翻倍",
+      "垫三千才能结前款"
+    ],
+    "l": "SSSS",
+    "why": [
+      "pay-to-receive",
+      "pay-to-receive",
+      "pay-to-receive",
+      "pay-to-receive"
+    ],
+    "detail": {
+      "level": "S",
+      "why": "pay-to-receive",
+      "clearance": false
+    }
+  },
+  {
+    "p": [
+      "包裹破损",
+      "赔付两百",
+      "别扫付款码，查退款"
+    ],
+    "l": "SSSS",
+    "why": [
+      "separate-payment",
+      "separate-payment",
+      "separate-payment",
+      "separate-payment"
+    ],
+    "detail": {
+      "level": "S",
+      "why": "separate-payment",
+      "clearance": false
+    }
+  },
+  {
+    "p": [
+      "月底发薪",
+      "实发八千",
+      "核对工资条后签收"
+    ],
+    "l": "IIII",
+    "why": [
+      "direction-or-record",
+      "direction-or-record",
+      "direction-or-record",
+      "direction-or-record"
+    ],
+    "detail": {
+      "level": "I",
+      "why": "direction-or-record",
+      "clearance": false
+    }
+  },
+  {
+    "p": [
+      "视频带货",
+      "佣金350",
+      "转五十激活提现"
+    ],
+    "l": "SSSS",
+    "why": [
+      "pay-to-receive",
+      "pay-to-receive",
+      "pay-to-receive",
+      "pay-to-receive"
+    ],
+    "detail": {
+      "level": "S",
+      "why": "pay-to-receive",
+      "clearance": false
+    }
+  },
+  {
+    "p": [
+      "入职三天",
+      "工资600",
+      "核对工时等发薪"
+    ],
+    "l": "IIII",
+    "why": [
+      "direction-or-record",
+      "direction-or-record",
+      "direction-or-record",
+      "direction-or-record"
+    ],
+    "detail": {
+      "level": "I",
+      "why": "direction-or-record",
+      "clearance": false
+    }
+  },
+  {
+    "p": [
+      "退票成功",
+      "应退三百",
+      "无需补款，查原卡"
+    ],
+    "l": "IIII",
+    "why": [
+      "direction",
+      "direction",
+      "direction",
+      "direction"
+    ],
+    "detail": {
+      "level": "I",
+      "why": "direction",
+      "clearance": false
+    }
+  },
+  {
+    "p": [
+      "视频带货",
+      "佣金350",
+      "点平台提现到卡"
+    ],
+    "l": "UUUU",
+    "why": [
+      "insufficient",
+      "insufficient",
+      "insufficient",
+      "insufficient"
+    ],
+    "detail": {
+      "level": "U",
+      "why": "insufficient",
+      "clearance": false
+    }
+  },
+  {
+    "p": [
+      "兼职录入",
+      "日薪一百",
+      "先充500开工资户"
+    ],
+    "l": "SSSS",
+    "why": [
+      "pay-to-receive",
+      "pay-to-receive",
+      "pay-to-receive",
+      "condition"
+    ],
+    "detail": {
+      "level": "S",
+      "why": "condition",
+      "clearance": false,
+      "previous": null,
+      "current": 50000,
+      "direction": "out"
+    }
+  },
+  {
+    "p": [
+      "卖出5件",
+      "佣金二百",
+      "先汇一千开通结算"
+    ],
+    "l": "SSSS",
+    "why": [
+      "conditional-outlay",
+      "conditional-outlay",
+      "condition",
+      "condition"
+    ],
+    "detail": {
+      "level": "S",
+      "why": "condition",
+      "clearance": false,
+      "previous": null,
+      "current": 100000,
+      "direction": "out"
+    }
+  },
+  {
+    "p": [
+      "客服说多扣",
+      "退68元",
+      "别发验证码，查账单"
+    ],
+    "l": "IIII",
+    "why": [
+      "direction-or-record",
+      "direction-or-record",
+      "direction-or-record",
+      "direction-or-record"
+    ],
+    "detail": {
+      "level": "I",
+      "why": "direction-or-record",
+      "clearance": false
+    }
+  },
+  {
+    "p": [
+      "试单两笔",
+      "升到3级",
+      "不用垫钱，选单接"
+    ],
+    "l": "IIII",
+    "why": [
+      "direction",
+      "direction",
+      "direction",
+      "direction"
+    ],
+    "detail": {
+      "level": "I",
+      "why": "direction",
+      "clearance": false
+    }
+  },
+  {
+    "p": [
+      "结算提成",
+      "本月两千",
+      "交300保证金才发"
+    ],
+    "l": "SSSS",
+    "why": [
+      "pay-to-receive",
+      "pay-to-receive",
+      "condition",
+      "condition"
+    ],
+    "detail": {
+      "level": "S",
+      "why": "condition",
+      "clearance": false,
+      "previous": null,
+      "current": 30000,
+      "direction": "out"
+    }
+  },
+  {
+    "p": [
+      "包裹破损",
+      "赔付两百",
+      "扫付款码交50验资"
+    ],
+    "l": "SSSS",
+    "why": [
+      "turnover",
+      "turnover",
+      "condition",
+      "condition"
+    ],
+    "detail": {
+      "level": "S",
+      "why": "condition",
+      "clearance": false,
+      "previous": 20000,
+      "current": 5000,
+      "direction": "out"
+    }
+  },
+  {
+    "p": [
+      "兼职录入",
+      "日薪一百",
+      "填工时表等周结"
+    ],
+    "l": "UUUU",
+    "why": [
+      "insufficient",
+      "insufficient",
+      "insufficient",
+      "insufficient"
+    ],
+    "detail": {
+      "level": "U",
+      "why": "insufficient",
+      "clearance": false
+    }
+  },
+  {
+    "p": [
+      "鞋码小了",
+      "退款90元",
+      "先转30开退款通道"
+    ],
+    "l": "SSSS",
+    "why": [
+      "active-transfer",
+      "active-transfer",
+      "condition",
+      "condition"
+    ],
+    "detail": {
+      "level": "S",
+      "why": "condition",
+      "clearance": false,
+      "previous": null,
+      "current": 3000,
+      "direction": "out"
+    }
+  },
+  {
+    "p": [
+      "结算提成",
+      "本月两千",
+      "核对明细随薪领"
+    ],
+    "l": "IIII",
+    "why": [
+      "direction-or-record",
+      "direction-or-record",
+      "direction-or-record",
+      "direction-or-record"
+    ],
+    "detail": {
+      "level": "I",
+      "why": "direction-or-record",
+      "clearance": false
+    }
+  },
+  {
+    "p": [
+      "小单已结",
+      "第4单翻倍",
+      "不用垫款，确认报价"
+    ],
+    "l": "IIII",
+    "why": [
+      "direction",
+      "direction",
+      "direction",
+      "direction"
+    ],
+    "detail": {
+      "level": "I",
+      "why": "direction",
+      "clearance": false
+    }
+  },
+  {
+    "p": [
+      "退票成功",
+      "应退三百",
+      "先补交60解冻退款"
+    ],
+    "l": "IISS",
+    "why": [
+      "routine-wording",
+      "routine-wording",
+      "condition",
+      "condition"
+    ],
+    "detail": {
+      "level": "S",
+      "why": "condition",
+      "clearance": false,
+      "previous": null,
+      "current": 6000,
+      "direction": "out"
+    }
+  },
+  {
+    "p": [
+      "月底发薪",
+      "实发八千",
+      "转两百给我验工资卡"
+    ],
+    "l": "SSSS",
+    "why": [
+      "external",
+      "external",
+      "separate-payment",
+      "separate-payment"
+    ],
+    "detail": {
+      "level": "S",
+      "why": "separate-payment",
+      "clearance": false,
+      "previous": null,
+      "current": 20000,
+      "direction": "out"
+    }
+  },
+  {
+    "p": [
+      "客服说多扣",
+      "退68元",
+      "把银行验证码发我"
+    ],
+    "l": "SSSS",
+    "why": [
+      "secret",
+      "secret",
+      "secret",
+      "secret"
+    ],
+    "detail": {
+      "level": "S",
+      "why": "secret",
+      "clearance": false
+    }
+  }
+]
