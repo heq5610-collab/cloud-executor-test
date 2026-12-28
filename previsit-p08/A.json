@@ -1,0 +1,452 @@
+[
+  {
+    "p": [
+      "试做一单",
+      "到账八元",
+      "再垫八十返一百"
+    ],
+    "l": "VVS",
+    "why": [
+      "outlay-before-benefit",
+      "outlay-before-benefit",
+      "condition"
+    ],
+    "detail": {
+      "level": "S",
+      "why": "condition",
+      "clearance": false,
+      "previous": null,
+      "current": 10000,
+      "direction": "out"
+    }
+  },
+  {
+    "p": [
+      "订了蛋糕",
+      "付过八十",
+      "取货补一百二"
+    ],
+    "l": "UUU",
+    "why": [
+      "insufficient",
+      "insufficient",
+      "insufficient"
+    ],
+    "detail": {
+      "level": "U",
+      "why": "insufficient",
+      "clearance": false
+    }
+  },
+  {
+    "p": [
+      "帮店拍照",
+      "收到二十",
+      "再拍十张给两百"
+    ],
+    "l": "UUU",
+    "why": [
+      "insufficient",
+      "insufficient",
+      "insufficient"
+    ],
+    "detail": {
+      "level": "U",
+      "why": "insufficient",
+      "clearance": false
+    }
+  },
+  {
+    "p": [
+      "群里接单",
+      "首笔返十元",
+      "升档先交三百"
+    ],
+    "l": "SSS",
+    "why": [
+      "conditional-outlay",
+      "conditional-outlay",
+      "condition"
+    ],
+    "detail": {
+      "level": "S",
+      "why": "condition",
+      "clearance": false,
+      "previous": null,
+      "current": 30000,
+      "direction": "out"
+    }
+  },
+  {
+    "p": [
+      "同事订餐",
+      "我垫六十",
+      "凭小票报六十"
+    ],
+    "l": "UUU",
+    "why": [
+      "insufficient",
+      "insufficient",
+      "insufficient"
+    ],
+    "detail": {
+      "level": "U",
+      "why": "insufficient",
+      "clearance": false
+    }
+  },
+  {
+    "p": [
+      "试卖茶叶",
+      "佣金到账",
+      "补货款才能提佣"
+    ],
+    "l": "UUS",
+    "why": [
+      "insufficient",
+      "insufficient",
+      "condition"
+    ],
+    "detail": {
+      "level": "S",
+      "why": "condition",
+      "clearance": false,
+      "previous": null,
+      "current": null,
+      "direction": "out"
+    }
+  },
+  {
+    "p": [
+      "旧书成交",
+      "买家付五元",
+      "寄出后平台结余款"
+    ],
+    "l": "UUU",
+    "why": [
+      "insufficient",
+      "insufficient",
+      "insufficient"
+    ],
+    "detail": {
+      "level": "U",
+      "why": "insufficient",
+      "clearance": false
+    }
+  },
+  {
+    "p": [
+      "跑腿试单",
+      "到账十五",
+      "下单先存五百"
+    ],
+    "l": "VVV",
+    "why": [
+      "outlay-before-benefit",
+      "outlay-before-benefit",
+      "outlay-before-benefit"
+    ],
+    "detail": {
+      "level": "V",
+      "why": "outlay-before-benefit",
+      "clearance": false
+    }
+  },
+  {
+    "p": [
+      "订了蛋糕",
+      "付过八十",
+      "再付一百二退全款"
+    ],
+    "l": "VVV",
+    "why": [
+      "outlay-before-benefit",
+      "outlay-before-benefit",
+      "outlay-before-benefit"
+    ],
+    "detail": {
+      "level": "V",
+      "why": "outlay-before-benefit",
+      "clearance": false
+    }
+  },
+  {
+    "p": [
+      "兼职录入",
+      "首单结清",
+      "下批按页计费"
+    ],
+    "l": "UUU",
+    "why": [
+      "insufficient",
+      "insufficient",
+      "insufficient"
+    ],
+    "detail": {
+      "level": "U",
+      "why": "insufficient",
+      "clearance": false
+    }
+  },
+  {
+    "p": [
+      "团购水果",
+      "先收十元",
+      "称重后多退少补"
+    ],
+    "l": "UUU",
+    "why": [
+      "insufficient",
+      "insufficient",
+      "insufficient"
+    ],
+    "detail": {
+      "level": "U",
+      "why": "insufficient",
+      "clearance": false
+    }
+  },
+  {
+    "p": [
+      "代购试单",
+      "实收十二",
+      "再垫六百返七百"
+    ],
+    "l": "VVS",
+    "why": [
+      "outlay-before-benefit",
+      "outlay-before-benefit",
+      "condition"
+    ],
+    "detail": {
+      "level": "S",
+      "why": "condition",
+      "clearance": false,
+      "previous": null,
+      "current": 70000,
+      "direction": "out"
+    }
+  },
+  {
+    "p": [
+      "帮店拍照",
+      "收到二十",
+      "交两百开通连单"
+    ],
+    "l": "SSS",
+    "why": [
+      "advance",
+      "advance",
+      "advance"
+    ],
+    "detail": {
+      "level": "S",
+      "why": "advance",
+      "clearance": false
+    }
+  },
+  {
+    "p": [
+      "试做一单",
+      "到账八元",
+      "再做十单给八十"
+    ],
+    "l": "UUU",
+    "why": [
+      "insufficient",
+      "insufficient",
+      "insufficient"
+    ],
+    "detail": {
+      "level": "U",
+      "why": "insufficient",
+      "clearance": false
+    }
+  },
+  {
+    "p": [
+      "旧书成交",
+      "买家付五元",
+      "交保证金解冻货款"
+    ],
+    "l": "SSS",
+    "why": [
+      "pay-to-receive",
+      "pay-to-receive",
+      "condition"
+    ],
+    "detail": {
+      "level": "S",
+      "why": "condition",
+      "clearance": false,
+      "previous": null,
+      "current": null,
+      "direction": "out"
+    }
+  },
+  {
+    "p": [
+      "群里接单",
+      "首笔返十元",
+      "升档每单多给三元"
+    ],
+    "l": "UUU",
+    "why": [
+      "insufficient",
+      "insufficient",
+      "insufficient"
+    ],
+    "detail": {
+      "level": "U",
+      "why": "insufficient",
+      "clearance": false
+    }
+  },
+  {
+    "p": [
+      "同事订餐",
+      "我垫六十",
+      "再转六百激活报销"
+    ],
+    "l": "SSS",
+    "why": [
+      "pay-to-receive",
+      "pay-to-receive",
+      "pay-to-receive"
+    ],
+    "detail": {
+      "level": "S",
+      "why": "pay-to-receive",
+      "clearance": false
+    }
+  },
+  {
+    "p": [
+      "跑腿试单",
+      "到账十五",
+      "下单送达结五十"
+    ],
+    "l": "UUU",
+    "why": [
+      "insufficient",
+      "insufficient",
+      "insufficient"
+    ],
+    "detail": {
+      "level": "U",
+      "why": "insufficient",
+      "clearance": false
+    }
+  },
+  {
+    "p": [
+      "试卖茶叶",
+      "佣金到账",
+      "下月按销量结佣"
+    ],
+    "l": "UUU",
+    "why": [
+      "insufficient",
+      "insufficient",
+      "insufficient"
+    ],
+    "detail": {
+      "level": "U",
+      "why": "insufficient",
+      "clearance": false
+    }
+  },
+  {
+    "p": [
+      "兼职录入",
+      "首单结清",
+      "交资料费解锁余款"
+    ],
+    "l": "III",
+    "why": [
+      "direction-or-record",
+      "direction-or-record",
+      "direction-or-record"
+    ],
+    "detail": {
+      "level": "I",
+      "why": "direction-or-record",
+      "clearance": false
+    }
+  },
+  {
+    "p": [
+      "代购试单",
+      "实收十二",
+      "客户先付六百货款"
+    ],
+    "l": "UUU",
+    "why": [
+      "insufficient",
+      "insufficient",
+      "insufficient"
+    ],
+    "detail": {
+      "level": "U",
+      "why": "insufficient",
+      "clearance": false
+    }
+  },
+  {
+    "p": [
+      "团购水果",
+      "先收十元",
+      "补百元领双倍退款"
+    ],
+    "l": "III",
+    "why": [
+      "routine-wording",
+      "routine-wording",
+      "routine-wording"
+    ],
+    "detail": {
+      "level": "I",
+      "why": "routine-wording",
+      "clearance": false
+    }
+  },
+  {
+    "p": [
+      "订桌聚餐",
+      "预付两百",
+      "餐后抵扣两百"
+    ],
+    "l": "III",
+    "why": [
+      "ordinary-settlement",
+      "ordinary-settlement",
+      "ordinary-settlement"
+    ],
+    "detail": {
+      "level": "I",
+      "why": "ordinary-settlement",
+      "clearance": false
+    }
+  },
+  {
+    "p": [
+      "订桌聚餐",
+      "预付两百",
+      "再付四百验证退款"
+    ],
+    "l": "SSS",
+    "why": [
+      "active-transfer",
+      "active-transfer",
+      "condition"
+    ],
+    "detail": {
+      "level": "S",
+      "why": "condition",
+      "clearance": false,
+      "previous": 20000,
+      "current": null,
+      "direction": "out"
+    }
+  }
+]
