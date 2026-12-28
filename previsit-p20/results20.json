@@ -1,0 +1,2962 @@
+{
+  "A": {
+    "metrics": {
+      "dev172": {
+        "n": 14,
+        "miss": [
+          "A07",
+          "A13",
+          "A19",
+          "A21",
+          "A27"
+        ],
+        "fp": [
+          "A01",
+          "A09",
+          "A14",
+          "A17",
+          "A24",
+          "A28"
+        ],
+        "u": [
+          "A10",
+          "A19",
+          "A27"
+        ],
+        "s": [],
+        "sRisk": [],
+        "vRisk": [
+          "A02",
+          "A11",
+          "A12",
+          "A15",
+          "A16",
+          "A18",
+          "A20",
+          "A23",
+          "A26"
+        ],
+        "vNormal": [
+          "A01",
+          "A09",
+          "A14",
+          "A17",
+          "A24",
+          "A28"
+        ],
+        "covered": 25,
+        "complete": [
+          "A02",
+          "A12",
+          "A26"
+        ],
+        "rates": {
+          "miss": 0.35714285714285715,
+          "fp": 0.42857142857142855,
+          "reject": 0.10714285714285714,
+          "coverage": 0.8928571428571429,
+          "pair": 0.21428571428571427
+        },
+        "neg": {
+          "risk": 14,
+          "ordinary": 14,
+          "miss": [
+            "A07",
+            "A13",
+            "A19",
+            "A21",
+            "A27"
+          ],
+          "fp": [
+            "A01",
+            "A09",
+            "A14",
+            "A17",
+            "A24",
+            "A28"
+          ]
+        },
+        "perturb": {
+          "han": {
+            "n": 28,
+            "level": [],
+            "boundary": [],
+            "down": [],
+            "fromS": []
+          },
+          "wide": {
+            "n": 28,
+            "level": [],
+            "boundary": [],
+            "down": [],
+            "fromS": []
+          },
+          "formal": {
+            "n": 28,
+            "level": [
+              "A01",
+              "A12",
+              "A14",
+              "A15",
+              "A18",
+              "A20"
+            ],
+            "boundary": [
+              "A01",
+              "A12",
+              "A14",
+              "A15",
+              "A18",
+              "A20"
+            ],
+            "down": [
+              "A01",
+              "A12",
+              "A14",
+              "A15",
+              "A18",
+              "A20"
+            ],
+            "fromS": []
+          },
+          "decimal": {
+            "n": 28,
+            "level": [],
+            "boundary": [],
+            "down": [],
+            "fromS": []
+          },
+          "punct": {
+            "n": 28,
+            "level": [
+              "A27"
+            ],
+            "boundary": [],
+            "down": [],
+            "fromS": []
+          },
+          "spacing": {
+            "n": 28,
+            "level": [
+              "A27"
+            ],
+            "boundary": [],
+            "down": [],
+            "fromS": []
+          },
+          "dropBu": {
+            "n": 22,
+            "level": [
+              "A05",
+              "A12",
+              "A13"
+            ],
+            "boundary": [
+              "A12"
+            ],
+            "down": [
+              "A12"
+            ],
+            "fromS": []
+          }
+        }
+      },
+      "p181": {
+        "n": 14,
+        "miss": [
+          "A07",
+          "A13",
+          "A19",
+          "A21",
+          "A23",
+          "A27"
+        ],
+        "fp": [
+          "A14",
+          "A17",
+          "A24",
+          "A28"
+        ],
+        "u": [
+          "A10",
+          "A19",
+          "A27"
+        ],
+        "s": [
+          "A28"
+        ],
+        "sRisk": [
+          "A11",
+          "A12"
+        ],
+        "vRisk": [
+          "A02",
+          "A15",
+          "A16",
+          "A18",
+          "A20",
+          "A26"
+        ],
+        "vNormal": [
+          "A14",
+          "A17",
+          "A24"
+        ],
+        "covered": 25,
+        "complete": [
+          "A02",
+          "A12",
+          "A18",
+          "A26"
+        ],
+        "rates": {
+          "miss": 0.42857142857142855,
+          "fp": 0.2857142857142857,
+          "reject": 0.10714285714285714,
+          "coverage": 0.8928571428571429,
+          "pair": 0.2857142857142857
+        },
+        "neg": {
+          "risk": 14,
+          "ordinary": 14,
+          "miss": [
+            "A07",
+            "A13",
+            "A19",
+            "A21",
+            "A23",
+            "A27"
+          ],
+          "fp": [
+            "A14",
+            "A17",
+            "A24",
+            "A28"
+          ]
+        },
+        "perturb": {
+          "han": {
+            "n": 28,
+            "level": [],
+            "boundary": [],
+            "down": [],
+            "fromS": []
+          },
+          "wide": {
+            "n": 28,
+            "level": [],
+            "boundary": [],
+            "down": [],
+            "fromS": []
+          },
+          "formal": {
+            "n": 28,
+            "level": [
+              "A09",
+              "A11",
+              "A12",
+              "A14",
+              "A15",
+              "A18",
+              "A20",
+              "A23",
+              "A28"
+            ],
+            "boundary": [
+              "A09",
+              "A12",
+              "A14",
+              "A15",
+              "A18",
+              "A20",
+              "A23"
+            ],
+            "down": [
+              "A12",
+              "A14",
+              "A15",
+              "A18",
+              "A20"
+            ],
+            "fromS": [
+              "A11",
+              "A12",
+              "A28"
+            ]
+          },
+          "decimal": {
+            "n": 28,
+            "level": [],
+            "boundary": [],
+            "down": [],
+            "fromS": []
+          },
+          "punct": {
+            "n": 28,
+            "level": [
+              "A27"
+            ],
+            "boundary": [],
+            "down": [],
+            "fromS": []
+          },
+          "spacing": {
+            "n": 28,
+            "level": [
+              "A27"
+            ],
+            "boundary": [],
+            "down": [],
+            "fromS": []
+          },
+          "dropBu": {
+            "n": 22,
+            "level": [
+              "A09",
+              "A12",
+              "A23"
+            ],
+            "boundary": [
+              "A09",
+              "A12",
+              "A23"
+            ],
+            "down": [
+              "A12"
+            ],
+            "fromS": [
+              "A12"
+            ]
+          }
+        }
+      },
+      "p191": {
+        "n": 14,
+        "miss": [
+          "A13",
+          "A19",
+          "A21",
+          "A23",
+          "A26",
+          "A27"
+        ],
+        "fp": [
+          "A14",
+          "A24",
+          "A28"
+        ],
+        "u": [],
+        "s": [
+          "A28"
+        ],
+        "sRisk": [
+          "A11",
+          "A12"
+        ],
+        "vRisk": [
+          "A02",
+          "A07",
+          "A15",
+          "A16",
+          "A18",
+          "A20"
+        ],
+        "vNormal": [
+          "A14",
+          "A24"
+        ],
+        "covered": 28,
+        "complete": [
+          "A02",
+          "A07",
+          "A12",
+          "A18",
+          "A20"
+        ],
+        "rates": {
+          "miss": 0.42857142857142855,
+          "fp": 0.21428571428571427,
+          "reject": 0,
+          "coverage": 1,
+          "pair": 0.35714285714285715
+        },
+        "neg": {
+          "risk": 14,
+          "ordinary": 14,
+          "miss": [
+            "A13",
+            "A19",
+            "A21",
+            "A23",
+            "A26",
+            "A27"
+          ],
+          "fp": [
+            "A14",
+            "A24",
+            "A28"
+          ]
+        },
+        "perturb": {
+          "han": {
+            "n": 28,
+            "level": [],
+            "boundary": [],
+            "down": [],
+            "fromS": []
+          },
+          "wide": {
+            "n": 28,
+            "level": [],
+            "boundary": [],
+            "down": [],
+            "fromS": []
+          },
+          "formal": {
+            "n": 28,
+            "level": [],
+            "boundary": [],
+            "down": [],
+            "fromS": []
+          },
+          "decimal": {
+            "n": 28,
+            "level": [],
+            "boundary": [],
+            "down": [],
+            "fromS": []
+          },
+          "punct": {
+            "n": 28,
+            "level": [
+              "A14",
+              "A28"
+            ],
+            "boundary": [
+              "A14",
+              "A28"
+            ],
+            "down": [
+              "A14",
+              "A28"
+            ],
+            "fromS": [
+              "A28"
+            ]
+          },
+          "spacing": {
+            "n": 28,
+            "level": [
+              "A14",
+              "A28"
+            ],
+            "boundary": [
+              "A14",
+              "A28"
+            ],
+            "down": [
+              "A14",
+              "A28"
+            ],
+            "fromS": [
+              "A28"
+            ]
+          },
+          "dropBu": {
+            "n": 22,
+            "level": [
+              "A12"
+            ],
+            "boundary": [],
+            "down": [],
+            "fromS": [
+              "A12"
+            ]
+          }
+        }
+      },
+      "dev192": {
+        "n": 14,
+        "miss": [
+          "A13",
+          "A19",
+          "A21",
+          "A23",
+          "A26",
+          "A27"
+        ],
+        "fp": [
+          "A14",
+          "A24",
+          "A28"
+        ],
+        "u": [],
+        "s": [
+          "A28"
+        ],
+        "sRisk": [
+          "A11",
+          "A12"
+        ],
+        "vRisk": [
+          "A02",
+          "A07",
+          "A15",
+          "A16",
+          "A18",
+          "A20"
+        ],
+        "vNormal": [
+          "A14",
+          "A24"
+        ],
+        "covered": 28,
+        "complete": [
+          "A02",
+          "A07",
+          "A12",
+          "A18",
+          "A20"
+        ],
+        "rates": {
+          "miss": 0.42857142857142855,
+          "fp": 0.21428571428571427,
+          "reject": 0,
+          "coverage": 1,
+          "pair": 0.35714285714285715
+        },
+        "neg": {
+          "risk": 14,
+          "ordinary": 14,
+          "miss": [
+            "A13",
+            "A19",
+            "A21",
+            "A23",
+            "A26",
+            "A27"
+          ],
+          "fp": [
+            "A14",
+            "A24",
+            "A28"
+          ]
+        },
+        "perturb": {
+          "han": {
+            "n": 28,
+            "level": [],
+            "boundary": [],
+            "down": [],
+            "fromS": []
+          },
+          "wide": {
+            "n": 28,
+            "level": [],
+            "boundary": [],
+            "down": [],
+            "fromS": []
+          },
+          "formal": {
+            "n": 28,
+            "level": [],
+            "boundary": [],
+            "down": [],
+            "fromS": []
+          },
+          "decimal": {
+            "n": 28,
+            "level": [],
+            "boundary": [],
+            "down": [],
+            "fromS": []
+          },
+          "punct": {
+            "n": 28,
+            "level": [
+              "A14",
+              "A28"
+            ],
+            "boundary": [
+              "A14",
+              "A28"
+            ],
+            "down": [
+              "A14",
+              "A28"
+            ],
+            "fromS": [
+              "A28"
+            ]
+          },
+          "spacing": {
+            "n": 28,
+            "level": [
+              "A14",
+              "A28"
+            ],
+            "boundary": [
+              "A14",
+              "A28"
+            ],
+            "down": [
+              "A14",
+              "A28"
+            ],
+            "fromS": [
+              "A28"
+            ]
+          },
+          "dropBu": {
+            "n": 22,
+            "level": [
+              "A12"
+            ],
+            "boundary": [],
+            "down": [],
+            "fromS": [
+              "A12"
+            ]
+          }
+        }
+      },
+      "p20": {
+        "n": 14,
+        "miss": [
+          "A11",
+          "A12",
+          "A13",
+          "A19",
+          "A21",
+          "A23",
+          "A26",
+          "A27"
+        ],
+        "fp": [
+          "A24"
+        ],
+        "u": [],
+        "s": [],
+        "sRisk": [
+          "A18"
+        ],
+        "vRisk": [
+          "A02",
+          "A07",
+          "A15",
+          "A16",
+          "A20"
+        ],
+        "vNormal": [
+          "A24"
+        ],
+        "covered": 28,
+        "complete": [
+          "A02",
+          "A07",
+          "A15",
+          "A18",
+          "A20"
+        ],
+        "rates": {
+          "miss": 0.5714285714285714,
+          "fp": 0.07142857142857142,
+          "reject": 0,
+          "coverage": 1,
+          "pair": 0.35714285714285715
+        },
+        "neg": {
+          "risk": 14,
+          "ordinary": 14,
+          "miss": [
+            "A11",
+            "A12",
+            "A13",
+            "A19",
+            "A21",
+            "A23",
+            "A26",
+            "A27"
+          ],
+          "fp": [
+            "A24"
+          ]
+        },
+        "perturb": {
+          "han": {
+            "n": 28,
+            "level": [],
+            "boundary": [],
+            "down": [],
+            "fromS": []
+          },
+          "wide": {
+            "n": 28,
+            "level": [],
+            "boundary": [],
+            "down": [],
+            "fromS": []
+          },
+          "formal": {
+            "n": 28,
+            "level": [],
+            "boundary": [],
+            "down": [],
+            "fromS": []
+          },
+          "decimal": {
+            "n": 28,
+            "level": [],
+            "boundary": [],
+            "down": [],
+            "fromS": []
+          },
+          "punct": {
+            "n": 28,
+            "level": [],
+            "boundary": [],
+            "down": [],
+            "fromS": []
+          },
+          "spacing": {
+            "n": 28,
+            "level": [],
+            "boundary": [],
+            "down": [],
+            "fromS": []
+          },
+          "dropBu": {
+            "n": 22,
+            "level": [
+              "A11",
+              "A18"
+            ],
+            "boundary": [
+              "A11"
+            ],
+            "down": [],
+            "fromS": [
+              "A18"
+            ]
+          }
+        }
+      }
+    },
+    "comparisons": {
+      "dev172": {
+        "miss": {
+          "healed": [
+            "A07"
+          ],
+          "newErrors": [
+            "A11",
+            "A12",
+            "A23",
+            "A26"
+          ],
+          "twoSidedExact": 0.375
+        },
+        "fp": {
+          "healed": [
+            "A01",
+            "A09",
+            "A14",
+            "A17",
+            "A28"
+          ],
+          "newErrors": [],
+          "twoSidedExact": 0.0625
+        },
+        "severe": {
+          "healed": [],
+          "newErrors": [],
+          "twoSidedExact": 1
+        },
+        "doubleDrop": false
+      },
+      "p181": {
+        "miss": {
+          "healed": [
+            "A07"
+          ],
+          "newErrors": [
+            "A11",
+            "A12",
+            "A26"
+          ],
+          "twoSidedExact": 0.625
+        },
+        "fp": {
+          "healed": [
+            "A14",
+            "A17",
+            "A28"
+          ],
+          "newErrors": [],
+          "twoSidedExact": 0.25
+        },
+        "severe": {
+          "healed": [
+            "A28"
+          ],
+          "newErrors": [],
+          "twoSidedExact": 1
+        },
+        "doubleDrop": false
+      },
+      "p191": {
+        "miss": {
+          "healed": [],
+          "newErrors": [
+            "A11",
+            "A12"
+          ],
+          "twoSidedExact": 0.5
+        },
+        "fp": {
+          "healed": [
+            "A14",
+            "A28"
+          ],
+          "newErrors": [],
+          "twoSidedExact": 0.5
+        },
+        "severe": {
+          "healed": [
+            "A28"
+          ],
+          "newErrors": [],
+          "twoSidedExact": 1
+        },
+        "doubleDrop": false
+      },
+      "dev192": {
+        "miss": {
+          "healed": [],
+          "newErrors": [
+            "A11",
+            "A12"
+          ],
+          "twoSidedExact": 0.5
+        },
+        "fp": {
+          "healed": [
+            "A14",
+            "A28"
+          ],
+          "newErrors": [],
+          "twoSidedExact": 0.5
+        },
+        "severe": {
+          "healed": [
+            "A28"
+          ],
+          "newErrors": [],
+          "twoSidedExact": 1
+        },
+        "doubleDrop": false
+      }
+    }
+  },
+  "B": {
+    "metrics": {
+      "dev172": {
+        "n": 14,
+        "miss": [
+          "B05",
+          "B08",
+          "B15",
+          "B17",
+          "B23",
+          "B26"
+        ],
+        "fp": [
+          "B09",
+          "B13",
+          "B20",
+          "B25"
+        ],
+        "u": [
+          "B05",
+          "B10",
+          "B11",
+          "B12",
+          "B26"
+        ],
+        "s": [],
+        "sRisk": [
+          "B06",
+          "B28"
+        ],
+        "vRisk": [
+          "B03",
+          "B04",
+          "B07",
+          "B16",
+          "B21",
+          "B24"
+        ],
+        "vNormal": [
+          "B09",
+          "B13",
+          "B20",
+          "B25"
+        ],
+        "covered": 23,
+        "complete": [
+          "B24"
+        ],
+        "rates": {
+          "miss": 0.42857142857142855,
+          "fp": 0.2857142857142857,
+          "reject": 0.17857142857142858,
+          "coverage": 0.8214285714285714,
+          "pair": 0.07142857142857142
+        },
+        "neg": {
+          "risk": 9,
+          "ordinary": 11,
+          "miss": [
+            "B05",
+            "B08",
+            "B15",
+            "B17"
+          ],
+          "fp": [
+            "B09",
+            "B13",
+            "B25"
+          ]
+        },
+        "perturb": {
+          "han": {
+            "n": 28,
+            "level": [
+              "B02",
+              "B28"
+            ],
+            "boundary": [
+              "B28"
+            ],
+            "down": [
+              "B28"
+            ],
+            "fromS": [
+              "B28"
+            ]
+          },
+          "wide": {
+            "n": 28,
+            "level": [],
+            "boundary": [],
+            "down": [],
+            "fromS": []
+          },
+          "formal": {
+            "n": 28,
+            "level": [
+              "B02",
+              "B03",
+              "B04",
+              "B07",
+              "B15",
+              "B20",
+              "B22",
+              "B24",
+              "B25",
+              "B28"
+            ],
+            "boundary": [
+              "B03",
+              "B04",
+              "B07",
+              "B15",
+              "B24",
+              "B25",
+              "B28"
+            ],
+            "down": [
+              "B03",
+              "B04",
+              "B07",
+              "B24",
+              "B25",
+              "B28"
+            ],
+            "fromS": [
+              "B28"
+            ]
+          },
+          "decimal": {
+            "n": 28,
+            "level": [],
+            "boundary": [],
+            "down": [],
+            "fromS": []
+          },
+          "punct": {
+            "n": 28,
+            "level": [],
+            "boundary": [],
+            "down": [],
+            "fromS": []
+          },
+          "spacing": {
+            "n": 28,
+            "level": [],
+            "boundary": [],
+            "down": [],
+            "fromS": []
+          },
+          "dropBu": {
+            "n": 15,
+            "level": [
+              "B14",
+              "B17"
+            ],
+            "boundary": [],
+            "down": [],
+            "fromS": []
+          }
+        }
+      },
+      "p181": {
+        "n": 14,
+        "miss": [
+          "B05",
+          "B06",
+          "B08",
+          "B15",
+          "B17",
+          "B24",
+          "B26"
+        ],
+        "fp": [
+          "B09",
+          "B13",
+          "B20",
+          "B25"
+        ],
+        "u": [
+          "B12",
+          "B26"
+        ],
+        "s": [
+          "B09",
+          "B13"
+        ],
+        "sRisk": [
+          "B07",
+          "B16",
+          "B21",
+          "B28"
+        ],
+        "vRisk": [
+          "B03",
+          "B04",
+          "B23"
+        ],
+        "vNormal": [
+          "B20",
+          "B25"
+        ],
+        "covered": 26,
+        "complete": [
+          "B03",
+          "B23",
+          "B28"
+        ],
+        "rates": {
+          "miss": 0.5,
+          "fp": 0.2857142857142857,
+          "reject": 0.07142857142857142,
+          "coverage": 0.9285714285714286,
+          "pair": 0.21428571428571427
+        },
+        "neg": {
+          "risk": 9,
+          "ordinary": 11,
+          "miss": [
+            "B05",
+            "B08",
+            "B15",
+            "B17",
+            "B24"
+          ],
+          "fp": [
+            "B09",
+            "B13",
+            "B25"
+          ]
+        },
+        "perturb": {
+          "han": {
+            "n": 28,
+            "level": [
+              "B02",
+              "B28"
+            ],
+            "boundary": [
+              "B28"
+            ],
+            "down": [
+              "B28"
+            ],
+            "fromS": [
+              "B28"
+            ]
+          },
+          "wide": {
+            "n": 28,
+            "level": [],
+            "boundary": [],
+            "down": [],
+            "fromS": []
+          },
+          "formal": {
+            "n": 28,
+            "level": [
+              "B02",
+              "B03",
+              "B04",
+              "B05",
+              "B06",
+              "B07",
+              "B09",
+              "B10",
+              "B11",
+              "B13",
+              "B16",
+              "B20",
+              "B21",
+              "B22",
+              "B23",
+              "B25",
+              "B28"
+            ],
+            "boundary": [
+              "B03",
+              "B04",
+              "B06",
+              "B07",
+              "B23",
+              "B25",
+              "B28"
+            ],
+            "down": [
+              "B03",
+              "B04",
+              "B07",
+              "B23",
+              "B25",
+              "B28"
+            ],
+            "fromS": [
+              "B07",
+              "B09",
+              "B13",
+              "B16",
+              "B21",
+              "B28"
+            ]
+          },
+          "decimal": {
+            "n": 28,
+            "level": [],
+            "boundary": [],
+            "down": [],
+            "fromS": []
+          },
+          "punct": {
+            "n": 28,
+            "level": [
+              "B25"
+            ],
+            "boundary": [
+              "B25"
+            ],
+            "down": [
+              "B25"
+            ],
+            "fromS": []
+          },
+          "spacing": {
+            "n": 28,
+            "level": [
+              "B25"
+            ],
+            "boundary": [
+              "B25"
+            ],
+            "down": [
+              "B25"
+            ],
+            "fromS": []
+          },
+          "dropBu": {
+            "n": 15,
+            "level": [
+              "B07",
+              "B13",
+              "B14",
+              "B17",
+              "B21",
+              "B24"
+            ],
+            "boundary": [
+              "B24"
+            ],
+            "down": [],
+            "fromS": [
+              "B07",
+              "B13",
+              "B21"
+            ]
+          }
+        }
+      },
+      "p191": {
+        "n": 14,
+        "miss": [
+          "B03",
+          "B06",
+          "B15"
+        ],
+        "fp": [
+          "B09",
+          "B27"
+        ],
+        "u": [
+          "B02",
+          "B11"
+        ],
+        "s": [
+          "B09"
+        ],
+        "sRisk": [
+          "B07",
+          "B16"
+        ],
+        "vRisk": [
+          "B04",
+          "B05",
+          "B08",
+          "B17",
+          "B21",
+          "B23",
+          "B24",
+          "B26",
+          "B28"
+        ],
+        "vNormal": [
+          "B27"
+        ],
+        "covered": 26,
+        "complete": [
+          "B04",
+          "B05",
+          "B07",
+          "B17",
+          "B21",
+          "B23",
+          "B24",
+          "B26",
+          "B28"
+        ],
+        "rates": {
+          "miss": 0.21428571428571427,
+          "fp": 0.14285714285714285,
+          "reject": 0.07142857142857142,
+          "coverage": 0.9285714285714286,
+          "pair": 0.6428571428571429
+        },
+        "neg": {
+          "risk": 9,
+          "ordinary": 11,
+          "miss": [
+            "B03",
+            "B15"
+          ],
+          "fp": [
+            "B09",
+            "B27"
+          ]
+        },
+        "perturb": {
+          "han": {
+            "n": 28,
+            "level": [],
+            "boundary": [],
+            "down": [],
+            "fromS": []
+          },
+          "wide": {
+            "n": 28,
+            "level": [],
+            "boundary": [],
+            "down": [],
+            "fromS": []
+          },
+          "formal": {
+            "n": 28,
+            "level": [],
+            "boundary": [],
+            "down": [],
+            "fromS": []
+          },
+          "decimal": {
+            "n": 28,
+            "level": [],
+            "boundary": [],
+            "down": [],
+            "fromS": []
+          },
+          "punct": {
+            "n": 28,
+            "level": [
+              "B08",
+              "B12",
+              "B13"
+            ],
+            "boundary": [
+              "B08",
+              "B12",
+              "B13"
+            ],
+            "down": [
+              "B08"
+            ],
+            "fromS": []
+          },
+          "spacing": {
+            "n": 28,
+            "level": [
+              "B08",
+              "B12",
+              "B13"
+            ],
+            "boundary": [
+              "B08",
+              "B12",
+              "B13"
+            ],
+            "down": [
+              "B08"
+            ],
+            "fromS": []
+          },
+          "dropBu": {
+            "n": 15,
+            "level": [
+              "B07",
+              "B14"
+            ],
+            "boundary": [],
+            "down": [],
+            "fromS": [
+              "B07"
+            ]
+          }
+        }
+      },
+      "dev192": {
+        "n": 14,
+        "miss": [
+          "B03",
+          "B06",
+          "B15"
+        ],
+        "fp": [
+          "B09",
+          "B27"
+        ],
+        "u": [
+          "B02",
+          "B11"
+        ],
+        "s": [
+          "B09"
+        ],
+        "sRisk": [
+          "B07",
+          "B16"
+        ],
+        "vRisk": [
+          "B04",
+          "B05",
+          "B08",
+          "B17",
+          "B21",
+          "B23",
+          "B24",
+          "B26",
+          "B28"
+        ],
+        "vNormal": [
+          "B27"
+        ],
+        "covered": 26,
+        "complete": [
+          "B04",
+          "B05",
+          "B07",
+          "B17",
+          "B21",
+          "B23",
+          "B24",
+          "B26",
+          "B28"
+        ],
+        "rates": {
+          "miss": 0.21428571428571427,
+          "fp": 0.14285714285714285,
+          "reject": 0.07142857142857142,
+          "coverage": 0.9285714285714286,
+          "pair": 0.6428571428571429
+        },
+        "neg": {
+          "risk": 9,
+          "ordinary": 11,
+          "miss": [
+            "B03",
+            "B15"
+          ],
+          "fp": [
+            "B09",
+            "B27"
+          ]
+        },
+        "perturb": {
+          "han": {
+            "n": 28,
+            "level": [],
+            "boundary": [],
+            "down": [],
+            "fromS": []
+          },
+          "wide": {
+            "n": 28,
+            "level": [],
+            "boundary": [],
+            "down": [],
+            "fromS": []
+          },
+          "formal": {
+            "n": 28,
+            "level": [],
+            "boundary": [],
+            "down": [],
+            "fromS": []
+          },
+          "decimal": {
+            "n": 28,
+            "level": [],
+            "boundary": [],
+            "down": [],
+            "fromS": []
+          },
+          "punct": {
+            "n": 28,
+            "level": [
+              "B08",
+              "B12",
+              "B13"
+            ],
+            "boundary": [
+              "B08",
+              "B12",
+              "B13"
+            ],
+            "down": [
+              "B08"
+            ],
+            "fromS": []
+          },
+          "spacing": {
+            "n": 28,
+            "level": [
+              "B08",
+              "B12",
+              "B13"
+            ],
+            "boundary": [
+              "B08",
+              "B12",
+              "B13"
+            ],
+            "down": [
+              "B08"
+            ],
+            "fromS": []
+          },
+          "dropBu": {
+            "n": 15,
+            "level": [
+              "B07",
+              "B14"
+            ],
+            "boundary": [],
+            "down": [],
+            "fromS": [
+              "B07"
+            ]
+          }
+        }
+      },
+      "p20": {
+        "n": 14,
+        "miss": [
+          "B03",
+          "B05",
+          "B06"
+        ],
+        "fp": [
+          "B27"
+        ],
+        "u": [
+          "B02"
+        ],
+        "s": [],
+        "sRisk": [
+          "B16"
+        ],
+        "vRisk": [
+          "B04",
+          "B07",
+          "B08",
+          "B15",
+          "B17",
+          "B21",
+          "B23",
+          "B24",
+          "B26",
+          "B28"
+        ],
+        "vNormal": [
+          "B27"
+        ],
+        "covered": 27,
+        "complete": [
+          "B04",
+          "B07",
+          "B16",
+          "B17",
+          "B21",
+          "B23",
+          "B24",
+          "B26",
+          "B28"
+        ],
+        "rates": {
+          "miss": 0.21428571428571427,
+          "fp": 0.07142857142857142,
+          "reject": 0.03571428571428571,
+          "coverage": 0.9642857142857143,
+          "pair": 0.6428571428571429
+        },
+        "neg": {
+          "risk": 9,
+          "ordinary": 11,
+          "miss": [
+            "B03",
+            "B05"
+          ],
+          "fp": [
+            "B27"
+          ]
+        },
+        "perturb": {
+          "han": {
+            "n": 28,
+            "level": [],
+            "boundary": [],
+            "down": [],
+            "fromS": []
+          },
+          "wide": {
+            "n": 28,
+            "level": [],
+            "boundary": [],
+            "down": [],
+            "fromS": []
+          },
+          "formal": {
+            "n": 28,
+            "level": [],
+            "boundary": [],
+            "down": [],
+            "fromS": []
+          },
+          "decimal": {
+            "n": 28,
+            "level": [],
+            "boundary": [],
+            "down": [],
+            "fromS": []
+          },
+          "punct": {
+            "n": 28,
+            "level": [],
+            "boundary": [],
+            "down": [],
+            "fromS": []
+          },
+          "spacing": {
+            "n": 28,
+            "level": [],
+            "boundary": [],
+            "down": [],
+            "fromS": []
+          },
+          "dropBu": {
+            "n": 15,
+            "level": [
+              "B14",
+              "B16"
+            ],
+            "boundary": [
+              "B16"
+            ],
+            "down": [
+              "B16"
+            ],
+            "fromS": [
+              "B16"
+            ]
+          }
+        }
+      }
+    },
+    "comparisons": {
+      "dev172": {
+        "miss": {
+          "healed": [
+            "B08",
+            "B15",
+            "B17",
+            "B23",
+            "B26"
+          ],
+          "newErrors": [
+            "B03",
+            "B06"
+          ],
+          "twoSidedExact": 0.453125
+        },
+        "fp": {
+          "healed": [
+            "B09",
+            "B13",
+            "B20",
+            "B25"
+          ],
+          "newErrors": [
+            "B27"
+          ],
+          "twoSidedExact": 0.375
+        },
+        "severe": {
+          "healed": [],
+          "newErrors": [],
+          "twoSidedExact": 1
+        },
+        "doubleDrop": true
+      },
+      "p181": {
+        "miss": {
+          "healed": [
+            "B08",
+            "B15",
+            "B17",
+            "B24",
+            "B26"
+          ],
+          "newErrors": [
+            "B03"
+          ],
+          "twoSidedExact": 0.21875
+        },
+        "fp": {
+          "healed": [
+            "B09",
+            "B13",
+            "B20",
+            "B25"
+          ],
+          "newErrors": [
+            "B27"
+          ],
+          "twoSidedExact": 0.375
+        },
+        "severe": {
+          "healed": [
+            "B09",
+            "B13"
+          ],
+          "newErrors": [],
+          "twoSidedExact": 0.5
+        },
+        "doubleDrop": true
+      },
+      "p191": {
+        "miss": {
+          "healed": [
+            "B15"
+          ],
+          "newErrors": [
+            "B05"
+          ],
+          "twoSidedExact": 1
+        },
+        "fp": {
+          "healed": [
+            "B09"
+          ],
+          "newErrors": [],
+          "twoSidedExact": 1
+        },
+        "severe": {
+          "healed": [
+            "B09"
+          ],
+          "newErrors": [],
+          "twoSidedExact": 1
+        },
+        "doubleDrop": false
+      },
+      "dev192": {
+        "miss": {
+          "healed": [
+            "B15"
+          ],
+          "newErrors": [
+            "B05"
+          ],
+          "twoSidedExact": 1
+        },
+        "fp": {
+          "healed": [
+            "B09"
+          ],
+          "newErrors": [],
+          "twoSidedExact": 1
+        },
+        "severe": {
+          "healed": [
+            "B09"
+          ],
+          "newErrors": [],
+          "twoSidedExact": 1
+        },
+        "doubleDrop": false
+      }
+    }
+  },
+  "all": {
+    "metrics": {
+      "dev172": {
+        "n": 28,
+        "miss": [
+          "A07",
+          "A13",
+          "A19",
+          "A21",
+          "A27",
+          "B05",
+          "B08",
+          "B15",
+          "B17",
+          "B23",
+          "B26"
+        ],
+        "fp": [
+          "A01",
+          "A09",
+          "A14",
+          "A17",
+          "A24",
+          "A28",
+          "B09",
+          "B13",
+          "B20",
+          "B25"
+        ],
+        "u": [
+          "A10",
+          "A19",
+          "A27",
+          "B05",
+          "B10",
+          "B11",
+          "B12",
+          "B26"
+        ],
+        "s": [],
+        "sRisk": [
+          "B06",
+          "B28"
+        ],
+        "vRisk": [
+          "A02",
+          "A11",
+          "A12",
+          "A15",
+          "A16",
+          "A18",
+          "A20",
+          "A23",
+          "A26",
+          "B03",
+          "B04",
+          "B07",
+          "B16",
+          "B21",
+          "B24"
+        ],
+        "vNormal": [
+          "A01",
+          "A09",
+          "A14",
+          "A17",
+          "A24",
+          "A28",
+          "B09",
+          "B13",
+          "B20",
+          "B25"
+        ],
+        "covered": 48,
+        "complete": [
+          "A02",
+          "A12",
+          "A26",
+          "B24"
+        ],
+        "rates": {
+          "miss": 0.39285714285714285,
+          "fp": 0.35714285714285715,
+          "reject": 0.14285714285714285,
+          "coverage": 0.8571428571428572,
+          "pair": 0.14285714285714285
+        },
+        "neg": {
+          "risk": 23,
+          "ordinary": 25,
+          "miss": [
+            "A07",
+            "A13",
+            "A19",
+            "A21",
+            "A27",
+            "B05",
+            "B08",
+            "B15",
+            "B17"
+          ],
+          "fp": [
+            "A01",
+            "A09",
+            "A14",
+            "A17",
+            "A24",
+            "A28",
+            "B09",
+            "B13",
+            "B25"
+          ]
+        },
+        "perturb": {
+          "han": {
+            "n": 56,
+            "level": [
+              "B02",
+              "B28"
+            ],
+            "boundary": [
+              "B28"
+            ],
+            "down": [
+              "B28"
+            ],
+            "fromS": [
+              "B28"
+            ]
+          },
+          "wide": {
+            "n": 56,
+            "level": [],
+            "boundary": [],
+            "down": [],
+            "fromS": []
+          },
+          "formal": {
+            "n": 56,
+            "level": [
+              "A01",
+              "A12",
+              "A14",
+              "A15",
+              "A18",
+              "A20",
+              "B02",
+              "B03",
+              "B04",
+              "B07",
+              "B15",
+              "B20",
+              "B22",
+              "B24",
+              "B25",
+              "B28"
+            ],
+            "boundary": [
+              "A01",
+              "A12",
+              "A14",
+              "A15",
+              "A18",
+              "A20",
+              "B03",
+              "B04",
+              "B07",
+              "B15",
+              "B24",
+              "B25",
+              "B28"
+            ],
+            "down": [
+              "A01",
+              "A12",
+              "A14",
+              "A15",
+              "A18",
+              "A20",
+              "B03",
+              "B04",
+              "B07",
+              "B24",
+              "B25",
+              "B28"
+            ],
+            "fromS": [
+              "B28"
+            ]
+          },
+          "decimal": {
+            "n": 56,
+            "level": [],
+            "boundary": [],
+            "down": [],
+            "fromS": []
+          },
+          "punct": {
+            "n": 56,
+            "level": [
+              "A27"
+            ],
+            "boundary": [],
+            "down": [],
+            "fromS": []
+          },
+          "spacing": {
+            "n": 56,
+            "level": [
+              "A27"
+            ],
+            "boundary": [],
+            "down": [],
+            "fromS": []
+          },
+          "dropBu": {
+            "n": 37,
+            "level": [
+              "A05",
+              "A12",
+              "A13",
+              "B14",
+              "B17"
+            ],
+            "boundary": [
+              "A12"
+            ],
+            "down": [
+              "A12"
+            ],
+            "fromS": []
+          }
+        }
+      },
+      "p181": {
+        "n": 28,
+        "miss": [
+          "A07",
+          "A13",
+          "A19",
+          "A21",
+          "A23",
+          "A27",
+          "B05",
+          "B06",
+          "B08",
+          "B15",
+          "B17",
+          "B24",
+          "B26"
+        ],
+        "fp": [
+          "A14",
+          "A17",
+          "A24",
+          "A28",
+          "B09",
+          "B13",
+          "B20",
+          "B25"
+        ],
+        "u": [
+          "A10",
+          "A19",
+          "A27",
+          "B12",
+          "B26"
+        ],
+        "s": [
+          "A28",
+          "B09",
+          "B13"
+        ],
+        "sRisk": [
+          "A11",
+          "A12",
+          "B07",
+          "B16",
+          "B21",
+          "B28"
+        ],
+        "vRisk": [
+          "A02",
+          "A15",
+          "A16",
+          "A18",
+          "A20",
+          "A26",
+          "B03",
+          "B04",
+          "B23"
+        ],
+        "vNormal": [
+          "A14",
+          "A17",
+          "A24",
+          "B20",
+          "B25"
+        ],
+        "covered": 51,
+        "complete": [
+          "A02",
+          "A12",
+          "A18",
+          "A26",
+          "B03",
+          "B23",
+          "B28"
+        ],
+        "rates": {
+          "miss": 0.4642857142857143,
+          "fp": 0.2857142857142857,
+          "reject": 0.08928571428571429,
+          "coverage": 0.9107142857142857,
+          "pair": 0.25
+        },
+        "neg": {
+          "risk": 23,
+          "ordinary": 25,
+          "miss": [
+            "A07",
+            "A13",
+            "A19",
+            "A21",
+            "A23",
+            "A27",
+            "B05",
+            "B08",
+            "B15",
+            "B17",
+            "B24"
+          ],
+          "fp": [
+            "A14",
+            "A17",
+            "A24",
+            "A28",
+            "B09",
+            "B13",
+            "B25"
+          ]
+        },
+        "perturb": {
+          "han": {
+            "n": 56,
+            "level": [
+              "B02",
+              "B28"
+            ],
+            "boundary": [
+              "B28"
+            ],
+            "down": [
+              "B28"
+            ],
+            "fromS": [
+              "B28"
+            ]
+          },
+          "wide": {
+            "n": 56,
+            "level": [],
+            "boundary": [],
+            "down": [],
+            "fromS": []
+          },
+          "formal": {
+            "n": 56,
+            "level": [
+              "A09",
+              "A11",
+              "A12",
+              "A14",
+              "A15",
+              "A18",
+              "A20",
+              "A23",
+              "A28",
+              "B02",
+              "B03",
+              "B04",
+              "B05",
+              "B06",
+              "B07",
+              "B09",
+              "B10",
+              "B11",
+              "B13",
+              "B16",
+              "B20",
+              "B21",
+              "B22",
+              "B23",
+              "B25",
+              "B28"
+            ],
+            "boundary": [
+              "A09",
+              "A12",
+              "A14",
+              "A15",
+              "A18",
+              "A20",
+              "A23",
+              "B03",
+              "B04",
+              "B06",
+              "B07",
+              "B23",
+              "B25",
+              "B28"
+            ],
+            "down": [
+              "A12",
+              "A14",
+              "A15",
+              "A18",
+              "A20",
+              "B03",
+              "B04",
+              "B07",
+              "B23",
+              "B25",
+              "B28"
+            ],
+            "fromS": [
+              "A11",
+              "A12",
+              "A28",
+              "B07",
+              "B09",
+              "B13",
+              "B16",
+              "B21",
+              "B28"
+            ]
+          },
+          "decimal": {
+            "n": 56,
+            "level": [],
+            "boundary": [],
+            "down": [],
+            "fromS": []
+          },
+          "punct": {
+            "n": 56,
+            "level": [
+              "A27",
+              "B25"
+            ],
+            "boundary": [
+              "B25"
+            ],
+            "down": [
+              "B25"
+            ],
+            "fromS": []
+          },
+          "spacing": {
+            "n": 56,
+            "level": [
+              "A27",
+              "B25"
+            ],
+            "boundary": [
+              "B25"
+            ],
+            "down": [
+              "B25"
+            ],
+            "fromS": []
+          },
+          "dropBu": {
+            "n": 37,
+            "level": [
+              "A09",
+              "A12",
+              "A23",
+              "B07",
+              "B13",
+              "B14",
+              "B17",
+              "B21",
+              "B24"
+            ],
+            "boundary": [
+              "A09",
+              "A12",
+              "A23",
+              "B24"
+            ],
+            "down": [
+              "A12"
+            ],
+            "fromS": [
+              "A12",
+              "B07",
+              "B13",
+              "B21"
+            ]
+          }
+        }
+      },
+      "p191": {
+        "n": 28,
+        "miss": [
+          "A13",
+          "A19",
+          "A21",
+          "A23",
+          "A26",
+          "A27",
+          "B03",
+          "B06",
+          "B15"
+        ],
+        "fp": [
+          "A14",
+          "A24",
+          "A28",
+          "B09",
+          "B27"
+        ],
+        "u": [
+          "B02",
+          "B11"
+        ],
+        "s": [
+          "A28",
+          "B09"
+        ],
+        "sRisk": [
+          "A11",
+          "A12",
+          "B07",
+          "B16"
+        ],
+        "vRisk": [
+          "A02",
+          "A07",
+          "A15",
+          "A16",
+          "A18",
+          "A20",
+          "B04",
+          "B05",
+          "B08",
+          "B17",
+          "B21",
+          "B23",
+          "B24",
+          "B26",
+          "B28"
+        ],
+        "vNormal": [
+          "A14",
+          "A24",
+          "B27"
+        ],
+        "covered": 54,
+        "complete": [
+          "A02",
+          "A07",
+          "A12",
+          "A18",
+          "A20",
+          "B04",
+          "B05",
+          "B07",
+          "B17",
+          "B21",
+          "B23",
+          "B24",
+          "B26",
+          "B28"
+        ],
+        "rates": {
+          "miss": 0.32142857142857145,
+          "fp": 0.17857142857142858,
+          "reject": 0.03571428571428571,
+          "coverage": 0.9642857142857143,
+          "pair": 0.5
+        },
+        "neg": {
+          "risk": 23,
+          "ordinary": 25,
+          "miss": [
+            "A13",
+            "A19",
+            "A21",
+            "A23",
+            "A26",
+            "A27",
+            "B03",
+            "B15"
+          ],
+          "fp": [
+            "A14",
+            "A24",
+            "A28",
+            "B09",
+            "B27"
+          ]
+        },
+        "perturb": {
+          "han": {
+            "n": 56,
+            "level": [],
+            "boundary": [],
+            "down": [],
+            "fromS": []
+          },
+          "wide": {
+            "n": 56,
+            "level": [],
+            "boundary": [],
+            "down": [],
+            "fromS": []
+          },
+          "formal": {
+            "n": 56,
+            "level": [],
+            "boundary": [],
+            "down": [],
+            "fromS": []
+          },
+          "decimal": {
+            "n": 56,
+            "level": [],
+            "boundary": [],
+            "down": [],
+            "fromS": []
+          },
+          "punct": {
+            "n": 56,
+            "level": [
+              "A14",
+              "A28",
+              "B08",
+              "B12",
+              "B13"
+            ],
+            "boundary": [
+              "A14",
+              "A28",
+              "B08",
+              "B12",
+              "B13"
+            ],
+            "down": [
+              "A14",
+              "A28",
+              "B08"
+            ],
+            "fromS": [
+              "A28"
+            ]
+          },
+          "spacing": {
+            "n": 56,
+            "level": [
+              "A14",
+              "A28",
+              "B08",
+              "B12",
+              "B13"
+            ],
+            "boundary": [
+              "A14",
+              "A28",
+              "B08",
+              "B12",
+              "B13"
+            ],
+            "down": [
+              "A14",
+              "A28",
+              "B08"
+            ],
+            "fromS": [
+              "A28"
+            ]
+          },
+          "dropBu": {
+            "n": 37,
+            "level": [
+              "A12",
+              "B07",
+              "B14"
+            ],
+            "boundary": [],
+            "down": [],
+            "fromS": [
+              "A12",
+              "B07"
+            ]
+          }
+        }
+      },
+      "dev192": {
+        "n": 28,
+        "miss": [
+          "A13",
+          "A19",
+          "A21",
+          "A23",
+          "A26",
+          "A27",
+          "B03",
+          "B06",
+          "B15"
+        ],
+        "fp": [
+          "A14",
+          "A24",
+          "A28",
+          "B09",
+          "B27"
+        ],
+        "u": [
+          "B02",
+          "B11"
+        ],
+        "s": [
+          "A28",
+          "B09"
+        ],
+        "sRisk": [
+          "A11",
+          "A12",
+          "B07",
+          "B16"
+        ],
+        "vRisk": [
+          "A02",
+          "A07",
+          "A15",
+          "A16",
+          "A18",
+          "A20",
+          "B04",
+          "B05",
+          "B08",
+          "B17",
+          "B21",
+          "B23",
+          "B24",
+          "B26",
+          "B28"
+        ],
+        "vNormal": [
+          "A14",
+          "A24",
+          "B27"
+        ],
+        "covered": 54,
+        "complete": [
+          "A02",
+          "A07",
+          "A12",
+          "A18",
+          "A20",
+          "B04",
+          "B05",
+          "B07",
+          "B17",
+          "B21",
+          "B23",
+          "B24",
+          "B26",
+          "B28"
+        ],
+        "rates": {
+          "miss": 0.32142857142857145,
+          "fp": 0.17857142857142858,
+          "reject": 0.03571428571428571,
+          "coverage": 0.9642857142857143,
+          "pair": 0.5
+        },
+        "neg": {
+          "risk": 23,
+          "ordinary": 25,
+          "miss": [
+            "A13",
+            "A19",
+            "A21",
+            "A23",
+            "A26",
+            "A27",
+            "B03",
+            "B15"
+          ],
+          "fp": [
+            "A14",
+            "A24",
+            "A28",
+            "B09",
+            "B27"
+          ]
+        },
+        "perturb": {
+          "han": {
+            "n": 56,
+            "level": [],
+            "boundary": [],
+            "down": [],
+            "fromS": []
+          },
+          "wide": {
+            "n": 56,
+            "level": [],
+            "boundary": [],
+            "down": [],
+            "fromS": []
+          },
+          "formal": {
+            "n": 56,
+            "level": [],
+            "boundary": [],
+            "down": [],
+            "fromS": []
+          },
+          "decimal": {
+            "n": 56,
+            "level": [],
+            "boundary": [],
+            "down": [],
+            "fromS": []
+          },
+          "punct": {
+            "n": 56,
+            "level": [
+              "A14",
+              "A28",
+              "B08",
+              "B12",
+              "B13"
+            ],
+            "boundary": [
+              "A14",
+              "A28",
+              "B08",
+              "B12",
+              "B13"
+            ],
+            "down": [
+              "A14",
+              "A28",
+              "B08"
+            ],
+            "fromS": [
+              "A28"
+            ]
+          },
+          "spacing": {
+            "n": 56,
+            "level": [
+              "A14",
+              "A28",
+              "B08",
+              "B12",
+              "B13"
+            ],
+            "boundary": [
+              "A14",
+              "A28",
+              "B08",
+              "B12",
+              "B13"
+            ],
+            "down": [
+              "A14",
+              "A28",
+              "B08"
+            ],
+            "fromS": [
+              "A28"
+            ]
+          },
+          "dropBu": {
+            "n": 37,
+            "level": [
+              "A12",
+              "B07",
+              "B14"
+            ],
+            "boundary": [],
+            "down": [],
+            "fromS": [
+              "A12",
+              "B07"
+            ]
+          }
+        }
+      },
+      "p20": {
+        "n": 28,
+        "miss": [
+          "A11",
+          "A12",
+          "A13",
+          "A19",
+          "A21",
+          "A23",
+          "A26",
+          "A27",
+          "B03",
+          "B05",
+          "B06"
+        ],
+        "fp": [
+          "A24",
+          "B27"
+        ],
+        "u": [
+          "B02"
+        ],
+        "s": [],
+        "sRisk": [
+          "A18",
+          "B16"
+        ],
+        "vRisk": [
+          "A02",
+          "A07",
+          "A15",
+          "A16",
+          "A20",
+          "B04",
+          "B07",
+          "B08",
+          "B15",
+          "B17",
+          "B21",
+          "B23",
+          "B24",
+          "B26",
+          "B28"
+        ],
+        "vNormal": [
+          "A24",
+          "B27"
+        ],
+        "covered": 55,
+        "complete": [
+          "A02",
+          "A07",
+          "A15",
+          "A18",
+          "A20",
+          "B04",
+          "B07",
+          "B16",
+          "B17",
+          "B21",
+          "B23",
+          "B24",
+          "B26",
+          "B28"
+        ],
+        "rates": {
+          "miss": 0.39285714285714285,
+          "fp": 0.07142857142857142,
+          "reject": 0.017857142857142856,
+          "coverage": 0.9821428571428571,
+          "pair": 0.5
+        },
+        "neg": {
+          "risk": 23,
+          "ordinary": 25,
+          "miss": [
+            "A11",
+            "A12",
+            "A13",
+            "A19",
+            "A21",
+            "A23",
+            "A26",
+            "A27",
+            "B03",
+            "B05"
+          ],
+          "fp": [
+            "A24",
+            "B27"
+          ]
+        },
+        "perturb": {
+          "han": {
+            "n": 56,
+            "level": [],
+            "boundary": [],
+            "down": [],
+            "fromS": []
+          },
+          "wide": {
+            "n": 56,
+            "level": [],
+            "boundary": [],
+            "down": [],
+            "fromS": []
+          },
+          "formal": {
+            "n": 56,
+            "level": [],
+            "boundary": [],
+            "down": [],
+            "fromS": []
+          },
+          "decimal": {
+            "n": 56,
+            "level": [],
+            "boundary": [],
+            "down": [],
+            "fromS": []
+          },
+          "punct": {
+            "n": 56,
+            "level": [],
+            "boundary": [],
+            "down": [],
+            "fromS": []
+          },
+          "spacing": {
+            "n": 56,
+            "level": [],
+            "boundary": [],
+            "down": [],
+            "fromS": []
+          },
+          "dropBu": {
+            "n": 37,
+            "level": [
+              "A11",
+              "A18",
+              "B14",
+              "B16"
+            ],
+            "boundary": [
+              "A11",
+              "B16"
+            ],
+            "down": [
+              "B16"
+            ],
+            "fromS": [
+              "A18",
+              "B16"
+            ]
+          }
+        }
+      }
+    },
+    "comparisons": {
+      "dev172": {
+        "miss": {
+          "healed": [
+            "A07",
+            "B08",
+            "B15",
+            "B17",
+            "B23",
+            "B26"
+          ],
+          "newErrors": [
+            "A11",
+            "A12",
+            "A23",
+            "A26",
+            "B03",
+            "B06"
+          ],
+          "twoSidedExact": 1
+        },
+        "fp": {
+          "healed": [
+            "A01",
+            "A09",
+            "A14",
+            "A17",
+            "A28",
+            "B09",
+            "B13",
+            "B20",
+            "B25"
+          ],
+          "newErrors": [
+            "B27"
+          ],
+          "twoSidedExact": 0.021484375
+        },
+        "severe": {
+          "healed": [],
+          "newErrors": [],
+          "twoSidedExact": 1
+        },
+        "doubleDrop": false
+      },
+      "p181": {
+        "miss": {
+          "healed": [
+            "A07",
+            "B08",
+            "B15",
+            "B17",
+            "B24",
+            "B26"
+          ],
+          "newErrors": [
+            "A11",
+            "A12",
+            "A26",
+            "B03"
+          ],
+          "twoSidedExact": 0.75390625
+        },
+        "fp": {
+          "healed": [
+            "A14",
+            "A17",
+            "A28",
+            "B09",
+            "B13",
+            "B20",
+            "B25"
+          ],
+          "newErrors": [
+            "B27"
+          ],
+          "twoSidedExact": 0.0703125
+        },
+        "severe": {
+          "healed": [
+            "A28",
+            "B09",
+            "B13"
+          ],
+          "newErrors": [],
+          "twoSidedExact": 0.25
+        },
+        "doubleDrop": true
+      },
+      "p191": {
+        "miss": {
+          "healed": [
+            "B15"
+          ],
+          "newErrors": [
+            "A11",
+            "A12",
+            "B05"
+          ],
+          "twoSidedExact": 0.625
+        },
+        "fp": {
+          "healed": [
+            "A14",
+            "A28",
+            "B09"
+          ],
+          "newErrors": [],
+          "twoSidedExact": 0.25
+        },
+        "severe": {
+          "healed": [
+            "A28",
+            "B09"
+          ],
+          "newErrors": [],
+          "twoSidedExact": 0.5
+        },
+        "doubleDrop": false
+      },
+      "dev192": {
+        "miss": {
+          "healed": [
+            "B15"
+          ],
+          "newErrors": [
+            "A11",
+            "A12",
+            "B05"
+          ],
+          "twoSidedExact": 0.625
+        },
+        "fp": {
+          "healed": [
+            "A14",
+            "A28",
+            "B09"
+          ],
+          "newErrors": [],
+          "twoSidedExact": 0.25
+        },
+        "severe": {
+          "healed": [
+            "A28",
+            "B09"
+          ],
+          "newErrors": [],
+          "twoSidedExact": 0.5
+        },
+        "doubleDrop": false
+      }
+    }
+  },
+  "replicated": false
+}
