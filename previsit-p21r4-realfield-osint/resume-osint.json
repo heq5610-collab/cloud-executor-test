@@ -1,0 +1,14 @@
+{
+  "stage": "P21.4-REALFIELD-OSINT-B",
+  "base": "16772db689f62956c91e47bd6a39dbea2c21e359",
+  "branch": "research/previsit-p21r4-realfield-osint-20261228",
+  "status": "PARTIAL_SEALED_PENDING_READBACK",
+  "missing": [
+    "Exact observed app/installation package or existing URL",
+    "Official effective registration and contract party at transaction time",
+    "Exact recharge trigger, price and conversion rule",
+    "Same-order merchant title, channel, amount/date and masked transaction linkage",
+    "Settlement or agency authorization and final beneficiary"
+  ],
+  "next": "Do not open target or ask user to pay. Existing name/device app info screenshot only, redacted; later read already authorized receipt if offered; separate platform product and merchant at time of payment. Keep P21.4 and P21.7 historic, mother frozen."
+}
