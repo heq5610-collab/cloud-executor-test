@@ -1,0 +1,79 @@
+{
+  "stage": "P21.4-MICROENTRY-D",
+  "project": "天眼·反诈 V0.3",
+  "date": "2026-12-28",
+  "status": "PARTIAL_SEALED",
+  "base_commit": "fd036cc00659781b4e27411a2bbbb1f88f6bd825",
+  "preseal_commit": "7619a8d7a18ad3ac99ec12c8bc3b465b92418bc6",
+  "files": [
+    {
+      "path": "previsit-p21r4-microentry/candidate.cjs",
+      "bytes": 1514,
+      "sha256": "c07414f08445c933f4794aca176591ab950707e515883a2f690f9a35aa5292da",
+      "git_blob": "3b7f29e048bf5db9323ed213a83fc814472c6a7d"
+    },
+    {
+      "path": "previsit-p21r4-microentry/protocol.json",
+      "bytes": 2323,
+      "sha256": "e5730fc1c68542e1c7e7e00c97990470ba8f5f2cbdb037c3cb444e2eaaefaffb",
+      "git_blob": "a85d769abc036341154248b76020e5a37019db17"
+    },
+    {
+      "path": "previsit-p21r4-microentry/questions.json",
+      "bytes": 3335,
+      "sha256": "f6888a720b5416dd7fe0812a7e2f83d15728c21f49c112921db58d4f4656cebe",
+      "git_blob": "5c89c962a7a65cf9246558eb4916519ca4ed9a39"
+    },
+    {
+      "path": "previsit-p21r4-microentry/commitment.json",
+      "bytes": 773,
+      "sha256": "966d017e25cabb85bb8a1d7cd4d3eaa1c6a964ca004d7962413cafd7a8125746",
+      "git_blob": "496b93ff964e9dde3d95f4dfa47840bd50243fc7"
+    },
+    {
+      "path": "previsit-p21r4-microentry/predictions.json",
+      "bytes": 17831,
+      "sha256": "fec103df83f8b6cc7884e2f4583e79f5bf0604c6b78a5a5f841946692058bf90",
+      "git_blob": "51d3c0537ac6c1f8db0a35f3dcea0f8c6057e547"
+    },
+    {
+      "path": "previsit-p21r4-microentry/reveal.json",
+      "bytes": 1974,
+      "sha256": "3d4d45e93d8773295584f385093dab9f1b9dc1364d74158e6652f88a96cb8e71",
+      "git_blob": "b36600bf214ea9dd75feceaae40d818b41183b65"
+    },
+    {
+      "path": "previsit-p21r4-microentry/REPORT.md",
+      "bytes": 3097,
+      "sha256": "3283621167497e6dba849b2663fa0b93dc17a8a36cc93e97d76e18969468b62f",
+      "git_blob": "f0023d97ca238e9d26e6cbf639bb5d17fa65c5c0"
+    },
+    {
+      "path": "previsit-p21r4-microentry/evidence.json",
+      "bytes": 9289,
+      "sha256": "025fff455d44dec308a6bd9aa9f7a84edb738c9fb65fd41c968d701d9d64d7ad",
+      "git_blob": "4c3b1941381e7ffc07f1206435f2f964a28d9ad2"
+    },
+    {
+      "path": "previsit-p21r4-microentry/results.json",
+      "bytes": 4622,
+      "sha256": "c57ce9214e09be5ca59630fdc107b8594c85a052fdf9ee6e1b70daaeb0b09e42",
+      "git_blob": "1bf4815f82fd8c5e2a055ef45f941bd7dc765938"
+    },
+    {
+      "path": "previsit-p21r4-microentry/audit.json",
+      "bytes": 3021,
+      "sha256": "957dba701c27529ea329187280d71439518ff9a191cdf0a3a40fc872d6555c7c",
+      "git_blob": "90bb2e1019055d4531517ce0dfe4d97672a82e51"
+    },
+    {
+      "path": "previsit-p21r4-microentry/resume.json",
+      "bytes": 934,
+      "sha256": "7d2a525bb2bd16f8a1abf2d0275c73c897f9ee43aa20100c7768955fb14b6fd0",
+      "git_blob": "f850a7a9aad696808caa587c486391bfa7a43792"
+    }
+  ],
+  "scope": "一真实会话补证、7公开规则对照、16合成盲测人工结构化候选、18决策层不变性测试、支付商户未闭环；非生产验收",
+  "sha256_selftest": "PASS empty and abc",
+  "seal_sha256": "external receipt"
+}
