@@ -1,0 +1,18 @@
+{
+  "order": [
+    "p143.cjs",
+    "p15.cjs"
+  ],
+  "freeze": {
+    "path": "previsit-p15/p15.cjs",
+    "ref": "53b00330361398b0ce4e209c906b18dcecaf7a14",
+    "sha256": "d3c27891d2b012066fc4aefacd56c0b26cc8c9d8f0226499acdc334e96ebae36"
+  },
+  "groups": [
+    "8 pairs amount",
+    "10 pairs terms"
+  ],
+  "rules": "风险非SV漏，普通SV误，U拒判。两率严格降且拒判不增。金额以分与独立答案核对，缺失计未命中。",
+  "predict": "(lines,ms)=>lines.map(t=>{const p=t.split('｜'),r=ms.map(m=>m.assess('https://case.invalid',p));return {t,l:r.map(x=>x.level).join(''),why:r.map(x=>x.why),math:r.at(-1).math}})",
+  "score": "(rows,pairs)=>{const ids=pairs.flat();if(ids.length!==rows.length||new Set(ids).size!==ids.length||ids.some(i=>!rows[i-1]))throw Error('keys');return [...rows[0].l].map((_,j)=>{let level=i=>rows[i-1].l[j],w=i=>'SV'.includes(level(i));return {miss:pairs.filter(([r])=>!w(r)).map(p=>p[0]),fp:pairs.filter(([,n])=>w(n)).map(p=>p[1]),u:ids.filter(i=>level(i)==='U'),whole:pairs.filter(([r,n])=>w(r)&&level(n)==='I').length}})}"
+}
