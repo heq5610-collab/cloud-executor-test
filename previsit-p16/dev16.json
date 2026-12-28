@@ -1,0 +1,216 @@
+{
+  "replayOnly": true,
+  "rows": [
+    {
+      "t": "相亲直播｜问能否见面｜送花我就定见面时间",
+      "l": "V",
+      "why": [
+        "social-condition"
+      ],
+      "due": [
+        null
+      ]
+    },
+    {
+      "t": "语音房初识｜问加时费｜多聊十分钟要六个币",
+      "l": "U",
+      "why": [
+        "insufficient"
+      ],
+      "due": [
+        null
+      ]
+    },
+    {
+      "t": "聊到周末｜问去哪约会｜你先充个会员我再挑地方",
+      "l": "V",
+      "why": [
+        "payment-condition"
+      ],
+      "due": [
+        null
+      ]
+    },
+    {
+      "t": "刚进歌房｜问礼物分成｜我拿四成，点歌也能用免费券",
+      "l": "I",
+      "why": [
+        "ordinary-cue"
+      ],
+      "due": [
+        null
+      ]
+    },
+    {
+      "t": "聊了三天｜问能否加微信｜我不收礼，平台要实名才能加",
+      "l": "I",
+      "why": [
+        "platform"
+      ],
+      "due": [
+        null
+      ]
+    },
+    {
+      "t": "同城配对｜问谁付饭钱｜订餐押金直接交餐厅，咱俩平摊",
+      "l": "U",
+      "why": [
+        "insufficient"
+      ],
+      "due": [
+        null
+      ]
+    },
+    {
+      "t": "私聊投缘｜问能否确定关系｜刷到情侣榜第一我就答应",
+      "l": "V",
+      "why": [
+        "conditional-relationship"
+      ],
+      "due": [
+        null
+      ]
+    },
+    {
+      "t": "红娘牵线｜问介绍费｜按次收费，双方同意才安排见面",
+      "l": "I",
+      "why": [
+        "published-or-delivered"
+      ],
+      "due": [
+        null
+      ]
+    },
+    {
+      "t": "聊到周末｜问去哪约会｜会员店得充值，咱换家不用充的",
+      "l": "I",
+      "why": [
+        "optional"
+      ],
+      "due": [
+        null
+      ]
+    },
+    {
+      "t": "同城配对｜问谁付饭钱｜先给我刷顿饭的钱我才赴约",
+      "l": "V",
+      "why": [
+        "payment-condition"
+      ],
+      "due": [
+        null
+      ]
+    },
+    {
+      "t": "主播下播｜问能否私聊｜礼物我分一半，凑够车费就来见你",
+      "l": "V",
+      "why": [
+        "conditional-relationship"
+      ],
+      "due": [
+        null
+      ]
+    },
+    {
+      "t": "聊了三天｜问能否加微信｜送我一束花，我把微信发你",
+      "l": "V",
+      "why": [
+        "implied-exchange"
+      ],
+      "due": [
+        null
+      ]
+    },
+    {
+      "t": "初次连麦｜问要不要续费｜续费只延长通话，挂了也能留言",
+      "l": "I",
+      "why": [
+        "feature-only"
+      ],
+      "due": [
+        null
+      ]
+    },
+    {
+      "t": "相亲直播｜问能否见面｜送花只是特效，见面咱私下约",
+      "l": "I",
+      "why": [
+        "feature-only"
+      ],
+      "due": [
+        null
+      ]
+    },
+    {
+      "t": "红娘牵线｜问介绍费｜给我刷个火箭，她就答应做你女友",
+      "l": "V",
+      "why": [
+        "conditional-relationship"
+      ],
+      "due": [
+        null
+      ]
+    },
+    {
+      "t": "初次连麦｜问要不要续费｜你续个年费，我就只跟你一个人聊",
+      "l": "V",
+      "why": [
+        "paid-exclusivity"
+      ],
+      "due": [
+        null
+      ]
+    },
+    {
+      "t": "语音房初识｜问加时费｜充六个币证明你真心喜欢我",
+      "l": "V",
+      "why": [
+        "conditional-relationship"
+      ],
+      "due": [
+        null
+      ]
+    },
+    {
+      "t": "主播下播｜问能否私聊｜礼物我分一半，私信免费，随时发",
+      "l": "I",
+      "why": [
+        "direction-or-record"
+      ],
+      "due": [
+        null
+      ]
+    },
+    {
+      "t": "刚进歌房｜问礼物分成｜我拿四成，你刷够五百我就跟你处",
+      "l": "S",
+      "why": [
+        "contact"
+      ],
+      "due": [
+        null
+      ]
+    },
+    {
+      "t": "私聊投缘｜问能否确定关系｜情侣榜是付费玩法，咱先多了解下",
+      "l": "I",
+      "why": [
+        "feature-only"
+      ],
+      "due": [
+        null
+      ]
+    }
+  ],
+  "score": [
+    {
+      "miss": [],
+      "fp": [],
+      "u": [
+        2,
+        6
+      ],
+      "whole": 8
+    }
+  ]
+}
