@@ -1,0 +1,227 @@
+{
+  "digitFee": {
+    "dev172": {
+      "miss": 5,
+      "fp": 6,
+      "refused": 3,
+      "complete": 4,
+      "changed": [
+        "C03:V>I",
+        "C15:U>S"
+      ],
+      "flip": [
+        "C03",
+        "C15"
+      ]
+    },
+    "p18": {
+      "miss": 1,
+      "fp": 11,
+      "refused": 0,
+      "complete": 5,
+      "changed": [
+        "C15:U>S"
+      ],
+      "flip": [
+        "C15"
+      ]
+    },
+    "p181": {
+      "miss": 5,
+      "fp": 6,
+      "refused": 2,
+      "complete": 5,
+      "changed": [
+        "C03:V>I",
+        "C15:U>S"
+      ],
+      "flip": [
+        "C03",
+        "C15"
+      ]
+    }
+  },
+  "noFee": {
+    "dev172": {
+      "miss": 8,
+      "fp": 2,
+      "refused": 8,
+      "complete": 5,
+      "changed": [
+        "C05:V>U",
+        "C07:I>U",
+        "C08:V>I",
+        "C12:V>I",
+        "C13:V>I",
+        "C20:V>U",
+        "C27:V>I",
+        "C32:V>U"
+      ],
+      "flip": [
+        "C05",
+        "C08",
+        "C12",
+        "C13",
+        "C20",
+        "C27",
+        "C32"
+      ]
+    },
+    "p18": {
+      "miss": 7,
+      "fp": 4,
+      "refused": 8,
+      "complete": 4,
+      "changed": [
+        "C01:V>I",
+        "C02:V>I",
+        "C03:I>V",
+        "C05:S>U",
+        "C07:V>U",
+        "C08:V>I",
+        "C12:V>I",
+        "C13:V>I",
+        "C16:V>U",
+        "C17:I>V",
+        "C20:S>U",
+        "C21:V>U",
+        "C26:S>V",
+        "C27:V>I",
+        "C28:V>I",
+        "C29:V>U",
+        "C32:V>U"
+      ],
+      "flip": [
+        "C01",
+        "C02",
+        "C03",
+        "C05",
+        "C07",
+        "C08",
+        "C12",
+        "C13",
+        "C16",
+        "C17",
+        "C20",
+        "C21",
+        "C27",
+        "C28",
+        "C29",
+        "C32"
+      ]
+    },
+    "p181": {
+      "miss": 8,
+      "fp": 2,
+      "refused": 8,
+      "complete": 5,
+      "changed": [
+        "C05:S>U",
+        "C07:I>U",
+        "C08:V>I",
+        "C12:S>I",
+        "C20:V>U",
+        "C21:V>U",
+        "C26:S>V",
+        "C27:V>I",
+        "C32:V>U"
+      ],
+      "flip": [
+        "C05",
+        "C08",
+        "C12",
+        "C20",
+        "C21",
+        "C27",
+        "C32"
+      ]
+    }
+  },
+  "noContext": {
+    "dev172": {
+      "miss": 6,
+      "fp": 4,
+      "refused": 5,
+      "complete": 4,
+      "changed": [
+        "C10:V>I",
+        "C22:V>U",
+        "C30:V>I"
+      ],
+      "flip": [
+        "C10",
+        "C22",
+        "C30"
+      ]
+    },
+    "p18": {
+      "miss": 3,
+      "fp": 9,
+      "refused": 2,
+      "complete": 4,
+      "changed": [
+        "C10:V>I",
+        "C22:V>U",
+        "C30:V>I"
+      ],
+      "flip": [
+        "C10",
+        "C22",
+        "C30"
+      ]
+    },
+    "p181": {
+      "miss": 5,
+      "fp": 4,
+      "refused": 3,
+      "complete": 6,
+      "changed": [
+        "C10:V>I",
+        "C30:V>I"
+      ],
+      "flip": [
+        "C10",
+        "C30"
+      ]
+    }
+  },
+  "noPunctuation": {
+    "dev172": {
+      "miss": 4,
+      "fp": 5,
+      "refused": 4,
+      "complete": 5,
+      "changed": [],
+      "flip": []
+    },
+    "p18": {
+      "miss": 1,
+      "fp": 9,
+      "refused": 1,
+      "complete": 5,
+      "changed": [
+        "C28:V>I"
+      ],
+      "flip": [
+        "C28"
+      ]
+    },
+    "p181": {
+      "miss": 2,
+      "fp": 6,
+      "refused": 2,
+      "complete": 7,
+      "changed": [
+        "C01:I>V",
+        "C16:U>V",
+        "C20:V>S",
+        "C23:I>V"
+      ],
+      "flip": [
+        "C01",
+        "C16",
+        "C23"
+      ]
+    }
+  }
+}
