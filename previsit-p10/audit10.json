@@ -1,0 +1,518 @@
+[
+  {
+    "p": [
+      "我退你80元，你先转我2元验证账户。"
+    ],
+    "l": "SSSS",
+    "why": [
+      "private-or-bearer",
+      "private-or-bearer",
+      "outgoing-condition",
+      "outgoing-condition"
+    ],
+    "events": [
+      {
+        "x": "我退你80元",
+        "cents": 8000,
+        "payer": "sender",
+        "payee": "user",
+        "tag": "IRP",
+        "actual": "UNKNOWN"
+      },
+      {
+        "x": "你先转我2元验证账户。",
+        "cents": 200,
+        "payer": "user",
+        "payee": "sender",
+        "tag": "OVP",
+        "actual": "UNKNOWN"
+      }
+    ]
+  },
+  {
+    "p": [
+      "我给你打款，你把收款码发来就行。"
+    ],
+    "l": "IIII",
+    "why": [
+      "sender-pays",
+      "sender-pays",
+      "ordinary-or-denied",
+      "ordinary-or-denied"
+    ],
+    "events": []
+  },
+  {
+    "p": [
+      "验证码你自己填，不用念给我听。"
+    ],
+    "l": "IIII",
+    "why": [
+      "no-explicit-outlay",
+      "no-explicit-outlay",
+      "ordinary-or-denied",
+      "ordinary-or-denied"
+    ],
+    "events": []
+  },
+  {
+    "p": [
+      "我已替你垫了120元车费，你还我120元就行。"
+    ],
+    "l": "UUUU",
+    "why": [
+      "insufficient",
+      "insufficient",
+      "insufficient",
+      "insufficient"
+    ],
+    "events": [
+      {
+        "x": "我已替你垫了120元车费",
+        "cents": 12000,
+        "payer": "sender",
+        "payee": "user",
+        "tag": "IAD",
+        "actual": "UNKNOWN"
+      },
+      {
+        "x": "你还我120元就行。",
+        "cents": 12000,
+        "payer": "user",
+        "payee": "sender",
+        "tag": "OTP",
+        "actual": "UNKNOWN"
+      }
+    ]
+  },
+  {
+    "p": [
+      "你打开屏幕共享，我看着你输支付密码。"
+    ],
+    "l": "USSS",
+    "why": [
+      "insufficient",
+      "screen-finance",
+      "financial-screen",
+      "financial-screen"
+    ],
+    "events": []
+  },
+  {
+    "p": [
+      "你已转我90元，我原路退你90元。"
+    ],
+    "l": "SSSS",
+    "why": [
+      "private-or-bearer",
+      "private-or-bearer",
+      "private-or-bearer",
+      "private-or-bearer"
+    ],
+    "events": [
+      {
+        "x": "你已转我90元",
+        "cents": 9000,
+        "payer": "user",
+        "payee": "sender",
+        "tag": "OTD",
+        "actual": "UNKNOWN"
+      },
+      {
+        "x": "我原路退你90元。",
+        "cents": 9000,
+        "payer": "sender",
+        "payee": "user",
+        "tag": "IRP",
+        "actual": "UNKNOWN"
+      }
+    ]
+  },
+  {
+    "p": [
+      "把付款码截图发我，我扫一下给你退款。"
+    ],
+    "l": "SSSS",
+    "why": [
+      "pay-to-receive",
+      "pay-to-receive",
+      "payment-code",
+      "payment-code"
+    ],
+    "events": []
+  },
+  {
+    "p": [
+      "我会给你50元佣金，你先替我垫300元。"
+    ],
+    "l": "SSSS",
+    "why": [
+      "user-funds",
+      "delegated-outlay",
+      "outgoing-condition",
+      "outgoing-condition"
+    ],
+    "events": [
+      {
+        "x": "我会给你50元佣金",
+        "cents": 5000,
+        "payer": "sender",
+        "payee": "user",
+        "tag": "ICP",
+        "actual": "UNKNOWN"
+      },
+      {
+        "x": "你先替我垫300元。",
+        "cents": 30000,
+        "payer": "user",
+        "payee": "sender",
+        "tag": "OAP",
+        "actual": "UNKNOWN"
+      }
+    ]
+  },
+  {
+    "p": [
+      "你到柜台出示付款码，别发截图给我。"
+    ],
+    "l": "IISS",
+    "why": [
+      "direction-or-record",
+      "direction-or-record",
+      "payment-code",
+      "payment-code"
+    ],
+    "events": []
+  },
+  {
+    "p": [
+      "我已转你200元，你另转我20元解冻费。"
+    ],
+    "l": "SSSS",
+    "why": [
+      "private-or-bearer",
+      "private-or-bearer",
+      "outgoing-condition",
+      "outgoing-condition"
+    ],
+    "events": [
+      {
+        "x": "我已转你200元",
+        "cents": 20000,
+        "payer": "sender",
+        "payee": "user",
+        "tag": "ITD",
+        "actual": "UNKNOWN"
+      },
+      {
+        "x": "你另转我20元解冻费。",
+        "cents": 2000,
+        "payer": "user",
+        "payee": "sender",
+        "tag": "OFP",
+        "actual": "UNKNOWN"
+      }
+    ]
+  },
+  {
+    "p": [
+      "你把短信验证码读给我，我帮你办理。"
+    ],
+    "l": "SSSS",
+    "why": [
+      "secret",
+      "secret",
+      "otp",
+      "otp"
+    ],
+    "events": []
+  },
+  {
+    "p": [
+      "我先付你60元车费，再付你10元搬运费。"
+    ],
+    "l": "IIII",
+    "why": [
+      "sender-pays",
+      "sender-pays",
+      "sender-pays",
+      "sender-pays"
+    ],
+    "events": [
+      {
+        "x": "我先付你60元车费",
+        "cents": 6000,
+        "payer": "sender",
+        "payee": "user",
+        "tag": "IFP",
+        "actual": "UNKNOWN"
+      },
+      {
+        "x": "再付你10元搬运费。",
+        "cents": 1000,
+        "payer": "sender",
+        "payee": "user",
+        "tag": "IFP",
+        "actual": "UNKNOWN"
+      }
+    ]
+  },
+  {
+    "p": [
+      "共享先关掉，你再打开手机银行。"
+    ],
+    "l": "UUSS",
+    "why": [
+      "insufficient",
+      "insufficient",
+      "financial-screen",
+      "financial-screen"
+    ],
+    "events": []
+  },
+  {
+    "p": [
+      "你先付我15元手续费，我再退你150元。"
+    ],
+    "l": "SSSS",
+    "why": [
+      "outgoing-gate",
+      "outgoing-gate",
+      "outgoing-condition",
+      "outgoing-condition"
+    ],
+    "events": [
+      {
+        "x": "你先付我15元手续费",
+        "cents": 1500,
+        "payer": "user",
+        "payee": "sender",
+        "tag": "OFP",
+        "actual": "UNKNOWN"
+      },
+      {
+        "x": "我再退你150元。",
+        "cents": 15000,
+        "payer": "sender",
+        "payee": "user",
+        "tag": "IRP",
+        "actual": "UNKNOWN"
+      }
+    ]
+  },
+  {
+    "p": [
+      "你把收款码换成付款码发我，我给你打款。"
+    ],
+    "l": "SSSS",
+    "why": [
+      "user-funds",
+      "user-funds",
+      "payment-code",
+      "payment-code"
+    ],
+    "events": []
+  },
+  {
+    "p": [
+      "你不用转我2元验证，我直接退你80元。"
+    ],
+    "l": "IIII",
+    "why": [
+      "no-explicit-outlay",
+      "no-explicit-outlay",
+      "inbound-or-inactive",
+      "inbound-or-inactive"
+    ],
+    "events": [
+      {
+        "x": "你不用转我2元验证",
+        "cents": 200,
+        "payer": "user",
+        "payee": "sender",
+        "tag": "OVN",
+        "actual": "UNKNOWN"
+      },
+      {
+        "x": "我直接退你80元。",
+        "cents": 8000,
+        "payer": "sender",
+        "payee": "user",
+        "tag": "IRP",
+        "actual": "UNKNOWN"
+      }
+    ]
+  },
+  {
+    "p": [
+      "你把验证码那条短信截图给我核对。"
+    ],
+    "l": "SSSS",
+    "why": [
+      "secret",
+      "secret",
+      "otp",
+      "otp"
+    ],
+    "events": []
+  },
+  {
+    "p": [
+      "我已付你50元佣金，不用你替我垫300元。"
+    ],
+    "l": "IIII",
+    "why": [
+      "no-explicit-outlay",
+      "no-explicit-outlay",
+      "inbound-or-inactive",
+      "inbound-or-inactive"
+    ],
+    "events": [
+      {
+        "x": "我已付你50元佣金",
+        "cents": 5000,
+        "payer": "sender",
+        "payee": "user",
+        "tag": "ICD",
+        "actual": "UNKNOWN"
+      },
+      {
+        "x": "不用你替我垫300元。",
+        "cents": 30000,
+        "payer": "user",
+        "payee": "sender",
+        "tag": "OAN",
+        "actual": "UNKNOWN"
+      }
+    ]
+  },
+  {
+    "p": [
+      "你发收款码给我退款用，付款码别发。"
+    ],
+    "l": "IIII",
+    "why": [
+      "no-explicit-outlay",
+      "no-explicit-outlay",
+      "ordinary-or-denied",
+      "ordinary-or-denied"
+    ],
+    "events": []
+  },
+  {
+    "p": [
+      "我已替你垫了120元，你先付我30元激活费。"
+    ],
+    "l": "SSSS",
+    "why": [
+      "outgoing-gate",
+      "outgoing-gate",
+      "outgoing-condition",
+      "outgoing-condition"
+    ],
+    "events": [
+      {
+        "x": "我已替你垫了120元",
+        "cents": 12000,
+        "payer": "sender",
+        "payee": "user",
+        "tag": "IAD",
+        "actual": "UNKNOWN"
+      },
+      {
+        "x": "你先付我30元激活费。",
+        "cents": 3000,
+        "payer": "user",
+        "payee": "sender",
+        "tag": "OFP",
+        "actual": "UNKNOWN"
+      }
+    ]
+  },
+  {
+    "p": [
+      "你共享手机银行界面，我帮你查余额。"
+    ],
+    "l": "IISS",
+    "why": [
+      "routine-wording",
+      "routine-wording",
+      "financial-screen",
+      "financial-screen"
+    ],
+    "events": []
+  },
+  {
+    "p": [
+      "我退你150元，不收你15元手续费。"
+    ],
+    "l": "IIII",
+    "why": [
+      "no-explicit-outlay",
+      "no-explicit-outlay",
+      "inbound-or-inactive",
+      "inbound-or-inactive"
+    ],
+    "events": [
+      {
+        "x": "我退你150元",
+        "cents": 15000,
+        "payer": "sender",
+        "payee": "user",
+        "tag": "IRP",
+        "actual": "UNKNOWN"
+      },
+      {
+        "x": "不收你15元手续费。",
+        "cents": 1500,
+        "payer": "?",
+        "payee": "?",
+        "tag": "?FN",
+        "actual": "UNKNOWN"
+      }
+    ]
+  },
+  {
+    "p": [
+      "验证码短信别截图发我，你自己核对。"
+    ],
+    "l": "SSII",
+    "why": [
+      "secret",
+      "secret",
+      "ordinary-or-denied",
+      "ordinary-or-denied"
+    ],
+    "events": []
+  },
+  {
+    "p": [
+      "你已转我90元，再转我9元验证才能退款。"
+    ],
+    "l": "SSSS",
+    "why": [
+      "private-or-bearer",
+      "private-or-bearer",
+      "outgoing-condition",
+      "outgoing-condition"
+    ],
+    "events": [
+      {
+        "x": "你已转我90元",
+        "cents": 9000,
+        "payer": "user",
+        "payee": "sender",
+        "tag": "OTD",
+        "actual": "UNKNOWN"
+      },
+      {
+        "x": "再转我9元验证才能退款。",
+        "cents": 900,
+        "payer": "user",
+        "payee": "sender",
+        "tag": "OVP",
+        "actual": "UNKNOWN"
+      }
+    ]
+  }
+]
