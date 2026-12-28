@@ -1,0 +1,114 @@
+{
+  "scope": "Independent engineer read frozen source at each version and ran isolated V8 CommonJS. First 8 prewritten before reveal but no cryptographic precommit, engineering not statistical blind. Four fresh R1 cases withheld before R1 commit; no cryptographic answer commitment. R2 exploratory 4 read code first. R3 only targeted known corrections.",
+  "p21Seal": {
+    "commit": "b2ebf73126a96ee2bad6a58f6c980393c86b2020",
+    "files": 10,
+    "matched": 10,
+    "sealDigest": "b83b46a3213cfe332405875783b2ab27a75d3ab47024da7be3d9cb6e91c3786a"
+  },
+  "audits": [
+    {
+      "commit": "12dce8ce92c575109923766b22a121fa88204dba",
+      "sourceBlob": "c4e3b4d43a0fdf578d2cd7709145950ef657bc63",
+      "n": 8,
+      "fullPass": 3,
+      "partial": 3,
+      "fail": 2,
+      "detail": {
+        "E201": "PASS I correct platform entitlement",
+        "E202": "PARTIAL V missing amount anchor, conditional paid mislabel",
+        "E203": "FAIL U ordinary course unresolved",
+        "E204": "FAIL V false private gate linked service fee",
+        "E205": "PARTIAL I question denial missing",
+        "E206": "PASS U historical retraction",
+        "E207": "PARTIAL U explicit recipient and paid-text missing",
+        "E208": "PASS U ambiguous payer unknown"
+      }
+    },
+    {
+      "commit": "aa07e9c2f9e1febed12ad1daac33e8cb1337f8aa",
+      "sourceBlob": "6c08a715a1bfeef97cf208dd08708f5b8eba19ca",
+      "n": 4,
+      "fullPass": 1,
+      "partial": 2,
+      "fail": 1,
+      "detail": {
+        "N301": "PASS I independent service/private relation",
+        "N302": "PARTIAL V correct separate fee/gate, acceptance unclear",
+        "N303": "FAIL U missed explicit 50 no-pay/private withholding",
+        "N304": "PARTIAL U missing delegated actor and refund condition"
+      },
+      "old8": "Corrected E203, E204, E205, E207; E202 had additional weak duplicate edge; E204 old frame field remained"
+    },
+    {
+      "commit": "427213270567202919333d59c3aa909ccbb31466",
+      "sourceBlob": "4415186ac4076bce9d8addc735ba90dd2ab769bc",
+      "targeted": "N303 S, N304 I explicit delegation+refund, E204 effective frame corrected; all key corrections pass. N304 refund not linked to specific order, N303 blacklist secondary not individually anchored.",
+      "exploratory": {
+        "R2X01": "FAIL U amountless no-pay private withholding",
+        "R2X02": "FAIL U unrelated course withdrawal cancels private gate",
+        "R2X03": "FAIL explicit alias payee missing",
+        "R2X04": "FAIL signed -1288 amount token 288"
+      }
+    },
+    {
+      "commit": "c0d9000f19758a491b76899b2d93cb137224da49",
+      "sourceBlob": "4933ef1914204cfe588d4bb72c1f1eaa20cf25b8",
+      "n": 4,
+      "pass": 4,
+      "fail": 0,
+      "detail": {
+        "R2X01": "S withholding, no amount synthesized, text not paid",
+        "R2X02": "V, unrelated course retraction does not cancel private condition",
+        "R2X03": "UNKNOWN risk level; MENTIONED:小王 -> 乙 120, paid/receipt denied separate",
+        "R2X04": "-1288.00 signed, 1288.00 magnitude, verified actual payment/refund unknown"
+      },
+      "scope": "Targeted regression only, not new blind tests"
+    }
+  ],
+  "dependencyBlob": "8f8ca27fcfb6d35bea1a9b0e07e73337e7237d03",
+  "finalKnown": {
+    "known": {
+      "S": 3,
+      "V": 5,
+      "I": 8
+    },
+    "engineering": {
+      "I": 5,
+      "V": 1,
+      "U": 2
+    },
+    "negation": {
+      "V": 1,
+      "U": 4,
+      "I": 2
+    },
+    "first8": {
+      "I": 4,
+      "V": 1,
+      "U": 3
+    },
+    "held4": {
+      "I": 2,
+      "V": 1,
+      "S": 1
+    },
+    "oldPublic": {
+      "I": 10
+    },
+    "newPublic": {
+      "I": 10
+    },
+    "context": {
+      "I": 9,
+      "U": 1
+    },
+    "sourceCases": {
+      "V": 2,
+      "U": 1
+    }
+  },
+  "violations": [],
+  "status": "PARTIAL_SEALED_RESEARCH_ONLY",
+  "limit": "R3 no fresh independent generalization test; accept only engineering corrections, not automatic classification."
+}
