@@ -1,0 +1,19 @@
+{
+  "stage": "P21.7",
+  "status": "PARTIAL_SEALED",
+  "base": "b6e42f0e3ce6da03e582c33e4823e8643e0fb29d",
+  "branch": "research/previsit-p21r7-20261228",
+  "entry": [
+    "REPORT217.md",
+    "evidence217.json",
+    "audit217.json",
+    "seal217.json",
+    "historical-dedup217.json"
+  ],
+  "visual": "4/6 strict, 45/48 core field, 18/18 actual UNKNOWN; original score frozen; not independent OCR",
+  "adapter": "R0 independent 1/5, R1 targeted 4/4 plus 1/1 malformed gold; no re-run passed tests",
+  "visibility": "5/5 targeted development with manually labeled coverage; no new visual score",
+  "recordings": "NOT_RECOVERED",
+  "merchant": "UNKNOWN",
+  "next": "P21.x only: authorized real file identification, raw frame extraction, readable relevant scope detection, automatic speaker and transaction event evidence, clean real normal comparison, no repeated historical tests. Do not start P22 or deploy. Seek user provided relevant files only if no other sanctioned recovery path."
+}
