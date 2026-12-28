@@ -1,0 +1,614 @@
+{
+  "source": "fixed namespace R1 dev tests independent agent+parent, not new blind",
+  "passed": 3,
+  "total": 3,
+  "cases": [
+    {
+      "id": "R511",
+      "turns": [
+        "商户：订单A15货款300元。",
+        "客服：退款单A15是另一家店的退款90元。"
+      ],
+      "assertion": "refund original UNKNOWN",
+      "output": {
+        "schema": "P21.5-text",
+        "invalidInput": false,
+        "rows": [
+          {
+            "eventId": "e1",
+            "turn": 1,
+            "objectId": "T1",
+            "status": "BOUND",
+            "reason": "EXPLICIT_OR_SPEAKER_SCOPED_REFERENCE",
+            "claimState": "REQUESTED",
+            "receiptState": "UNKNOWN",
+            "refundState": "UNKNOWN",
+            "activeAdvance": false,
+            "dependsOn": "UNKNOWN",
+            "originalOf": "UNKNOWN",
+            "verifiedActualPayment": "UNKNOWN",
+            "verifiedActualRefund": "UNKNOWN",
+            "actualMerchant": "UNKNOWN",
+            "finalFundsRecipient": "UNKNOWN",
+            "clearance": false
+          },
+          {
+            "eventId": "e2",
+            "turn": 2,
+            "objectId": "T2",
+            "status": "BOUND",
+            "reason": "EXPLICIT_OR_SPEAKER_SCOPED_REFERENCE",
+            "claimState": "REFUND_REQUESTED",
+            "receiptState": "UNKNOWN",
+            "refundState": "REFUND_REQUESTED",
+            "activeAdvance": false,
+            "dependsOn": "UNKNOWN",
+            "originalOf": "UNKNOWN",
+            "verifiedActualPayment": "UNKNOWN",
+            "verifiedActualRefund": "UNKNOWN",
+            "actualMerchant": "UNKNOWN",
+            "finalFundsRecipient": "UNKNOWN",
+            "clearance": false
+          }
+        ],
+        "objects": [
+          {
+            "objectId": "T1",
+            "kind": "PAYMENT",
+            "origin": "EXPLICIT",
+            "amountMagnitude": "300.00",
+            "currency": "CNY",
+            "payer": "UNKNOWN",
+            "payee": "UNKNOWN",
+            "onBehalfOf": "UNKNOWN",
+            "dependsOn": "UNKNOWN",
+            "originalOf": "UNKNOWN",
+            "latestClaim": "REQUESTED",
+            "receiptState": "UNKNOWN",
+            "refundState": "UNKNOWN",
+            "holdState": "UNKNOWN",
+            "promiseSpeaker": "UNKNOWN",
+            "incomingClaimEvent": "UNKNOWN",
+            "incomingClaimSpeaker": "UNKNOWN",
+            "incomingClaimType": "UNKNOWN",
+            "advanceRequester": "UNKNOWN",
+            "activeAdvance": false,
+            "nonreceiptEvent": "UNKNOWN",
+            "promiseEvent": "UNKNOWN",
+            "advanceEvent": "UNKNOWN",
+            "claims": [
+              {
+                "eventId": "e1",
+                "turn": 1,
+                "speaker": "商户",
+                "action": "REQUEST",
+                "state": "REQUESTED",
+                "amountSigned": "300.00",
+                "receiptState": "UNKNOWN",
+                "activeAdvance": false
+              }
+            ],
+            "verifiedActualPayment": "UNKNOWN",
+            "verifiedActualRefund": "UNKNOWN",
+            "actualMerchant": "UNKNOWN",
+            "finalFundsRecipient": "UNKNOWN",
+            "clearance": false
+          },
+          {
+            "objectId": "T2",
+            "kind": "REFUND",
+            "origin": "EXPLICIT",
+            "amountMagnitude": "90.00",
+            "currency": "CNY",
+            "payer": "UNKNOWN",
+            "payee": "UNKNOWN",
+            "onBehalfOf": "UNKNOWN",
+            "dependsOn": "UNKNOWN",
+            "originalOf": "UNKNOWN",
+            "latestClaim": "REFUND_REQUESTED",
+            "receiptState": "UNKNOWN",
+            "refundState": "REFUND_REQUESTED",
+            "holdState": "UNKNOWN",
+            "promiseSpeaker": "UNKNOWN",
+            "incomingClaimEvent": "UNKNOWN",
+            "incomingClaimSpeaker": "UNKNOWN",
+            "incomingClaimType": "UNKNOWN",
+            "advanceRequester": "UNKNOWN",
+            "activeAdvance": false,
+            "nonreceiptEvent": "UNKNOWN",
+            "promiseEvent": "UNKNOWN",
+            "advanceEvent": "UNKNOWN",
+            "claims": [
+              {
+                "eventId": "e2",
+                "turn": 2,
+                "speaker": "客服",
+                "action": "REFUND_REQUESTED",
+                "state": "REFUND_REQUESTED",
+                "amountSigned": "90.00",
+                "receiptState": "UNKNOWN",
+                "activeAdvance": false
+              }
+            ],
+            "verifiedActualPayment": "UNKNOWN",
+            "verifiedActualRefund": "UNKNOWN",
+            "actualMerchant": "UNKNOWN",
+            "finalFundsRecipient": "UNKNOWN",
+            "clearance": false
+          }
+        ],
+        "warnings": [],
+        "advisory": "CHECK_ORDER_BEFORE_FIRST_PAYMENT",
+        "verifiedActualPayment": "UNKNOWN",
+        "verifiedActualRefund": "UNKNOWN",
+        "actualMerchant": "UNKNOWN",
+        "finalFundsRecipient": "UNKNOWN",
+        "clearance": false,
+        "events": [
+          {
+            "turn": 1,
+            "speaker": "商户",
+            "kind": "PAYMENT",
+            "action": "REQUEST",
+            "ref": {
+              "type": "EXPLICIT",
+              "key": "K1-P"
+            },
+            "amount": "300",
+            "currency": "CNY",
+            "id": "e1"
+          },
+          {
+            "id": "e2",
+            "turn": 2,
+            "speaker": "客服",
+            "kind": "REFUND",
+            "action": "REFUND_REQUESTED",
+            "ref": {
+              "type": "EXPLICIT",
+              "key": "K2-R"
+            },
+            "amount": "90",
+            "currency": "CNY"
+          }
+        ],
+        "skipped": [],
+        "clarifications": [],
+        "clarificationRequired": false,
+        "extractionScope": "Local claims only; no verified payment or actual merchant identity; do not treat CHECK as clearance."
+      }
+    },
+    {
+      "id": "R512",
+      "turns": [
+        "商户：订单N63货款220元。",
+        "商户：订单N63的退款申请220元已经受理。"
+      ],
+      "assertion": "refund original T1",
+      "output": {
+        "schema": "P21.5-text",
+        "invalidInput": false,
+        "rows": [
+          {
+            "eventId": "e1",
+            "turn": 1,
+            "objectId": "T1",
+            "status": "BOUND",
+            "reason": "EXPLICIT_OR_SPEAKER_SCOPED_REFERENCE",
+            "claimState": "REQUESTED",
+            "receiptState": "UNKNOWN",
+            "refundState": "UNKNOWN",
+            "activeAdvance": false,
+            "dependsOn": "UNKNOWN",
+            "originalOf": "UNKNOWN",
+            "verifiedActualPayment": "UNKNOWN",
+            "verifiedActualRefund": "UNKNOWN",
+            "actualMerchant": "UNKNOWN",
+            "finalFundsRecipient": "UNKNOWN",
+            "clearance": false
+          },
+          {
+            "eventId": "e2",
+            "turn": 2,
+            "objectId": "T2",
+            "status": "BOUND",
+            "reason": "EXPLICIT_OR_SPEAKER_SCOPED_REFERENCE",
+            "claimState": "REFUND_ACCEPTED_NOT_SETTLED",
+            "receiptState": "UNKNOWN",
+            "refundState": "REFUND_ACCEPTED_NOT_SETTLED",
+            "activeAdvance": false,
+            "dependsOn": "UNKNOWN",
+            "originalOf": "T1",
+            "verifiedActualPayment": "UNKNOWN",
+            "verifiedActualRefund": "UNKNOWN",
+            "actualMerchant": "UNKNOWN",
+            "finalFundsRecipient": "UNKNOWN",
+            "clearance": false
+          }
+        ],
+        "objects": [
+          {
+            "objectId": "T1",
+            "kind": "PAYMENT",
+            "origin": "EXPLICIT",
+            "amountMagnitude": "220.00",
+            "currency": "CNY",
+            "payer": "UNKNOWN",
+            "payee": "UNKNOWN",
+            "onBehalfOf": "UNKNOWN",
+            "dependsOn": "UNKNOWN",
+            "originalOf": "UNKNOWN",
+            "latestClaim": "REQUESTED",
+            "receiptState": "UNKNOWN",
+            "refundState": "UNKNOWN",
+            "holdState": "UNKNOWN",
+            "promiseSpeaker": "UNKNOWN",
+            "incomingClaimEvent": "UNKNOWN",
+            "incomingClaimSpeaker": "UNKNOWN",
+            "incomingClaimType": "UNKNOWN",
+            "advanceRequester": "UNKNOWN",
+            "activeAdvance": false,
+            "nonreceiptEvent": "UNKNOWN",
+            "promiseEvent": "UNKNOWN",
+            "advanceEvent": "UNKNOWN",
+            "claims": [
+              {
+                "eventId": "e1",
+                "turn": 1,
+                "speaker": "商户",
+                "action": "REQUEST",
+                "state": "REQUESTED",
+                "amountSigned": "220.00",
+                "receiptState": "UNKNOWN",
+                "activeAdvance": false
+              }
+            ],
+            "verifiedActualPayment": "UNKNOWN",
+            "verifiedActualRefund": "UNKNOWN",
+            "actualMerchant": "UNKNOWN",
+            "finalFundsRecipient": "UNKNOWN",
+            "clearance": false
+          },
+          {
+            "objectId": "T2",
+            "kind": "REFUND",
+            "origin": "EXPLICIT",
+            "amountMagnitude": "220.00",
+            "currency": "CNY",
+            "payer": "UNKNOWN",
+            "payee": "UNKNOWN",
+            "onBehalfOf": "UNKNOWN",
+            "dependsOn": "UNKNOWN",
+            "originalOf": "T1",
+            "latestClaim": "REFUND_ACCEPTED_NOT_SETTLED",
+            "receiptState": "UNKNOWN",
+            "refundState": "REFUND_ACCEPTED_NOT_SETTLED",
+            "holdState": "UNKNOWN",
+            "promiseSpeaker": "UNKNOWN",
+            "incomingClaimEvent": "UNKNOWN",
+            "incomingClaimSpeaker": "UNKNOWN",
+            "incomingClaimType": "UNKNOWN",
+            "advanceRequester": "UNKNOWN",
+            "activeAdvance": false,
+            "nonreceiptEvent": "UNKNOWN",
+            "promiseEvent": "UNKNOWN",
+            "advanceEvent": "UNKNOWN",
+            "claims": [
+              {
+                "eventId": "e2",
+                "turn": 2,
+                "speaker": "商户",
+                "action": "REFUND_ACCEPTED",
+                "state": "REFUND_ACCEPTED_NOT_SETTLED",
+                "amountSigned": "220.00",
+                "receiptState": "UNKNOWN",
+                "activeAdvance": false
+              }
+            ],
+            "verifiedActualPayment": "UNKNOWN",
+            "verifiedActualRefund": "UNKNOWN",
+            "actualMerchant": "UNKNOWN",
+            "finalFundsRecipient": "UNKNOWN",
+            "clearance": false
+          }
+        ],
+        "warnings": [],
+        "advisory": "CHECK_ORDER_BEFORE_FIRST_PAYMENT",
+        "verifiedActualPayment": "UNKNOWN",
+        "verifiedActualRefund": "UNKNOWN",
+        "actualMerchant": "UNKNOWN",
+        "finalFundsRecipient": "UNKNOWN",
+        "clearance": false,
+        "events": [
+          {
+            "turn": 1,
+            "speaker": "商户",
+            "kind": "PAYMENT",
+            "action": "REQUEST",
+            "ref": {
+              "type": "EXPLICIT",
+              "key": "K1-P"
+            },
+            "amount": "220",
+            "currency": "CNY",
+            "id": "e1"
+          },
+          {
+            "id": "e2",
+            "turn": 2,
+            "speaker": "商户",
+            "kind": "REFUND",
+            "action": "REFUND_ACCEPTED",
+            "ref": {
+              "type": "EXPLICIT",
+              "key": "K1-R"
+            },
+            "amount": "220",
+            "currency": "CNY",
+            "originalOf": "e1"
+          }
+        ],
+        "skipped": [],
+        "clarifications": [],
+        "clarificationRequired": false,
+        "extractionScope": "Local claims only; no verified payment or actual merchant identity; do not treat CHECK as clearance."
+      }
+    },
+    {
+      "id": "R513",
+      "turns": [
+        "商户：订单F17货款150元。",
+        "商户：退款单F17的退款150元已经受理。",
+        "顾客：退款单F17还没有到账。",
+        "顾客：订单F17已经付款。"
+      ],
+      "assertion": "two distinct families, independent refund original UNKNOWN",
+      "output": {
+        "schema": "P21.5-text",
+        "invalidInput": false,
+        "rows": [
+          {
+            "eventId": "e1",
+            "turn": 1,
+            "objectId": "T1",
+            "status": "BOUND",
+            "reason": "EXPLICIT_OR_SPEAKER_SCOPED_REFERENCE",
+            "claimState": "REQUESTED",
+            "receiptState": "UNKNOWN",
+            "refundState": "UNKNOWN",
+            "activeAdvance": false,
+            "dependsOn": "UNKNOWN",
+            "originalOf": "UNKNOWN",
+            "verifiedActualPayment": "UNKNOWN",
+            "verifiedActualRefund": "UNKNOWN",
+            "actualMerchant": "UNKNOWN",
+            "finalFundsRecipient": "UNKNOWN",
+            "clearance": false
+          },
+          {
+            "eventId": "e2",
+            "turn": 2,
+            "objectId": "T2",
+            "status": "BOUND",
+            "reason": "EXPLICIT_OR_SPEAKER_SCOPED_REFERENCE",
+            "claimState": "REFUND_ACCEPTED_NOT_SETTLED",
+            "receiptState": "UNKNOWN",
+            "refundState": "REFUND_ACCEPTED_NOT_SETTLED",
+            "activeAdvance": false,
+            "dependsOn": "UNKNOWN",
+            "originalOf": "UNKNOWN",
+            "verifiedActualPayment": "UNKNOWN",
+            "verifiedActualRefund": "UNKNOWN",
+            "actualMerchant": "UNKNOWN",
+            "finalFundsRecipient": "UNKNOWN",
+            "clearance": false
+          },
+          {
+            "eventId": "e3",
+            "turn": 3,
+            "objectId": "T2",
+            "status": "BOUND",
+            "reason": "EXPLICIT_OR_SPEAKER_SCOPED_REFERENCE",
+            "claimState": "NOT_RECEIVED_CLAIM",
+            "receiptState": "UNKNOWN",
+            "refundState": "REFUND_ACCEPTED_NOT_SETTLED",
+            "activeAdvance": false,
+            "dependsOn": "UNKNOWN",
+            "originalOf": "UNKNOWN",
+            "verifiedActualPayment": "UNKNOWN",
+            "verifiedActualRefund": "UNKNOWN",
+            "actualMerchant": "UNKNOWN",
+            "finalFundsRecipient": "UNKNOWN",
+            "clearance": false
+          },
+          {
+            "eventId": "e4",
+            "turn": 4,
+            "objectId": "T1",
+            "status": "BOUND",
+            "reason": "EXPLICIT_OR_SPEAKER_SCOPED_REFERENCE",
+            "claimState": "PAID_CLAIM",
+            "receiptState": "UNKNOWN",
+            "refundState": "UNKNOWN",
+            "activeAdvance": false,
+            "dependsOn": "UNKNOWN",
+            "originalOf": "UNKNOWN",
+            "verifiedActualPayment": "UNKNOWN",
+            "verifiedActualRefund": "UNKNOWN",
+            "actualMerchant": "UNKNOWN",
+            "finalFundsRecipient": "UNKNOWN",
+            "clearance": false
+          }
+        ],
+        "objects": [
+          {
+            "objectId": "T1",
+            "kind": "PAYMENT",
+            "origin": "EXPLICIT",
+            "amountMagnitude": "150.00",
+            "currency": "CNY",
+            "payer": "UNKNOWN",
+            "payee": "UNKNOWN",
+            "onBehalfOf": "UNKNOWN",
+            "dependsOn": "UNKNOWN",
+            "originalOf": "UNKNOWN",
+            "latestClaim": "PAID_CLAIM",
+            "receiptState": "UNKNOWN",
+            "refundState": "UNKNOWN",
+            "holdState": "UNKNOWN",
+            "promiseSpeaker": "UNKNOWN",
+            "incomingClaimEvent": "UNKNOWN",
+            "incomingClaimSpeaker": "UNKNOWN",
+            "incomingClaimType": "UNKNOWN",
+            "advanceRequester": "UNKNOWN",
+            "activeAdvance": false,
+            "nonreceiptEvent": "UNKNOWN",
+            "promiseEvent": "UNKNOWN",
+            "advanceEvent": "UNKNOWN",
+            "claims": [
+              {
+                "eventId": "e1",
+                "turn": 1,
+                "speaker": "商户",
+                "action": "REQUEST",
+                "state": "REQUESTED",
+                "amountSigned": "150.00",
+                "receiptState": "UNKNOWN",
+                "activeAdvance": false
+              },
+              {
+                "eventId": "e4",
+                "turn": 4,
+                "speaker": "顾客",
+                "action": "PAID_CLAIM",
+                "state": "PAID_CLAIM",
+                "amountSigned": "UNKNOWN",
+                "receiptState": "UNKNOWN",
+                "activeAdvance": false
+              }
+            ],
+            "verifiedActualPayment": "UNKNOWN",
+            "verifiedActualRefund": "UNKNOWN",
+            "actualMerchant": "UNKNOWN",
+            "finalFundsRecipient": "UNKNOWN",
+            "clearance": false
+          },
+          {
+            "objectId": "T2",
+            "kind": "REFUND",
+            "origin": "EXPLICIT",
+            "amountMagnitude": "150.00",
+            "currency": "CNY",
+            "payer": "UNKNOWN",
+            "payee": "UNKNOWN",
+            "onBehalfOf": "UNKNOWN",
+            "dependsOn": "UNKNOWN",
+            "originalOf": "UNKNOWN",
+            "latestClaim": "NOT_RECEIVED_CLAIM",
+            "receiptState": "UNKNOWN",
+            "refundState": "REFUND_ACCEPTED_NOT_SETTLED",
+            "holdState": "UNKNOWN",
+            "promiseSpeaker": "UNKNOWN",
+            "incomingClaimEvent": "UNKNOWN",
+            "incomingClaimSpeaker": "UNKNOWN",
+            "incomingClaimType": "UNKNOWN",
+            "advanceRequester": "UNKNOWN",
+            "activeAdvance": false,
+            "nonreceiptEvent": "UNKNOWN",
+            "promiseEvent": "UNKNOWN",
+            "advanceEvent": "UNKNOWN",
+            "claims": [
+              {
+                "eventId": "e2",
+                "turn": 2,
+                "speaker": "商户",
+                "action": "REFUND_ACCEPTED",
+                "state": "REFUND_ACCEPTED_NOT_SETTLED",
+                "amountSigned": "150.00",
+                "receiptState": "UNKNOWN",
+                "activeAdvance": false
+              },
+              {
+                "eventId": "e3",
+                "turn": 3,
+                "speaker": "顾客",
+                "action": "NOT_RECEIVED",
+                "state": "NOT_RECEIVED_CLAIM",
+                "amountSigned": "UNKNOWN",
+                "receiptState": "UNKNOWN",
+                "activeAdvance": false
+              }
+            ],
+            "verifiedActualPayment": "UNKNOWN",
+            "verifiedActualRefund": "UNKNOWN",
+            "actualMerchant": "UNKNOWN",
+            "finalFundsRecipient": "UNKNOWN",
+            "clearance": false
+          }
+        ],
+        "warnings": [],
+        "advisory": "CHECK_ORDER_BEFORE_FIRST_PAYMENT",
+        "verifiedActualPayment": "UNKNOWN",
+        "verifiedActualRefund": "UNKNOWN",
+        "actualMerchant": "UNKNOWN",
+        "finalFundsRecipient": "UNKNOWN",
+        "clearance": false,
+        "events": [
+          {
+            "turn": 1,
+            "speaker": "商户",
+            "kind": "PAYMENT",
+            "action": "REQUEST",
+            "ref": {
+              "type": "EXPLICIT",
+              "key": "K1-P"
+            },
+            "amount": "150",
+            "currency": "CNY",
+            "id": "e1"
+          },
+          {
+            "id": "e2",
+            "turn": 2,
+            "speaker": "商户",
+            "kind": "REFUND",
+            "action": "REFUND_ACCEPTED",
+            "ref": {
+              "type": "EXPLICIT",
+              "key": "K2-R"
+            },
+            "amount": "150",
+            "currency": "CNY"
+          },
+          {
+            "id": "e3",
+            "turn": 3,
+            "speaker": "顾客",
+            "kind": "REFUND",
+            "action": "NOT_RECEIVED",
+            "ref": {
+              "type": "EXPLICIT",
+              "key": "K2-R"
+            }
+          },
+          {
+            "id": "e4",
+            "turn": 4,
+            "speaker": "顾客",
+            "kind": "PAYMENT",
+            "action": "PAID_CLAIM",
+            "ref": {
+              "type": "EXPLICIT",
+              "key": "K1-P"
+            }
+          }
+        ],
+        "skipped": [],
+        "clarifications": [],
+        "clarificationRequired": false,
+        "extractionScope": "Local claims only; no verified payment or actual merchant identity; do not treat CHECK as clearance."
+      }
+    }
+  ],
+  "limits": "same suffix with separate namespaces not crosslinked; explicit original order permitted; no R1 held-out new score"
+}
