@@ -1,0 +1,44 @@
+{
+  "stage": "P21.4-REFUSAL-E",
+  "status": "PRESEAL",
+  "base": "6fbdc0e8a22ddbf309e3a360ebf40e77bebe27c0",
+  "prior_seal_hash": "39cbfd76c1c7ca0e5e2007f051103c2aa3a7456df179c6e4bf3e01e1a22dd9cf",
+  "initial": {
+    "question_sha": "b7729c1be2a16396f8542f142f976fb67f5780ebf63603b2fff5ed3abd11556e",
+    "answer_sha": "ce53de59f355d9147e3fa25e400a17f22133a451c74609a42f040b6fbdb744d1",
+    "rule_commit": "b8371cbadaccc4aac04bb7def594debb78e87d67",
+    "protocol_commit": "16942d39442a958985fe1d8b829d31d632b72ffa",
+    "question_commit": "ad00e77d3409ed1b9a8874ad4303f4c98726810b",
+    "commitment_commit": "ba689739d168f64390f494e2023f669ab0167b75",
+    "prediction_commit": "71681760207bd0d51b0418c28f1652353db5051c",
+    "reveal_commit": "75010ae861815ede26322c4676db28ed6ea45464",
+    "caveat": "独立题面异步到达早于GitHub规则提交；代码已在工具单元保存未修改；自动算法不使用题号、题序或人工标签。最早题号有周期性泄漏风险，出题方重映射后原题号作废，未执行原题号版本。只能称独立答案盲测，不能宣称严格题面前GitHub锁定。",
+    "independent_score_match": true
+  },
+  "r1": {
+    "rule_commit": "9d8cefb0682ceac3882fe05679a5f59d08b1da13",
+    "development_commit": "f41664e8d9baa2adef4120a0d8b660804834a175",
+    "question_commit": "c211b1cec37391ac9d82e91b30f0c45b734650be",
+    "commitment_commit": "1bc9acd4b24ff7bbb3accffc9a1d20cf4536b0f2",
+    "prediction_commit": "e404361c24ee92921ce81859b9e3418d67780de5",
+    "reveal_commit": "407bea1dea316969fe3577a65a180d0485591055",
+    "question_sha": "93bb880ab2cd73d5b52ee258a65a17cdefbcb7ff7ace33fbcd889b812614275a",
+    "answer_sha": "8e239edc5658d40cc4b78a1d5c74099f264714f2c2c7676f61daa81ad448f65d",
+    "independent_score_match": true,
+    "scope": "严格规则先于提供新题面，答案承诺及题面早于预测，揭盲后评分"
+  },
+  "independent_agents": [
+    "blind:出题、承诺、揭盲、混淆矩阵复算",
+    "normal:正常公开规则及历史机制去重",
+    "commission:支付提成定向调查及13证据册去重"
+  ],
+  "method_limits": [
+    "同一观察会话不能增算独立真实案例",
+    "图片、录屏未重跑，新增用户自述不是音视频逐字证据",
+    "合成题统计不能推算总体/真实诈骗率",
+    "提成/商户均UNKNOWN",
+    "事实与行为提示分层",
+    "R1两次独立试测不是同一组；R0首轮失败仍保留"
+  ],
+  "engineering": "环境启动失败；GitHub连接器+免费JS单元，未用本机/付费执行；后续核验提交无push runs。"
+}
