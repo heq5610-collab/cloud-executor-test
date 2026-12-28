@@ -1,0 +1,27 @@
+{
+  "project": "天眼·反诈 V0.3 P19",
+  "date": "2026-12-28",
+  "branch": "research/previsit-p19-20261228",
+  "status": "RESEARCH_ONLY",
+  "base": "dd6cde80e513ce86e092bd1f7722b5af919a6ad2",
+  "baseManifestSha256": "9b4505f1546c007dffbf3ddaf8458685cd057c7b2f6594d34dc968b46d56d521",
+  "frozenInput": {
+    "A": "b8fe833e5e92a14effbe4744227f73e3828d6ece73b70d9be54d32470aa88c96",
+    "B": "537f7dbc154d5406bf0e42cd8be6ae20d54e2fb8bafb2fb14da6fab31d51a05a"
+  },
+  "frozenKey": {
+    "A": "d81dc37f0b62944c013a90cdeac66ebdbd68792f113a171d3835339f5a0ec795",
+    "B": "a7f5c6ee18e6b61b763d90998346ea9ddbfc028877c7b1d20b026526d9709b50"
+  },
+  "hash": "UTF8 SHA-256 of JSON.stringify(textArray) or JSON.stringify(sorted pairs of one-based risk,ordinary indices)",
+  "scope": "两个不继承历史的独立出题上下文，各14对，A情感、B正常服务。每对前情费用相同、末轮不同。3字段 前情｜费用｜对方原话。费用为单个正整数元。付款前，不传入任何结果、题号或标签。仅文本，case.invalid无访问。",
+  "steps": "登记两组摘要→冻结候选与验证程序→收题验摘要→锁定三模型预测入库回读→取答案验摘要→计分审计。不得事后改题。旧数据仅开发，公开证据非盲。",
+  "modelOrder": [
+    "dev172",
+    "p181",
+    "p19"
+  ],
+  "primary": "A+B 对 dev172。A、B逐组复现另列。P18.1同题比较单列。S暂停，V核验，I一般提醒，U拒判。风险非SV即漏报，普通SV即误报，拒判用全条目计，覆盖为非U，整对正确为风险SV且普通I。双降要求漏报、误报严格低于对照，拒判不增。并列正常误升S及错题变化。配对二项双侧精确检验为描述性，不作为自动上线的依据。",
+  "robustness": "原题和变体比较含警示边界与四级等级。仅费用字段等值中文、全角数字、大写人民币、整数.00格式，另独立移除末轮标点。变体不增加验收样本。否定词样本沿用固定标记 /不|没|无|别|免|非|勿/ 作诊断。",
+  "limits": "不访问可疑目标、不扫描、不注册、不下载应用、不接触、不付费。仅写独立分支。"
+}
