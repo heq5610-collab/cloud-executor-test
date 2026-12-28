@@ -1,0 +1,32 @@
+{
+  "scope": "Post-reveal invariance only. No new accuracy claim.",
+  "roundtrips": 9999,
+  "exclusions": 14,
+  "fixtures": 11,
+  "pairsChecked": 30,
+  "decisionDifferences": 0,
+  "excludedIDs": [
+    "C04",
+    "C25"
+  ],
+  "conflicts": [
+    {
+      "id": "C03",
+      "original": "V",
+      "stable": "V",
+      "conflict": [
+        "I",
+        "V"
+      ]
+    },
+    {
+      "id": "C15",
+      "original": "U",
+      "stable": "U",
+      "conflict": [
+        "S",
+        "U"
+      ]
+    }
+  ]
+}
