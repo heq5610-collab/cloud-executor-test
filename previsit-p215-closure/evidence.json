@@ -1,0 +1,170 @@
+{
+  "stage": "P21.5-CLOSURE",
+  "date": "2026-12-29",
+  "base": "769c68a2100c41815e909308dbd598801f6aabfe",
+  "source": "7 supplied screenshots, separate pasted consumer text; no raw media uploaded",
+  "rows": [
+    {
+      "id": "17402513303",
+      "assigned": "2026-10-27 09:44:47",
+      "closed": "2026-10-29 00:34:12",
+      "reason": "resolved",
+      "claimed_amount_cny": 1654,
+      "rating": [
+        5,
+        null,
+        null
+      ],
+      "note": "consumer reports paid and contact ceased; no refund evidence",
+      "refund_receipt": false,
+      "actual_refund_cny": null,
+      "source": "user supplied screenshot, visual inspection; public direct lookup inaccessible or page-not-found"
+    },
+    {
+      "id": "17402880251",
+      "assigned": "2026-11-13 11:01:00",
+      "closed": "2026-11-13 13:31:40",
+      "reason": "terminated",
+      "claimed_amount_cny": null,
+      "rating": [
+        1,
+        1,
+        1
+      ],
+      "note": "consumer explicitly says unresolved; romance/CP/public relationship charge alleged",
+      "refund_receipt": false,
+      "actual_refund_cny": null,
+      "source": "user supplied screenshot, visual inspection; public direct lookup inaccessible or page-not-found"
+    },
+    {
+      "id": "17403300779",
+      "assigned": "2026-12-03 23:09:24",
+      "closed": "2026-12-04 01:52:42",
+      "reason": "terminated",
+      "claimed_amount_cny": null,
+      "rating": [
+        4,
+        5,
+        5
+      ],
+      "note": "consumer says bilateral negotiation and requests no Blackcat intervention; no result documented",
+      "refund_receipt": false,
+      "actual_refund_cny": null,
+      "source": "user supplied screenshot, visual inspection; public direct lookup inaccessible or page-not-found"
+    },
+    {
+      "id": "17403089068",
+      "assigned": "2026-11-23 14:13:27",
+      "closed": "2026-11-26 00:51:58",
+      "reason": "terminated",
+      "claimed_amount_cny": 996,
+      "rating": [
+        5,
+        5,
+        5
+      ],
+      "note": "consumer alleges payment for adding contact and account ban; no payout or refund evidence",
+      "refund_receipt": false,
+      "actual_refund_cny": null,
+      "source": "user supplied screenshot, visual inspection; public direct lookup inaccessible or page-not-found"
+    },
+    {
+      "id": "17403345098",
+      "assigned": "2026-12-06 11:55:13",
+      "closed": "2026-12-08 23:10:33",
+      "reason": "terminated",
+      "claimed_amount_cny": null,
+      "rating": [
+        1,
+        1,
+        1
+      ],
+      "note": "underlying complaint/attachments unavailable",
+      "refund_receipt": false,
+      "actual_refund_cny": null,
+      "source": "user supplied screenshot, visual inspection; public direct lookup inaccessible or page-not-found"
+    },
+    {
+      "id": "17403446972",
+      "assigned": "2026-12-11 09:45:52",
+      "closed": "2026-12-17 17:46:29",
+      "reason": "terminated",
+      "claimed_amount_cny": null,
+      "rating": [
+        2,
+        2,
+        2
+      ],
+      "note": "amount truncated; not reconstructed",
+      "refund_receipt": false,
+      "actual_refund_cny": null,
+      "source": "user supplied screenshot, visual inspection; public direct lookup inaccessible or page-not-found"
+    },
+    {
+      "id": "17403467161",
+      "assigned": "2026-12-12 09:06:23",
+      "closed": "2026-12-14 13:52:49",
+      "reason": "terminated",
+      "claimed_amount_cny": null,
+      "rating": [
+        1,
+        1,
+        1
+      ],
+      "note": "underlying complaint/attachments unavailable",
+      "refund_receipt": false,
+      "actual_refund_cny": null,
+      "source": "user supplied screenshot, visual inspection; public direct lookup inaccessible or page-not-found"
+    }
+  ],
+  "unnumbered": {
+    "id": null,
+    "claimed_amount_cny": 2605,
+    "submitted": "2026-11-21 22:33:12",
+    "assigned": "2026-11-21 23:21:44",
+    "closed": "2026-11-30 23:20:07",
+    "reason": "terminated",
+    "note": "Consumer claims unused virtual currency and refusal of refund; mentions multiple complaint channels, no official outcomes verified; recharge time inconsistent across updates (20:00 versus 22:00 on Nov 20); same alleged amount across updates, not counted repeatedly; first post resembles negotiation advice, not merchant response; identity and overlap unverified.",
+    "refund_receipt": false,
+    "actual_refund_cny": null
+  },
+  "aggregate": {
+    "unique_numbered": 7,
+    "terminated": 6,
+    "resolved": 1,
+    "confirmed_refund_count": 0,
+    "numbered_known_amount_subtotal_cny": 2650,
+    "unnumbered_amount_not_combined": true,
+    "window_assumption": "2026-11-30 through 2026-12-29 inclusive by calendar dates; platform exact metric/clock/membership unknown",
+    "numbered_assigned_in_window": 4,
+    "numbered_closed_in_window": 4,
+    "unnumbered_closed_in_window": 1,
+    "unnumbered_submitted_in_window": 0,
+    "exact_five_membership": "UNKNOWN"
+  },
+  "advertising": {
+    "user_observation": "Dating-related advertising may appear on mainstream short-video platforms and physical posters. No sweet-specific advertisement provided in this turn.",
+    "sweet_specific_advertiser": "UNKNOWN",
+    "ad_agency": "UNKNOWN",
+    "distribution_contract": "UNKNOWN",
+    "ad_spend": "UNKNOWN",
+    "legal_source": "https://www.samr.gov.cn/zw/zfxxgk/fdzdgknr/fgs/art/2023/art_d93a579afd45413e8576e4623fab348f.html",
+    "relevant_articles": [
+      13,
+      14,
+      15,
+      16,
+      18
+    ],
+    "note": "roles and duties depend on specific proof; no finding of violation or collusion"
+  },
+  "limits": {
+    "official_regulatory_case": "UNKNOWN",
+    "merchant": "UNKNOWN",
+    "commission": "UNKNOWN",
+    "actual_refund": "UNKNOWN",
+    "private_media_uploaded": false,
+    "raw_hash_verified": false,
+    "mother_unchanged": true
+  }
+}
