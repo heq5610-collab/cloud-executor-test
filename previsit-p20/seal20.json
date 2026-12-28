@@ -1,0 +1,109 @@
+{
+  "project": "天眼·反诈 V0.3 P20",
+  "date": "2026-12-28",
+  "branch": "research/previsit-p20-20261228",
+  "base": "9ea27727db27f3df33cc65a7f884c4fb9c182a0a",
+  "recovered": "71bdaa2c167975ac5acdbcdbf57cdf10cb1d5ce4",
+  "preSealCommit": "318cea67a64f63c788ee99b6c6ef9b355af73bc7",
+  "status": "RESEARCH_ONLY_DOUBLE_DROP_FAILED",
+  "deploy": false,
+  "mode": "UTF-8 SHA-256 of file contents excluding this manifest; final ref must be read independently",
+  "inheritance": {
+    "p19": "18/18",
+    "p18": "23/23",
+    "dependencies": "31/31"
+  },
+  "oldBlind": {
+    "pairedSynthetic": 28,
+    "rows": 56,
+    "weakCommitment": "low entropy; exact committed key recovered; origin file not retrieved",
+    "doubleDrop": false,
+    "replicated": false
+  },
+  "saltedFollowUp": {
+    "pairedSynthetic": 8,
+    "rows": 16,
+    "commitmentVerified": true,
+    "predictionsReadBackBeforeReveal": true,
+    "saltNonCSPRNG": true,
+    "levelIdenticalAllModels": true
+  },
+  "realRawPrivatePairs": 0,
+  "files": [
+    {
+      "path": "previsit-p20/protocol20.json",
+      "ref": "318cea67a64f63c788ee99b6c6ef9b355af73bc7",
+      "sha256": "fb77016c222a3162f4ceb718e138d8b84b5ec3ac83a34724e268ba8e7560fd9c"
+    },
+    {
+      "path": "previsit-p20/predictions20.json",
+      "ref": "318cea67a64f63c788ee99b6c6ef9b355af73bc7",
+      "sha256": "01a1af8b55a8bcb5cd801b042a16dd7e8dd32b712c2d21f9a101e7978c688c17"
+    },
+    {
+      "path": "previsit-p20/keys20.json",
+      "ref": "318cea67a64f63c788ee99b6c6ef9b355af73bc7",
+      "sha256": "ab07a63af7ba946fb30854379fee9d345b63f7c627fc6e3f80f40070ce3137c2"
+    },
+    {
+      "path": "previsit-p20/p20.cjs",
+      "ref": "318cea67a64f63c788ee99b6c6ef9b355af73bc7",
+      "sha256": "2a1e98650fac5dc11b6e658fd7148b8e9bec226061e1495000633d23f877fa89"
+    },
+    {
+      "path": "previsit-p20/verify20.cjs",
+      "ref": "318cea67a64f63c788ee99b6c6ef9b355af73bc7",
+      "sha256": "df402d3f0297bdea8787b7243852c36bd3ed12b23963e4f87339c0f9315b9845"
+    },
+    {
+      "path": "previsit-p20/results20.json",
+      "ref": "318cea67a64f63c788ee99b6c6ef9b355af73bc7",
+      "sha256": "9e6db9f3279a1b5eeb1fe649534088ffd2a4c003bdd4b3897b708c1ba4eb4123"
+    },
+    {
+      "path": "previsit-p20/audit20-core.json",
+      "ref": "318cea67a64f63c788ee99b6c6ef9b355af73bc7",
+      "sha256": "989f8f2ee1a096c316d0192d9f0f69c9bd7b330e3e4dbdcfc39f490792823c10"
+    },
+    {
+      "path": "previsit-p20/evidence20.json",
+      "ref": "318cea67a64f63c788ee99b6c6ef9b355af73bc7",
+      "sha256": "8b251c87af5861b13646ae92afbde03923106a8001e919b7965dc94ec222ebc5"
+    },
+    {
+      "path": "previsit-p20/salted20-protocol.json",
+      "ref": "318cea67a64f63c788ee99b6c6ef9b355af73bc7",
+      "sha256": "cef5bf6ba963ed89eae082c9c884fe74319828ff4f1cc21f82b06e98d3379534"
+    },
+    {
+      "path": "previsit-p20/salted20-predictions.json",
+      "ref": "318cea67a64f63c788ee99b6c6ef9b355af73bc7",
+      "sha256": "096b57f767964da261252570f744bd263d08f0f2c7eae53f016e4f0d8508906c"
+    },
+    {
+      "path": "previsit-p20/verify-salted20.cjs",
+      "ref": "318cea67a64f63c788ee99b6c6ef9b355af73bc7",
+      "sha256": "bce3eb4ea9e5d930ab970a351ad7f8e68ec19703668c5edb412f4b3a9feddc54"
+    },
+    {
+      "path": "previsit-p20/salted20-key.json",
+      "ref": "318cea67a64f63c788ee99b6c6ef9b355af73bc7",
+      "sha256": "6246b5b671f54e67826e02eed25e7b65d40dd541c0f781dbae87c35757f2b35f"
+    },
+    {
+      "path": "previsit-p20/salted20-results.json",
+      "ref": "318cea67a64f63c788ee99b6c6ef9b355af73bc7",
+      "sha256": "3be9a32dc9686916df7c8a750878db24410f6fd71aba9a4f65802a5778c5ad1d"
+    },
+    {
+      "path": "previsit-p20/REPORT20.md",
+      "ref": "318cea67a64f63c788ee99b6c6ef9b355af73bc7",
+      "sha256": "3879453f007329fabadf377bad007c7e83a09747d6780fcb0c629cf22ecfb5e8"
+    },
+    {
+      "path": "previsit-p20/RESUME20.json",
+      "ref": "318cea67a64f63c788ee99b6c6ef9b355af73bc7",
+      "sha256": "77b8cac13aee988d14aa1b6f56674446ed343f69029e1cb2fbb404407592ecc2"
+    }
+  ]
+}
