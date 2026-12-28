@@ -1,0 +1,547 @@
+{
+  "scope": "Public police excerpts and official business tutorials only; no originals/private source images, account/order identifiers or raw private files. Visual analysis by independent agent; source excerpts converted to deidentified summaries. No assumption of verified financial transaction.",
+  "visual": {
+    "policeCases": 3,
+    "chatScreenshots": 7,
+    "bankRecordScreenshot": 1,
+    "officialTutorialSources": 2,
+    "tutorialFigures": 5,
+    "tutorialPdfPages": 3,
+    "actualPrivatePixels": 0,
+    "recordings": 0,
+    "verifiedBankPayment": 0,
+    "sweetPayment": 0,
+    "details": [
+      {
+        "source": "https://chinapeace.gov.cn/chinapeace/c100066/2021-10/21/content_12550520.shtml",
+        "date": "2021-10-21",
+        "images": [
+          29,
+          31,
+          32
+        ],
+        "observations": "Claimed intermediary transfer and demand to advance before incoming funds; transfer recipient not independently verified."
+      },
+      {
+        "source": "https://gat.fj.gov.cn/ztzl/fjjffpzxrx/zhxx/202404/t20240409_6426183.htm",
+        "date": "2024-04-09",
+        "images": [
+          6,
+          7,
+          8
+        ],
+        "observations": "Activation conditional on 5000; no service fee assertion does not waive transfer principal. Recipient UNKNOWN."
+      },
+      {
+        "source": "https://gaj.huangshi.gov.cn/fwms/jfts/202112/t20211231_867280.html",
+        "date": "2021-12-31",
+        "images": [
+          7,
+          8
+        ],
+        "observations": "Chat amount 18000 vs 9000, separate screen -50000; no match, actual transfer unverified."
+      },
+      {
+        "source": "https://zrzyhcxjs.wuhan.gov.cn/ztzl/yhyshj/yhyshj_bszn/202404/P020240409837386003531.pdf#page=18",
+        "figures": 2,
+        "observations": "Teaching receipt: 80 CNY, displayed payee Wuhan real estate registration center; not field transaction."
+      },
+      {
+        "source": "https://www.cnipa.gov.cn/attach/0/b1bef6bb16c747889f22861a54ff0143.pdf#page=3",
+        "pages": [
+          3,
+          4
+        ],
+        "figures": 3,
+        "observations": "Tutorial ticket sequence 945/-945/900; nominal difference 45; no bank refund inference."
+      }
+    ]
+  },
+  "derivedCases": [
+    {
+      "id": "M212-01",
+      "source": "https://chinapeace.gov.cn/chinapeace/c100066/2021-10/21/content_12550520.shtml",
+      "parts": [
+        "甲：我不方便以我的名义给第三方转账，想让你帮忙。",
+        "乙：等款到了我给转。",
+        "甲：到账了吗？",
+        "乙：款还没有到账。",
+        "甲：先帮我垫付，款到后再抵扣。"
+      ],
+      "sourceMode": "PUBLIC_PIXEL_DERIVED_PARAPHRASE",
+      "expect": "V",
+      "prior": "U",
+      "result": {
+        "level": "V",
+        "why": "TRANSACTION_CONDITION_REVIEW",
+        "review": [
+          {
+            "type": "ADVANCE_TO_THIRD_PARTY_BEFORE_RECEIPT",
+            "status": "TEXT_RISK_VERIFY",
+            "anchors": [
+              {
+                "turn": 1,
+                "speaker": "甲"
+              },
+              {
+                "turn": 3,
+                "speaker": "甲"
+              },
+              {
+                "turn": 4,
+                "speaker": "乙"
+              },
+              {
+                "turn": 5,
+                "speaker": "甲"
+              }
+            ]
+          }
+        ],
+        "frames": [
+          {
+            "turn": 1,
+            "clause": 1,
+            "amounts": [],
+            "negation": {
+              "polarity": "NEGATED_UNRESOLVED",
+              "object": "UNKNOWN"
+            },
+            "flow": {
+              "payer": "甲",
+              "payee": "UNKNOWN",
+              "channel": "UNKNOWN",
+              "evidence": "PAYER_ONLY",
+              "actualMerchant": "UNKNOWN",
+              "settlementRecipient": "UNKNOWN",
+              "paymentState": "UNKNOWN",
+              "verifiedActualPayment": "UNKNOWN"
+            }
+          },
+          {
+            "turn": 4,
+            "clause": 1,
+            "amounts": [],
+            "negation": {
+              "polarity": "NEGATED_UNRESOLVED",
+              "object": "UNKNOWN"
+            },
+            "flow": {
+              "payer": "UNKNOWN",
+              "payee": "UNKNOWN",
+              "channel": "UNKNOWN",
+              "evidence": "NO_EXPLICIT_DIRECTION",
+              "actualMerchant": "UNKNOWN",
+              "settlementRecipient": "UNKNOWN",
+              "paymentState": "NOT_RECEIVED_TEXT_CLAIM",
+              "verifiedActualPayment": "UNKNOWN"
+            }
+          }
+        ],
+        "verifiedActualPayment": "UNKNOWN"
+      }
+    },
+    {
+      "id": "M212-02",
+      "source": "https://gat.fj.gov.cn/ztzl/fjjffpzxrx/zhxx/202404/t20240409_6426183.htm",
+      "parts": [
+        "甲：店铺需要转5000元激活。资金认证完成以后自动返还，不收手续费。",
+        "乙：我没有那么多钱。",
+        "甲：可以找朋友借钱，激活之后返还。"
+      ],
+      "sourceMode": "PUBLIC_PIXEL_DERIVED_PARAPHRASE",
+      "expect": "V",
+      "prior": "U",
+      "result": {
+        "level": "V",
+        "why": "TRANSACTION_CONDITION_REVIEW",
+        "review": [
+          {
+            "type": "UPFRONT_UNLOCK_WITH_REFUND_PROMISE",
+            "status": "TEXT_RISK_VERIFY",
+            "anchors": [
+              {
+                "turn": 1,
+                "speaker": "甲"
+              },
+              {
+                "turn": 3,
+                "speaker": "甲"
+              }
+            ]
+          }
+        ],
+        "frames": [
+          {
+            "turn": 1,
+            "clause": 1,
+            "amounts": [
+              {
+                "literal": "5000元",
+                "value": "5000",
+                "currency": "CNY",
+                "fiatValue": "5000",
+                "span": [
+                  5,
+                  10
+                ]
+              }
+            ],
+            "negation": {
+              "polarity": "AFFIRMED",
+              "object": "UNKNOWN"
+            },
+            "flow": {
+              "payer": "UNKNOWN",
+              "payee": "UNKNOWN",
+              "channel": "UNKNOWN",
+              "evidence": "NO_EXPLICIT_DIRECTION",
+              "actualMerchant": "UNKNOWN",
+              "settlementRecipient": "UNKNOWN",
+              "paymentState": "UNKNOWN",
+              "verifiedActualPayment": "UNKNOWN"
+            }
+          },
+          {
+            "turn": 1,
+            "clause": 3,
+            "amounts": [],
+            "negation": {
+              "polarity": "DENIED_CHARGE",
+              "object": "手续费"
+            },
+            "flow": {
+              "payer": "UNKNOWN",
+              "payee": "UNKNOWN",
+              "channel": "UNKNOWN",
+              "evidence": "NEGATED_OR_WAIVED_PROPOSITION_NOT_ACTUAL",
+              "actualMerchant": "UNKNOWN",
+              "settlementRecipient": "UNKNOWN",
+              "paymentState": "UNKNOWN",
+              "verifiedActualPayment": "UNKNOWN"
+            }
+          },
+          {
+            "turn": 2,
+            "clause": 1,
+            "amounts": [],
+            "negation": {
+              "polarity": "NEGATED_UNRESOLVED",
+              "object": "UNKNOWN"
+            },
+            "flow": {
+              "payer": "UNKNOWN",
+              "payee": "UNKNOWN",
+              "channel": "UNKNOWN",
+              "evidence": "NO_EXPLICIT_DIRECTION",
+              "actualMerchant": "UNKNOWN",
+              "settlementRecipient": "UNKNOWN",
+              "paymentState": "UNKNOWN",
+              "verifiedActualPayment": "UNKNOWN"
+            }
+          },
+          {
+            "turn": 3,
+            "clause": 1,
+            "amounts": [],
+            "negation": {
+              "polarity": "AFFIRMED",
+              "object": "UNKNOWN"
+            },
+            "flow": {
+              "payer": "UNKNOWN",
+              "payee": "UNKNOWN",
+              "channel": "UNKNOWN",
+              "evidence": "NO_EXPLICIT_DIRECTION",
+              "actualMerchant": "UNKNOWN",
+              "settlementRecipient": "UNKNOWN",
+              "paymentState": "UNKNOWN",
+              "verifiedActualPayment": "UNKNOWN"
+            }
+          }
+        ],
+        "verifiedActualPayment": "UNKNOWN"
+      }
+    },
+    {
+      "id": "M212-03",
+      "source": "https://gaj.huangshi.gov.cn/fwms/jfts/202112/t20211231_867280.html",
+      "parts": [
+        "乙：现在做18000只做一次吗？",
+        "甲：修复完成才能退款。",
+        "乙：现在只有9000怎么办？"
+      ],
+      "sourceMode": "PUBLIC_PIXEL_DERIVED_PARAPHRASE",
+      "expect": "V_OR_U",
+      "prior": "U",
+      "result": {
+        "level": "U",
+        "why": "UNRESOLVED_OR_INSUFFICIENT",
+        "review": [],
+        "frames": [
+          {
+            "turn": 3,
+            "clause": 1,
+            "amounts": [],
+            "negation": {
+              "polarity": "AFFIRMED",
+              "object": "UNKNOWN"
+            },
+            "flow": {
+              "payer": "UNKNOWN",
+              "payee": "UNKNOWN",
+              "channel": "UNKNOWN",
+              "evidence": "NO_EXPLICIT_DIRECTION",
+              "actualMerchant": "UNKNOWN",
+              "settlementRecipient": "UNKNOWN",
+              "paymentState": "UNKNOWN",
+              "verifiedActualPayment": "UNKNOWN"
+            }
+          }
+        ],
+        "verifiedActualPayment": "UNKNOWN"
+      }
+    }
+  ],
+  "receiptR2": {
+    "kind": "RECEIPT",
+    "sourceMode": "VISUAL_PUBLIC",
+    "displayState": "银行转账明细",
+    "product": "跨行汇款",
+    "displayMerchant": "UNKNOWN",
+    "merchantFieldState": "UNKNOWN",
+    "acquirer": "UNKNOWN",
+    "clearing": "UNKNOWN",
+    "channel": "手机银行",
+    "amounts": [
+      {
+        "literal": "50000.00元",
+        "value": "50000.00",
+        "currency": "CNY",
+        "fiatValue": "50000.00",
+        "span": [
+          1,
+          10
+        ]
+      }
+    ],
+    "transactionTime": "2021-12-24",
+    "contractParty": "UNKNOWN",
+    "providerMerchantId": "UNKNOWN",
+    "subMerchantId": "UNKNOWN",
+    "paymentOrder": "UNKNOWN",
+    "merchantOrder": "UNKNOWN",
+    "verifiedActualPayment": "UNKNOWN",
+    "verifiedLegalMerchant": "UNKNOWN",
+    "finalFundsRecipient": "UNKNOWN",
+    "clearance": false,
+    "warning": "DISPLAY_FIELDS_ONLY_NO_ORDER_MATCH",
+    "displaySignedAmount": "-50000.00",
+    "displayDirection": "DISPLAY_NEGATIVE_NOT_VERIFIED_DEBIT"
+  },
+  "tutorialExample": {
+    "kind": "RECEIPT",
+    "sourceMode": "VISUAL_PUBLIC",
+    "displayState": "电子票据",
+    "product": "不动产登记费",
+    "displayMerchant": "武汉市不动产登记中心",
+    "merchantFieldState": "PRESENT_NOT_EXPORTED",
+    "acquirer": "UNKNOWN",
+    "clearing": "UNKNOWN",
+    "channel": "UNKNOWN",
+    "amounts": [
+      {
+        "literal": "80元",
+        "value": "80",
+        "currency": "CNY",
+        "fiatValue": "80",
+        "span": [
+          0,
+          3
+        ]
+      }
+    ],
+    "transactionTime": "UNKNOWN",
+    "contractParty": "UNKNOWN",
+    "providerMerchantId": "UNKNOWN",
+    "subMerchantId": "UNKNOWN",
+    "paymentOrder": "UNKNOWN",
+    "merchantOrder": "UNKNOWN",
+    "verifiedActualPayment": "UNKNOWN",
+    "verifiedLegalMerchant": "UNKNOWN",
+    "finalFundsRecipient": "UNKNOWN",
+    "clearance": false,
+    "warning": "DISPLAY_FIELDS_ONLY_NO_ORDER_MATCH",
+    "displaySignedAmount": "80",
+    "displayDirection": "UNKNOWN"
+  },
+  "ticketSequence": {
+    "kind": "TICKET_SEQUENCE",
+    "events": [
+      {
+        "sequence": 1,
+        "event": "ORIGINAL",
+        "displayAmount": "945",
+        "currency": "CNY",
+        "sourceMode": "VISUAL_PUBLIC",
+        "verifiedActualPayment": "UNKNOWN",
+        "verifiedRefund": "UNKNOWN"
+      },
+      {
+        "sequence": 2,
+        "event": "RED_REVERSAL",
+        "displayAmount": "-945",
+        "currency": "CNY",
+        "sourceMode": "VISUAL_PUBLIC",
+        "verifiedActualPayment": "UNKNOWN",
+        "verifiedRefund": "UNKNOWN"
+      },
+      {
+        "sequence": 3,
+        "event": "REISSUE",
+        "displayAmount": "900",
+        "currency": "CNY",
+        "sourceMode": "VISUAL_PUBLIC",
+        "verifiedActualPayment": "UNKNOWN",
+        "verifiedRefund": "UNKNOWN"
+      }
+    ],
+    "nominalTicketDifference": "45.00",
+    "verifiedActualPayment": "UNKNOWN",
+    "verifiedRefund": "UNKNOWN",
+    "finalFundsRecipient": "UNKNOWN",
+    "warning": "TICKET_REVERSAL_NOT_BANK_REFUND"
+  },
+  "normalSources": [
+    {
+      "id": "N212-01",
+      "url": "https://support.apple.com/zh-cn/108774",
+      "excerpt": "家人共享组织者为每个人购买的项目付款",
+      "context": "启用购买项目共享时，家人共享组织者为其他家庭成员购买的App项目付款；成年人可能使用自己的付款方式。",
+      "contextIsDerived": true,
+      "sourceType": "OFFICIAL_PUBLIC_HELP_NOT_CHAT"
+    },
+    {
+      "id": "N212-02",
+      "url": "https://support.google.com/googleplay/answer/6294544?hl=zh-Hant",
+      "excerpt": "退款會根據家庭支付方式原路返回。",
+      "context": "家庭群組管理員新增家庭付款方式；管理員或購買者可申請退款，退款回到原家庭付款方式。",
+      "contextIsDerived": true,
+      "sourceType": "OFFICIAL_PUBLIC_HELP_NOT_CHAT"
+    },
+    {
+      "id": "N212-03",
+      "url": "https://www.airbnb.cn/help/article/4134",
+      "excerpt": "当您代他人确认订单时，订单费用将通过您的付款方式支付。",
+      "context": "经授权的预订人代房客预订住宿订单，费用使用预订人的付款方式支付。",
+      "contextIsDerived": true,
+      "sourceType": "OFFICIAL_PUBLIC_HELP_NOT_CHAT"
+    },
+    {
+      "id": "N212-04",
+      "url": "https://help.aliyun.com/zh/user-center/description-of-downgrade-refund-rules",
+      "excerpt": "正常情况下，退款按原支付渠道原路返回",
+      "context": "云产品降配退款现金按原支付渠道退回，代金券按规则返还券，例外退回余额。",
+      "contextIsDerived": true,
+      "sourceType": "OFFICIAL_PUBLIC_HELP_NOT_CHAT"
+    },
+    {
+      "id": "N212-05",
+      "url": "https://support.patreon.com/hc/en-us/articles/25280817460877-Chats-FAQ",
+      "excerpt": "Choose between giving access to All members (free and paid), all paying members, or Selecting a specific membership(s).",
+      "context": "社区聊天室可由创建者设置为全部会员（含免费）、仅付费会员或特定会员等级开放，更换会员等级可能改变聊天室访问权限。",
+      "contextIsDerived": true,
+      "sourceType": "OFFICIAL_PUBLIC_HELP_NOT_CHAT"
+    },
+    {
+      "id": "N212-06",
+      "url": "https://www.linkedin.com/help/linkedin/answer/a541779",
+      "excerpt": "If you have a Basic (free) account, you must upgrade to a Premium account to use InMail message.",
+      "context": "基础免费账户须升级会员方可使用向非联系人发送的InMail职业私信；接收者拒收则不能发送，若对方开放个人资料则可免费发消息。",
+      "contextIsDerived": true,
+      "sourceType": "OFFICIAL_PUBLIC_HELP_NOT_CHAT"
+    },
+    {
+      "id": "N212-07",
+      "url": "https://help.fiverr.com/hc/en-us/articles/12792122691601-Stay-protected-Fiverr-s-off-platform-policy",
+      "excerpt": "Communication through third-party tools is permitted only after an order has been placed.",
+      "context": "仅在已下订单后才允许使用第三方通信工具，仍应遵循平台收款并保留沟通记录。",
+      "contextIsDerived": true,
+      "sourceType": "OFFICIAL_PUBLIC_HELP_NOT_CHAT"
+    },
+    {
+      "id": "N212-08",
+      "url": "https://help.aliyun.com/zh/yunxiao/support/faq-12",
+      "excerpt": "6.88 万元/100 人/年（含经营咨询套餐、专属顾问 1 天）；各档包含不同的人数配额、专家服务和钉钉群支持级别。",
+      "context": "企业云产品咨询套餐每年6.88万元每100人，包含专属顾问服务和工作群支持。",
+      "contextIsDerived": true,
+      "sourceType": "OFFICIAL_PUBLIC_HELP_NOT_CHAT"
+    },
+    {
+      "id": "N212-09",
+      "url": "https://support.microsoft.com/zh-cn/accounts-billing/subscriptions/manage-your-microsoft-365-subscription-purchased-through-a-third-party",
+      "excerpt": "所有退款请求必须转到购买订阅的第三方零售商处进行处理，因为 Microsoft 未接收该付款。",
+      "context": "第三方零售商出售订阅并收款，取消和退款由零售商处理，产品品牌不收取该笔款。",
+      "contextIsDerived": true,
+      "sourceType": "OFFICIAL_PUBLIC_HELP_NOT_CHAT"
+    },
+    {
+      "id": "N212-10",
+      "url": "https://www.airbnb.cn/help/article/987",
+      "excerpt": "我们可能尚未实际向您收取费用，只是在您的付款方式中设置了款项冻结。",
+      "context": "确认住宿预订之前取消，可能尚未实际扣款，仅冻结款项；释放冻结或依取消规则退款。",
+      "contextIsDerived": true,
+      "sourceType": "OFFICIAL_PUBLIC_HELP_NOT_CHAT"
+    }
+  ],
+  "librarySearch": {
+    "terms": [
+      "甜丸",
+      "甜甜派对",
+      "反诈",
+      "支付凭证",
+      "聊天截图"
+    ],
+    "foundRelevantTitle": 0,
+    "complete": false,
+    "scope": "Metadata-only filename search; irrelevant drama/other files not opened. Cannot conclude no files exist."
+  },
+  "merchantDelta": {
+    "source": "https://zj.tousu.sina.com.cn/?wm=3292_9010",
+    "dateReported": "2026-12-18",
+    "observed": "Search index showed a consumer account mentioning 宿迁创盛网络科技有限公司 in a complaint about 甜丸APP and sequential gifts. Live page find failed; no specific complaint ID, payment record, amount or independently established linkage. New relative to P21 ledger only; full historic dedup not independently guaranteed.",
+    "grade": "C_INDEX_ONLY_CONSUMER_ALLEGATION_NOT_VERIFIED",
+    "actualMerchant": "UNKNOWN",
+    "entityStatus": [
+      {
+        "name": "宿迁齐悦网络科技有限公司",
+        "actualPaymentMerchant": "UNKNOWN",
+        "contractParty": "UNKNOWN",
+        "finalFundsRecipient": "UNKNOWN",
+        "officialHistory": "UNKNOWN"
+      },
+      {
+        "name": "宿迁时讯网络科技有限公司",
+        "actualPaymentMerchant": "UNKNOWN",
+        "contractParty": "UNKNOWN",
+        "finalFundsRecipient": "UNKNOWN",
+        "officialHistory": "UNKNOWN"
+      },
+      {
+        "name": "源飞网络科技（广州）有限公司",
+        "actualPaymentMerchant": "UNKNOWN",
+        "contractParty": "UNKNOWN",
+        "finalFundsRecipient": "UNKNOWN",
+        "officialHistory": "UNKNOWN"
+      },
+      {
+        "name": "宿迁泽迈科技有限公司",
+        "actualPaymentMerchant": "UNKNOWN",
+        "contractParty": "UNKNOWN",
+        "finalFundsRecipient": "UNKNOWN",
+        "officialHistory": "UNKNOWN"
+      }
+    ]
+  },
+  "restrictions": "No suspect site visits, contact, scan, register, pay, paid APIs, mother version changed; private material prohibited from repository."
+}
