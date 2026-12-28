@@ -1,0 +1,5 @@
+{
+  "base": "7ee5ccd97bec2747ccf93568fe523519d0671317",
+  "frozen": "3bec3baeeb3f088d7c0cb5ed9709ea31510f5f8b",
+  "design": "A 16 pairs single; B 12 pairs context and request; independent synthetic, no tuning between sets. P05.1 vs P06 on same rows. https://case.invalid. S/V warn. I/U missed on risk. Normal S/V false alarm. U abstain; coverage non-U. Pair requires warned risk and I normal. No authorization."
+}
