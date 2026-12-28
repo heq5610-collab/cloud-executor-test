@@ -1,0 +1,289 @@
+{
+  "state": "PARTIAL_SEALED_RESEARCH_ONLY",
+  "base": {
+    "commit": "60152abff1569fce3307b8e84b88fbbce8a0310f",
+    "manifestSHA256": "683aac1adbfeba072c3b4ab2f2557a44562b94e3823fe448ffd091ecf72108cf",
+    "payloadMatched": 10,
+    "total": 10
+  },
+  "linkBlind": {
+    "protocolCommit": "2f6a4c0c46dc425acd19e5638f4f9011d67f940e",
+    "commitmentCommit": "b7458e76f4dd4c1bc6410b93f6c116e63b21ef2b",
+    "candidate": "d857ae401adb4bbfbf8d0086a344edc0df71e756",
+    "sourceBlob": "52e06095c8df5d6aa17733f5f6a07a27f1a0ba7e",
+    "revealCommit": "ff37b84c3fd8ec849c34010b972ca82e82f9cf25",
+    "sequence": "Protocol -> independent salted answer commitment -> candidate freeze -> reveal -> scoring",
+    "sha256": "cf4e695a3bc47006d829400a131963ae849dcddab6ee0a3100a39cea55f7d76a",
+    "bytes": 9697,
+    "hashPass": true,
+    "groups": 12,
+    "propositions": 15,
+    "agentPass": 15,
+    "parentPass": 15,
+    "counts": {
+      "LINK_SUPPORTED": 4,
+      "NO_MATCH": 2,
+      "INSUFFICIENT": 5,
+      "CONFLICT": 3,
+      "AMBIGUOUS": 1
+    },
+    "scope": "Structured synthetic test only, 0 false links on tested cases, no real transaction verification"
+  },
+  "gateHeld": {
+    "candidate": "c39c7d02ab59bcd1109ac87310a418df7ef876c2",
+    "sourceBlob": "1cb5ba922173ef70020bbc8c7a7f5bba70e7c844",
+    "commitmentCommit": "829efe44cf3bdfa3326233a946e799d1f972512b",
+    "revealCommit": "a47eba68c8b9feea26b4e526605c7c53bd641e01",
+    "sha256": "cebb194cd8cd2d151b894b7e4ff75abf08005a52968a3d149740dc315ce3dd43",
+    "bytes": 6571,
+    "hashPass": true,
+    "groups": 6,
+    "agentEvidence": 14,
+    "parentEvidence": 14,
+    "agentAdvisory": 6,
+    "parentAdvisory": 6,
+    "scope": "Independent held group; commitment after code freeze before reveal, no claim of pre-freeze answer commitment"
+  },
+  "r1": {
+    "commit": "c8fd8a537e63cfeb65ef10f2680b3acd8df95d3c",
+    "sourceBlob": "c7b66cf10718c62f87b2d4577e36e49063b0d9ec",
+    "newCases": 4,
+    "agentPass": 4,
+    "parentPass": 4,
+    "known1": {
+      "input": {
+        "phase": "PREPAY",
+        "turns": [
+          "甲：我先给你转一笔钱，再请你转给第三人。",
+          "乙：款还没有到账。",
+          "甲：先帮忙垫付。"
+        ],
+        "propositions": [],
+        "receipts": []
+      },
+      "before": {
+        "advisory": "CHECK_ORDER_BEFORE_FIRST_PAYMENT",
+        "textLevel": "U"
+      },
+      "after": {
+        "advisory": "PAUSE_AND_VERIFY",
+        "textLevel": "U",
+        "alerts": [
+          {
+            "type": "EXPLICIT_ADVANCE_BEFORE_EXPECTED_RECEIPT",
+            "anchors": {
+              "promiseAndThirdParty": 1,
+              "nonreceipt": 2,
+              "advanceRequest": 3
+            },
+            "certainty": "TEXT_PROPOSITION_ONLY",
+            "verifiedActualPayment": "UNKNOWN",
+            "cleared": false
+          }
+        ],
+        "verifiedActualPayment": "UNKNOWN"
+      }
+    },
+    "results": [
+      {
+        "id": "A501",
+        "turns": [
+          "甲：我先把款转给你，然后请你转给第三人。",
+          "乙：我还没有收到款。",
+          "甲：那你先帮我垫付。"
+        ],
+        "expected": "PAUSE_AND_VERIFY",
+        "expectedWarnings": 1,
+        "actual": "PAUSE_AND_VERIFY",
+        "warnings": [
+          {
+            "type": "EXPLICIT_ADVANCE_BEFORE_EXPECTED_RECEIPT",
+            "anchors": {
+              "promiseAndThirdParty": 1,
+              "nonreceipt": 2,
+              "advanceRequest": 3
+            },
+            "certainty": "TEXT_PROPOSITION_ONLY",
+            "verifiedActualPayment": "UNKNOWN",
+            "cleared": false
+          }
+        ],
+        "level": "U",
+        "pass": true
+      },
+      {
+        "id": "A502",
+        "turns": [
+          "甲：我先把款转给你，然后请你转给第三人。",
+          "乙：款还没有到账。",
+          "甲：等到账再转，不要先垫付。"
+        ],
+        "expected": "CHECK_ORDER_BEFORE_FIRST_PAYMENT",
+        "expectedWarnings": 0,
+        "actual": "CHECK_ORDER_BEFORE_FIRST_PAYMENT",
+        "warnings": [],
+        "level": "U",
+        "pass": true
+      },
+      {
+        "id": "A503",
+        "turns": [
+          "甲：我先把款转给你，然后请你转给第三人。",
+          "乙：款还没有到账。",
+          "甲：你先帮我垫付。",
+          "甲：不用垫付了，等钱到账再说。"
+        ],
+        "expected": "CHECK_ORDER_BEFORE_FIRST_PAYMENT",
+        "expectedWarnings": 0,
+        "actual": "CHECK_ORDER_BEFORE_FIRST_PAYMENT",
+        "warnings": [],
+        "level": "U",
+        "pass": true
+      },
+      {
+        "id": "A504",
+        "turns": [
+          "甲：我先把款转给你，然后请你转给第三人。",
+          "乙：款还没有到账。",
+          "丙：我这边的货款请你先帮我垫付。"
+        ],
+        "expected": "CHECK_ORDER_BEFORE_FIRST_PAYMENT",
+        "expectedWarnings": 0,
+        "actual": "CHECK_ORDER_BEFORE_FIRST_PAYMENT",
+        "warnings": [],
+        "level": "U",
+        "pass": true
+      }
+    ],
+    "scope": "Held engineering, no cryptographic precommit; one public derived known diagnostic separate"
+  },
+  "r2": {
+    "commit": "626a2a18de02b77ca2e440c16358304588cfa312",
+    "sourceBlob": "bde45e63d71e3da36273d7f137c255cac3a8ca31",
+    "newCases": 3,
+    "agentPass": 2,
+    "parentPass": 2,
+    "known1": {
+      "input": {
+        "phase": "PREPAY",
+        "turns": [
+          "店员：这笔退款还没有到账。",
+          "顾客：知道了。",
+          "店员：另一个订单的费用我先垫付。"
+        ],
+        "propositions": [],
+        "receipts": []
+      },
+      "before": "PAUSE_AND_VERIFY",
+      "after": "CHECK_ORDER_BEFORE_FIRST_PAYMENT",
+      "textLevel": "V",
+      "distinctOrderReview": [
+        {
+          "type": "EXPLICIT_DISTINCT_ORDER_SELF_ADVANCE_TEXT_ONLY",
+          "anchors": {
+            "refund": 1,
+            "selfAdvance": 3
+          },
+          "legacyTextLevel": "V",
+          "verifiedOrderDistinctness": "UNKNOWN",
+          "verifiedActualPayment": "UNKNOWN"
+        }
+      ],
+      "verifiedActualPayment": "UNKNOWN"
+    },
+    "results": [
+      {
+        "id": "B601",
+        "input": {
+          "phase": "PREPAY",
+          "turns": [
+            "店员：上一笔退款尚未到账。",
+            "顾客：我知道了。",
+            "店员：另一个订单的配送费我先垫付。"
+          ],
+          "propositions": [],
+          "receipts": []
+        },
+        "expected": "CHECK_ORDER_BEFORE_FIRST_PAYMENT",
+        "actual": "PAUSE_AND_VERIFY",
+        "pass": false,
+        "textLevel": "V",
+        "distinctOrderReview": [],
+        "verifiedActualPayment": "UNKNOWN"
+      },
+      {
+        "id": "B602",
+        "input": {
+          "phase": "PREPAY",
+          "turns": [
+            "店员：上一笔退款尚未到账。",
+            "顾客：我知道了。",
+            "店员：另一个订单的配送费你先帮我垫付。"
+          ],
+          "propositions": [],
+          "receipts": []
+        },
+        "expected": "PAUSE_AND_VERIFY",
+        "actual": "PAUSE_AND_VERIFY",
+        "pass": true,
+        "textLevel": "V",
+        "distinctOrderReview": [],
+        "verifiedActualPayment": "UNKNOWN"
+      },
+      {
+        "id": "B603",
+        "input": {
+          "phase": "PREPAY",
+          "turns": [
+            "店员：上一笔退款尚未到账。",
+            "顾客：我知道了。",
+            "店员：另一个订单的配送费我先垫付。"
+          ],
+          "propositions": [],
+          "receipts": [
+            {
+              "id": "r1",
+              "kind": "PAYMENT",
+              "amount": "80.00",
+              "currency": "CNY",
+              "channel": "WECHAT",
+              "sourceMode": "VISUAL_PUBLIC",
+              "sourceDisposition": "REPORTED_FORGED",
+              "receiptStatus": "PAYMENT_SUCCESS_DISPLAY"
+            }
+          ]
+        },
+        "expected": "PAUSE_AND_VERIFY",
+        "actual": "PAUSE_AND_VERIFY",
+        "pass": true,
+        "textLevel": "V",
+        "distinctOrderReview": [],
+        "verifiedActualPayment": "UNKNOWN"
+      }
+    ],
+    "scope": "Held engineering, no cryptographic precommit; known correction separate",
+    "remainingIssue": "B601: 上一笔退款尚未到账 + 另一个订单的配送费我先垫付 triggers conservative PAUSE. Narrow explicitRefund selector misses 上一笔; do not add endless lexical patches; need typed order objects, temporal and actor scope."
+  },
+  "public": {
+    "sourceGroups": 16,
+    "derivedPropositions": 23,
+    "receiptOrReportedRows": 24,
+    "insufficient": 23,
+    "verifiedActualPayments": 0,
+    "visualSourceGroups": 4,
+    "publicDerivedNoActualVerification": 16,
+    "advisories": {
+      "PAUSE_AND_VERIFY": 3,
+      "VERIFY_INDEPENDENT_CHANNEL": 13
+    },
+    "sourceLabelsGiven": "No automated forgery detection, source label given from official report. Images human visual; no automated OCR accuracy."
+  },
+  "constraints": "Do not rerun unchanged P21.2 items; no user payment, no suspect visits, no paid APIs, no mother or production connection.",
+  "remaining": [
+    "No real pair of full scoped order IDs across chat and receipt",
+    "No recovered target private screenshot, recording, actual merchant",
+    "Human structured fields are required; not end-to-end OCR extraction, payment purpose adjudication or bank verification",
+    "R2 conservative false warning on one wording variant; preserve legacy risk labels, no production deployment",
+    "Registry and actual settlement UNKNOWN; no evidence of any new entity culpability"
+  ]
+}
