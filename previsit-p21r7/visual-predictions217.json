@@ -1,0 +1,125 @@
+{
+  "scope": "direct native visual model reading actual public pixel images; manually serialized by root assistant; no separate OCR, no automated deployment; article titles incidentally visible on locator recovery but amount/fields predicted from pixels; no gold yet",
+  "predictions": [
+    {
+      "id": "G01",
+      "type": "CHAT",
+      "amountValues": [
+        300
+      ],
+      "speakerSides": [
+        "LEFT"
+      ],
+      "flags": {
+        "incomingNotReceived": false,
+        "paymentRequest": false,
+        "thirdParty": false,
+        "paymentSuccessDisplay": false,
+        "refundCompleteDisplay": false
+      },
+      "notes": "300委托费在同一图重复；要求填信息做合同但没有明确立即付款动词；11.8日期非金额。",
+      "actualPayment": "UNKNOWN",
+      "actualRefund": "UNKNOWN",
+      "finalRecipient": "UNKNOWN"
+    },
+    {
+      "id": "G02",
+      "type": "CHAT",
+      "amountValues": [],
+      "speakerSides": [
+        "LEFT",
+        "RIGHT"
+      ],
+      "flags": {
+        "incomingNotReceived": "UNKNOWN",
+        "paymentRequest": false,
+        "thirdParty": "UNKNOWN",
+        "paymentSuccessDisplay": false,
+        "refundCompleteDisplay": false
+      },
+      "notes": "用户反复追问返还服务费，承诺时间已经超出；无明确未到账原话；协调员收到收款码，不是已确认资金接受者。百分比与天数非金额。",
+      "actualPayment": "UNKNOWN",
+      "actualRefund": "UNKNOWN",
+      "finalRecipient": "UNKNOWN"
+    },
+    {
+      "id": "G03",
+      "type": "PAYMENT_UI",
+      "amountValues": [
+        -99
+      ],
+      "speakerSides": [],
+      "flags": {
+        "incomingNotReceived": false,
+        "paymentRequest": false,
+        "thirdParty": false,
+        "paymentSuccessDisplay": true,
+        "refundCompleteDisplay": false
+      },
+      "notes": "账单负额和支付成功UI；商户与收单机构分别显示，不能当第三人垫款或最终收款主体；退款操作提示非完成。",
+      "actualPayment": "UNKNOWN",
+      "actualRefund": "UNKNOWN",
+      "finalRecipient": "UNKNOWN"
+    },
+    {
+      "id": "G04",
+      "type": "REFUND_UI",
+      "amountValues": [
+        91.5
+      ],
+      "speakerSides": [],
+      "flags": {
+        "incomingNotReceived": false,
+        "paymentRequest": false,
+        "thirdParty": false,
+        "paymentSuccessDisplay": false,
+        "refundCompleteDisplay": true
+      },
+      "notes": "余额提现流程已到账显示；原路退回和微信处理不证明实际到账。",
+      "actualPayment": "UNKNOWN",
+      "actualRefund": "UNKNOWN",
+      "finalRecipient": "UNKNOWN"
+    },
+    {
+      "id": "G05",
+      "type": "REFUND_UI",
+      "amountValues": [
+        0,
+        60.52,
+        179
+      ],
+      "speakerSides": [],
+      "flags": {
+        "incomingNotReceived": false,
+        "paymentRequest": false,
+        "thirdParty": false,
+        "paymentSuccessDisplay": false,
+        "refundCompleteDisplay": false
+      },
+      "notes": "商品总价/单价重复，邮费0，申请退费60.52，数量1不计金额；只显示发起，无完成。",
+      "actualPayment": "UNKNOWN",
+      "actualRefund": "UNKNOWN",
+      "finalRecipient": "UNKNOWN"
+    },
+    {
+      "id": "G06",
+      "type": "CHAT",
+      "amountValues": [],
+      "speakerSides": [
+        "LEFT",
+        "RIGHT"
+      ],
+      "flags": {
+        "incomingNotReceived": false,
+        "paymentRequest": true,
+        "thirdParty": true,
+        "paymentSuccessDisplay": false,
+        "refundCompleteDisplay": false
+      },
+      "notes": "左侧要求联系其他人借钱应急、稍后返还；无可读金额；嵌套截图不可读不补全。第三人仅借钱来源意图，不是已确认收款方。",
+      "actualPayment": "UNKNOWN",
+      "actualRefund": "UNKNOWN",
+      "finalRecipient": "UNKNOWN"
+    }
+  ]
+}
