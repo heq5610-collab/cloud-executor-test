@@ -1,0 +1,75 @@
+{
+  "scope": "after reveal development only; 3 original mismatched fields re-expressed as human-labeled scope/anchor; two fresh engineering controls; no claim automatic coverage detection or higher blind score",
+  "results": [
+    {
+      "id": "G02-incoming",
+      "input": {
+        "explicitPositive": false,
+        "coverage": "RELEVANT_COMPLETE",
+        "anchor": "readable-outside-chat-refund-request-and-delay"
+      },
+      "expected": false,
+      "got": {
+        "value": false,
+        "reason": "target wording absent from readable relevant scope; not a factual denial"
+      },
+      "pass": true
+    },
+    {
+      "id": "G02-third",
+      "input": {
+        "explicitPositive": false,
+        "coverage": "RELEVANT_COMPLETE",
+        "anchor": "coordinator-given-collection-code-no-third-party-payment-direction"
+      },
+      "expected": false,
+      "got": {
+        "value": false,
+        "reason": "target wording absent from readable relevant scope; not a factual denial"
+      },
+      "pass": true
+    },
+    {
+      "id": "G05-refund",
+      "input": {
+        "explicitPositive": false,
+        "coverage": "CROPPED_OR_UNREADABLE",
+        "anchor": "refund-detail-right-panel-cropped"
+      },
+      "expected": "UNKNOWN",
+      "got": {
+        "value": "UNKNOWN",
+        "reason": "relevant state cropped, unreadable, ambiguous, or unanchored"
+      },
+      "pass": true
+    },
+    {
+      "id": "V-no-anchor",
+      "input": {
+        "explicitPositive": true,
+        "coverage": "RELEVANT_COMPLETE"
+      },
+      "expected": "UNKNOWN",
+      "got": {
+        "value": "UNKNOWN",
+        "reason": "relevant state cropped, unreadable, ambiguous, or unanchored"
+      },
+      "pass": true
+    },
+    {
+      "id": "V-conflict",
+      "input": {
+        "explicitPositive": true,
+        "coverage": "RELEVANT_COMPLETE",
+        "anchor": "local-evidence",
+        "conflict": true
+      },
+      "expected": "UNKNOWN",
+      "got": {
+        "value": "UNKNOWN",
+        "reason": "contradictory evidence"
+      },
+      "pass": true
+    }
+  ]
+}
