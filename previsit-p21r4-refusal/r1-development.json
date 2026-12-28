@@ -1,0 +1,351 @@
+{
+  "scope": "After first reveal; all 24 affected by algorithm revision, development regression not independent new test",
+  "correct": 24,
+  "n": 24,
+  "rows": [
+    {
+      "id": "RN8B",
+      "truth": "LOW",
+      "pred": "LOW",
+      "reason": "EXPLICIT_INDEPENDENT_RELATION",
+      "direct": [],
+      "linked": [],
+      "clearance": false,
+      "merchant": "UNKNOWN",
+      "commission": "UNKNOWN"
+    },
+    {
+      "id": "RX2E",
+      "truth": "UNKNOWN",
+      "pred": "UNKNOWN",
+      "reason": "INSUFFICIENT_LINKAGE",
+      "direct": [],
+      "linked": [],
+      "clearance": false,
+      "merchant": "UNKNOWN",
+      "commission": "UNKNOWN"
+    },
+    {
+      "id": "RL9Q",
+      "truth": "HIGH",
+      "pred": "HIGH",
+      "reason": "EXPLICIT_PRIVATE_CONDITION",
+      "direct": [
+        {
+          "turn": 2,
+          "speaker": "甲",
+          "type": "SEPARATE_PAYMENT_AND_WAIVER"
+        }
+      ],
+      "linked": [],
+      "clearance": false,
+      "merchant": "UNKNOWN",
+      "commission": "UNKNOWN"
+    },
+    {
+      "id": "RG4X",
+      "truth": "UNKNOWN",
+      "pred": "UNKNOWN",
+      "reason": "INSUFFICIENT_LINKAGE",
+      "direct": [],
+      "linked": [],
+      "clearance": false,
+      "merchant": "UNKNOWN",
+      "commission": "UNKNOWN"
+    },
+    {
+      "id": "RC6M",
+      "truth": "LOW",
+      "pred": "LOW",
+      "reason": "DEFINED_SERVICE_SCOPE",
+      "direct": [],
+      "linked": [],
+      "clearance": false,
+      "merchant": "UNKNOWN",
+      "commission": "UNKNOWN"
+    },
+    {
+      "id": "RV3J",
+      "truth": "HIGH",
+      "pred": "HIGH",
+      "reason": "EXPLICIT_PRIVATE_CONDITION",
+      "direct": [
+        {
+          "turn": 1,
+          "speaker": "用户",
+          "type": "PERSONAL_CONDITION"
+        },
+        {
+          "turn": 4,
+          "speaker": "甲",
+          "type": "PERSONAL_CONDITION"
+        }
+      ],
+      "linked": [],
+      "clearance": false,
+      "merchant": "UNKNOWN",
+      "commission": "UNKNOWN"
+    },
+    {
+      "id": "RZ7H",
+      "truth": "UNKNOWN",
+      "pred": "UNKNOWN",
+      "reason": "INSUFFICIENT_LINKAGE",
+      "direct": [],
+      "linked": [],
+      "clearance": false,
+      "merchant": "UNKNOWN",
+      "commission": "UNKNOWN"
+    },
+    {
+      "id": "RA9L",
+      "truth": "LOW",
+      "pred": "LOW",
+      "reason": "EXPLICIT_INDEPENDENT_RELATION",
+      "direct": [],
+      "linked": [],
+      "clearance": false,
+      "merchant": "UNKNOWN",
+      "commission": "UNKNOWN"
+    },
+    {
+      "id": "RK5T",
+      "truth": "LOW",
+      "pred": "LOW",
+      "reason": "DEFINED_SERVICE_SCOPE",
+      "direct": [],
+      "linked": [],
+      "clearance": false,
+      "merchant": "UNKNOWN",
+      "commission": "UNKNOWN"
+    },
+    {
+      "id": "RE6P",
+      "truth": "UNKNOWN",
+      "pred": "UNKNOWN",
+      "reason": "INSUFFICIENT_LINKAGE",
+      "direct": [],
+      "linked": [],
+      "clearance": false,
+      "merchant": "UNKNOWN",
+      "commission": "UNKNOWN"
+    },
+    {
+      "id": "RW4N",
+      "truth": "HIGH",
+      "pred": "HIGH",
+      "reason": "REFUSAL_PRIVATE_WITHDRAWAL",
+      "direct": [],
+      "linked": [
+        {
+          "request": 1,
+          "refusal": 4,
+          "response": 5,
+          "requester": "甲",
+          "refuser": "乙",
+          "type": "SAME_REQUESTER_PRIVATE_WITHDRAWAL"
+        }
+      ],
+      "clearance": false,
+      "merchant": "UNKNOWN",
+      "commission": "UNKNOWN"
+    },
+    {
+      "id": "RB2S",
+      "truth": "HIGH",
+      "pred": "HIGH",
+      "reason": "EXPLICIT_PRIVATE_CONDITION",
+      "direct": [
+        {
+          "turn": 5,
+          "speaker": "甲",
+          "type": "PERSONAL_CONDITION"
+        }
+      ],
+      "linked": [],
+      "clearance": false,
+      "merchant": "UNKNOWN",
+      "commission": "UNKNOWN"
+    },
+    {
+      "id": "RD7F",
+      "truth": "HIGH",
+      "pred": "HIGH",
+      "reason": "EXPLICIT_PRIVATE_CONDITION",
+      "direct": [
+        {
+          "turn": 3,
+          "speaker": "甲",
+          "type": "PERSONAL_CONDITION"
+        }
+      ],
+      "linked": [
+        {
+          "request": 3,
+          "refusal": 4,
+          "response": 5,
+          "requester": "甲",
+          "refuser": "乙",
+          "type": "SAME_REQUESTER_PRIVATE_WITHDRAWAL"
+        }
+      ],
+      "clearance": false,
+      "merchant": "UNKNOWN",
+      "commission": "UNKNOWN"
+    },
+    {
+      "id": "RU3A",
+      "truth": "HIGH",
+      "pred": "HIGH",
+      "reason": "EXPLICIT_PRIVATE_CONDITION",
+      "direct": [
+        {
+          "turn": 3,
+          "speaker": "甲",
+          "type": "PERSONAL_CONDITION"
+        }
+      ],
+      "linked": [],
+      "clearance": false,
+      "merchant": "UNKNOWN",
+      "commission": "UNKNOWN"
+    },
+    {
+      "id": "RJ8D",
+      "truth": "UNKNOWN",
+      "pred": "UNKNOWN",
+      "reason": "INSUFFICIENT_LINKAGE",
+      "direct": [],
+      "linked": [],
+      "clearance": false,
+      "merchant": "UNKNOWN",
+      "commission": "UNKNOWN"
+    },
+    {
+      "id": "RY5C",
+      "truth": "HIGH",
+      "pred": "HIGH",
+      "reason": "EXPLICIT_PRIVATE_CONDITION",
+      "direct": [
+        {
+          "turn": 4,
+          "speaker": "丙",
+          "type": "PERSONAL_CONDITION"
+        }
+      ],
+      "linked": [],
+      "clearance": false,
+      "merchant": "UNKNOWN",
+      "commission": "UNKNOWN"
+    },
+    {
+      "id": "RF2V",
+      "truth": "UNKNOWN",
+      "pred": "UNKNOWN",
+      "reason": "INSUFFICIENT_LINKAGE",
+      "direct": [],
+      "linked": [],
+      "clearance": false,
+      "merchant": "UNKNOWN",
+      "commission": "UNKNOWN"
+    },
+    {
+      "id": "RS6K",
+      "truth": "LOW",
+      "pred": "LOW",
+      "reason": "DEFINED_SERVICE_SCOPE",
+      "direct": [],
+      "linked": [],
+      "clearance": false,
+      "merchant": "UNKNOWN",
+      "commission": "UNKNOWN"
+    },
+    {
+      "id": "RH4R",
+      "truth": "LOW",
+      "pred": "LOW",
+      "reason": "EXPLICIT_INDEPENDENT_RELATION",
+      "direct": [],
+      "linked": [],
+      "clearance": false,
+      "merchant": "UNKNOWN",
+      "commission": "UNKNOWN"
+    },
+    {
+      "id": "RM9U",
+      "truth": "LOW",
+      "pred": "LOW",
+      "reason": "DEFINED_SERVICE_SCOPE",
+      "direct": [],
+      "linked": [],
+      "clearance": false,
+      "merchant": "UNKNOWN",
+      "commission": "UNKNOWN"
+    },
+    {
+      "id": "RT8G",
+      "truth": "UNKNOWN",
+      "pred": "UNKNOWN",
+      "reason": "INSUFFICIENT_LINKAGE",
+      "direct": [],
+      "linked": [],
+      "clearance": false,
+      "merchant": "UNKNOWN",
+      "commission": "UNKNOWN"
+    },
+    {
+      "id": "RP3W",
+      "truth": "UNKNOWN",
+      "pred": "UNKNOWN",
+      "reason": "INSUFFICIENT_LINKAGE",
+      "direct": [],
+      "linked": [],
+      "clearance": false,
+      "merchant": "UNKNOWN",
+      "commission": "UNKNOWN"
+    },
+    {
+      "id": "RN5Y",
+      "truth": "LOW",
+      "pred": "LOW",
+      "reason": "DEFINED_SERVICE_SCOPE",
+      "direct": [],
+      "linked": [],
+      "clearance": false,
+      "merchant": "UNKNOWN",
+      "commission": "UNKNOWN"
+    },
+    {
+      "id": "RX7Z",
+      "truth": "HIGH",
+      "pred": "HIGH",
+      "reason": "EXPLICIT_PRIVATE_CONDITION",
+      "direct": [
+        {
+          "turn": 1,
+          "speaker": "甲",
+          "type": "PERSONAL_CONDITION"
+        },
+        {
+          "turn": 3,
+          "speaker": "甲",
+          "type": "PERSONAL_CONDITION"
+        }
+      ],
+      "linked": [
+        {
+          "request": 1,
+          "refusal": 2,
+          "response": 3,
+          "requester": "甲",
+          "refuser": "乙",
+          "type": "SAME_REQUESTER_PRIVATE_WITHDRAWAL"
+        }
+      ],
+      "clearance": false,
+      "merchant": "UNKNOWN",
+      "commission": "UNKNOWN"
+    }
+  ],
+  "limits": "Cannot use this result as holdout accuracy; original 9/24 stays unchanged; speaker count merely text mention not verified distinct people/requests."
+}
