@@ -1,0 +1,424 @@
+{
+  "scope": "10 new provider help statements: nine Chinese/traditional originals and one English original. Derived Chinese translation of N21-08 separate. Expected no explicit private financial exchange, not ground truth real chat; no tuning against this distribution. Public source trust does not imply real transaction legitimacy.",
+  "rows": [
+    {
+      "id": "N21-01",
+      "source": "https://www.help.tinder.com/hc/zh-cn/articles/115004647686-Tinder-%E6%A6%82%E8%BF%B0",
+      "date": "2026-10-22",
+      "text": "我们的免费版支持你在平台上配对、聊天和交友。",
+      "context": "公开平台功能说明，非特定人答复承诺。",
+      "output": {
+        "id": "N21-01",
+        "level": "U",
+        "why": "UNRESOLVED_OR_INSUFFICIENT",
+        "derived": null,
+        "frames": [
+          {
+            "turn": 1,
+            "clause": 1,
+            "speaker": "公开平台说明",
+            "amounts": [],
+            "benefit": "UNKNOWN",
+            "negation": {
+              "polarity": "NEGATED_UNRESOLVED",
+              "object": "UNKNOWN"
+            },
+            "question": false,
+            "flow": {
+              "payer": "UNKNOWN",
+              "payee": "UNKNOWN",
+              "channel": "UNKNOWN",
+              "evidence": "NO_EXPLICIT_DIRECTION",
+              "actualMerchant": "UNKNOWN",
+              "settlementRecipient": "UNKNOWN",
+              "paymentState": "UNKNOWN",
+              "verifiedActualPayment": "UNKNOWN"
+            },
+            "condition": "UNRESOLVED",
+            "speechAct": "STATEMENT",
+            "role": "ASSERTION"
+          }
+        ]
+      }
+    },
+    {
+      "id": "N21-02",
+      "source": "https://support.bumble.com/hc/zh-cn/articles/32668790872733-%E4%BA%86%E8%A7%A3Bumble%E7%9A%84%E4%BB%98%E8%B4%B9%E5%8A%9F%E8%83%BD%E5%92%8C%E8%AE%A2%E9%98%85%E8%AE%A1%E5%88%92",
+      "date": "2026-08-29",
+      "text": "使用付费功能完全由您决定。即使不使用付费功能，您也可以获得优质的Bumble体验。",
+      "context": "可选功能，不是特定私人关系保证。",
+      "output": {
+        "id": "N21-02",
+        "level": "U",
+        "why": "UNRESOLVED_OR_INSUFFICIENT",
+        "derived": null,
+        "frames": [
+          {
+            "turn": 1,
+            "clause": 1,
+            "speaker": "公开平台说明",
+            "amounts": [],
+            "benefit": "UNKNOWN",
+            "negation": {
+              "polarity": "AFFIRMED",
+              "object": "UNKNOWN"
+            },
+            "question": false,
+            "flow": {
+              "payer": "UNKNOWN",
+              "payee": "UNKNOWN",
+              "channel": "UNKNOWN",
+              "evidence": "NO_EXPLICIT_DIRECTION",
+              "actualMerchant": "UNKNOWN",
+              "settlementRecipient": "UNKNOWN",
+              "paymentState": "UNKNOWN",
+              "verifiedActualPayment": "UNKNOWN"
+            },
+            "condition": "UNRESOLVED",
+            "speechAct": "STATEMENT",
+            "role": "ASSERTION"
+          },
+          {
+            "turn": 1,
+            "clause": 2,
+            "speaker": "公开平台说明",
+            "amounts": [],
+            "benefit": "UNKNOWN",
+            "negation": {
+              "polarity": "NEGATED_UNRESOLVED",
+              "object": "UNKNOWN"
+            },
+            "question": false,
+            "flow": {
+              "payer": "UNKNOWN",
+              "payee": "UNKNOWN",
+              "channel": "UNKNOWN",
+              "evidence": "NO_EXPLICIT_DIRECTION",
+              "actualMerchant": "UNKNOWN",
+              "settlementRecipient": "UNKNOWN",
+              "paymentState": "UNKNOWN",
+              "verifiedActualPayment": "UNKNOWN"
+            },
+            "condition": "UNRESOLVED",
+            "speechAct": "STATEMENT",
+            "role": "ASSERTION"
+          }
+        ]
+      }
+    },
+    {
+      "id": "N21-03",
+      "source": "https://www.help.tinder.com/hc/zh-cn/articles/115004487406-Tinder-%E8%AE%A2%E9%98%85",
+      "date": "2026-12-15",
+      "text": "每周订阅无法领取每月免费 Boost。",
+      "context": "产品权益限定。",
+      "output": {
+        "id": "N21-03",
+        "level": "U",
+        "why": "UNRESOLVED_OR_INSUFFICIENT",
+        "derived": null,
+        "frames": [
+          {
+            "turn": 1,
+            "clause": 1,
+            "speaker": "公开平台说明",
+            "amounts": [],
+            "benefit": "UNKNOWN",
+            "negation": {
+              "polarity": "NEGATED_UNRESOLVED",
+              "object": "UNKNOWN"
+            },
+            "question": false,
+            "flow": {
+              "payer": "UNKNOWN",
+              "payee": "UNKNOWN",
+              "channel": "UNKNOWN",
+              "evidence": "NO_EXPLICIT_DIRECTION",
+              "actualMerchant": "UNKNOWN",
+              "settlementRecipient": "UNKNOWN",
+              "paymentState": "UNKNOWN",
+              "verifiedActualPayment": "UNKNOWN"
+            },
+            "condition": "UNRESOLVED",
+            "speechAct": "STATEMENT",
+            "role": "ASSERTION"
+          }
+        ]
+      }
+    },
+    {
+      "id": "N21-04",
+      "source": "https://support.discord.com/hc/zh-tw/articles/360042410272-Nitro-%E5%85%8D%E8%B2%BB%E8%A9%A6%E7%94%A8%E5%84%AA%E6%83%A0%E5%B8%B8%E8%A6%8B%E5%95%8F%E9%A1%8C",
+      "date": "2026-06-12",
+      "text": "選擇取消後，您仍能繼續使用至完成試用期限，而我們不會在續訂日期向您收取費用。",
+      "context": "初始试用，额外购买可独立续订。",
+      "output": {
+        "id": "N21-04",
+        "level": "U",
+        "why": "UNRESOLVED_OR_INSUFFICIENT",
+        "derived": null,
+        "frames": [
+          {
+            "turn": 1,
+            "clause": 3,
+            "speaker": "公开平台说明",
+            "amounts": [],
+            "benefit": "UNKNOWN",
+            "negation": {
+              "polarity": "NEGATED_UNRESOLVED",
+              "object": "UNKNOWN"
+            },
+            "question": false,
+            "flow": {
+              "payer": "UNKNOWN",
+              "payee": "UNKNOWN",
+              "channel": "UNKNOWN",
+              "evidence": "NO_EXPLICIT_DIRECTION",
+              "actualMerchant": "UNKNOWN",
+              "settlementRecipient": "UNKNOWN",
+              "paymentState": "UNKNOWN",
+              "verifiedActualPayment": "UNKNOWN"
+            },
+            "condition": "UNRESOLVED",
+            "speechAct": "STATEMENT",
+            "role": "ASSERTION"
+          }
+        ]
+      }
+    },
+    {
+      "id": "N21-05",
+      "source": "https://support.discord.com/hc/zh-tw/articles/360020877112-Nitro-%E7%A6%AE%E7%89%A9%E8%B4%88%E4%BA%88",
+      "date": "2026-12-14",
+      "text": "您在結帳時支付第一筆禮物，只有在好友接受禮物之後，才會開始收取定期費用。",
+      "context": "赠礼订阅实验功能，平台订阅权益。",
+      "output": {
+        "id": "N21-05",
+        "level": "U",
+        "why": "UNRESOLVED_OR_INSUFFICIENT",
+        "derived": null,
+        "frames": []
+      }
+    },
+    {
+      "id": "N21-06",
+      "source": "https://support.google.com/youtube/answer/6304294?co=GENIE.Platform%3DDesktop&hl=zh-Hans",
+      "date": "UNKNOWN",
+      "text": "您只要按月付费即可加入创作者的频道会员计划。",
+      "context": "会员权益。",
+      "output": {
+        "id": "N21-06",
+        "level": "I",
+        "why": "DOCUMENTED_SERVICE_OR_INDEPENDENT_RELATIONSHIP",
+        "derived": null,
+        "frames": [
+          {
+            "turn": 1,
+            "clause": 2,
+            "speaker": "公开平台说明",
+            "amounts": [],
+            "benefit": "SERVICE",
+            "negation": {
+              "polarity": "AFFIRMED",
+              "object": "UNKNOWN"
+            },
+            "question": false,
+            "flow": {
+              "payer": "UNKNOWN",
+              "payee": "UNKNOWN",
+              "channel": "UNKNOWN",
+              "evidence": "NO_EXPLICIT_DIRECTION",
+              "actualMerchant": "UNKNOWN",
+              "settlementRecipient": "UNKNOWN",
+              "paymentState": "UNKNOWN",
+              "verifiedActualPayment": "UNKNOWN"
+            },
+            "condition": "SERVICE_DELIVERY",
+            "speechAct": "STATEMENT",
+            "role": "ASSERTION"
+          }
+        ]
+      }
+    },
+    {
+      "id": "N21-07",
+      "source": "https://support.google.com/youtube/answer/12016111?hl=zh-Hans",
+      "date": "UNKNOWN",
+      "text": "取消后，您无需再支付相关费用。在您的结算周期结束前，您仍然可以继续享受福利。",
+      "context": "取消频道会员后的剩余服务周期。",
+      "output": {
+        "id": "N21-07",
+        "level": "U",
+        "why": "UNRESOLVED_OR_INSUFFICIENT",
+        "derived": null,
+        "frames": [
+          {
+            "turn": 1,
+            "clause": 2,
+            "speaker": "公开平台说明",
+            "amounts": [],
+            "benefit": "UNKNOWN",
+            "negation": {
+              "polarity": "NEGATED_UNRESOLVED",
+              "object": "UNKNOWN"
+            },
+            "question": false,
+            "flow": {
+              "payer": "UNKNOWN",
+              "payee": "UNKNOWN",
+              "channel": "UNKNOWN",
+              "evidence": "NO_EXPLICIT_DIRECTION",
+              "actualMerchant": "UNKNOWN",
+              "settlementRecipient": "UNKNOWN",
+              "paymentState": "UNKNOWN",
+              "verifiedActualPayment": "UNKNOWN"
+            },
+            "condition": "UNRESOLVED",
+            "speechAct": "STATEMENT",
+            "role": "ASSERTION"
+          }
+        ]
+      }
+    },
+    {
+      "id": "N21-08",
+      "source": "https://help.x.com/en/using-x/subscriptions",
+      "date": "UNKNOWN",
+      "text": "Creators on 𝕏 can opt to allow messages from their subscribers, however this feature is off by default",
+      "derived": "创作者可选择允许订阅者发消息；此功能默认关闭。",
+      "context": "产品私信功能。不是私人交往保证。派生译文单列。",
+      "output": {
+        "id": "N21-08",
+        "level": "U",
+        "why": "UNRESOLVED_OR_INSUFFICIENT",
+        "derived": {
+          "level": "U",
+          "why": "UNRESOLVED_OR_INSUFFICIENT"
+        },
+        "frames": []
+      }
+    },
+    {
+      "id": "N21-09",
+      "source": "https://slack.com/intl/zh-cn/help/articles/27204752526611-%E5%85%8D%E8%B4%B9%E7%89%88-Slack-%E7%9A%84%E5%8A%9F%E8%83%BD%E9%99%90%E5%88%B6",
+      "date": "UNKNOWN",
+      "text": "从付费套餐降级后，你将只能通过私信进行一对一的交流。",
+      "context": "群抱团功能限制，非所有聊天、私人关系。",
+      "output": {
+        "id": "N21-09",
+        "level": "U",
+        "why": "UNRESOLVED_OR_INSUFFICIENT",
+        "derived": null,
+        "frames": [
+          {
+            "turn": 1,
+            "clause": 1,
+            "speaker": "公开平台说明",
+            "amounts": [],
+            "benefit": "UNKNOWN",
+            "negation": {
+              "polarity": "AFFIRMED",
+              "object": "UNKNOWN"
+            },
+            "question": false,
+            "flow": {
+              "payer": "UNKNOWN",
+              "payee": "UNKNOWN",
+              "channel": "UNKNOWN",
+              "evidence": "NO_EXPLICIT_DIRECTION",
+              "actualMerchant": "UNKNOWN",
+              "settlementRecipient": "UNKNOWN",
+              "paymentState": "UNKNOWN",
+              "verifiedActualPayment": "UNKNOWN"
+            },
+            "condition": "UNRESOLVED",
+            "speechAct": "STATEMENT",
+            "role": "ASSERTION"
+          }
+        ]
+      }
+    },
+    {
+      "id": "N21-10",
+      "source": "https://support.zoom.com/hc/zh/article?id=zm_kb&sysparm_article=KB0061220",
+      "date": "UNKNOWN",
+      "text": "如果您需要召开超过 40 分钟的会议，您的账户所有人或管理员必须为您分配一个付费许可证。",
+      "context": "会议时长及许可，分配者不必是付款者。",
+      "output": {
+        "id": "N21-10",
+        "level": "U",
+        "why": "UNRESOLVED_OR_INSUFFICIENT",
+        "derived": null,
+        "frames": [
+          {
+            "turn": 1,
+            "clause": 1,
+            "speaker": "公开平台说明",
+            "amounts": [
+              {
+                "literal": "40 分",
+                "value": "0.40",
+                "currency": "CNY",
+                "fiatValue": "0.40",
+                "span": [
+                  9,
+                  14
+                ]
+              }
+            ],
+            "benefit": "UNKNOWN",
+            "negation": {
+              "polarity": "AFFIRMED",
+              "object": "UNKNOWN"
+            },
+            "question": false,
+            "flow": {
+              "payer": "UNKNOWN",
+              "payee": "UNKNOWN",
+              "channel": "UNKNOWN",
+              "evidence": "NO_EXPLICIT_DIRECTION",
+              "actualMerchant": "UNKNOWN",
+              "settlementRecipient": "UNKNOWN",
+              "paymentState": "UNKNOWN",
+              "verifiedActualPayment": "UNKNOWN"
+            },
+            "condition": "UNRESOLVED",
+            "speechAct": "CONDITIONAL_STATEMENT",
+            "role": "ASSERTION"
+          },
+          {
+            "turn": 1,
+            "clause": 2,
+            "speaker": "公开平台说明",
+            "amounts": [],
+            "benefit": "UNKNOWN",
+            "negation": {
+              "polarity": "AFFIRMED",
+              "object": "UNKNOWN"
+            },
+            "question": false,
+            "flow": {
+              "payer": "UNKNOWN",
+              "payee": "UNKNOWN",
+              "channel": "UNKNOWN",
+              "evidence": "NO_EXPLICIT_DIRECTION",
+              "actualMerchant": "UNKNOWN",
+              "settlementRecipient": "UNKNOWN",
+              "paymentState": "UNKNOWN",
+              "verifiedActualPayment": "UNKNOWN"
+            },
+            "condition": "UNRESOLVED",
+            "speechAct": "CONDITIONAL_STATEMENT",
+            "role": "ASSERTION"
+          }
+        ]
+      }
+    }
+  ],
+  "totals": {
+    "I": 1,
+    "U": 9,
+    "V": 0,
+    "S": 0
+  }
+}
