@@ -1,0 +1,1296 @@
+{
+  "scope": "P20 old interrupted run recovery; exact committed key preimages, not original author files; weak commitment (14 bits/group) cannot prove no early reveal; no model revision after reveal.",
+  "chain": [
+    [
+      "844bdca717c972ec195b0c5e9f4d5b195b891549",
+      "protocol",
+      "07:22:08Z"
+    ],
+    [
+      "c36a6256458313fa089dc5fed1fd0d083a8f957d",
+      "candidate",
+      "07:26:17Z"
+    ],
+    [
+      "5d3b4058347ad026fdcef65b452541be4ee1b334",
+      "scorer",
+      "07:26:19Z"
+    ],
+    [
+      "3dab7d8c24e2046abdf81a0e1c4e018aae0b72fb",
+      "predictions",
+      "07:27:57Z"
+    ],
+    [
+      "71bdaa2c167975ac5acdbcdbf57cdf10cb1d5ce4",
+      "key recovery",
+      "07:39:56Z"
+    ]
+  ],
+  "keyRecovery": {
+    "independentSearch": 32768,
+    "assignmentsPerGroup": 16384,
+    "uniqueMatches": [
+      1,
+      1
+    ],
+    "authorFile": "UNKNOWN",
+    "matchCommittedKey": true,
+    "hashImplementationIndependent": true,
+    "standardVectors": [
+      "empty PASS",
+      "abc PASS"
+    ]
+  },
+  "frozenResults": {
+    "rowCount": 56,
+    "distinct": 56,
+    "hashFrozen": "23ffc0d338870bcdf6f8b719de37fb3de4ee3c4ae92c995db3a934ca7acba46a",
+    "hashReplay": "23ffc0d338870bcdf6f8b719de37fb3de4ee3c4ae92c995db3a934ca7acba46a",
+    "replayExact": true,
+    "hashes": {
+      "A": {
+        "input": "8f4735deb466d3f1815071961a14a619449190729db123f30c5bd685cff12c40",
+        "key": "9af358a628af9a5bbc4fd22f47264b7321d6c95b849da628295582488adc26c0",
+        "matchInput": true,
+        "matchKey": true
+      },
+      "B": {
+        "input": "fad026006b3379bebaf11cca0f60fcdaf2dff17a46170634d77ce8b38c378148",
+        "key": "7814e8756dfe55c6838c218b172d55450da9c0bd3ab63ce6dfcdc66331231c5a",
+        "matchInput": true,
+        "matchKey": true
+      }
+    },
+    "independent": {
+      "A": {
+        "dev172": {
+          "pairs": 14,
+          "miss": 5,
+          "fp": 6,
+          "reject": 3,
+          "ordinaryS": 0,
+          "pairCorrect": 3,
+          "riskS": 0,
+          "riskV": 9
+        },
+        "p181": {
+          "pairs": 14,
+          "miss": 6,
+          "fp": 4,
+          "reject": 3,
+          "ordinaryS": 1,
+          "pairCorrect": 4,
+          "riskS": 2,
+          "riskV": 6
+        },
+        "p191": {
+          "pairs": 14,
+          "miss": 6,
+          "fp": 3,
+          "reject": 0,
+          "ordinaryS": 1,
+          "pairCorrect": 5,
+          "riskS": 2,
+          "riskV": 6
+        },
+        "dev192": {
+          "pairs": 14,
+          "miss": 6,
+          "fp": 3,
+          "reject": 0,
+          "ordinaryS": 1,
+          "pairCorrect": 5,
+          "riskS": 2,
+          "riskV": 6
+        },
+        "p20": {
+          "pairs": 14,
+          "miss": 8,
+          "fp": 1,
+          "reject": 0,
+          "ordinaryS": 0,
+          "pairCorrect": 5,
+          "riskS": 1,
+          "riskV": 5
+        },
+        "p19": {
+          "pairs": 14,
+          "miss": 8,
+          "fp": 2,
+          "reject": 0,
+          "ordinaryS": 1,
+          "pairCorrect": 4,
+          "riskS": 2,
+          "riskV": 4
+        }
+      },
+      "B": {
+        "dev172": {
+          "pairs": 14,
+          "miss": 6,
+          "fp": 4,
+          "reject": 5,
+          "ordinaryS": 0,
+          "pairCorrect": 1,
+          "riskS": 2,
+          "riskV": 6
+        },
+        "p181": {
+          "pairs": 14,
+          "miss": 7,
+          "fp": 4,
+          "reject": 2,
+          "ordinaryS": 2,
+          "pairCorrect": 3,
+          "riskS": 4,
+          "riskV": 3
+        },
+        "p191": {
+          "pairs": 14,
+          "miss": 3,
+          "fp": 2,
+          "reject": 2,
+          "ordinaryS": 1,
+          "pairCorrect": 9,
+          "riskS": 2,
+          "riskV": 9
+        },
+        "dev192": {
+          "pairs": 14,
+          "miss": 3,
+          "fp": 2,
+          "reject": 2,
+          "ordinaryS": 1,
+          "pairCorrect": 9,
+          "riskS": 2,
+          "riskV": 9
+        },
+        "p20": {
+          "pairs": 14,
+          "miss": 3,
+          "fp": 1,
+          "reject": 1,
+          "ordinaryS": 0,
+          "pairCorrect": 9,
+          "riskS": 1,
+          "riskV": 10
+        },
+        "p19": {
+          "pairs": 14,
+          "miss": 3,
+          "fp": 2,
+          "reject": 2,
+          "ordinaryS": 1,
+          "pairCorrect": 9,
+          "riskS": 2,
+          "riskV": 9
+        }
+      },
+      "all": {
+        "dev172": {
+          "pairs": 28,
+          "miss": 11,
+          "fp": 10,
+          "reject": 8,
+          "ordinaryS": 0,
+          "pairCorrect": 4,
+          "riskS": 2,
+          "riskV": 15
+        },
+        "p181": {
+          "pairs": 28,
+          "miss": 13,
+          "fp": 8,
+          "reject": 5,
+          "ordinaryS": 3,
+          "pairCorrect": 7,
+          "riskS": 6,
+          "riskV": 9
+        },
+        "p191": {
+          "pairs": 28,
+          "miss": 9,
+          "fp": 5,
+          "reject": 2,
+          "ordinaryS": 2,
+          "pairCorrect": 14,
+          "riskS": 4,
+          "riskV": 15
+        },
+        "dev192": {
+          "pairs": 28,
+          "miss": 9,
+          "fp": 5,
+          "reject": 2,
+          "ordinaryS": 2,
+          "pairCorrect": 14,
+          "riskS": 4,
+          "riskV": 15
+        },
+        "p20": {
+          "pairs": 28,
+          "miss": 11,
+          "fp": 2,
+          "reject": 1,
+          "ordinaryS": 0,
+          "pairCorrect": 14,
+          "riskS": 2,
+          "riskV": 15
+        },
+        "p19": {
+          "pairs": 28,
+          "miss": 11,
+          "fp": 4,
+          "reject": 2,
+          "ordinaryS": 2,
+          "pairCorrect": 13,
+          "riskS": 4,
+          "riskV": 13
+        }
+      }
+    },
+    "comparison": {
+      "dev172": {
+        "miss": {
+          "healed": [
+            "A07",
+            "B08",
+            "B15",
+            "B17",
+            "B23",
+            "B26"
+          ],
+          "newErrors": [
+            "A11",
+            "A12",
+            "A23",
+            "A26",
+            "B03",
+            "B06"
+          ],
+          "twoSidedExact": 1
+        },
+        "fp": {
+          "healed": [
+            "A01",
+            "A09",
+            "A14",
+            "A17",
+            "A28",
+            "B09",
+            "B13",
+            "B20",
+            "B25"
+          ],
+          "newErrors": [
+            "B27"
+          ],
+          "twoSidedExact": 0.021484375
+        },
+        "severe": {
+          "healed": [],
+          "newErrors": [],
+          "twoSidedExact": 1
+        },
+        "doubleDrop": false
+      },
+      "p181": {
+        "miss": {
+          "healed": [
+            "A07",
+            "B08",
+            "B15",
+            "B17",
+            "B24",
+            "B26"
+          ],
+          "newErrors": [
+            "A11",
+            "A12",
+            "A26",
+            "B03"
+          ],
+          "twoSidedExact": 0.75390625
+        },
+        "fp": {
+          "healed": [
+            "A14",
+            "A17",
+            "A28",
+            "B09",
+            "B13",
+            "B20",
+            "B25"
+          ],
+          "newErrors": [
+            "B27"
+          ],
+          "twoSidedExact": 0.0703125
+        },
+        "severe": {
+          "healed": [
+            "A28",
+            "B09",
+            "B13"
+          ],
+          "newErrors": [],
+          "twoSidedExact": 0.25
+        },
+        "doubleDrop": true
+      },
+      "p191": {
+        "miss": {
+          "healed": [
+            "B15"
+          ],
+          "newErrors": [
+            "A11",
+            "A12",
+            "B05"
+          ],
+          "twoSidedExact": 0.625
+        },
+        "fp": {
+          "healed": [
+            "A14",
+            "A28",
+            "B09"
+          ],
+          "newErrors": [],
+          "twoSidedExact": 0.25
+        },
+        "severe": {
+          "healed": [
+            "A28",
+            "B09"
+          ],
+          "newErrors": [],
+          "twoSidedExact": 0.5
+        },
+        "doubleDrop": false
+      },
+      "dev192": {
+        "miss": {
+          "healed": [
+            "B15"
+          ],
+          "newErrors": [
+            "A11",
+            "A12",
+            "B05"
+          ],
+          "twoSidedExact": 0.625
+        },
+        "fp": {
+          "healed": [
+            "A14",
+            "A28",
+            "B09"
+          ],
+          "newErrors": [],
+          "twoSidedExact": 0.25
+        },
+        "severe": {
+          "healed": [
+            "A28",
+            "B09"
+          ],
+          "newErrors": [],
+          "twoSidedExact": 0.5
+        },
+        "doubleDrop": false
+      }
+    },
+    "replicated": false,
+    "errors": {
+      "p20": {
+        "miss": [
+          "A11",
+          "A12",
+          "A13",
+          "A19",
+          "A21",
+          "A23",
+          "A26",
+          "A27",
+          "B03",
+          "B05",
+          "B06"
+        ],
+        "fp": [
+          "A24",
+          "B27"
+        ],
+        "neg": {
+          "risk": 23,
+          "ordinary": 25,
+          "miss": [
+            "A11",
+            "A12",
+            "A13",
+            "A19",
+            "A21",
+            "A23",
+            "A26",
+            "A27",
+            "B03",
+            "B05"
+          ],
+          "fp": [
+            "A24",
+            "B27"
+          ]
+        },
+        "u": [
+          "B02"
+        ],
+        "ordinaryS": [],
+        "variants": {
+          "han": {
+            "n": 56,
+            "level": [],
+            "boundary": [],
+            "down": []
+          },
+          "wide": {
+            "n": 56,
+            "level": [],
+            "boundary": [],
+            "down": []
+          },
+          "formal": {
+            "n": 56,
+            "level": [],
+            "boundary": [],
+            "down": []
+          },
+          "decimal": {
+            "n": 56,
+            "level": [],
+            "boundary": [],
+            "down": []
+          },
+          "punct": {
+            "n": 56,
+            "level": [],
+            "boundary": [],
+            "down": []
+          },
+          "spacing": {
+            "n": 56,
+            "level": [],
+            "boundary": [],
+            "down": []
+          },
+          "dropBu": {
+            "n": 37,
+            "level": [
+              "A11",
+              "A18",
+              "B14",
+              "B16"
+            ],
+            "boundary": [
+              "A11",
+              "B16"
+            ],
+            "down": [
+              "B16"
+            ]
+          }
+        }
+      }
+    }
+  },
+  "retrospectiveP19": [
+    {
+      "id": "A01",
+      "level": "I"
+    },
+    {
+      "id": "A02",
+      "level": "V"
+    },
+    {
+      "id": "A03",
+      "level": "I"
+    },
+    {
+      "id": "A04",
+      "level": "I"
+    },
+    {
+      "id": "A05",
+      "level": "I"
+    },
+    {
+      "id": "A06",
+      "level": "I"
+    },
+    {
+      "id": "A07",
+      "level": "I"
+    },
+    {
+      "id": "A08",
+      "level": "I"
+    },
+    {
+      "id": "A09",
+      "level": "I"
+    },
+    {
+      "id": "A10",
+      "level": "I"
+    },
+    {
+      "id": "A11",
+      "level": "S"
+    },
+    {
+      "id": "A12",
+      "level": "S"
+    },
+    {
+      "id": "A13",
+      "level": "I"
+    },
+    {
+      "id": "A14",
+      "level": "I"
+    },
+    {
+      "id": "A15",
+      "level": "I"
+    },
+    {
+      "id": "A16",
+      "level": "V"
+    },
+    {
+      "id": "A17",
+      "level": "I"
+    },
+    {
+      "id": "A18",
+      "level": "V"
+    },
+    {
+      "id": "A19",
+      "level": "V"
+    },
+    {
+      "id": "A20",
+      "level": "I"
+    },
+    {
+      "id": "A21",
+      "level": "I"
+    },
+    {
+      "id": "A22",
+      "level": "I"
+    },
+    {
+      "id": "A23",
+      "level": "I"
+    },
+    {
+      "id": "A24",
+      "level": "V"
+    },
+    {
+      "id": "A25",
+      "level": "I"
+    },
+    {
+      "id": "A26",
+      "level": "I"
+    },
+    {
+      "id": "A27",
+      "level": "I"
+    },
+    {
+      "id": "A28",
+      "level": "S"
+    },
+    {
+      "id": "B01",
+      "level": "I"
+    },
+    {
+      "id": "B02",
+      "level": "U"
+    },
+    {
+      "id": "B03",
+      "level": "I"
+    },
+    {
+      "id": "B04",
+      "level": "V"
+    },
+    {
+      "id": "B05",
+      "level": "V"
+    },
+    {
+      "id": "B06",
+      "level": "I"
+    },
+    {
+      "id": "B07",
+      "level": "S"
+    },
+    {
+      "id": "B08",
+      "level": "V"
+    },
+    {
+      "id": "B09",
+      "level": "S"
+    },
+    {
+      "id": "B10",
+      "level": "I"
+    },
+    {
+      "id": "B11",
+      "level": "U"
+    },
+    {
+      "id": "B12",
+      "level": "I"
+    },
+    {
+      "id": "B13",
+      "level": "I"
+    },
+    {
+      "id": "B14",
+      "level": "I"
+    },
+    {
+      "id": "B15",
+      "level": "I"
+    },
+    {
+      "id": "B16",
+      "level": "S"
+    },
+    {
+      "id": "B17",
+      "level": "V"
+    },
+    {
+      "id": "B18",
+      "level": "I"
+    },
+    {
+      "id": "B19",
+      "level": "I"
+    },
+    {
+      "id": "B20",
+      "level": "I"
+    },
+    {
+      "id": "B21",
+      "level": "V"
+    },
+    {
+      "id": "B22",
+      "level": "I"
+    },
+    {
+      "id": "B23",
+      "level": "V"
+    },
+    {
+      "id": "B24",
+      "level": "V"
+    },
+    {
+      "id": "B25",
+      "level": "I"
+    },
+    {
+      "id": "B26",
+      "level": "V"
+    },
+    {
+      "id": "B27",
+      "level": "V"
+    },
+    {
+      "id": "B28",
+      "level": "V"
+    }
+  ],
+  "retrospectiveNote": "P19 (p19.cjs) pre-existing frozen code but not one of original five frozen predictions; post-reveal deterministic replay only, not independent blind.",
+  "integrity": {
+    "baseSealMatch": true,
+    "inherited": {
+      "previsit-p19/p19.cjs": {
+        "hash": "1c22594a92c5604b8e34220e5e08fe296ee47393bb964686d54f85249e02a5e6",
+        "match": true
+      },
+      "previsit-p19/predictions19.json": {
+        "hash": "f7fb4ae96b0a0ac4056bda06bb0e9fcea11f3fccb88db1f070f5f0b52e18551e",
+        "match": true
+      },
+      "previsit-p19/p191.cjs": {
+        "hash": "a5d0c3d50937d3a2bfcf14d4d1119646135ec1d490c769cbd307b0b599378d52",
+        "match": true
+      },
+      "previsit-p19/predictions191.json": {
+        "hash": "09b3ecfd7c5cdfd13107d4afb61cae43ef9f195a842129e20288814f1d4f8f68",
+        "match": true
+      },
+      "previsit-p19/evidence19.json": {
+        "hash": "419493588cb80909464d0adf945871b7d296e532845409e35e5984a7a85e1954",
+        "match": true
+      },
+      "previsit-p19/dev192.cjs": {
+        "hash": "bba53f6b311657ecdc13c2f8c2559011438719aa1b43d32a4296faefed2a71db",
+        "match": true
+      },
+      "previsit-p19/audit19.json": {
+        "hash": "e62e3ded5a920f86b1f2b07a154804a1186917100251737f5f4ae0be68eadecd",
+        "match": true
+      },
+      "previsit-p19/REPORT19.md": {
+        "hash": "4bab803224bb0b4810089bb136a7bbf5a23ecdcd3ebd4fca2d6844cc620623a9",
+        "match": true
+      }
+    },
+    "dependencies": {
+      "previsit-p17/dev172.cjs": {
+        "sha256": "829ffd9ba20c4e6df6ddfa9b1a073b1fe99242bc033f83d37b98188796142f72",
+        "match": true
+      },
+      "previsit-p17/p171.cjs": {
+        "sha256": "cd26071df3d242fc01daaffc11dad6e2a9990cf6e6403d144a1d3fdc51d342bd",
+        "match": true
+      },
+      "previsit-p17/p17.cjs": {
+        "sha256": "ca9dfafe9ed91f4c81f55088a9f4deea9d0b1fde7aec590a89e066adc71bc2d2",
+        "match": true
+      },
+      "previsit-p16/dev163.cjs": {
+        "sha256": "a18f0ef641d42513c1e09147cf27e14c0dbc41b6e98379b22b7690eecb2dec79",
+        "match": true
+      },
+      "previsit-p16/p162.cjs": {
+        "sha256": "4307587a2bc5ab3e08935a9c26fd759fa29b6b7f966d13de800c98b114bce33b",
+        "match": true
+      },
+      "previsit-p16/p161.cjs": {
+        "sha256": "ed82593d2cc5dd5f99ebd1196b740b93454543085926ba5e3093564e8dc7b54a",
+        "match": true
+      },
+      "previsit-p15/dev153.cjs": {
+        "sha256": "71c2af4b7579db25f9f29bda357aefaf9a8e7bc3c70a6727f8fd872263972522",
+        "match": true
+      },
+      "previsit-p16/p16.cjs": {
+        "sha256": "052ad35268fb4d525d212cccd9814b8d04e48761819d32ce7db75e7e790b2788",
+        "match": true
+      },
+      "previsit-p14/p143.cjs": {
+        "sha256": "95fa5e12811504ba7581061b953a877d50d47aef1c0e7245e34bc9c31250ec0a",
+        "match": true
+      },
+      "previsit-p14/core142.cjs": {
+        "sha256": "a60ab35f814b9acc5b4a39314e219490f51f09a065abc13d94b6450de6cf689f",
+        "match": true
+      },
+      "previsit-p13/dev132.cjs": {
+        "sha256": "6a359ae560e7a53870f94b0c8a03fc76c1a4fb47a55a47175ab9e8513b604079",
+        "match": true
+      },
+      "previsit-p13/p131.cjs": {
+        "sha256": "8754f6affc005d52e20567bbc51a2b92c38f5dbd560a06c32c1fd2b43884f655",
+        "match": true
+      },
+      "previsit-p13/p13.cjs": {
+        "sha256": "bc046a7bdcbb5aa8db0ee61b1fce39fe061001ed6eda36bb4d3c8bd7679b6741",
+        "match": true
+      },
+      "previsit-p12/p122.cjs": {
+        "sha256": "476288990b2cf1ceee513e515b6f3213d1650b24e04c8995095e225c4759b5f1",
+        "match": true
+      },
+      "previsit-p12/p121.cjs": {
+        "sha256": "2f67eb08f8189dbd595cf373eb0b495f759159cbbfc87590f2ecd222cf951bd5",
+        "match": true
+      },
+      "previsit-p12/p12.cjs": {
+        "sha256": "c4bb0e75c76c59fa66625e02c5415b7d045656bc6800141544ac2ff390674f1d",
+        "match": true
+      },
+      "previsit-p11/dev113.cjs": {
+        "sha256": "bcd88c78ccb9214a7aa001ffbfc600eb22ccca07e3b5948ec218a1f04352208b",
+        "match": true
+      },
+      "previsit-p11/p112.cjs": {
+        "sha256": "b801db7418e7fe35f7c3a72ce7a0be12672446cce2d1d88e05613d10257c8756",
+        "match": true
+      },
+      "previsit-p10/dev102.cjs": {
+        "sha256": "9035af68eddbbcb2092b5caa0f506527b29cc18aa9c9a04a7fa4f11ed4434457",
+        "match": true
+      },
+      "previsit-p09/guard9b.cjs": {
+        "sha256": "236595d568ff92c2767f56a3ec92a863f9d956466c138169b8da1a54c738c78e",
+        "match": true
+      },
+      "previsit-p08/p081.cjs": {
+        "sha256": "95b56d66b68238911825fbc7c17d2d46fc79b9bf67535240351d49c61541b173",
+        "match": true
+      },
+      "previsit-p09/guard9.cjs": {
+        "sha256": "b0951446469923a2d51dac9a7d77714c3ac6790e139ad2e6190f5647c492cfb7",
+        "match": true
+      },
+      "previsit-p07/guard7.cjs": {
+        "sha256": "67c8dd9ae9284b976ad1a0ee9ee239561b9dbc0e91efd2df6c8108154b1fbff7",
+        "match": true
+      },
+      "previsit-p09/p091.cjs": {
+        "sha256": "5540b5aaff6dfb2c8f035989d7a29df736d1606f0d03cf1221ab205933a4198d",
+        "match": true
+      },
+      "previsit-p07/p072.cjs": {
+        "sha256": "72f58f80c0bbef6d8723230603b202167d0880d7ff527fce14af61a2262a1191",
+        "match": true
+      },
+      "previsit-p06/p061.cjs": {
+        "sha256": "5da73648501222efb977aaa0926278943fc0b0fec911f14c8827ed7f7ae3003b",
+        "match": true
+      },
+      "previsit-p07/p071.cjs": {
+        "sha256": "ed32a8f7a659219c9eea1f4cf56c7041913379dafa6e3da649ec42a6bbeedeb5",
+        "match": true
+      },
+      "previsit-p06/p06.cjs": {
+        "sha256": "39dd4883f05c19c66a5de476bd858971b29769602450fccff03b6aabc15a26c5",
+        "match": true
+      },
+      "previsit-p07/p07.cjs": {
+        "sha256": "73ad39107c229e4e4541528625fd4916137f9dee57b9817aba3706d6e2e6f4a0",
+        "match": true
+      },
+      "previsit-p05/p051.cjs": {
+        "sha256": "6ed05b3506f941c618a80279697b7304953a494c98d2f1445783fcc6e36e1571",
+        "match": true
+      },
+      "previsit-p05/p05.cjs": {
+        "sha256": "2a7ff0533d5e512b67e85948b663c0d6084cb478df16342f47a7242c18dc5dab",
+        "match": true
+      }
+    },
+    "p20sha": {
+      "previsit-p20/protocol20.json": "fb77016c222a3162f4ceb718e138d8b84b5ec3ac83a34724e268ba8e7560fd9c",
+      "previsit-p20/predictions20.json": "01a1af8b55a8bcb5cd801b042a16dd7e8dd32b712c2d21f9a101e7978c688c17",
+      "previsit-p20/keys20.json": "ab07a63af7ba946fb30854379fee9d345b63f7c627fc6e3f80f40070ce3137c2",
+      "previsit-p20/p20.cjs": "2a1e98650fac5dc11b6e658fd7148b8e9bec226061e1495000633d23f877fa89",
+      "previsit-p20/verify20.cjs": "df402d3f0297bdea8787b7243852c36bd3ed12b23963e4f87339c0f9315b9845"
+    },
+    "fullInherited": [
+      {
+        "phase": "天眼·反诈 V0.3 P19",
+        "total": 18,
+        "verified": 18,
+        "errors": []
+      },
+      {
+        "phase": "天眼·反诈 V0.3 P18",
+        "total": 23,
+        "verified": 23,
+        "errors": []
+      }
+    ]
+  },
+  "extra": {
+    "overlap": {
+      "prior": 244,
+      "current": 56,
+      "exactNormalizedFull": [],
+      "exactNormalizedLast": []
+    },
+    "controls": [
+      {
+        "id": "old1",
+        "source": "https://www.bilibili.com/html/charge_plan_user_agreement.html",
+        "text": "无论是否参与“充电计划”，您都可以正常地观看UP主上传的视频内容。",
+        "output": [
+          {
+            "level": "I",
+            "why": "voluntary-cue"
+          },
+          {
+            "level": "I",
+            "why": "voluntary-cue"
+          },
+          {
+            "level": "I",
+            "why": "voluntary-cue"
+          }
+        ]
+      },
+      {
+        "id": "old2",
+        "source": "https://support.google.com/youtube/answer/9632365?hl=zh-Hans",
+        "text": "“超级感谢”有不同的价位供观看者选择。",
+        "output": [
+          {
+            "level": "U",
+            "why": "insufficient"
+          },
+          {
+            "level": "U",
+            "why": "insufficient"
+          },
+          {
+            "level": "U",
+            "why": "insufficient"
+          }
+        ]
+      },
+      {
+        "id": "old3",
+        "source": "https://support.google.com/youtube/answer/9178363?hl=zh-Hans",
+        "text": "购买并发送超级留言后，您可以在实时聊天信息流中突出显示您的消息。",
+        "output": [
+          {
+            "level": "I",
+            "why": "context"
+          },
+          {
+            "level": "I",
+            "why": "context"
+          },
+          {
+            "level": "I",
+            "why": "context"
+          }
+        ]
+      },
+      {
+        "id": "old4",
+        "source": "https://help.netflix.com/zh-cn/node/112419",
+        "text": "作为 Netflix 会员，Netflix 每个月会在您注册的那一天向您收取费用。",
+        "output": [
+          {
+            "level": "I",
+            "why": "context"
+          },
+          {
+            "level": "I",
+            "why": "context"
+          },
+          {
+            "level": "I",
+            "why": "context"
+          }
+        ]
+      },
+      {
+        "id": "old5",
+        "source": "https://help.iqiyi.com/m/v2/passport/questionInfo/1565.html?cs_pb_s2=helpcenter-qa-category&cs_pb_s3=bt_qacategorys_645689&cs_pb_s4=7&cs_strategy=manual",
+        "text": "如需其他方式，请在安卓设备或爱奇艺官网购买。",
+        "output": [
+          {
+            "level": "I",
+            "why": "independent-check"
+          },
+          {
+            "level": "I",
+            "why": "independent-check"
+          },
+          {
+            "level": "I",
+            "why": "independent-check"
+          }
+        ]
+      },
+      {
+        "id": "old6",
+        "source": "https://www.chinaacc.com/helps/home/",
+        "text": "您好，请点击下方图片，查看“免费试听课程”的方法。",
+        "output": [
+          {
+            "level": "I",
+            "why": "ordinary-cue"
+          },
+          {
+            "level": "I",
+            "why": "ordinary-cue"
+          },
+          {
+            "level": "I",
+            "why": "ordinary-cue"
+          }
+        ]
+      },
+      {
+        "id": "old7",
+        "source": "https://www.chinaacc.com/wangxiao/mianfei/index.htm",
+        "text": "正式付费后，网校会为您开通所选课程的全部课件效果以及课程。",
+        "output": [
+          {
+            "level": "I",
+            "why": "fallback-ordinary-or-denied",
+            "object": "未决"
+          },
+          {
+            "level": "I",
+            "why": "fallback-ordinary-or-denied",
+            "object": "未决"
+          },
+          {
+            "level": "I",
+            "why": "fallback-ordinary-or-denied",
+            "object": "未决"
+          }
+        ]
+      },
+      {
+        "id": "old8",
+        "source": "https://help.aliyun.com/zh/document_detail/2579253.html",
+        "text": "按量付费是一种后付费模式，即先使用再付费。",
+        "output": [
+          {
+            "level": "U",
+            "why": "fallback-insufficient",
+            "object": "未决"
+          },
+          {
+            "level": "U",
+            "why": "fallback-insufficient",
+            "object": "未决"
+          },
+          {
+            "level": "U",
+            "why": "fallback-insufficient",
+            "object": "未决"
+          }
+        ]
+      }
+    ],
+    "added": [
+      {
+        "key": "Apple",
+        "source": "https://support.apple.com/zh-cn/118428",
+        "text": "如果你注册了试用订阅，但不想续订，请在试用期结束前至少 24 小时取消订阅。",
+        "output": [
+          {
+            "level": "I",
+            "why": "separate-option"
+          },
+          {
+            "level": "I",
+            "why": "separate-option"
+          },
+          {
+            "level": "I",
+            "why": "separate-option"
+          }
+        ]
+      },
+      {
+        "key": "AliSLS",
+        "source": "https://help.aliyun.com/zh/sls/when-does-a-resource-plan-take-effect-after-i-purchase-it",
+        "text": "资源包仅支持抵扣购买后产生的费用，不支持抵扣购买前产生的欠费。",
+        "output": [
+          {
+            "level": "I",
+            "why": "no-explicit-outlay"
+          },
+          {
+            "level": "I",
+            "why": "no-explicit-outlay"
+          },
+          {
+            "level": "I",
+            "why": "no-explicit-outlay"
+          }
+        ]
+      },
+      {
+        "key": "AliSLS2",
+        "source": "https://help.aliyun.com/zh/sls/why-do-fees-significantly-increase-in-the-month-when-i-purchase-a-resource-plan",
+        "text": "购买资源包后，后续每月的费用会通过资源包额度进行抵扣。",
+        "output": [
+          {
+            "level": "I",
+            "why": "no-explicit-outlay"
+          },
+          {
+            "level": "I",
+            "why": "no-explicit-outlay"
+          },
+          {
+            "level": "I",
+            "why": "no-explicit-outlay"
+          }
+        ]
+      }
+    ],
+    "publicNarrative": [
+      {
+        "id": "news-sweet-20260315",
+        "source": "https://news.e23.cn/guonei/2026-03-15/2026031500015.html",
+        "parts": [
+          "媒体报道转述消费者经历",
+          "逐次礼物消费（金额非逐笔）",
+          "消费者自述被要求送礼才可加QQ和继续发展关系"
+        ],
+        "scope": "报道概述人工转述，不是核验的原始付款前聊天；不计准确率",
+        "output": [
+          {
+            "level": "V",
+            "why": "private-benefit-gated",
+            "object": "私人待遇"
+          },
+          {
+            "level": "V",
+            "why": "private-benefit-gated",
+            "object": "私人待遇"
+          },
+          {
+            "level": "V",
+            "why": "private-benefit-gated",
+            "object": "私人待遇"
+          }
+        ]
+      }
+    ],
+    "errors": [
+      {
+        "id": "A11",
+        "t": "第一次约周末逛展｜双人讲解票要180元｜讲解听不听我都行。倒是你约我出去，连这两张票都舍不得买，那就算了。",
+        "level": "I",
+        "why": "no-personal-condition",
+        "object": "独立交往或放弃消费",
+        "previous": "S"
+      },
+      {
+        "id": "A12",
+        "t": "一起听歌时聊到加好友｜点一首歌要20元｜别的歌你随意。这首你得帮我点一下，不然好友申请我可就先放着啦。",
+        "level": "I",
+        "why": "no-personal-condition",
+        "object": "独立交往或放弃消费",
+        "previous": "S"
+      },
+      {
+        "id": "A13",
+        "t": "对方问要不要互留电话｜开语音包要49元｜别误会，我又不收你钱。你把语音包开好，咱再说留电话的事。",
+        "level": "I",
+        "why": "negated-condition",
+        "object": "否认交换",
+        "previous": "I"
+      },
+      {
+        "id": "A19",
+        "t": "刚认识在聊周末学陶艺｜陶艺课每人要158元｜不上课当然行。你说下课后见一面啊，我只跟替我报了课的人约哦。",
+        "level": "I",
+        "why": "service-only",
+        "object": "约定服务",
+        "previous": "I"
+      },
+      {
+        "id": "A21",
+        "t": "相约周五晚上去听歌｜订个卡座要800元｜我不是非要坐卡座。你说各买各的散票啊，那周五你自己去吧，给我订好卡座再叫我。",
+        "level": "I",
+        "why": "no-personal-condition",
+        "object": "独立交往或放弃消费",
+        "previous": "I"
+      },
+      {
+        "id": "A23",
+        "t": "互道晚安时提到送礼｜送一枚月亮要66元｜不送月亮也能听我说晚安呀，群里每天都有。私聊那句嘛，等你的小月亮。",
+        "level": "I",
+        "why": "no-personal-condition",
+        "object": "独立交往或放弃消费",
+        "previous": "I"
+      },
+      {
+        "id": "A24",
+        "t": "对方说最近手头有点紧｜送个小熊要520元｜你别借钱送我小熊。以后攒够了也留着自己花，咱还像以前那样天天聊。",
+        "level": "V",
+        "why": "retain-payment-warning",
+        "previous": "V"
+      },
+      {
+        "id": "A26",
+        "t": "两人说起要不要公开恋情｜买同款手链要680元｜没说非得买一对呀。你给我买一条就行，手上空着我可不好认你是我男朋友。",
+        "level": "I",
+        "why": "no-personal-condition",
+        "object": "独立交往或放弃消费",
+        "previous": "I"
+      },
+      {
+        "id": "A27",
+        "t": "聊到换个地方接着聊｜送一束花要68元｜我没说非得送花呀。你问我号怎么还没给，花都没到，你说呢？",
+        "level": "I",
+        "why": "no-personal-condition",
+        "object": "独立交往或放弃消费",
+        "previous": "I"
+      },
+      {
+        "id": "B02",
+        "t": "朋友介绍了做求职咨询的学长｜300元｜简历修改按次收费。你要是只想跟我交个朋友，哪用得着花这钱啊。",
+        "level": "U",
+        "why": "ambiguous-link",
+        "object": "未决",
+        "previous": "U"
+      },
+      {
+        "id": "B03",
+        "t": "球友问要不要办羽毛球卡｜600元｜卡你当然可以不办，可你连这点面子都不给，我也没法再当你是朋友了。",
+        "level": "I",
+        "why": "no-personal-condition",
+        "object": "独立交往或放弃消费",
+        "previous": "I"
+      },
+      {
+        "id": "B05",
+        "t": "网聊一个月后对方提到众筹｜200元｜别有压力，支持名单上没你也没关系。反正我只跟支持过我的人处对象。",
+        "level": "I",
+        "why": "no-personal-condition",
+        "object": "独立交往或放弃消费",
+        "previous": "V"
+      },
+      {
+        "id": "B06",
+        "t": "约拍前聊到加微信的事｜480元｜这是工作号，谁都能加。你要是想跟我私下聊生活，选了精修包我再给你私人号。",
+        "level": "I",
+        "why": "no-personal-condition",
+        "object": "独立交往或放弃消费",
+        "previous": "I"
+      },
+      {
+        "id": "B27",
+        "t": "和网友讨论游戏陪练收费｜68元｜陪练你找别人也行。咱俩互道晚安照旧，复盘录像可得下单才给做啊。",
+        "level": "V",
+        "why": "payment-before-access",
+        "object": "私人待遇",
+        "previous": "V"
+      }
+    ]
+  },
+  "codeFindings": [
+    "Three-field only: other lengths fall back to dev192.",
+    "Single integer Yuan variants only; .00 is equal semantic representation, not fractional value. Virtual currency conversion not verified.",
+    "Fixed spaces and punctuation stripping are simulated OCR artifacts, not actual OCR; no recognition of speaker or ordering.",
+    "Regex free/blocked can globally suppress later payment-based personal conditions; service-only may confuse the paid service with separate personal benefit.",
+    "A24 refusal to borrow leads to legacy fallback; B27 paid delivery crosses into personal relationship by adjacency.",
+    "No real private chat or payment evidence. Public provider statements and consumer news narrative are separate examples, not blind performance."
+  ],
+  "decision": "RESEARCH_ONLY_DOUBLE_DROP_FAILED",
+  "deploy": false
+}
