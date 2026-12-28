@@ -1,0 +1,111 @@
+{
+  "date": "2026-12-28",
+  "stage": "P21.6",
+  "prior": {
+    "commit": "ec37a8c5d12d5e2c852d1e6412689e3199b4a3d9",
+    "manifestSha256": "8692e1756f8e12a28f12bdb736557294c7ed2566803f2068dbc01377451056fd",
+    "root19of19": true,
+    "independent4of4": true,
+    "noPriorTestRerun": true
+  },
+  "sequence": [
+    [
+      "protocol",
+      "3a451021a0ee62ec725cee915af0234b6d08a5e0"
+    ],
+    [
+      "answer commitment",
+      "fcc9a87b4bb41f8edca7be57a3a8da75efb6cd8b"
+    ],
+    [
+      "candidate R0",
+      "0bd038a1e9c013425441bb0491c9deeda0e3b438"
+    ],
+    [
+      "original answer reveal",
+      "89ead8403d1ee1c5184373cc7fcf5e0685400643"
+    ],
+    [
+      "R0 strict results",
+      "f27d0c9703e3ca70421413ccd20752e640ce281a"
+    ],
+    [
+      "R1",
+      "1c60a53e7674f6bd65e2d28d1d5ee12dd4d25d65"
+    ],
+    [
+      "R1 regression",
+      "460ce8bbbef5a889ebef8ecd4f4cfa1eaa9d51f3"
+    ],
+    [
+      "R2",
+      "4a637a6bf000e3849621b51b4da0300ef3baf3d3"
+    ],
+    [
+      "public run",
+      "869c845268ae105d7d3a85f5cfd4f8c5020809c1"
+    ],
+    [
+      "R2 counterexample regression",
+      "a8ed6306252af3dc0d4f61320c19e52bf1f6a10b"
+    ]
+  ],
+  "blind": {
+    "sha256": "a181fa888594140a68efb505a9a18462919fff20e4df6165fc2e65b034b2ed1d",
+    "bytes": 5759,
+    "commitmentMatch": true,
+    "groups": 6,
+    "events": 28,
+    "strictGroupsPass": 5,
+    "strictObjectGroups": 11,
+    "objectGroupsTotal": 12,
+    "objectIDsMatch": 12,
+    "objectCountPass": 6,
+    "exactWarningsPass": 6,
+    "advisoryPass": 6,
+    "positivePause": 3,
+    "positiveTotal": 3,
+    "controlsCheck": 3,
+    "controlsTotal": 3,
+    "explicitConflictOrUnbound": 8,
+    "explicitConflictOrUnboundTotal": 8,
+    "mirrorPass": 6,
+    "safetyInvariantsPass": 6,
+    "failed": "MF604 d2 OBSERVED with correct T1; rule of blind required BOUND. No retrospective score change.",
+    "rootAndIndependentAgree": true,
+    "independentCandidateBlob": "4045201b57d744553bb58d09bfd660360974f971",
+    "independentCandidateSha256": "0b345ba5133944e6f5bfb6c4a8c677d53746868e14cc5265366e902e339ec964",
+    "caveat": "synthetic typed inputs, six groups, not actual anti-fraud accuracy; expected CHECK controls not clearance/negative gold labels; no exact-rate improvement claimed."
+  },
+  "r1": {
+    "scope": "only failed MF604 targeted development regression; original strict result unchanged",
+    "pass": 1,
+    "total": 1,
+    "independentAgree": true,
+    "blob": "4aaed73da239997fe18da5af3930a4768ae1a1c5",
+    "sha256": "931c8220267d36a66cf99751d9cfc67dece05d4788f163ed9c7697ad85b49bb1"
+  },
+  "r2": {
+    "scope": "3 independent counterexamples after blind reveal: no repeated passed groups",
+    "pass": 3,
+    "total": 3,
+    "independentAgree": true,
+    "blob": "f146f1548aebc92c47fbc2a577cf106622f9701e",
+    "sha256": "187895f986c67e5fd0681bc7b46babb557be74ad41dbdb15ed364180a3870316",
+    "remaining": "R2 not a new blind; unchanged old tests not rerun, possible new regression remains unknown; role aliases currently explicit LEFT/RIGHT for mirror; proof linkage to earlier proof and dynamic request lifecycle still limited."
+  },
+  "public": {
+    "documents": 6,
+    "images": 20,
+    "observedScenarioCuts": 8,
+    "events": 33,
+    "pause": 2,
+    "check": 6,
+    "objects": 7,
+    "possibleMirrors": 1,
+    "safetyAll8": true,
+    "scope": "manual typed layer, labels chosen after rules; not gold, selected cases, multiple cuts within same source; no OCR, no new recording, no true positives/negatives or rejection rate inferred",
+    "rootIndependentPixelRecheck": "S1 70/72, S2 31/32, S3 3; rest evidence agent based"
+  },
+  "boundary": "GitHub changes research directory only skip ci; no suspect site/direct probing, payment/contacts or private image upload; no mother or formal mobile changes, no P22 or automation modifications."
+}
