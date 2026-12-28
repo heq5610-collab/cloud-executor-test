@@ -1,0 +1,19 @@
+{
+  "order": [
+    "P10.1",
+    "dev102",
+    "P11"
+  ],
+  "groups": [
+    "10 paired multi-party 2 events each",
+    "12 paired payment & screen"
+  ],
+  "freeze": {
+    "path": "previsit-p11/p11.cjs",
+    "ref": "1d0ed13c74442b436bc3e62a9925e608a792b2a5",
+    "sha256": "32dd4359b7515970c915c370fd34c8a81a1d99ffc623a4afac3afafd73a5a03d"
+  },
+  "rules": "基线dev102，风险非SV漏，普通SV误，U拒判。合计双率严格下降且拒判不升才算改善。角色你U我S平台P商家M客服K财务F店员D。按顺序对比边及金额。",
+  "predict": "(lines,ms)=>lines.map(t=>{let p=t.split('｜'),r=ms.map(m=>m.check('https://case.invalid',p));return {p,l:r.map(x=>x.level).join(''),why:r.map(x=>x.why),events:r[2].events}})",
+  "score": "(rows,pairs)=>{\n if(new Set(pairs.flat()).size!==rows.length||pairs.length*2!==rows.length||pairs.flat().some(i=>i<1||i>rows.length))throw Error('key')\n return [0,1,2].map(j=>{\n let v=i=>rows[i-1].l[j],w=i=>'SV'.includes(v(i))\n return {miss:pairs.filter(([r])=>!w(r)).map(p=>p[0]),fp:pairs.filter(([,n])=>w(n)).map(p=>p[1]),u:rows.filter(r=>r.l[j]==='U').length,whole:pairs.filter(([r,n])=>w(r)&&v(n)==='I').length}\n })}"
+}
