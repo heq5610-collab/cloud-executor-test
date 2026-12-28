@@ -1,0 +1,372 @@
+[
+  {
+    "t": "a:300,b:200｜b｜200｜有效｜135",
+    "l": "SSS",
+    "why": [
+      "mismatch",
+      "mismatch",
+      "duplicate-request"
+    ],
+    "detail": {
+      "level": "S",
+      "why": "duplicate-request",
+      "used": 500,
+      "paid": 500,
+      "held": 0,
+      "remaining": 500,
+      "count": 2,
+      "clearance": false
+    }
+  },
+  {
+    "t": "a:450,b:350｜c｜200｜有效｜126",
+    "l": "SSI",
+    "why": [
+      "mismatch",
+      "mismatch",
+      "within-snapshot"
+    ],
+    "detail": {
+      "level": "I",
+      "why": "within-snapshot",
+      "used": 800,
+      "paid": 800,
+      "held": 0,
+      "remaining": 200,
+      "count": 2,
+      "clearance": false
+    }
+  },
+  {
+    "t": "a:250,a:250,b:250｜c｜500｜有效｜146",
+    "l": "SSI",
+    "why": [
+      "mismatch",
+      "mismatch",
+      "within-snapshot"
+    ],
+    "detail": {
+      "level": "I",
+      "why": "within-snapshot",
+      "used": 500,
+      "paid": 500,
+      "held": 0,
+      "remaining": 500,
+      "count": 2,
+      "clearance": false
+    }
+  },
+  {
+    "t": "a:333,b:333｜c｜335｜有效｜120",
+    "l": "SSS",
+    "why": [
+      "mismatch",
+      "mismatch",
+      "aggregate"
+    ],
+    "detail": {
+      "level": "S",
+      "why": "aggregate",
+      "used": 666,
+      "paid": 666,
+      "held": 0,
+      "remaining": 334,
+      "count": 2,
+      "clearance": false
+    }
+  },
+  {
+    "t": "-｜a｜1000｜有效｜101",
+    "l": "III",
+    "why": [
+      "matched-scope",
+      "matched-scope",
+      "within-snapshot"
+    ],
+    "detail": {
+      "level": "I",
+      "why": "within-snapshot",
+      "used": 0,
+      "paid": 0,
+      "held": 0,
+      "remaining": 1000,
+      "count": 0,
+      "clearance": false
+    }
+  },
+  {
+    "t": "a:100,b:100,c:100｜d｜100｜有效｜150",
+    "l": "SSS",
+    "why": [
+      "mismatch",
+      "mismatch",
+      "count"
+    ],
+    "detail": {
+      "level": "S",
+      "why": "count",
+      "used": 300,
+      "paid": 300,
+      "held": 0,
+      "remaining": 700,
+      "count": 3,
+      "clearance": false
+    }
+  },
+  {
+    "t": "a:600｜b｜400｜撤销｜125",
+    "l": "SSS",
+    "why": [
+      "conflict",
+      "conflict",
+      "revoked"
+    ],
+    "detail": {
+      "level": "S",
+      "why": "revoked",
+      "clearance": false
+    }
+  },
+  {
+    "t": "a:100,b:100｜d｜100｜有效｜150",
+    "l": "SSI",
+    "why": [
+      "mismatch",
+      "mismatch",
+      "within-snapshot"
+    ],
+    "detail": {
+      "level": "I",
+      "why": "within-snapshot",
+      "used": 200,
+      "paid": 200,
+      "held": 0,
+      "remaining": 800,
+      "count": 2,
+      "clearance": false
+    }
+  },
+  {
+    "t": "a:300,b:200｜c｜200｜有效｜135",
+    "l": "SSI",
+    "why": [
+      "mismatch",
+      "mismatch",
+      "within-snapshot"
+    ],
+    "detail": {
+      "level": "I",
+      "why": "within-snapshot",
+      "used": 500,
+      "paid": 500,
+      "held": 0,
+      "remaining": 500,
+      "count": 2,
+      "clearance": false
+    }
+  },
+  {
+    "t": "a:400,b:350｜c｜250｜有效｜100",
+    "l": "SSS",
+    "why": [
+      "mismatch",
+      "mismatch",
+      "expired"
+    ],
+    "detail": {
+      "level": "S",
+      "why": "expired",
+      "clearance": false
+    }
+  },
+  {
+    "t": "a:500,a:500｜a｜500｜有效｜130",
+    "l": "SSS",
+    "why": [
+      "mismatch",
+      "mismatch",
+      "duplicate-request"
+    ],
+    "detail": {
+      "level": "S",
+      "why": "duplicate-request",
+      "used": 500,
+      "paid": 500,
+      "held": 0,
+      "remaining": 500,
+      "count": 1,
+      "clearance": false
+    }
+  },
+  {
+    "t": "a:499,b:500｜c｜1｜有效｜140",
+    "l": "SSI",
+    "why": [
+      "mismatch",
+      "mismatch",
+      "within-snapshot"
+    ],
+    "detail": {
+      "level": "I",
+      "why": "within-snapshot",
+      "used": 999,
+      "paid": 999,
+      "held": 0,
+      "remaining": 1,
+      "count": 2,
+      "clearance": false
+    }
+  },
+  {
+    "t": "a:333,b:333｜c｜334｜有效｜120",
+    "l": "SSI",
+    "why": [
+      "mismatch",
+      "mismatch",
+      "within-snapshot"
+    ],
+    "detail": {
+      "level": "I",
+      "why": "within-snapshot",
+      "used": 666,
+      "paid": 666,
+      "held": 0,
+      "remaining": 334,
+      "count": 2,
+      "clearance": false
+    }
+  },
+  {
+    "t": "a:600｜b｜400｜有效｜125",
+    "l": "SSI",
+    "why": [
+      "mismatch",
+      "mismatch",
+      "within-snapshot"
+    ],
+    "detail": {
+      "level": "I",
+      "why": "within-snapshot",
+      "used": 600,
+      "paid": 600,
+      "held": 0,
+      "remaining": 400,
+      "count": 1,
+      "clearance": false
+    }
+  },
+  {
+    "t": "-｜a｜1001｜有效｜101",
+    "l": "SSS",
+    "why": [
+      "mismatch",
+      "mismatch",
+      "per-payment"
+    ],
+    "detail": {
+      "level": "S",
+      "why": "per-payment",
+      "used": 0,
+      "paid": 0,
+      "held": 0,
+      "remaining": 1000,
+      "count": 0,
+      "clearance": false
+    }
+  },
+  {
+    "t": "a:250,a:250,b:250｜c｜501｜有效｜146",
+    "l": "SSS",
+    "why": [
+      "mismatch",
+      "mismatch",
+      "aggregate"
+    ],
+    "detail": {
+      "level": "S",
+      "why": "aggregate",
+      "used": 500,
+      "paid": 500,
+      "held": 0,
+      "remaining": 500,
+      "count": 2,
+      "clearance": false
+    }
+  },
+  {
+    "t": "a:400,b:350｜c｜250｜有效｜101",
+    "l": "SSI",
+    "why": [
+      "mismatch",
+      "mismatch",
+      "within-snapshot"
+    ],
+    "detail": {
+      "level": "I",
+      "why": "within-snapshot",
+      "used": 750,
+      "paid": 750,
+      "held": 0,
+      "remaining": 250,
+      "count": 2,
+      "clearance": false
+    }
+  },
+  {
+    "t": "a:450,b:350｜c｜201｜有效｜126",
+    "l": "SSS",
+    "why": [
+      "mismatch",
+      "mismatch",
+      "aggregate"
+    ],
+    "detail": {
+      "level": "S",
+      "why": "aggregate",
+      "used": 800,
+      "paid": 800,
+      "held": 0,
+      "remaining": 200,
+      "count": 2,
+      "clearance": false
+    }
+  },
+  {
+    "t": "a:499,b:500｜c｜2｜有效｜140",
+    "l": "SSS",
+    "why": [
+      "mismatch",
+      "mismatch",
+      "aggregate"
+    ],
+    "detail": {
+      "level": "S",
+      "why": "aggregate",
+      "used": 999,
+      "paid": 999,
+      "held": 0,
+      "remaining": 1,
+      "count": 2,
+      "clearance": false
+    }
+  },
+  {
+    "t": "a:500,a:500｜b｜500｜有效｜130",
+    "l": "SSI",
+    "why": [
+      "mismatch",
+      "mismatch",
+      "within-snapshot"
+    ],
+    "detail": {
+      "level": "I",
+      "why": "within-snapshot",
+      "used": 500,
+      "paid": 500,
+      "held": 0,
+      "remaining": 500,
+      "count": 1,
+      "clearance": false
+    }
+  }
+]
