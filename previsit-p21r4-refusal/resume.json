@@ -1,0 +1,21 @@
+{
+  "project": "天眼·反诈 V0.3-P21.4",
+  "stage": "REFUSAL-E",
+  "base": "6fbdc0e8a22ddbf309e3a360ebf40e77bebe27c0",
+  "repo": "heq5610-collab/cloud-executor-test",
+  "branch": "research/previsit-p21r4-refusal-20261228",
+  "seal_path": "previsit-p21r4-refusal/seal.json",
+  "status": "PARTIAL_SEALED_RESEARCH_FAILED_PROMOTION",
+  "restore": "实际读取该分支HEAD与seal，独立验签，不虚构；继承6fbd...及既有成果",
+  "next": [
+    "优先真实完整多轮聊天、合法脱敏声画及可追溯操作时序；新增拒付前后完整片段最有价值，但不要求用户再进平台",
+    "将正常服务范围、私交利益、否定对象、交易对象、话者、窗口、付款前后状态分离，先结构化再设计可泛化自动提取",
+    "只有获得合法既有支付账单、平台/公会收益合同或官方调查材料才追查实际收款及提成；无则UNKNOWN",
+    "不继续无休止追加关键词或把已揭盲测试当新测试；暂不P22、母版不改"
+  ],
+  "stop": [
+    "没有新的实证不要重复旧投诉及历史通过项目",
+    "不访问目标、不扫描、不注册、不付费、不接触人员",
+    "不上传私密材料"
+  ]
+}
