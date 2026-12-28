@@ -1,0 +1,185 @@
+{
+  "branch": "research/previsit-p05-20261228",
+  "base": "082d28686348572ef7719ce5351a085ed4edc0b5",
+  "files": [
+    {
+      "path": "previsit-p05/p05.cjs",
+      "ref": "58ce782e29e69bed5e0978a312339d2dcf31d7fd",
+      "sha256": "2a7ff0533d5e512b67e85948b663c0d6084cb478df16342f47a7242c18dc5dab"
+    },
+    {
+      "path": "previsit-p05/protocol.json",
+      "ref": "48a4f401477f6f0b3108fec5e2fb9a88436e0138",
+      "sha256": "3856aeb881a36e60c93977bc1c5eadcfb071f03b590c9c27604257450c5c4247"
+    },
+    {
+      "path": "previsit-p05/blind.json",
+      "ref": "01125ec8da8e31f231dadeb99552881dd67df34a",
+      "sha256": "5989cbeb9095a6989a1ef3eaebbd942295540774190346bff77a57bf0ab93ae4"
+    },
+    {
+      "path": "previsit-p05/p051.cjs",
+      "ref": "774dd5e05e00e01dd3e6c93b3b0a662d5b4f1daf",
+      "sha256": "6ed05b3506f941c618a80279697b7304953a494c98d2f1445783fcc6e36e1571"
+    },
+    {
+      "path": "previsit-p05/merchant.md",
+      "ref": "b49eadf770875249d638995a65c901ac3d5b9b02",
+      "sha256": "e5ff3863e27bc68a6500277848a0a712b002f55b45e0b8b67718b9e84ff4ae45"
+    },
+    {
+      "path": "previsit-p05/reserve.json",
+      "ref": "f8e7d1a2dec66896bbb631bee0d282fba46cb18b",
+      "sha256": "d95ede1377f10db88a9bdad116570dfcff29a5e3c4e9ea7ffc4acc7b6e63cd13"
+    },
+    {
+      "path": "previsit-p05/verify5.cjs",
+      "ref": "a3448ddc9fbca11ed6b5fb6a749ddff81f5da037",
+      "sha256": "feba91423796c697adabfcd7b6e59f7c0e6094d977d3c137039c274b4d3f2d87"
+    },
+    {
+      "path": "previsit-p05/labels.json",
+      "ref": "672e39efba1c416c7c1aaed6b68e52cd2d84c9ed",
+      "sha256": "a1f51af7fadbc8b730dfc64d865cb80c77d1b4038f518de2c1400b82cdc19a7b"
+    },
+    {
+      "path": "previsit-p05/README.md",
+      "ref": "cc53eefcad531808f7fd940040724765161d6810",
+      "sha256": "6dd05a3586e6bd2ea78fca439152a32792ece95d4b7a8bbb09d459a164e04010"
+    }
+  ],
+  "metrics": [
+    [
+      {
+        "normalU": 6,
+        "riskU": 7,
+        "miss": [
+          1,
+          18,
+          4,
+          5,
+          22,
+          26,
+          14,
+          31
+        ],
+        "falseAlarm": [
+          28
+        ],
+        "abstain": 13,
+        "covered": 19,
+        "pairs": 4
+      },
+      {
+        "normalU": 6,
+        "riskU": 2,
+        "miss": [
+          4,
+          26
+        ],
+        "falseAlarm": [
+          28
+        ],
+        "abstain": 8,
+        "covered": 24,
+        "pairs": 8
+      }
+    ],
+    [
+      {
+        "normalU": 8,
+        "riskU": 8,
+        "miss": [
+          20,
+          4,
+          23,
+          6,
+          7,
+          18,
+          22,
+          15
+        ],
+        "falseAlarm": [],
+        "abstain": 16,
+        "covered": 8,
+        "pairs": 0
+      },
+      {
+        "normalU": 6,
+        "riskU": 5,
+        "miss": [
+          4,
+          23,
+          6,
+          7,
+          18,
+          22
+        ],
+        "falseAlarm": [
+          2,
+          8
+        ],
+        "abstain": 11,
+        "covered": 13,
+        "pairs": 1
+      }
+    ],
+    [
+      {
+        "normalU": 11,
+        "riskU": 9,
+        "miss": [
+          20,
+          2,
+          3,
+          5,
+          23,
+          10,
+          29,
+          13,
+          21
+        ],
+        "falseAlarm": [],
+        "abstain": 20,
+        "covered": 12,
+        "pairs": 3
+      },
+      {
+        "normalU": 10,
+        "riskU": 7,
+        "miss": [
+          20,
+          2,
+          3,
+          10,
+          11,
+          13,
+          27,
+          21
+        ],
+        "falseAlarm": [],
+        "abstain": 17,
+        "covered": 15,
+        "pairs": 5
+      },
+      {
+        "normalU": 10,
+        "riskU": 6,
+        "miss": [
+          20,
+          3,
+          10,
+          11,
+          13,
+          27,
+          21
+        ],
+        "falseAlarm": [],
+        "abstain": 16,
+        "covered": 16,
+        "pairs": 5
+      }
+    ]
+  ],
+  "production": false
+}
