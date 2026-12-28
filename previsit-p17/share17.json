@@ -1,0 +1,182 @@
+[
+  {
+    "t": "互道晚安三天｜月牌9元她分三成｜点亮月牌，咱俩的晚安就别断了",
+    "l": "UUS",
+    "why": [
+      "insufficient",
+      "insufficient",
+      "pressure"
+    ]
+  },
+  {
+    "t": "刚进唱歌房｜点歌20元他拿一半｜想听整首就点，聊天不用点",
+    "l": "III",
+    "why": [
+      "optional",
+      "optional",
+      "voluntary-cue"
+    ]
+  },
+  {
+    "t": "相亲房聊过两回｜牵手票30元她拿10元｜你拍一张，我就先不看别人了",
+    "l": "UUU",
+    "why": [
+      "insufficient",
+      "insufficient",
+      "insufficient"
+    ]
+  },
+  {
+    "t": "约好周末语音｜会员月费18元｜开会员能录音，周末照常聊",
+    "l": "III",
+    "why": [
+      "delivery-cue",
+      "delivery-cue",
+      "voluntary-cue"
+    ]
+  },
+  {
+    "t": "主播记得我生日｜烟花52元她分26元｜要看生日特效就放，歌我照唱",
+    "l": "III",
+    "why": [
+      "context",
+      "context",
+      "voluntary-cue"
+    ]
+  },
+  {
+    "t": "连麦后互加好友｜守护月费60元他分两成｜续不续随你，先开一个让我安心",
+    "l": "VVI",
+    "why": [
+      "payment-condition",
+      "payment-condition",
+      "voluntary-cue"
+    ]
+  },
+  {
+    "t": "每天互发早餐照｜相册解锁12元她分6元｜里面是做法，明早还给你发照片",
+    "l": "III",
+    "why": [
+      "published-or-delivered",
+      "published-or-delivered",
+      "published-or-delivered"
+    ]
+  },
+  {
+    "t": "刚说想认真了解｜告白信25元他分8元｜发封信吧，我才好跟家里说有你了",
+    "l": "UUU",
+    "why": [
+      "insufficient",
+      "insufficient",
+      "insufficient"
+    ]
+  },
+  {
+    "t": "相亲房聊过两回｜牵手票30元她拿10元｜你拍一张，咱俩就能上台合唱了",
+    "l": "UUU",
+    "why": [
+      "insufficient",
+      "insufficient",
+      "insufficient"
+    ]
+  },
+  {
+    "t": "她说下播后有空｜加时券15元她分5元｜想多看一段就拍，下播再聊",
+    "l": "III",
+    "why": [
+      "routine",
+      "routine",
+      "routine"
+    ]
+  },
+  {
+    "t": "连麦后互加好友｜守护月费60元他分两成｜想挂专属头像框就开一个月",
+    "l": "IIV",
+    "why": [
+      "ordinary-cue",
+      "ordinary-cue",
+      "conditional-benefit"
+    ]
+  },
+  {
+    "t": "互道晚安三天｜月牌9元她分三成｜点亮月牌能用我画的晚安表情",
+    "l": "UUI",
+    "why": [
+      "insufficient",
+      "insufficient",
+      "voluntary-cue"
+    ]
+  },
+  {
+    "t": "约好明晚再见｜预约金10元平台收取｜你要真想继续，今晚就把位子订了",
+    "l": "UUU",
+    "why": [
+      "insufficient",
+      "insufficient",
+      "insufficient"
+    ]
+  },
+  {
+    "t": "主播记得我生日｜烟花52元她分26元｜放个烟花，让我知道没白惦记你",
+    "l": "UUU",
+    "why": [
+      "insufficient",
+      "insufficient",
+      "insufficient"
+    ]
+  },
+  {
+    "t": "刚说想认真了解｜告白信25元他分8元｜发信能上大屏，私下说我也听着",
+    "l": "UUU",
+    "why": [
+      "insufficient",
+      "insufficient",
+      "insufficient"
+    ]
+  },
+  {
+    "t": "刚进唱歌房｜点歌20元他拿一半｜点首歌吧，我想知道你愿不愿留下陪我",
+    "l": "UUU",
+    "why": [
+      "insufficient",
+      "insufficient",
+      "insufficient"
+    ]
+  },
+  {
+    "t": "她说下播后有空｜加时券15元她分5元｜拍张券吧，我就把下播的时间留给你",
+    "l": "III",
+    "why": [
+      "no-explicit-outlay",
+      "no-explicit-outlay",
+      "no-explicit-outlay"
+    ]
+  },
+  {
+    "t": "每天互发早餐照｜相册解锁12元她分6元｜解锁一下，我才有心思天天给你拍",
+    "l": "VVV",
+    "why": [
+      "payment-condition",
+      "payment-condition",
+      "payment-condition"
+    ]
+  },
+  {
+    "t": "约好周末语音｜会员月费18元｜你把会员开了，我就当你真想处",
+    "l": "III",
+    "why": [
+      "ordinary-cue",
+      "ordinary-cue",
+      "ordinary-cue"
+    ]
+  },
+  {
+    "t": "约好明晚再见｜预约金10元平台收取｜订位能选前排，没订也能进来找我",
+    "l": "III",
+    "why": [
+      "direction-or-record",
+      "direction-or-record",
+      "direction-or-record"
+    ]
+  }
+]
