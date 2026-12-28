@@ -1,0 +1,109 @@
+{
+  "stage": "P21.6",
+  "status": "PARTIAL_SEALED",
+  "date": "2026-12-28",
+  "branch": "research/previsit-p21r6-20261228",
+  "base": "ec37a8c5d12d5e2c852d1e6412689e3199b4a3d9",
+  "preSealHead": "81b8013aefd88584a7bc53958bafcced334de3fd",
+  "selfExcluded": true,
+  "entryCount": 16,
+  "files": [
+    {
+      "path": "previsit-p21r6/protocol216.json",
+      "bytes": 3086,
+      "sha256": "73d658ba3ad666baf2f291ec39d110948acbb7d24a6108dcef478c95d898a930",
+      "gitBlob": "42bd2a6844aa82a6adb71cb5e64b1bf2acf64d10"
+    },
+    {
+      "path": "previsit-p21r6/blind-commitment216.json",
+      "bytes": 270,
+      "sha256": "dbe549a896dee08a5685c7e97e48b92e972bda7cf3b247a5448859c540e4a20d",
+      "gitBlob": "6095359312ca2322e0dac453ee13868602a4345a"
+    },
+    {
+      "path": "previsit-p21r6/fusion216.cjs",
+      "bytes": 6026,
+      "sha256": "0b345ba5133944e6f5bfb6c4a8c677d53746868e14cc5265366e902e339ec964",
+      "gitBlob": "4045201b57d744553bb58d09bfd660360974f971"
+    },
+    {
+      "path": "previsit-p21r6/blind-revealed216.json",
+      "bytes": 5759,
+      "sha256": "a181fa888594140a68efb505a9a18462919fff20e4df6165fc2e65b034b2ed1d",
+      "gitBlob": "afed2b249a9b3af007765c3e4f35c2743c7e5f89"
+    },
+    {
+      "path": "previsit-p21r6/blind-results216.json",
+      "bytes": 17935,
+      "sha256": "88752bb0b62112d431716298f7d1bf6278dd7b171d2caf4bfd717b5639d72340",
+      "gitBlob": "29087f4e102834d354350970fba1f27e7e6e62fd"
+    },
+    {
+      "path": "previsit-p21r6/fusion216r1.cjs",
+      "bytes": 6091,
+      "sha256": "931c8220267d36a66cf99751d9cfc67dece05d4788f163ed9c7697ad85b49bb1",
+      "gitBlob": "4aaed73da239997fe18da5af3930a4768ae1a1c5"
+    },
+    {
+      "path": "previsit-p21r6/r1-targeted-regression216.json",
+      "bytes": 2304,
+      "sha256": "60f4523d9d8994212d07e9dd81c9f95f5bb02f0f538a5231a5e9376df12784eb",
+      "gitBlob": "0933f4c35586bd5066ff20c5dd3519cbfe75f28f"
+    },
+    {
+      "path": "previsit-p21r6/fusion216r2.cjs",
+      "bytes": 6815,
+      "sha256": "187895f986c67e5fd0681bc7b46babb557be74ad41dbdb15ed364180a3870316",
+      "gitBlob": "f146f1548aebc92c47fbc2a577cf106622f9701e"
+    },
+    {
+      "path": "previsit-p21r6/public-input216.json",
+      "bytes": 10140,
+      "sha256": "aeba0b5901be29b7d596f6dc37c62acea324d86f959eb61fd96ce242109ce681",
+      "gitBlob": "29c6d0e433545040505d1865e92dc4944a171e91"
+    },
+    {
+      "path": "previsit-p21r6/public-results216.json",
+      "bytes": 17733,
+      "sha256": "71c44d7bc7023f0c238c282ede0857eba78936d47b2e14f160e21b867554d2ed",
+      "gitBlob": "4fbe5b6dff29f8dd5853e849cd57eab328e3e485"
+    },
+    {
+      "path": "previsit-p21r6/r2-development216.json",
+      "bytes": 11525,
+      "sha256": "60d0688815dacff265dc903e95a628f2dcdfa2fd6e39ed1868594ae6d80c8870",
+      "gitBlob": "12e7a1a41f645c944aef31dc83f76e7d0e53ba25"
+    },
+    {
+      "path": "previsit-p21r6/evidence216.json",
+      "bytes": 6681,
+      "sha256": "9d369b358d13d43c0651b48243b7edfe77d13ecde9e683a4d22e068cb60ee262",
+      "gitBlob": "a489a82245d6fe52a91d2813493fb0d62e0b91e6"
+    },
+    {
+      "path": "previsit-p21r6/scoring216.cjs",
+      "bytes": 1296,
+      "sha256": "3b5e6cad6a75ca14a60a8e930b6fc50e73a1fff6a00b6b986a8ee37f8ca67211",
+      "gitBlob": "fc65bd948cab845086912237c3aad4788f3cc443"
+    },
+    {
+      "path": "previsit-p21r6/audit216.json",
+      "bytes": 3841,
+      "sha256": "4c8df97c94d3788e4541c282eb3115deb5246aedd913e55da2da68365d06146c",
+      "gitBlob": "40b442b7193c49caf7503b30e0d8be665f894e12"
+    },
+    {
+      "path": "previsit-p21r6/REPORT216.md",
+      "bytes": 4065,
+      "sha256": "14f41fc8165fe4d708ab7be642571c264e1f6f340d9e189bf1c4cac8c1503138",
+      "gitBlob": "17b9572dc864e6c961434678e03b93ed3cf3cab0"
+    },
+    {
+      "path": "previsit-p21r6/resume216.json",
+      "bytes": 951,
+      "sha256": "c39275790a951409864b41986f129e5e8221bf2443b85f4c48f8e133931e8637",
+      "gitBlob": "a76d6d2263b958245d17e75a231d84f6c104dcbb"
+    }
+  ],
+  "notes": "No claim of end-to-end/OCR/merchant validation; preserve blind result and targeted regression. Manifest written after exact repository readback; final commit verified separately."
+}
