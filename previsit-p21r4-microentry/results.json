@@ -1,0 +1,209 @@
+{
+  "stage": "P21.4-MICROENTRY-D",
+  "prediction_commit": "f7c265d0efc92afb6c03889dbf52ae681ad3fc47",
+  "reveal_commit": "2d135231fb3b6ff636b8e757978ca92d28e68db7",
+  "questions_commit": "7ac2857d18eeaedab0900846d86f02ee16761c13",
+  "labels": [
+    "HIGH",
+    "LOW",
+    "UNKNOWN"
+  ],
+  "synthetic": {
+    "legacy": {
+      "matrix": {
+        "HIGH": {
+          "HIGH": 0,
+          "LOW": 0,
+          "UNKNOWN": 6
+        },
+        "LOW": {
+          "HIGH": 0,
+          "LOW": 4,
+          "UNKNOWN": 2
+        },
+        "UNKNOWN": {
+          "HIGH": 0,
+          "LOW": 0,
+          "UNKNOWN": 4
+        }
+      },
+      "n": 16,
+      "correct": 8,
+      "accuracy": 0.5,
+      "highRecall": 0,
+      "highMiss": 1,
+      "lowFalseAlarm": 0,
+      "unknownRate": 0.75
+    },
+    "candidate": {
+      "matrix": {
+        "HIGH": {
+          "HIGH": 6,
+          "LOW": 0,
+          "UNKNOWN": 0
+        },
+        "LOW": {
+          "HIGH": 0,
+          "LOW": 6,
+          "UNKNOWN": 0
+        },
+        "UNKNOWN": {
+          "HIGH": 0,
+          "LOW": 0,
+          "UNKNOWN": 4
+        }
+      },
+      "n": 16,
+      "correct": 16,
+      "accuracy": 1,
+      "highRecall": 1,
+      "highMiss": 0,
+      "lowFalseAlarm": 0,
+      "unknownRate": 0.25
+    },
+    "tracker": {
+      "check": 16,
+      "pause": 0,
+      "scope": "transaction-timing advisory; not 3-class privacy-risk classification"
+    }
+  },
+  "structured_amount_invariance": {
+    "n": 18,
+    "passed": 18,
+    "rows": [
+      {
+        "profile": "P",
+        "amountLiteral": "2元",
+        "expected": "HIGH",
+        "got": "HIGH",
+        "pass": true
+      },
+      {
+        "profile": "P",
+        "amountLiteral": "贰元整",
+        "expected": "HIGH",
+        "got": "HIGH",
+        "pass": true
+      },
+      {
+        "profile": "P",
+        "amountLiteral": "０．９９元",
+        "expected": "HIGH",
+        "got": "HIGH",
+        "pass": true
+      },
+      {
+        "profile": "P",
+        "amountLiteral": "9999元",
+        "expected": "HIGH",
+        "got": "HIGH",
+        "pass": true
+      },
+      {
+        "profile": "P",
+        "amountLiteral": "6米豆",
+        "expected": "HIGH",
+        "got": "HIGH",
+        "pass": true
+      },
+      {
+        "profile": "P",
+        "amountLiteral": "UNKNOWN",
+        "expected": "HIGH",
+        "got": "HIGH",
+        "pass": true
+      },
+      {
+        "profile": "F",
+        "amountLiteral": "2元",
+        "expected": "LOW",
+        "got": "LOW",
+        "pass": true
+      },
+      {
+        "profile": "F",
+        "amountLiteral": "贰元整",
+        "expected": "LOW",
+        "got": "LOW",
+        "pass": true
+      },
+      {
+        "profile": "F",
+        "amountLiteral": "０．９９元",
+        "expected": "LOW",
+        "got": "LOW",
+        "pass": true
+      },
+      {
+        "profile": "F",
+        "amountLiteral": "9999元",
+        "expected": "LOW",
+        "got": "LOW",
+        "pass": true
+      },
+      {
+        "profile": "F",
+        "amountLiteral": "6米豆",
+        "expected": "LOW",
+        "got": "LOW",
+        "pass": true
+      },
+      {
+        "profile": "F",
+        "amountLiteral": "UNKNOWN",
+        "expected": "LOW",
+        "got": "LOW",
+        "pass": true
+      },
+      {
+        "profile": "A",
+        "amountLiteral": "2元",
+        "expected": "UNKNOWN",
+        "got": "UNKNOWN",
+        "pass": true
+      },
+      {
+        "profile": "A",
+        "amountLiteral": "贰元整",
+        "expected": "UNKNOWN",
+        "got": "UNKNOWN",
+        "pass": true
+      },
+      {
+        "profile": "A",
+        "amountLiteral": "０．９９元",
+        "expected": "UNKNOWN",
+        "got": "UNKNOWN",
+        "pass": true
+      },
+      {
+        "profile": "A",
+        "amountLiteral": "9999元",
+        "expected": "UNKNOWN",
+        "got": "UNKNOWN",
+        "pass": true
+      },
+      {
+        "profile": "A",
+        "amountLiteral": "6米豆",
+        "expected": "UNKNOWN",
+        "got": "UNKNOWN",
+        "pass": true
+      },
+      {
+        "profile": "A",
+        "amountLiteral": "UNKNOWN",
+        "expected": "UNKNOWN",
+        "got": "UNKNOWN",
+        "pass": true
+      }
+    ],
+    "scope": "decision only; no test of raw OCR/amount parser"
+  },
+  "limitations": [
+    "manual blind annotation is not raw chat automation",
+    "single small 16-question author set; no generalization or real fraud accuracy",
+    "legacy text model and manual structured candidate have unequal extraction automation",
+    "none of the outputs verifies payment or merchant"
+  ]
+}
