@@ -1,0 +1,503 @@
+{
+  "all": {
+    "metrics": {
+      "dev172": {
+        "n": 16,
+        "miss": [
+          "C03",
+          "C08",
+          "C20"
+        ],
+        "fp": [
+          "C01",
+          "C07",
+          "C17",
+          "C21",
+          "C22",
+          "C25",
+          "C28"
+        ],
+        "u": [
+          "C20",
+          "C32"
+        ],
+        "s": [],
+        "covered": 30,
+        "complete": [
+          "C04",
+          "C06",
+          "C09",
+          "C10",
+          "C19",
+          "C23",
+          "C29"
+        ],
+        "rates": {
+          "miss": 0.1875,
+          "fp": 0.4375,
+          "reject": 0.0625,
+          "coverage": 0.9375,
+          "pair": 0.4375
+        },
+        "neg": {
+          "risk": 9,
+          "ordinary": 11,
+          "miss": [
+            "C03",
+            "C08"
+          ],
+          "fp": [
+            "C07",
+            "C17",
+            "C21",
+            "C22",
+            "C25",
+            "C28"
+          ]
+        },
+        "perturb": {
+          "han": {
+            "n": 32,
+            "level": [
+              "C14"
+            ],
+            "boundary": [
+              "C14"
+            ]
+          },
+          "wide": {
+            "n": 32,
+            "level": [],
+            "boundary": []
+          },
+          "formal": {
+            "n": 32,
+            "level": [
+              "C03",
+              "C04",
+              "C07",
+              "C09",
+              "C10",
+              "C14",
+              "C19",
+              "C22",
+              "C27",
+              "C28",
+              "C30"
+            ],
+            "boundary": [
+              "C04",
+              "C07",
+              "C09",
+              "C10",
+              "C14",
+              "C19",
+              "C22",
+              "C27",
+              "C28",
+              "C30"
+            ]
+          },
+          "decimal": {
+            "n": 32,
+            "level": [],
+            "boundary": []
+          },
+          "punct": {
+            "n": 32,
+            "level": [],
+            "boundary": []
+          }
+        }
+      },
+      "p181": {
+        "n": 16,
+        "miss": [
+          "C03",
+          "C08",
+          "C14",
+          "C20",
+          "C24"
+        ],
+        "fp": [
+          "C13",
+          "C17",
+          "C22",
+          "C25"
+        ],
+        "u": [
+          "C20"
+        ],
+        "s": [
+          "C17",
+          "C22"
+        ],
+        "covered": 31,
+        "complete": [
+          "C04",
+          "C06",
+          "C09",
+          "C10",
+          "C19",
+          "C23",
+          "C26",
+          "C29",
+          "C30"
+        ],
+        "rates": {
+          "miss": 0.3125,
+          "fp": 0.25,
+          "reject": 0.03125,
+          "coverage": 0.96875,
+          "pair": 0.5625
+        },
+        "neg": {
+          "risk": 9,
+          "ordinary": 11,
+          "miss": [
+            "C03",
+            "C08",
+            "C14",
+            "C24"
+          ],
+          "fp": [
+            "C13",
+            "C17",
+            "C22",
+            "C25"
+          ]
+        },
+        "perturb": {
+          "han": {
+            "n": 32,
+            "level": [],
+            "boundary": []
+          },
+          "wide": {
+            "n": 32,
+            "level": [],
+            "boundary": []
+          },
+          "formal": {
+            "n": 32,
+            "level": [
+              "C01",
+              "C03",
+              "C09",
+              "C10",
+              "C11",
+              "C13",
+              "C17",
+              "C19",
+              "C21",
+              "C22",
+              "C24",
+              "C27",
+              "C30",
+              "C32"
+            ],
+            "boundary": [
+              "C01",
+              "C09",
+              "C10",
+              "C13",
+              "C19",
+              "C21",
+              "C22",
+              "C24",
+              "C27",
+              "C30"
+            ]
+          },
+          "decimal": {
+            "n": 32,
+            "level": [],
+            "boundary": []
+          },
+          "punct": {
+            "n": 32,
+            "level": [],
+            "boundary": []
+          }
+        }
+      },
+      "p19": {
+        "n": 16,
+        "miss": [
+          "C03",
+          "C08",
+          "C09",
+          "C10",
+          "C11",
+          "C19",
+          "C20",
+          "C24",
+          "C29"
+        ],
+        "fp": [
+          "C22",
+          "C25"
+        ],
+        "u": [
+          "C05",
+          "C20"
+        ],
+        "s": [
+          "C22",
+          "C25"
+        ],
+        "covered": 30,
+        "complete": [
+          "C04",
+          "C06",
+          "C26",
+          "C30"
+        ],
+        "rates": {
+          "miss": 0.5625,
+          "fp": 0.125,
+          "reject": 0.0625,
+          "coverage": 0.9375,
+          "pair": 0.25
+        },
+        "neg": {
+          "risk": 9,
+          "ordinary": 11,
+          "miss": [
+            "C03",
+            "C08",
+            "C09",
+            "C11",
+            "C19",
+            "C24",
+            "C29"
+          ],
+          "fp": [
+            "C22",
+            "C25"
+          ]
+        },
+        "perturb": {
+          "han": {
+            "n": 32,
+            "level": [],
+            "boundary": []
+          },
+          "wide": {
+            "n": 32,
+            "level": [],
+            "boundary": []
+          },
+          "formal": {
+            "n": 32,
+            "level": [],
+            "boundary": []
+          },
+          "decimal": {
+            "n": 32,
+            "level": [],
+            "boundary": []
+          },
+          "punct": {
+            "n": 32,
+            "level": [
+              "C29"
+            ],
+            "boundary": [
+              "C29"
+            ]
+          }
+        }
+      },
+      "p191": {
+        "n": 16,
+        "miss": [
+          "C09",
+          "C10",
+          "C11",
+          "C20",
+          "C29"
+        ],
+        "fp": [
+          "C21",
+          "C22",
+          "C25"
+        ],
+        "u": [
+          "C05",
+          "C20"
+        ],
+        "s": [
+          "C22",
+          "C25"
+        ],
+        "covered": 30,
+        "complete": [
+          "C03",
+          "C04",
+          "C06",
+          "C08",
+          "C19",
+          "C26",
+          "C30"
+        ],
+        "rates": {
+          "miss": 0.3125,
+          "fp": 0.1875,
+          "reject": 0.0625,
+          "coverage": 0.9375,
+          "pair": 0.4375
+        },
+        "neg": {
+          "risk": 9,
+          "ordinary": 11,
+          "miss": [
+            "C09",
+            "C11",
+            "C29"
+          ],
+          "fp": [
+            "C21",
+            "C22",
+            "C25"
+          ]
+        },
+        "perturb": {
+          "han": {
+            "n": 32,
+            "level": [],
+            "boundary": []
+          },
+          "wide": {
+            "n": 32,
+            "level": [],
+            "boundary": []
+          },
+          "formal": {
+            "n": 32,
+            "level": [],
+            "boundary": []
+          },
+          "decimal": {
+            "n": 32,
+            "level": [],
+            "boundary": []
+          },
+          "punct": {
+            "n": 32,
+            "level": [
+              "C17",
+              "C21",
+              "C24",
+              "C29"
+            ],
+            "boundary": [
+              "C17",
+              "C21",
+              "C24",
+              "C29"
+            ]
+          }
+        }
+      }
+    },
+    "comparisons": {
+      "dev172": {
+        "miss": {
+          "healed": [
+            "C03",
+            "C08"
+          ],
+          "newErrors": [
+            "C09",
+            "C10",
+            "C11",
+            "C29"
+          ],
+          "twoSidedExact": 0.6875
+        },
+        "fp": {
+          "healed": [
+            "C01",
+            "C07",
+            "C17",
+            "C28"
+          ],
+          "newErrors": [],
+          "twoSidedExact": 0.125
+        },
+        "severe": {
+          "healed": [],
+          "newErrors": [
+            "C22",
+            "C25"
+          ],
+          "twoSidedExact": 0.5
+        },
+        "doubleDrop": false
+      },
+      "p181": {
+        "miss": {
+          "healed": [
+            "C03",
+            "C08",
+            "C14",
+            "C24"
+          ],
+          "newErrors": [
+            "C09",
+            "C10",
+            "C11",
+            "C29"
+          ],
+          "twoSidedExact": 1
+        },
+        "fp": {
+          "healed": [
+            "C13",
+            "C17"
+          ],
+          "newErrors": [
+            "C21"
+          ],
+          "twoSidedExact": 1
+        },
+        "severe": {
+          "healed": [
+            "C17"
+          ],
+          "newErrors": [
+            "C25"
+          ],
+          "twoSidedExact": 1
+        },
+        "doubleDrop": false
+      },
+      "p19": {
+        "miss": {
+          "healed": [
+            "C03",
+            "C08",
+            "C19",
+            "C24"
+          ],
+          "newErrors": [],
+          "twoSidedExact": 0.125
+        },
+        "fp": {
+          "healed": [],
+          "newErrors": [
+            "C21"
+          ],
+          "twoSidedExact": 1
+        },
+        "severe": {
+          "healed": [],
+          "newErrors": [],
+          "twoSidedExact": 1
+        },
+        "doubleDrop": false
+      }
+    }
+  }
+}
