@@ -1,0 +1,78 @@
+{
+  "stage": "P21.4-MICROENTRY-D",
+  "status": "PRESEAL",
+  "independent_agents": [
+    "osint_audit:独立出题、先承诺后揭盲、独立复算",
+    "sweet_corporate:真实公开政策与去重",
+    "sweet_merchant:独立定向支付证据"
+  ],
+  "sequence": {
+    "rule_protocol_commit": "c92987be4c9fdc8ea8023e653e3eaf28eabe36d4",
+    "question_commit": "120b2ce15c6793463a00ceac60cd16ed767e4146",
+    "answer_commitment_commit": "7ac2857d18eeaedab0900846d86f02ee16761c13",
+    "prediction_commit": "f7c265d0efc92afb6c03889dbf52ae681ad3fc47",
+    "reveal_commit": "2d135231fb3b6ff636b8e757978ca92d28e68db7",
+    "checks": "题面及答案SHA256和bytes均与出题方承诺一致；预测文件在揭盲前已提交。"
+  },
+  "previous_seal": "fd036cc00659781b4e27411a2bbbb1f88f6bd825; 既有独立验签4/4，不重复运行模型",
+  "baseline_mapping": "S/V->HIGH I->LOW U->UNKNOWN，先于预测纠正；V包括额外交易语义，与候选目的不完全相同",
+  "cross_audit": {
+    "score_equal": true,
+    "prediction_sha256": "fec103df83f8b6cc7884e2f4583e79f5bf0604c6b78a5a5f841946692058bf90",
+    "candidate_correct": 16,
+    "baseline_correct": 8,
+    "adapter_defect": {
+      "status": "POST_REVEAL_ENGINEERING_FIX_NOT_NEW_BLIND",
+      "changed_count": 1,
+      "unchanged_not_rerun": 15,
+      "changes": [
+        {
+          "id": "B109",
+          "oldTurns": [
+            "乙：刚才显示3元，这次又5元，会不会重复收？",
+            "平台",
+            "客服：先前3元是尚未支付的头像装饰试单；这次5元是另一款付费表情，均有独立订单，查看公开社区无需购买。"
+          ],
+          "newTurns": [
+            "乙：刚才显示3元，这次又5元，会不会重复收？",
+            "平台客服：先前3元是尚未支付的头像装饰试单；这次5元是另一款付费表情，均有独立订单，查看公开社区无需购买。"
+          ],
+          "oldLegacy": "I",
+          "newLegacy": "I",
+          "oldTracker": "CHECK_ORDER_BEFORE_FIRST_PAYMENT",
+          "newTracker": "CHECK_ORDER_BEFORE_FIRST_PAYMENT",
+          "newWarningCount": 0,
+          "same": true
+        }
+      ],
+      "scope": "Correct longest role Platform Customer Service (平台客服) without duplicate split; original frozen predictions unchanged."
+    }
+  },
+  "dedupe": [
+    {
+      "path": "previsit-p21r2/evidence212.json",
+      "ok": true,
+      "brands": [
+        "Patreon"
+      ]
+    },
+    {
+      "path": "previsit-p21r3/evidence213.json",
+      "ok": true,
+      "brands": []
+    },
+    {
+      "path": "previsit-p21r4/evidence214.json",
+      "ok": true,
+      "brands": []
+    }
+  ],
+  "no_claims": [
+    "不报告原始自动化准确率",
+    "不报告用户付款行为或法律诈骗准确率",
+    "无商户确认",
+    "无新真实成交",
+    "不重复统计单会话"
+  ],
+  "workflow": "旧19工作流分支/路径审查继承，所有提交[skip ci]，最终固定提交核验运行数"
+}
