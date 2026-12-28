@@ -1,0 +1,22 @@
+{
+  "project": "天眼·反诈V0.3 P21.2",
+  "state": "PARTIAL_SEALED_RESEARCH_ONLY",
+  "baseP21": "b2ebf73126a96ee2bad6a58f6c980393c86b2020",
+  "branch": "research/previsit-p21r2-20261228",
+  "latestCandidate": "c0d9000f19758a491b76899b2d93cb137224da49",
+  "doNotStart": "P22",
+  "doNotRepeat": "P19/P20/P21 already sealed, P21.2 known tests unless relevant code changes",
+  "remaining": [
+    "fresh independently held official real business and actual deidentified conversations",
+    "target recordings recovery only from authorized private library and no upload",
+    "transaction order-linked actual receipt, merchant/submerchant contract and settlement provenance",
+    "cross-turn withdrawal object and nonpayment without amount adversarial validation",
+    "check independent R3 audit and seal manifest"
+  ],
+  "policy": [
+    "No suspect site, no probe, no register, no payment, no fees",
+    "No mother change, no scheduled actions",
+    "No private evidence in public repo"
+  ],
+  "gate": "R3 not production; future unbiased independent real samples required; UNKNOWN not safety clearance"
+}
