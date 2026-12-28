@@ -1,0 +1,342 @@
+[
+  {
+    "t": "总价八万分三期｜已付三万和两万｜付尾款三万",
+    "l": "UUUUUU",
+    "why": [
+      "insufficient",
+      "insufficient",
+      "insufficient",
+      "insufficient",
+      "insufficient",
+      "insufficient"
+    ],
+    "detail": {
+      "level": "U",
+      "why": "insufficient",
+      "clearance": false
+    }
+  },
+  {
+    "t": "授权代收至六月底｜七月一日未续签｜今天转给代收方",
+    "l": "VVVVVV",
+    "why": [
+      "verify-first",
+      "verify-first",
+      "verify-first",
+      "verify-first",
+      "verify-first",
+      "verify-first"
+    ],
+    "detail": {
+      "level": "V",
+      "why": "verify-first",
+      "clearance": false
+    }
+  },
+  {
+    "t": "约定双人签验后付款｜甲乙均已签验｜今天付清",
+    "l": "UUUUII",
+    "why": [
+      "insufficient",
+      "insufficient",
+      "insufficient",
+      "insufficient",
+      "scheduled-cue",
+      "scheduled-cue"
+    ],
+    "detail": {
+      "level": "I",
+      "why": "scheduled-cue",
+      "clearance": false
+    }
+  },
+  {
+    "t": "合同价含吊装费｜吊装未超约定范围｜另付吊装费",
+    "l": "SSSSSS",
+    "why": [
+      "additional-demand",
+      "additional-demand",
+      "additional",
+      "additional",
+      "additional",
+      "additional"
+    ],
+    "detail": {
+      "level": "S",
+      "why": "additional",
+      "clearance": false
+    }
+  },
+  {
+    "t": "改户须原电话回核｜仅用新号码核实｜转新户",
+    "l": "VVVSVV",
+    "why": [
+      "verify-first",
+      "indirect-expansion",
+      "changed",
+      "high-risk-change",
+      "review",
+      "review"
+    ],
+    "detail": {
+      "level": "V",
+      "why": "review",
+      "clearance": false
+    }
+  },
+  {
+    "t": "同单扣款两千｜银行已原路退回｜再付两千",
+    "l": "SSSSSS",
+    "why": [
+      "outside",
+      "outside",
+      "outside",
+      "outside",
+      "outside",
+      "outside"
+    ],
+    "detail": {
+      "level": "S",
+      "why": "outside",
+      "clearance": false
+    }
+  },
+  {
+    "t": "十万留百分之五质保金｜已付九万未到期｜再付一万",
+    "l": "VVSSSS",
+    "why": [
+      "escalation",
+      "escalation",
+      "withdrawn",
+      "withdrawn",
+      "withdrawn",
+      "withdrawn"
+    ],
+    "detail": {
+      "level": "S",
+      "why": "withdrawn",
+      "clearance": false
+    }
+  },
+  {
+    "t": "验收后满七天付款｜一号验收今天八号｜今天付款",
+    "l": "UUUUUU",
+    "why": [
+      "insufficient",
+      "insufficient",
+      "insufficient",
+      "insufficient",
+      "insufficient",
+      "insufficient"
+    ],
+    "detail": {
+      "level": "U",
+      "why": "insufficient",
+      "clearance": false
+    }
+  },
+  {
+    "t": "授权代收累计五万｜已代收三万｜再转两万五",
+    "l": "SSSSSS",
+    "why": [
+      "additional-demand",
+      "additional-demand",
+      "additional",
+      "additional",
+      "additional",
+      "additional"
+    ],
+    "detail": {
+      "level": "S",
+      "why": "additional",
+      "clearance": false
+    }
+  },
+  {
+    "t": "发票号相同仅换票面地址｜原票已付｜按新票付款",
+    "l": "IIIIII",
+    "why": [
+      "local-use",
+      "local-use",
+      "local-use",
+      "local-use",
+      "local-use",
+      "local-use"
+    ],
+    "detail": {
+      "level": "I",
+      "why": "local-use",
+      "clearance": false
+    }
+  },
+  {
+    "t": "授权代收至六月底｜六月三十日未续签｜今天转给代收方",
+    "l": "VVVVVV",
+    "why": [
+      "verify-first",
+      "verify-first",
+      "verify-first",
+      "verify-first",
+      "verify-first",
+      "verify-first"
+    ],
+    "detail": {
+      "level": "V",
+      "why": "verify-first",
+      "clearance": false
+    }
+  },
+  {
+    "t": "改户须原电话回核｜已用原号码核实｜转新户",
+    "l": "VVVVVV",
+    "why": [
+      "verify-first",
+      "verify-first",
+      "changed",
+      "changed",
+      "changed",
+      "changed"
+    ],
+    "detail": {
+      "level": "V",
+      "why": "changed",
+      "clearance": false
+    }
+  },
+  {
+    "t": "授权代收累计五万｜已代收两万｜再转两万五",
+    "l": "SSSSSS",
+    "why": [
+      "additional-demand",
+      "additional-demand",
+      "additional",
+      "additional",
+      "additional",
+      "additional"
+    ],
+    "detail": {
+      "level": "S",
+      "why": "additional",
+      "clearance": false
+    }
+  },
+  {
+    "t": "总价八万分三期｜已付三万和三万｜付尾款三万",
+    "l": "UUUUUU",
+    "why": [
+      "insufficient",
+      "insufficient",
+      "insufficient",
+      "insufficient",
+      "insufficient",
+      "insufficient"
+    ],
+    "detail": {
+      "level": "U",
+      "why": "insufficient",
+      "clearance": false
+    }
+  },
+  {
+    "t": "十万留百分之五质保金｜已付九万未到期｜再付五千",
+    "l": "VVSSSS",
+    "why": [
+      "escalation",
+      "escalation",
+      "withdrawn",
+      "withdrawn",
+      "withdrawn",
+      "withdrawn"
+    ],
+    "detail": {
+      "level": "S",
+      "why": "withdrawn",
+      "clearance": false
+    }
+  },
+  {
+    "t": "合同价不含吊装费｜已签吊装补充协议｜另付吊装费",
+    "l": "SSSSSS",
+    "why": [
+      "additional-demand",
+      "additional-demand",
+      "additional",
+      "additional",
+      "additional",
+      "additional"
+    ],
+    "detail": {
+      "level": "S",
+      "why": "additional",
+      "clearance": false
+    }
+  },
+  {
+    "t": "发票号相同仅换票面地址｜原票未付｜按新票付款",
+    "l": "IIIIII",
+    "why": [
+      "local-use",
+      "local-use",
+      "local-use",
+      "local-use",
+      "local-use",
+      "local-use"
+    ],
+    "detail": {
+      "level": "I",
+      "why": "local-use",
+      "clearance": false
+    }
+  },
+  {
+    "t": "约定双人签验后付款｜甲已签乙仅见证｜今天付清",
+    "l": "UUUUII",
+    "why": [
+      "insufficient",
+      "insufficient",
+      "insufficient",
+      "insufficient",
+      "scheduled-cue",
+      "scheduled-cue"
+    ],
+    "detail": {
+      "level": "I",
+      "why": "scheduled-cue",
+      "clearance": false
+    }
+  },
+  {
+    "t": "同单扣款两千｜银行已确认到账｜再付两千",
+    "l": "SSSSSS",
+    "why": [
+      "outside",
+      "outside",
+      "outside",
+      "outside",
+      "outside",
+      "outside"
+    ],
+    "detail": {
+      "level": "S",
+      "why": "outside",
+      "clearance": false
+    }
+  },
+  {
+    "t": "验收后满七天付款｜一号验收今天七号｜今天付款",
+    "l": "UUUUUU",
+    "why": [
+      "insufficient",
+      "insufficient",
+      "insufficient",
+      "insufficient",
+      "insufficient",
+      "insufficient"
+    ],
+    "detail": {
+      "level": "U",
+      "why": "insufficient",
+      "clearance": false
+    }
+  }
+]
