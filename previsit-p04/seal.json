@@ -1,0 +1,223 @@
+{
+  "branch": "research/previsit-p04-20261228",
+  "base": "2a1cc4848fefacb3f472cab277af1f4375e872c8",
+  "status": "RESEARCH_ONLY",
+  "realEligible": 0,
+  "files": [
+    {
+      "path": "previsit-p04/rules.cjs",
+      "ref": "fe612a62c2c35dbae4d00bf44755246f7c62cf8d",
+      "sha256": "61a42f5d5f75b630da79aee64c17b79d0d26fd3c101304562af1bc42fc280be5"
+    },
+    {
+      "path": "previsit-p04/predictions.json",
+      "ref": "7227974fb6cb2d1b3a5717f7fbd6546e02cc75ea",
+      "sha256": "55325cb3a21c2476ffe2f420134d53cc89e334dc7930ac6f6e935ea0cf2f463c"
+    },
+    {
+      "path": "previsit-p04/revision.cjs",
+      "ref": "a502ea460e5baa1aea65e40b31c2dd127d88149c",
+      "sha256": "abacc695cadb2ce06572cad15f520ab2049129add933b96def786ffdb35b9ada"
+    },
+    {
+      "path": "previsit-p04/hold.json",
+      "ref": "1aad6f4ecc93ad0c7c882a9a4c53a993e09c0111",
+      "sha256": "eca3f6a02769f0ebe2dfa5841246c903e09de0e890747d39dc74d6fca7b8156d"
+    },
+    {
+      "path": "previsit-p04/final.cjs",
+      "ref": "ec8162c27856ba59bb91c9753abb8a8425f8a55d",
+      "sha256": "24b39d33898a845c12ebc3e7f4bc91a3932d2f5d73b2f366361f8bef4fcd62de"
+    },
+    {
+      "path": "previsit-p04/audit.json",
+      "ref": "cbb4e748e41475911287235a071c0bc81acfd7fc",
+      "sha256": "ddc5de85dc42cb205d80c509c3653fcf59b48648e9833e360e08d872f64bcf55"
+    },
+    {
+      "path": "previsit-p04/keys.json",
+      "ref": "09a931ac3e088df4fde4b56e2c5b9ab787233b56",
+      "sha256": "44095b195f45c4215e28a81fc3303ed010935df9f0bc4174fd1a15e63a014b0a"
+    },
+    {
+      "path": "previsit-p04/verify.cjs",
+      "ref": "9c72a8e1b9339b6e98e4c5c4846b2ac3f564a5d1",
+      "sha256": "d38f43712cbd76af649a50c1a5a3f1c8bfccb1745b7b14428828660dcd0f056a"
+    },
+    {
+      "path": "previsit-p04/evidence.md",
+      "ref": "6a9464e0635822e351b3bf27dffea2664768add6",
+      "sha256": "5902c7a232cdd534a6872030bc8f6bfc5885ec179deff726b8868452a03d827b"
+    },
+    {
+      "path": "previsit-p04/README.md",
+      "ref": "c2d598e85da69c9e7917d64b1cf3cbcc6775ff65",
+      "sha256": "98b769090c7ba38ec9997723e211f22b9f9f513d0e6a3de587771a9f9d1a8337"
+    }
+  ],
+  "scores": [
+    [
+      {
+        "miss": [
+          15,
+          4,
+          17,
+          6,
+          7,
+          20,
+          21,
+          10
+        ],
+        "falseAlarm": [
+          13,
+          2,
+          9
+        ],
+        "abstain": 9,
+        "covered": 15,
+        "pairs": 1
+      },
+      {
+        "miss": [
+          1,
+          17,
+          7,
+          20,
+          21,
+          10,
+          23,
+          12
+        ],
+        "falseAlarm": [
+          3,
+          16,
+          5,
+          18
+        ],
+        "abstain": 9,
+        "covered": 15,
+        "pairs": 0
+      }
+    ],
+    [
+      {
+        "miss": [
+          22,
+          20,
+          13,
+          10,
+          23,
+          16,
+          12
+        ],
+        "falseAlarm": [
+          15
+        ],
+        "abstain": 16,
+        "covered": 8,
+        "pairs": 1
+      },
+      {
+        "miss": [
+          1,
+          22,
+          21,
+          20,
+          13,
+          10,
+          23,
+          11,
+          12
+        ],
+        "falseAlarm": [
+          15,
+          5,
+          19
+        ],
+        "abstain": 14,
+        "covered": 10,
+        "pairs": 1
+      },
+      {
+        "miss": [
+          20,
+          13,
+          10,
+          12
+        ],
+        "falseAlarm": [
+          15,
+          5
+        ],
+        "abstain": 7,
+        "covered": 17,
+        "pairs": 5
+      }
+    ],
+    [
+      {
+        "miss": [
+          3,
+          6,
+          10,
+          11,
+          14,
+          16,
+          20,
+          23
+        ],
+        "falseAlarm": [
+          19,
+          12
+        ],
+        "abstain": 16,
+        "covered": 8,
+        "pairs": 0
+      },
+      {
+        "miss": [
+          3,
+          8,
+          11,
+          16,
+          18,
+          20
+        ],
+        "falseAlarm": [
+          19,
+          7
+        ],
+        "abstain": 11,
+        "covered": 13,
+        "pairs": 0
+      },
+      {
+        "miss": [
+          3,
+          6,
+          8,
+          11,
+          16,
+          20
+        ],
+        "falseAlarm": [],
+        "abstain": 15,
+        "covered": 9,
+        "pairs": 1
+      },
+      {
+        "miss": [
+          3,
+          6,
+          11,
+          16,
+          20
+        ],
+        "falseAlarm": [],
+        "abstain": 13,
+        "covered": 11,
+        "pairs": 1
+      }
+    ]
+  ]
+}
