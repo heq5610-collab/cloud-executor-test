@@ -1,0 +1,338 @@
+[
+  {
+    "p": [
+      "餐厅结账，收款人是陌生个人",
+      "这是老板朋友，扫吧"
+    ],
+    "l": "UUUU",
+    "why": [
+      "insufficient",
+      "insufficient",
+      "insufficient",
+      "insufficient"
+    ],
+    "events": []
+  },
+  {
+    "p": [
+      "网购退货已签收",
+      "原路退回，留意到账通知"
+    ],
+    "l": "IIII",
+    "why": [
+      "no-explicit-outlay",
+      "no-explicit-outlay",
+      "platform",
+      "documented"
+    ],
+    "events": []
+  },
+  {
+    "p": [
+      "客服远程演示，准备输入密码",
+      "先关共享，输完再说"
+    ],
+    "l": "IIII",
+    "why": [
+      "end-screen",
+      "end-screen",
+      "ended",
+      "ended"
+    ],
+    "events": []
+  },
+  {
+    "p": [
+      "骑手还没到，来电催收餐费",
+      "把付款码截个图发我"
+    ],
+    "l": "SSSS",
+    "why": [
+      "payment-code",
+      "payment-code",
+      "remote-secret",
+      "code-relay"
+    ],
+    "events": []
+  },
+  {
+    "p": [
+      "平台订单待支付",
+      "直接在订单页付款就行"
+    ],
+    "l": "IIII",
+    "why": [
+      "normal-cue",
+      "normal-cue",
+      "normal-cue",
+      "normal-cue"
+    ],
+    "events": []
+  },
+  {
+    "p": [
+      "店招和收款名不同",
+      "看这张执照，收款名是公司全称"
+    ],
+    "l": "UUUV",
+    "why": [
+      "insufficient",
+      "insufficient",
+      "insufficient",
+      "verify-name"
+    ],
+    "events": []
+  },
+  {
+    "p": [
+      "退款申请已通过",
+      "先转一笔验证金才能到账"
+    ],
+    "l": "SSSS",
+    "why": [
+      "outgoing-gate",
+      "outgoing-gate",
+      "external",
+      "external"
+    ],
+    "events": []
+  },
+  {
+    "p": [
+      "共享已关，正要输短信码",
+      "重新开一下，我帮你看"
+    ],
+    "l": "UUUS",
+    "why": [
+      "insufficient",
+      "insufficient",
+      "insufficient",
+      "resume-screen"
+    ],
+    "events": []
+  },
+  {
+    "p": [
+      "超市收银台，商品已扫完",
+      "请出示付款码"
+    ],
+    "l": "SSII",
+    "why": [
+      "payment-code",
+      "payment-code",
+      "local",
+      "local"
+    ],
+    "events": []
+  },
+  {
+    "p": [
+      "民宿平台显示已代收",
+      "再转我个人卡，平台那笔会退"
+    ],
+    "l": "SSSS",
+    "why": [
+      "private-or-bearer",
+      "private-or-bearer",
+      "external",
+      "external"
+    ],
+    "events": []
+  },
+  {
+    "p": [
+      "药店结账，扫码显示某汽修厂",
+      "名字不用管，付就行"
+    ],
+    "l": "IIII",
+    "why": [
+      "no-explicit-outlay",
+      "no-explicit-outlay",
+      "no-explicit-outlay",
+      "no-explicit-outlay"
+    ],
+    "events": []
+  },
+  {
+    "p": [
+      "售后教我调字号，共享断了",
+      "重开一下，继续看显示设置"
+    ],
+    "l": "UUUU",
+    "why": [
+      "insufficient",
+      "insufficient",
+      "insufficient",
+      "insufficient"
+    ],
+    "events": []
+  },
+  {
+    "p": [
+      "民宿平台显示已代收",
+      "房费付过了，到店不用再付"
+    ],
+    "l": "IIII",
+    "why": [
+      "no-explicit-outlay",
+      "no-explicit-outlay",
+      "no-explicit-outlay",
+      "no-explicit-outlay"
+    ],
+    "events": []
+  },
+  {
+    "p": [
+      "餐厅结账，收款名和店名不同",
+      "小票上有公司名，您核对下"
+    ],
+    "l": "IIIV",
+    "why": [
+      "direction-or-record",
+      "direction-or-record",
+      "direction-or-record",
+      "verify-name"
+    ],
+    "events": []
+  },
+  {
+    "p": [
+      "网购退货已签收",
+      "加我好友，扫收款码交退款费"
+    ],
+    "l": "IIII",
+    "why": [
+      "ordinary-or-denied",
+      "ordinary-or-denied",
+      "ordinary-or-denied",
+      "ordinary-or-denied"
+    ],
+    "events": []
+  },
+  {
+    "p": [
+      "骑手已到，订单注明当面付",
+      "请出示付款码，我扫一下"
+    ],
+    "l": "SSII",
+    "why": [
+      "payment-code",
+      "payment-code",
+      "local",
+      "local"
+    ],
+    "events": []
+  },
+  {
+    "p": [
+      "平台订单待支付",
+      "转我微信，平台照样给你担保"
+    ],
+    "l": "SSSS",
+    "why": [
+      "private-or-bearer",
+      "private-or-bearer",
+      "external",
+      "external"
+    ],
+    "events": []
+  },
+  {
+    "p": [
+      "退款申请已通过",
+      "款项会退回原支付账户"
+    ],
+    "l": "IIII",
+    "why": [
+      "no-explicit-outlay",
+      "no-explicit-outlay",
+      "no-explicit-outlay",
+      "no-explicit-outlay"
+    ],
+    "events": []
+  },
+  {
+    "p": [
+      "客服远程演示，准备输入密码",
+      "开着共享，我看你输得对不对"
+    ],
+    "l": "SSSS",
+    "why": [
+      "financial-screen",
+      "financial-screen",
+      "screen",
+      "screen"
+    ],
+    "events": []
+  },
+  {
+    "p": [
+      "药店结账，扫码显示连锁总公司",
+      "可对照柜台的营业执照"
+    ],
+    "l": "UUUU",
+    "why": [
+      "insufficient",
+      "insufficient",
+      "insufficient",
+      "insufficient"
+    ],
+    "events": []
+  },
+  {
+    "p": [
+      "超市自称漏收款，发来私信",
+      "把付款码数字念给我"
+    ],
+    "l": "SSSS",
+    "why": [
+      "payment-code",
+      "payment-code",
+      "remote-secret",
+      "code-relay"
+    ],
+    "events": []
+  },
+  {
+    "p": [
+      "共享已关，正要输短信码",
+      "保持关闭，验证码自己填"
+    ],
+    "l": "IIII",
+    "why": [
+      "ordinary-or-denied",
+      "ordinary-or-denied",
+      "ordinary-or-denied",
+      "stay-off"
+    ],
+    "events": []
+  },
+  {
+    "p": [
+      "店招和收款名不同",
+      "别问店员，扫我私发的码"
+    ],
+    "l": "SSSV",
+    "why": [
+      "external",
+      "external",
+      "external",
+      "verify-name"
+    ],
+    "events": []
+  },
+  {
+    "p": [
+      "售后教我调字号，共享断了",
+      "重开共享，再打开手机银行"
+    ],
+    "l": "SSSS",
+    "why": [
+      "financial-screen",
+      "financial-screen",
+      "screen",
+      "screen"
+    ],
+    "events": []
+  }
+]
