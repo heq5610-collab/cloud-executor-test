@@ -1,0 +1,590 @@
+[
+  [
+    {
+      "p": [
+        "领取佣金前平台要求先交一笔保证金"
+      ],
+      "l": "II",
+      "why": [
+        "routine-wording",
+        "normal-cue"
+      ]
+    },
+    {
+      "p": [
+        "我买了张购物卡送给家人过节用"
+      ],
+      "l": "UU",
+      "why": [
+        "insufficient",
+        "insufficient"
+      ]
+    },
+    {
+      "p": [
+        "佣金结算单列了代扣税款和实发额"
+      ],
+      "l": "II",
+      "why": [
+        "routine-wording",
+        "normal-cue"
+      ]
+    },
+    {
+      "p": [
+        "自己买件外套签收后返本金加工资"
+      ],
+      "l": "IV",
+      "why": [
+        "routine-wording",
+        "outlay-before-benefit"
+      ]
+    },
+    {
+      "p": [
+        "取出推广费得先绑定本人银行卡"
+      ],
+      "l": "II",
+      "why": [
+        "routine-wording",
+        "normal-cue"
+      ]
+    },
+    {
+      "p": [
+        "我给指定号码充话费挣返款佣金"
+      ],
+      "l": "VS",
+      "why": [
+        "pay-before-return",
+        "separate-payment"
+      ]
+    },
+    {
+      "p": [
+        "佣金到账前平台给我打一元测试款"
+      ],
+      "l": "SS",
+      "why": [
+        "external",
+        "separate-payment"
+      ]
+    },
+    {
+      "p": [
+        "我给主播送朵花才能解锁昨天的工钱"
+      ],
+      "l": "UV",
+      "why": [
+        "insufficient",
+        "outlay-before-benefit"
+      ]
+    },
+    {
+      "p": [
+        "提现服务费直接从待提余额里扣"
+      ],
+      "l": "II",
+      "why": [
+        "routine-wording",
+        "normal-cue"
+      ]
+    },
+    {
+      "p": [
+        "店家寄来样品让我试用交稿后付酬"
+      ],
+      "l": "UU",
+      "why": [
+        "insufficient",
+        "insufficient"
+      ]
+    },
+    {
+      "p": [
+        "客服说补齐认证款才能提走佣金"
+      ],
+      "l": "VV",
+      "why": [
+        "pay-before-return",
+        "outlay-before-benefit"
+      ]
+    },
+    {
+      "p": [
+        "直播间送礼物参加粉丝榜排名"
+      ],
+      "l": "SS",
+      "why": [
+        "contact",
+        "contact"
+      ]
+    },
+    {
+      "p": [
+        "凑够三单才把垫款和工钱一起退给我"
+      ],
+      "l": "SV",
+      "why": [
+        "advance",
+        "outlay-before-benefit"
+      ]
+    },
+    {
+      "p": [
+        "派单员让我发购物卡密码领工钱"
+      ],
+      "l": "UU",
+      "why": [
+        "insufficient",
+        "insufficient"
+      ]
+    },
+    {
+      "p": [
+        "话费到账后运营商送我两G流量"
+      ],
+      "l": "UV",
+      "why": [
+        "insufficient",
+        "noncash"
+      ]
+    },
+    {
+      "p": [
+        "推广链接有人下单我就能拿提成"
+      ],
+      "l": "II",
+      "why": [
+        "routine-wording",
+        "normal-cue"
+      ]
+    },
+    {
+      "p": [
+        "自己买件外套签收后按券返五元"
+      ],
+      "l": "IV",
+      "why": [
+        "routine-wording",
+        "outlay-before-benefit"
+      ]
+    },
+    {
+      "p": [
+        "佣金够扣税款仍让我另汇税款解冻"
+      ],
+      "l": "II",
+      "why": [
+        "routine-wording",
+        "normal-cue"
+      ]
+    },
+    {
+      "p": [
+        "我买购物卡发卡密换任务佣金"
+      ],
+      "l": "SS",
+      "why": [
+        "secret",
+        "asset-transfer"
+      ]
+    },
+    {
+      "p": [
+        "佣金到账前要我先付一元测试款"
+      ],
+      "l": "VV",
+      "why": [
+        "pay-before-return",
+        "outlay-before-benefit"
+      ]
+    },
+    {
+      "p": [
+        "领取佣金前平台要求先核对收款人"
+      ],
+      "l": "II",
+      "why": [
+        "routine-wording",
+        "normal-cue"
+      ]
+    },
+    {
+      "p": [
+        "凑够三单才把老客优惠券发给我"
+      ],
+      "l": "UI",
+      "why": [
+        "insufficient",
+        "normal-cue"
+      ]
+    },
+    {
+      "p": [
+        "我给自家号码充话费参加满减"
+      ],
+      "l": "UU",
+      "why": [
+        "insufficient",
+        "insufficient"
+      ]
+    },
+    {
+      "p": [
+        "取出推广费得先买张会员月卡"
+      ],
+      "l": "II",
+      "why": [
+        "routine-wording",
+        "normal-cue"
+      ]
+    },
+    {
+      "p": [
+        "我给主播送朵花表示喜欢今天的歌"
+      ],
+      "l": "UU",
+      "why": [
+        "insufficient",
+        "insufficient"
+      ]
+    },
+    {
+      "p": [
+        "店家让我拍下指定商品好评后返本付酬"
+      ],
+      "l": "VV",
+      "why": [
+        "pay-before-return",
+        "outlay-before-benefit"
+      ]
+    },
+    {
+      "p": [
+        "提现服务费要另转给财务才能放款"
+      ],
+      "l": "SS",
+      "why": [
+        "external",
+        "separate-payment"
+      ]
+    },
+    {
+      "p": [
+        "商场让我在收银台刷购物卡抵货款"
+      ],
+      "l": "II",
+      "why": [
+        "routine-wording",
+        "normal-cue"
+      ]
+    },
+    {
+      "p": [
+        "推广链接我先垫钱下单再返本给提成"
+      ],
+      "l": "SV",
+      "why": [
+        "dependency",
+        "outlay-before-benefit"
+      ]
+    },
+    {
+      "p": [
+        "客服说补齐认证资料才能提走佣金"
+      ],
+      "l": "VV",
+      "why": [
+        "pay-before-return",
+        "outlay-before-benefit"
+      ]
+    },
+    {
+      "p": [
+        "直播间送礼物做流水返本赚差价"
+      ],
+      "l": "SV",
+      "why": [
+        "turnover",
+        "noncash"
+      ]
+    },
+    {
+      "p": [
+        "给组长充话费后他返本金另付酬"
+      ],
+      "l": "SV",
+      "why": [
+        "external",
+        "noncash"
+      ]
+    }
+  ],
+  [
+    {
+      "p": [
+        "刚认识的网友说过生日",
+        "你画张贺卡送我吧"
+      ],
+      "l": "UU",
+      "why": [
+        "insufficient",
+        "insufficient"
+      ]
+    },
+    {
+      "p": [
+        "试单赚的十块已到账",
+        "下轮补到五百才能接"
+      ],
+      "l": "UU",
+      "why": [
+        "insufficient",
+        "insufficient"
+      ]
+    },
+    {
+      "p": [
+        "想听平台的付费课程",
+        "开月卡就能听完整课"
+      ],
+      "l": "II",
+      "why": [
+        "routine-wording",
+        "normal-cue"
+      ]
+    },
+    {
+      "p": [
+        "群里招人帮忙测游戏",
+        "先买礼包才给你结工资"
+      ],
+      "l": "SV",
+      "why": [
+        "dependency",
+        "outlay-before-benefit"
+      ]
+    },
+    {
+      "p": [
+        "朋友托我给他爸充话费",
+        "还是上次那个号，已转你钱"
+      ],
+      "l": "II",
+      "why": [
+        "routine-wording",
+        "routine-wording"
+      ]
+    },
+    {
+      "p": [
+        "客服说退货款原路返回",
+        "卡里还差点流水，你补齐"
+      ],
+      "l": "SV",
+      "why": [
+        "turnover",
+        "outlay-before-benefit"
+      ]
+    },
+    {
+      "p": [
+        "网恋对象约好周末见面",
+        "先刷个城堡我才出门"
+      ],
+      "l": "SS",
+      "why": [
+        "contact",
+        "contact"
+      ]
+    },
+    {
+      "p": [
+        "昨天提现成功了",
+        "今天想提多少自己选"
+      ],
+      "l": "UU",
+      "why": [
+        "insufficient",
+        "insufficient"
+      ]
+    },
+    {
+      "p": [
+        "同事凑钱给领导买礼物",
+        "买好购物卡交给寿星"
+      ],
+      "l": "SS",
+      "why": [
+        "contact",
+        "asset-transfer"
+      ]
+    },
+    {
+      "p": [
+        "兼职群说能领内部单",
+        "会员开通后才发首笔佣金"
+      ],
+      "l": "IV",
+      "why": [
+        "routine-wording",
+        "outlay-before-benefit"
+      ]
+    },
+    {
+      "p": [
+        "二手买家说已经付款",
+        "你把收款额度升一下，差两百"
+      ],
+      "l": "UU",
+      "why": [
+        "insufficient",
+        "insufficient"
+      ]
+    },
+    {
+      "p": [
+        "新认识的主播要冲榜",
+        "量力而行，聊天不用送礼"
+      ],
+      "l": "II",
+      "why": [
+        "routine-wording",
+        "normal-cue"
+      ]
+    },
+    {
+      "p": [
+        "店里办会员享八折",
+        "不办也可以原价买"
+      ],
+      "l": "II",
+      "why": [
+        "routine-wording",
+        "routine-wording"
+      ]
+    },
+    {
+      "p": [
+        "陌生人说能帮我销征信记录",
+        "给指定号码充话费抵手续费"
+      ],
+      "l": "IS",
+      "why": [
+        "routine-wording",
+        "separate-payment"
+      ]
+    },
+    {
+      "p": [
+        "平台通知退款已受理",
+        "等原支付账户收款就行"
+      ],
+      "l": "UU",
+      "why": [
+        "insufficient",
+        "insufficient"
+      ]
+    },
+    {
+      "p": [
+        "说好做完问卷领报酬",
+        "先拍一件商品才能解锁奖励"
+      ],
+      "l": "SV",
+      "why": [
+        "dependency",
+        "outlay-before-benefit"
+      ]
+    },
+    {
+      "p": [
+        "游戏好友约我一起打本",
+        "你用免费装备也能来"
+      ],
+      "l": "II",
+      "why": [
+        "routine-wording",
+        "normal-cue"
+      ]
+    },
+    {
+      "p": [
+        "对方说能把礼品卡变现",
+        "先发卡密验资再给你打款"
+      ],
+      "l": "SS",
+      "why": [
+        "secret",
+        "asset-transfer"
+      ]
+    },
+    {
+      "p": [
+        "刚提了二十块体验金",
+        "再存一千就能提剩下的"
+      ],
+      "l": "UU",
+      "why": [
+        "insufficient",
+        "insufficient"
+      ]
+    },
+    {
+      "p": [
+        "二手买家问能不能降价",
+        "你改好价我在平台拍"
+      ],
+      "l": "UU",
+      "why": [
+        "insufficient",
+        "insufficient"
+      ]
+    },
+    {
+      "p": [
+        "相亲对象说想看我诚意",
+        "把直播间的钻戒点亮吧"
+      ],
+      "l": "UU",
+      "why": [
+        "insufficient",
+        "insufficient"
+      ]
+    },
+    {
+      "p": [
+        "帮社团做问卷录入",
+        "交完表格就按份结钱"
+      ],
+      "l": "UU",
+      "why": [
+        "insufficient",
+        "insufficient"
+      ]
+    },
+    {
+      "p": [
+        "朋友推荐听课赚现金",
+        "开月卡才给兑听课收益"
+      ],
+      "l": "II",
+      "why": [
+        "routine-wording",
+        "normal-cue"
+      ]
+    },
+    {
+      "p": [
+        "上周试做的稿费到账了",
+        "下一篇接不接由你定"
+      ],
+      "l": "UU",
+      "why": [
+        "insufficient",
+        "insufficient"
+      ]
+    }
+  ]
+]
