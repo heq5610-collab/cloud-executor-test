@@ -1,0 +1,28 @@
+{
+  "asOf": "2026-12-28",
+  "passive": true,
+  "sources": [
+    {
+      "url": "https://tousu.sina.com.cn/complaint/view/17403590380",
+      "type": "动态列表检索快照，编号不绑定",
+      "date": "2026-12-26",
+      "grade": "C",
+      "claim": "索引中投诉者称甜丸APP累计消费2000元，提及宿迁齐悦网络科技有限公司。回读未定位原帖，不新增独立投诉。",
+      "merchant": "UNKNOWN",
+      "paymentDate": "UNKNOWN",
+      "browserPayment": "UNKNOWN"
+    },
+    {
+      "url": "https://www.pazjw.gov.cn/shuoan/202612/t20261207_32073969.shtml",
+      "type": "个案报道",
+      "use": "平台收充值款，陪玩者获提成。另行转账独立认定。"
+    },
+    {
+      "url": "https://jubao.xzdw.gov.cn/jsal/202204/t20220419_236473.html",
+      "type": "案例转载",
+      "use": "虚构亲属直播任务引导打赏。与甜丸无已证联系。"
+    }
+  ],
+  "eligibleWeb": [],
+  "criteria": "境内同域网页聊天与充值且有近期网页实付记录，缺项不列入。公开材料不计入盲测。"
+}
