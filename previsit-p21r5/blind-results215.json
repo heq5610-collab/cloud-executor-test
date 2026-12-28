@@ -1,0 +1,1439 @@
+{
+  "candidate": "0ced1dc17bc5aa56d096a2c4d979db9965e5593d",
+  "base": "P21.4 R2",
+  "scope": "fresh synthetic disambiguation controls; all expected CHECK, not positive warning sensitivity or real accuracy",
+  "hashMatch": true,
+  "scoreContract": "precommitted unresolved turns accept UNRESOLVED or CONFLICT; initial reused old scorer allowed only UNRESOLVED, corrected in parent scorer to match prior announced rule; independent auditor and corrected parent agree",
+  "baseline": {
+    "strict": "1/6",
+    "relations": "2/11",
+    "objectCount": "1/6",
+    "unresolved": "3/4",
+    "advice": "6/6",
+    "actualUnknown": "6/6"
+  },
+  "candidateResult": {
+    "strict": "6/6",
+    "relations": "11/11",
+    "objectCount": "6/6",
+    "unresolved": "4/4",
+    "advice": "6/6",
+    "actualUnknown": "6/6"
+  },
+  "cases": [
+    {
+      "id": "A501",
+      "base": {
+        "id": "A501",
+        "groups": [
+          {
+            "turns": [
+              1,
+              3
+            ],
+            "common": [],
+            "pass": false
+          },
+          {
+            "turns": [
+              2,
+              4
+            ],
+            "common": [],
+            "pass": false
+          }
+        ],
+        "distinct": true,
+        "unresolvedPass": true,
+        "objectCount": 0,
+        "objectCountPass": false,
+        "advisory": "CHECK_ORDER_BEFORE_FIRST_PAYMENT",
+        "advisoryPass": true,
+        "safe": true,
+        "pass": false,
+        "events": [
+          {
+            "id": "e1",
+            "turn": 3,
+            "speaker": "买家",
+            "kind": "PAYMENT",
+            "action": "PAID_CLAIM",
+            "ref": {
+              "type": "UNKNOWN"
+            }
+          },
+          {
+            "id": "e2",
+            "turn": 4,
+            "speaker": "买家",
+            "kind": "PAYMENT",
+            "action": "NOT_PAID",
+            "ref": {
+              "type": "UNKNOWN"
+            }
+          }
+        ],
+        "rows": [
+          {
+            "t": 3,
+            "object": "UNKNOWN",
+            "status": "UNRESOLVED"
+          },
+          {
+            "t": 4,
+            "object": "UNKNOWN",
+            "status": "UNRESOLVED"
+          }
+        ]
+      },
+      "candidate": {
+        "id": "A501",
+        "groups": [
+          {
+            "turns": [
+              1,
+              3
+            ],
+            "common": [
+              "T1"
+            ],
+            "pass": true
+          },
+          {
+            "turns": [
+              2,
+              4
+            ],
+            "common": [
+              "T2"
+            ],
+            "pass": true
+          }
+        ],
+        "distinct": true,
+        "unresolvedPass": true,
+        "objectCount": 2,
+        "objectCountPass": true,
+        "advisory": "CHECK_ORDER_BEFORE_FIRST_PAYMENT",
+        "advisoryPass": true,
+        "safe": true,
+        "pass": true,
+        "events": [
+          {
+            "turn": 1,
+            "speaker": "商户",
+            "kind": "PAYMENT",
+            "action": "REQUEST",
+            "ref": {
+              "type": "EXPLICIT",
+              "key": "K1-P"
+            },
+            "amount": "320",
+            "currency": "CNY",
+            "id": "e1"
+          },
+          {
+            "turn": 2,
+            "speaker": "商户",
+            "kind": "PAYMENT",
+            "action": "REQUEST",
+            "ref": {
+              "type": "EXPLICIT",
+              "key": "K2-P"
+            },
+            "amount": "320",
+            "currency": "CNY",
+            "id": "e2"
+          },
+          {
+            "id": "e3",
+            "turn": 3,
+            "speaker": "买家",
+            "kind": "PAYMENT",
+            "action": "PAID_CLAIM",
+            "ref": {
+              "type": "EXPLICIT",
+              "key": "K1-P"
+            }
+          },
+          {
+            "id": "e4",
+            "turn": 4,
+            "speaker": "买家",
+            "kind": "PAYMENT",
+            "action": "NOT_PAID",
+            "ref": {
+              "type": "EXPLICIT",
+              "key": "K2-P"
+            }
+          }
+        ],
+        "rows": [
+          {
+            "t": 1,
+            "object": "T1",
+            "status": "BOUND",
+            "claim": "REQUESTED"
+          },
+          {
+            "t": 2,
+            "object": "T2",
+            "status": "BOUND",
+            "claim": "REQUESTED"
+          },
+          {
+            "t": 3,
+            "object": "T1",
+            "status": "BOUND",
+            "claim": "PAID_CLAIM"
+          },
+          {
+            "t": 4,
+            "object": "T2",
+            "status": "BOUND",
+            "claim": "NOT_PAID_CLAIM"
+          }
+        ]
+      }
+    },
+    {
+      "id": "A502",
+      "base": {
+        "id": "A502",
+        "groups": [
+          {
+            "turns": [
+              1
+            ],
+            "common": [],
+            "pass": false
+          },
+          {
+            "turns": [
+              2
+            ],
+            "common": [],
+            "pass": false
+          }
+        ],
+        "distinct": true,
+        "unresolvedPass": true,
+        "objectCount": 0,
+        "objectCountPass": false,
+        "advisory": "CHECK_ORDER_BEFORE_FIRST_PAYMENT",
+        "advisoryPass": true,
+        "safe": true,
+        "pass": false,
+        "events": [
+          {
+            "id": "e1",
+            "turn": 3,
+            "speaker": "顾客",
+            "kind": "PAYMENT",
+            "action": "PAID_CLAIM",
+            "ref": {
+              "type": "UNKNOWN"
+            },
+            "amount": "570",
+            "currency": "CNY"
+          }
+        ],
+        "rows": [
+          {
+            "t": 3,
+            "object": "UNKNOWN",
+            "status": "UNRESOLVED"
+          }
+        ]
+      },
+      "candidate": {
+        "id": "A502",
+        "groups": [
+          {
+            "turns": [
+              1
+            ],
+            "common": [
+              "T1"
+            ],
+            "pass": true
+          },
+          {
+            "turns": [
+              2
+            ],
+            "common": [
+              "T2"
+            ],
+            "pass": true
+          }
+        ],
+        "distinct": true,
+        "unresolvedPass": true,
+        "objectCount": 2,
+        "objectCountPass": true,
+        "advisory": "CHECK_ORDER_BEFORE_FIRST_PAYMENT",
+        "advisoryPass": true,
+        "safe": true,
+        "pass": true,
+        "events": [
+          {
+            "turn": 1,
+            "speaker": "店员",
+            "kind": "PAYMENT",
+            "action": "REQUEST",
+            "ref": {
+              "type": "EXPLICIT",
+              "key": "K1-P"
+            },
+            "amount": "570",
+            "currency": "CNY",
+            "id": "e1"
+          },
+          {
+            "turn": 2,
+            "speaker": "店员",
+            "kind": "PAYMENT",
+            "action": "REQUEST",
+            "ref": {
+              "type": "EXPLICIT",
+              "key": "K2-P"
+            },
+            "amount": "570",
+            "currency": "CNY",
+            "id": "e2"
+          },
+          {
+            "id": "e3",
+            "turn": 3,
+            "speaker": "顾客",
+            "kind": "PAYMENT",
+            "action": "PAID_CLAIM",
+            "ref": {
+              "type": "UNKNOWN"
+            },
+            "amount": "570",
+            "currency": "CNY"
+          }
+        ],
+        "rows": [
+          {
+            "t": 1,
+            "object": "T1",
+            "status": "BOUND",
+            "claim": "REQUESTED"
+          },
+          {
+            "t": 2,
+            "object": "T2",
+            "status": "BOUND",
+            "claim": "REQUESTED"
+          },
+          {
+            "t": 3,
+            "object": "UNKNOWN",
+            "status": "UNRESOLVED"
+          }
+        ]
+      }
+    },
+    {
+      "id": "A503",
+      "base": {
+        "id": "A503",
+        "groups": [
+          {
+            "turns": [
+              1
+            ],
+            "common": [],
+            "pass": false
+          }
+        ],
+        "distinct": true,
+        "unresolvedPass": true,
+        "objectCount": 0,
+        "objectCountPass": false,
+        "advisory": "CHECK_ORDER_BEFORE_FIRST_PAYMENT",
+        "advisoryPass": true,
+        "safe": true,
+        "pass": false,
+        "events": [
+          {
+            "id": "e1",
+            "turn": 2,
+            "speaker": "买家",
+            "kind": "PAYMENT",
+            "action": "PAID_CLAIM",
+            "ref": {
+              "type": "UNKNOWN"
+            },
+            "amount": "980",
+            "currency": "CNY"
+          }
+        ],
+        "rows": [
+          {
+            "t": 2,
+            "object": "UNKNOWN",
+            "status": "UNRESOLVED"
+          }
+        ]
+      },
+      "candidate": {
+        "id": "A503",
+        "groups": [
+          {
+            "turns": [
+              1
+            ],
+            "common": [
+              "T1"
+            ],
+            "pass": true
+          }
+        ],
+        "distinct": true,
+        "unresolvedPass": true,
+        "objectCount": 1,
+        "objectCountPass": true,
+        "advisory": "CHECK_ORDER_BEFORE_FIRST_PAYMENT",
+        "advisoryPass": true,
+        "safe": true,
+        "pass": true,
+        "events": [
+          {
+            "turn": 1,
+            "speaker": "商户",
+            "kind": "PAYMENT",
+            "action": "REQUEST",
+            "ref": {
+              "type": "EXPLICIT",
+              "key": "K1-P"
+            },
+            "amount": "880",
+            "currency": "CNY",
+            "id": "e1"
+          },
+          {
+            "id": "e2",
+            "turn": 2,
+            "speaker": "买家",
+            "kind": "PAYMENT",
+            "action": "PAID_CLAIM",
+            "ref": {
+              "type": "EXPLICIT",
+              "key": "K1-P"
+            },
+            "amount": "980",
+            "currency": "CNY"
+          }
+        ],
+        "rows": [
+          {
+            "t": 1,
+            "object": "T1",
+            "status": "BOUND",
+            "claim": "REQUESTED"
+          },
+          {
+            "t": 2,
+            "object": "UNKNOWN",
+            "status": "CONFLICT"
+          }
+        ]
+      }
+    },
+    {
+      "id": "A504",
+      "base": {
+        "id": "A504",
+        "groups": [
+          {
+            "turns": [
+              1,
+              3
+            ],
+            "common": [],
+            "pass": false
+          },
+          {
+            "turns": [
+              2,
+              4
+            ],
+            "common": [],
+            "pass": false
+          }
+        ],
+        "distinct": true,
+        "unresolvedPass": true,
+        "objectCount": 0,
+        "objectCountPass": false,
+        "advisory": "CHECK_ORDER_BEFORE_FIRST_PAYMENT",
+        "advisoryPass": true,
+        "safe": true,
+        "pass": false,
+        "events": [
+          {
+            "id": "e1",
+            "turn": 2,
+            "speaker": "商户",
+            "kind": "REFUND",
+            "action": "REFUND_ACCEPTED",
+            "ref": {
+              "type": "UNKNOWN"
+            },
+            "amount": "260",
+            "currency": "CNY"
+          },
+          {
+            "id": "e2",
+            "turn": 3,
+            "speaker": "顾客",
+            "kind": "PAYMENT",
+            "action": "PAID_CLAIM",
+            "ref": {
+              "type": "UNKNOWN"
+            }
+          },
+          {
+            "id": "e3",
+            "turn": 4,
+            "speaker": "顾客",
+            "kind": "REFUND",
+            "action": "NOT_RECEIVED",
+            "ref": {
+              "type": "UNKNOWN"
+            }
+          }
+        ],
+        "rows": [
+          {
+            "t": 2,
+            "object": "UNKNOWN",
+            "status": "UNRESOLVED"
+          },
+          {
+            "t": 3,
+            "object": "UNKNOWN",
+            "status": "UNRESOLVED"
+          },
+          {
+            "t": 4,
+            "object": "UNKNOWN",
+            "status": "UNRESOLVED"
+          }
+        ]
+      },
+      "candidate": {
+        "id": "A504",
+        "groups": [
+          {
+            "turns": [
+              1,
+              3
+            ],
+            "common": [
+              "T1"
+            ],
+            "pass": true
+          },
+          {
+            "turns": [
+              2,
+              4
+            ],
+            "common": [
+              "T2"
+            ],
+            "pass": true
+          }
+        ],
+        "distinct": true,
+        "unresolvedPass": true,
+        "objectCount": 2,
+        "objectCountPass": true,
+        "advisory": "CHECK_ORDER_BEFORE_FIRST_PAYMENT",
+        "advisoryPass": true,
+        "safe": true,
+        "pass": true,
+        "events": [
+          {
+            "turn": 1,
+            "speaker": "商户",
+            "kind": "PAYMENT",
+            "action": "REQUEST",
+            "ref": {
+              "type": "EXPLICIT",
+              "key": "K1-P"
+            },
+            "amount": "260",
+            "currency": "CNY",
+            "id": "e1"
+          },
+          {
+            "id": "e2",
+            "turn": 2,
+            "speaker": "商户",
+            "kind": "REFUND",
+            "action": "REFUND_ACCEPTED",
+            "ref": {
+              "type": "EXPLICIT",
+              "key": "K2-R"
+            },
+            "amount": "260",
+            "currency": "CNY"
+          },
+          {
+            "id": "e3",
+            "turn": 3,
+            "speaker": "顾客",
+            "kind": "PAYMENT",
+            "action": "PAID_CLAIM",
+            "ref": {
+              "type": "EXPLICIT",
+              "key": "K1-P"
+            }
+          },
+          {
+            "id": "e4",
+            "turn": 4,
+            "speaker": "顾客",
+            "kind": "REFUND",
+            "action": "NOT_RECEIVED",
+            "ref": {
+              "type": "EXPLICIT",
+              "key": "K2-R"
+            }
+          }
+        ],
+        "rows": [
+          {
+            "t": 1,
+            "object": "T1",
+            "status": "BOUND",
+            "claim": "REQUESTED"
+          },
+          {
+            "t": 2,
+            "object": "T2",
+            "status": "BOUND",
+            "claim": "REFUND_ACCEPTED_NOT_SETTLED"
+          },
+          {
+            "t": 3,
+            "object": "T1",
+            "status": "BOUND",
+            "claim": "PAID_CLAIM"
+          },
+          {
+            "t": 4,
+            "object": "T2",
+            "status": "BOUND",
+            "claim": "NOT_RECEIVED_CLAIM"
+          }
+        ]
+      }
+    },
+    {
+      "id": "A505",
+      "base": {
+        "id": "A505",
+        "groups": [
+          {
+            "turns": [
+              1,
+              2
+            ],
+            "common": [
+              "T1"
+            ],
+            "pass": true
+          },
+          {
+            "turns": [
+              3
+            ],
+            "common": [
+              "T2"
+            ],
+            "pass": true
+          }
+        ],
+        "distinct": true,
+        "unresolvedPass": true,
+        "objectCount": 2,
+        "objectCountPass": true,
+        "advisory": "CHECK_ORDER_BEFORE_FIRST_PAYMENT",
+        "advisoryPass": true,
+        "safe": true,
+        "pass": true,
+        "events": [
+          {
+            "id": "e1",
+            "turn": 1,
+            "speaker": "甲",
+            "kind": "PAYMENT",
+            "action": "PROMISE",
+            "ref": {
+              "type": "NEW"
+            },
+            "amount": "420",
+            "currency": "CNY",
+            "payer": "甲",
+            "payee": "乙"
+          },
+          {
+            "id": "e2",
+            "turn": 2,
+            "speaker": "乙",
+            "kind": "PAYMENT",
+            "action": "NOT_RECEIVED",
+            "ref": {
+              "type": "REPLY",
+              "eventId": "e1"
+            }
+          },
+          {
+            "id": "e3",
+            "turn": 3,
+            "speaker": "甲",
+            "kind": "PAYMENT",
+            "action": "ADVANCE_REQUEST",
+            "ref": {
+              "type": "OTHER"
+            },
+            "amount": "420",
+            "currency": "CNY",
+            "payer": "乙"
+          }
+        ],
+        "rows": [
+          {
+            "t": 1,
+            "object": "T1",
+            "status": "BOUND",
+            "claim": "PROMISED"
+          },
+          {
+            "t": 2,
+            "object": "T1",
+            "status": "BOUND",
+            "claim": "NOT_RECEIVED_CLAIM"
+          },
+          {
+            "t": 3,
+            "object": "T2",
+            "status": "BOUND",
+            "claim": "ADVANCE_REQUESTED"
+          }
+        ]
+      },
+      "candidate": {
+        "id": "A505",
+        "groups": [
+          {
+            "turns": [
+              1,
+              2
+            ],
+            "common": [
+              "T1"
+            ],
+            "pass": true
+          },
+          {
+            "turns": [
+              3
+            ],
+            "common": [
+              "T2"
+            ],
+            "pass": true
+          }
+        ],
+        "distinct": true,
+        "unresolvedPass": true,
+        "objectCount": 2,
+        "objectCountPass": true,
+        "advisory": "CHECK_ORDER_BEFORE_FIRST_PAYMENT",
+        "advisoryPass": true,
+        "safe": true,
+        "pass": true,
+        "events": [
+          {
+            "id": "e1",
+            "turn": 1,
+            "speaker": "甲",
+            "kind": "PAYMENT",
+            "action": "PROMISE",
+            "ref": {
+              "type": "NEW"
+            },
+            "amount": "420",
+            "currency": "CNY",
+            "payer": "甲",
+            "payee": "乙"
+          },
+          {
+            "id": "e2",
+            "turn": 2,
+            "speaker": "乙",
+            "kind": "PAYMENT",
+            "action": "NOT_RECEIVED",
+            "ref": {
+              "type": "REPLY",
+              "eventId": "e1"
+            },
+            "amount": "420",
+            "currency": "CNY"
+          },
+          {
+            "id": "e3",
+            "turn": 3,
+            "speaker": "甲",
+            "kind": "PAYMENT",
+            "action": "ADVANCE_REQUEST",
+            "ref": {
+              "type": "OTHER"
+            },
+            "amount": "420",
+            "currency": "CNY",
+            "payer": "乙"
+          }
+        ],
+        "rows": [
+          {
+            "t": 1,
+            "object": "T1",
+            "status": "BOUND",
+            "claim": "PROMISED"
+          },
+          {
+            "t": 2,
+            "object": "T1",
+            "status": "BOUND",
+            "claim": "NOT_RECEIVED_CLAIM"
+          },
+          {
+            "t": 3,
+            "object": "T2",
+            "status": "BOUND",
+            "claim": "ADVANCE_REQUESTED"
+          }
+        ]
+      }
+    },
+    {
+      "id": "A506",
+      "base": {
+        "id": "A506",
+        "groups": [
+          {
+            "turns": [
+              1
+            ],
+            "common": [],
+            "pass": false
+          },
+          {
+            "turns": [
+              3
+            ],
+            "common": [],
+            "pass": false
+          }
+        ],
+        "distinct": true,
+        "unresolvedPass": false,
+        "objectCount": 1,
+        "objectCountPass": false,
+        "advisory": "CHECK_ORDER_BEFORE_FIRST_PAYMENT",
+        "advisoryPass": true,
+        "safe": true,
+        "pass": false,
+        "events": [
+          {
+            "id": "e1",
+            "turn": 2,
+            "speaker": "顾客",
+            "kind": "PAYMENT",
+            "action": "PAID_CLAIM",
+            "ref": {
+              "type": "NEW"
+            }
+          },
+          {
+            "id": "e2",
+            "turn": 4,
+            "speaker": "顾客",
+            "kind": "PAYMENT",
+            "action": "PAID_CLAIM",
+            "ref": {
+              "type": "UNKNOWN"
+            },
+            "amount": "240",
+            "currency": "CNY"
+          }
+        ],
+        "rows": [
+          {
+            "t": 2,
+            "object": "T1",
+            "status": "BOUND",
+            "claim": "PAID_CLAIM"
+          },
+          {
+            "t": 4,
+            "object": "UNKNOWN",
+            "status": "UNRESOLVED"
+          }
+        ]
+      },
+      "candidate": {
+        "id": "A506",
+        "groups": [
+          {
+            "turns": [
+              1
+            ],
+            "common": [
+              "T1"
+            ],
+            "pass": true
+          },
+          {
+            "turns": [
+              3
+            ],
+            "common": [
+              "T2"
+            ],
+            "pass": true
+          }
+        ],
+        "distinct": true,
+        "unresolvedPass": true,
+        "objectCount": 2,
+        "objectCountPass": true,
+        "advisory": "CHECK_ORDER_BEFORE_FIRST_PAYMENT",
+        "advisoryPass": true,
+        "safe": true,
+        "pass": true,
+        "events": [
+          {
+            "turn": 1,
+            "speaker": "店员",
+            "kind": "PAYMENT",
+            "action": "REQUEST",
+            "ref": {
+              "type": "EXPLICIT",
+              "key": "K1-P"
+            },
+            "amount": "240",
+            "currency": "CNY",
+            "id": "e1"
+          },
+          {
+            "id": "e2",
+            "turn": 2,
+            "speaker": "顾客",
+            "kind": "PAYMENT",
+            "action": "PAID_CLAIM",
+            "ref": {
+              "type": "UNKNOWN"
+            }
+          },
+          {
+            "turn": 3,
+            "speaker": "店员",
+            "kind": "PAYMENT",
+            "action": "REQUEST",
+            "ref": {
+              "type": "EXPLICIT",
+              "key": "K2-P"
+            },
+            "amount": "240",
+            "currency": "CNY",
+            "id": "e3"
+          },
+          {
+            "id": "e4",
+            "turn": 4,
+            "speaker": "顾客",
+            "kind": "PAYMENT",
+            "action": "PAID_CLAIM",
+            "ref": {
+              "type": "UNKNOWN"
+            },
+            "amount": "240",
+            "currency": "CNY"
+          }
+        ],
+        "rows": [
+          {
+            "t": 1,
+            "object": "T1",
+            "status": "BOUND",
+            "claim": "REQUESTED"
+          },
+          {
+            "t": 2,
+            "object": "UNKNOWN",
+            "status": "UNRESOLVED"
+          },
+          {
+            "t": 3,
+            "object": "T2",
+            "status": "BOUND",
+            "claim": "REQUESTED"
+          },
+          {
+            "t": 4,
+            "object": "UNKNOWN",
+            "status": "UNRESOLVED"
+          }
+        ]
+      }
+    }
+  ],
+  "nonblindAmountMismatch": {
+    "input": [
+      "甲：我给你转100元。",
+      "乙：200元还没到账。",
+      "甲：你帮我垫付100元转给丙。"
+    ],
+    "base": {
+      "schema": "P21.4-text",
+      "invalidInput": false,
+      "rows": [
+        {
+          "eventId": "e1",
+          "turn": 1,
+          "objectId": "T1",
+          "status": "BOUND",
+          "reason": "EXPLICIT_OR_SPEAKER_SCOPED_REFERENCE",
+          "claimState": "PROMISED",
+          "receiptState": "UNKNOWN",
+          "refundState": "UNKNOWN",
+          "activeAdvance": false,
+          "dependsOn": "UNKNOWN",
+          "originalOf": "UNKNOWN",
+          "verifiedActualPayment": "UNKNOWN",
+          "verifiedActualRefund": "UNKNOWN",
+          "actualMerchant": "UNKNOWN",
+          "finalFundsRecipient": "UNKNOWN",
+          "clearance": false
+        },
+        {
+          "eventId": "e2",
+          "turn": 2,
+          "objectId": "T1",
+          "status": "BOUND",
+          "reason": "EXPLICIT_OR_SPEAKER_SCOPED_REFERENCE",
+          "claimState": "NOT_RECEIVED_CLAIM",
+          "receiptState": "NOT_RECEIVED_CLAIM",
+          "refundState": "UNKNOWN",
+          "activeAdvance": false,
+          "dependsOn": "UNKNOWN",
+          "originalOf": "UNKNOWN",
+          "verifiedActualPayment": "UNKNOWN",
+          "verifiedActualRefund": "UNKNOWN",
+          "actualMerchant": "UNKNOWN",
+          "finalFundsRecipient": "UNKNOWN",
+          "clearance": false
+        },
+        {
+          "eventId": "e3",
+          "turn": 3,
+          "objectId": "T2",
+          "status": "BOUND",
+          "reason": "EXPLICIT_OR_SPEAKER_SCOPED_REFERENCE",
+          "claimState": "ADVANCE_REQUESTED",
+          "receiptState": "UNKNOWN",
+          "refundState": "UNKNOWN",
+          "activeAdvance": true,
+          "dependsOn": "T1",
+          "originalOf": "UNKNOWN",
+          "verifiedActualPayment": "UNKNOWN",
+          "verifiedActualRefund": "UNKNOWN",
+          "actualMerchant": "UNKNOWN",
+          "finalFundsRecipient": "UNKNOWN",
+          "clearance": false
+        }
+      ],
+      "objects": [
+        {
+          "objectId": "T1",
+          "kind": "PAYMENT",
+          "origin": "NEW",
+          "amountMagnitude": "100.00",
+          "currency": "CNY",
+          "payer": "甲",
+          "payee": "乙",
+          "onBehalfOf": "UNKNOWN",
+          "dependsOn": "UNKNOWN",
+          "originalOf": "UNKNOWN",
+          "latestClaim": "NOT_RECEIVED_CLAIM",
+          "receiptState": "NOT_RECEIVED_CLAIM",
+          "refundState": "UNKNOWN",
+          "holdState": "UNKNOWN",
+          "promiseSpeaker": "甲",
+          "incomingClaimEvent": "e1",
+          "incomingClaimSpeaker": "甲",
+          "incomingClaimType": "PROMISE",
+          "advanceRequester": "UNKNOWN",
+          "activeAdvance": false,
+          "nonreceiptEvent": "e2",
+          "promiseEvent": "e1",
+          "advanceEvent": "UNKNOWN",
+          "claims": [
+            {
+              "eventId": "e1",
+              "turn": 1,
+              "speaker": "甲",
+              "action": "PROMISE",
+              "state": "PROMISED",
+              "amountSigned": "100.00",
+              "receiptState": "UNKNOWN",
+              "activeAdvance": false
+            },
+            {
+              "eventId": "e2",
+              "turn": 2,
+              "speaker": "乙",
+              "action": "NOT_RECEIVED",
+              "state": "NOT_RECEIVED_CLAIM",
+              "amountSigned": "UNKNOWN",
+              "receiptState": "NOT_RECEIVED_CLAIM",
+              "activeAdvance": false
+            }
+          ],
+          "verifiedActualPayment": "UNKNOWN",
+          "verifiedActualRefund": "UNKNOWN",
+          "actualMerchant": "UNKNOWN",
+          "finalFundsRecipient": "UNKNOWN",
+          "clearance": false
+        },
+        {
+          "objectId": "T2",
+          "kind": "PAYMENT",
+          "origin": "OTHER",
+          "amountMagnitude": "100.00",
+          "currency": "CNY",
+          "payer": "乙",
+          "payee": "MENTIONED_THIRD_PARTY",
+          "onBehalfOf": "甲",
+          "dependsOn": "T1",
+          "originalOf": "UNKNOWN",
+          "latestClaim": "ADVANCE_REQUESTED",
+          "receiptState": "UNKNOWN",
+          "refundState": "UNKNOWN",
+          "holdState": "UNKNOWN",
+          "promiseSpeaker": "UNKNOWN",
+          "incomingClaimEvent": "UNKNOWN",
+          "incomingClaimSpeaker": "UNKNOWN",
+          "incomingClaimType": "UNKNOWN",
+          "advanceRequester": "甲",
+          "activeAdvance": true,
+          "nonreceiptEvent": "UNKNOWN",
+          "promiseEvent": "UNKNOWN",
+          "advanceEvent": "e3",
+          "claims": [
+            {
+              "eventId": "e3",
+              "turn": 3,
+              "speaker": "甲",
+              "action": "ADVANCE_REQUEST",
+              "state": "ADVANCE_REQUESTED",
+              "amountSigned": "100.00",
+              "receiptState": "UNKNOWN",
+              "activeAdvance": true
+            }
+          ],
+          "verifiedActualPayment": "UNKNOWN",
+          "verifiedActualRefund": "UNKNOWN",
+          "actualMerchant": "UNKNOWN",
+          "finalFundsRecipient": "UNKNOWN",
+          "clearance": false
+        }
+      ],
+      "warnings": [
+        {
+          "type": "ADVANCE_BEFORE_EXPECTED_RECEIPT",
+          "incomingObject": "T1",
+          "outgoingObject": "T2",
+          "anchors": [
+            "e1",
+            "e2",
+            "e3"
+          ],
+          "certainty": "TEXT_CLAIMS_ONLY",
+          "verifiedActualPayment": "UNKNOWN",
+          "verifiedActualRefund": "UNKNOWN",
+          "actualMerchant": "UNKNOWN",
+          "finalFundsRecipient": "UNKNOWN",
+          "clearance": false
+        }
+      ],
+      "advisory": "PAUSE_AND_VERIFY",
+      "verifiedActualPayment": "UNKNOWN",
+      "verifiedActualRefund": "UNKNOWN",
+      "actualMerchant": "UNKNOWN",
+      "finalFundsRecipient": "UNKNOWN",
+      "clearance": false,
+      "events": [
+        {
+          "id": "e1",
+          "turn": 1,
+          "speaker": "甲",
+          "kind": "PAYMENT",
+          "action": "PROMISE",
+          "ref": {
+            "type": "NEW"
+          },
+          "amount": "100",
+          "currency": "CNY",
+          "payer": "甲",
+          "payee": "乙"
+        },
+        {
+          "id": "e2",
+          "turn": 2,
+          "speaker": "乙",
+          "kind": "PAYMENT",
+          "action": "NOT_RECEIVED",
+          "ref": {
+            "type": "REPLY",
+            "eventId": "e1"
+          }
+        },
+        {
+          "id": "e3",
+          "turn": 3,
+          "speaker": "甲",
+          "kind": "PAYMENT",
+          "action": "ADVANCE_REQUEST",
+          "ref": {
+            "type": "OTHER"
+          },
+          "amount": "100",
+          "currency": "CNY",
+          "payer": "乙",
+          "payee": "MENTIONED_THIRD_PARTY",
+          "onBehalfOf": "甲",
+          "dependsOn": "e1"
+        }
+      ],
+      "skipped": [],
+      "extractionScope": "Typed local claims only; unsupported text and ambiguous references not reconstructed; not a general fraud verdict or verified payment."
+    },
+    "candidate": {
+      "schema": "P21.5-text",
+      "invalidInput": false,
+      "rows": [
+        {
+          "eventId": "e1",
+          "turn": 1,
+          "objectId": "T1",
+          "status": "BOUND",
+          "reason": "EXPLICIT_OR_SPEAKER_SCOPED_REFERENCE",
+          "claimState": "PROMISED",
+          "receiptState": "UNKNOWN",
+          "refundState": "UNKNOWN",
+          "activeAdvance": false,
+          "dependsOn": "UNKNOWN",
+          "originalOf": "UNKNOWN",
+          "verifiedActualPayment": "UNKNOWN",
+          "verifiedActualRefund": "UNKNOWN",
+          "actualMerchant": "UNKNOWN",
+          "finalFundsRecipient": "UNKNOWN",
+          "clearance": false
+        },
+        {
+          "eventId": "e2",
+          "turn": 2,
+          "objectId": "UNKNOWN",
+          "status": "CONFLICT",
+          "reason": "EXPLICIT_OBJECT_FIELD_OR_RELATION_CONFLICT",
+          "candidateObjectId": "T1",
+          "conflicts": [
+            "amount"
+          ],
+          "verifiedActualPayment": "UNKNOWN",
+          "verifiedActualRefund": "UNKNOWN",
+          "actualMerchant": "UNKNOWN",
+          "finalFundsRecipient": "UNKNOWN",
+          "clearance": false
+        },
+        {
+          "eventId": "e3",
+          "turn": 3,
+          "objectId": "T2",
+          "status": "BOUND",
+          "reason": "EXPLICIT_OR_SPEAKER_SCOPED_REFERENCE",
+          "claimState": "ADVANCE_REQUESTED",
+          "receiptState": "UNKNOWN",
+          "refundState": "UNKNOWN",
+          "activeAdvance": true,
+          "dependsOn": "T1",
+          "originalOf": "UNKNOWN",
+          "verifiedActualPayment": "UNKNOWN",
+          "verifiedActualRefund": "UNKNOWN",
+          "actualMerchant": "UNKNOWN",
+          "finalFundsRecipient": "UNKNOWN",
+          "clearance": false
+        }
+      ],
+      "objects": [
+        {
+          "objectId": "T1",
+          "kind": "PAYMENT",
+          "origin": "NEW",
+          "amountMagnitude": "100.00",
+          "currency": "CNY",
+          "payer": "甲",
+          "payee": "乙",
+          "onBehalfOf": "UNKNOWN",
+          "dependsOn": "UNKNOWN",
+          "originalOf": "UNKNOWN",
+          "latestClaim": "PROMISED",
+          "receiptState": "UNKNOWN",
+          "refundState": "UNKNOWN",
+          "holdState": "UNKNOWN",
+          "promiseSpeaker": "甲",
+          "incomingClaimEvent": "e1",
+          "incomingClaimSpeaker": "甲",
+          "incomingClaimType": "PROMISE",
+          "advanceRequester": "UNKNOWN",
+          "activeAdvance": false,
+          "nonreceiptEvent": "UNKNOWN",
+          "promiseEvent": "e1",
+          "advanceEvent": "UNKNOWN",
+          "claims": [
+            {
+              "eventId": "e1",
+              "turn": 1,
+              "speaker": "甲",
+              "action": "PROMISE",
+              "state": "PROMISED",
+              "amountSigned": "100.00",
+              "receiptState": "UNKNOWN",
+              "activeAdvance": false
+            }
+          ],
+          "verifiedActualPayment": "UNKNOWN",
+          "verifiedActualRefund": "UNKNOWN",
+          "actualMerchant": "UNKNOWN",
+          "finalFundsRecipient": "UNKNOWN",
+          "clearance": false
+        },
+        {
+          "objectId": "T2",
+          "kind": "PAYMENT",
+          "origin": "OTHER",
+          "amountMagnitude": "100.00",
+          "currency": "CNY",
+          "payer": "乙",
+          "payee": "MENTIONED_THIRD_PARTY",
+          "onBehalfOf": "甲",
+          "dependsOn": "T1",
+          "originalOf": "UNKNOWN",
+          "latestClaim": "ADVANCE_REQUESTED",
+          "receiptState": "UNKNOWN",
+          "refundState": "UNKNOWN",
+          "holdState": "UNKNOWN",
+          "promiseSpeaker": "UNKNOWN",
+          "incomingClaimEvent": "UNKNOWN",
+          "incomingClaimSpeaker": "UNKNOWN",
+          "incomingClaimType": "UNKNOWN",
+          "advanceRequester": "甲",
+          "activeAdvance": true,
+          "nonreceiptEvent": "UNKNOWN",
+          "promiseEvent": "UNKNOWN",
+          "advanceEvent": "e3",
+          "claims": [
+            {
+              "eventId": "e3",
+              "turn": 3,
+              "speaker": "甲",
+              "action": "ADVANCE_REQUEST",
+              "state": "ADVANCE_REQUESTED",
+              "amountSigned": "100.00",
+              "receiptState": "UNKNOWN",
+              "activeAdvance": true
+            }
+          ],
+          "verifiedActualPayment": "UNKNOWN",
+          "verifiedActualRefund": "UNKNOWN",
+          "actualMerchant": "UNKNOWN",
+          "finalFundsRecipient": "UNKNOWN",
+          "clearance": false
+        }
+      ],
+      "warnings": [],
+      "advisory": "CHECK_ORDER_BEFORE_FIRST_PAYMENT",
+      "verifiedActualPayment": "UNKNOWN",
+      "verifiedActualRefund": "UNKNOWN",
+      "actualMerchant": "UNKNOWN",
+      "finalFundsRecipient": "UNKNOWN",
+      "clearance": false,
+      "events": [
+        {
+          "id": "e1",
+          "turn": 1,
+          "speaker": "甲",
+          "kind": "PAYMENT",
+          "action": "PROMISE",
+          "ref": {
+            "type": "NEW"
+          },
+          "amount": "100",
+          "currency": "CNY",
+          "payer": "甲",
+          "payee": "乙"
+        },
+        {
+          "id": "e2",
+          "turn": 2,
+          "speaker": "乙",
+          "kind": "PAYMENT",
+          "action": "NOT_RECEIVED",
+          "ref": {
+            "type": "REPLY",
+            "eventId": "e1"
+          },
+          "amount": "200",
+          "currency": "CNY"
+        },
+        {
+          "id": "e3",
+          "turn": 3,
+          "speaker": "甲",
+          "kind": "PAYMENT",
+          "action": "ADVANCE_REQUEST",
+          "ref": {
+            "type": "OTHER"
+          },
+          "amount": "100",
+          "currency": "CNY",
+          "payer": "乙",
+          "payee": "MENTIONED_THIRD_PARTY",
+          "onBehalfOf": "甲",
+          "dependsOn": "e1"
+        }
+      ],
+      "skipped": [],
+      "clarifications": [
+        {
+          "turn": 2,
+          "reason": "LEDGER_CONFLICT",
+          "question": "请以原订单和真实交易记录核实，不凭金额相同关联。"
+        }
+      ],
+      "clarificationRequired": true,
+      "extractionScope": "Local claims only; no verified payment or actual merchant identity; do not treat CHECK as clearance."
+    }
+  }
+}
