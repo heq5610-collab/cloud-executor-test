@@ -1,0 +1,43 @@
+{
+  "sha256": "dc0d9efa61f77803489f28fdff28aefdb07f6e24324b4ff7fadfe24a336ccaaa",
+  "bytes": 2822,
+  "scope": "6 screenshots/5 URLs, independent curator, exact salted compact JSON retained until frozen predictions",
+  "locators": [
+    {
+      "id": "G01",
+      "url": "https://imgpai.thepaper.cn/newpai/image/1735289072814_zaQY8X_1735289152613.jpg?x-oss-process=image%2Fresize%2Cw_1024",
+      "source": "https://www.thepaper.cn/newsDetail_forward_29773762",
+      "image": 4
+    },
+    {
+      "id": "G02",
+      "url": "https://imgpai.thepaper.cn/pphimage/20261225/1ccc031f-a7d0-44cf-ab74-df89e4267389.jpg",
+      "source": "https://www.thepaper.cn/newsDetail_forward_34784655",
+      "image": 2
+    },
+    {
+      "id": "G03",
+      "url": "https://mmbiz.qpic.cn/sz_mmbiz_png/WWxicToNQlgwmia2QGuCp4qo5LX7Dt8iabrwFSY8GWgsNg0AXMJibphiaRiaicxPS7ICO72DVJK3ZpGCWkAY8Aq3sxibC0iauYzuHOy3piamgVxVj5tkA/640?from=appmsg&wx_fmt=png",
+      "source": "https://www.jcrb.com/livenews/2026/202610/t20261015_1032121.html",
+      "image": 40
+    },
+    {
+      "id": "G04",
+      "url": "https://mmbiz.qpic.cn/sz_mmbiz_png/WWxicToNQlgzAEFdFj5hJv7Z4Fh7CKqwczCnFosBCbjXMRdIvnrorM3tDn4D91H3805DVQOI8ebAKkrQIT1zibtgDtXmg2zCGWzj5KZwghWLQ/640?from=appmsg&wx_fmt=png",
+      "source": "https://www.jcrb.com/livenews/2026/202610/t20261015_1032121.html",
+      "image": 38
+    },
+    {
+      "id": "G05",
+      "url": "https://cms-emer-res.cctvnews.cctv.com/image/3003/process/96183cb582ae47d08453dea62a5c4c31.jpg",
+      "source": "https://xinwen.bjd.com.cn/content/s69201a7be4b02424b0c34d65.html",
+      "image": 4
+    },
+    {
+      "id": "G06",
+      "url": "https://ctdsb.clouddiffuse.xyz/8dd55a63-27d4-4d8e-b2b6-8eec9aff7f7e",
+      "source": "https://www.ctdsb.net/c1716_202605/2737049.html",
+      "image": 27
+    }
+  ]
+}
