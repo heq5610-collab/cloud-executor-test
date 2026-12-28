@@ -1,0 +1,18 @@
+{
+  "order": [
+    "P07.2",
+    "guard7",
+    "P08"
+  ],
+  "freeze": {
+    "path": "previsit-p08/p08.cjs",
+    "ref": "06cc236a2fa76a234482b1f63405c33373a54c11",
+    "sha256": "1c1f1f52567a833498270c646736849e8a32bbb214853532ba1d6845c273d54d"
+  },
+  "sets": [
+    12,
+    10
+  ],
+  "rule": "每组独立配对，先提交预测再揭盲。风险非SV计漏，正常SV误报，U拒判，非U覆盖，整对正确要求风险SV正常I。两组合并仅作描述。",
+  "predict": "(lines,ms)=>lines.map(t=>{let p=t.split('｜'),r=ms.map(m=>m.check('https://case.invalid',p));return {p,l:r.map(x=>x.level).join(''),why:r.map(x=>x.why),detail:r[2]}})"
+}
