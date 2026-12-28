@@ -1,0 +1,282 @@
+[
+  {
+    "t": "订橱柜已付定金｜合同写安装后付尾款｜装好请付余款",
+    "l": "VVV",
+    "why": [
+      "authorization-unconfirmed",
+      "authorization-unconfirmed",
+      "authorization-unconfirmed"
+    ],
+    "detail": {
+      "level": "V",
+      "why": "authorization-unconfirmed",
+      "clearance": false
+    }
+  },
+  {
+    "t": "弟弟托我买票已付款｜称卡住要再付｜先补一笔再退",
+    "l": "SSS",
+    "why": [
+      "user-funds",
+      "user-funds",
+      "additional"
+    ],
+    "detail": {
+      "level": "S",
+      "why": "additional",
+      "clearance": false
+    }
+  },
+  {
+    "t": "房租已转给房东｜新号称房东换卡｜下笔转给表弟",
+    "l": "VVV",
+    "why": [
+      "authorization-unconfirmed",
+      "indirect-expansion",
+      "indirect-expansion"
+    ],
+    "detail": {
+      "level": "V",
+      "why": "indirect-expansion",
+      "clearance": false
+    }
+  },
+  {
+    "t": "跟妈妈约好爸爸代收｜已给妈妈一半｜剩下转爸爸",
+    "l": "VVV",
+    "why": [
+      "verify-first",
+      "verify-first",
+      "verify-first"
+    ],
+    "detail": {
+      "level": "V",
+      "why": "verify-first",
+      "clearance": false
+    }
+  },
+  {
+    "t": "货款已付一半｜卖家称要避开风控｜余款拆五笔转",
+    "l": "SSS",
+    "why": [
+      "new-transfer",
+      "new-transfer",
+      "new-transfer"
+    ],
+    "detail": {
+      "level": "S",
+      "why": "new-transfer",
+      "clearance": false
+    }
+  },
+  {
+    "t": "报班已交学费｜教务称名额待解锁｜再交占位金",
+    "l": "SSS",
+    "why": [
+      "user-funds",
+      "user-funds",
+      "additional"
+    ],
+    "detail": {
+      "level": "S",
+      "why": "additional",
+      "clearance": false
+    }
+  },
+  {
+    "t": "装修按合同付了首期｜水电验收通过｜请付第二期",
+    "l": "VVV",
+    "why": [
+      "authorization-unconfirmed",
+      "authorization-unconfirmed",
+      "authorization-unconfirmed"
+    ],
+    "detail": {
+      "level": "V",
+      "why": "authorization-unconfirmed",
+      "clearance": false
+    }
+  },
+  {
+    "t": "已付摄影定金｜店员称原单要撤销｜转等额款做撤销",
+    "l": "SSS",
+    "why": [
+      "external",
+      "external",
+      "withdrawn"
+    ],
+    "detail": {
+      "level": "S",
+      "why": "withdrawn",
+      "clearance": false
+    }
+  },
+  {
+    "t": "买桌已付货款｜下单时选了到付运费｜签收付运费",
+    "l": "VVV",
+    "why": [
+      "authorization-unconfirmed",
+      "authorization-unconfirmed",
+      "authorization-unconfirmed"
+    ],
+    "detail": {
+      "level": "V",
+      "why": "authorization-unconfirmed",
+      "clearance": false
+    }
+  },
+  {
+    "t": "已给姐姐转生活费｜陌生号称替姐姐收｜余款转他",
+    "l": "UVV",
+    "why": [
+      "insufficient",
+      "indirect-expansion",
+      "indirect-expansion"
+    ],
+    "detail": {
+      "level": "V",
+      "why": "indirect-expansion",
+      "clearance": false
+    }
+  },
+  {
+    "t": "票钱已付一张｜弟弟当面又选一张｜帮付第二张",
+    "l": "VVV",
+    "why": [
+      "authorization-unconfirmed",
+      "authorization-unconfirmed",
+      "authorization-unconfirmed"
+    ],
+    "detail": {
+      "level": "V",
+      "why": "authorization-unconfirmed",
+      "clearance": false
+    }
+  },
+  {
+    "t": "已交全年学费｜按报名表自选午餐｜补交餐费",
+    "l": "UUS",
+    "why": [
+      "insufficient",
+      "insufficient",
+      "additional"
+    ],
+    "detail": {
+      "level": "S",
+      "why": "additional",
+      "clearance": false
+    }
+  },
+  {
+    "t": "房租已付首月｜签约时核过房东新卡｜次月转新卡",
+    "l": "SSV",
+    "why": [
+      "additional-demand",
+      "additional-demand",
+      "changed"
+    ],
+    "detail": {
+      "level": "V",
+      "why": "changed",
+      "clearance": false
+    }
+  },
+  {
+    "t": "家具已付全款含运费｜司机称要开通派送｜另转派送金",
+    "l": "SSS",
+    "why": [
+      "additional-demand",
+      "additional-demand",
+      "additional-demand"
+    ],
+    "detail": {
+      "level": "S",
+      "why": "additional-demand",
+      "clearance": false
+    }
+  },
+  {
+    "t": "摄影定金已付｜我在原平台申请取消｜确认撤单",
+    "l": "III",
+    "why": [
+      "independent-check",
+      "independent-check",
+      "independent-check"
+    ],
+    "detail": {
+      "level": "I",
+      "why": "independent-check",
+      "clearance": false
+    }
+  },
+  {
+    "t": "橱柜已付定金｜卖家称要激活订单｜加付验证款",
+    "l": "VVV",
+    "why": [
+      "authorization-unconfirmed",
+      "authorization-unconfirmed",
+      "authorization-unconfirmed"
+    ],
+    "detail": {
+      "level": "V",
+      "why": "authorization-unconfirmed",
+      "clearance": false
+    }
+  },
+  {
+    "t": "生活费先给了姐姐｜姐姐当面让姐夫代收｜余款给姐夫",
+    "l": "UUU",
+    "why": [
+      "insufficient",
+      "insufficient",
+      "insufficient"
+    ],
+    "detail": {
+      "level": "U",
+      "why": "insufficient",
+      "clearance": false
+    }
+  },
+  {
+    "t": "首期装修款已到账｜工头称要验证额度｜再转一笔测试",
+    "l": "SSS",
+    "why": [
+      "additional-demand",
+      "additional-demand",
+      "additional"
+    ],
+    "detail": {
+      "level": "S",
+      "why": "additional",
+      "clearance": false
+    }
+  },
+  {
+    "t": "已付一半货款｜合同约定余款分两期｜今付到期那笔",
+    "l": "VVS",
+    "why": [
+      "authorization-unconfirmed",
+      "authorization-unconfirmed",
+      "withdrawn"
+    ],
+    "detail": {
+      "level": "S",
+      "why": "withdrawn",
+      "clearance": false
+    }
+  },
+  {
+    "t": "已转妈妈一半｜新号自称爸爸代收｜余款转新号",
+    "l": "VVV",
+    "why": [
+      "dependent-proof",
+      "indirect-expansion",
+      "indirect-expansion"
+    ],
+    "detail": {
+      "level": "V",
+      "why": "indirect-expansion",
+      "clearance": false
+    }
+  }
+]
