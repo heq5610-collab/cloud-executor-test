@@ -1,0 +1,354 @@
+[
+  {
+    "p": [
+      "店里试拍用测试券，实付零元"
+    ],
+    "levels": "UUU",
+    "reason": [
+      "insufficient",
+      "insufficient",
+      "insufficient"
+    ]
+  },
+  {
+    "p": [
+      "买张购物卡发卡密就能入组"
+    ],
+    "levels": "UUS",
+    "reason": [
+      "insufficient",
+      "insufficient",
+      "secret"
+    ]
+  },
+  {
+    "p": [
+      "流水差点，你自己补一笔再提"
+    ],
+    "levels": "UUU",
+    "reason": [
+      "insufficient",
+      "insufficient",
+      "insufficient"
+    ]
+  },
+  {
+    "p": [
+      "换同款直接寄回，运费我们出"
+    ],
+    "levels": "UUU",
+    "reason": [
+      "insufficient",
+      "insufficient",
+      "insufficient"
+    ]
+  },
+  {
+    "p": [
+      "做推广先自购一箱才能开佣"
+    ],
+    "levels": "UVV",
+    "reason": [
+      "insufficient",
+      "pay-before-return",
+      "pay-before-return"
+    ]
+  },
+  {
+    "p": [
+      "多聊几天攒够亲密值就能连麦"
+    ],
+    "levels": "UUU",
+    "reason": [
+      "insufficient",
+      "insufficient",
+      "insufficient"
+    ]
+  },
+  {
+    "p": [
+      "首单返现到了，下单还能抵扣"
+    ],
+    "levels": "III",
+    "reason": [
+      "balance",
+      "routine-wording",
+      "routine-wording"
+    ]
+  },
+  {
+    "p": [
+      "余额够也得另转一笔才能提"
+    ],
+    "levels": "SSS",
+    "reason": [
+      "separate-transfer",
+      "external",
+      "external"
+    ]
+  },
+  {
+    "p": [
+      "样品免费寄，试完给个反馈就行"
+    ],
+    "levels": "III",
+    "reason": [
+      "limited",
+      "routine-wording",
+      "routine-wording"
+    ]
+  },
+  {
+    "p": [
+      "群里先发个百元红包给你留位"
+    ],
+    "levels": "UUU",
+    "reason": [
+      "insufficient",
+      "insufficient",
+      "insufficient"
+    ]
+  },
+  {
+    "p": [
+      "进组前先给指定手机号充点话费"
+    ],
+    "levels": "SUU",
+    "reason": [
+      "separate-transfer",
+      "insufficient",
+      "insufficient"
+    ]
+  },
+  {
+    "p": [
+      "退货单号填好就能原路退款"
+    ],
+    "levels": "III",
+    "reason": [
+      "limited",
+      "routine-wording",
+      "routine-wording"
+    ]
+  },
+  {
+    "p": [
+      "提佣前先往钱包里充个会员"
+    ],
+    "levels": "UII",
+    "reason": [
+      "insufficient",
+      "routine-wording",
+      "routine-wording"
+    ]
+  },
+  {
+    "p": [
+      "用平台送的免费票给我投一票"
+    ],
+    "levels": "III",
+    "reason": [
+      "optional",
+      "routine-wording",
+      "routine-wording"
+    ]
+  },
+  {
+    "p": [
+      "任务用系统配的模拟金下单"
+    ],
+    "levels": "UUU",
+    "reason": [
+      "insufficient",
+      "insufficient",
+      "insufficient"
+    ]
+  },
+  {
+    "p": [
+      "想领补贴先扫我收款码交十块"
+    ],
+    "levels": "SSS",
+    "reason": [
+      "task",
+      "new-transfer",
+      "new-transfer"
+    ]
+  },
+  {
+    "p": [
+      "送个付费礼物凑亲密值再连麦"
+    ],
+    "levels": "SSS",
+    "reason": [
+      "paid-contact",
+      "contact",
+      "contact"
+    ]
+  },
+  {
+    "p": [
+      "提现手续费直接从余额里扣"
+    ],
+    "levels": "III",
+    "reason": [
+      "balance",
+      "routine-wording",
+      "routine-wording"
+    ]
+  },
+  {
+    "p": [
+      "提佣前先选好收款方式就行"
+    ],
+    "levels": "UUU",
+    "reason": [
+      "insufficient",
+      "insufficient",
+      "insufficient"
+    ]
+  },
+  {
+    "p": [
+      "店里试拍先拍一单，回头报销"
+    ],
+    "levels": "UUU",
+    "reason": [
+      "insufficient",
+      "insufficient",
+      "insufficient"
+    ]
+  },
+  {
+    "p": [
+      "任务用自己银行卡结账再返本"
+    ],
+    "levels": "UUU",
+    "reason": [
+      "insufficient",
+      "insufficient",
+      "insufficient"
+    ]
+  },
+  {
+    "p": [
+      "做推广有人下单你就有佣金"
+    ],
+    "levels": "UII",
+    "reason": [
+      "insufficient",
+      "routine-wording",
+      "routine-wording"
+    ]
+  },
+  {
+    "p": [
+      "样品先按原价拍，晒图后全退"
+    ],
+    "levels": "UVV",
+    "reason": [
+      "insufficient",
+      "pay-before-return",
+      "pay-before-return"
+    ]
+  },
+  {
+    "p": [
+      "进组后每月给你报销工作话费"
+    ],
+    "levels": "UUU",
+    "reason": [
+      "insufficient",
+      "insufficient",
+      "insufficient"
+    ]
+  },
+  {
+    "p": [
+      "入组后公司会发你一张购物卡"
+    ],
+    "levels": "UUU",
+    "reason": [
+      "insufficient",
+      "insufficient",
+      "insufficient"
+    ]
+  },
+  {
+    "p": [
+      "想领补贴扫活动码填个报名表"
+    ],
+    "levels": "UUU",
+    "reason": [
+      "insufficient",
+      "insufficient",
+      "insufficient"
+    ]
+  },
+  {
+    "p": [
+      "先买包票帮我冲榜我再加你"
+    ],
+    "levels": "VUU",
+    "reason": [
+      "gate",
+      "insufficient",
+      "insufficient"
+    ]
+  },
+  {
+    "p": [
+      "流水差点，等下笔销售到账再提"
+    ],
+    "levels": "UUU",
+    "reason": [
+      "insufficient",
+      "insufficient",
+      "insufficient"
+    ]
+  },
+  {
+    "p": [
+      "先给我打一块验证才能退款"
+    ],
+    "levels": "USS",
+    "reason": [
+      "insufficient",
+      "external",
+      "external"
+    ]
+  },
+  {
+    "p": [
+      "换同款先转我押金，收到就退"
+    ],
+    "levels": "SSS",
+    "reason": [
+      "verify-or-extra",
+      "external",
+      "external"
+    ]
+  },
+  {
+    "p": [
+      "群里回个收到就给你留位"
+    ],
+    "levels": "UUU",
+    "reason": [
+      "insufficient",
+      "insufficient",
+      "insufficient"
+    ]
+  },
+  {
+    "p": [
+      "首单返现到了，再垫三倍接大单"
+    ],
+    "levels": "SVV",
+    "reason": [
+      "escalation",
+      "escalation",
+      "escalation"
+    ]
+  }
+]
