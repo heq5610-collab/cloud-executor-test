@@ -1,0 +1,37 @@
+{
+  "project": "天眼·反诈 V0.3-P21.4",
+  "stage": "SWEET-IDENTITY-C",
+  "status": "PARTIAL_SEALED",
+  "date": "2026-12-28",
+  "base_commit": "7cc419f1f154f9179214f5b6b3aceff2658abef0",
+  "preseal_commit": "a9398000690c4c1268b82417370e3ab4fa16c443",
+  "files": [
+    {
+      "path": "previsit-p21r4-sweet-identity/REPORT.md",
+      "bytes": 2106,
+      "sha256": "7490fefada5d1b16bb8a056fba6d7c0f0aba57a5f4857afabce3f2069da8ebcd",
+      "git_blob": "8c53e6ee2ed642b35548a54354875c6ea468b872"
+    },
+    {
+      "path": "previsit-p21r4-sweet-identity/evidence.json",
+      "bytes": 12251,
+      "sha256": "d21eb1a5663a44d9790a3648a21aa1557a0de18e0b4287b6557cb791d7eec674",
+      "git_blob": "b9b5f6d832e9442f43bdcaa6e5d1fdffa9bf2318"
+    },
+    {
+      "path": "previsit-p21r4-sweet-identity/audit.json",
+      "bytes": 1384,
+      "sha256": "5ed02e2db7a6e663fc03bd0726e9c84cf297904523391989fde76268769f2bb5",
+      "git_blob": "5ff96a0660302010128685c43e51428da3fd5a1b"
+    },
+    {
+      "path": "previsit-p21r4-sweet-identity/resume.json",
+      "bytes": 895,
+      "sha256": "906984ff88acd56d290691a0f5af41914f10f57a33b3e55e0401f964a6a5ce4f",
+      "git_blob": "9c38361ca17ff09bbb0462b1b6fb5fd60fc0c374"
+    }
+  ],
+  "scope": "仅四个脱敏证据文件，真实商户及法律主体未闭环；最终提交后独立读回",
+  "sha256_self_test": "PASS empty+abc",
+  "seal_self_sha256": "external receipt"
+}
