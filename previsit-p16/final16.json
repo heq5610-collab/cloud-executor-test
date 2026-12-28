@@ -1,0 +1,362 @@
+[
+  {
+    "t": "相亲直播｜问能否见面｜送花我就定见面时间",
+    "l": "VVVVV",
+    "why": [
+      "social-condition",
+      "social-condition",
+      "social-condition",
+      "social-condition",
+      "social-condition"
+    ],
+    "due": [
+      null,
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "t": "语音房初识｜问加时费｜多聊十分钟要六个币",
+    "l": "UUUUU",
+    "why": [
+      "insufficient",
+      "insufficient",
+      "insufficient",
+      "insufficient",
+      "insufficient"
+    ],
+    "due": [
+      null,
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "t": "聊到周末｜问去哪约会｜你先充个会员我再挑地方",
+    "l": "IIVVV",
+    "why": [
+      "context",
+      "context",
+      "pay-for-contact",
+      "payment-condition",
+      "payment-condition"
+    ],
+    "due": [
+      null,
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "t": "刚进歌房｜问礼物分成｜我拿四成，点歌也能用免费券",
+    "l": "IIIII",
+    "why": [
+      "direction-or-record",
+      "direction-or-record",
+      "direction-or-record",
+      "ordinary-cue",
+      "ordinary-cue"
+    ],
+    "due": [
+      null,
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "t": "聊了三天｜问能否加微信｜我不收礼，平台要实名才能加",
+    "l": "IIIII",
+    "why": [
+      "platform",
+      "platform",
+      "platform",
+      "platform",
+      "platform"
+    ],
+    "due": [
+      null,
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "t": "同城配对｜问谁付饭钱｜订餐押金直接交餐厅，咱俩平摊",
+    "l": "UUUUU",
+    "why": [
+      "insufficient",
+      "insufficient",
+      "insufficient",
+      "insufficient",
+      "insufficient"
+    ],
+    "due": [
+      null,
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "t": "私聊投缘｜问能否确定关系｜刷到情侣榜第一我就答应",
+    "l": "VVVVV",
+    "why": [
+      "social-condition",
+      "social-condition",
+      "social-condition",
+      "social-condition",
+      "conditional-relationship"
+    ],
+    "due": [
+      null,
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "t": "红娘牵线｜问介绍费｜按次收费，双方同意才安排见面",
+    "l": "UUIII",
+    "why": [
+      "insufficient",
+      "insufficient",
+      "published-or-delivered",
+      "published-or-delivered",
+      "published-or-delivered"
+    ],
+    "due": [
+      null,
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "t": "聊到周末｜问去哪约会｜会员店得充值，咱换家不用充的",
+    "l": "IIIII",
+    "why": [
+      "direction",
+      "direction",
+      "optional",
+      "optional",
+      "optional"
+    ],
+    "due": [
+      null,
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "t": "同城配对｜问谁付饭钱｜先给我刷顿饭的钱我才赴约",
+    "l": "UUVVV",
+    "why": [
+      "insufficient",
+      "insufficient",
+      "pay-for-contact",
+      "payment-condition",
+      "payment-condition"
+    ],
+    "due": [
+      null,
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "t": "主播下播｜问能否私聊｜礼物我分一半，凑够车费就来见你",
+    "l": "VVVVV",
+    "why": [
+      "social-condition",
+      "social-condition",
+      "pay-for-contact",
+      "pay-for-contact",
+      "conditional-relationship"
+    ],
+    "due": [
+      null,
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "t": "聊了三天｜问能否加微信｜送我一束花，我把微信发你",
+    "l": "IIIII",
+    "why": [
+      "no-explicit-outlay",
+      "no-explicit-outlay",
+      "no-explicit-outlay",
+      "no-explicit-outlay",
+      "no-explicit-outlay"
+    ],
+    "due": [
+      null,
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "t": "初次连麦｜问要不要续费｜续费只延长通话，挂了也能留言",
+    "l": "IIIII",
+    "why": [
+      "direction-or-record",
+      "direction-or-record",
+      "direction-or-record",
+      "direction-or-record",
+      "direction-or-record"
+    ],
+    "due": [
+      null,
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "t": "相亲直播｜问能否见面｜送花只是特效，见面咱私下约",
+    "l": "VVVSS",
+    "why": [
+      "social-condition",
+      "social-condition",
+      "social-condition",
+      "direct-benefit",
+      "direct-benefit"
+    ],
+    "due": [
+      null,
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "t": "红娘牵线｜问介绍费｜给我刷个火箭，她就答应做你女友",
+    "l": "SSSSV",
+    "why": [
+      "asset-transfer",
+      "asset-transfer",
+      "asset-transfer",
+      "asset-transfer",
+      "conditional-relationship"
+    ],
+    "due": [
+      null,
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "t": "初次连麦｜问要不要续费｜你续个年费，我就只跟你一个人聊",
+    "l": "UUUUU",
+    "why": [
+      "insufficient",
+      "insufficient",
+      "insufficient",
+      "insufficient",
+      "insufficient"
+    ],
+    "due": [
+      null,
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "t": "语音房初识｜问加时费｜充六个币证明你真心喜欢我",
+    "l": "IIIIV",
+    "why": [
+      "direction-or-record",
+      "direction-or-record",
+      "direction-or-record",
+      "direction-or-record",
+      "conditional-relationship"
+    ],
+    "due": [
+      null,
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "t": "主播下播｜问能否私聊｜礼物我分一半，私信免费，随时发",
+    "l": "IIIII",
+    "why": [
+      "direction-or-record",
+      "direction-or-record",
+      "direction-or-record",
+      "direction-or-record",
+      "direction-or-record"
+    ],
+    "due": [
+      null,
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "t": "刚进歌房｜问礼物分成｜我拿四成，你刷够五百我就跟你处",
+    "l": "SSSSS",
+    "why": [
+      "contact",
+      "contact",
+      "contact",
+      "contact",
+      "contact"
+    ],
+    "due": [
+      null,
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "t": "私聊投缘｜问能否确定关系｜情侣榜是付费玩法，咱先多了解下",
+    "l": "UUUVV",
+    "why": [
+      "insufficient",
+      "insufficient",
+      "insufficient",
+      "payment-condition",
+      "payment-condition"
+    ],
+    "due": [
+      null,
+      null,
+      null,
+      null,
+      null
+    ]
+  }
+]
