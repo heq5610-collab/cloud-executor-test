@@ -1,0 +1,33 @@
+{
+  "stage": "P21.4",
+  "status": "PARTIAL_RESEARCH_ONLY",
+  "branch": "research/previsit-p21r4-20261228",
+  "base": "1d664c5299f3b98d701a864a5b30080578dba65d",
+  "r2Candidate": "4d9809b7f3972d57cc406e3594635af47c55cb73",
+  "readFirst": [
+    "REPORT214.md",
+    "audit214.json",
+    "evidence214.json",
+    "seal214.json",
+    "text-r1-blind-results214.json",
+    "r2-regression214.json"
+  ],
+  "doNotRepeat": [
+    "P21.3 verified 15/15",
+    "initial 61 event structured blind",
+    "original raw blind",
+    "R1 fresh raw blind",
+    "R1 3 known failures regression",
+    "R2 4 known failures regression",
+    "old complaints"
+  ],
+  "nextGates": [
+    "No upstream upgrade. R2 independent unseen genuine deidentified multi-turn chats and normal payment cases first; if raw material unavailable preserve UNKNOWN.",
+    "Separate transaction reference and receipt claim roles; multiple candidate order unresolved; not infer actual merchant from third person name.",
+    "Test source/recipient mapping and OCR only where actual authorized screenshot/recording accessible; do not persist private material on public GitHub.",
+    "Incremental Sweet actual merchant evidence only; need official merchant display, refund details, contractual counterparty evidence; never contact suspects."
+  ],
+  "noP22": true,
+  "noProductionChanges": true,
+  "noCost": true
+}
