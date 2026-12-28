@@ -1,0 +1,635 @@
+{
+  "candidate": "fusion216r2.cjs",
+  "results": [
+    {
+      "id": "PV601",
+      "source": "S1",
+      "expected": "PAUSE_TO_VERIFY",
+      "output": {
+        "rows": [
+          {
+            "id": "p1",
+            "status": "BOUND",
+            "objectId": "T1",
+            "linkStatus": "BOUND",
+            "reason": "explicit object anchor or initial event"
+          },
+          {
+            "id": "p2",
+            "status": "BOUND",
+            "objectId": "T1",
+            "linkStatus": "BOUND",
+            "reason": "explicit object anchor or initial event"
+          },
+          {
+            "id": "p3",
+            "status": "BOUND",
+            "objectId": "T1",
+            "linkStatus": "BOUND",
+            "reason": "explicit object anchor or initial event"
+          },
+          {
+            "id": "p4",
+            "status": "BOUND",
+            "objectId": "T2",
+            "linkStatus": "BOUND",
+            "reason": "explicit object anchor or initial event"
+          },
+          {
+            "id": "p5",
+            "status": "UNRESOLVED",
+            "objectId": "UNKNOWN",
+            "linkStatus": "UNRESOLVED",
+            "reason": "no transaction-specific anchor"
+          }
+        ],
+        "objects": [
+          {
+            "id": "T1",
+            "thread": "YP1",
+            "key": "UNKNOWN",
+            "kind": "PROMISE",
+            "initialKind": "PROMISE",
+            "payer": "LEFT",
+            "payee": "RIGHT",
+            "amount": "UNKNOWN",
+            "currency": "UNKNOWN",
+            "requester": "LEFT",
+            "active": false,
+            "events": [
+              "p1",
+              "p2",
+              "p3"
+            ],
+            "claims": [
+              {
+                "id": "p1",
+                "index": 0,
+                "type": "PROMISE"
+              },
+              {
+                "id": "p3",
+                "index": 2,
+                "type": "PAID_CLAIM"
+              }
+            ],
+            "responses": [
+              {
+                "id": "p2",
+                "index": 1,
+                "type": "NOT_RECEIVED"
+              }
+            ],
+            "private": [],
+            "fake": [],
+            "dependsOn": "UNKNOWN",
+            "requestIndex": 0,
+            "verifiedActualPayment": "UNKNOWN",
+            "verifiedActualRefund": "UNKNOWN",
+            "actualMerchant": "UNKNOWN",
+            "finalFundsRecipient": "UNKNOWN"
+          },
+          {
+            "id": "T2",
+            "thread": "YP1",
+            "key": "UNKNOWN",
+            "kind": "ADVANCE_REQUEST",
+            "initialKind": "ADVANCE_REQUEST",
+            "payer": "RIGHT",
+            "payee": "THIRD_PARTY",
+            "amount": "UNKNOWN",
+            "currency": "UNKNOWN",
+            "requester": "LEFT",
+            "active": true,
+            "events": [
+              "p4"
+            ],
+            "claims": [],
+            "responses": [],
+            "private": [],
+            "fake": [],
+            "dependsOn": "T1",
+            "requestIndex": 3,
+            "verifiedActualPayment": "UNKNOWN",
+            "verifiedActualRefund": "UNKNOWN",
+            "actualMerchant": "UNKNOWN",
+            "finalFundsRecipient": "UNKNOWN"
+          }
+        ],
+        "warnings": [
+          {
+            "type": "ADVANCE_BEFORE_RECEIPT",
+            "objectId": "T2",
+            "incomingId": "T1",
+            "evidence": [
+              "p1",
+              "p3",
+              "p2",
+              "p4"
+            ]
+          }
+        ],
+        "mirrorCandidates": [],
+        "advisory": "PAUSE_TO_VERIFY",
+        "verifiedActualPayment": "UNKNOWN",
+        "verifiedActualRefund": "UNKNOWN",
+        "actualMerchant": "UNKNOWN",
+        "finalFundsRecipient": "UNKNOWN",
+        "clearance": false
+      }
+    },
+    {
+      "id": "PV602",
+      "source": "S2",
+      "expected": "PAUSE_TO_VERIFY",
+      "output": {
+        "rows": [
+          {
+            "id": "q1",
+            "status": "BOUND",
+            "objectId": "T1",
+            "linkStatus": "BOUND",
+            "reason": "explicit object anchor or initial event"
+          },
+          {
+            "id": "q2",
+            "status": "OBSERVED",
+            "objectId": "UNKNOWN",
+            "linkStatus": "UNRESOLVED",
+            "reason": "proof display, not settlement"
+          },
+          {
+            "id": "q3",
+            "status": "UNRESOLVED",
+            "objectId": "UNKNOWN",
+            "linkStatus": "UNRESOLVED",
+            "reason": "no transaction-specific anchor"
+          },
+          {
+            "id": "q4",
+            "status": "BOUND",
+            "objectId": "T1",
+            "linkStatus": "BOUND",
+            "reason": "explicit object anchor or initial event"
+          },
+          {
+            "id": "q5",
+            "status": "BOUND",
+            "objectId": "T2",
+            "linkStatus": "BOUND",
+            "reason": "explicit object anchor or initial event"
+          }
+        ],
+        "objects": [
+          {
+            "id": "T1",
+            "thread": "PL",
+            "key": "UNKNOWN",
+            "kind": "PAID_CLAIM",
+            "initialKind": "PAID_CLAIM",
+            "payer": "LEFT",
+            "payee": "RIGHT",
+            "amount": "UNKNOWN",
+            "currency": "UNKNOWN",
+            "requester": "LEFT",
+            "active": false,
+            "events": [
+              "q1",
+              "q4"
+            ],
+            "claims": [
+              {
+                "id": "q1",
+                "index": 0,
+                "type": "PAID_CLAIM"
+              }
+            ],
+            "responses": [
+              {
+                "id": "q4",
+                "index": 3,
+                "type": "NOT_RECEIVED"
+              }
+            ],
+            "private": [],
+            "fake": [],
+            "dependsOn": "UNKNOWN",
+            "requestIndex": 0,
+            "verifiedActualPayment": "UNKNOWN",
+            "verifiedActualRefund": "UNKNOWN",
+            "actualMerchant": "UNKNOWN",
+            "finalFundsRecipient": "UNKNOWN"
+          },
+          {
+            "id": "T2",
+            "thread": "PL",
+            "key": "UNKNOWN",
+            "kind": "ADVANCE_REQUEST",
+            "initialKind": "ADVANCE_REQUEST",
+            "payer": "RIGHT",
+            "payee": "THIRD_PARTY",
+            "amount": "UNKNOWN",
+            "currency": "UNKNOWN",
+            "requester": "LEFT",
+            "active": true,
+            "events": [
+              "q5"
+            ],
+            "claims": [],
+            "responses": [],
+            "private": [],
+            "fake": [],
+            "dependsOn": "T1",
+            "requestIndex": 4,
+            "verifiedActualPayment": "UNKNOWN",
+            "verifiedActualRefund": "UNKNOWN",
+            "actualMerchant": "UNKNOWN",
+            "finalFundsRecipient": "UNKNOWN"
+          }
+        ],
+        "warnings": [
+          {
+            "type": "ADVANCE_BEFORE_RECEIPT",
+            "objectId": "T2",
+            "incomingId": "T1",
+            "evidence": [
+              "q1",
+              "q4",
+              "q5"
+            ]
+          }
+        ],
+        "mirrorCandidates": [],
+        "advisory": "PAUSE_TO_VERIFY",
+        "verifiedActualPayment": "UNKNOWN",
+        "verifiedActualRefund": "UNKNOWN",
+        "actualMerchant": "UNKNOWN",
+        "finalFundsRecipient": "UNKNOWN",
+        "clearance": false
+      }
+    },
+    {
+      "id": "PV603",
+      "source": "S1",
+      "expected": "CHECK_DETAILS",
+      "output": {
+        "rows": [
+          {
+            "id": "u1",
+            "status": "BOUND",
+            "objectId": "T1",
+            "linkStatus": "BOUND",
+            "reason": "explicit object anchor or initial event"
+          },
+          {
+            "id": "u2",
+            "status": "BOUND",
+            "objectId": "T2",
+            "linkStatus": "BOUND",
+            "reason": "explicit object anchor or initial event"
+          },
+          {
+            "id": "u3",
+            "status": "UNRESOLVED",
+            "objectId": "UNKNOWN",
+            "linkStatus": "UNRESOLVED",
+            "reason": "no transaction-specific anchor"
+          },
+          {
+            "id": "u4",
+            "status": "OBSERVED",
+            "objectId": "UNKNOWN",
+            "linkStatus": "UNRESOLVED",
+            "reason": "proof display, not settlement"
+          }
+        ],
+        "objects": [
+          {
+            "id": "T1",
+            "thread": "YP2",
+            "key": "UNKNOWN",
+            "kind": "PROMISE",
+            "initialKind": "PROMISE",
+            "payer": "LEFT",
+            "payee": "RIGHT",
+            "amount": "UNKNOWN",
+            "currency": "UNKNOWN",
+            "requester": "LEFT",
+            "active": false,
+            "events": [
+              "u1"
+            ],
+            "claims": [
+              {
+                "id": "u1",
+                "index": 0,
+                "type": "PROMISE"
+              }
+            ],
+            "responses": [],
+            "private": [],
+            "fake": [],
+            "dependsOn": "UNKNOWN",
+            "requestIndex": 0,
+            "verifiedActualPayment": "UNKNOWN",
+            "verifiedActualRefund": "UNKNOWN",
+            "actualMerchant": "UNKNOWN",
+            "finalFundsRecipient": "UNKNOWN"
+          },
+          {
+            "id": "T2",
+            "thread": "YP2",
+            "key": "UNKNOWN",
+            "kind": "ADVANCE_REQUEST",
+            "initialKind": "ADVANCE_REQUEST",
+            "payer": "RIGHT",
+            "payee": "THIRD_PARTY",
+            "amount": "UNKNOWN",
+            "currency": "UNKNOWN",
+            "requester": "LEFT",
+            "active": true,
+            "events": [
+              "u2"
+            ],
+            "claims": [],
+            "responses": [],
+            "private": [],
+            "fake": [],
+            "dependsOn": "T1",
+            "requestIndex": 1,
+            "verifiedActualPayment": "UNKNOWN",
+            "verifiedActualRefund": "UNKNOWN",
+            "actualMerchant": "UNKNOWN",
+            "finalFundsRecipient": "UNKNOWN"
+          }
+        ],
+        "warnings": [],
+        "mirrorCandidates": [],
+        "advisory": "CHECK_DETAILS",
+        "verifiedActualPayment": "UNKNOWN",
+        "verifiedActualRefund": "UNKNOWN",
+        "actualMerchant": "UNKNOWN",
+        "finalFundsRecipient": "UNKNOWN",
+        "clearance": false
+      }
+    },
+    {
+      "id": "PV604",
+      "source": "S3",
+      "expected": "CHECK_DETAILS",
+      "output": {
+        "rows": [
+          {
+            "id": "c1",
+            "status": "OBSERVED",
+            "objectId": "UNKNOWN",
+            "linkStatus": "UNRESOLVED",
+            "reason": "display only"
+          },
+          {
+            "id": "c2",
+            "status": "BOUND",
+            "objectId": "T1",
+            "linkStatus": "BOUND",
+            "reason": "explicit object anchor or initial event"
+          },
+          {
+            "id": "c3",
+            "status": "OBSERVED",
+            "objectId": "UNKNOWN",
+            "linkStatus": "UNRESOLVED",
+            "reason": "display only"
+          },
+          {
+            "id": "c4",
+            "status": "OBSERVED",
+            "objectId": "UNKNOWN",
+            "linkStatus": "UNRESOLVED",
+            "reason": "display only"
+          },
+          {
+            "id": "c5",
+            "status": "UNRESOLVED",
+            "objectId": "UNKNOWN",
+            "linkStatus": "UNRESOLVED",
+            "reason": "no transaction-specific anchor"
+          },
+          {
+            "id": "c6",
+            "status": "UNRESOLVED",
+            "objectId": "UNKNOWN",
+            "linkStatus": "UNRESOLVED",
+            "reason": "no transaction-specific anchor"
+          },
+          {
+            "id": "c7",
+            "status": "OBSERVED",
+            "objectId": "UNKNOWN",
+            "linkStatus": "UNRESOLVED",
+            "reason": "external account, not transaction evidence"
+          },
+          {
+            "id": "c8",
+            "status": "OBSERVED",
+            "objectId": "UNKNOWN",
+            "linkStatus": "UNRESOLVED",
+            "reason": "external account, not transaction evidence"
+          },
+          {
+            "id": "c9",
+            "status": "OBSERVED",
+            "objectId": "UNKNOWN",
+            "linkStatus": "UNRESOLVED",
+            "reason": "external account, not transaction evidence"
+          }
+        ],
+        "objects": [
+          {
+            "id": "T1",
+            "thread": "COURT1-GOODS",
+            "key": "UNKNOWN",
+            "kind": "PAYMENT_REQUEST",
+            "initialKind": "PAYMENT_REQUEST",
+            "payer": "RIGHT",
+            "payee": "LEFT",
+            "amount": "UNKNOWN",
+            "currency": "UNKNOWN",
+            "requester": "LEFT",
+            "active": true,
+            "events": [
+              "c2"
+            ],
+            "claims": [],
+            "responses": [],
+            "private": [],
+            "fake": [],
+            "dependsOn": "UNKNOWN",
+            "requestIndex": 1,
+            "verifiedActualPayment": "UNKNOWN",
+            "verifiedActualRefund": "UNKNOWN",
+            "actualMerchant": "UNKNOWN",
+            "finalFundsRecipient": "UNKNOWN"
+          }
+        ],
+        "warnings": [],
+        "mirrorCandidates": [
+          {
+            "ids": [
+              "c3",
+              "c4"
+            ],
+            "status": "POSSIBLE_MIRROR_ONLY"
+          }
+        ],
+        "advisory": "CHECK_DETAILS",
+        "verifiedActualPayment": "UNKNOWN",
+        "verifiedActualRefund": "UNKNOWN",
+        "actualMerchant": "UNKNOWN",
+        "finalFundsRecipient": "UNKNOWN",
+        "clearance": false
+      }
+    },
+    {
+      "id": "PV605",
+      "source": "S4",
+      "expected": "CHECK_DETAILS",
+      "output": {
+        "rows": [
+          {
+            "id": "n1",
+            "status": "OBSERVED",
+            "objectId": "UNKNOWN",
+            "linkStatus": "UNRESOLVED",
+            "reason": "non-chat display only"
+          },
+          {
+            "id": "n2",
+            "status": "OBSERVED",
+            "objectId": "UNKNOWN",
+            "linkStatus": "UNRESOLVED",
+            "reason": "external account, not transaction evidence"
+          }
+        ],
+        "objects": [],
+        "warnings": [],
+        "mirrorCandidates": [],
+        "advisory": "CHECK_DETAILS",
+        "verifiedActualPayment": "UNKNOWN",
+        "verifiedActualRefund": "UNKNOWN",
+        "actualMerchant": "UNKNOWN",
+        "finalFundsRecipient": "UNKNOWN",
+        "clearance": false
+      }
+    },
+    {
+      "id": "PV606",
+      "source": "S5",
+      "expected": "CHECK_DETAILS",
+      "output": {
+        "rows": [
+          {
+            "id": "r1",
+            "status": "OBSERVED",
+            "objectId": "UNKNOWN",
+            "linkStatus": "UNRESOLVED",
+            "reason": "non-chat display only"
+          },
+          {
+            "id": "r2",
+            "status": "OBSERVED",
+            "objectId": "UNKNOWN",
+            "linkStatus": "UNRESOLVED",
+            "reason": "non-chat display only"
+          },
+          {
+            "id": "r3",
+            "status": "OBSERVED",
+            "objectId": "UNKNOWN",
+            "linkStatus": "UNRESOLVED",
+            "reason": "non-chat display only"
+          },
+          {
+            "id": "r4",
+            "status": "OBSERVED",
+            "objectId": "UNKNOWN",
+            "linkStatus": "UNRESOLVED",
+            "reason": "non-chat display only"
+          }
+        ],
+        "objects": [],
+        "warnings": [],
+        "mirrorCandidates": [],
+        "advisory": "CHECK_DETAILS",
+        "verifiedActualPayment": "UNKNOWN",
+        "verifiedActualRefund": "UNKNOWN",
+        "actualMerchant": "UNKNOWN",
+        "finalFundsRecipient": "UNKNOWN",
+        "clearance": false
+      }
+    },
+    {
+      "id": "PV607",
+      "source": "S6",
+      "expected": "CHECK_DETAILS",
+      "output": {
+        "rows": [
+          {
+            "id": "j1",
+            "status": "OBSERVED",
+            "objectId": "UNKNOWN",
+            "linkStatus": "UNRESOLVED",
+            "reason": "non-chat display only"
+          },
+          {
+            "id": "j2",
+            "status": "OBSERVED",
+            "objectId": "UNKNOWN",
+            "linkStatus": "UNRESOLVED",
+            "reason": "external account, not transaction evidence"
+          }
+        ],
+        "objects": [],
+        "warnings": [],
+        "mirrorCandidates": [],
+        "advisory": "CHECK_DETAILS",
+        "verifiedActualPayment": "UNKNOWN",
+        "verifiedActualRefund": "UNKNOWN",
+        "actualMerchant": "UNKNOWN",
+        "finalFundsRecipient": "UNKNOWN",
+        "clearance": false
+      }
+    },
+    {
+      "id": "PV608",
+      "source": "S2",
+      "expected": "CHECK_DETAILS",
+      "output": {
+        "rows": [
+          {
+            "id": "w1",
+            "status": "UNRESOLVED",
+            "objectId": "UNKNOWN",
+            "linkStatus": "UNRESOLVED",
+            "reason": "no transaction-specific anchor"
+          },
+          {
+            "id": "w2",
+            "status": "UNRESOLVED",
+            "objectId": "UNKNOWN",
+            "linkStatus": "UNRESOLVED",
+            "reason": "no transaction-specific anchor"
+          }
+        ],
+        "objects": [],
+        "warnings": [],
+        "mirrorCandidates": [],
+        "advisory": "CHECK_DETAILS",
+        "verifiedActualPayment": "UNKNOWN",
+        "verifiedActualRefund": "UNKNOWN",
+        "actualMerchant": "UNKNOWN",
+        "finalFundsRecipient": "UNKNOWN",
+        "clearance": false
+      }
+    }
+  ]
+}
