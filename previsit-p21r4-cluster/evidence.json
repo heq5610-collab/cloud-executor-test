@@ -1,0 +1,258 @@
+{
+  "project": "天眼·反诈 V0.3",
+  "stage": "P21.4-CLUSTER",
+  "date": "2026-12-29",
+  "base": "2b15235a1ebb12a5d08603df19004afbe9b55552",
+  "observed_counts": {
+    "2026-12-26": 4,
+    "2026-12-27": 3,
+    "2026-12-28": 4
+  },
+  "observed_source": "user observation; not verified as exact set",
+  "primary": [
+    {
+      "id": "17403764396",
+      "date": "2026-12-26",
+      "time": "23:56:14",
+      "amount": 1450,
+      "stage": "处理中",
+      "inherited": true,
+      "features": [
+        "gift_contact",
+        "meeting",
+        "unfulfilled",
+        "unused_balance",
+        "support_no_reply"
+      ],
+      "subject_claim": "宿迁齐悦网络科技有限公司",
+      "note": "原页显示分配商家。未取得退款凭证。",
+      "url": "https://tousu.sina.com.cn/complaint/view/17403764396",
+      "merchant": "UNKNOWN",
+      "refund": "UNKNOWN",
+      "person_transaction_identity": "UNKNOWN",
+      "source": "BLACKCAT_DETAIL"
+    },
+    {
+      "id": "17403771450",
+      "date": "2026-12-27",
+      "time": "13:34:45",
+      "amount": 3794,
+      "stage": "处理中",
+      "inherited": true,
+      "features": [
+        "gift_contact",
+        "meeting",
+        "relationship",
+        "unfulfilled"
+      ],
+      "note": "补充称12-27 01:19:24一笔3794；原正文37994与列款998×2+298+500+1000=3794冲突；不得叠加或推定单笔订单存在。",
+      "url": "https://tousu.sina.com.cn/complaint/view/17403771450",
+      "merchant": "UNKNOWN",
+      "refund": "UNKNOWN",
+      "person_transaction_identity": "UNKNOWN",
+      "source": "BLACKCAT_DETAIL"
+    },
+    {
+      "id": "17403774016",
+      "date": "2026-12-27",
+      "time": "15:54:39",
+      "amount": 747,
+      "stage": "处理中",
+      "inherited": false,
+      "features": [
+        "gift_contact",
+        "meeting",
+        "relationship",
+        "unfulfilled",
+        "virtual_item_refusal"
+      ],
+      "note": "原页元数据回读，正文来自搜索索引快照；拒退为投诉者陈述。",
+      "url": "https://tousu.sina.com.cn/complaint/view/17403774016",
+      "merchant": "UNKNOWN",
+      "refund": "UNKNOWN",
+      "person_transaction_identity": "UNKNOWN",
+      "source": "BLACKCAT_DETAIL"
+    },
+    {
+      "id": "17403777858",
+      "date": "2026-12-27",
+      "time": "21:10:47",
+      "amount": 1700,
+      "stage": "处理中",
+      "inherited": false,
+      "features": [
+        "gift_contact",
+        "meeting",
+        "relationship",
+        "unfulfilled",
+        "support_no_reply",
+        "payment_dispute_claim",
+        "12315_claim"
+      ],
+      "note": "12-28 10:11:04补充称发起微信订单投诉及12315投诉；无受理回执，无退款凭证。",
+      "url": "https://tousu.sina.com.cn/complaint/view/17403777858",
+      "merchant": "UNKNOWN",
+      "refund": "UNKNOWN",
+      "person_transaction_identity": "UNKNOWN",
+      "source": "BLACKCAT_DETAIL"
+    }
+  ],
+  "hints": [
+    {
+      "key": "L1",
+      "date": "2026-12-26",
+      "amount": 223,
+      "source": "BLACKCAT_LIST_SNAPSHOT",
+      "url": "https://tousu.sina.com.cn/?wm=4007%2C4007%2C4007%2C4007%2F%2F%2F%2F%3Fvt",
+      "subject_claim": "宿迁泽迈科技有限公司",
+      "features": [
+        "relationship",
+        "extra_payment",
+        "minor_claim"
+      ],
+      "note": "9+58+98+58=223；未成年人相关说法未核实；列表动态更新，编号未取得",
+      "id": null,
+      "stage": "UNKNOWN",
+      "merchant": "UNKNOWN",
+      "refund": "UNKNOWN"
+    },
+    {
+      "key": "L2",
+      "date": "2026-12-26",
+      "amount": 2000,
+      "source": "BLACKCAT_LIST_SNAPSHOT",
+      "url": "https://tousu.sina.com.cn/complaint/view/17403590380",
+      "subject_claim": "宿迁齐悦网络科技有限公司",
+      "features": [
+        "gift_contact",
+        "meeting",
+        "relationship",
+        "extra_payment",
+        "unfulfilled"
+      ],
+      "note": "该链接是搜索快照中承载其他投诉列表的页面，并非本投诉编号；不可用URL尾号作为该投诉ID",
+      "id": null,
+      "stage": "UNKNOWN",
+      "merchant": "UNKNOWN",
+      "refund": "UNKNOWN"
+    },
+    {
+      "key": "L3",
+      "date": "2026-12-26",
+      "amount": null,
+      "source": "BLACKCAT_LIST_SNAPSHOT",
+      "url": "https://tousu.sina.com.cn/?oid=rX8",
+      "features": [
+        "gift_contact",
+        "relationship",
+        "matchmaker",
+        "contact_obtained",
+        "no_reply"
+      ],
+      "note": "自述12-25发生、12-26投诉；链接是动态列表非详情；未保存任何姓名",
+      "id": null,
+      "stage": "UNKNOWN",
+      "merchant": "UNKNOWN",
+      "refund": "UNKNOWN"
+    },
+    {
+      "key": "U1",
+      "date": null,
+      "amount": 993,
+      "source": "USER_RELAY_BLACKCAT",
+      "features": [
+        "gift_contact",
+        "relationship",
+        "contact_obtained",
+        "complaint_rejection"
+      ],
+      "note": "平台已核查且因交换联系方式否认违规为转述；日期/编号/APP尚待原页确认",
+      "id": null,
+      "stage": "UNKNOWN",
+      "merchant": "UNKNOWN",
+      "refund": "UNKNOWN"
+    },
+    {
+      "key": "U2",
+      "date": "2026-12-28",
+      "date_kind": "reported_transaction_date",
+      "amount": 2669,
+      "source": "USER_RELAY_BLACKCAT",
+      "features": [
+        "matchmaker",
+        "no_extra_payment_promise",
+        "extra_payment",
+        "function_unlock"
+      ],
+      "note": "自述03:14至04:05；投诉发布日期、编号及平台需原页确认",
+      "id": null,
+      "stage": "UNKNOWN",
+      "merchant": "UNKNOWN",
+      "refund": "UNKNOWN"
+    },
+    {
+      "key": "U3",
+      "date": "2026-12-28",
+      "date_kind": "reported_complaint_date",
+      "time": "21:57:25",
+      "amount": 1931,
+      "source": "USER_RELAY_BLACKCAT",
+      "subject_claim": "宿迁齐悦网络科技有限公司",
+      "features": [
+        "gift_contact",
+        "relationship",
+        "contact_obtained",
+        "interaction_gap",
+        "virtual_item_refusal"
+      ],
+      "note": "明确自述甜丸；原始编号未取得，互动落差不单独构成欺诈",
+      "id": null,
+      "stage": "UNKNOWN",
+      "merchant": "UNKNOWN",
+      "refund": "UNKNOWN"
+    }
+  ],
+  "licenses": [
+    {
+      "subject": "宿迁齐悦网络科技有限公司",
+      "number": "苏B2-20240410",
+      "source": "OFFICIAL_DETAIL",
+      "date": "2025-05-26",
+      "url": "https://jsca.miit.gov.cn/ztzl/xzzfhxzcfdxyxxgs/shgs/xzxkgs/art/2025/art_2001839cc58445598e494e05452eeb35.html"
+    },
+    {
+      "subject": "宿迁时讯网络科技有限公司",
+      "number": "苏B2-20251534",
+      "source": "OFFICIAL_SEARCH_SNAPSHOT",
+      "date": "2025年第6批",
+      "url": "https://jsca.miit.gov.cn/ztzl/xzzfhxzcfdxyxxgs/shgs/xzxkgs/art/2025/art_fc173cc1a307438aa203701e3a46771e.html",
+      "note": "详情回读失败"
+    },
+    {
+      "subject": "宿迁泽迈科技有限公司",
+      "number": "苏B2-20261720",
+      "source": "OFFICIAL_DETAIL",
+      "date": "2026-07-01",
+      "url": "https://jsca.miit.gov.cn/ztzl/xzzfhxzcfdxyxxgs/shgs/xzxkgs/art/2026/art_98e8945d02f24df1900e6969e0bdbf27.html",
+      "note": "序203，互联网信息服务，全国"
+    }
+  ],
+  "merchant_profile": {
+    "url": "https://tousu.sina.com.cn/company/view/?couid=1005231",
+    "note": "黑猫商家主页显示甜丸APP及动态占位符；无法读取投诉总数；非实体收款证明"
+  },
+  "law": {
+    "url": "https://www.samr.gov.cn/zw/zfxxgk/fdzdgknr/bgt/art/2024/art_0aea188276a44f0baf940ab95ee00e0a.html",
+    "note": "消保法实施条例12、13、17条承诺、经营主体披露、格式条款；14条直播营销适用视业务角色；不直接认定违法"
+  },
+  "limitations": [
+    "独立消费者数、交易重叠、真实资金损失、收款和提成未知",
+    "投诉状态不是实际退款或监管受理",
+    "11条目标集合未确认；线索不自动认定为对应缺失记录",
+    "未复制原投诉全文或私人截图"
+  ],
+  "independent_search": {
+    "complaints": "4 matching detail IDs, 3 listing hints; source layer concordance; no true refund confirmations",
+    "commission": "Independent targeted searches returned no additional original receipts, merchants, commission contracts or regulator dispositions; older 12-02 lead excluded"
+  }
+}
