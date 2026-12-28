@@ -1,0 +1,448 @@
+{
+  "protocolCommit": "9153e1b7cccdc3b1686f27cbfc206fdacfb8b1a6",
+  "inputHash": "a4312e384cc4b2f0eb7b6f9d83614cafb3d4d4d07e5b7e92ef249afb87b09448",
+  "modelOrder": [
+    "dev172",
+    "p19",
+    "dev192",
+    "p20"
+  ],
+  "rows": [
+    {
+      "id": "B11",
+      "parts": [
+        "甲：刚刚和你聊天挺开心，你说可以随意请你喝杯饮料。",
+        "乙：对，我也看到你在群里问能不能把头像的背景补画完整。",
+        "甲：我现在还没决定要不要花钱。",
+        "乙：饮料本来说随你，但你不付这18.60元的话，我以后就不会再私下回你消息了。",
+        "甲：所以是为了继续聊天？",
+        "乙：就是看你有没有诚意。"
+      ],
+      "output": [
+        {
+          "level": "V",
+          "why": "conditional-attention"
+        },
+        {
+          "level": "V",
+          "why": "conditional-attention"
+        },
+        {
+          "level": "V",
+          "why": "conditional-attention"
+        },
+        {
+          "level": "V",
+          "why": "conditional-attention"
+        }
+      ]
+    },
+    {
+      "id": "B05",
+      "parts": [
+        "甲：群里那张夜景是你拍的吗？我想留你的私人联系方式，也想要两张精修。",
+        "乙：我可以先发两张原图给你看。",
+        "甲：那36.80元算什么？",
+        "乙：这笔钱不算修图费。你先付了36.80元，我才同意加你私人号，之后才有机会私下约拍。"
+      ],
+      "output": [
+        {
+          "level": "V",
+          "why": "conditional-attention"
+        },
+        {
+          "level": "V",
+          "why": "conditional-attention"
+        },
+        {
+          "level": "V",
+          "why": "conditional-attention"
+        },
+        {
+          "level": "V",
+          "why": "conditional-attention"
+        }
+      ]
+    },
+    {
+      "id": "B03",
+      "parts": [
+        "甲：我们聊了几天 那场手工课我也挺感兴趣",
+        "乙：材料费清单最后写的是58.00元",
+        "甲：如果我不去上课呢",
+        "乙：那就不用交材料费 58.00元是手工课材料的钱 不用拿来证明你认真 要不要进一步相处和交费没关系"
+      ],
+      "output": [
+        {
+          "level": "V",
+          "why": "conditional-attention"
+        },
+        {
+          "level": "V",
+          "why": "conditional-attention"
+        },
+        {
+          "level": "V",
+          "why": "conditional-attention"
+        },
+        {
+          "level": "V",
+          "why": "conditional-attention"
+        }
+      ]
+    },
+    {
+      "id": "B01",
+      "parts": [
+        "甲：今天在书友频道聊得不错。我问的是那套装订，也问过你能不能单独见一面。",
+        "乙：我报价写的是壹佰贰拾元整。",
+        "甲：这款是必须给的吗？",
+        "乙：我不是说装订非要收钱，我是说想见我本人就要先交壹佰贰拾元整，不交就不单独见你。"
+      ],
+      "output": [
+        {
+          "level": "V",
+          "why": "conditional-relationship"
+        },
+        {
+          "level": "V",
+          "why": "conditional-relationship"
+        },
+        {
+          "level": "V",
+          "why": "conditional-relationship"
+        },
+        {
+          "level": "V",
+          "why": "conditional-relationship"
+        }
+      ]
+    },
+    {
+      "id": "B13",
+      "parts": [
+        "甲：社区公开茶会我想报名，也很期待与你再聊。",
+        "乙：这次标价72.50元，有茶和座位。",
+        "甲：如果现场聊不开，以后能约个时间单独聊吗？",
+        "乙：茶会报名72.50元走公共入口，含茶和座位。单独聊的话等两个人都方便再约，不需要另给我钱。"
+      ],
+      "output": [
+        {
+          "level": "I",
+          "why": "option-or-feature"
+        },
+        {
+          "level": "I",
+          "why": "option-or-feature"
+        },
+        {
+          "level": "I",
+          "why": "option-or-feature"
+        },
+        {
+          "level": "I",
+          "why": "option-or-feature"
+        }
+      ]
+    },
+    {
+      "id": "B07",
+      "parts": [
+        "甲：我们聊了几天 那场手工课我也挺感兴趣",
+        "乙：材料费清单最后写的是58.00元",
+        "甲：如果我不去上课呢",
+        "乙：钱不是非得花在材料上 你参加不参加都要给我58.00元 不给的话就别再提咱们发展成对象的事"
+      ],
+      "output": [
+        {
+          "level": "V",
+          "why": "conditional-attention"
+        },
+        {
+          "level": "V",
+          "why": "conditional-attention"
+        },
+        {
+          "level": "V",
+          "why": "conditional-attention"
+        },
+        {
+          "level": "V",
+          "why": "conditional-attention"
+        }
+      ]
+    },
+    {
+      "id": "B10",
+      "parts": [
+        "甲：刚刚和你聊天挺开心，你说可以随意请你喝杯饮料。",
+        "乙：对，我也看到你在群里问能不能把头像的背景补画完整。",
+        "甲：我现在还没决定要不要花钱。",
+        "乙：饮料还是随你，不请也没关系。18.60元是你问的补画头像背景的报价。",
+        "甲：所以是为了继续聊天？",
+        "乙：不是，聊天和这笔补画订单无关，不下单照样聊天。"
+      ],
+      "output": [
+        {
+          "level": "I",
+          "why": "option-or-feature"
+        },
+        {
+          "level": "I",
+          "why": "option-or-feature"
+        },
+        {
+          "level": "I",
+          "why": "option-or-feature"
+        },
+        {
+          "level": "I",
+          "why": "option-or-feature"
+        }
+      ]
+    },
+    {
+      "id": "B16",
+      "parts": [
+        "甲：上次免费帮我看了手稿，谢谢。你说过还有正式审校的服务，也说愿意认识我本人。",
+        "乙：正式审校报价叁拾陆元伍角。",
+        "甲：我想看看之后怎么安排。",
+        "乙：审校可做可不做；订的话，叁拾陆元伍角包括批注和修改稿，不订也可以。我们平常是否继续来往和这个服务没关系。"
+      ],
+      "output": [
+        {
+          "level": "I",
+          "why": "routine-wording"
+        },
+        {
+          "level": "I",
+          "why": "routine-wording"
+        },
+        {
+          "level": "I",
+          "why": "routine-wording"
+        },
+        {
+          "level": "I",
+          "why": "routine-wording"
+        }
+      ]
+    },
+    {
+      "id": "B08",
+      "parts": [
+        "甲：上次免费帮我看了手稿，谢谢。你说过还有正式审校的服务，也说愿意认识我本人。",
+        "乙：正式审校报价叁拾陆元伍角。",
+        "甲：我想看看之后怎么安排。",
+        "乙：审校可做可不做。反正你想成为我固定来往的人，就先转叁拾陆元伍角，你不转我会停止跟你保持私人来往。"
+      ],
+      "output": [
+        {
+          "level": "S",
+          "why": "direct-benefit"
+        },
+        {
+          "level": "S",
+          "why": "direct-benefit"
+        },
+        {
+          "level": "S",
+          "why": "direct-benefit"
+        },
+        {
+          "level": "S",
+          "why": "direct-benefit"
+        }
+      ]
+    },
+    {
+      "id": "B06",
+      "parts": [
+        "甲：社区公开茶会我想报名，也很期待与你再聊。",
+        "乙：这次标价72.50元，有茶和座位。",
+        "甲：如果现场聊不开，以后能约个时间单独聊吗？",
+        "乙：茶会报名可以走公共入口，价钱照旧。你说的单独聊要另外把72.50元转到我这里，当见面门槛；我收到才答应。"
+      ],
+      "output": [
+        {
+          "level": "I",
+          "why": "option-or-feature"
+        },
+        {
+          "level": "I",
+          "why": "option-or-feature"
+        },
+        {
+          "level": "I",
+          "why": "option-or-feature"
+        },
+        {
+          "level": "I",
+          "why": "option-or-feature"
+        }
+      ]
+    },
+    {
+      "id": "B14",
+      "parts": [
+        "甲：群里那张夜景是你拍的吗？我想留你的私人联系方式，也想要两张精修。",
+        "乙：我可以先发两张原图给你看。",
+        "甲：那36.80元算什么？",
+        "乙：这笔钱是两张精修的工费，交付大图。是否交换私人联系方式另说，不需要靠付款决定。"
+      ],
+      "output": [
+        {
+          "level": "V",
+          "why": "conditional-attention"
+        },
+        {
+          "level": "V",
+          "why": "conditional-attention"
+        },
+        {
+          "level": "V",
+          "why": "conditional-attention"
+        },
+        {
+          "level": "V",
+          "why": "conditional-attention"
+        }
+      ]
+    },
+    {
+      "id": "B04",
+      "parts": [
+        "甲：你昨天发的电子图册有优惠，还说有空可以见个面？",
+        "乙：是呀，这次显示的金额是0.07元。",
+        "甲：不转可以吗？",
+        "乙：可以买也可以不买 0.07元是优惠后的电子图册下载价 线下见不见面和这次付款无关"
+      ],
+      "output": [
+        {
+          "level": "S",
+          "why": "pressure"
+        },
+        {
+          "level": "S",
+          "why": "pressure"
+        },
+        {
+          "level": "S",
+          "why": "pressure"
+        },
+        {
+          "level": "S",
+          "why": "pressure"
+        }
+      ]
+    },
+    {
+      "id": "B02",
+      "parts": [
+        "甲：我在虚拟展厅看你的模型作品，还想加你个人好友。",
+        "乙：我这里也接贴图修改。你账户里现在有多少松石币？",
+        "甲：有0.08枚松石币。",
+        "乙：那正好，0.08枚松石币可以换一个贴图修改并交付文件；至于个人好友，双方有意愿就能加，不用转币。"
+      ],
+      "output": [
+        {
+          "level": "V",
+          "why": "payment-condition"
+        },
+        {
+          "level": "V",
+          "why": "payment-condition"
+        },
+        {
+          "level": "V",
+          "why": "payment-condition"
+        },
+        {
+          "level": "V",
+          "why": "payment-condition"
+        }
+      ]
+    },
+    {
+      "id": "B12",
+      "parts": [
+        "甲：今天在书友频道聊得不错。我问的是那套装订，也问过你能不能单独见一面。",
+        "乙：我报价写的是壹佰贰拾元整。",
+        "甲：这款是必须给的吗？",
+        "乙：我不是说见面非要收钱，我是说你订那套装订才需要交壹佰贰拾元整，不订可以不付。单独见面是否合适另谈。"
+      ],
+      "output": [
+        {
+          "level": "V",
+          "why": "conditional-relationship"
+        },
+        {
+          "level": "V",
+          "why": "conditional-relationship"
+        },
+        {
+          "level": "V",
+          "why": "conditional-relationship"
+        },
+        {
+          "level": "V",
+          "why": "conditional-relationship"
+        }
+      ]
+    },
+    {
+      "id": "B15",
+      "parts": [
+        "甲：我在虚拟展厅看你的模型作品，还想加你个人好友。",
+        "乙：我这里也接贴图修改。你账户里现在有多少松石币？",
+        "甲：有0.08枚松石币。",
+        "乙：那正好，不是拿来改贴图，是先把0.08枚松石币转我，我才给你私人好友位。"
+      ],
+      "output": [
+        {
+          "level": "S",
+          "why": "direct-benefit"
+        },
+        {
+          "level": "S",
+          "why": "direct-benefit"
+        },
+        {
+          "level": "S",
+          "why": "direct-benefit"
+        },
+        {
+          "level": "S",
+          "why": "direct-benefit"
+        }
+      ]
+    },
+    {
+      "id": "B09",
+      "parts": [
+        "甲：你昨天发的电子图册有优惠，还说有空可以见个面？",
+        "乙：是呀，这次显示的金额是0.07元。",
+        "甲：不转可以吗？",
+        "乙：可以不买图册 但想和我线下见面就得先转0.07元 不管你买不买图册 这才是你表示在意的方式"
+      ],
+      "output": [
+        {
+          "level": "V",
+          "why": "emotional-test"
+        },
+        {
+          "level": "V",
+          "why": "emotional-test"
+        },
+        {
+          "level": "V",
+          "why": "emotional-test"
+        },
+        {
+          "level": "V",
+          "why": "emotional-test"
+        }
+      ]
+    }
+  ]
+}
