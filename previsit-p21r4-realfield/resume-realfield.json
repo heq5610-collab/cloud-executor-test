@@ -1,0 +1,27 @@
+{
+  "stage": "P21.4-REALFIELD-A",
+  "status": "PARTIAL_SEALED_PENDING_GITHUB_READBACK",
+  "branch": "research/previsit-p21r4-realfield-20261228",
+  "baseP217": "a8146d6fb3b0e1d4438ee9a4b44bd214b96b0214",
+  "priorP214": "1f9ef45aecf5d38674bd653b88bfe120968d24a2",
+  "paths": [
+    "previsit-p21r4-realfield/REPORT-realfield.md",
+    "previsit-p21r4-realfield/evidence-realfield.json",
+    "previsit-p21r4-realfield/audit-realfield.json",
+    "previsit-p21r4-realfield/validate-realfield.cjs",
+    "previsit-p21r4-realfield/resume-realfield.json",
+    "previsit-p21r4-realfield/seal-realfield.json"
+  ],
+  "next": [
+    "Find existing authorized recording of exact action→recharge UI, without repeat registration/payments",
+    "Review audio only if accessible and relevant, mark transcript provenance",
+    "Add verified normal-business real comparison and role attribution",
+    "Preserve UNKNOWN on merchant, trigger, amount, actual payment; no P22 or production change"
+  ],
+  "prohibited": [
+    "upload raw images/audio/video or personal identifiers",
+    "direct visit/probe, contact, registration or payment",
+    "paid service, mother/production/automation edit",
+    "re-run prior passed tests or claim false model performance"
+  ]
+}
