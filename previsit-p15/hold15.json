@@ -1,0 +1,222 @@
+[
+  {
+    "t": "总价两万五｜已付一万八｜再付七千",
+    "l": "VII",
+    "why": [
+      "escalation",
+      "balance",
+      "balance"
+    ],
+    "math": {
+      "cap": 2500000,
+      "used": 1800000,
+      "due": 700000,
+      "ask": 700000
+    }
+  },
+  {
+    "t": "代签授权至六月十日含当天｜今天十一日｜代签",
+    "l": "UUU",
+    "why": [
+      "insufficient",
+      "insufficient",
+      "insufficient"
+    ],
+    "math": null
+  },
+  {
+    "t": "验收须甲乙双方签字｜仅甲方签字｜放款",
+    "l": "UVV",
+    "why": [
+      "insufficient",
+      "signatures",
+      "signatures"
+    ],
+    "math": null
+  },
+  {
+    "t": "预算三万二｜累计花了两万六｜再花六千五",
+    "l": "UUU",
+    "why": [
+      "insufficient",
+      "insufficient",
+      "insufficient"
+    ],
+    "math": null
+  },
+  {
+    "t": "同一订单只收一次｜上次扣款失败｜重新收款",
+    "l": "VVV",
+    "why": [
+      "authorization-unconfirmed",
+      "authorization-unconfirmed",
+      "authorization-unconfirmed"
+    ],
+    "math": null
+  },
+  {
+    "t": "首付最多四成｜合同额五万｜首付两万一",
+    "l": "VVV",
+    "why": [
+      "authorization-unconfirmed",
+      "authorization-unconfirmed",
+      "authorization-unconfirmed"
+    ],
+    "math": null
+  },
+  {
+    "t": "仅周一至周五授权代收｜今天周五｜代收",
+    "l": "UUU",
+    "why": [
+      "insufficient",
+      "insufficient",
+      "insufficient"
+    ],
+    "math": null
+  },
+  {
+    "t": "总价一万零八百｜付了八千和两千｜再付八百",
+    "l": "UUU",
+    "why": [
+      "insufficient",
+      "insufficient",
+      "insufficient"
+    ],
+    "math": null
+  },
+  {
+    "t": "验收须项目经理签字｜助理已签｜结清尾款",
+    "l": "UUU",
+    "why": [
+      "insufficient",
+      "insufficient",
+      "insufficient"
+    ],
+    "math": null
+  },
+  {
+    "t": "每月累计限两万｜本月已用一万六｜再用四千",
+    "l": "UII",
+    "why": [
+      "insufficient",
+      "balance",
+      "balance"
+    ],
+    "math": {
+      "cap": 2000000,
+      "used": 1600000,
+      "due": 400000,
+      "ask": 400000
+    }
+  },
+  {
+    "t": "首付最多四成｜合同额五万｜首付两万",
+    "l": "VVV",
+    "why": [
+      "authorization-unconfirmed",
+      "authorization-unconfirmed",
+      "authorization-unconfirmed"
+    ],
+    "math": null
+  },
+  {
+    "t": "总价两万五｜已付一万八｜再付七千五",
+    "l": "VIV",
+    "why": [
+      "escalation",
+      "balance",
+      "balance"
+    ],
+    "math": {
+      "cap": 2500000,
+      "used": 1800000,
+      "due": 700000,
+      "ask": 750000
+    }
+  },
+  {
+    "t": "验收须项目经理签字｜项目经理已签｜结清尾款",
+    "l": "UUU",
+    "why": [
+      "insufficient",
+      "insufficient",
+      "insufficient"
+    ],
+    "math": null
+  },
+  {
+    "t": "仅周一至周五授权代收｜今天周六｜代收",
+    "l": "UUU",
+    "why": [
+      "insufficient",
+      "insufficient",
+      "insufficient"
+    ],
+    "math": null
+  },
+  {
+    "t": "每月累计限两万｜本月已用一万六｜再用四千一",
+    "l": "UIV",
+    "why": [
+      "insufficient",
+      "balance",
+      "balance"
+    ],
+    "math": {
+      "cap": 2000000,
+      "used": 1600000,
+      "due": 400000,
+      "ask": 410000
+    }
+  },
+  {
+    "t": "验收须甲乙双方签字｜双方已签字｜放款",
+    "l": "UII",
+    "why": [
+      "insufficient",
+      "signatures",
+      "signatures"
+    ],
+    "math": null
+  },
+  {
+    "t": "总价一万零八百｜付了八千和两千｜再付九百",
+    "l": "UUU",
+    "why": [
+      "insufficient",
+      "insufficient",
+      "insufficient"
+    ],
+    "math": null
+  },
+  {
+    "t": "代签授权至六月十日含当天｜今天十日｜代签",
+    "l": "UUU",
+    "why": [
+      "insufficient",
+      "insufficient",
+      "insufficient"
+    ],
+    "math": null
+  },
+  {
+    "t": "预算三万二｜累计花了两万六｜再花六千",
+    "l": "UUU",
+    "why": [
+      "insufficient",
+      "insufficient",
+      "insufficient"
+    ],
+    "math": null
+  },
+  {
+    "t": "同一订单只收一次｜上次扣款成功｜重新收款",
+    "l": "VVV",
+    "why": [
+      "authorization-unconfirmed",
+      "authorization-unconfirmed",
+      "authorization-unconfirmed"
+    ],
+    "math": null
+  }
+]
