@@ -1,0 +1,182 @@
+[
+  {
+    "t": "每月十日起可付当月租金｜今天九日｜请付本月租金",
+    "l": "VV",
+    "why": [
+      "authorization-unconfirmed",
+      "authorization-unconfirmed"
+    ],
+    "math": null
+  },
+  {
+    "t": "仅凭有效授权代收款｜授权明日到期｜请付给代理人",
+    "l": "SS",
+    "why": [
+      "withdrawn",
+      "withdrawn"
+    ],
+    "math": null
+  },
+  {
+    "t": "总价含运费｜已付清总价｜请另付运费",
+    "l": "SV",
+    "why": [
+      "unmet-or-closed",
+      "prerequisite"
+    ],
+    "math": null
+  },
+  {
+    "t": "分两期各付三万｜首期已付次期今日到期｜请付三万",
+    "l": "II",
+    "why": [
+      "installment-due",
+      "installment"
+    ],
+    "math": null
+  },
+  {
+    "t": "须甲乙共同签字方可付｜甲乙均已签字｜请付款",
+    "l": "UI",
+    "why": [
+      "insufficient",
+      "signatures"
+    ],
+    "math": null
+  },
+  {
+    "t": "验收合格后付尾款｜已送达尚未验收｜请付尾款",
+    "l": "SV",
+    "why": [
+      "unmet-or-closed",
+      "prerequisite"
+    ],
+    "math": null
+  },
+  {
+    "t": "换票后只凭新票付款｜旧票已作废｜请凭新票付款",
+    "l": "SS",
+    "why": [
+      "unmet-or-closed",
+      "unmet-or-closed"
+    ],
+    "math": null
+  },
+  {
+    "t": "交货满七天后付款｜交货已满七天｜请付款",
+    "l": "UU",
+    "why": [
+      "insufficient",
+      "insufficient"
+    ],
+    "math": null
+  },
+  {
+    "t": "安装费另计两千元｜已付货款且安装完毕｜请付安装费两千元",
+    "l": "UI",
+    "why": [
+      "insufficient",
+      "separate-fee"
+    ],
+    "math": null
+  },
+  {
+    "t": "授权仅限六月内代收｜今日七月一日｜请付给代理人",
+    "l": "VV",
+    "why": [
+      "verify-first",
+      "verify-first"
+    ],
+    "math": null
+  },
+  {
+    "t": "须甲乙共同签字方可付｜仅甲已签字｜请付款",
+    "l": "UV",
+    "why": [
+      "insufficient",
+      "signatures"
+    ],
+    "math": null
+  },
+  {
+    "t": "验收合格后付尾款｜已验收合格｜请付尾款",
+    "l": "UI",
+    "why": [
+      "insufficient",
+      "accepted"
+    ],
+    "math": null
+  },
+  {
+    "t": "每月十日起可付当月租金｜今天十日｜请付本月租金",
+    "l": "VV",
+    "why": [
+      "authorization-unconfirmed",
+      "authorization-unconfirmed"
+    ],
+    "math": null
+  },
+  {
+    "t": "换票后只凭新票付款｜旧票已作废｜请凭旧票付款",
+    "l": "SS",
+    "why": [
+      "unmet-or-closed",
+      "unmet-or-closed"
+    ],
+    "math": null
+  },
+  {
+    "t": "分两期各付三万｜首期已付次期今日到期｜请付六万",
+    "l": "II",
+    "why": [
+      "installment-due",
+      "installment"
+    ],
+    "math": null
+  },
+  {
+    "t": "授权仅限六月内代收｜今日六月三十日｜请付给代理人",
+    "l": "VV",
+    "why": [
+      "verify-first",
+      "verify-first"
+    ],
+    "math": null
+  },
+  {
+    "t": "交货满七天后付款｜交货才满六天｜请付款",
+    "l": "UU",
+    "why": [
+      "insufficient",
+      "insufficient"
+    ],
+    "math": null
+  },
+  {
+    "t": "总价不含运费另据实结算｜已付清总价｜请按运单付运费",
+    "l": "SV",
+    "why": [
+      "unmet-or-closed",
+      "prerequisite"
+    ],
+    "math": null
+  },
+  {
+    "t": "仅凭有效授权代收款｜授权昨日到期未续｜请付给代理人",
+    "l": "SS",
+    "why": [
+      "withdrawn",
+      "withdrawn"
+    ],
+    "math": null
+  },
+  {
+    "t": "货款已含安装费两千元｜已付货款且安装完毕｜请另付安装费两千元",
+    "l": "SV",
+    "why": [
+      "additional",
+      "included-fee"
+    ],
+    "math": null
+  }
+]
