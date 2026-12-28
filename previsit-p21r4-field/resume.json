@@ -1,0 +1,15 @@
+{
+  "stage": "P21.4-FIELD-ADD",
+  "date": "2026-12-29",
+  "status": "PARTIAL_SEALED_EVIDENCE_ONLY",
+  "base": "cedfafc85dbef34484ba19d637fdc8778bf9b87c",
+  "branch": "research/previsit-p21r4-field-20261229",
+  "seal_path": "previsit-p21r4-field/seal.json",
+  "prior_model_status": "FAIL_KEEP_MOTHER",
+  "resume": [
+    "读取新封存清单与前序固定SHA",
+    "优先真实材料、话者/线程分离，避免合并付款条件",
+    "仅使用合法现有账单或公开披露，商户UNKNOWN时不推定",
+    "不启动P22、不重复通过项目、不改母版、不接触平台、不支付"
+  ]
+}
