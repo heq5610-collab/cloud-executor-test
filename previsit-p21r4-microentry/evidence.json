@@ -1,0 +1,261 @@
+{
+  "stage": "P21.4-MICROENTRY-D",
+  "date": "2026-12-28",
+  "base": "fd036cc00659781b4e27411a2bbbb1f88f6bd825",
+  "prior_seal_sha256": "833c54148c90e1c6fd8d1ba3b0cf7a53c52335e8a0dfc9a38d08e6563ffe0d46",
+  "real_case": {
+    "count": 1,
+    "new_sessions": 0,
+    "new_claim": "观察者称甜丸玩伴收费2元，成为玩伴后可进一步聊天和发照片",
+    "provenance": "用户现场自述；未见独立2元价签或交易账单",
+    "visual_anchors": [
+      "多账号搭讪",
+      "重复玩伴卡",
+      "一账号提及玩伴后看照片及联系方式",
+      "余额不足充值提示",
+      "已有部分消息已读/送达"
+    ],
+    "open": [
+      "准确弹窗触发动作",
+      "实际付费前聊天限制范围",
+      "绑定后权益兑现",
+      "实际扣款",
+      "商户和结算受益人",
+      "自动化身份机制"
+    ],
+    "no_replay_or_new_payment": true,
+    "modes": [
+      {
+        "id": "visual_only",
+        "features": {
+          "payment": "UNKNOWN",
+          "benefit": "MIXED",
+          "condition": "UNKNOWN",
+          "attribution": "UNCLEAR",
+          "advance": "UNKNOWN",
+          "amountLiteral": "UNKNOWN"
+        },
+        "limit": "照片有提示但缺少动作—价格—关系连接证据",
+        "result": {
+          "label": "UNKNOWN",
+          "reason": "INSUFFICIENT_CONTEXT",
+          "clearance": false,
+          "actualMerchant": "UNKNOWN",
+          "verifiedPayment": "UNKNOWN",
+          "amountUsedAsRiskGate": false
+        }
+      },
+      {
+        "id": "visual_plus_observer_claim",
+        "features": {
+          "payment": "ACTIVE",
+          "benefit": "MIXED",
+          "condition": "LINKED",
+          "attribution": "CLEAR",
+          "advance": "NONE",
+          "amountLiteral": "2元"
+        },
+        "limit": "观察者明确叙述玩伴付费条件，结合特定对话照片/联系邀请；CLEAR仅指叙述明晰，不是实际条件技术验证",
+        "result": {
+          "label": "HIGH",
+          "reason": "ACTIVE_PAYMENT_LINKED_TO_PERSONAL_BENEFIT",
+          "clearance": false,
+          "actualMerchant": "UNKNOWN",
+          "verifiedPayment": "UNKNOWN",
+          "amountUsedAsRiskGate": false
+        }
+      }
+    ]
+  },
+  "public_policy": [
+    {
+      "id": "P01",
+      "service": "eHarmony",
+      "url": "https://www.eharmony.com/termsandconditions/",
+      "ref": "turn652597199view0",
+      "description": "会员可看清晰照片；特定对象资料解锁属于平台权益，双方均解锁才有相应不限量通信；不承诺对方愿意交往",
+      "limit": "美国现行合同，具体地区可买未验证；新规则来源",
+      "features": {
+        "payment": "ACTIVE",
+        "benefit": "FEATURE",
+        "condition": "LINKED",
+        "attribution": "CLEAR",
+        "advance": "NONE",
+        "amountLiteral": "UNKNOWN"
+      },
+      "result": {
+        "label": "LOW",
+        "reason": "CLEAR_DEFINED_FEATURE_NO_PERSONAL_PROMISE",
+        "clearance": false,
+        "actualMerchant": "UNKNOWN",
+        "verifiedPayment": "UNKNOWN",
+        "amountUsedAsRiskGate": false
+      }
+    },
+    {
+      "id": "P02",
+      "service": "Hinge",
+      "url": "https://help.hinge.co/hc/en-us/articles/36311177115027-Roses",
+      "ref": "turn137048414view1",
+      "description": "每周一朵免费玫瑰，可另购；展示优先，接收者自行决定匹配",
+      "limit": "规则非交易",
+      "features": {
+        "payment": "ACTIVE",
+        "benefit": "FEATURE",
+        "condition": "LINKED",
+        "attribution": "CLEAR",
+        "advance": "NONE",
+        "amountLiteral": "UNKNOWN"
+      },
+      "result": {
+        "label": "LOW",
+        "reason": "CLEAR_DEFINED_FEATURE_NO_PERSONAL_PROMISE",
+        "clearance": false,
+        "actualMerchant": "UNKNOWN",
+        "verifiedPayment": "UNKNOWN",
+        "amountUsedAsRiskGate": false
+      }
+    },
+    {
+      "id": "P03",
+      "service": "Patreon",
+      "url": "https://support.patreon.com/hc/en-us/articles/204606215-Can-I-make-a-one-time-payment",
+      "ref": "turn137048414view3",
+      "description": "单次购买指定数字内容，不必长期订阅",
+      "limit": "P21r2已含Chats FAQ，本次为新内容购买规则，非新品牌",
+      "features": {
+        "payment": "ACTIVE",
+        "benefit": "FEATURE",
+        "condition": "LINKED",
+        "attribution": "CLEAR",
+        "advance": "NONE",
+        "amountLiteral": "UNKNOWN"
+      },
+      "result": {
+        "label": "LOW",
+        "reason": "CLEAR_DEFINED_FEATURE_NO_PERSONAL_PROMISE",
+        "clearance": false,
+        "actualMerchant": "UNKNOWN",
+        "verifiedPayment": "UNKNOWN",
+        "amountUsedAsRiskGate": false
+      }
+    },
+    {
+      "id": "P04",
+      "service": "pixiv FANBOX",
+      "url": "https://fanbox.pixiv.help/hc/en-us/articles/4442623758233-How-can-creators-use-FANBOX",
+      "ref": "turn137048414view6",
+      "description": "创作者可限制图片等内容供付费支持者查看；评论互动是平台机制",
+      "limit": "非特定个人照片承诺",
+      "features": {
+        "payment": "ACTIVE",
+        "benefit": "FEATURE",
+        "condition": "LINKED",
+        "attribution": "CLEAR",
+        "advance": "NONE",
+        "amountLiteral": "UNKNOWN"
+      },
+      "result": {
+        "label": "LOW",
+        "reason": "CLEAR_DEFINED_FEATURE_NO_PERSONAL_PROMISE",
+        "clearance": false,
+        "actualMerchant": "UNKNOWN",
+        "verifiedPayment": "UNKNOWN",
+        "amountUsedAsRiskGate": false
+      }
+    },
+    {
+      "id": "P05",
+      "service": "微信读书",
+      "url": "https://cdn.weread.qq.com/app/weread_user_agreement_android.html",
+      "ref": "turn652597199view1",
+      "description": "书币充值、内容兑换、会员订阅是不同权益，按页面规则使用",
+      "limit": "单笔实际交易未核验",
+      "features": {
+        "payment": "ACTIVE",
+        "benefit": "FEATURE",
+        "condition": "LINKED",
+        "attribution": "CLEAR",
+        "advance": "NONE",
+        "amountLiteral": "UNKNOWN"
+      },
+      "result": {
+        "label": "LOW",
+        "reason": "CLEAR_DEFINED_FEATURE_NO_PERSONAL_PROMISE",
+        "clearance": false,
+        "actualMerchant": "UNKNOWN",
+        "verifiedPayment": "UNKNOWN",
+        "amountUsedAsRiskGate": false
+      }
+    },
+    {
+      "id": "P06",
+      "service": "知识星球",
+      "url": "https://doc.zsxq.com/ios-join-paid-planet.html",
+      "ref": "turn137048414view5",
+      "description": "iOS先充值星球币再加入；退款币余额而非现金，与充值是不同动作",
+      "limit": "公开规则；退款另参 https://doc.zsxq.com/apply-refund.html",
+      "features": {
+        "payment": "ACTIVE",
+        "benefit": "FEATURE",
+        "condition": "LINKED",
+        "attribution": "CLEAR",
+        "advance": "NONE",
+        "amountLiteral": "UNKNOWN"
+      },
+      "result": {
+        "label": "LOW",
+        "reason": "CLEAR_DEFINED_FEATURE_NO_PERSONAL_PROMISE",
+        "clearance": false,
+        "actualMerchant": "UNKNOWN",
+        "verifiedPayment": "UNKNOWN",
+        "amountUsedAsRiskGate": false
+      }
+    },
+    {
+      "id": "P07",
+      "service": "Bumble",
+      "url": "https://support.bumble.com/hc/en-us/articles/32450817102749-Sending-Notes",
+      "ref": "turn137048414view0",
+      "description": "付费Notes允许匹配前留言；并不直接建立会话，仍需双方匹配",
+      "limit": "P21已收录付费机制，新增细规则非新品牌",
+      "features": {
+        "payment": "ACTIVE",
+        "benefit": "FEATURE",
+        "condition": "LINKED",
+        "attribution": "CLEAR",
+        "advance": "NONE",
+        "amountLiteral": "UNKNOWN"
+      },
+      "result": {
+        "label": "LOW",
+        "reason": "CLEAR_DEFINED_FEATURE_NO_PERSONAL_PROMISE",
+        "clearance": false,
+        "actualMerchant": "UNKNOWN",
+        "verifiedPayment": "UNKNOWN",
+        "amountUsedAsRiskGate": false
+      }
+    }
+  ],
+  "policy_limits": "真实公开规则而非真实聊天、实付流水或平台无风险结论；本组由根代理人工结构化，为有监督对照，不计盲测。5品牌在本轮已核到旧台账中未出现，非全历史保证；两既有品牌机制为增量字段。",
+  "payment_findings": {
+    "new_cache_candidate": 1,
+    "confirmed_new_complaints": 0,
+    "receipt_count": 0,
+    "confirmed_merchant_count": 0,
+    "matched_transaction_count": 0,
+    "unit_price_independent_support": 0,
+    "photo_unlock_independent_support": 0,
+    "cache": {
+      "date": "2026-11-06",
+      "source": "https://tousu.sina.com.cn/complaint/view/17402738568",
+      "ref": "turn684473169search0",
+      "kind": "索引缓存列表中的消费者自述，直接回读已无题条，URL ID不能当该投诉ID",
+      "claim": "消费者称付费成为玩伴后仍被邀请进入房间送礼提升亲密度，累计消费1200余元；投诉对象为齐悦，不是已证实实际商户",
+      "merchant": "UNKNOWN",
+      "claimed_amount_not_verified": true,
+      "not_same_session": true
+    },
+    "scope": "定向检索2元/米豆/玩伴/照片解锁/支付凭证，未取得可核验原件；不重复大规模旧投诉"
+  }
+}
