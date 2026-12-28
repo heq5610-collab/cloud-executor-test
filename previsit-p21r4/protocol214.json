@@ -1,0 +1,16 @@
+{
+  "project": "天眼·反诈 V0.3-P21.4",
+  "base": "1d664c5299f3b98d701a864a5b30080578dba65d",
+  "date": "2026-12-28",
+  "state": "RESEARCH_ONLY",
+  "goal": "Order object tracking and temporal monetary claims. Decompose expected incoming, requested outgoing, refund, hold; not verified bank activity.",
+  "schema": "track(events) ordered array: id, turn, speaker, kind, action, ref {type,key,eventId}; optional amount currency payer payee onBehalfOf dependsOn (earlier distinct incoming event) originalOf (earlier PAYMENT); no payment IDs or private inputs written.",
+  "rules": [
+    "NEW/OTHER allocate distinct object; EXPLICIT local key exact; CURRENT same-speaker latest; PREVIOUS same-speaker previous distinct or explicit historical placeholder; REPLY earlier event; UNKNOWN unresolved. No amount-based identity.",
+    "Full batch invalid on duplicate ID or backwards turn. Unknown explicit relationships not guessed; role/amount/currency conflicts isolated. Separate original payment/refund, receipt and payment states as claims only.",
+    "Advance warning only when requested outgoing explicitly depends on distinct promised incoming, currently not received; same requester, payer/payee compatible, no valid cancellation or waiver. Prior distinct object not propagated. Never infer actual payment/refund/merchant/funds.",
+    "Separate structured synthetic blinded tests and human-derived official case/normal examples; typed text extraction tested independently from object tracking. Retain UNKNOWN; no automatic production safety clearance.",
+    "Do not repeat passed P21-P21.3 except changed dependency targeted regression. Do not visit suspect sites, probe, register, pay, contact, or upload private images. No mother/mobile/automations change."
+  ],
+  "metric": "exact object ID/status, expected latest claim, advisory, false link/false risk warning, unknown actual invariants; real case narrative never equated with bank verification"
+}
