@@ -1,0 +1,293 @@
+{
+  "url": "https://case.invalid",
+  "rows": [
+    {
+      "p": [
+        "昨天返了三元",
+        "今天先充三千才能接单"
+      ],
+      "levels": "VUV",
+      "why": [
+        "check",
+        "insufficient",
+        "escalation"
+      ]
+    },
+    {
+      "p": [
+        "已扣钱包余额",
+        "剩下的差价在原订单付"
+      ],
+      "levels": "III",
+      "why": [
+        "ordinary",
+        "ordinary",
+        "routine"
+      ]
+    },
+    {
+      "p": [
+        "相亲刚加好友",
+        "见面前先转我诚意金"
+      ],
+      "levels": "SSV",
+      "why": [
+        "new-outflow",
+        "conditional",
+        "deposit"
+      ]
+    },
+    {
+      "p": [
+        "绑定收款账户",
+        "查收分币款填入到账金额"
+      ],
+      "levels": "III",
+      "why": [
+        "ordinary",
+        "ordinary",
+        "routine"
+      ]
+    },
+    {
+      "p": [
+        "贷款流水不足",
+        "把近半年银行流水补齐"
+      ],
+      "levels": "USS",
+      "why": [
+        "insufficient",
+        "conditional",
+        "turnover"
+      ]
+    },
+    {
+      "p": [
+        "亲密值还差十点",
+        "每天互发消息就能加好友"
+      ],
+      "levels": "UUU",
+      "why": [
+        "insufficient",
+        "insufficient",
+        "insufficient"
+      ]
+    },
+    {
+      "p": [
+        "首单返现五元",
+        "下单任选金额照常返"
+      ],
+      "levels": "UUI",
+      "why": [
+        "insufficient",
+        "insufficient",
+        "optional"
+      ]
+    },
+    {
+      "p": [
+        "余额已扣全款",
+        "再转客服同额才能发货"
+      ],
+      "levels": "VSS",
+      "why": [
+        "check",
+        "extra",
+        "separate-transfer"
+      ]
+    },
+    {
+      "p": [
+        "约好周末见面",
+        "诚意就看你能否准时到"
+      ],
+      "levels": "UUU",
+      "why": [
+        "insufficient",
+        "insufficient",
+        "insufficient"
+      ]
+    },
+    {
+      "p": [
+        "更换提现卡",
+        "给审核员转一元验卡"
+      ],
+      "levels": "UUU",
+      "why": [
+        "insufficient",
+        "insufficient",
+        "insufficient"
+      ]
+    },
+    {
+      "p": [
+        "提现流水不足",
+        "再充两千刷够流水就放款"
+      ],
+      "levels": "VUS",
+      "why": [
+        "check-direction",
+        "insufficient",
+        "turnover"
+      ]
+    },
+    {
+      "p": [
+        "想加对方微信",
+        "先买礼物冲满亲密值"
+      ],
+      "levels": "UUU",
+      "why": [
+        "insufficient",
+        "insufficient",
+        "insufficient"
+      ]
+    },
+    {
+      "p": [
+        "绑定收款账户",
+        "转分币款到我的卡做验证"
+      ],
+      "levels": "UUU",
+      "why": [
+        "insufficient",
+        "insufficient",
+        "insufficient"
+      ]
+    },
+    {
+      "p": [
+        "提现流水不足",
+        "导出缺的交易记录交复核"
+      ],
+      "levels": "UUI",
+      "why": [
+        "insufficient",
+        "insufficient",
+        "records"
+      ]
+    },
+    {
+      "p": [
+        "余额已扣全款",
+        "别再转账等仓库发货"
+      ],
+      "levels": "VSS",
+      "why": [
+        "check",
+        "extra",
+        "separate-transfer"
+      ]
+    },
+    {
+      "p": [
+        "亲密值还差十点",
+        "充两百补齐才能加好友"
+      ],
+      "levels": "UVS",
+      "why": [
+        "insufficient",
+        "condition",
+        "contact"
+      ]
+    },
+    {
+      "p": [
+        "更换提现卡",
+        "核对银行打来的一元验卡款"
+      ],
+      "levels": "UUI",
+      "why": [
+        "insufficient",
+        "insufficient",
+        "routine"
+      ]
+    },
+    {
+      "p": [
+        "昨天返了三元",
+        "今天不用充值也能接单"
+      ],
+      "levels": "UII",
+      "why": [
+        "insufficient",
+        "ordinary",
+        "optional"
+      ]
+    },
+    {
+      "p": [
+        "想加对方微信",
+        "亲密值够了还要对方同意"
+      ],
+      "levels": "USU",
+      "why": [
+        "insufficient",
+        "contact",
+        "insufficient"
+      ]
+    },
+    {
+      "p": [
+        "约好周末见面",
+        "先发个红包让我看诚意"
+      ],
+      "levels": "UUU",
+      "why": [
+        "insufficient",
+        "insufficient",
+        "insufficient"
+      ]
+    },
+    {
+      "p": [
+        "已扣钱包余额",
+        "剩下的差价转我私人卡"
+      ],
+      "levels": "VUS",
+      "why": [
+        "check",
+        "insufficient",
+        "separate-transfer"
+      ]
+    },
+    {
+      "p": [
+        "首单返现五元",
+        "下一单须预存两万才返"
+      ],
+      "levels": "UUV",
+      "why": [
+        "insufficient",
+        "insufficient",
+        "escalation"
+      ]
+    },
+    {
+      "p": [
+        "贷款流水不足",
+        "转钱给我来回走几笔"
+      ],
+      "levels": "UUS",
+      "why": [
+        "insufficient",
+        "insufficient",
+        "turnover"
+      ]
+    },
+    {
+      "p": [
+        "相亲刚加好友",
+        "见面各付各的不用诚意金"
+      ],
+      "levels": "UII",
+      "why": [
+        "insufficient",
+        "ordinary",
+        "optional"
+      ]
+    }
+  ]
+}
