@@ -1,0 +1,10 @@
+{
+  "questions_sha256": "f6888a720b5416dd7fe0812a7e2f83d15728c21f49c112921db58d4f4656cebe",
+  "questions_bytes": 3335,
+  "answer_sha256": "3d4d45e93d8773295584f385093dab9f1b9dc1364d74158e6652f88a96cb8e71",
+  "answer_bytes": 1974,
+  "serialization": "UTF8 JSON.stringify compact, no trailing newline, answer salted incl reasons",
+  "answer_reveal": "NOT_YET",
+  "baseline_mapping_correction": "Actual frozen source uses S,V -> HIGH; I -> LOW; U -> UNKNOWN (preliminary protocol's H/L names did not occur; correction before any predictions). V also includes broader transaction review; not identical to candidate target.",
+  "score_scope": "Same 16 independently authored synthetic items; candidate manual annotation then code, legacy raw input; no equal automation claim"
+}
