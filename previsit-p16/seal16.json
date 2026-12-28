@@ -1,0 +1,107 @@
+{
+  "branch": "research/previsit-p16-20261228",
+  "base": "8b82f51c2d47e3f07bfdb892335e45eead685a93",
+  "files": [
+    {
+      "path": "previsit-p16/p16.cjs",
+      "ref": "5d29acc8e8cb70a0f1da234576cd9bd9268a1a51",
+      "sha256": "052ad35268fb4d525d212cccd9814b8d04e48761819d32ce7db75e7e790b2788"
+    },
+    {
+      "path": "previsit-p16/protocol16.json",
+      "ref": "abeb601837a149bd38c4a16865160fe9a45f573c",
+      "sha256": "f363aa1bea27ae64bee11626ff9e4107a4bbb3713d770fd58a52be121f68dc0a"
+    },
+    {
+      "path": "previsit-p16/math16.json",
+      "ref": "605670f931a9329f2e4e4fac54ecdb5d09e696fa",
+      "sha256": "aa881d021042754b0f7deabacd4ee8fb7e39656e1259bfff3b5ed9b909845a64"
+    },
+    {
+      "path": "previsit-p16/late16.json",
+      "ref": "879fe325849ee360221eb65e7b790a40e40dd07f",
+      "sha256": "a9a268add606f158002402e486ecfeb1e2dba768c90b7cf58fffb6467d77b99e"
+    },
+    {
+      "path": "previsit-p16/early16.json",
+      "ref": "5b3d7ee8394995442de39ce5cebaa32223486f2e",
+      "sha256": "ef24db360da6dbd76670c62b12f3237a98d159036e56e1616aa7ae127eaca956"
+    },
+    {
+      "path": "previsit-p16/keys16.json",
+      "ref": "f5d7acb226ad09653c1eebe681941b30bb01e490",
+      "sha256": "187f837647239d5be7e697ffd01e1a8143ce4c9fa3b48fff76780e28ab6e75b5"
+    },
+    {
+      "path": "previsit-p16/p161.cjs",
+      "ref": "c77fb109f0d4f65bdc9e847f7d98cc09c8bd121c",
+      "sha256": "ed82593d2cc5dd5f99ebd1196b740b93454543085926ba5e3093564e8dc7b54a"
+    },
+    {
+      "path": "previsit-p16/verify16.cjs",
+      "ref": "29b11b6caedee91581dbf592a805eaa418ba2a21",
+      "sha256": "501210986624413e59f37b8adeebee98ead95df5f38744c6e9242933c9394669"
+    },
+    {
+      "path": "previsit-p16/fresh16.json",
+      "ref": "6a09d199d2dc527d13339e3a08639da27c8d81b6",
+      "sha256": "5da7f265256ead94a4877080e87cea4aa579de30bd242f66ecfa4922fa044a5c"
+    },
+    {
+      "path": "previsit-p16/freshkey16.json",
+      "ref": "35cee865b59d572ccceb33cb73562c91b288b937",
+      "sha256": "cafc01f65db78cab7377919176f2bfe21b133e744656f37fc9c21a4439143b75"
+    },
+    {
+      "path": "previsit-p16/results16.json",
+      "ref": "a12d96afaedacf151cd1c61248c1ca1aeadf89e9",
+      "sha256": "57c95d7455f2a57990d66fc0083b573c697a984e82d001b2d3649364c8e958b5"
+    },
+    {
+      "path": "previsit-p16/p162.cjs",
+      "ref": "11da651b4a97dffa26f58ebcc9edf8dc7efeea22",
+      "sha256": "4307587a2bc5ab3e08935a9c26fd759fa29b6b7f966d13de800c98b114bce33b"
+    },
+    {
+      "path": "previsit-p16/verifyFinal16.cjs",
+      "ref": "dc2d490feb1f2895a47ac2fae4b5222abdf2b843",
+      "sha256": "2e64e655cbb4c4ceea7c5c1743b2f29d8167994e4b5c816ad21713671fbd1486"
+    },
+    {
+      "path": "previsit-p16/sources16.json",
+      "ref": "06495d596aecda175516d25f321845539b36a8a4",
+      "sha256": "06ab147e24b59092fa0657c64e386288e9b7a99bb176e353e7915d7b6af839ed"
+    },
+    {
+      "path": "previsit-p16/final16.json",
+      "ref": "1a0ae771c507f768acff456cbdad39bb6629c479",
+      "sha256": "614c53591fb60f110e6a7a0cbf3b5b63e9c012b87b1a3f173da750e8def4188f"
+    },
+    {
+      "path": "previsit-p16/finalkey16.json",
+      "ref": "c1b92edf24565761d3480b3d5725b60b572391b0",
+      "sha256": "3a4b56ebd3663b62f573d2319aa5df6a2ee96cc408ae17030192dddafbb12b73"
+    },
+    {
+      "path": "previsit-p16/finalresults16.json",
+      "ref": "eb658c722e7bea1ae0381365bfc7af9fe35af0c7",
+      "sha256": "b077fedb38b6f886d65cbf0de6c0980aa1d4216223b6f310753e6e511258c0e9"
+    },
+    {
+      "path": "previsit-p16/dev163.cjs",
+      "ref": "1e57112299de6f3b7e89cee215cc4999dc131579",
+      "sha256": "a18f0ef641d42513c1e09147cf27e14c0dbc41b6e98379b22b7690eecb2dec79"
+    },
+    {
+      "path": "previsit-p16/dev16.json",
+      "ref": "8c1b256432c5b12a5fa5b33f2e8a598ec3bbb484",
+      "sha256": "afe0a6ec55254da200da6958dcea930010128c57415ce335f53e27bebd4d9d31"
+    },
+    {
+      "path": "previsit-p16/REPORT16.md",
+      "ref": "24cc1570292c6ffd7b1f32fe82da8a1fc8049656",
+      "sha256": "29d4f8f462b25cd64e4548acbf2d05a0ecdb9d346b5fca1f894687deb66c71fc"
+    }
+  ],
+  "status": "RESEARCH_ONLY"
+}
