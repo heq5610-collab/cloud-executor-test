@@ -1,0 +1,3 @@
+// Isolated research prototype; no network, no automatic safety or legal verdict.
+function trace(records,app){const rows=records.filter(x=>x.app===app),get=k=>rows.filter(x=>x.kind===k).map(x=>x.id);return{app,storeRows:get("STORE"),filingHints:get("FILING_HINT"),officialFiling:"UNKNOWN",reviewProcess:"UNKNOWN",rectificationNotices:get("RECTIFICATION"),penaltyDecision:"UNKNOWN",rectificationClosure:"UNKNOWN",historicLicenses:get("HISTORIC_LICENSE"),complaints:get("COMPLAINT"),actualRefund:"UNKNOWN",companyDisclosure:get("COMPANY_DISCLOSURE"),userCrimeCases:get("USER_CRIME_CASE"),merchant:"UNKNOWN",companyFraud:"NOT_DETERMINED",regulatoryFault:"NOT_DETERMINED"}}
+module.exports={trace};
