@@ -1,0 +1,28 @@
+{
+  "stage": "P21.5-CLOSURE",
+  "base_commit": "769c68a2100c41815e909308dbd598801f6aabfe",
+  "preseal_commit": "c8fa122ff0d1721aaf5581502373c1e702b51356",
+  "files": [
+    {
+      "path": "previsit-p215-closure/evidence.json",
+      "bytes": 5827,
+      "sha256": "67ed68ca15c2b9d6db4e54828146efc49b425b8bd67dff5ca9e5d254e1fbde14",
+      "git_blob": "0746cfa8a40b4ac652c40023aa337350af833032"
+    },
+    {
+      "path": "previsit-p215-closure/REPORT.md",
+      "bytes": 1739,
+      "sha256": "8b2f024360b975c99c566210271c8196a53c83982ae501a15102ad7b1bac0843",
+      "git_blob": "fda6d688d1006f40ae2408cc56f614f77dfacb6d"
+    },
+    {
+      "path": "previsit-p215-closure/audit.json",
+      "bytes": 788,
+      "sha256": "4929e2ccd39dd3245e4a2fc7d091101f69b5dba786e815f68626c60e70ceb172",
+      "git_blob": "f05641310dddd32507f30dc0823c7d9e3be8fbce"
+    }
+  ],
+  "status": "PARTIAL_SEALED_CLOSURE_EVIDENCE",
+  "mother": "unchanged",
+  "private_media_uploaded": false
+}
