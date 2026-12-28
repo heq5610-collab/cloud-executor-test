@@ -1,0 +1,112 @@
+{
+  "branch": "research/previsit-p11-20261228",
+  "base": "11b6c8dbc39e3ac804040588e77c71c05e1550b1",
+  "files": [
+    {
+      "path": "previsit-p11/p11.cjs",
+      "ref": "1d0ed13c74442b436bc3e62a9925e608a792b2a5",
+      "sha256": "32dd4359b7515970c915c370fd34c8a81a1d99ffc623a4afac3afafd73a5a03d"
+    },
+    {
+      "path": "previsit-p11/protocol11.json",
+      "ref": "c0c5a161308f32f3b03fc661074d8fe67cc0bd56",
+      "sha256": "7b6104c19c145c54bf495efb4cc8e3d203b84708e28539426e6844c6a088ef9f"
+    },
+    {
+      "path": "previsit-p11/ledger11.cjs",
+      "ref": "fc3891064bb3e6f16bf980f5c7dc6b708568a811",
+      "sha256": "8aa14a68397b919f531a40401be971e045a2924e25cde0209ec1b77b981907fd"
+    },
+    {
+      "path": "previsit-p11/multi11.json",
+      "ref": "779bfd67708d220b5cca383b0e224cbe7358039f",
+      "sha256": "97ef702e3227a3efb9698ebd537283778dfab77aa8f306c2c4a3bcc3eaefbaca"
+    },
+    {
+      "path": "previsit-p11/screens11.json",
+      "ref": "44ff7b11f9e624d462bb5c77284e4267e7174027",
+      "sha256": "76d30ffa948a79e35b3b71e99310d1dcc5243d3714c461eb42acde0e1bb13213"
+    },
+    {
+      "path": "previsit-p11/test11.cjs",
+      "ref": "c7679916a83ad7835fff695ad8a13730e457f75d",
+      "sha256": "1c7a874a5b9fc31c2528a16252a164c02a9a31c54b764b37fdf36b5f5aade5c7"
+    },
+    {
+      "path": "previsit-p11/keys11.json",
+      "ref": "5a4dbe8993136686df3e59bfc6642fcc9aea1e54",
+      "sha256": "f97a0a6adf8589811cea6083377e777c1aa73359858b537ab1ece9f3511767f7"
+    },
+    {
+      "path": "previsit-p11/p111.cjs",
+      "ref": "d85bb956175cf4a21dbd4b08935cf08a3927616f",
+      "sha256": "915779131286d0b99af41c977350115089aeba4737a5f3d115045f2d5dca8eb7"
+    },
+    {
+      "path": "previsit-p11/verify11.cjs",
+      "ref": "21f4d6c97468106b9c1781302d2bdb036a8531ab",
+      "sha256": "4a3922c87a96796abed6f432687f7c126eb5b45adc1b0fba942a8a01a8d137e9"
+    },
+    {
+      "path": "previsit-p11/hold11.json",
+      "ref": "e62bbf00a53751686fed2f5975e517d22943fd8f",
+      "sha256": "74366eec1f2c0c441945060c4c9a28dc68a2735e3a44fb833a47a32ab4f5bc92"
+    },
+    {
+      "path": "previsit-p11/holdkey11.json",
+      "ref": "4c33635b463edbf4a5c2af2b98aed7875f331b61",
+      "sha256": "ccdcde59ad9d453fa8c04af0ce05236d8776dab678d24440c7844539aee41bb1"
+    },
+    {
+      "path": "previsit-p11/results11.json",
+      "ref": "bf237ef854efb802455d024dab0d3e7b4146b740",
+      "sha256": "9a3bcc82c5a7fddc1873ce7c825d47c55e2d86022b514ebe458970d4dc0d02c0"
+    },
+    {
+      "path": "previsit-p11/p112.cjs",
+      "ref": "84e46e7bd6b46743e819c5470288e010daa91efe",
+      "sha256": "b801db7418e7fe35f7c3a72ce7a0be12672446cce2d1d88e05613d10257c8756"
+    },
+    {
+      "path": "previsit-p11/evidence11.json",
+      "ref": "599607deba924234717167d9ec9ceb9a0146ccb0",
+      "sha256": "85f585373f6451e5cc61b7fa39a73f4cd8f91823a440eba00e57f174ca7514c3"
+    },
+    {
+      "path": "previsit-p11/verifyFinal11.cjs",
+      "ref": "05354ef1f156787770b672d0a55b75e2218c057b",
+      "sha256": "56b90a2f5cce644b0f6acda934b0ef931d8f6c67e4a558613ef1a4172ec34642"
+    },
+    {
+      "path": "previsit-p11/final11.json",
+      "ref": "5f85a22cf289fa79c9031d885fd0b629b01bc23b",
+      "sha256": "2c81727e1102de4679b45bcbc460bd57298c99b5fbdb8973a58116253420cfc0"
+    },
+    {
+      "path": "previsit-p11/finalkey11.json",
+      "ref": "3a2614f35fd887504196e615826c9095e3802d36",
+      "sha256": "3c04f0dd47982fea7bc33c04fabcfd2bcbcca1470ea4631cc408419ccb2b9bf0"
+    },
+    {
+      "path": "previsit-p11/finalresults11.json",
+      "ref": "b2a86c188e86b3daa8116384beee1ec8ebed3943",
+      "sha256": "c7da4823789063f65ed15a551e4d1fdd0dfd4a13bbef21e9bc22b850dbcc1eba"
+    },
+    {
+      "path": "previsit-p11/dev113.cjs",
+      "ref": "559409a279874889ef5fd5f55dedfc2c6afeefab",
+      "sha256": "bcd88c78ccb9214a7aa001ffbfc600eb22ccca07e3b5948ec218a1f04352208b"
+    },
+    {
+      "path": "previsit-p11/devchecks11.json",
+      "ref": "14fed66d14676d1718b4cd8bbe94c7b1a2cb9653",
+      "sha256": "2abf8e4c454f0214efaf8b98d332363ef637438ff57f9cc672634df4ccd31a8a"
+    },
+    {
+      "path": "previsit-p11/REPORT11.md",
+      "ref": "0ff3c10abdae0f19addd098568637b947cfed37f",
+      "sha256": "21806aec727732489c023d4a1b9778addea70ee5bc2ce5503c930db6e3867e67"
+    }
+  ],
+  "status": "RESEARCH_ONLY"
+}
