@@ -1,0 +1,372 @@
+{
+  "project": "天眼·反诈 V0.3-P21.4",
+  "stage": "SWEET-IDENTITY-C",
+  "date": "2026-12-28",
+  "prior_commit": "7cc419f1f154f9179214f5b6b3aceff2658abef0",
+  "case": {
+    "observed_brand": "甜丸",
+    "source": "本轮现场观察者确认；继承REALFIELD-A的6照片、2视频、1会话",
+    "install_package": "UNKNOWN",
+    "version": "UNKNOWN",
+    "channel": "UNKNOWN",
+    "merchant": "UNKNOWN",
+    "actual_payment": "未观察到；不把充值弹窗当作成交"
+  },
+  "technical": {
+    "sources": [
+      {
+        "url": "https://app.mi.com/details?id=com.qiyue.mimi",
+        "ref": "turn664027321view0",
+        "app_id": 1618746,
+        "package": "com.qiyue.mimi",
+        "version": "3.0.1",
+        "updated": "2026-11-17",
+        "developer": "宿迁齐悦网络科技有限公司"
+      },
+      {
+        "url": "https://app.mi.com/details?id=com.shihao.sweet",
+        "ref": "turn664027321view1",
+        "app_id": 1620019,
+        "package": "com.shihao.sweet",
+        "version": "3.0.1",
+        "updated": "2026-11-20",
+        "developer": "源飞网络科技（广州）有限公司"
+      },
+      {
+        "url": "https://app.mi.com/details?id=cn.soulapp.android",
+        "ref": "turn664027321view2",
+        "version": "6.47.0",
+        "updated": "2026-12-22",
+        "role": "同商店技术元数据对照，非真实正常收费交易"
+      }
+    ],
+    "extraction": "页面行首●权限标题，保留原顺序",
+    "permissions": {
+      "party": [
+        "访问大概位置",
+        "精确位置权限",
+        "查看网络状态",
+        "开关WLAN",
+        "开关蓝牙",
+        "蓝牙管理",
+        "发送持久广播",
+        "拨打电话",
+        "拍摄照片和视频",
+        "更改用户界面设置",
+        "更改网络连接性",
+        "允许接收 Wi-Fi 多播",
+        "更改 Wi-Fi 状态",
+        "完全的互联网访问权限",
+        "控制闪光灯",
+        "检索当前运行的应用程序",
+        "管理帐户列表",
+        "控制媒体音量",
+        "装载和卸载文件系统",
+        "使用NFC",
+        "查阅敏感日志数据",
+        "获取手机信息",
+        "开机时自动启动",
+        "录音",
+        "写入文件与文档",
+        "以悬浮窗的形式显示",
+        "控制振动器",
+        "防止手机休眠",
+        "修改系统设置项",
+        "读取文件与文档",
+        "android.permission.SCHEDULE_EXACT_ALARM",
+        "android.permission.REQUEST_INSTALL_PACKAGES",
+        "android.permission.READ_MEDIA_VIDEO",
+        "android.permission.READ_MEDIA_IMAGES",
+        "读取音频",
+        "android.permission.QUERY_ALL_PACKAGES",
+        "android.permission.POST_NOTIFICATIONS",
+        "后台位置权限",
+        "连接到配对的蓝牙设备",
+        "android.permission.DETECT_SCREEN_CAPTURE",
+        "运行前台服务",
+        "android.permission.FOREGROUND_SERVICE_MEDIA_PLAYBACK"
+      ],
+      "sweet": [
+        "访问大概位置",
+        "精确位置权限",
+        "查看网络状态",
+        "开关WLAN",
+        "开关蓝牙",
+        "蓝牙管理",
+        "发送持久广播",
+        "拨打电话",
+        "拍摄照片和视频",
+        "更改用户界面设置",
+        "更改网络连接性",
+        "允许接收 Wi-Fi 多播",
+        "更改 Wi-Fi 状态",
+        "完全的互联网访问权限",
+        "控制闪光灯",
+        "检索当前运行的应用程序",
+        "管理帐户列表",
+        "控制媒体音量",
+        "装载和卸载文件系统",
+        "使用NFC",
+        "查阅敏感日志数据",
+        "获取手机信息",
+        "开机时自动启动",
+        "录音",
+        "写入文件与文档",
+        "以悬浮窗的形式显示",
+        "控制振动器",
+        "防止手机休眠",
+        "修改系统设置项",
+        "读取文件与文档",
+        "android.permission.SCHEDULE_EXACT_ALARM",
+        "android.permission.REQUEST_INSTALL_PACKAGES",
+        "android.permission.READ_MEDIA_VIDEO",
+        "android.permission.READ_MEDIA_IMAGES",
+        "读取音频",
+        "android.permission.QUERY_ALL_PACKAGES",
+        "android.permission.POST_NOTIFICATIONS",
+        "后台位置权限",
+        "连接到配对的蓝牙设备",
+        "android.permission.DETECT_SCREEN_CAPTURE",
+        "运行前台服务",
+        "android.permission.FOREGROUND_SERVICE_MEDIA_PLAYBACK"
+      ],
+      "soul": [
+        "访问大概位置",
+        "精确位置权限",
+        "获取额外的位置信息提供程序命令",
+        "查看网络状态",
+        "开关WLAN",
+        "作为帐户身份验证程序",
+        "开关蓝牙",
+        "蓝牙管理",
+        "拍摄照片和视频",
+        "更改网络连接性",
+        "更改 Wi-Fi 状态",
+        "完全的互联网访问权限",
+        "停用键锁",
+        "控制闪光灯",
+        "计算应用程序存储空间",
+        "检索当前运行的应用程序",
+        "结束后台进程",
+        "管理帐户列表",
+        "控制媒体音量",
+        "装载和卸载文件系统",
+        "使用NFC",
+        "读取联系人",
+        "查阅敏感日志数据",
+        "获取手机信息",
+        "开机时自动启动",
+        "录音",
+        "对正在运行的应用程序重新排序",
+        "写入文件与文档",
+        "启用应用程序调试",
+        "以悬浮窗的形式显示",
+        "使用帐户的身份验证凭据",
+        "控制振动器",
+        "防止手机休眠",
+        "添加/修改日历活动",
+        "修改系统设置项",
+        "写入同步设置",
+        "访问日历",
+        "读取文件与文档",
+        "添加桌面快捷方式",
+        "android.permission.USE_FULL_SCREEN_INTENT",
+        "android.permission.UNINSTALL_SHORTCUT",
+        "android.permission.REQUEST_INSTALL_PACKAGES",
+        "android.permission.REQUEST_IGNORE_BATTERY_OPTIMIZATIONS",
+        "android.permission.REQUEST_DELETE_PACKAGES",
+        "android.permission.READ_MEDIA_IMAGES",
+        "android.permission.QUERY_ALL_PACKAGES",
+        "android.permission.POST_NOTIFICATIONS",
+        "后台位置权限",
+        "从您的媒体收藏中读取位置信息",
+        "“勿扰”模式使用权限",
+        "运行前台服务",
+        "android.permission.FOREGROUND_SERVICE_MEDIA_PLAYBACK",
+        "android.permission.FOREGROUND_SERVICE_MEDIA_PROJECTION",
+        "允许应用程序在启动器中安装快捷方式"
+      ]
+    },
+    "results": {
+      "counts": [
+        42,
+        42,
+        54
+      ],
+      "same_order": true,
+      "intersection": 33,
+      "union": 63,
+      "jaccard": 0.5238095238095238
+    },
+    "shared_privacy_host": "h5.sqqy168.com",
+    "shared_release_notes": true,
+    "visual_pairs": [
+      [
+        "https://file.market.xiaomi.com/thumbnail/jpeg/l395/AppStore/0cbb330b7de1f4cb6a5264484236b30b787bc3ac3",
+        "https://file.market.xiaomi.com/thumbnail/jpeg/l395/AppStore/081f6b96d712a47e6ae31f556fa70ff5c927d2576"
+      ],
+      [
+        "https://file.market.xiaomi.com/thumbnail/jpeg/l395/AppStore/083a89bbb59ee419fb2f1a7d88b661598e1366402",
+        "https://file.market.xiaomi.com/thumbnail/jpeg/l395/AppStore/0acf1934f10ae4a068a8079fcc2140af2bfd75671"
+      ]
+    ],
+    "visual": "独立子体实看公开商店宣传图，房间与速配素材高度复用；非独立现场案例",
+    "limit": "可能共同SDK、模板、素材或商店权限排序；不证明源码、后台、机器人、权限实际调用、共同控制或结算；仅一技术对照"
+  },
+  "status": "PARTIAL",
+  "timeline": {
+    "same360id": {
+      "app_id": 4686211,
+      "url": "https://m.app.so.com/detail/index?id=4686211",
+      "old": {
+        "ref": "turn315958888search0",
+        "source": "索引缓存",
+        "version": "2.9.8",
+        "display_time": "2026-10-26 18:33:13",
+        "developer": "源飞网络科技（广州）有限公司"
+      },
+      "current": {
+        "ref": "turn664027321view3",
+        "version": "3.0.2",
+        "display_time": "2026-11-30 16:56:11",
+        "developer": "宿迁泽迈科技有限公司"
+      },
+      "prior": "P20已有同ID异主体，新增精确版本与展示时间",
+      "unknown": "真实切换日期、原因、工商关系"
+    },
+    "selected_pairs": [
+      [
+        "2.9.0",
+        "2026-08-26",
+        "2026-08-27",
+        1,
+        "turn514326384search2",
+        "turn711381053search3"
+      ],
+      [
+        "2.9.5",
+        "2026-09-22",
+        "2026-09-22",
+        0,
+        "turn514326384search3",
+        "turn711381053search0"
+      ],
+      [
+        "2.9.8",
+        "2026-10-28",
+        "2026-10-26",
+        2,
+        "turn916269457search0",
+        "turn315958888search0"
+      ],
+      [
+        "3.0.1",
+        "2026-11-17",
+        "2026-11-20",
+        3,
+        "turn664027321view0",
+        "turn664027321view1"
+      ]
+    ],
+    "pair_schema": "version,party display date,sweet display date,absolute days,party ref,sweet ref",
+    "limit": "选择性四组，混合缓存/第三方/直接商店；不保证完整发行史，历史展示日期可能冲突",
+    "alias": {
+      "names": [
+        "米米语音",
+        "甜甜派对"
+      ],
+      "directory_md5": "EEABE98674A33AC6AFF0501568C2609F",
+      "source": "https://www.hncj.com/sjrj/157946.html",
+      "prior": "P20已有其他目录同MD5；补额外来源，未下载APK或计算真实哈希"
+    },
+    "ios": {
+      "id": 1473106230,
+      "source": "https://apps.apple.com/cn/app/%E7%94%9C%E7%94%9C%E6%B4%BE%E5%AF%B9-%E8%BF%9E%E9%BA%A6%E8%81%8A%E5%A4%A9%E4%BA%A4%E5%8F%8B%E5%B9%B3%E5%8F%B0/id1473106230?platform=watch",
+      "ref": "turn688928725view0",
+      "provider": "个人提供者（不保存姓名）",
+      "old_reviews_name": "印印",
+      "rename_date": "UNKNOWN",
+      "currency": "印币",
+      "prices_cny": [
+        6,
+        12,
+        30,
+        108,
+        50,
+        518
+      ],
+      "coin_units": [
+        4.2,
+        8.4,
+        21,
+        75.6,
+        35,
+        362.6
+      ],
+      "limit": "评论不是认证更名记录，商品定价不是支付，不对应安卓甜丸或真实最终收款商户"
+    }
+  },
+  "corporate": {
+    "official_history": "国家企业信用信息公示和工信部APP备案门户未取得可核验历史记录，UNKNOWN",
+    "inherited_license": [
+      [
+        "宿迁齐悦网络科技有限公司",
+        "苏B2-20240410",
+        "2025-05-26",
+        "P19"
+      ],
+      [
+        "宿迁时讯网络科技有限公司",
+        "苏B2-20251534",
+        "2026-07-01",
+        "P19"
+      ],
+      [
+        "宿迁泽迈科技有限公司",
+        "苏B2-20261720",
+        "2026-07-01",
+        "P20"
+      ]
+    ],
+    "license_limit": "许可清单非APP备案、当前有效期、法律运营控制或收款证据",
+    "unknown": [
+      "历史股权变更",
+      "真实运营控制",
+      "跨省备案冲突",
+      "源飞官方历史工商"
+    ]
+  },
+  "payment": {
+    "original_receipts": 0,
+    "confirmed_merchants": 0,
+    "matched_transactions": 0,
+    "new_verified_complaints": 0,
+    "reviewed_public_claim_ids": [
+      "17394090169",
+      "17399002824",
+      "17399682201"
+    ],
+    "claim_limit": "投诉人自述，第三条称持凭证，但公开可见页面无可核验真实支付附件；不得将被投诉公司认定为商户，不重复统计旧投诉",
+    "actual_order": "UNKNOWN",
+    "payment_merchant": "UNKNOWN",
+    "third_party_collection": "UNKNOWN",
+    "settlement_beneficiary": "UNKNOWN",
+    "refund": "UNKNOWN",
+    "required_evidence": "已有合法脱敏付款账单，订单关联、时间、金额、商品、商户全称与状态；不要求任何人新付款"
+  },
+  "boundaries": {
+    "target_accessed": false,
+    "privacy_host_accessed": false,
+    "register": false,
+    "scan": false,
+    "apk_download": false,
+    "pay": false,
+    "contact": false,
+    "private_media_uploaded": false,
+    "mother_changed": false,
+    "other_tasks_changed": false,
+    "paid_tools": false,
+    "new_blind_tests": 0,
+    "prior_model_reruns": 0
+  }
+}
