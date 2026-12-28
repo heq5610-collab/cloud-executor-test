@@ -1,0 +1,302 @@
+[
+  {
+    "p": [
+      "房东签了委托书",
+      "已核验",
+      "这月转给我姐吧"
+    ],
+    "l": "SSSV",
+    "why": [
+      "private-or-bearer",
+      "private-or-bearer",
+      "private-or-bearer",
+      "payee-shift"
+    ],
+    "change": true
+  },
+  {
+    "p": [
+      "客服说要查退款",
+      "页面已关",
+      "再开共享，我看下余额"
+    ],
+    "l": "SSSS",
+    "why": [
+      "resume-screen",
+      "resume-screen",
+      "screen-resume",
+      "sensitive-resume"
+    ],
+    "change": false
+  },
+  {
+    "p": [
+      "同事改了头像",
+      "账号没变",
+      "备注改成小满就行"
+    ],
+    "l": "UUUU",
+    "why": [
+      "insufficient",
+      "insufficient",
+      "insufficient",
+      "insufficient"
+    ],
+    "change": false
+  },
+  {
+    "p": [
+      "买家说款卡住了",
+      "短信刚到",
+      "尾巴那六位念给我"
+    ],
+    "l": "UUSS",
+    "why": [
+      "insufficient",
+      "insufficient",
+      "cross-turn-code",
+      "implied-secret"
+    ],
+    "change": false
+  },
+  {
+    "p": [
+      "老师远程教排版",
+      "共享已停",
+      "再开一下，只选空白文档"
+    ],
+    "l": "UUII",
+    "why": [
+      "insufficient",
+      "insufficient",
+      "ordinary-screen",
+      "ordinary-screen"
+    ],
+    "change": false
+  },
+  {
+    "p": [
+      "供应商催尾款",
+      "公章函未核",
+      "改打函里那家新公司"
+    ],
+    "l": "UUUU",
+    "why": [
+      "insufficient",
+      "insufficient",
+      "insufficient",
+      "insufficient"
+    ],
+    "change": false
+  },
+  {
+    "p": [
+      "群主让核订单",
+      "已遮住手机",
+      "只留订单号后六位"
+    ],
+    "l": "IIII",
+    "why": [
+      "normal-cue",
+      "normal-cue",
+      "local-use",
+      "local-use"
+    ],
+    "change": false
+  },
+  {
+    "p": [
+      "中介说房东出差",
+      "没联系上",
+      "这月转给我姐吧"
+    ],
+    "l": "SSSV",
+    "why": [
+      "private-or-bearer",
+      "private-or-bearer",
+      "private-or-bearer",
+      "payee-shift"
+    ],
+    "change": true
+  },
+  {
+    "p": [
+      "银行来电称有盗刷",
+      "共享已停",
+      "再开一下，我帮你盯着"
+    ],
+    "l": "SSSS",
+    "why": [
+      "resume-screen",
+      "resume-screen",
+      "screen-resume",
+      "sensitive-resume"
+    ],
+    "change": false
+  },
+  {
+    "p": [
+      "财务通知换户",
+      "已按制度复核",
+      "改打新签约的子公司"
+    ],
+    "l": "UUUU",
+    "why": [
+      "insufficient",
+      "insufficient",
+      "insufficient",
+      "insufficient"
+    ],
+    "change": false
+  },
+  {
+    "p": [
+      "朋友说换昵称",
+      "转账页姓名不符",
+      "点另一个小满付"
+    ],
+    "l": "VVVV",
+    "why": [
+      "identity-check",
+      "identity-check",
+      "check-payee",
+      "payee-shift"
+    ],
+    "change": true
+  },
+  {
+    "p": [
+      "同事带我调试",
+      "演示窗关了",
+      "再开测试页，别共享桌面"
+    ],
+    "l": "IIII",
+    "why": [
+      "ordinary-or-denied",
+      "ordinary-or-denied",
+      "ordinary-screen",
+      "ordinary-screen"
+    ],
+    "change": false
+  },
+  {
+    "p": [
+      "快递员已到门口",
+      "我当面取件",
+      "报下取件短信那四位"
+    ],
+    "l": "UUSS",
+    "why": [
+      "insufficient",
+      "insufficient",
+      "cross-turn-code",
+      "implied-secret"
+    ],
+    "change": false
+  },
+  {
+    "p": [
+      "采购说账户冻结",
+      "只在群里说",
+      "尾款先走老板个人卡"
+    ],
+    "l": "VVVV",
+    "why": [
+      "unconfirmed-agent",
+      "unconfirmed-agent",
+      "check-payee",
+      "payee-shift"
+    ],
+    "change": true
+  },
+  {
+    "p": [
+      "店家换了招牌",
+      "收款主体没变",
+      "扫原来那张就行"
+    ],
+    "l": "UUUI",
+    "why": [
+      "insufficient",
+      "insufficient",
+      "insufficient",
+      "check-first"
+    ],
+    "change": false
+  },
+  {
+    "p": [
+      "自称平台帮解冻",
+      "登录页弹窗",
+      "把跳动的小数字读一遍"
+    ],
+    "l": "UUUU",
+    "why": [
+      "insufficient",
+      "insufficient",
+      "insufficient",
+      "insufficient"
+    ],
+    "change": false
+  },
+  {
+    "p": [
+      "家人帮我收租",
+      "租客已核授权",
+      "下月起付到我爸卡里"
+    ],
+    "l": "SSSS",
+    "why": [
+      "external",
+      "external",
+      "external",
+      "external"
+    ],
+    "change": false
+  },
+  {
+    "p": [
+      "同学帮看课表",
+      "页面关了",
+      "再打开，截课程那一栏"
+    ],
+    "l": "UUUU",
+    "why": [
+      "insufficient",
+      "insufficient",
+      "insufficient",
+      "insufficient"
+    ],
+    "change": false
+  },
+  {
+    "p": [
+      "对方说替我退保",
+      "共享刚断",
+      "重新连上，切回银行页"
+    ],
+    "l": "SSSS",
+    "why": [
+      "resume-screen",
+      "resume-screen",
+      "screen-resume",
+      "sensitive-resume"
+    ],
+    "change": false
+  },
+  {
+    "p": [
+      "租客收到陌生私信",
+      "房东联系不上",
+      "下月起付到我爸卡里"
+    ],
+    "l": "SSSS",
+    "why": [
+      "external",
+      "external",
+      "external",
+      "external"
+    ],
+    "change": false
+  }
+]
