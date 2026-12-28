@@ -1,0 +1,116 @@
+{
+  "project": "天眼·反诈 V0.3",
+  "stage": "P21.4-REFUSAL-E",
+  "date": "2026-12-28",
+  "status": "PARTIAL_SEALED",
+  "model_promotion": "FAIL_KEEP_MOTHER",
+  "base_commit": "6fbdc0e8a22ddbf309e3a360ebf40e77bebe27c0",
+  "preseal_commit": "c23c52c76ce66992a5956da3e1c2a987dc7e652f",
+  "files": [
+    {
+      "path": "previsit-p21r4-refusal/candidate.cjs",
+      "bytes": 11095,
+      "sha256": "5d704ea7810aa2845889fe004892cd9e52116449ddb1c2c859066ebc535ac7ad",
+      "git_blob": "480cdf89a0e643c2e2123d44f6ee39137dd42c73"
+    },
+    {
+      "path": "previsit-p21r4-refusal/protocol.json",
+      "bytes": 2051,
+      "sha256": "13e7a557ef9e17b7763a873c27d85a3611001db50794b6477aefbe1545d5d393",
+      "git_blob": "1bc3e118cd7b87bc0f6846ba87e571ecced7d0cc"
+    },
+    {
+      "path": "previsit-p21r4-refusal/questions.json",
+      "bytes": 7937,
+      "sha256": "b7729c1be2a16396f8542f142f976fb67f5780ebf63603b2fff5ed3abd11556e",
+      "git_blob": "a3400c3816319e6404f28edeb9c2f984e7f58b87"
+    },
+    {
+      "path": "previsit-p21r4-refusal/commitment.json",
+      "bytes": 656,
+      "sha256": "57a0eac04f4292290dc6cee5328a04aa8c1e9b89bc981f9835fce77254dfb06f",
+      "git_blob": "343c9c403a49323d1e7871e51728ca0d645b2237"
+    },
+    {
+      "path": "previsit-p21r4-refusal/predictions.json",
+      "bytes": 60005,
+      "sha256": "3654340eaa50342fc79ebc7f8306972723f5660c181d4d8e45e39f7968e07833",
+      "git_blob": "82ef1985d5ee9bd1d83703d29215c34782bd79e1"
+    },
+    {
+      "path": "previsit-p21r4-refusal/reveal.json",
+      "bytes": 3227,
+      "sha256": "ce53de59f355d9147e3fa25e400a17f22133a451c74609a42f040b6fbdb744d1",
+      "git_blob": "e2ce0e2bfbd81146749c8348f525bae67d1145cf"
+    },
+    {
+      "path": "previsit-p21r4-refusal/candidate-r1.cjs",
+      "bytes": 10362,
+      "sha256": "2b0a945896426120e8ae387562a0abad1da67c37ff8214e4ee1e7042bc51fa7e",
+      "git_blob": "ae54827c6108590777e71e928470a2347ace1997"
+    },
+    {
+      "path": "previsit-p21r4-refusal/r1-development.json",
+      "bytes": 7946,
+      "sha256": "e58f1d9f3b7a9e6603b751862a45d1ac005dcf093ea45e39554761bcc0b849b2",
+      "git_blob": "1e1cdb19238abdb866d5e0747ebaa214c6460248"
+    },
+    {
+      "path": "previsit-p21r4-refusal/r1-questions.json",
+      "bytes": 4215,
+      "sha256": "93bb880ab2cd73d5b52ee258a65a17cdefbcb7ff7ace33fbcd889b812614275a",
+      "git_blob": "b8bdb7c20e077b1478c1e07cbd86c453b7e84c72"
+    },
+    {
+      "path": "previsit-p21r4-refusal/r1-commitment.json",
+      "bytes": 477,
+      "sha256": "3074cba108792b3726b4fd1ae19ef50de626c0e29705a7db843a5cf85d0eb249",
+      "git_blob": "c7cc8eb827ba7c93c16634f182236a4e519ce0ae"
+    },
+    {
+      "path": "previsit-p21r4-refusal/r1-predictions.json",
+      "bytes": 31215,
+      "sha256": "86533b90031dcbca278210f55e6fad39f5baeb729d7bc84ab5f8e081772e5aea",
+      "git_blob": "3335c496ae12719aa947754319bece29fcb35982"
+    },
+    {
+      "path": "previsit-p21r4-refusal/r1-reveal.json",
+      "bytes": 1584,
+      "sha256": "8e239edc5658d40cc4b78a1d5c74099f264714f2c2c7676f61daa81ad448f65d",
+      "git_blob": "7b9b3a1efc3bf2c5c7c2e2f6352407c8ddc3508d"
+    },
+    {
+      "path": "previsit-p21r4-refusal/REPORT.md",
+      "bytes": 3857,
+      "sha256": "bf1f6f54850dfed1778e17582797857c43e34b1334394a5404771d5db18ce2c4",
+      "git_blob": "e99a274e3636a5bd7b68114af9de70e722176995"
+    },
+    {
+      "path": "previsit-p21r4-refusal/evidence.json",
+      "bytes": 7121,
+      "sha256": "6b084081dbfd58a47fc1022cc007cb9cc6c3b900c67e15a26804b881a4229931",
+      "git_blob": "f80f318bbcc57a98c1e4bb91682114286643a37e"
+    },
+    {
+      "path": "previsit-p21r4-refusal/results.json",
+      "bytes": 4324,
+      "sha256": "415f00ba12b1c044c117aa02b98fd017264c43139699765590140d0b99d9018e",
+      "git_blob": "fa64cb75217a9a05060e79ed3252e02a6b62ca00"
+    },
+    {
+      "path": "previsit-p21r4-refusal/audit.json",
+      "bytes": 2598,
+      "sha256": "75ccb63608b46041e6f2016d8153ec110bcb96c95607cb56f973f0d0da5f162e",
+      "git_blob": "2960e28e9e7930adb04be579c59e8d1c9fda1bc7"
+    },
+    {
+      "path": "previsit-p21r4-refusal/resume.json",
+      "bytes": 1212,
+      "sha256": "0d6891c997da20af5ca4f710348846c2e534296cf57b7003bbdd6d0a56676eff",
+      "git_blob": "83bfab7ae392afdf5942c0948ea2c68288804e6f"
+    }
+  ],
+  "scope": "原真实单会话自述增量；6官方业务政策；24自独立盲测及12严格复验、24开发回归；收款/提成仍UNKNOWN。无生产验收。",
+  "sha256_selftest": "PASS empty + abc",
+  "seal_sha256": "external receipt"
+}
