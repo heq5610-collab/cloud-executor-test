@@ -1,0 +1,28 @@
+{
+  "project": "天眼·反诈 V0.3 P21",
+  "date": "2026-12-28",
+  "base": "e0c46f4824f1968b76dc308fdd55dc6b0902f3b7",
+  "baseSeal": "47fd4ac222daa7eac6946d20294ec548b1ef2c7532f3c965a98c4df34637fe1f",
+  "scope": "Research-only independent multi-turn transaction frame extraction. Never call P20 or older classifier for arbitrary turn counts. No deployment or production editing.",
+  "contract": {
+    "inputs": "Ordered explicit-speaker turns or OCR lines; preserve raw provenance (local/in-memory only); no guessed speaker or temporal ordering. Legacy 3 fields only when explicit format=legacy.",
+    "outputs": [
+      "speaker+turn+clause anchors",
+      "amount literal/currency/value when unambiguous",
+      "payer/payee if explicit; final merchant UNKNOWN",
+      "negation object and scope",
+      "service vs private benefit",
+      "condition polarity and cross-clause dependency",
+      "evidence-level: text assertion not verified payment",
+      "S/V/I/U with reason, never fraud verdict or clearance"
+    ],
+    "unknown": "Unknown speaker/ambiguous amount or payer/payee/dependent condition remains UNKNOWN; do not sum repeated amounts or infer fiat value for coins."
+  },
+  "evaluation": {
+    "development": "P20 salted 16 multi-turn already seen, compare fixed historical metrics; no new blind claim. Focus engineering unit tests for format, scope, money direction, ambiguous OCR and no fallback.",
+    "public": "New public ordinary business excerpts separate from development/real private chats; no private chat claims.",
+    "real": "Only explicitly authorized existing screenshots/recordings, actual reading, local/redacted structured data only; if inaccessible count zero. Separate raw real evaluation and extraction quality; no evidence of actual payment without source.",
+    "release": "Never automatically promote; requirement beyond P21: independent consented real forward evaluation, false positives/negatives/rejections all reported, real OCR & speaker mapping validation."
+  },
+  "privacy": "No suspect visit, scans, account activity, purchasing, private-contact, sensitive uploads, fees. Only public sources and synthetic/anonymous aggregate on research branch."
+}
