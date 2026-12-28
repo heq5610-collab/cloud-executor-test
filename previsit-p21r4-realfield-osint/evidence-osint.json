@@ -1,0 +1,288 @@
+{
+  "stage": "P21.4-REALFIELD-OSINT-B",
+  "date": "2026-12-28",
+  "base": "16772db689f62956c91e47bd6a39dbea2c21e359",
+  "status": "PARTIAL_RESEARCH_ONLY",
+  "caseIdentity": {
+    "exactApp": "UNKNOWN",
+    "observedPackage": "UNKNOWN",
+    "observedUrl": "UNKNOWN",
+    "appFamily": "甜丸 / 甜甜派对 visual-family strong candidate; not uniquely identified",
+    "userAnchor": "Requested existing app name/domain; no answer at time of record. Prior context search returned no explicit identity."
+  },
+  "publicListings": [
+    {
+      "id": "X1",
+      "grade": "VERIFIED_LISTING_FACT",
+      "source": "小米应用商店",
+      "url": "https://app.mi.com/details?id=com.shihao.sweet",
+      "readDate": "2026-12-28",
+      "app": "甜丸",
+      "package": "com.shihao.sweet",
+      "appId": "1620019",
+      "version": "3.0.1",
+      "listingUpdated": "2026-11-20",
+      "listedDeveloper": "源飞网络科技（广州）有限公司",
+      "privacyHost": "h5.sqqy168.com",
+      "actualOperator": "UNKNOWN",
+      "merchant": "UNKNOWN",
+      "storeStatus": "维护中"
+    },
+    {
+      "id": "X2",
+      "grade": "VERIFIED_LISTING_FACT",
+      "source": "小米应用商店",
+      "url": "https://app.mi.com/details?id=com.qiyue.mimi",
+      "readDate": "2026-12-28",
+      "app": "甜甜派对",
+      "package": "com.qiyue.mimi",
+      "appId": "1618746",
+      "version": "3.0.1",
+      "listingUpdated": "2026-11-17",
+      "listedDeveloper": "宿迁齐悦网络科技有限公司",
+      "privacyHost": "h5.sqqy168.com",
+      "actualOperator": "UNKNOWN",
+      "merchant": "UNKNOWN",
+      "storeStatus": "维护中",
+      "marketing": "Listing explicitly advertises AI matching and states it avoids robot replies; self-description not independent technical proof."
+    },
+    {
+      "id": "X3",
+      "grade": "VERIFIED_LISTING_FACT",
+      "source": "360应用",
+      "url": "https://m.app.so.com/detail/index?id=4686211",
+      "readDate": "2026-12-28",
+      "app": "甜丸",
+      "package": "UNKNOWN",
+      "version": "3.0.2",
+      "listingUpdated": "2026-11-30 16:56:11",
+      "listedDeveloper": "宿迁泽迈科技有限公司",
+      "privacyHost": "h5.sqqy168.com",
+      "actualOperator": "UNKNOWN",
+      "merchant": "UNKNOWN"
+    },
+    {
+      "id": "X4",
+      "grade": "THIRD_PARTY_LISTING_ONLY",
+      "source": "精品下载",
+      "url": "https://www.j9p.com/azrj/637392.html",
+      "app": "甜丸",
+      "package": "com.shihao.sweet",
+      "version": "2.3.5",
+      "listingUpdated": "2026-09-01",
+      "listedDeveloper": "宿迁时讯网络科技有限公司",
+      "listedFiling": "苏ICP备2025183264号-4A",
+      "actualOperator": "UNKNOWN",
+      "merchant": "UNKNOWN"
+    },
+    {
+      "id": "X5",
+      "grade": "THIRD_PARTY_LISTING_ONLY",
+      "source": "乐游网",
+      "url": "https://www.962.net/azsoft/639559.html",
+      "app": "甜丸",
+      "package": "com.shihao.sweet",
+      "version": "2.9.1",
+      "listedFiling": "粤ICP备2025504101号-5A",
+      "officialStatus": "UNKNOWN"
+    },
+    {
+      "id": "X6",
+      "grade": "THIRD_PARTY_LISTING_ONLY",
+      "source": "乐游网",
+      "url": "https://www.962.net/azsoft/635605.html",
+      "app": "甜甜派对",
+      "package": "com.qiyue.mimi",
+      "version": "2.9.0",
+      "listedFiling": "苏ICP备2024066227号-12A",
+      "officialStatus": "UNKNOWN"
+    }
+  ],
+  "visual": {
+    "grade": "STRONG_SIMILARITY_NOT_UNIQUE_IDENTITY",
+    "sources": [
+      {
+        "id": "IMG_X1",
+        "url": "https://file.market.xiaomi.com/thumbnail/jpeg/l395/AppStore/081f6b96d712a47e6ae31f556fa70ff5c927d2576",
+        "from": "X1",
+        "read": "Public store CDN image viewed"
+      },
+      {
+        "id": "IMG_X2",
+        "url": "https://file.market.xiaomi.com/thumbnail/jpeg/l395/AppStore/0cbb330b7de1f4cb6a5264484236b30b787bc3ac3",
+        "from": "X2",
+        "read": "Public store CDN image viewed"
+      },
+      {
+        "id": "IMG_X3",
+        "url": "https://p0.qhimg.com/t11a4d74fff04835176e1da9717.png",
+        "from": "X3",
+        "read": "Public store CDN image viewed"
+      }
+    ],
+    "reference": "Prior sealed V02 visual frames around 20/41.77s; independent agent reread 20/40s from authorized video. No personal images exported.",
+    "matches": [
+      "CPDD badge and network latency header",
+      "top right add/game/exit icons in same order",
+      "host seat and paired lower mic seats",
+      "multi-tier angular glowing room platform / heart motif",
+      "gradient add-partner buttons",
+      "right side initial-recharge reward and CP mic icons",
+      "room message feed layout"
+    ],
+    "negativeControl": "X1 and X2 use substantially same embedded room screenshot, including same stylized portraits and chat layout; wrapper marketing differences. X3 reproduces X1 promotional design. Count as largely one reused promotion asset, not independent identity confirmations. Cojoy public listing screenshot differs; CPnow screenshot inaccessible to agent, cannot exclude. CP小屋 is also generic internal feature (小米语玩 app listing).",
+    "interpretation": "Strong product/UI and marketing material relationship between listed products. Exact filmed installation, software signing, backend, legal affiliation, agency and actual money collection not established. No app or private server contacted."
+  },
+  "complaints": [
+    {
+      "id": "17403764396",
+      "date": "2026-12-26",
+      "url": "https://tousu.sina.com.cn/complaint/view/17403764396?sld=9b763e617b2a77a083619fb2b6c951e5",
+      "amountClaimCNY": 1450,
+      "classification": "OLD_P18_P19_P21.5",
+      "sourceType": "CONSUMER_ALLEGATION",
+      "status": "处理中",
+      "summary": "Complained about gifts for contact/meeting, unmet expectation and unused digital balance; title identifies company, not independently proven merchant.",
+      "merchant": "UNKNOWN",
+      "verifiedPayment": "UNKNOWN"
+    },
+    {
+      "id": "17403777858",
+      "date": "2026-12-27",
+      "url": "https://tousu.sina.com.cn/complaint/view/17403777858?sld=61b916057a45626f5e526e45d2434edb",
+      "amountClaimCNY": 1700,
+      "classification": "OLD_P18_P19",
+      "sourceType": "CONSUMER_ALLEGATION",
+      "status": "处理中",
+      "summary": "Relationship and contact conditioned on purchase and gifts; claimed WeChat Pay complaint on Dec 28. Channel allegation only.",
+      "merchant": "UNKNOWN",
+      "verifiedPayment": "UNKNOWN"
+    },
+    {
+      "id": "17403771450",
+      "date": "2026-12-27",
+      "url": "https://tousu.sina.com.cn/complaint/view/17403771450?sld=173aea7788cb6f389c7c08642ba43a6b",
+      "amountClaimCNY": 3794,
+      "classification": "OLD_P18_P21.5",
+      "sourceType": "CONSUMER_ALLEGATION",
+      "status": "处理中",
+      "summary": "Title differs from product named in body; 3794 versus 37994 and multi-payment description versus later single-payment claim. Excluded from any aggregate.",
+      "merchant": "UNKNOWN",
+      "verifiedPayment": "UNKNOWN",
+      "amountConflict": true
+    },
+    {
+      "id": "17403774016",
+      "date": "2026-12-27",
+      "url": "https://tousu.sina.com.cn/complaint/view/17403774016?sld=0e131446be695ab41e7dfb7b365d4b42",
+      "amountClaimCNY": 747,
+      "classification": "ADDITIONAL_ID_NOT_FOUND_IN_READ_PRIOR_FILES",
+      "sourceType": "CONSUMER_ALLEGATION",
+      "status": "处理中",
+      "summary": "Detail direct open confirmed ID/amount/status but body not rendered; indexed same-ID text describes alleged recharge/gift for contact or meeting, unmet promises and refund dispute; no payment proof. Search index vs direct body distinction preserved.",
+      "merchant": "UNKNOWN",
+      "verifiedPayment": "UNKNOWN",
+      "distinctComplainant": "UNKNOWN",
+      "possibleDuplicate": "No user- or transaction-level identity certified; may overlap 17403771450. Do not sum."
+    }
+  ],
+  "dedup": {
+    "checked": "Root P18 plus independent recursive baseline tree P19/P20/P21/P21.2–.7 and REALFIELD-A evidence (10 files); no standalone P21.1 directory. No 17403774016 match within this scope; not exhaustive full project.",
+    "oldIds": 3,
+    "additionalIdsWithinCheckedScope": 1,
+    "verifiedPayments": 0,
+    "newMerchantProof": 0,
+    "confirmedIndependentUsers": 0
+  },
+  "mechanism": {
+    "confirmedFromField": [
+      "Repeated identical displayed partner card across A and B",
+      "D same-city match is platform UI card; not human chat verified",
+      "recharge prompt UI shown once; trigger action and paid object unknown",
+      "different chat/room actors must remain separate"
+    ],
+    "hypotheses": [
+      {
+        "id": "H1",
+        "claim": "Platform-generated relationship card or scripted quick reply",
+        "status": "PLAUSIBLE",
+        "reason": "Identical card and action button; platform matching functions advertised. Actual sender mechanism not observed."
+      },
+      {
+        "id": "H2",
+        "claim": "Human-selected template / moderation or room role workflow",
+        "status": "PLAUSIBLE",
+        "reason": "Same function could be manually triggered. Employment and incentive terms unknown."
+      },
+      {
+        "id": "H3",
+        "claim": "Bot or coordinated paid chat accounts",
+        "status": "UNPROVEN",
+        "reason": "Timing/template similarity alone cannot prove bot, salary, commission or coordination."
+      }
+    ],
+    "rechargeCondition": "UNKNOWN",
+    "feeRule": "UNKNOWN",
+    "refundRule": "UNKNOWN"
+  },
+  "flow": [
+    {
+      "edge": "user -> recharge prompt",
+      "status": "UI_OBSERVED",
+      "amount": "UNKNOWN",
+      "actor": "observed user, no confirmed payment"
+    },
+    {
+      "edge": "consumer -> payment channel",
+      "status": "ALLEGATION_ONLY_OTHER_CASE",
+      "channel": "WeChat Pay mentioned in old complaint",
+      "merchant": "UNKNOWN",
+      "verifiedPayment": "UNKNOWN"
+    },
+    {
+      "edge": "payment channel -> collecting merchant",
+      "status": "UNKNOWN"
+    },
+    {
+      "edge": "collecting merchant -> app contract operator",
+      "status": "UNKNOWN"
+    },
+    {
+      "edge": "app -> digital balance",
+      "status": "ALLEGATION_ONLY_OTHER_CASE",
+      "token": "米豆",
+      "conversionRate": "UNKNOWN"
+    },
+    {
+      "edge": "digital balance -> platform gifts/relationship function",
+      "status": "ALLEGATION_ONLY_OTHER_CASE",
+      "giftReceiver": "UNKNOWN"
+    },
+    {
+      "edge": "gift receiver / platform -> clearing and final beneficiary",
+      "status": "UNKNOWN"
+    }
+  ],
+  "companyMerchantStatus": {
+    "宿迁齐悦网络科技有限公司": "UNKNOWN",
+    "宿迁时讯网络科技有限公司": "UNKNOWN",
+    "源飞网络科技（广州）有限公司": "UNKNOWN",
+    "宿迁泽迈科技有限公司": "UNKNOWN"
+  },
+  "limits": {
+    "officialFilingChange": "UNKNOWN",
+    "legalAffiliation": "UNKNOWN",
+    "actualContract": "UNKNOWN",
+    "actualOperator": "UNKNOWN",
+    "thirdPartyCollection": "UNKNOWN",
+    "beneficialOwnerOfFunds": "UNKNOWN",
+    "fraudVerdict": "UNKNOWN",
+    "actualPaymentsVerified": 0,
+    "noAmountsSummed": true,
+    "noPrivateMediaExported": true,
+    "noTargetAccess": true,
+    "noPayment": true,
+    "noNewRegistration": true,
+    "noPaidTool": true
+  }
+}
