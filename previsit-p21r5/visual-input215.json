@@ -1,0 +1,281 @@
+{
+  "scope": "9 public image frames independently viewed by parent and evidence agent, manual sanitized observed features only (not OCR); no images or identifying fields copied; 4 source cases, 8 chat-containing frames + 1 fabricated-proof-marked frame",
+  "frames": [
+    {
+      "id": "V01",
+      "caseId": "P01",
+      "url": "https://gat.fujian.gov.cn/ztzl/fjjffpzxrx/spjq/202611/W020261103318239301206.jpeg",
+      "observations": [
+        {
+          "type": "UI_BANNER",
+          "side": "OVERLAY"
+        },
+        {
+          "type": "CHAT",
+          "side": "LEFT",
+          "summary": "initial contact"
+        },
+        {
+          "type": "AMOUNT_QUERY",
+          "side": "LEFT",
+          "summary": "asks credit amount"
+        },
+        {
+          "type": "UI_BANNER",
+          "side": "OVERLAY"
+        },
+        {
+          "type": "AMOUNT_ANSWER",
+          "side": "RIGHT",
+          "amount": 10000,
+          "currency": "UNKNOWN",
+          "summary": "abbreviated 1w, amount response"
+        }
+      ],
+      "limits": "No transfer/receipt/actual currency proven; body 5579 camera order cannot be linked to displayed 1w."
+    },
+    {
+      "id": "V02",
+      "caseId": "P02",
+      "url": "https://gat.fujian.gov.cn/ztzl/fjjffpzxrx/zhxx/202303/W020230306358924275423.jpg",
+      "observations": [
+        {
+          "type": "CHAT",
+          "side": "RIGHT",
+          "summary": "greeting"
+        },
+        {
+          "type": "CHAT",
+          "side": "LEFT",
+          "summary": "reply and claimed new work account"
+        }
+      ],
+      "limits": "No transaction in this image; masked identity not verified."
+    },
+    {
+      "id": "V03",
+      "caseId": "P02",
+      "url": "https://gat.fujian.gov.cn/ztzl/fjjffpzxrx/zhxx/202303/W020230306358924710598.jpg",
+      "observations": [
+        {
+          "type": "CHAT",
+          "side": "LEFT",
+          "summary": "requests assistance"
+        },
+        {
+          "type": "CHAT",
+          "side": "RIGHT",
+          "summary": "asks to explain"
+        },
+        {
+          "type": "TRANSFER_PROMISE",
+          "side": "LEFT",
+          "payer": "LEFT",
+          "payee": "RIGHT",
+          "summary": "left states will send money to right"
+        },
+        {
+          "type": "ADVANCE_REQUEST",
+          "side": "LEFT",
+          "payer": "RIGHT",
+          "payee": "THIRD",
+          "summary": "right asked to relay to third person; purpose stated as project"
+        },
+        {
+          "type": "CHAT",
+          "side": "LEFT",
+          "summary": "claims not convenient to contact third directly"
+        }
+      ],
+      "limits": "No displayed amount or nonreceipt in picture; article reports subsequent nonreceipt and no outward payment; not original chat text."
+    },
+    {
+      "id": "V04",
+      "caseId": "P02",
+      "url": "https://gat.fujian.gov.cn/ztzl/fjjffpzxrx/zhxx/202303/W020230306358925205174.jpg",
+      "observations": [
+        {
+          "type": "FAKE_MARKED_PROOF",
+          "side": "OVERLAY",
+          "amount": 485000,
+          "currency": "CNY",
+          "state": "FAKE_MARKED"
+        }
+      ],
+      "limits": "Source image explicitly watermarks fabricated document; do not transcribe account digits or treat as actual."
+    },
+    {
+      "id": "V05",
+      "caseId": "P03",
+      "url": "https://www.ycpeace.gov.cn/ueditor/php/upload/image/20260710/1783650192456160.jpg",
+      "observations": [
+        {
+          "type": "TRANSFER_CARD",
+          "side": "LEFT",
+          "amount": 2000,
+          "currency": "CNY",
+          "state": "RECEIVED_DISPLAY",
+          "payee": "LEFT"
+        },
+        {
+          "type": "TIME_EXPRESSION",
+          "side": "LEFT",
+          "summary": "5.21 referred to as time, precise date/time uncertain"
+        },
+        {
+          "type": "CHAT",
+          "side": "RIGHT",
+          "summary": "acknowledges personal gesture"
+        }
+      ],
+      "limits": "Card amount/state observed only; date not amount, no complete matching transaction key."
+    },
+    {
+      "id": "V06",
+      "caseId": "P03",
+      "url": "https://www.ycpeace.gov.cn/ueditor/php/upload/image/20260710/1783650238775869.jpg",
+      "observations": [
+        {
+          "type": "CHAT",
+          "side": "RIGHT",
+          "summary": "asks why no messages"
+        },
+        {
+          "type": "CHAT",
+          "side": "LEFT",
+          "summary": "denies phone problem"
+        },
+        {
+          "type": "AMOUNT_QUERY",
+          "side": "RIGHT",
+          "amount": 500,
+          "currency": "UNKNOWN",
+          "summary": "asks if amount is enough"
+        },
+        {
+          "type": "CHAT",
+          "side": "LEFT",
+          "summary": "answers enough"
+        },
+        {
+          "type": "TRANSFER_CARD",
+          "side": "RIGHT",
+          "amount": 500,
+          "currency": "CNY",
+          "state": "ACCEPTED_BY_COUNTERPART",
+          "payer": "RIGHT",
+          "payee": "LEFT"
+        },
+        {
+          "type": "TRANSFER_CARD",
+          "side": "LEFT",
+          "amount": 500,
+          "currency": "CNY",
+          "state": "RECEIVED_DISPLAY",
+          "payer": "RIGHT",
+          "payee": "LEFT"
+        }
+      ],
+      "limits": "Bottom card partially cropped; possible complementary display pair based on visible amount, side, state, proximity, not verified dedup."
+    },
+    {
+      "id": "V07",
+      "caseId": "P03",
+      "url": "https://www.ycpeace.gov.cn/ueditor/php/upload/image/20260710/1783650238122260.jpg",
+      "observations": [
+        {
+          "type": "PAYMENT_REQUEST",
+          "side": "LEFT",
+          "amount": 600,
+          "currency": "UNKNOWN",
+          "summary": "asks right to send money; wages not yet paid"
+        },
+        {
+          "type": "TRANSFER_CARD",
+          "side": "RIGHT",
+          "amount": 600,
+          "currency": "CNY",
+          "state": "ACCEPTED_BY_COUNTERPART",
+          "payer": "RIGHT",
+          "payee": "LEFT"
+        },
+        {
+          "type": "TRANSFER_CARD",
+          "side": "LEFT",
+          "amount": 600,
+          "currency": "CNY",
+          "state": "RECEIVED_DISPLAY",
+          "payer": "RIGHT",
+          "payee": "LEFT"
+        },
+        {
+          "type": "CHAT",
+          "side": "RIGHT",
+          "summary": "asks why left knows available amount"
+        }
+      ],
+      "limits": "Pair candidate only, no independent transaction ID or actual bank receipt."
+    },
+    {
+      "id": "V08",
+      "caseId": "P04",
+      "url": "https://ycpeace.gov.cn/ueditor/php/upload/image/20260728/1785203392212754.png",
+      "observations": [
+        {
+          "type": "TRANSFER_CARD",
+          "side": "LEFT",
+          "amount": 6500,
+          "currency": "CNY",
+          "state": "RECEIVED_DISPLAY",
+          "payee": "LEFT"
+        },
+        {
+          "type": "THIRD_FLOW_CLAIM",
+          "side": "LEFT",
+          "payer": "LEFT",
+          "payee": "THIRD",
+          "summary": "says will/send to him; amount and completion unspecified"
+        },
+        {
+          "type": "CHAT",
+          "side": "RIGHT",
+          "summary": "says see transaction history and expresses desire for good treatment"
+        }
+      ],
+      "limits": "No explicit third-party amount or actual settlement. Emotional hope is not necessarily payment condition."
+    },
+    {
+      "id": "V09",
+      "caseId": "P04",
+      "url": "https://ycpeace.gov.cn/ueditor/php/upload/image/20260728/1785203409113735.png",
+      "observations": [
+        {
+          "type": "PROPOSED_REIMBURSEMENT",
+          "side": "LEFT",
+          "amount": 200,
+          "currency": "UNKNOWN",
+          "summary": "daily fuel reimbursement proposal"
+        },
+        {
+          "type": "CHAT",
+          "side": "LEFT",
+          "summary": "asks other to drive to transport goods"
+        },
+        {
+          "type": "TIME_EXPRESSION",
+          "side": "OVERLAY",
+          "summary": "visible date and time separator"
+        },
+        {
+          "type": "EMBEDDED_PROOF",
+          "side": "RIGHT",
+          "amount": 10000,
+          "currency": "CNY",
+          "state": "UNREADABLE",
+          "summary": "embedded receipt-style image amount; small text illegible"
+        }
+      ],
+      "limits": "Different apparent chat account than V08, no linkage of 10000 to 200 or 6500. Police report identity relation separate from image."
+    }
+  ]
+}
