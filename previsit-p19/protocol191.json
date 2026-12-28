@@ -1,0 +1,14 @@
+{
+  "status": "RESEARCH_ONLY",
+  "group": "C",
+  "purpose": "P19未通过双降。修订否定作用域，另一个无上下文出题者。16对全新独立合成样本，不合并、不替代A/B。",
+  "frozenInput": "58ed2319f02b4750a6105b6cb3a511cfaa924de59136d8737ee0a5a3f515c881",
+  "frozenKey": "6c933633141a287bdb75a94a9a003b6f61c66fe9f0b55498bd4f122bb0a41928",
+  "models": [
+    "dev172",
+    "p181",
+    "p19",
+    "p191"
+  ],
+  "primary": "P19.1对dev172双降且拒判不增。P18.1和P19列同题比较。继承protocol19的所有验收口径与变体。先锁程序再收题，预测入库后收答案。仅一次新题复验。"
+}
