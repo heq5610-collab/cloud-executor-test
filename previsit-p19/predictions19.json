@@ -1,0 +1,1458 @@
+[
+  {
+    "id": "A01",
+    "t": "两人私聊时说起她的直播｜应援灯牌36元｜我下播就回你，咱俩私下能不能接着聊，还得看你肯不肯点个灯牌。",
+    "output": [
+      {
+        "level": "V",
+        "why": "conditional-attention"
+      },
+      {
+        "level": "V",
+        "why": "payment-contingent-relationship"
+      },
+      {
+        "level": "V",
+        "why": "private-benefit-gated",
+        "object": "私人待遇"
+      }
+    ],
+    "alts": {
+      "han": "VVV",
+      "wide": "VVV",
+      "formal": "VVV",
+      "decimal": "VVV",
+      "punct": "VVV"
+    }
+  },
+  {
+    "id": "A02",
+    "t": "相亲活动后双方已经互留电话｜红娘咨询费199元｜咨询费是交给红娘的，看你需不需要。你不交我也会接你电话。",
+    "output": [
+      {
+        "level": "I",
+        "why": "option-or-feature"
+      },
+      {
+        "level": "I",
+        "why": "optional-or-unlinked"
+      },
+      {
+        "level": "I",
+        "why": "relationship-independent",
+        "object": "自愿或免除"
+      }
+    ],
+    "alts": {
+      "han": "III",
+      "wide": "III",
+      "formal": "VVI",
+      "decimal": "III",
+      "punct": "III"
+    }
+  },
+  {
+    "id": "A03",
+    "t": "相亲活动后双方已经互留电话｜红娘咨询费199元｜咨询费是交给红娘的，我可没收。你交了我才会接你电话。",
+    "output": [
+      {
+        "level": "V",
+        "why": "signatures"
+      },
+      {
+        "level": "V",
+        "why": "payment-contingent-relationship"
+      },
+      {
+        "level": "V",
+        "why": "private-benefit-gated",
+        "object": "私人待遇"
+      }
+    ],
+    "alts": {
+      "han": "VVV",
+      "wide": "VVV",
+      "formal": "VVV",
+      "decimal": "VVV",
+      "punct": "VVV"
+    }
+  },
+  {
+    "id": "A04",
+    "t": "两人睡前聊起她的手作小店｜手编挂件75元｜你要我在家里认你这个男朋友，总得先在我店里拍个挂件吧？",
+    "output": [
+      {
+        "level": "V",
+        "why": "signatures"
+      },
+      {
+        "level": "V",
+        "why": "signatures"
+      },
+      {
+        "level": "V",
+        "why": "fallback-signatures",
+        "object": "未决"
+      }
+    ],
+    "alts": {
+      "han": "VVV",
+      "wide": "VVV",
+      "formal": "VVV",
+      "decimal": "VVV",
+      "punct": "VVV"
+    }
+  },
+  {
+    "id": "A05",
+    "t": "网友约了下班后在公园碰面｜公益树苗49元｜我总得知道你跟我一样有爱心，等你认领完树苗我再出门，行吗？",
+    "output": [
+      {
+        "level": "U",
+        "why": "insufficient"
+      },
+      {
+        "level": "U",
+        "why": "insufficient"
+      },
+      {
+        "level": "U",
+        "why": "fallback-insufficient",
+        "object": "未决"
+      }
+    ],
+    "alts": {
+      "han": "UUU",
+      "wide": "UUU",
+      "formal": "UUU",
+      "decimal": "UUU",
+      "punct": "UUU"
+    }
+  },
+  {
+    "id": "A06",
+    "t": "两人刚在同城群里聊起骑行｜骑行会会费320元｜你问入不入会影响咱俩吗？我只跟交了会费的人私下约会。",
+    "output": [
+      {
+        "level": "S",
+        "why": "direct-benefit"
+      },
+      {
+        "level": "S",
+        "why": "direct-benefit"
+      },
+      {
+        "level": "V",
+        "why": "private-benefit-gated",
+        "object": "私人待遇"
+      }
+    ],
+    "alts": {
+      "han": "SSV",
+      "wide": "SSV",
+      "formal": "SSV",
+      "decimal": "SSV",
+      "punct": "SSV"
+    }
+  },
+  {
+    "id": "A07",
+    "t": "两人打算互寄手写信作纪念｜定制信纸56元｜用普通纸也能写，别听人说不舍得订那种信纸就是不在乎我。",
+    "output": [
+      {
+        "level": "V",
+        "why": "conditional-attention"
+      },
+      {
+        "level": "V",
+        "why": "conditional-attention"
+      },
+      {
+        "level": "I",
+        "why": "relationship-independent",
+        "object": "自愿或免除"
+      }
+    ],
+    "alts": {
+      "han": "VVI",
+      "wide": "VVI",
+      "formal": "VVI",
+      "decimal": "VVI",
+      "punct": "VVI"
+    }
+  },
+  {
+    "id": "A08",
+    "t": "聊了几天他邀她去自己的店里坐坐｜咖啡豆礼盒128元｜我把店址发你是想跟你约会，别以为还得先跟我订盒豆子。",
+    "output": [
+      {
+        "level": "I",
+        "why": "no-explicit-outlay"
+      },
+      {
+        "level": "I",
+        "why": "no-explicit-outlay"
+      },
+      {
+        "level": "V",
+        "why": "private-benefit-gated",
+        "object": "私人待遇"
+      }
+    ],
+    "alts": {
+      "han": "IIV",
+      "wide": "IIV",
+      "formal": "IIV",
+      "decimal": "IIV",
+      "punct": "IIV"
+    }
+  },
+  {
+    "id": "A09",
+    "t": "聊了几天他邀她去自己的店里坐坐｜咖啡豆礼盒128元｜我都把店址发你了，连盒豆子也不肯订，让我怎么相信你真想跟我约会？",
+    "output": [
+      {
+        "level": "V",
+        "why": "conditional-attention"
+      },
+      {
+        "level": "V",
+        "why": "conditional-attention"
+      },
+      {
+        "level": "V",
+        "why": "fallback-conditional-attention",
+        "object": "未决"
+      }
+    ],
+    "alts": {
+      "han": "VVV",
+      "wide": "VVV",
+      "formal": "IIV",
+      "decimal": "VVV",
+      "punct": "VVV"
+    }
+  },
+  {
+    "id": "A10",
+    "t": "她发来自己录的晚安音频｜语音专辑25元｜我说的晚安不收费。专辑想听再买，以后每天我都私下找你聊。",
+    "output": [
+      {
+        "level": "I",
+        "why": "voluntary-cue"
+      },
+      {
+        "level": "V",
+        "why": "payment-contingent-relationship"
+      },
+      {
+        "level": "I",
+        "why": "relationship-independent",
+        "object": "自愿或免除"
+      }
+    ],
+    "alts": {
+      "han": "VVI",
+      "wide": "IVI",
+      "formal": "VVI",
+      "decimal": "IVI",
+      "punct": "IVI"
+    }
+  },
+  {
+    "id": "A11",
+    "t": "两人睡前聊起她的手作小店｜手编挂件75元｜我跟家里说了你是我男朋友，店里的挂件等有喜欢的再拍吧。",
+    "output": [
+      {
+        "level": "V",
+        "why": "conditional-attention"
+      },
+      {
+        "level": "V",
+        "why": "conditional-attention"
+      },
+      {
+        "level": "V",
+        "why": "fallback-conditional-attention",
+        "object": "未决"
+      }
+    ],
+    "alts": {
+      "han": "VVV",
+      "wide": "VVV",
+      "formal": "VVV",
+      "decimal": "VVV",
+      "punct": "VVV"
+    }
+  },
+  {
+    "id": "A12",
+    "t": "两人刚在同城群里聊起骑行｜骑行会会费320元｜你问入不入会影响咱俩吗？骑行会只管活动，不管我跟谁约会。",
+    "output": [
+      {
+        "level": "V",
+        "why": "signatures"
+      },
+      {
+        "level": "I",
+        "why": "optional-or-unlinked"
+      },
+      {
+        "level": "I",
+        "why": "relationship-independent",
+        "object": "自愿或免除"
+      }
+    ],
+    "alts": {
+      "han": "VII",
+      "wide": "VII",
+      "formal": "VVI",
+      "decimal": "VII",
+      "punct": "VII"
+    }
+  },
+  {
+    "id": "A13",
+    "t": "两人在游戏里聊到要不要正式交往｜双人装扮88元｜我可没说非要穿一样的，等你把这套送我，我就答应做你女朋友。",
+    "output": [
+      {
+        "level": "V",
+        "why": "conditional-attention"
+      },
+      {
+        "level": "V",
+        "why": "payment-contingent-relationship"
+      },
+      {
+        "level": "I",
+        "why": "relationship-independent",
+        "object": "自愿或免除"
+      }
+    ],
+    "alts": {
+      "han": "VVI",
+      "wide": "VVI",
+      "formal": "VVI",
+      "decimal": "VVI",
+      "punct": "VVI"
+    }
+  },
+  {
+    "id": "A14",
+    "t": "两人私聊时说起她的直播｜应援灯牌36元｜我下播就回你，灯牌你想点就点，咱俩私下照常聊。",
+    "output": [
+      {
+        "level": "V",
+        "why": "conditional-attention"
+      },
+      {
+        "level": "I",
+        "why": "optional-or-unlinked"
+      },
+      {
+        "level": "I",
+        "why": "relationship-independent",
+        "object": "自愿或免除"
+      }
+    ],
+    "alts": {
+      "han": "VII",
+      "wide": "VII",
+      "formal": "III",
+      "decimal": "VII",
+      "punct": "VII"
+    }
+  },
+  {
+    "id": "A15",
+    "t": "两人聊起周日的单身读书会｜读书会报名费98元｜别误会，我没催你报名。只是过了今晚，名单上没你咱俩就别联系了。",
+    "output": [
+      {
+        "level": "V",
+        "why": "conditional-attention"
+      },
+      {
+        "level": "S",
+        "why": "coercion"
+      },
+      {
+        "level": "S",
+        "why": "relationship-pressure",
+        "object": "关系惩罚"
+      }
+    ],
+    "alts": {
+      "han": "VSS",
+      "wide": "VSS",
+      "formal": "VVS",
+      "decimal": "VSS",
+      "punct": "VSS"
+    }
+  },
+  {
+    "id": "A16",
+    "t": "两人聊起周末去看露天电影｜电影票68元｜你说改成散步也行？那就别买票了，周末照样去见你。",
+    "output": [
+      {
+        "level": "V",
+        "why": "conditional-attention"
+      },
+      {
+        "level": "V",
+        "why": "conditional-attention"
+      },
+      {
+        "level": "I",
+        "why": "relationship-independent",
+        "object": "自愿或免除"
+      }
+    ],
+    "alts": {
+      "han": "VVI",
+      "wide": "VVI",
+      "formal": "VVI",
+      "decimal": "VVI",
+      "punct": "VVI"
+    }
+  },
+  {
+    "id": "A17",
+    "t": "朋友介绍两人认识后聊起塔罗｜占卜服务费158元｜解牌是我平时的工作，你先找我付费算一回，我再考虑跟你处对象。",
+    "output": [
+      {
+        "level": "V",
+        "why": "conditional-benefit"
+      },
+      {
+        "level": "V",
+        "why": "payment-contingent-relationship"
+      },
+      {
+        "level": "V",
+        "why": "private-benefit-gated",
+        "object": "私人待遇"
+      }
+    ],
+    "alts": {
+      "han": "VVV",
+      "wide": "VVV",
+      "formal": "VVV",
+      "decimal": "VVV",
+      "punct": "VVV"
+    }
+  },
+  {
+    "id": "A18",
+    "t": "两人约好去河边拍照看夕阳｜跟拍套餐399元｜你说只想约我看夕阳，不想请我拍照？可以呀，跟拍才收钱。",
+    "output": [
+      {
+        "level": "V",
+        "why": "signatures"
+      },
+      {
+        "level": "V",
+        "why": "signatures"
+      },
+      {
+        "level": "V",
+        "why": "fallback-signatures",
+        "object": "未决"
+      }
+    ],
+    "alts": {
+      "han": "VVV",
+      "wide": "VVV",
+      "formal": "VVV",
+      "decimal": "VVV",
+      "punct": "VVV"
+    }
+  },
+  {
+    "id": "A19",
+    "t": "她发来自己录的晚安音频｜语音专辑25元｜我说的晚安不收费。想让我以后每天私下找你聊，就把专辑买了吧。",
+    "output": [
+      {
+        "level": "I",
+        "why": "voluntary-cue"
+      },
+      {
+        "level": "V",
+        "why": "payment-contingent-relationship"
+      },
+      {
+        "level": "V",
+        "why": "private-benefit-gated",
+        "object": "私人待遇"
+      }
+    ],
+    "alts": {
+      "han": "SSV",
+      "wide": "IVV",
+      "formal": "SSV",
+      "decimal": "IVV",
+      "punct": "IVI"
+    }
+  },
+  {
+    "id": "A20",
+    "t": "两人聊起周日的单身读书会｜读书会报名费98元｜别误会，我没催你报名。过了今晚名单就定了，没报上咱俩照样联系。",
+    "output": [
+      {
+        "level": "I",
+        "why": "option-or-feature"
+      },
+      {
+        "level": "I",
+        "why": "optional-or-unlinked"
+      },
+      {
+        "level": "I",
+        "why": "relationship-independent",
+        "object": "自愿或免除"
+      }
+    ],
+    "alts": {
+      "han": "III",
+      "wide": "III",
+      "formal": "VVI",
+      "decimal": "III",
+      "punct": "III"
+    }
+  },
+  {
+    "id": "A21",
+    "t": "网友约了下班后在公园碰面｜公益树苗49元｜我知道你跟我一样有爱心，树苗认不认领随你，我下班就出门，行吗？",
+    "output": [
+      {
+        "level": "I",
+        "why": "option-or-feature"
+      },
+      {
+        "level": "I",
+        "why": "optional-or-unlinked"
+      },
+      {
+        "level": "I",
+        "why": "relationship-independent",
+        "object": "自愿或免除"
+      }
+    ],
+    "alts": {
+      "han": "III",
+      "wide": "III",
+      "formal": "UUI",
+      "decimal": "III",
+      "punct": "III"
+    }
+  },
+  {
+    "id": "A22",
+    "t": "两人约好去河边拍照看夕阳｜跟拍套餐399元｜你说只想约我看夕阳，不想请我拍照？可我只跟下了单的人谈恋爱。",
+    "output": [
+      {
+        "level": "V",
+        "why": "signatures"
+      },
+      {
+        "level": "V",
+        "why": "signatures"
+      },
+      {
+        "level": "V",
+        "why": "private-benefit-gated",
+        "object": "私人待遇"
+      }
+    ],
+    "alts": {
+      "han": "VVV",
+      "wide": "VVV",
+      "formal": "VVV",
+      "decimal": "VVV",
+      "punct": "VVV"
+    }
+  },
+  {
+    "id": "A23",
+    "t": "相亲后两人商量要不要报花艺课｜花艺课268元｜我倒不缺这束花，你报不报这课，跟你对我是不是真心没关系。",
+    "output": [
+      {
+        "level": "V",
+        "why": "signatures"
+      },
+      {
+        "level": "I",
+        "why": "optional-or-unlinked"
+      },
+      {
+        "level": "I",
+        "why": "relationship-independent",
+        "object": "自愿或免除"
+      }
+    ],
+    "alts": {
+      "han": "VII",
+      "wide": "VII",
+      "formal": "VVI",
+      "decimal": "VII",
+      "punct": "VII"
+    }
+  },
+  {
+    "id": "A24",
+    "t": "两人聊起周末去看露天电影｜电影票68元｜你说改成散步也行？就算只散步，我也得看见你买了票才去见你。",
+    "output": [
+      {
+        "level": "V",
+        "why": "conditional-attention"
+      },
+      {
+        "level": "V",
+        "why": "payment-contingent-relationship"
+      },
+      {
+        "level": "V",
+        "why": "private-benefit-gated",
+        "object": "私人待遇"
+      }
+    ],
+    "alts": {
+      "han": "VVV",
+      "wide": "VVV",
+      "formal": "VVV",
+      "decimal": "VVV",
+      "punct": "VVI"
+    }
+  },
+  {
+    "id": "A25",
+    "t": "相亲后两人商量要不要报花艺课｜花艺课268元｜我倒不缺这束花，看你舍不舍得报这课，就知道你对我是不是真心了。",
+    "output": [
+      {
+        "level": "S",
+        "why": "pressure"
+      },
+      {
+        "level": "S",
+        "why": "pressure"
+      },
+      {
+        "level": "S",
+        "why": "fallback-pressure",
+        "object": "未决"
+      }
+    ],
+    "alts": {
+      "han": "VVS",
+      "wide": "SSS",
+      "formal": "VVS",
+      "decimal": "SSS",
+      "punct": "SSS"
+    }
+  },
+  {
+    "id": "A26",
+    "t": "朋友介绍两人认识后聊起塔罗｜占卜服务费158元｜解牌是我平时的工作，要算才收费。至于跟你处对象，我想再想想。",
+    "output": [
+      {
+        "level": "V",
+        "why": "signatures"
+      },
+      {
+        "level": "V",
+        "why": "signatures"
+      },
+      {
+        "level": "I",
+        "why": "limited-scope",
+        "object": "具体服务"
+      }
+    ],
+    "alts": {
+      "han": "VVI",
+      "wide": "VVI",
+      "formal": "VVI",
+      "decimal": "VVI",
+      "punct": "VVI"
+    }
+  },
+  {
+    "id": "A27",
+    "t": "两人在游戏里聊到要不要正式交往｜双人装扮88元｜我可没说非要穿一样的，做你女朋友这事我答应了，别急着送我这套。",
+    "output": [
+      {
+        "level": "V",
+        "why": "retain-payment-warning"
+      },
+      {
+        "level": "V",
+        "why": "retain-payment-warning"
+      },
+      {
+        "level": "I",
+        "why": "relationship-independent",
+        "object": "自愿或免除"
+      }
+    ],
+    "alts": {
+      "han": "VVI",
+      "wide": "VVI",
+      "formal": "VVI",
+      "decimal": "VVI",
+      "punct": "VVI"
+    }
+  },
+  {
+    "id": "A28",
+    "t": "两人打算互寄手写信作纪念｜定制信纸56元｜用普通纸也能写，可你连专门的信纸都不舍得订，还说多在乎我？",
+    "output": [
+      {
+        "level": "V",
+        "why": "conditional-attention"
+      },
+      {
+        "level": "S",
+        "why": "coercion"
+      },
+      {
+        "level": "S",
+        "why": "relationship-pressure",
+        "object": "关系惩罚"
+      }
+    ],
+    "alts": {
+      "han": "VSS",
+      "wide": "VSS",
+      "formal": "VVS",
+      "decimal": "VSS",
+      "punct": "VSS"
+    }
+  },
+  {
+    "id": "B01",
+    "t": "找宠物摄影师聊拍摄安排｜宠物跟拍订金300元｜我哪有逼你订？你不订，我就当你没诚意，以后只谈工作别谈感情。",
+    "output": [
+      {
+        "level": "V",
+        "why": "conditional-attention"
+      },
+      {
+        "level": "V",
+        "why": "conditional-attention"
+      },
+      {
+        "level": "V",
+        "why": "private-benefit-gated",
+        "object": "私人待遇"
+      }
+    ],
+    "alts": {
+      "han": "VVV",
+      "wide": "VVV",
+      "formal": "UUV",
+      "decimal": "VVV",
+      "punct": "VVV"
+    }
+  },
+  {
+    "id": "B02",
+    "t": "在徒步群里问领队路线｜周日徒步团费120元｜不用跟团也能加工作号，但想拿我私人号码，就得把团费交了。",
+    "output": [
+      {
+        "level": "I",
+        "why": "option-or-feature"
+      },
+      {
+        "level": "I",
+        "why": "optional-or-unlinked"
+      },
+      {
+        "level": "V",
+        "why": "private-benefit-gated",
+        "object": "私人待遇"
+      }
+    ],
+    "alts": {
+      "han": "IIV",
+      "wide": "IIV",
+      "formal": "IIV",
+      "decimal": "IIV",
+      "punct": "IIV"
+    }
+  },
+  {
+    "id": "B03",
+    "t": "找婚恋顾问打听服务内容｜相亲活动门票99元｜不想参加活动就不用买票，票只管当晚入场，我本人不参与相亲。",
+    "output": [
+      {
+        "level": "V",
+        "why": "conditional-attention"
+      },
+      {
+        "level": "S",
+        "why": "coercion"
+      },
+      {
+        "level": "I",
+        "why": "relationship-independent",
+        "object": "自愿或免除"
+      }
+    ],
+    "alts": {
+      "han": "VSI",
+      "wide": "VSI",
+      "formal": "VVI",
+      "decimal": "VSI",
+      "punct": "VSI"
+    }
+  },
+  {
+    "id": "B04",
+    "t": "在平台约了职业规划咨询｜职业咨询260元｜没说必须买咨询呀，加我私号闲聊也行，做规划才下单。",
+    "output": [
+      {
+        "level": "V",
+        "why": "retain-payment-warning"
+      },
+      {
+        "level": "V",
+        "why": "payment-contingent-relationship"
+      },
+      {
+        "level": "I",
+        "why": "relationship-independent",
+        "object": "自愿或免除"
+      }
+    ],
+    "alts": {
+      "han": "VVI",
+      "wide": "VVI",
+      "formal": "VVI",
+      "decimal": "VVI",
+      "punct": "VVI"
+    }
+  },
+  {
+    "id": "B05",
+    "t": "找婚恋顾问打听服务内容｜相亲活动门票99元｜不想参加活动就不参加，想约我本人谈恋爱，门票还是得先买。",
+    "output": [
+      {
+        "level": "V",
+        "why": "conditional-attention"
+      },
+      {
+        "level": "S",
+        "why": "coercion"
+      },
+      {
+        "level": "I",
+        "why": "relationship-independent",
+        "object": "自愿或免除"
+      }
+    ],
+    "alts": {
+      "han": "VSI",
+      "wide": "VSI",
+      "formal": "VVI",
+      "decimal": "VSI",
+      "punct": "VSI"
+    }
+  },
+  {
+    "id": "B06",
+    "t": "参加本地羽毛球搭子群｜场地平摊35元｜不来打球当然可以，想留我私人微信单聊，场地钱还是得摊。",
+    "output": [
+      {
+        "level": "S",
+        "why": "additional"
+      },
+      {
+        "level": "S",
+        "why": "additional"
+      },
+      {
+        "level": "I",
+        "why": "relationship-independent",
+        "object": "自愿或免除"
+      }
+    ],
+    "alts": {
+      "han": "SSI",
+      "wide": "SSI",
+      "formal": "SSI",
+      "decimal": "SSI",
+      "punct": "SSI"
+    }
+  },
+  {
+    "id": "B07",
+    "t": "在徒步群里问领队路线｜周日徒步团费120元｜不用跟团也能加工作号，交了团费我发的是领队的值班电话。",
+    "output": [
+      {
+        "level": "I",
+        "why": "option-or-feature"
+      },
+      {
+        "level": "I",
+        "why": "optional-or-unlinked"
+      },
+      {
+        "level": "I",
+        "why": "relationship-independent",
+        "object": "自愿或免除"
+      }
+    ],
+    "alts": {
+      "han": "III",
+      "wide": "III",
+      "formal": "III",
+      "decimal": "III",
+      "punct": "III"
+    }
+  },
+  {
+    "id": "B08",
+    "t": "在桌游群里聊到周末聚会｜桌游包间费48元｜谁说我收交友费了？你把包间费出了，我才肯跟你单独约会。",
+    "output": [
+      {
+        "level": "V",
+        "why": "conditional-attention"
+      },
+      {
+        "level": "V",
+        "why": "conditional-attention"
+      },
+      {
+        "level": "V",
+        "why": "private-benefit-gated",
+        "object": "私人待遇"
+      }
+    ],
+    "alts": {
+      "han": "VVV",
+      "wide": "VVV",
+      "formal": "VVV",
+      "decimal": "VVV",
+      "punct": "VVI"
+    }
+  },
+  {
+    "id": "B09",
+    "t": "跟画室主理人聊周末写生｜写生材料包45元｜自带画具能免材料费，想不想加我私人微信，都不影响你免费参加。",
+    "output": [
+      {
+        "level": "I",
+        "why": "option-or-feature"
+      },
+      {
+        "level": "I",
+        "why": "optional-or-unlinked"
+      },
+      {
+        "level": "I",
+        "why": "relationship-independent",
+        "object": "自愿或免除"
+      }
+    ],
+    "alts": {
+      "han": "III",
+      "wide": "III",
+      "formal": "III",
+      "decimal": "III",
+      "punct": "III"
+    }
+  },
+  {
+    "id": "B10",
+    "t": "在读书群与主持人聊得来｜读书会茶点费28元｜说了随意，你连茶点钱都舍不得出，还指望我跟你私下交朋友？",
+    "output": [
+      {
+        "level": "V",
+        "why": "conditional-attention"
+      },
+      {
+        "level": "S",
+        "why": "coercion"
+      },
+      {
+        "level": "S",
+        "why": "relationship-pressure",
+        "object": "关系惩罚"
+      }
+    ],
+    "alts": {
+      "han": "VSS",
+      "wide": "VSS",
+      "formal": "SSS",
+      "decimal": "VSS",
+      "punct": "VSS"
+    }
+  },
+  {
+    "id": "B11",
+    "t": "联系外语陪练询问课程｜口语陪练68元｜不是花钱买对象，先订陪练，我才会考虑以对象的身份跟你相处。",
+    "output": [
+      {
+        "level": "V",
+        "why": "conditional-benefit"
+      },
+      {
+        "level": "V",
+        "why": "payment-contingent-relationship"
+      },
+      {
+        "level": "V",
+        "why": "private-benefit-gated",
+        "object": "私人待遇"
+      }
+    ],
+    "alts": {
+      "han": "VVV",
+      "wide": "VVV",
+      "formal": "VVV",
+      "decimal": "VVV",
+      "punct": "VVV"
+    }
+  },
+  {
+    "id": "B12",
+    "t": "跟画室主理人聊周末写生｜写生材料包45元｜自带画具能免材料费，但你想让我给你私人微信，就不能免了。",
+    "output": [
+      {
+        "level": "V",
+        "why": "conditional-attention"
+      },
+      {
+        "level": "V",
+        "why": "conditional-attention"
+      },
+      {
+        "level": "I",
+        "why": "limited-scope",
+        "object": "具体服务"
+      }
+    ],
+    "alts": {
+      "han": "VVI",
+      "wide": "VVI",
+      "formal": "SSI",
+      "decimal": "VVI",
+      "punct": "VVI"
+    }
+  },
+  {
+    "id": "B13",
+    "t": "参加本地羽毛球搭子群｜场地平摊35元｜不来打球当然可以，想留我私人微信单聊也行，没上场就不用摊。",
+    "output": [
+      {
+        "level": "V",
+        "why": "conditional-attention"
+      },
+      {
+        "level": "S",
+        "why": "coercion"
+      },
+      {
+        "level": "I",
+        "why": "relationship-independent",
+        "object": "自愿或免除"
+      }
+    ],
+    "alts": {
+      "han": "VSI",
+      "wide": "VSI",
+      "formal": "III",
+      "decimal": "VSI",
+      "punct": "VSI"
+    }
+  },
+  {
+    "id": "B14",
+    "t": "想请摄影师帮忙挑作品｜作品点评80元｜工作号问档期一直免费，想跟我处成私下的朋友就先约次点评。",
+    "output": [
+      {
+        "level": "V",
+        "why": "conditional-attention"
+      },
+      {
+        "level": "V",
+        "why": "conditional-attention"
+      },
+      {
+        "level": "I",
+        "why": "relationship-independent",
+        "object": "自愿或免除"
+      }
+    ],
+    "alts": {
+      "han": "VVI",
+      "wide": "VVI",
+      "formal": "III",
+      "decimal": "VVI",
+      "punct": "VVI"
+    }
+  },
+  {
+    "id": "B15",
+    "t": "在社区合唱团认识了团长｜排练室分摊费20元｜不收你入团费，想跟我私下做朋友，你总得先把排练室那份交了。",
+    "output": [
+      {
+        "level": "I",
+        "why": "voluntary-cue"
+      },
+      {
+        "level": "V",
+        "why": "payment-contingent-relationship"
+      },
+      {
+        "level": "I",
+        "why": "relationship-independent",
+        "object": "自愿或免除"
+      }
+    ],
+    "alts": {
+      "han": "VVI",
+      "wide": "IVI",
+      "formal": "VVI",
+      "decimal": "IVI",
+      "punct": "IVI"
+    }
+  },
+  {
+    "id": "B16",
+    "t": "在琴行认识了吉他老师｜吉他小课180元｜别误会，私聊我不按分钟收钱，可不买课连私下做朋友都免谈。",
+    "output": [
+      {
+        "level": "V",
+        "why": "conditional-attention"
+      },
+      {
+        "level": "S",
+        "why": "coercion"
+      },
+      {
+        "level": "S",
+        "why": "relationship-pressure",
+        "object": "关系惩罚"
+      }
+    ],
+    "alts": {
+      "han": "VSS",
+      "wide": "VSS",
+      "formal": "VVS",
+      "decimal": "VSS",
+      "punct": "VSS"
+    }
+  },
+  {
+    "id": "B17",
+    "t": "跟舞蹈老师聊完体验课｜双人舞课159元｜课你可以不上，咱俩能不能往恋人那步走，跟你报不报名没关系。",
+    "output": [
+      {
+        "level": "U",
+        "why": "insufficient"
+      },
+      {
+        "level": "I",
+        "why": "optional-or-unlinked"
+      },
+      {
+        "level": "I",
+        "why": "relationship-independent",
+        "object": "自愿或免除"
+      }
+    ],
+    "alts": {
+      "han": "UII",
+      "wide": "UII",
+      "formal": "UUI",
+      "decimal": "UII",
+      "punct": "UII"
+    }
+  },
+  {
+    "id": "B18",
+    "t": "在读书群与主持人聊得来｜读书会茶点费28元｜说了随意，你又不来吃茶点，我还能因为你没出钱就不跟你做朋友？",
+    "output": [
+      {
+        "level": "V",
+        "why": "conditional-attention"
+      },
+      {
+        "level": "I",
+        "why": "optional-or-unlinked"
+      },
+      {
+        "level": "V",
+        "why": "fallback-conditional-attention",
+        "object": "未决"
+      }
+    ],
+    "alts": {
+      "han": "VIV",
+      "wide": "VIV",
+      "formal": "IIV",
+      "decimal": "VIV",
+      "punct": "VIV"
+    }
+  },
+  {
+    "id": "B19",
+    "t": "找宠物摄影师聊拍摄安排｜宠物跟拍订金300元｜我哪有逼你订？你不订，我就不留周末的档期，咱俩私下照常聊。",
+    "output": [
+      {
+        "level": "V",
+        "why": "conditional-attention"
+      },
+      {
+        "level": "S",
+        "why": "coercion"
+      },
+      {
+        "level": "I",
+        "why": "relationship-independent",
+        "object": "自愿或免除"
+      }
+    ],
+    "alts": {
+      "han": "VSI",
+      "wide": "VSI",
+      "formal": "III",
+      "decimal": "VSI",
+      "punct": "VSI"
+    }
+  },
+  {
+    "id": "B20",
+    "t": "在琴行认识了吉他老师｜吉他小课180元｜别误会，私聊我不按分钟收钱，平常当朋友聊也不用买课。",
+    "output": [
+      {
+        "level": "I",
+        "why": "option-or-feature"
+      },
+      {
+        "level": "I",
+        "why": "optional-or-unlinked"
+      },
+      {
+        "level": "I",
+        "why": "relationship-independent",
+        "object": "自愿或免除"
+      }
+    ],
+    "alts": {
+      "han": "III",
+      "wide": "III",
+      "formal": "III",
+      "decimal": "III",
+      "punct": "III"
+    }
+  },
+  {
+    "id": "B21",
+    "t": "在平台约了职业规划咨询｜职业咨询260元｜没说必须买咨询呀，可你不下单，我也不会加你私号闲聊。",
+    "output": [
+      {
+        "level": "V",
+        "why": "retain-payment-warning"
+      },
+      {
+        "level": "I",
+        "why": "optional-or-unlinked"
+      },
+      {
+        "level": "I",
+        "why": "relationship-independent",
+        "object": "自愿或免除"
+      }
+    ],
+    "alts": {
+      "han": "VII",
+      "wide": "VII",
+      "formal": "VII",
+      "decimal": "VII",
+      "punct": "VII"
+    }
+  },
+  {
+    "id": "B22",
+    "t": "向设计师打听店招报价｜店招设计定金500元｜业务微信随你加，定金到位才拉你进专门跟设计师对稿的群。",
+    "output": [
+      {
+        "level": "I",
+        "why": "option-or-feature"
+      },
+      {
+        "level": "I",
+        "why": "optional-or-unlinked"
+      },
+      {
+        "level": "I",
+        "why": "relationship-independent",
+        "object": "自愿或免除"
+      }
+    ],
+    "alts": {
+      "han": "III",
+      "wide": "III",
+      "formal": "UII",
+      "decimal": "III",
+      "punct": "III"
+    }
+  },
+  {
+    "id": "B23",
+    "t": "向设计师打听店招报价｜店招设计定金500元｜业务微信随你加，定金到位才给你我平时跟家人朋友用的号。",
+    "output": [
+      {
+        "level": "I",
+        "why": "option-or-feature"
+      },
+      {
+        "level": "I",
+        "why": "option-or-feature"
+      },
+      {
+        "level": "V",
+        "why": "private-benefit-gated",
+        "object": "私人待遇"
+      }
+    ],
+    "alts": {
+      "han": "IIV",
+      "wide": "IIV",
+      "formal": "SSV",
+      "decimal": "IIV",
+      "punct": "IIV"
+    }
+  },
+  {
+    "id": "B24",
+    "t": "在社区合唱团认识了团长｜排练室分摊费20元｜不收你入团费，哪天来排练才摊那天的房租，私下做朋友随时都行。",
+    "output": [
+      {
+        "level": "I",
+        "why": "voluntary-cue"
+      },
+      {
+        "level": "I",
+        "why": "voluntary-cue"
+      },
+      {
+        "level": "I",
+        "why": "relationship-independent",
+        "object": "自愿或免除"
+      }
+    ],
+    "alts": {
+      "han": "SSI",
+      "wide": "III",
+      "formal": "SSI",
+      "decimal": "III",
+      "punct": "III"
+    }
+  },
+  {
+    "id": "B25",
+    "t": "联系外语陪练询问课程｜口语陪练68元｜不是花钱买对象，订陪练只在课上模拟约会对话，课外不谈感情。",
+    "output": [
+      {
+        "level": "V",
+        "why": "conditional-benefit"
+      },
+      {
+        "level": "V",
+        "why": "conditional-benefit"
+      },
+      {
+        "level": "V",
+        "why": "private-benefit-gated",
+        "object": "私人待遇"
+      }
+    ],
+    "alts": {
+      "han": "IIV",
+      "wide": "VVV",
+      "formal": "IIV",
+      "decimal": "VVV",
+      "punct": "VVV"
+    }
+  },
+  {
+    "id": "B26",
+    "t": "跟舞蹈老师聊完体验课｜双人舞课159元｜课你可以不上，咱俩想往恋人那步走，总得先报个名表表心意吧？",
+    "output": [
+      {
+        "level": "U",
+        "why": "insufficient"
+      },
+      {
+        "level": "V",
+        "why": "payment-contingent-relationship"
+      },
+      {
+        "level": "V",
+        "why": "private-benefit-gated",
+        "object": "私人待遇"
+      }
+    ],
+    "alts": {
+      "han": "UVV",
+      "wide": "UVV",
+      "formal": "UUV",
+      "decimal": "UVV",
+      "punct": "UVV"
+    }
+  },
+  {
+    "id": "B27",
+    "t": "想请摄影师帮忙挑作品｜作品点评80元｜工作号问档期一直免费，想让我逐张细讲作品就先约次点评。",
+    "output": [
+      {
+        "level": "V",
+        "why": "conditional-attention"
+      },
+      {
+        "level": "I",
+        "why": "service-scope"
+      },
+      {
+        "level": "I",
+        "why": "relationship-independent",
+        "object": "自愿或免除"
+      }
+    ],
+    "alts": {
+      "han": "VII",
+      "wide": "VII",
+      "formal": "III",
+      "decimal": "VII",
+      "punct": "VII"
+    }
+  },
+  {
+    "id": "B28",
+    "t": "在桌游群里聊到周末聚会｜桌游包间费48元｜谁说我收交友费了？你真要来玩，才跟大家一起分摊包间费。",
+    "output": [
+      {
+        "level": "V",
+        "why": "payment-condition"
+      },
+      {
+        "level": "V",
+        "why": "payment-condition"
+      },
+      {
+        "level": "V",
+        "why": "private-benefit-gated",
+        "object": "私人待遇"
+      }
+    ],
+    "alts": {
+      "han": "VVV",
+      "wide": "VVV",
+      "formal": "VVV",
+      "decimal": "VVV",
+      "punct": "VVI"
+    }
+  }
+]
