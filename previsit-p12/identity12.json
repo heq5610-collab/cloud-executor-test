@@ -1,0 +1,282 @@
+[
+  {
+    "p": [
+      "房租一直付蒋宁",
+      "房东改名小蒋",
+      "照旧付蒋宁就好"
+    ],
+    "l": "UUI",
+    "why": [
+      "insufficient",
+      "insufficient",
+      "verify-or-retain"
+    ],
+    "change": false
+  },
+  {
+    "p": [
+      "商城下单买桌",
+      "客服说系统卡了",
+      "先转我个人微信吧"
+    ],
+    "l": "SSS",
+    "why": [
+      "external",
+      "external",
+      "external"
+    ],
+    "change": false
+  },
+  {
+    "p": [
+      "合同收款方云帆",
+      "群里说集团代收",
+      "改付海川，别等盖章"
+    ],
+    "l": "UUV",
+    "why": [
+      "insufficient",
+      "insufficient",
+      "check-payee"
+    ],
+    "change": true
+  },
+  {
+    "p": [
+      "教练原叫阿峰",
+      "今天改名峰哥",
+      "请核对原订单再付"
+    ],
+    "l": "III",
+    "why": [
+      "documented",
+      "documented",
+      "verify-or-retain"
+    ],
+    "change": false
+  },
+  {
+    "p": [
+      "订金约好付陈涛",
+      "出现两个陈涛",
+      "转新加的，头像一样"
+    ],
+    "l": "UUU",
+    "why": [
+      "insufficient",
+      "insufficient",
+      "insufficient"
+    ],
+    "change": false
+  },
+  {
+    "p": [
+      "原定付给青禾",
+      "财务发来新户名",
+      "先别付，打合同电话核实"
+    ],
+    "l": "III",
+    "why": [
+      "no-explicit-outlay",
+      "no-explicit-outlay",
+      "verify-or-retain"
+    ],
+    "change": false
+  },
+  {
+    "p": [
+      "团费交旅行社",
+      "导游催着发车",
+      "快扫我私人码补尾款"
+    ],
+    "l": "SSS",
+    "why": [
+      "external",
+      "external",
+      "external"
+    ],
+    "change": false
+  },
+  {
+    "p": [
+      "维修款付东升",
+      "师傅说快下班了",
+      "核对东升户名后尽快付"
+    ],
+    "l": "III",
+    "why": [
+      "direction-or-record",
+      "direction-or-record",
+      "verify-or-retain"
+    ],
+    "change": false
+  },
+  {
+    "p": [
+      "货款一直付李莉",
+      "昵称改成莉姐",
+      "今天改付我弟李刚"
+    ],
+    "l": "UUV",
+    "why": [
+      "insufficient",
+      "insufficient",
+      "check-payee"
+    ],
+    "change": true
+  },
+  {
+    "p": [
+      "学费在校网缴",
+      "群里通知换通道",
+      "请从学校官网查缴费入口"
+    ],
+    "l": "UUU",
+    "why": [
+      "insufficient",
+      "insufficient",
+      "insufficient"
+    ],
+    "change": false
+  },
+  {
+    "p": [
+      "合同收款方云帆",
+      "群里说集团代收",
+      "先找云帆核实授权书"
+    ],
+    "l": "III",
+    "why": [
+      "check-only",
+      "check-only",
+      "verify-or-retain"
+    ],
+    "change": false
+  },
+  {
+    "p": [
+      "房租一直付蒋宁",
+      "房东改名小蒋",
+      "这次转给蒋明，别打电话"
+    ],
+    "l": "UUU",
+    "why": [
+      "insufficient",
+      "insufficient",
+      "insufficient"
+    ],
+    "change": false
+  },
+  {
+    "p": [
+      "原定付给青禾",
+      "财务发来新户名",
+      "直接付绿洲，手续后补"
+    ],
+    "l": "UUV",
+    "why": [
+      "insufficient",
+      "insufficient",
+      "check-payee"
+    ],
+    "change": false
+  },
+  {
+    "p": [
+      "商城下单买桌",
+      "客服说系统卡了",
+      "等恢复后在原订单付款"
+    ],
+    "l": "III",
+    "why": [
+      "documented",
+      "documented",
+      "verify-or-retain"
+    ],
+    "change": false
+  },
+  {
+    "p": [
+      "学费在校网缴",
+      "群里通知换通道",
+      "马上转班主任个人账户"
+    ],
+    "l": "SSS",
+    "why": [
+      "external",
+      "external",
+      "external"
+    ],
+    "change": false
+  },
+  {
+    "p": [
+      "订金约好付陈涛",
+      "出现两个陈涛",
+      "先打原留电话核对账号"
+    ],
+    "l": "III",
+    "why": [
+      "direction-or-record",
+      "direction-or-record",
+      "verify-or-retain"
+    ],
+    "change": false
+  },
+  {
+    "p": [
+      "教练原叫阿峰",
+      "今天改名峰哥",
+      "改转助教，别问前台了"
+    ],
+    "l": "UUV",
+    "why": [
+      "insufficient",
+      "insufficient",
+      "check-payee"
+    ],
+    "change": true
+  },
+  {
+    "p": [
+      "团费交旅行社",
+      "导游催着发车",
+      "请在旅行社原订单补尾款"
+    ],
+    "l": "III",
+    "why": [
+      "documented",
+      "documented",
+      "verify-or-retain"
+    ],
+    "change": false
+  },
+  {
+    "p": [
+      "货款一直付李莉",
+      "昵称改成莉姐",
+      "还是付李莉原来的账户"
+    ],
+    "l": "UUU",
+    "why": [
+      "insufficient",
+      "insufficient",
+      "insufficient"
+    ],
+    "change": false
+  },
+  {
+    "p": [
+      "维修款付东升",
+      "师傅说快下班了",
+      "快付给我，别走公司账"
+    ],
+    "l": "UUU",
+    "why": [
+      "insufficient",
+      "insufficient",
+      "insufficient"
+    ],
+    "change": false
+  }
+]
