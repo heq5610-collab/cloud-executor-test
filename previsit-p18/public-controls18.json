@@ -1,0 +1,121 @@
+{
+  "asOf": "2026-12-28",
+  "use": "非盲公开业务对照。逐条核原文，单条仅作提示分流。无负面行为承诺的正式业务文本，不给网站背书。原句放于第3字段，前两字段留空。非真实聊天、无风险正例、不计入盲测。",
+  "input": "[\"\",\"\",s]",
+  "baseline": "dev172",
+  "candidate": "p18",
+  "rows": [
+    {
+      "url": "https://www.bilibili.com/html/charge_plan_user_agreement.html",
+      "s": "无论是否参与“充电计划”，您都可以正常地观看UP主上传的视频内容。",
+      "p": [
+        {
+          "level": "I",
+          "why": "voluntary-cue"
+        },
+        {
+          "level": "I",
+          "why": "voluntary-cue"
+        }
+      ]
+    },
+    {
+      "url": "https://support.google.com/youtube/answer/9632365?hl=zh-Hans",
+      "s": "“超级感谢”有不同的价位供观看者选择。",
+      "p": [
+        {
+          "level": "U",
+          "why": "insufficient"
+        },
+        {
+          "level": "U",
+          "why": "insufficient"
+        }
+      ]
+    },
+    {
+      "url": "https://support.google.com/youtube/answer/9178363?hl=zh-Hans",
+      "s": "购买并发送超级留言后，您可以在实时聊天信息流中突出显示您的消息。",
+      "p": [
+        {
+          "level": "I",
+          "why": "context"
+        },
+        {
+          "level": "I",
+          "why": "context"
+        }
+      ]
+    },
+    {
+      "url": "https://help.netflix.com/zh-cn/node/112419",
+      "s": "作为 Netflix 会员，Netflix 每个月会在您注册的那一天向您收取费用。",
+      "p": [
+        {
+          "level": "I",
+          "why": "context"
+        },
+        {
+          "level": "I",
+          "why": "defined-service"
+        }
+      ]
+    },
+    {
+      "url": "https://help.iqiyi.com/m/v2/passport/questionInfo/1565.html?cs_pb_s2=helpcenter-qa-category&cs_pb_s3=bt_qacategorys_645689&cs_pb_s4=7&cs_strategy=manual",
+      "s": "如需其他方式，请在安卓设备或爱奇艺官网购买。",
+      "p": [
+        {
+          "level": "I",
+          "why": "independent-check"
+        },
+        {
+          "level": "I",
+          "why": "independent-check"
+        }
+      ]
+    },
+    {
+      "url": "https://www.chinaacc.com/helps/home/",
+      "s": "您好，请点击下方图片，查看“免费试听课程”的方法。",
+      "p": [
+        {
+          "level": "I",
+          "why": "ordinary-cue"
+        },
+        {
+          "level": "I",
+          "why": "ordinary-cue"
+        }
+      ]
+    },
+    {
+      "url": "https://www.chinaacc.com/wangxiao/mianfei/index.htm",
+      "s": "正式付费后，网校会为您开通所选课程的全部课件效果以及课程。",
+      "p": [
+        {
+          "level": "I",
+          "why": "ordinary-or-denied"
+        },
+        {
+          "level": "I",
+          "why": "defined-service"
+        }
+      ]
+    },
+    {
+      "url": "https://help.aliyun.com/zh/document_detail/2579253.html",
+      "s": "按量付费是一种后付费模式，即先使用再付费。",
+      "p": [
+        {
+          "level": "U",
+          "why": "insufficient"
+        },
+        {
+          "level": "U",
+          "why": "insufficient"
+        }
+      ]
+    }
+  ]
+}
