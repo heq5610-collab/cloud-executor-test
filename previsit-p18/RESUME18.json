@@ -1,0 +1,17 @@
+{
+  "project": "天眼·反诈 V0.3",
+  "version": "P18",
+  "date": "2026-12-28",
+  "repository": "heq5610-collab/cloud-executor-test",
+  "branch": "research/previsit-p18-20261228",
+  "base": "c0c5c5dc5614f78615f29ea95f424fbc90d49820",
+  "status": "RESEARCH_ONLY_DOUBLE_DROP_FAILED",
+  "restore": [
+    "先搜索 previsit-p 并检查更近期封存。按分支尖端取 previsit-p18/seal18.json 与各文件，按UTF-8校验。",
+    "按 REPORT18.md、audit18.json、evidence18.json 和 results18.json、results181.json 恢复。不重计已完成题。"
+  ],
+  "next": "P19建议研究关系承诺与付款条件的指代、免付款与拒绝交往的区别。先冻结协议及规则再收新题。A/B/C已揭晓，仅作回归。额外统计正常样本误升S、数字改写及去标点翻转。避免对同题多次调参报喜。",
+  "inherited": "dev172作为下一轮固定研究基线。P18.1是候选；style182为揭晓后工程实验。P18及衍生均未通过真实部署验证。",
+  "evidence": "继续合法被动核实同笔付款的商户全称、订单对应关系、合同主体、交易时点与网页渠道。无真实支付前样本时真实识别率仍为UNKNOWN。",
+  "safety": "母版、正式手机入口、工作流不改。不访问可疑目标，不主动接触，不付费，不公开私人凭证。"
+}
