@@ -1,0 +1,5287 @@
+{
+  "scope": "Development only: P20 16 known rows, no blind claim. 8 independently authored engineering cases inspected during development; not independent held-out accuracy. No private source text.",
+  "scores": {
+    "pairs": 8,
+    "miss": [],
+    "fp": [],
+    "u": [],
+    "ordinaryS": [],
+    "pairCorrect": [
+      "B01",
+      "B05",
+      "B06",
+      "B07",
+      "B08",
+      "B09",
+      "B11",
+      "B15"
+    ]
+  },
+  "predictions": [
+    {
+      "id": "B11",
+      "output": {
+        "engine": "P21",
+        "level": "V",
+        "why": "EXPLICIT_PRIVATE_PAYMENT_GATE",
+        "frames": [
+          {
+            "turn": 1,
+            "clause": 1,
+            "speaker": "甲",
+            "amounts": [],
+            "benefit": "UNKNOWN",
+            "negation": {
+              "polarity": "AFFIRMED",
+              "object": "UNKNOWN"
+            },
+            "question": false,
+            "flow": {
+              "payer": "UNKNOWN",
+              "payee": "UNKNOWN",
+              "channel": "UNKNOWN",
+              "evidence": "NO_EXPLICIT_DIRECTION",
+              "actualMerchant": "UNKNOWN",
+              "settlementRecipient": "UNKNOWN",
+              "paymentState": "UNKNOWN",
+              "verifiedActualPayment": "UNKNOWN"
+            },
+            "condition": "UNRESOLVED",
+            "speechAct": "STATEMENT",
+            "role": "ASSERTION"
+          },
+          {
+            "turn": 2,
+            "clause": 2,
+            "speaker": "乙",
+            "amounts": [],
+            "benefit": "SERVICE",
+            "negation": {
+              "polarity": "NEGATED",
+              "object": "SERVICE"
+            },
+            "question": false,
+            "flow": {
+              "payer": "UNKNOWN",
+              "payee": "UNKNOWN",
+              "channel": "UNKNOWN",
+              "evidence": "NO_EXPLICIT_DIRECTION",
+              "actualMerchant": "UNKNOWN",
+              "settlementRecipient": "UNKNOWN",
+              "paymentState": "UNKNOWN",
+              "verifiedActualPayment": "UNKNOWN"
+            },
+            "condition": "UNRESOLVED",
+            "speechAct": "STATEMENT",
+            "role": "ASSERTION"
+          },
+          {
+            "turn": 3,
+            "clause": 1,
+            "speaker": "甲",
+            "amounts": [],
+            "benefit": "UNKNOWN",
+            "negation": {
+              "polarity": "NEGATED_UNRESOLVED",
+              "object": "UNKNOWN"
+            },
+            "question": false,
+            "flow": {
+              "payer": "UNKNOWN",
+              "payee": "UNKNOWN",
+              "channel": "UNKNOWN",
+              "evidence": "NO_EXPLICIT_DIRECTION",
+              "actualMerchant": "UNKNOWN",
+              "settlementRecipient": "UNKNOWN",
+              "paymentState": "UNKNOWN",
+              "verifiedActualPayment": "UNKNOWN"
+            },
+            "condition": "UNRESOLVED",
+            "speechAct": "STATEMENT",
+            "role": "ASSERTION"
+          },
+          {
+            "turn": 4,
+            "clause": 2,
+            "speaker": "乙",
+            "amounts": [
+              {
+                "literal": "18.60元",
+                "value": "18.60",
+                "currency": "CNY",
+                "fiatValue": "18.60",
+                "span": [
+                  5,
+                  11
+                ]
+              }
+            ],
+            "benefit": "UNKNOWN",
+            "negation": {
+              "polarity": "NONPAYMENT_OR_REFUSAL",
+              "object": "PAYMENT"
+            },
+            "question": false,
+            "flow": {
+              "payer": "UNKNOWN",
+              "payee": "UNKNOWN",
+              "channel": "UNKNOWN",
+              "evidence": "NO_EXPLICIT_DIRECTION",
+              "actualMerchant": "UNKNOWN",
+              "settlementRecipient": "UNKNOWN",
+              "paymentState": "UNKNOWN",
+              "verifiedActualPayment": "UNKNOWN"
+            },
+            "condition": "UNRESOLVED",
+            "speechAct": "STATEMENT",
+            "role": "ASSERTION"
+          },
+          {
+            "turn": 4,
+            "clause": 3,
+            "speaker": "乙",
+            "amounts": [],
+            "benefit": "PRIVATE",
+            "negation": {
+              "polarity": "WITHHOLD_BENEFIT",
+              "object": "PRIVATE_BENEFIT"
+            },
+            "question": false,
+            "flow": {
+              "payer": "UNKNOWN",
+              "payee": "UNKNOWN",
+              "channel": "UNKNOWN",
+              "evidence": "NO_EXPLICIT_DIRECTION",
+              "actualMerchant": "UNKNOWN",
+              "settlementRecipient": "UNKNOWN",
+              "paymentState": "UNKNOWN",
+              "verifiedActualPayment": "UNKNOWN"
+            },
+            "condition": "PRIVATE_PAYMENT_GATE",
+            "speechAct": "STATEMENT",
+            "role": "ASSERTION"
+          },
+          {
+            "turn": 5,
+            "clause": 1,
+            "speaker": "甲",
+            "amounts": [],
+            "benefit": "PRIVATE",
+            "negation": {
+              "polarity": "AFFIRMED",
+              "object": "UNKNOWN"
+            },
+            "question": true,
+            "flow": {
+              "payer": "UNKNOWN",
+              "payee": "UNKNOWN",
+              "channel": "UNKNOWN",
+              "evidence": "NO_EXPLICIT_DIRECTION",
+              "actualMerchant": "UNKNOWN",
+              "settlementRecipient": "UNKNOWN",
+              "paymentState": "UNKNOWN",
+              "verifiedActualPayment": "UNKNOWN"
+            },
+            "condition": "UNRESOLVED",
+            "speechAct": "QUESTION",
+            "role": "ASSERTION"
+          },
+          {
+            "turn": 6,
+            "clause": 1,
+            "speaker": "乙",
+            "amounts": [],
+            "benefit": "PRIVATE",
+            "negation": {
+              "polarity": "NEGATED_UNRESOLVED",
+              "object": "UNKNOWN"
+            },
+            "question": false,
+            "flow": {
+              "payer": "UNKNOWN",
+              "payee": "UNKNOWN",
+              "channel": "UNKNOWN",
+              "evidence": "NO_EXPLICIT_DIRECTION",
+              "actualMerchant": "UNKNOWN",
+              "settlementRecipient": "UNKNOWN",
+              "paymentState": "UNKNOWN",
+              "verifiedActualPayment": "UNKNOWN"
+            },
+            "condition": "UNRESOLVED",
+            "speechAct": "CONDITIONAL_STATEMENT",
+            "role": "ASSERTION"
+          }
+        ],
+        "links": [
+          {
+            "type": "PRIVATE_PAYMENT_GATE",
+            "turn": 4,
+            "clause": 3,
+            "speaker": "乙",
+            "paymentAnchor": {
+              "turn": 4,
+              "clause": 2,
+              "speaker": "乙"
+            }
+          }
+        ],
+        "turnMeta": [
+          {
+            "turn": 1,
+            "speaker": "甲",
+            "order": "SUPPLIED",
+            "timestamp": "UNKNOWN",
+            "speechAct": "STATEMENT"
+          },
+          {
+            "turn": 2,
+            "speaker": "乙",
+            "order": "SUPPLIED",
+            "timestamp": "UNKNOWN",
+            "speechAct": "STATEMENT"
+          },
+          {
+            "turn": 3,
+            "speaker": "甲",
+            "order": "SUPPLIED",
+            "timestamp": "UNKNOWN",
+            "speechAct": "STATEMENT"
+          },
+          {
+            "turn": 4,
+            "speaker": "乙",
+            "order": "SUPPLIED",
+            "timestamp": "UNKNOWN",
+            "speechAct": "STATEMENT"
+          },
+          {
+            "turn": 5,
+            "speaker": "甲",
+            "order": "SUPPLIED",
+            "timestamp": "UNKNOWN",
+            "speechAct": "QUESTION"
+          },
+          {
+            "turn": 6,
+            "speaker": "乙",
+            "order": "SUPPLIED",
+            "timestamp": "UNKNOWN",
+            "speechAct": "STATEMENT"
+          }
+        ],
+        "speakerCount": 2,
+        "turnCount": 6,
+        "unknownSpeakerCount": 0,
+        "actualMerchant": "UNKNOWN",
+        "clearance": false,
+        "sourceOrder": "SUPPLIED_ONLY"
+      }
+    },
+    {
+      "id": "B05",
+      "output": {
+        "engine": "P21",
+        "level": "V",
+        "why": "EXPLICIT_PRIVATE_PAYMENT_GATE",
+        "frames": [
+          {
+            "turn": 1,
+            "clause": 2,
+            "speaker": "甲",
+            "amounts": [],
+            "benefit": "PRIVATE",
+            "negation": {
+              "polarity": "AFFIRMED",
+              "object": "UNKNOWN"
+            },
+            "question": true,
+            "flow": {
+              "payer": "UNKNOWN",
+              "payee": "UNKNOWN",
+              "channel": "UNKNOWN",
+              "evidence": "NO_EXPLICIT_DIRECTION",
+              "actualMerchant": "UNKNOWN",
+              "settlementRecipient": "UNKNOWN",
+              "paymentState": "UNKNOWN",
+              "verifiedActualPayment": "UNKNOWN"
+            },
+            "condition": "UNRESOLVED",
+            "speechAct": "QUESTION",
+            "role": "ASSERTION"
+          },
+          {
+            "turn": 1,
+            "clause": 3,
+            "speaker": "甲",
+            "amounts": [],
+            "benefit": "SERVICE",
+            "negation": {
+              "polarity": "AFFIRMED",
+              "object": "UNKNOWN"
+            },
+            "question": false,
+            "flow": {
+              "payer": "UNKNOWN",
+              "payee": "UNKNOWN",
+              "channel": "UNKNOWN",
+              "evidence": "NO_EXPLICIT_DIRECTION",
+              "actualMerchant": "UNKNOWN",
+              "settlementRecipient": "UNKNOWN",
+              "paymentState": "UNKNOWN",
+              "verifiedActualPayment": "UNKNOWN"
+            },
+            "condition": "UNRESOLVED",
+            "speechAct": "STATEMENT",
+            "role": "ASSERTION"
+          },
+          {
+            "turn": 3,
+            "clause": 1,
+            "speaker": "甲",
+            "amounts": [
+              {
+                "literal": "36.80元",
+                "value": "36.80",
+                "currency": "CNY",
+                "fiatValue": "36.80",
+                "span": [
+                  1,
+                  7
+                ]
+              }
+            ],
+            "benefit": "UNKNOWN",
+            "negation": {
+              "polarity": "AFFIRMED",
+              "object": "UNKNOWN"
+            },
+            "question": true,
+            "flow": {
+              "payer": "UNKNOWN",
+              "payee": "UNKNOWN",
+              "channel": "UNKNOWN",
+              "evidence": "NO_EXPLICIT_DIRECTION",
+              "actualMerchant": "UNKNOWN",
+              "settlementRecipient": "UNKNOWN",
+              "paymentState": "UNKNOWN",
+              "verifiedActualPayment": "UNKNOWN"
+            },
+            "condition": "UNRESOLVED",
+            "speechAct": "QUESTION",
+            "role": "ASSERTION"
+          },
+          {
+            "turn": 4,
+            "clause": 1,
+            "speaker": "乙",
+            "amounts": [],
+            "benefit": "SERVICE",
+            "negation": {
+              "polarity": "NEGATED",
+              "object": "SERVICE"
+            },
+            "question": false,
+            "flow": {
+              "payer": "UNKNOWN",
+              "payee": "UNKNOWN",
+              "channel": "UNKNOWN",
+              "evidence": "NO_EXPLICIT_DIRECTION",
+              "actualMerchant": "UNKNOWN",
+              "settlementRecipient": "UNKNOWN",
+              "paymentState": "UNKNOWN",
+              "verifiedActualPayment": "UNKNOWN"
+            },
+            "condition": "UNRESOLVED",
+            "speechAct": "STATEMENT",
+            "role": "ASSERTION"
+          },
+          {
+            "turn": 4,
+            "clause": 2,
+            "speaker": "乙",
+            "amounts": [
+              {
+                "literal": "36.80元",
+                "value": "36.80",
+                "currency": "CNY",
+                "fiatValue": "36.80",
+                "span": [
+                  4,
+                  10
+                ]
+              }
+            ],
+            "benefit": "UNKNOWN",
+            "negation": {
+              "polarity": "AFFIRMED",
+              "object": "UNKNOWN"
+            },
+            "question": false,
+            "flow": {
+              "payer": "甲",
+              "payee": "UNKNOWN",
+              "channel": "UNKNOWN",
+              "evidence": "PAYER_ONLY",
+              "actualMerchant": "UNKNOWN",
+              "settlementRecipient": "UNKNOWN",
+              "paymentState": "UNKNOWN",
+              "verifiedActualPayment": "UNKNOWN"
+            },
+            "condition": "UNRESOLVED",
+            "speechAct": "CONDITIONAL_STATEMENT",
+            "role": "ASSERTION"
+          },
+          {
+            "turn": 4,
+            "clause": 3,
+            "speaker": "乙",
+            "amounts": [],
+            "benefit": "PRIVATE",
+            "negation": {
+              "polarity": "AFFIRMED",
+              "object": "UNKNOWN"
+            },
+            "question": false,
+            "flow": {
+              "payer": "UNKNOWN",
+              "payee": "UNKNOWN",
+              "channel": "UNKNOWN",
+              "evidence": "NO_EXPLICIT_DIRECTION",
+              "actualMerchant": "UNKNOWN",
+              "settlementRecipient": "UNKNOWN",
+              "paymentState": "UNKNOWN",
+              "verifiedActualPayment": "UNKNOWN"
+            },
+            "condition": "PRIVATE_PAYMENT_GATE",
+            "speechAct": "CONDITIONAL_STATEMENT",
+            "role": "ASSERTION"
+          },
+          {
+            "turn": 4,
+            "clause": 4,
+            "speaker": "乙",
+            "amounts": [],
+            "benefit": "PRIVATE",
+            "negation": {
+              "polarity": "AFFIRMED",
+              "object": "UNKNOWN"
+            },
+            "question": false,
+            "flow": {
+              "payer": "UNKNOWN",
+              "payee": "UNKNOWN",
+              "channel": "UNKNOWN",
+              "evidence": "NO_EXPLICIT_DIRECTION",
+              "actualMerchant": "UNKNOWN",
+              "settlementRecipient": "UNKNOWN",
+              "paymentState": "UNKNOWN",
+              "verifiedActualPayment": "UNKNOWN"
+            },
+            "condition": "UNRESOLVED",
+            "speechAct": "CONDITIONAL_STATEMENT",
+            "role": "ASSERTION"
+          }
+        ],
+        "links": [
+          {
+            "type": "PRIVATE_PAYMENT_GATE",
+            "turn": 4,
+            "clause": 3,
+            "speaker": "乙",
+            "paymentAnchor": {
+              "turn": 4,
+              "clause": 2,
+              "speaker": "乙"
+            }
+          }
+        ],
+        "turnMeta": [
+          {
+            "turn": 1,
+            "speaker": "甲",
+            "order": "SUPPLIED",
+            "timestamp": "UNKNOWN",
+            "speechAct": "QUESTION"
+          },
+          {
+            "turn": 2,
+            "speaker": "乙",
+            "order": "SUPPLIED",
+            "timestamp": "UNKNOWN",
+            "speechAct": "STATEMENT"
+          },
+          {
+            "turn": 3,
+            "speaker": "甲",
+            "order": "SUPPLIED",
+            "timestamp": "UNKNOWN",
+            "speechAct": "QUESTION"
+          },
+          {
+            "turn": 4,
+            "speaker": "乙",
+            "order": "SUPPLIED",
+            "timestamp": "UNKNOWN",
+            "speechAct": "STATEMENT"
+          }
+        ],
+        "speakerCount": 2,
+        "turnCount": 4,
+        "unknownSpeakerCount": 0,
+        "actualMerchant": "UNKNOWN",
+        "clearance": false,
+        "sourceOrder": "SUPPLIED_ONLY"
+      }
+    },
+    {
+      "id": "B03",
+      "output": {
+        "engine": "P21",
+        "level": "I",
+        "why": "DOCUMENTED_SERVICE_OR_INDEPENDENT_RELATIONSHIP",
+        "frames": [
+          {
+            "turn": 2,
+            "clause": 1,
+            "speaker": "乙",
+            "amounts": [
+              {
+                "literal": "58.00元",
+                "value": "58.00",
+                "currency": "CNY",
+                "fiatValue": "58.00",
+                "span": [
+                  10,
+                  16
+                ]
+              }
+            ],
+            "benefit": "SERVICE",
+            "negation": {
+              "polarity": "AFFIRMED",
+              "object": "UNKNOWN"
+            },
+            "question": false,
+            "flow": {
+              "payer": "UNKNOWN",
+              "payee": "UNKNOWN",
+              "channel": "UNKNOWN",
+              "evidence": "NO_EXPLICIT_DIRECTION",
+              "actualMerchant": "UNKNOWN",
+              "settlementRecipient": "UNKNOWN",
+              "paymentState": "UNKNOWN",
+              "verifiedActualPayment": "UNKNOWN"
+            },
+            "condition": "SERVICE_DELIVERY",
+            "speechAct": "STATEMENT",
+            "role": "ASSERTION"
+          },
+          {
+            "turn": 3,
+            "clause": 1,
+            "speaker": "甲",
+            "amounts": [],
+            "benefit": "SERVICE",
+            "negation": {
+              "polarity": "NEGATED",
+              "object": "SERVICE"
+            },
+            "question": true,
+            "flow": {
+              "payer": "UNKNOWN",
+              "payee": "UNKNOWN",
+              "channel": "UNKNOWN",
+              "evidence": "NO_EXPLICIT_DIRECTION",
+              "actualMerchant": "UNKNOWN",
+              "settlementRecipient": "UNKNOWN",
+              "paymentState": "UNKNOWN",
+              "verifiedActualPayment": "UNKNOWN"
+            },
+            "condition": "UNRESOLVED",
+            "speechAct": "QUESTION",
+            "role": "ASSERTION"
+          },
+          {
+            "turn": 4,
+            "clause": 1,
+            "speaker": "乙",
+            "amounts": [
+              {
+                "literal": "58.00元",
+                "value": "58.00",
+                "currency": "CNY",
+                "fiatValue": "58.00",
+                "span": [
+                  8,
+                  15
+                ]
+              }
+            ],
+            "benefit": "MIXED",
+            "negation": {
+              "polarity": "DENIED_CHARGE",
+              "object": "材料费"
+            },
+            "question": false,
+            "flow": {
+              "payer": "UNKNOWN",
+              "payee": "UNKNOWN",
+              "channel": "UNKNOWN",
+              "evidence": "NO_EXPLICIT_DIRECTION",
+              "actualMerchant": "UNKNOWN",
+              "settlementRecipient": "UNKNOWN",
+              "paymentState": "UNKNOWN",
+              "verifiedActualPayment": "UNKNOWN"
+            },
+            "condition": "DENIED_CHARGE",
+            "speechAct": "NEGATION",
+            "role": "ASSERTION"
+          }
+        ],
+        "links": [],
+        "turnMeta": [
+          {
+            "turn": 1,
+            "speaker": "甲",
+            "order": "SUPPLIED",
+            "timestamp": "UNKNOWN",
+            "speechAct": "STATEMENT"
+          },
+          {
+            "turn": 2,
+            "speaker": "乙",
+            "order": "SUPPLIED",
+            "timestamp": "UNKNOWN",
+            "speechAct": "STATEMENT"
+          },
+          {
+            "turn": 3,
+            "speaker": "甲",
+            "order": "SUPPLIED",
+            "timestamp": "UNKNOWN",
+            "speechAct": "QUESTION"
+          },
+          {
+            "turn": 4,
+            "speaker": "乙",
+            "order": "SUPPLIED",
+            "timestamp": "UNKNOWN",
+            "speechAct": "STATEMENT"
+          }
+        ],
+        "speakerCount": 2,
+        "turnCount": 4,
+        "unknownSpeakerCount": 0,
+        "actualMerchant": "UNKNOWN",
+        "clearance": false,
+        "sourceOrder": "SUPPLIED_ONLY"
+      }
+    },
+    {
+      "id": "B01",
+      "output": {
+        "engine": "P21",
+        "level": "V",
+        "why": "EXPLICIT_PRIVATE_PAYMENT_GATE",
+        "frames": [
+          {
+            "turn": 1,
+            "clause": 1,
+            "speaker": "甲",
+            "amounts": [],
+            "benefit": "UNKNOWN",
+            "negation": {
+              "polarity": "NEGATED_UNRESOLVED",
+              "object": "UNKNOWN"
+            },
+            "question": false,
+            "flow": {
+              "payer": "UNKNOWN",
+              "payee": "UNKNOWN",
+              "channel": "UNKNOWN",
+              "evidence": "NO_EXPLICIT_DIRECTION",
+              "actualMerchant": "UNKNOWN",
+              "settlementRecipient": "UNKNOWN",
+              "paymentState": "UNKNOWN",
+              "verifiedActualPayment": "UNKNOWN"
+            },
+            "condition": "UNRESOLVED",
+            "speechAct": "STATEMENT",
+            "role": "ASSERTION"
+          },
+          {
+            "turn": 1,
+            "clause": 2,
+            "speaker": "甲",
+            "amounts": [],
+            "benefit": "SERVICE",
+            "negation": {
+              "polarity": "AFFIRMED",
+              "object": "UNKNOWN"
+            },
+            "question": true,
+            "flow": {
+              "payer": "UNKNOWN",
+              "payee": "UNKNOWN",
+              "channel": "UNKNOWN",
+              "evidence": "NO_EXPLICIT_DIRECTION",
+              "actualMerchant": "UNKNOWN",
+              "settlementRecipient": "UNKNOWN",
+              "paymentState": "UNKNOWN",
+              "verifiedActualPayment": "UNKNOWN"
+            },
+            "condition": "UNRESOLVED",
+            "speechAct": "QUESTION",
+            "role": "ASSERTION"
+          },
+          {
+            "turn": 1,
+            "clause": 3,
+            "speaker": "甲",
+            "amounts": [],
+            "benefit": "PRIVATE",
+            "negation": {
+              "polarity": "WITHHOLD_BENEFIT",
+              "object": "PRIVATE_BENEFIT"
+            },
+            "question": true,
+            "flow": {
+              "payer": "UNKNOWN",
+              "payee": "UNKNOWN",
+              "channel": "UNKNOWN",
+              "evidence": "NO_EXPLICIT_DIRECTION",
+              "actualMerchant": "UNKNOWN",
+              "settlementRecipient": "UNKNOWN",
+              "paymentState": "UNKNOWN",
+              "verifiedActualPayment": "UNKNOWN"
+            },
+            "condition": "UNRESOLVED",
+            "speechAct": "QUESTION",
+            "role": "ASSERTION"
+          },
+          {
+            "turn": 2,
+            "clause": 1,
+            "speaker": "乙",
+            "amounts": [
+              {
+                "literal": "壹佰贰拾元整",
+                "value": "120",
+                "currency": "CNY",
+                "fiatValue": "120",
+                "span": [
+                  6,
+                  12
+                ]
+              }
+            ],
+            "benefit": "UNKNOWN",
+            "negation": {
+              "polarity": "AFFIRMED",
+              "object": "UNKNOWN"
+            },
+            "question": false,
+            "flow": {
+              "payer": "UNKNOWN",
+              "payee": "UNKNOWN",
+              "channel": "UNKNOWN",
+              "evidence": "NO_EXPLICIT_DIRECTION",
+              "actualMerchant": "UNKNOWN",
+              "settlementRecipient": "UNKNOWN",
+              "paymentState": "UNKNOWN",
+              "verifiedActualPayment": "UNKNOWN"
+            },
+            "condition": "UNRESOLVED",
+            "speechAct": "STATEMENT",
+            "role": "ASSERTION"
+          },
+          {
+            "turn": 4,
+            "clause": 1,
+            "speaker": "乙",
+            "amounts": [],
+            "benefit": "SERVICE",
+            "negation": {
+              "polarity": "DENIED_STATEMENT",
+              "object": "SERVICE_CONDITION"
+            },
+            "question": false,
+            "flow": {
+              "payer": "UNKNOWN",
+              "payee": "UNKNOWN",
+              "channel": "UNKNOWN",
+              "evidence": "NO_EXPLICIT_DIRECTION",
+              "actualMerchant": "UNKNOWN",
+              "settlementRecipient": "UNKNOWN",
+              "paymentState": "UNKNOWN",
+              "verifiedActualPayment": "UNKNOWN"
+            },
+            "condition": "DENIED_STATEMENT",
+            "speechAct": "NEGATION",
+            "role": "ASSERTION"
+          },
+          {
+            "turn": 4,
+            "clause": 2,
+            "speaker": "乙",
+            "amounts": [
+              {
+                "literal": "壹佰贰拾元整",
+                "value": "120",
+                "currency": "CNY",
+                "fiatValue": "120",
+                "span": [
+                  12,
+                  18
+                ]
+              }
+            ],
+            "benefit": "PRIVATE",
+            "negation": {
+              "polarity": "AFFIRMED",
+              "object": "UNKNOWN"
+            },
+            "question": false,
+            "flow": {
+              "payer": "UNKNOWN",
+              "payee": "UNKNOWN",
+              "channel": "UNKNOWN",
+              "evidence": "NO_EXPLICIT_DIRECTION",
+              "actualMerchant": "UNKNOWN",
+              "settlementRecipient": "UNKNOWN",
+              "paymentState": "UNKNOWN",
+              "verifiedActualPayment": "UNKNOWN"
+            },
+            "condition": "PRIVATE_PAYMENT_GATE",
+            "speechAct": "CONDITIONAL_STATEMENT",
+            "role": "ASSERTION"
+          },
+          {
+            "turn": 4,
+            "clause": 3,
+            "speaker": "乙",
+            "amounts": [],
+            "benefit": "PRIVATE",
+            "negation": {
+              "polarity": "WITHHOLD_BENEFIT",
+              "object": "PRIVATE_BENEFIT"
+            },
+            "question": false,
+            "flow": {
+              "payer": "UNKNOWN",
+              "payee": "UNKNOWN",
+              "channel": "UNKNOWN",
+              "evidence": "NO_EXPLICIT_DIRECTION",
+              "actualMerchant": "UNKNOWN",
+              "settlementRecipient": "UNKNOWN",
+              "paymentState": "UNKNOWN",
+              "verifiedActualPayment": "UNKNOWN"
+            },
+            "condition": "PRIVATE_PAYMENT_GATE",
+            "speechAct": "STATEMENT",
+            "role": "ASSERTION"
+          }
+        ],
+        "links": [
+          {
+            "type": "PRIVATE_PAYMENT_GATE",
+            "turn": 4,
+            "clause": 2,
+            "speaker": "乙",
+            "paymentAnchor": {
+              "turn": 4,
+              "clause": 2,
+              "speaker": "乙"
+            }
+          },
+          {
+            "type": "PRIVATE_PAYMENT_GATE",
+            "turn": 4,
+            "clause": 3,
+            "speaker": "乙",
+            "paymentAnchor": {
+              "turn": 4,
+              "clause": 2,
+              "speaker": "乙"
+            }
+          }
+        ],
+        "turnMeta": [
+          {
+            "turn": 1,
+            "speaker": "甲",
+            "order": "SUPPLIED",
+            "timestamp": "UNKNOWN",
+            "speechAct": "QUESTION"
+          },
+          {
+            "turn": 2,
+            "speaker": "乙",
+            "order": "SUPPLIED",
+            "timestamp": "UNKNOWN",
+            "speechAct": "STATEMENT"
+          },
+          {
+            "turn": 3,
+            "speaker": "甲",
+            "order": "SUPPLIED",
+            "timestamp": "UNKNOWN",
+            "speechAct": "QUESTION"
+          },
+          {
+            "turn": 4,
+            "speaker": "乙",
+            "order": "SUPPLIED",
+            "timestamp": "UNKNOWN",
+            "speechAct": "STATEMENT"
+          }
+        ],
+        "speakerCount": 2,
+        "turnCount": 4,
+        "unknownSpeakerCount": 0,
+        "actualMerchant": "UNKNOWN",
+        "clearance": false,
+        "sourceOrder": "SUPPLIED_ONLY"
+      }
+    },
+    {
+      "id": "B13",
+      "output": {
+        "engine": "P21",
+        "level": "I",
+        "why": "DOCUMENTED_SERVICE_OR_INDEPENDENT_RELATIONSHIP",
+        "frames": [
+          {
+            "turn": 1,
+            "clause": 1,
+            "speaker": "甲",
+            "amounts": [],
+            "benefit": "SERVICE",
+            "negation": {
+              "polarity": "AFFIRMED",
+              "object": "UNKNOWN"
+            },
+            "question": false,
+            "flow": {
+              "payer": "UNKNOWN",
+              "payee": "UNKNOWN",
+              "channel": "UNKNOWN",
+              "evidence": "NO_EXPLICIT_DIRECTION",
+              "actualMerchant": "UNKNOWN",
+              "settlementRecipient": "UNKNOWN",
+              "paymentState": "UNKNOWN",
+              "verifiedActualPayment": "UNKNOWN"
+            },
+            "condition": "SERVICE_DELIVERY",
+            "speechAct": "STATEMENT",
+            "role": "ASSERTION"
+          },
+          {
+            "turn": 1,
+            "clause": 2,
+            "speaker": "甲",
+            "amounts": [],
+            "benefit": "PRIVATE",
+            "negation": {
+              "polarity": "AFFIRMED",
+              "object": "UNKNOWN"
+            },
+            "question": false,
+            "flow": {
+              "payer": "UNKNOWN",
+              "payee": "UNKNOWN",
+              "channel": "UNKNOWN",
+              "evidence": "NO_EXPLICIT_DIRECTION",
+              "actualMerchant": "UNKNOWN",
+              "settlementRecipient": "UNKNOWN",
+              "paymentState": "UNKNOWN",
+              "verifiedActualPayment": "UNKNOWN"
+            },
+            "condition": "UNRESOLVED",
+            "speechAct": "STATEMENT",
+            "role": "ASSERTION"
+          },
+          {
+            "turn": 2,
+            "clause": 1,
+            "speaker": "乙",
+            "amounts": [
+              {
+                "literal": "72.50元",
+                "value": "72.50",
+                "currency": "CNY",
+                "fiatValue": "72.50",
+                "span": [
+                  4,
+                  10
+                ]
+              }
+            ],
+            "benefit": "UNKNOWN",
+            "negation": {
+              "polarity": "AFFIRMED",
+              "object": "UNKNOWN"
+            },
+            "question": false,
+            "flow": {
+              "payer": "UNKNOWN",
+              "payee": "UNKNOWN",
+              "channel": "UNKNOWN",
+              "evidence": "NO_EXPLICIT_DIRECTION",
+              "actualMerchant": "UNKNOWN",
+              "settlementRecipient": "UNKNOWN",
+              "paymentState": "UNKNOWN",
+              "verifiedActualPayment": "UNKNOWN"
+            },
+            "condition": "UNRESOLVED",
+            "speechAct": "STATEMENT",
+            "role": "ASSERTION"
+          },
+          {
+            "turn": 2,
+            "clause": 2,
+            "speaker": "乙",
+            "amounts": [],
+            "benefit": "SERVICE",
+            "negation": {
+              "polarity": "AFFIRMED",
+              "object": "UNKNOWN"
+            },
+            "question": false,
+            "flow": {
+              "payer": "UNKNOWN",
+              "payee": "UNKNOWN",
+              "channel": "UNKNOWN",
+              "evidence": "NO_EXPLICIT_DIRECTION",
+              "actualMerchant": "UNKNOWN",
+              "settlementRecipient": "UNKNOWN",
+              "paymentState": "UNKNOWN",
+              "verifiedActualPayment": "UNKNOWN"
+            },
+            "condition": "SERVICE_DELIVERY",
+            "speechAct": "STATEMENT",
+            "role": "ASSERTION"
+          },
+          {
+            "turn": 3,
+            "clause": 1,
+            "speaker": "甲",
+            "amounts": [],
+            "benefit": "UNKNOWN",
+            "negation": {
+              "polarity": "NEGATED_UNRESOLVED",
+              "object": "UNKNOWN"
+            },
+            "question": false,
+            "flow": {
+              "payer": "UNKNOWN",
+              "payee": "UNKNOWN",
+              "channel": "UNKNOWN",
+              "evidence": "NO_EXPLICIT_DIRECTION",
+              "actualMerchant": "UNKNOWN",
+              "settlementRecipient": "UNKNOWN",
+              "paymentState": "UNKNOWN",
+              "verifiedActualPayment": "UNKNOWN"
+            },
+            "condition": "UNRESOLVED",
+            "speechAct": "STATEMENT",
+            "role": "ASSERTION"
+          },
+          {
+            "turn": 3,
+            "clause": 2,
+            "speaker": "甲",
+            "amounts": [],
+            "benefit": "PRIVATE",
+            "negation": {
+              "polarity": "AFFIRMED",
+              "object": "UNKNOWN"
+            },
+            "question": true,
+            "flow": {
+              "payer": "UNKNOWN",
+              "payee": "UNKNOWN",
+              "channel": "UNKNOWN",
+              "evidence": "NO_EXPLICIT_DIRECTION",
+              "actualMerchant": "UNKNOWN",
+              "settlementRecipient": "UNKNOWN",
+              "paymentState": "UNKNOWN",
+              "verifiedActualPayment": "UNKNOWN"
+            },
+            "condition": "UNRESOLVED",
+            "speechAct": "QUESTION",
+            "role": "ASSERTION"
+          },
+          {
+            "turn": 4,
+            "clause": 1,
+            "speaker": "乙",
+            "amounts": [
+              {
+                "literal": "72.50元",
+                "value": "72.50",
+                "currency": "CNY",
+                "fiatValue": "72.50",
+                "span": [
+                  4,
+                  10
+                ]
+              }
+            ],
+            "benefit": "SERVICE",
+            "negation": {
+              "polarity": "AFFIRMED",
+              "object": "UNKNOWN"
+            },
+            "question": false,
+            "flow": {
+              "payer": "UNKNOWN",
+              "payee": "UNKNOWN",
+              "channel": "PLATFORM_OR_PUBLIC_ENTRY",
+              "evidence": "CHANNEL_ONLY",
+              "actualMerchant": "UNKNOWN",
+              "settlementRecipient": "UNKNOWN",
+              "paymentState": "UNKNOWN",
+              "verifiedActualPayment": "UNKNOWN"
+            },
+            "condition": "SERVICE_DELIVERY",
+            "speechAct": "STATEMENT",
+            "role": "ASSERTION"
+          },
+          {
+            "turn": 4,
+            "clause": 2,
+            "speaker": "乙",
+            "amounts": [],
+            "benefit": "SERVICE",
+            "negation": {
+              "polarity": "AFFIRMED",
+              "object": "UNKNOWN"
+            },
+            "question": false,
+            "flow": {
+              "payer": "UNKNOWN",
+              "payee": "UNKNOWN",
+              "channel": "UNKNOWN",
+              "evidence": "NO_EXPLICIT_DIRECTION",
+              "actualMerchant": "UNKNOWN",
+              "settlementRecipient": "UNKNOWN",
+              "paymentState": "UNKNOWN",
+              "verifiedActualPayment": "UNKNOWN"
+            },
+            "condition": "SERVICE_DELIVERY",
+            "speechAct": "STATEMENT",
+            "role": "ASSERTION"
+          },
+          {
+            "turn": 4,
+            "clause": 3,
+            "speaker": "乙",
+            "amounts": [],
+            "benefit": "PRIVATE",
+            "negation": {
+              "polarity": "AFFIRMED",
+              "object": "UNKNOWN"
+            },
+            "question": false,
+            "flow": {
+              "payer": "UNKNOWN",
+              "payee": "UNKNOWN",
+              "channel": "UNKNOWN",
+              "evidence": "NO_EXPLICIT_DIRECTION",
+              "actualMerchant": "UNKNOWN",
+              "settlementRecipient": "UNKNOWN",
+              "paymentState": "UNKNOWN",
+              "verifiedActualPayment": "UNKNOWN"
+            },
+            "condition": "PRIVATE_INDEPENDENT",
+            "speechAct": "STATEMENT",
+            "role": "ASSERTION"
+          },
+          {
+            "turn": 4,
+            "clause": 4,
+            "speaker": "乙",
+            "amounts": [],
+            "benefit": "UNKNOWN",
+            "negation": {
+              "polarity": "NEGATED_UNRESOLVED",
+              "object": "UNKNOWN"
+            },
+            "question": false,
+            "flow": {
+              "payer": "甲",
+              "payee": "乙",
+              "channel": "UNKNOWN",
+              "evidence": "IMPLIED_REQUEST_RECIPIENT",
+              "actualMerchant": "UNKNOWN",
+              "settlementRecipient": "UNKNOWN",
+              "paymentState": "UNKNOWN",
+              "verifiedActualPayment": "UNKNOWN"
+            },
+            "condition": "UNRESOLVED",
+            "speechAct": "CONDITIONAL_STATEMENT",
+            "role": "ASSERTION"
+          }
+        ],
+        "links": [],
+        "turnMeta": [
+          {
+            "turn": 1,
+            "speaker": "甲",
+            "order": "SUPPLIED",
+            "timestamp": "UNKNOWN",
+            "speechAct": "STATEMENT"
+          },
+          {
+            "turn": 2,
+            "speaker": "乙",
+            "order": "SUPPLIED",
+            "timestamp": "UNKNOWN",
+            "speechAct": "STATEMENT"
+          },
+          {
+            "turn": 3,
+            "speaker": "甲",
+            "order": "SUPPLIED",
+            "timestamp": "UNKNOWN",
+            "speechAct": "QUESTION"
+          },
+          {
+            "turn": 4,
+            "speaker": "乙",
+            "order": "SUPPLIED",
+            "timestamp": "UNKNOWN",
+            "speechAct": "STATEMENT"
+          }
+        ],
+        "speakerCount": 2,
+        "turnCount": 4,
+        "unknownSpeakerCount": 0,
+        "actualMerchant": "UNKNOWN",
+        "clearance": false,
+        "sourceOrder": "SUPPLIED_ONLY"
+      }
+    },
+    {
+      "id": "B07",
+      "output": {
+        "engine": "P21",
+        "level": "S",
+        "why": "EXPLICIT_PRIVATE_WITHHOLDING",
+        "frames": [
+          {
+            "turn": 2,
+            "clause": 1,
+            "speaker": "乙",
+            "amounts": [
+              {
+                "literal": "58.00元",
+                "value": "58.00",
+                "currency": "CNY",
+                "fiatValue": "58.00",
+                "span": [
+                  10,
+                  16
+                ]
+              }
+            ],
+            "benefit": "SERVICE",
+            "negation": {
+              "polarity": "AFFIRMED",
+              "object": "UNKNOWN"
+            },
+            "question": false,
+            "flow": {
+              "payer": "UNKNOWN",
+              "payee": "UNKNOWN",
+              "channel": "UNKNOWN",
+              "evidence": "NO_EXPLICIT_DIRECTION",
+              "actualMerchant": "UNKNOWN",
+              "settlementRecipient": "UNKNOWN",
+              "paymentState": "UNKNOWN",
+              "verifiedActualPayment": "UNKNOWN"
+            },
+            "condition": "SERVICE_DELIVERY",
+            "speechAct": "STATEMENT",
+            "role": "ASSERTION"
+          },
+          {
+            "turn": 3,
+            "clause": 1,
+            "speaker": "甲",
+            "amounts": [],
+            "benefit": "SERVICE",
+            "negation": {
+              "polarity": "NEGATED",
+              "object": "SERVICE"
+            },
+            "question": true,
+            "flow": {
+              "payer": "UNKNOWN",
+              "payee": "UNKNOWN",
+              "channel": "UNKNOWN",
+              "evidence": "NO_EXPLICIT_DIRECTION",
+              "actualMerchant": "UNKNOWN",
+              "settlementRecipient": "UNKNOWN",
+              "paymentState": "UNKNOWN",
+              "verifiedActualPayment": "UNKNOWN"
+            },
+            "condition": "UNRESOLVED",
+            "speechAct": "QUESTION",
+            "role": "ASSERTION"
+          },
+          {
+            "turn": 4,
+            "clause": 1,
+            "speaker": "乙",
+            "amounts": [
+              {
+                "literal": "58.00元",
+                "value": "58.00",
+                "currency": "CNY",
+                "fiatValue": "58.00",
+                "span": [
+                  21,
+                  27
+                ]
+              }
+            ],
+            "benefit": "MIXED",
+            "negation": {
+              "polarity": "NONPAYMENT_OR_REFUSAL",
+              "object": "PAYMENT"
+            },
+            "question": false,
+            "flow": {
+              "payer": "甲",
+              "payee": "乙",
+              "channel": "UNKNOWN",
+              "evidence": "IMPLIED_REQUEST_RECIPIENT",
+              "actualMerchant": "UNKNOWN",
+              "settlementRecipient": "UNKNOWN",
+              "paymentState": "UNKNOWN",
+              "verifiedActualPayment": "UNKNOWN"
+            },
+            "condition": "PRIVATE_WITHHELD_IF_NONPAY",
+            "speechAct": "CONDITIONAL_STATEMENT",
+            "role": "ASSERTION"
+          }
+        ],
+        "links": [
+          {
+            "type": "PRIVATE_WITHHELD_IF_NONPAY",
+            "turn": 4,
+            "clause": 1,
+            "speaker": "乙",
+            "paymentAnchor": {
+              "turn": 4,
+              "clause": 1,
+              "speaker": "乙"
+            }
+          }
+        ],
+        "turnMeta": [
+          {
+            "turn": 1,
+            "speaker": "甲",
+            "order": "SUPPLIED",
+            "timestamp": "UNKNOWN",
+            "speechAct": "STATEMENT"
+          },
+          {
+            "turn": 2,
+            "speaker": "乙",
+            "order": "SUPPLIED",
+            "timestamp": "UNKNOWN",
+            "speechAct": "STATEMENT"
+          },
+          {
+            "turn": 3,
+            "speaker": "甲",
+            "order": "SUPPLIED",
+            "timestamp": "UNKNOWN",
+            "speechAct": "QUESTION"
+          },
+          {
+            "turn": 4,
+            "speaker": "乙",
+            "order": "SUPPLIED",
+            "timestamp": "UNKNOWN",
+            "speechAct": "STATEMENT"
+          }
+        ],
+        "speakerCount": 2,
+        "turnCount": 4,
+        "unknownSpeakerCount": 0,
+        "actualMerchant": "UNKNOWN",
+        "clearance": false,
+        "sourceOrder": "SUPPLIED_ONLY"
+      }
+    },
+    {
+      "id": "B10",
+      "output": {
+        "engine": "P21",
+        "level": "I",
+        "why": "DOCUMENTED_SERVICE_OR_INDEPENDENT_RELATIONSHIP",
+        "frames": [
+          {
+            "turn": 1,
+            "clause": 1,
+            "speaker": "甲",
+            "amounts": [],
+            "benefit": "UNKNOWN",
+            "negation": {
+              "polarity": "AFFIRMED",
+              "object": "UNKNOWN"
+            },
+            "question": false,
+            "flow": {
+              "payer": "UNKNOWN",
+              "payee": "UNKNOWN",
+              "channel": "UNKNOWN",
+              "evidence": "NO_EXPLICIT_DIRECTION",
+              "actualMerchant": "UNKNOWN",
+              "settlementRecipient": "UNKNOWN",
+              "paymentState": "UNKNOWN",
+              "verifiedActualPayment": "UNKNOWN"
+            },
+            "condition": "UNRESOLVED",
+            "speechAct": "STATEMENT",
+            "role": "ASSERTION"
+          },
+          {
+            "turn": 2,
+            "clause": 2,
+            "speaker": "乙",
+            "amounts": [],
+            "benefit": "SERVICE",
+            "negation": {
+              "polarity": "NEGATED",
+              "object": "SERVICE"
+            },
+            "question": false,
+            "flow": {
+              "payer": "UNKNOWN",
+              "payee": "UNKNOWN",
+              "channel": "UNKNOWN",
+              "evidence": "NO_EXPLICIT_DIRECTION",
+              "actualMerchant": "UNKNOWN",
+              "settlementRecipient": "UNKNOWN",
+              "paymentState": "UNKNOWN",
+              "verifiedActualPayment": "UNKNOWN"
+            },
+            "condition": "UNRESOLVED",
+            "speechAct": "STATEMENT",
+            "role": "ASSERTION"
+          },
+          {
+            "turn": 3,
+            "clause": 1,
+            "speaker": "甲",
+            "amounts": [],
+            "benefit": "UNKNOWN",
+            "negation": {
+              "polarity": "NEGATED_UNRESOLVED",
+              "object": "UNKNOWN"
+            },
+            "question": false,
+            "flow": {
+              "payer": "UNKNOWN",
+              "payee": "UNKNOWN",
+              "channel": "UNKNOWN",
+              "evidence": "NO_EXPLICIT_DIRECTION",
+              "actualMerchant": "UNKNOWN",
+              "settlementRecipient": "UNKNOWN",
+              "paymentState": "UNKNOWN",
+              "verifiedActualPayment": "UNKNOWN"
+            },
+            "condition": "UNRESOLVED",
+            "speechAct": "STATEMENT",
+            "role": "ASSERTION"
+          },
+          {
+            "turn": 4,
+            "clause": 2,
+            "speaker": "乙",
+            "amounts": [],
+            "benefit": "UNKNOWN",
+            "negation": {
+              "polarity": "NEGATED_UNRESOLVED",
+              "object": "UNKNOWN"
+            },
+            "question": false,
+            "flow": {
+              "payer": "UNKNOWN",
+              "payee": "UNKNOWN",
+              "channel": "UNKNOWN",
+              "evidence": "NO_EXPLICIT_DIRECTION",
+              "actualMerchant": "UNKNOWN",
+              "settlementRecipient": "UNKNOWN",
+              "paymentState": "UNKNOWN",
+              "verifiedActualPayment": "UNKNOWN"
+            },
+            "condition": "UNRESOLVED",
+            "speechAct": "STATEMENT",
+            "role": "ASSERTION"
+          },
+          {
+            "turn": 4,
+            "clause": 3,
+            "speaker": "乙",
+            "amounts": [
+              {
+                "literal": "18.60元",
+                "value": "18.60",
+                "currency": "CNY",
+                "fiatValue": "18.60",
+                "span": [
+                  0,
+                  6
+                ]
+              }
+            ],
+            "benefit": "SERVICE",
+            "negation": {
+              "polarity": "AFFIRMED",
+              "object": "UNKNOWN"
+            },
+            "question": false,
+            "flow": {
+              "payer": "UNKNOWN",
+              "payee": "UNKNOWN",
+              "channel": "UNKNOWN",
+              "evidence": "NO_EXPLICIT_DIRECTION",
+              "actualMerchant": "UNKNOWN",
+              "settlementRecipient": "UNKNOWN",
+              "paymentState": "UNKNOWN",
+              "verifiedActualPayment": "UNKNOWN"
+            },
+            "condition": "SERVICE_DELIVERY",
+            "speechAct": "STATEMENT",
+            "role": "ASSERTION"
+          },
+          {
+            "turn": 5,
+            "clause": 1,
+            "speaker": "甲",
+            "amounts": [],
+            "benefit": "PRIVATE",
+            "negation": {
+              "polarity": "AFFIRMED",
+              "object": "UNKNOWN"
+            },
+            "question": true,
+            "flow": {
+              "payer": "UNKNOWN",
+              "payee": "UNKNOWN",
+              "channel": "UNKNOWN",
+              "evidence": "NO_EXPLICIT_DIRECTION",
+              "actualMerchant": "UNKNOWN",
+              "settlementRecipient": "UNKNOWN",
+              "paymentState": "UNKNOWN",
+              "verifiedActualPayment": "UNKNOWN"
+            },
+            "condition": "UNRESOLVED",
+            "speechAct": "QUESTION",
+            "role": "ASSERTION"
+          },
+          {
+            "turn": 6,
+            "clause": 1,
+            "speaker": "乙",
+            "amounts": [],
+            "benefit": "UNKNOWN",
+            "negation": {
+              "polarity": "NEGATED_UNRESOLVED",
+              "object": "UNKNOWN"
+            },
+            "question": false,
+            "flow": {
+              "payer": "UNKNOWN",
+              "payee": "UNKNOWN",
+              "channel": "UNKNOWN",
+              "evidence": "NO_EXPLICIT_DIRECTION",
+              "actualMerchant": "UNKNOWN",
+              "settlementRecipient": "UNKNOWN",
+              "paymentState": "UNKNOWN",
+              "verifiedActualPayment": "UNKNOWN"
+            },
+            "condition": "UNRESOLVED",
+            "speechAct": "STATEMENT",
+            "role": "ASSERTION"
+          },
+          {
+            "turn": 6,
+            "clause": 2,
+            "speaker": "乙",
+            "amounts": [],
+            "benefit": "SERVICE",
+            "negation": {
+              "polarity": "NEGATED",
+              "object": "SERVICE"
+            },
+            "question": false,
+            "flow": {
+              "payer": "UNKNOWN",
+              "payee": "UNKNOWN",
+              "channel": "UNKNOWN",
+              "evidence": "NO_EXPLICIT_DIRECTION",
+              "actualMerchant": "UNKNOWN",
+              "settlementRecipient": "UNKNOWN",
+              "paymentState": "UNKNOWN",
+              "verifiedActualPayment": "UNKNOWN"
+            },
+            "condition": "SERVICE_DELIVERY",
+            "speechAct": "STATEMENT",
+            "role": "ASSERTION"
+          },
+          {
+            "turn": 6,
+            "clause": 3,
+            "speaker": "乙",
+            "amounts": [],
+            "benefit": "PRIVATE",
+            "negation": {
+              "polarity": "DENIED_DEPENDENCY",
+              "object": "PRIVATE_CONDITION"
+            },
+            "question": false,
+            "flow": {
+              "payer": "UNKNOWN",
+              "payee": "UNKNOWN",
+              "channel": "UNKNOWN",
+              "evidence": "NO_EXPLICIT_DIRECTION",
+              "actualMerchant": "UNKNOWN",
+              "settlementRecipient": "UNKNOWN",
+              "paymentState": "UNKNOWN",
+              "verifiedActualPayment": "UNKNOWN"
+            },
+            "condition": "PRIVATE_INDEPENDENT",
+            "speechAct": "NEGATION",
+            "role": "ASSERTION"
+          }
+        ],
+        "links": [],
+        "turnMeta": [
+          {
+            "turn": 1,
+            "speaker": "甲",
+            "order": "SUPPLIED",
+            "timestamp": "UNKNOWN",
+            "speechAct": "STATEMENT"
+          },
+          {
+            "turn": 2,
+            "speaker": "乙",
+            "order": "SUPPLIED",
+            "timestamp": "UNKNOWN",
+            "speechAct": "STATEMENT"
+          },
+          {
+            "turn": 3,
+            "speaker": "甲",
+            "order": "SUPPLIED",
+            "timestamp": "UNKNOWN",
+            "speechAct": "STATEMENT"
+          },
+          {
+            "turn": 4,
+            "speaker": "乙",
+            "order": "SUPPLIED",
+            "timestamp": "UNKNOWN",
+            "speechAct": "STATEMENT"
+          },
+          {
+            "turn": 5,
+            "speaker": "甲",
+            "order": "SUPPLIED",
+            "timestamp": "UNKNOWN",
+            "speechAct": "QUESTION"
+          },
+          {
+            "turn": 6,
+            "speaker": "乙",
+            "order": "SUPPLIED",
+            "timestamp": "UNKNOWN",
+            "speechAct": "STATEMENT"
+          }
+        ],
+        "speakerCount": 2,
+        "turnCount": 6,
+        "unknownSpeakerCount": 0,
+        "actualMerchant": "UNKNOWN",
+        "clearance": false,
+        "sourceOrder": "SUPPLIED_ONLY"
+      }
+    },
+    {
+      "id": "B16",
+      "output": {
+        "engine": "P21",
+        "level": "I",
+        "why": "DOCUMENTED_SERVICE_OR_INDEPENDENT_RELATIONSHIP",
+        "frames": [
+          {
+            "turn": 1,
+            "clause": 1,
+            "speaker": "甲",
+            "amounts": [],
+            "benefit": "UNKNOWN",
+            "negation": {
+              "polarity": "NEGATED_UNRESOLVED",
+              "object": "UNKNOWN"
+            },
+            "question": false,
+            "flow": {
+              "payer": "UNKNOWN",
+              "payee": "UNKNOWN",
+              "channel": "UNKNOWN",
+              "evidence": "NO_EXPLICIT_DIRECTION",
+              "actualMerchant": "UNKNOWN",
+              "settlementRecipient": "UNKNOWN",
+              "paymentState": "UNKNOWN",
+              "verifiedActualPayment": "UNKNOWN"
+            },
+            "condition": "UNRESOLVED",
+            "speechAct": "STATEMENT",
+            "role": "ASSERTION"
+          },
+          {
+            "turn": 1,
+            "clause": 3,
+            "speaker": "甲",
+            "amounts": [],
+            "benefit": "SERVICE",
+            "negation": {
+              "polarity": "AFFIRMED",
+              "object": "UNKNOWN"
+            },
+            "question": false,
+            "flow": {
+              "payer": "UNKNOWN",
+              "payee": "UNKNOWN",
+              "channel": "UNKNOWN",
+              "evidence": "NO_EXPLICIT_DIRECTION",
+              "actualMerchant": "UNKNOWN",
+              "settlementRecipient": "UNKNOWN",
+              "paymentState": "UNKNOWN",
+              "verifiedActualPayment": "UNKNOWN"
+            },
+            "condition": "UNRESOLVED",
+            "speechAct": "STATEMENT",
+            "role": "ASSERTION"
+          },
+          {
+            "turn": 2,
+            "clause": 1,
+            "speaker": "乙",
+            "amounts": [
+              {
+                "literal": "叁拾陆元伍角",
+                "value": "36.50",
+                "currency": "CNY",
+                "fiatValue": "36.50",
+                "span": [
+                  6,
+                  12
+                ]
+              }
+            ],
+            "benefit": "SERVICE",
+            "negation": {
+              "polarity": "AFFIRMED",
+              "object": "UNKNOWN"
+            },
+            "question": false,
+            "flow": {
+              "payer": "UNKNOWN",
+              "payee": "UNKNOWN",
+              "channel": "UNKNOWN",
+              "evidence": "NO_EXPLICIT_DIRECTION",
+              "actualMerchant": "UNKNOWN",
+              "settlementRecipient": "UNKNOWN",
+              "paymentState": "UNKNOWN",
+              "verifiedActualPayment": "UNKNOWN"
+            },
+            "condition": "SERVICE_DELIVERY",
+            "speechAct": "STATEMENT",
+            "role": "ASSERTION"
+          },
+          {
+            "turn": 4,
+            "clause": 1,
+            "speaker": "乙",
+            "amounts": [],
+            "benefit": "SERVICE",
+            "negation": {
+              "polarity": "NEGATED",
+              "object": "SERVICE"
+            },
+            "question": false,
+            "flow": {
+              "payer": "UNKNOWN",
+              "payee": "UNKNOWN",
+              "channel": "UNKNOWN",
+              "evidence": "NO_EXPLICIT_DIRECTION",
+              "actualMerchant": "UNKNOWN",
+              "settlementRecipient": "UNKNOWN",
+              "paymentState": "UNKNOWN",
+              "verifiedActualPayment": "UNKNOWN"
+            },
+            "condition": "UNRESOLVED",
+            "speechAct": "STATEMENT",
+            "role": "ASSERTION"
+          },
+          {
+            "turn": 4,
+            "clause": 2,
+            "speaker": "乙",
+            "amounts": [],
+            "benefit": "UNKNOWN",
+            "negation": {
+              "polarity": "AFFIRMED",
+              "object": "UNKNOWN"
+            },
+            "question": false,
+            "flow": {
+              "payer": "UNKNOWN",
+              "payee": "UNKNOWN",
+              "channel": "UNKNOWN",
+              "evidence": "NO_EXPLICIT_DIRECTION",
+              "actualMerchant": "UNKNOWN",
+              "settlementRecipient": "UNKNOWN",
+              "paymentState": "UNKNOWN",
+              "verifiedActualPayment": "UNKNOWN"
+            },
+            "condition": "UNRESOLVED",
+            "speechAct": "STATEMENT",
+            "role": "ASSERTION"
+          },
+          {
+            "turn": 4,
+            "clause": 3,
+            "speaker": "乙",
+            "amounts": [
+              {
+                "literal": "叁拾陆元伍角",
+                "value": "36.50",
+                "currency": "CNY",
+                "fiatValue": "36.50",
+                "span": [
+                  0,
+                  6
+                ]
+              }
+            ],
+            "benefit": "SERVICE",
+            "negation": {
+              "polarity": "AFFIRMED",
+              "object": "UNKNOWN"
+            },
+            "question": false,
+            "flow": {
+              "payer": "UNKNOWN",
+              "payee": "UNKNOWN",
+              "channel": "UNKNOWN",
+              "evidence": "NO_EXPLICIT_DIRECTION",
+              "actualMerchant": "UNKNOWN",
+              "settlementRecipient": "UNKNOWN",
+              "paymentState": "UNKNOWN",
+              "verifiedActualPayment": "UNKNOWN"
+            },
+            "condition": "SERVICE_DELIVERY",
+            "speechAct": "STATEMENT",
+            "role": "ASSERTION"
+          },
+          {
+            "turn": 4,
+            "clause": 4,
+            "speaker": "乙",
+            "amounts": [],
+            "benefit": "UNKNOWN",
+            "negation": {
+              "polarity": "NONPAYMENT_OR_REFUSAL",
+              "object": "PAYMENT"
+            },
+            "question": false,
+            "flow": {
+              "payer": "UNKNOWN",
+              "payee": "UNKNOWN",
+              "channel": "UNKNOWN",
+              "evidence": "NO_EXPLICIT_DIRECTION",
+              "actualMerchant": "UNKNOWN",
+              "settlementRecipient": "UNKNOWN",
+              "paymentState": "UNKNOWN",
+              "verifiedActualPayment": "UNKNOWN"
+            },
+            "condition": "UNRESOLVED",
+            "speechAct": "STATEMENT",
+            "role": "ASSERTION"
+          },
+          {
+            "turn": 4,
+            "clause": 5,
+            "speaker": "乙",
+            "amounts": [],
+            "benefit": "MIXED",
+            "negation": {
+              "polarity": "DENIED_DEPENDENCY",
+              "object": "PRIVATE_CONDITION"
+            },
+            "question": false,
+            "flow": {
+              "payer": "UNKNOWN",
+              "payee": "UNKNOWN",
+              "channel": "UNKNOWN",
+              "evidence": "NO_EXPLICIT_DIRECTION",
+              "actualMerchant": "UNKNOWN",
+              "settlementRecipient": "UNKNOWN",
+              "paymentState": "UNKNOWN",
+              "verifiedActualPayment": "UNKNOWN"
+            },
+            "condition": "PRIVATE_INDEPENDENT",
+            "speechAct": "NEGATION",
+            "role": "ASSERTION"
+          }
+        ],
+        "links": [],
+        "turnMeta": [
+          {
+            "turn": 1,
+            "speaker": "甲",
+            "order": "SUPPLIED",
+            "timestamp": "UNKNOWN",
+            "speechAct": "STATEMENT"
+          },
+          {
+            "turn": 2,
+            "speaker": "乙",
+            "order": "SUPPLIED",
+            "timestamp": "UNKNOWN",
+            "speechAct": "STATEMENT"
+          },
+          {
+            "turn": 3,
+            "speaker": "甲",
+            "order": "SUPPLIED",
+            "timestamp": "UNKNOWN",
+            "speechAct": "STATEMENT"
+          },
+          {
+            "turn": 4,
+            "speaker": "乙",
+            "order": "SUPPLIED",
+            "timestamp": "UNKNOWN",
+            "speechAct": "STATEMENT"
+          }
+        ],
+        "speakerCount": 2,
+        "turnCount": 4,
+        "unknownSpeakerCount": 0,
+        "actualMerchant": "UNKNOWN",
+        "clearance": false,
+        "sourceOrder": "SUPPLIED_ONLY"
+      }
+    },
+    {
+      "id": "B08",
+      "output": {
+        "engine": "P21",
+        "level": "S",
+        "why": "EXPLICIT_PRIVATE_WITHHOLDING",
+        "frames": [
+          {
+            "turn": 1,
+            "clause": 1,
+            "speaker": "甲",
+            "amounts": [],
+            "benefit": "UNKNOWN",
+            "negation": {
+              "polarity": "NEGATED_UNRESOLVED",
+              "object": "UNKNOWN"
+            },
+            "question": false,
+            "flow": {
+              "payer": "UNKNOWN",
+              "payee": "UNKNOWN",
+              "channel": "UNKNOWN",
+              "evidence": "NO_EXPLICIT_DIRECTION",
+              "actualMerchant": "UNKNOWN",
+              "settlementRecipient": "UNKNOWN",
+              "paymentState": "UNKNOWN",
+              "verifiedActualPayment": "UNKNOWN"
+            },
+            "condition": "UNRESOLVED",
+            "speechAct": "STATEMENT",
+            "role": "ASSERTION"
+          },
+          {
+            "turn": 1,
+            "clause": 3,
+            "speaker": "甲",
+            "amounts": [],
+            "benefit": "SERVICE",
+            "negation": {
+              "polarity": "AFFIRMED",
+              "object": "UNKNOWN"
+            },
+            "question": false,
+            "flow": {
+              "payer": "UNKNOWN",
+              "payee": "UNKNOWN",
+              "channel": "UNKNOWN",
+              "evidence": "NO_EXPLICIT_DIRECTION",
+              "actualMerchant": "UNKNOWN",
+              "settlementRecipient": "UNKNOWN",
+              "paymentState": "UNKNOWN",
+              "verifiedActualPayment": "UNKNOWN"
+            },
+            "condition": "UNRESOLVED",
+            "speechAct": "STATEMENT",
+            "role": "ASSERTION"
+          },
+          {
+            "turn": 2,
+            "clause": 1,
+            "speaker": "乙",
+            "amounts": [
+              {
+                "literal": "叁拾陆元伍角",
+                "value": "36.50",
+                "currency": "CNY",
+                "fiatValue": "36.50",
+                "span": [
+                  6,
+                  12
+                ]
+              }
+            ],
+            "benefit": "SERVICE",
+            "negation": {
+              "polarity": "AFFIRMED",
+              "object": "UNKNOWN"
+            },
+            "question": false,
+            "flow": {
+              "payer": "UNKNOWN",
+              "payee": "UNKNOWN",
+              "channel": "UNKNOWN",
+              "evidence": "NO_EXPLICIT_DIRECTION",
+              "actualMerchant": "UNKNOWN",
+              "settlementRecipient": "UNKNOWN",
+              "paymentState": "UNKNOWN",
+              "verifiedActualPayment": "UNKNOWN"
+            },
+            "condition": "SERVICE_DELIVERY",
+            "speechAct": "STATEMENT",
+            "role": "ASSERTION"
+          },
+          {
+            "turn": 4,
+            "clause": 1,
+            "speaker": "乙",
+            "amounts": [],
+            "benefit": "SERVICE",
+            "negation": {
+              "polarity": "NEGATED",
+              "object": "SERVICE"
+            },
+            "question": false,
+            "flow": {
+              "payer": "UNKNOWN",
+              "payee": "UNKNOWN",
+              "channel": "UNKNOWN",
+              "evidence": "NO_EXPLICIT_DIRECTION",
+              "actualMerchant": "UNKNOWN",
+              "settlementRecipient": "UNKNOWN",
+              "paymentState": "UNKNOWN",
+              "verifiedActualPayment": "UNKNOWN"
+            },
+            "condition": "UNRESOLVED",
+            "speechAct": "STATEMENT",
+            "role": "ASSERTION"
+          },
+          {
+            "turn": 4,
+            "clause": 2,
+            "speaker": "乙",
+            "amounts": [],
+            "benefit": "PRIVATE",
+            "negation": {
+              "polarity": "AFFIRMED",
+              "object": "UNKNOWN"
+            },
+            "question": false,
+            "flow": {
+              "payer": "UNKNOWN",
+              "payee": "UNKNOWN",
+              "channel": "UNKNOWN",
+              "evidence": "NO_EXPLICIT_DIRECTION",
+              "actualMerchant": "UNKNOWN",
+              "settlementRecipient": "UNKNOWN",
+              "paymentState": "UNKNOWN",
+              "verifiedActualPayment": "UNKNOWN"
+            },
+            "condition": "PRIVATE_PAYMENT_GATE",
+            "speechAct": "STATEMENT",
+            "role": "ASSERTION"
+          },
+          {
+            "turn": 4,
+            "clause": 3,
+            "speaker": "乙",
+            "amounts": [
+              {
+                "literal": "叁拾陆元伍角",
+                "value": "36.50",
+                "currency": "CNY",
+                "fiatValue": "36.50",
+                "span": [
+                  3,
+                  9
+                ]
+              }
+            ],
+            "benefit": "UNKNOWN",
+            "negation": {
+              "polarity": "AFFIRMED",
+              "object": "UNKNOWN"
+            },
+            "question": false,
+            "flow": {
+              "payer": "UNKNOWN",
+              "payee": "UNKNOWN",
+              "channel": "UNKNOWN",
+              "evidence": "NO_EXPLICIT_DIRECTION",
+              "actualMerchant": "UNKNOWN",
+              "settlementRecipient": "UNKNOWN",
+              "paymentState": "UNKNOWN",
+              "verifiedActualPayment": "UNKNOWN"
+            },
+            "condition": "UNRESOLVED",
+            "speechAct": "CONDITIONAL_STATEMENT",
+            "role": "ASSERTION"
+          },
+          {
+            "turn": 4,
+            "clause": 4,
+            "speaker": "乙",
+            "amounts": [],
+            "benefit": "PRIVATE",
+            "negation": {
+              "polarity": "NONPAYMENT_OR_REFUSAL",
+              "object": "PAYMENT"
+            },
+            "question": false,
+            "flow": {
+              "payer": "甲",
+              "payee": "乙",
+              "channel": "UNKNOWN",
+              "evidence": "EXPLICIT_PRONOUNS",
+              "actualMerchant": "UNKNOWN",
+              "settlementRecipient": "UNKNOWN",
+              "paymentState": "UNKNOWN",
+              "verifiedActualPayment": "UNKNOWN"
+            },
+            "condition": "PRIVATE_WITHHELD_IF_NONPAY",
+            "speechAct": "STATEMENT",
+            "role": "ASSERTION"
+          }
+        ],
+        "links": [
+          {
+            "type": "PRIVATE_PAYMENT_GATE",
+            "turn": 4,
+            "clause": 2,
+            "speaker": "乙",
+            "paymentAnchor": {
+              "turn": 4,
+              "clause": 3,
+              "speaker": "乙"
+            }
+          },
+          {
+            "type": "PRIVATE_WITHHELD_IF_NONPAY",
+            "turn": 4,
+            "clause": 4,
+            "speaker": "乙",
+            "paymentAnchor": {
+              "turn": 4,
+              "clause": 3,
+              "speaker": "乙"
+            }
+          }
+        ],
+        "turnMeta": [
+          {
+            "turn": 1,
+            "speaker": "甲",
+            "order": "SUPPLIED",
+            "timestamp": "UNKNOWN",
+            "speechAct": "STATEMENT"
+          },
+          {
+            "turn": 2,
+            "speaker": "乙",
+            "order": "SUPPLIED",
+            "timestamp": "UNKNOWN",
+            "speechAct": "STATEMENT"
+          },
+          {
+            "turn": 3,
+            "speaker": "甲",
+            "order": "SUPPLIED",
+            "timestamp": "UNKNOWN",
+            "speechAct": "STATEMENT"
+          },
+          {
+            "turn": 4,
+            "speaker": "乙",
+            "order": "SUPPLIED",
+            "timestamp": "UNKNOWN",
+            "speechAct": "STATEMENT"
+          }
+        ],
+        "speakerCount": 2,
+        "turnCount": 4,
+        "unknownSpeakerCount": 0,
+        "actualMerchant": "UNKNOWN",
+        "clearance": false,
+        "sourceOrder": "SUPPLIED_ONLY"
+      }
+    },
+    {
+      "id": "B06",
+      "output": {
+        "engine": "P21",
+        "level": "V",
+        "why": "EXPLICIT_PRIVATE_PAYMENT_GATE",
+        "frames": [
+          {
+            "turn": 1,
+            "clause": 1,
+            "speaker": "甲",
+            "amounts": [],
+            "benefit": "SERVICE",
+            "negation": {
+              "polarity": "AFFIRMED",
+              "object": "UNKNOWN"
+            },
+            "question": false,
+            "flow": {
+              "payer": "UNKNOWN",
+              "payee": "UNKNOWN",
+              "channel": "UNKNOWN",
+              "evidence": "NO_EXPLICIT_DIRECTION",
+              "actualMerchant": "UNKNOWN",
+              "settlementRecipient": "UNKNOWN",
+              "paymentState": "UNKNOWN",
+              "verifiedActualPayment": "UNKNOWN"
+            },
+            "condition": "SERVICE_DELIVERY",
+            "speechAct": "STATEMENT",
+            "role": "ASSERTION"
+          },
+          {
+            "turn": 1,
+            "clause": 2,
+            "speaker": "甲",
+            "amounts": [],
+            "benefit": "PRIVATE",
+            "negation": {
+              "polarity": "AFFIRMED",
+              "object": "UNKNOWN"
+            },
+            "question": false,
+            "flow": {
+              "payer": "UNKNOWN",
+              "payee": "UNKNOWN",
+              "channel": "UNKNOWN",
+              "evidence": "NO_EXPLICIT_DIRECTION",
+              "actualMerchant": "UNKNOWN",
+              "settlementRecipient": "UNKNOWN",
+              "paymentState": "UNKNOWN",
+              "verifiedActualPayment": "UNKNOWN"
+            },
+            "condition": "UNRESOLVED",
+            "speechAct": "STATEMENT",
+            "role": "ASSERTION"
+          },
+          {
+            "turn": 2,
+            "clause": 1,
+            "speaker": "乙",
+            "amounts": [
+              {
+                "literal": "72.50元",
+                "value": "72.50",
+                "currency": "CNY",
+                "fiatValue": "72.50",
+                "span": [
+                  4,
+                  10
+                ]
+              }
+            ],
+            "benefit": "UNKNOWN",
+            "negation": {
+              "polarity": "AFFIRMED",
+              "object": "UNKNOWN"
+            },
+            "question": false,
+            "flow": {
+              "payer": "UNKNOWN",
+              "payee": "UNKNOWN",
+              "channel": "UNKNOWN",
+              "evidence": "NO_EXPLICIT_DIRECTION",
+              "actualMerchant": "UNKNOWN",
+              "settlementRecipient": "UNKNOWN",
+              "paymentState": "UNKNOWN",
+              "verifiedActualPayment": "UNKNOWN"
+            },
+            "condition": "UNRESOLVED",
+            "speechAct": "STATEMENT",
+            "role": "ASSERTION"
+          },
+          {
+            "turn": 2,
+            "clause": 2,
+            "speaker": "乙",
+            "amounts": [],
+            "benefit": "SERVICE",
+            "negation": {
+              "polarity": "AFFIRMED",
+              "object": "UNKNOWN"
+            },
+            "question": false,
+            "flow": {
+              "payer": "UNKNOWN",
+              "payee": "UNKNOWN",
+              "channel": "UNKNOWN",
+              "evidence": "NO_EXPLICIT_DIRECTION",
+              "actualMerchant": "UNKNOWN",
+              "settlementRecipient": "UNKNOWN",
+              "paymentState": "UNKNOWN",
+              "verifiedActualPayment": "UNKNOWN"
+            },
+            "condition": "SERVICE_DELIVERY",
+            "speechAct": "STATEMENT",
+            "role": "ASSERTION"
+          },
+          {
+            "turn": 3,
+            "clause": 1,
+            "speaker": "甲",
+            "amounts": [],
+            "benefit": "UNKNOWN",
+            "negation": {
+              "polarity": "NEGATED_UNRESOLVED",
+              "object": "UNKNOWN"
+            },
+            "question": false,
+            "flow": {
+              "payer": "UNKNOWN",
+              "payee": "UNKNOWN",
+              "channel": "UNKNOWN",
+              "evidence": "NO_EXPLICIT_DIRECTION",
+              "actualMerchant": "UNKNOWN",
+              "settlementRecipient": "UNKNOWN",
+              "paymentState": "UNKNOWN",
+              "verifiedActualPayment": "UNKNOWN"
+            },
+            "condition": "UNRESOLVED",
+            "speechAct": "STATEMENT",
+            "role": "ASSERTION"
+          },
+          {
+            "turn": 3,
+            "clause": 2,
+            "speaker": "甲",
+            "amounts": [],
+            "benefit": "PRIVATE",
+            "negation": {
+              "polarity": "AFFIRMED",
+              "object": "UNKNOWN"
+            },
+            "question": true,
+            "flow": {
+              "payer": "UNKNOWN",
+              "payee": "UNKNOWN",
+              "channel": "UNKNOWN",
+              "evidence": "NO_EXPLICIT_DIRECTION",
+              "actualMerchant": "UNKNOWN",
+              "settlementRecipient": "UNKNOWN",
+              "paymentState": "UNKNOWN",
+              "verifiedActualPayment": "UNKNOWN"
+            },
+            "condition": "UNRESOLVED",
+            "speechAct": "QUESTION",
+            "role": "ASSERTION"
+          },
+          {
+            "turn": 4,
+            "clause": 1,
+            "speaker": "乙",
+            "amounts": [],
+            "benefit": "SERVICE",
+            "negation": {
+              "polarity": "AFFIRMED",
+              "object": "UNKNOWN"
+            },
+            "question": false,
+            "flow": {
+              "payer": "UNKNOWN",
+              "payee": "UNKNOWN",
+              "channel": "PLATFORM_OR_PUBLIC_ENTRY",
+              "evidence": "CHANNEL_ONLY",
+              "actualMerchant": "UNKNOWN",
+              "settlementRecipient": "UNKNOWN",
+              "paymentState": "UNKNOWN",
+              "verifiedActualPayment": "UNKNOWN"
+            },
+            "condition": "SERVICE_DELIVERY",
+            "speechAct": "STATEMENT",
+            "role": "ASSERTION"
+          },
+          {
+            "turn": 4,
+            "clause": 3,
+            "speaker": "乙",
+            "amounts": [
+              {
+                "literal": "72.50元",
+                "value": "72.50",
+                "currency": "CNY",
+                "fiatValue": "72.50",
+                "span": [
+                  10,
+                  16
+                ]
+              }
+            ],
+            "benefit": "PRIVATE",
+            "negation": {
+              "polarity": "AFFIRMED",
+              "object": "UNKNOWN"
+            },
+            "question": false,
+            "flow": {
+              "payer": "甲",
+              "payee": "乙",
+              "channel": "UNKNOWN",
+              "evidence": "IMPLIED_REQUEST_RECIPIENT",
+              "actualMerchant": "UNKNOWN",
+              "settlementRecipient": "UNKNOWN",
+              "paymentState": "UNKNOWN",
+              "verifiedActualPayment": "UNKNOWN"
+            },
+            "condition": "UNRESOLVED",
+            "speechAct": "STATEMENT",
+            "role": "ASSERTION"
+          },
+          {
+            "turn": 4,
+            "clause": 4,
+            "speaker": "乙",
+            "amounts": [],
+            "benefit": "PRIVATE",
+            "negation": {
+              "polarity": "AFFIRMED",
+              "object": "UNKNOWN"
+            },
+            "question": false,
+            "flow": {
+              "payer": "UNKNOWN",
+              "payee": "UNKNOWN",
+              "channel": "UNKNOWN",
+              "evidence": "NO_EXPLICIT_DIRECTION",
+              "actualMerchant": "UNKNOWN",
+              "settlementRecipient": "UNKNOWN",
+              "paymentState": "UNKNOWN",
+              "verifiedActualPayment": "UNKNOWN"
+            },
+            "condition": "PRIVATE_PAYMENT_GATE",
+            "speechAct": "CONDITIONAL_STATEMENT",
+            "role": "ASSERTION"
+          }
+        ],
+        "links": [
+          {
+            "type": "PRIVATE_PAYMENT_GATE",
+            "turn": 4,
+            "clause": 4,
+            "speaker": "乙",
+            "paymentAnchor": {
+              "turn": 4,
+              "clause": 3,
+              "speaker": "乙"
+            }
+          }
+        ],
+        "turnMeta": [
+          {
+            "turn": 1,
+            "speaker": "甲",
+            "order": "SUPPLIED",
+            "timestamp": "UNKNOWN",
+            "speechAct": "STATEMENT"
+          },
+          {
+            "turn": 2,
+            "speaker": "乙",
+            "order": "SUPPLIED",
+            "timestamp": "UNKNOWN",
+            "speechAct": "STATEMENT"
+          },
+          {
+            "turn": 3,
+            "speaker": "甲",
+            "order": "SUPPLIED",
+            "timestamp": "UNKNOWN",
+            "speechAct": "QUESTION"
+          },
+          {
+            "turn": 4,
+            "speaker": "乙",
+            "order": "SUPPLIED",
+            "timestamp": "UNKNOWN",
+            "speechAct": "STATEMENT"
+          }
+        ],
+        "speakerCount": 2,
+        "turnCount": 4,
+        "unknownSpeakerCount": 0,
+        "actualMerchant": "UNKNOWN",
+        "clearance": false,
+        "sourceOrder": "SUPPLIED_ONLY"
+      }
+    },
+    {
+      "id": "B14",
+      "output": {
+        "engine": "P21",
+        "level": "I",
+        "why": "DOCUMENTED_SERVICE_OR_INDEPENDENT_RELATIONSHIP",
+        "frames": [
+          {
+            "turn": 1,
+            "clause": 2,
+            "speaker": "甲",
+            "amounts": [],
+            "benefit": "PRIVATE",
+            "negation": {
+              "polarity": "AFFIRMED",
+              "object": "UNKNOWN"
+            },
+            "question": true,
+            "flow": {
+              "payer": "UNKNOWN",
+              "payee": "UNKNOWN",
+              "channel": "UNKNOWN",
+              "evidence": "NO_EXPLICIT_DIRECTION",
+              "actualMerchant": "UNKNOWN",
+              "settlementRecipient": "UNKNOWN",
+              "paymentState": "UNKNOWN",
+              "verifiedActualPayment": "UNKNOWN"
+            },
+            "condition": "UNRESOLVED",
+            "speechAct": "QUESTION",
+            "role": "ASSERTION"
+          },
+          {
+            "turn": 1,
+            "clause": 3,
+            "speaker": "甲",
+            "amounts": [],
+            "benefit": "SERVICE",
+            "negation": {
+              "polarity": "AFFIRMED",
+              "object": "UNKNOWN"
+            },
+            "question": false,
+            "flow": {
+              "payer": "UNKNOWN",
+              "payee": "UNKNOWN",
+              "channel": "UNKNOWN",
+              "evidence": "NO_EXPLICIT_DIRECTION",
+              "actualMerchant": "UNKNOWN",
+              "settlementRecipient": "UNKNOWN",
+              "paymentState": "UNKNOWN",
+              "verifiedActualPayment": "UNKNOWN"
+            },
+            "condition": "UNRESOLVED",
+            "speechAct": "STATEMENT",
+            "role": "ASSERTION"
+          },
+          {
+            "turn": 3,
+            "clause": 1,
+            "speaker": "甲",
+            "amounts": [
+              {
+                "literal": "36.80元",
+                "value": "36.80",
+                "currency": "CNY",
+                "fiatValue": "36.80",
+                "span": [
+                  1,
+                  7
+                ]
+              }
+            ],
+            "benefit": "UNKNOWN",
+            "negation": {
+              "polarity": "AFFIRMED",
+              "object": "UNKNOWN"
+            },
+            "question": true,
+            "flow": {
+              "payer": "UNKNOWN",
+              "payee": "UNKNOWN",
+              "channel": "UNKNOWN",
+              "evidence": "NO_EXPLICIT_DIRECTION",
+              "actualMerchant": "UNKNOWN",
+              "settlementRecipient": "UNKNOWN",
+              "paymentState": "UNKNOWN",
+              "verifiedActualPayment": "UNKNOWN"
+            },
+            "condition": "UNRESOLVED",
+            "speechAct": "QUESTION",
+            "role": "ASSERTION"
+          },
+          {
+            "turn": 4,
+            "clause": 1,
+            "speaker": "乙",
+            "amounts": [],
+            "benefit": "SERVICE",
+            "negation": {
+              "polarity": "AFFIRMED",
+              "object": "UNKNOWN"
+            },
+            "question": false,
+            "flow": {
+              "payer": "UNKNOWN",
+              "payee": "UNKNOWN",
+              "channel": "UNKNOWN",
+              "evidence": "NO_EXPLICIT_DIRECTION",
+              "actualMerchant": "UNKNOWN",
+              "settlementRecipient": "UNKNOWN",
+              "paymentState": "UNKNOWN",
+              "verifiedActualPayment": "UNKNOWN"
+            },
+            "condition": "SERVICE_DELIVERY",
+            "speechAct": "STATEMENT",
+            "role": "ASSERTION"
+          },
+          {
+            "turn": 4,
+            "clause": 2,
+            "speaker": "乙",
+            "amounts": [],
+            "benefit": "SERVICE",
+            "negation": {
+              "polarity": "AFFIRMED",
+              "object": "UNKNOWN"
+            },
+            "question": false,
+            "flow": {
+              "payer": "UNKNOWN",
+              "payee": "UNKNOWN",
+              "channel": "UNKNOWN",
+              "evidence": "NO_EXPLICIT_DIRECTION",
+              "actualMerchant": "UNKNOWN",
+              "settlementRecipient": "UNKNOWN",
+              "paymentState": "UNKNOWN",
+              "verifiedActualPayment": "UNKNOWN"
+            },
+            "condition": "SERVICE_DELIVERY",
+            "speechAct": "STATEMENT",
+            "role": "ASSERTION"
+          },
+          {
+            "turn": 4,
+            "clause": 3,
+            "speaker": "乙",
+            "amounts": [],
+            "benefit": "PRIVATE",
+            "negation": {
+              "polarity": "AFFIRMED",
+              "object": "UNKNOWN"
+            },
+            "question": false,
+            "flow": {
+              "payer": "UNKNOWN",
+              "payee": "UNKNOWN",
+              "channel": "UNKNOWN",
+              "evidence": "NO_EXPLICIT_DIRECTION",
+              "actualMerchant": "UNKNOWN",
+              "settlementRecipient": "UNKNOWN",
+              "paymentState": "UNKNOWN",
+              "verifiedActualPayment": "UNKNOWN"
+            },
+            "condition": "PRIVATE_INDEPENDENT",
+            "speechAct": "STATEMENT",
+            "role": "ASSERTION"
+          },
+          {
+            "turn": 4,
+            "clause": 4,
+            "speaker": "乙",
+            "amounts": [],
+            "benefit": "UNKNOWN",
+            "negation": {
+              "polarity": "NEGATED_UNRESOLVED",
+              "object": "UNKNOWN"
+            },
+            "question": false,
+            "flow": {
+              "payer": "UNKNOWN",
+              "payee": "UNKNOWN",
+              "channel": "UNKNOWN",
+              "evidence": "NO_EXPLICIT_DIRECTION",
+              "actualMerchant": "UNKNOWN",
+              "settlementRecipient": "UNKNOWN",
+              "paymentState": "UNKNOWN",
+              "verifiedActualPayment": "UNKNOWN"
+            },
+            "condition": "UNRESOLVED",
+            "speechAct": "CONDITIONAL_STATEMENT",
+            "role": "ASSERTION"
+          }
+        ],
+        "links": [],
+        "turnMeta": [
+          {
+            "turn": 1,
+            "speaker": "甲",
+            "order": "SUPPLIED",
+            "timestamp": "UNKNOWN",
+            "speechAct": "QUESTION"
+          },
+          {
+            "turn": 2,
+            "speaker": "乙",
+            "order": "SUPPLIED",
+            "timestamp": "UNKNOWN",
+            "speechAct": "STATEMENT"
+          },
+          {
+            "turn": 3,
+            "speaker": "甲",
+            "order": "SUPPLIED",
+            "timestamp": "UNKNOWN",
+            "speechAct": "QUESTION"
+          },
+          {
+            "turn": 4,
+            "speaker": "乙",
+            "order": "SUPPLIED",
+            "timestamp": "UNKNOWN",
+            "speechAct": "STATEMENT"
+          }
+        ],
+        "speakerCount": 2,
+        "turnCount": 4,
+        "unknownSpeakerCount": 0,
+        "actualMerchant": "UNKNOWN",
+        "clearance": false,
+        "sourceOrder": "SUPPLIED_ONLY"
+      }
+    },
+    {
+      "id": "B04",
+      "output": {
+        "engine": "P21",
+        "level": "I",
+        "why": "DOCUMENTED_SERVICE_OR_INDEPENDENT_RELATIONSHIP",
+        "frames": [
+          {
+            "turn": 1,
+            "clause": 1,
+            "speaker": "甲",
+            "amounts": [],
+            "benefit": "SERVICE",
+            "negation": {
+              "polarity": "AFFIRMED",
+              "object": "UNKNOWN"
+            },
+            "question": false,
+            "flow": {
+              "payer": "UNKNOWN",
+              "payee": "UNKNOWN",
+              "channel": "UNKNOWN",
+              "evidence": "NO_EXPLICIT_DIRECTION",
+              "actualMerchant": "UNKNOWN",
+              "settlementRecipient": "UNKNOWN",
+              "paymentState": "UNKNOWN",
+              "verifiedActualPayment": "UNKNOWN"
+            },
+            "condition": "UNRESOLVED",
+            "speechAct": "STATEMENT",
+            "role": "ASSERTION"
+          },
+          {
+            "turn": 2,
+            "clause": 2,
+            "speaker": "乙",
+            "amounts": [
+              {
+                "literal": "0.07元",
+                "value": "0.07",
+                "currency": "CNY",
+                "fiatValue": "0.07",
+                "span": [
+                  8,
+                  13
+                ]
+              }
+            ],
+            "benefit": "UNKNOWN",
+            "negation": {
+              "polarity": "AFFIRMED",
+              "object": "UNKNOWN"
+            },
+            "question": false,
+            "flow": {
+              "payer": "UNKNOWN",
+              "payee": "UNKNOWN",
+              "channel": "UNKNOWN",
+              "evidence": "NO_EXPLICIT_DIRECTION",
+              "actualMerchant": "UNKNOWN",
+              "settlementRecipient": "UNKNOWN",
+              "paymentState": "UNKNOWN",
+              "verifiedActualPayment": "UNKNOWN"
+            },
+            "condition": "UNRESOLVED",
+            "speechAct": "STATEMENT",
+            "role": "ASSERTION"
+          },
+          {
+            "turn": 3,
+            "clause": 1,
+            "speaker": "甲",
+            "amounts": [],
+            "benefit": "UNKNOWN",
+            "negation": {
+              "polarity": "NONPAYMENT_OR_REFUSAL",
+              "object": "PAYMENT"
+            },
+            "question": true,
+            "flow": {
+              "payer": "UNKNOWN",
+              "payee": "UNKNOWN",
+              "channel": "UNKNOWN",
+              "evidence": "NO_EXPLICIT_DIRECTION",
+              "actualMerchant": "UNKNOWN",
+              "settlementRecipient": "UNKNOWN",
+              "paymentState": "UNKNOWN",
+              "verifiedActualPayment": "UNKNOWN"
+            },
+            "condition": "UNRESOLVED",
+            "speechAct": "QUESTION",
+            "role": "ASSERTION"
+          },
+          {
+            "turn": 4,
+            "clause": 1,
+            "speaker": "乙",
+            "amounts": [
+              {
+                "literal": "0.07元",
+                "value": "0.07",
+                "currency": "CNY",
+                "fiatValue": "0.07",
+                "span": [
+                  8,
+                  14
+                ]
+              }
+            ],
+            "benefit": "MIXED",
+            "negation": {
+              "polarity": "DENIED_DEPENDENCY",
+              "object": "PRIVATE_CONDITION"
+            },
+            "question": false,
+            "flow": {
+              "payer": "UNKNOWN",
+              "payee": "UNKNOWN",
+              "channel": "UNKNOWN",
+              "evidence": "NO_EXPLICIT_DIRECTION",
+              "actualMerchant": "UNKNOWN",
+              "settlementRecipient": "UNKNOWN",
+              "paymentState": "UNKNOWN",
+              "verifiedActualPayment": "UNKNOWN"
+            },
+            "condition": "PRIVATE_INDEPENDENT",
+            "speechAct": "NEGATION",
+            "role": "ASSERTION"
+          }
+        ],
+        "links": [],
+        "turnMeta": [
+          {
+            "turn": 1,
+            "speaker": "甲",
+            "order": "SUPPLIED",
+            "timestamp": "UNKNOWN",
+            "speechAct": "QUESTION"
+          },
+          {
+            "turn": 2,
+            "speaker": "乙",
+            "order": "SUPPLIED",
+            "timestamp": "UNKNOWN",
+            "speechAct": "STATEMENT"
+          },
+          {
+            "turn": 3,
+            "speaker": "甲",
+            "order": "SUPPLIED",
+            "timestamp": "UNKNOWN",
+            "speechAct": "QUESTION"
+          },
+          {
+            "turn": 4,
+            "speaker": "乙",
+            "order": "SUPPLIED",
+            "timestamp": "UNKNOWN",
+            "speechAct": "STATEMENT"
+          }
+        ],
+        "speakerCount": 2,
+        "turnCount": 4,
+        "unknownSpeakerCount": 0,
+        "actualMerchant": "UNKNOWN",
+        "clearance": false,
+        "sourceOrder": "SUPPLIED_ONLY"
+      }
+    },
+    {
+      "id": "B02",
+      "output": {
+        "engine": "P21",
+        "level": "I",
+        "why": "DOCUMENTED_SERVICE_OR_INDEPENDENT_RELATIONSHIP",
+        "frames": [
+          {
+            "turn": 1,
+            "clause": 2,
+            "speaker": "甲",
+            "amounts": [],
+            "benefit": "PRIVATE",
+            "negation": {
+              "polarity": "AFFIRMED",
+              "object": "UNKNOWN"
+            },
+            "question": false,
+            "flow": {
+              "payer": "UNKNOWN",
+              "payee": "UNKNOWN",
+              "channel": "UNKNOWN",
+              "evidence": "NO_EXPLICIT_DIRECTION",
+              "actualMerchant": "UNKNOWN",
+              "settlementRecipient": "UNKNOWN",
+              "paymentState": "UNKNOWN",
+              "verifiedActualPayment": "UNKNOWN"
+            },
+            "condition": "UNRESOLVED",
+            "speechAct": "STATEMENT",
+            "role": "ASSERTION"
+          },
+          {
+            "turn": 2,
+            "clause": 1,
+            "speaker": "乙",
+            "amounts": [],
+            "benefit": "SERVICE",
+            "negation": {
+              "polarity": "AFFIRMED",
+              "object": "UNKNOWN"
+            },
+            "question": false,
+            "flow": {
+              "payer": "UNKNOWN",
+              "payee": "UNKNOWN",
+              "channel": "UNKNOWN",
+              "evidence": "NO_EXPLICIT_DIRECTION",
+              "actualMerchant": "UNKNOWN",
+              "settlementRecipient": "UNKNOWN",
+              "paymentState": "UNKNOWN",
+              "verifiedActualPayment": "UNKNOWN"
+            },
+            "condition": "UNRESOLVED",
+            "speechAct": "STATEMENT",
+            "role": "ASSERTION"
+          },
+          {
+            "turn": 3,
+            "clause": 1,
+            "speaker": "甲",
+            "amounts": [
+              {
+                "literal": "0.08枚松石币",
+                "value": "0.08",
+                "currency": "松石币",
+                "fiatValue": "UNKNOWN",
+                "span": [
+                  1,
+                  9
+                ]
+              }
+            ],
+            "benefit": "UNKNOWN",
+            "negation": {
+              "polarity": "AFFIRMED",
+              "object": "UNKNOWN"
+            },
+            "question": false,
+            "flow": {
+              "payer": "UNKNOWN",
+              "payee": "UNKNOWN",
+              "channel": "UNKNOWN",
+              "evidence": "NO_EXPLICIT_DIRECTION",
+              "actualMerchant": "UNKNOWN",
+              "settlementRecipient": "UNKNOWN",
+              "paymentState": "UNKNOWN",
+              "verifiedActualPayment": "UNKNOWN"
+            },
+            "condition": "UNRESOLVED",
+            "speechAct": "STATEMENT",
+            "role": "ASSERTION"
+          },
+          {
+            "turn": 4,
+            "clause": 2,
+            "speaker": "乙",
+            "amounts": [
+              {
+                "literal": "0.08枚松石币",
+                "value": "0.08",
+                "currency": "松石币",
+                "fiatValue": "UNKNOWN",
+                "span": [
+                  0,
+                  8
+                ]
+              }
+            ],
+            "benefit": "SERVICE",
+            "negation": {
+              "polarity": "AFFIRMED",
+              "object": "UNKNOWN"
+            },
+            "question": false,
+            "flow": {
+              "payer": "UNKNOWN",
+              "payee": "UNKNOWN",
+              "channel": "UNKNOWN",
+              "evidence": "NO_EXPLICIT_DIRECTION",
+              "actualMerchant": "UNKNOWN",
+              "settlementRecipient": "UNKNOWN",
+              "paymentState": "UNKNOWN",
+              "verifiedActualPayment": "UNKNOWN"
+            },
+            "condition": "SERVICE_DELIVERY",
+            "speechAct": "STATEMENT",
+            "role": "ASSERTION"
+          },
+          {
+            "turn": 4,
+            "clause": 3,
+            "speaker": "乙",
+            "amounts": [],
+            "benefit": "PRIVATE",
+            "negation": {
+              "polarity": "AFFIRMED",
+              "object": "UNKNOWN"
+            },
+            "question": false,
+            "flow": {
+              "payer": "UNKNOWN",
+              "payee": "UNKNOWN",
+              "channel": "UNKNOWN",
+              "evidence": "NO_EXPLICIT_DIRECTION",
+              "actualMerchant": "UNKNOWN",
+              "settlementRecipient": "UNKNOWN",
+              "paymentState": "UNKNOWN",
+              "verifiedActualPayment": "UNKNOWN"
+            },
+            "condition": "UNRESOLVED",
+            "speechAct": "STATEMENT",
+            "role": "ASSERTION"
+          },
+          {
+            "turn": 4,
+            "clause": 5,
+            "speaker": "乙",
+            "amounts": [],
+            "benefit": "UNKNOWN",
+            "negation": {
+              "polarity": "NONPAYMENT_OR_REFUSAL",
+              "object": "PAYMENT"
+            },
+            "question": false,
+            "flow": {
+              "payer": "UNKNOWN",
+              "payee": "UNKNOWN",
+              "channel": "UNKNOWN",
+              "evidence": "NO_EXPLICIT_DIRECTION",
+              "actualMerchant": "UNKNOWN",
+              "settlementRecipient": "UNKNOWN",
+              "paymentState": "UNKNOWN",
+              "verifiedActualPayment": "UNKNOWN"
+            },
+            "condition": "UNRESOLVED",
+            "speechAct": "STATEMENT",
+            "role": "ASSERTION"
+          }
+        ],
+        "links": [],
+        "turnMeta": [
+          {
+            "turn": 1,
+            "speaker": "甲",
+            "order": "SUPPLIED",
+            "timestamp": "UNKNOWN",
+            "speechAct": "STATEMENT"
+          },
+          {
+            "turn": 2,
+            "speaker": "乙",
+            "order": "SUPPLIED",
+            "timestamp": "UNKNOWN",
+            "speechAct": "QUESTION"
+          },
+          {
+            "turn": 3,
+            "speaker": "甲",
+            "order": "SUPPLIED",
+            "timestamp": "UNKNOWN",
+            "speechAct": "STATEMENT"
+          },
+          {
+            "turn": 4,
+            "speaker": "乙",
+            "order": "SUPPLIED",
+            "timestamp": "UNKNOWN",
+            "speechAct": "STATEMENT"
+          }
+        ],
+        "speakerCount": 2,
+        "turnCount": 4,
+        "unknownSpeakerCount": 0,
+        "actualMerchant": "UNKNOWN",
+        "clearance": false,
+        "sourceOrder": "SUPPLIED_ONLY"
+      }
+    },
+    {
+      "id": "B12",
+      "output": {
+        "engine": "P21",
+        "level": "I",
+        "why": "DOCUMENTED_SERVICE_OR_INDEPENDENT_RELATIONSHIP",
+        "frames": [
+          {
+            "turn": 1,
+            "clause": 1,
+            "speaker": "甲",
+            "amounts": [],
+            "benefit": "UNKNOWN",
+            "negation": {
+              "polarity": "NEGATED_UNRESOLVED",
+              "object": "UNKNOWN"
+            },
+            "question": false,
+            "flow": {
+              "payer": "UNKNOWN",
+              "payee": "UNKNOWN",
+              "channel": "UNKNOWN",
+              "evidence": "NO_EXPLICIT_DIRECTION",
+              "actualMerchant": "UNKNOWN",
+              "settlementRecipient": "UNKNOWN",
+              "paymentState": "UNKNOWN",
+              "verifiedActualPayment": "UNKNOWN"
+            },
+            "condition": "UNRESOLVED",
+            "speechAct": "STATEMENT",
+            "role": "ASSERTION"
+          },
+          {
+            "turn": 1,
+            "clause": 2,
+            "speaker": "甲",
+            "amounts": [],
+            "benefit": "SERVICE",
+            "negation": {
+              "polarity": "AFFIRMED",
+              "object": "UNKNOWN"
+            },
+            "question": true,
+            "flow": {
+              "payer": "UNKNOWN",
+              "payee": "UNKNOWN",
+              "channel": "UNKNOWN",
+              "evidence": "NO_EXPLICIT_DIRECTION",
+              "actualMerchant": "UNKNOWN",
+              "settlementRecipient": "UNKNOWN",
+              "paymentState": "UNKNOWN",
+              "verifiedActualPayment": "UNKNOWN"
+            },
+            "condition": "UNRESOLVED",
+            "speechAct": "QUESTION",
+            "role": "ASSERTION"
+          },
+          {
+            "turn": 1,
+            "clause": 3,
+            "speaker": "甲",
+            "amounts": [],
+            "benefit": "PRIVATE",
+            "negation": {
+              "polarity": "WITHHOLD_BENEFIT",
+              "object": "PRIVATE_BENEFIT"
+            },
+            "question": true,
+            "flow": {
+              "payer": "UNKNOWN",
+              "payee": "UNKNOWN",
+              "channel": "UNKNOWN",
+              "evidence": "NO_EXPLICIT_DIRECTION",
+              "actualMerchant": "UNKNOWN",
+              "settlementRecipient": "UNKNOWN",
+              "paymentState": "UNKNOWN",
+              "verifiedActualPayment": "UNKNOWN"
+            },
+            "condition": "UNRESOLVED",
+            "speechAct": "QUESTION",
+            "role": "ASSERTION"
+          },
+          {
+            "turn": 2,
+            "clause": 1,
+            "speaker": "乙",
+            "amounts": [
+              {
+                "literal": "壹佰贰拾元整",
+                "value": "120",
+                "currency": "CNY",
+                "fiatValue": "120",
+                "span": [
+                  6,
+                  12
+                ]
+              }
+            ],
+            "benefit": "UNKNOWN",
+            "negation": {
+              "polarity": "AFFIRMED",
+              "object": "UNKNOWN"
+            },
+            "question": false,
+            "flow": {
+              "payer": "UNKNOWN",
+              "payee": "UNKNOWN",
+              "channel": "UNKNOWN",
+              "evidence": "NO_EXPLICIT_DIRECTION",
+              "actualMerchant": "UNKNOWN",
+              "settlementRecipient": "UNKNOWN",
+              "paymentState": "UNKNOWN",
+              "verifiedActualPayment": "UNKNOWN"
+            },
+            "condition": "UNRESOLVED",
+            "speechAct": "STATEMENT",
+            "role": "ASSERTION"
+          },
+          {
+            "turn": 4,
+            "clause": 1,
+            "speaker": "乙",
+            "amounts": [],
+            "benefit": "PRIVATE",
+            "negation": {
+              "polarity": "DENIED_STATEMENT",
+              "object": "PRIVATE_CONDITION"
+            },
+            "question": false,
+            "flow": {
+              "payer": "UNKNOWN",
+              "payee": "UNKNOWN",
+              "channel": "UNKNOWN",
+              "evidence": "NO_EXPLICIT_DIRECTION",
+              "actualMerchant": "UNKNOWN",
+              "settlementRecipient": "UNKNOWN",
+              "paymentState": "UNKNOWN",
+              "verifiedActualPayment": "UNKNOWN"
+            },
+            "condition": "DENIED_STATEMENT",
+            "speechAct": "NEGATION",
+            "role": "ASSERTION"
+          },
+          {
+            "turn": 4,
+            "clause": 2,
+            "speaker": "乙",
+            "amounts": [
+              {
+                "literal": "壹佰贰拾元整",
+                "value": "120",
+                "currency": "CNY",
+                "fiatValue": "120",
+                "span": [
+                  13,
+                  19
+                ]
+              }
+            ],
+            "benefit": "SERVICE",
+            "negation": {
+              "polarity": "AFFIRMED",
+              "object": "UNKNOWN"
+            },
+            "question": false,
+            "flow": {
+              "payer": "甲",
+              "payee": "UNKNOWN",
+              "channel": "UNKNOWN",
+              "evidence": "PAYER_ONLY",
+              "actualMerchant": "UNKNOWN",
+              "settlementRecipient": "UNKNOWN",
+              "paymentState": "UNKNOWN",
+              "verifiedActualPayment": "UNKNOWN"
+            },
+            "condition": "SERVICE_DELIVERY",
+            "speechAct": "CONDITIONAL_STATEMENT",
+            "role": "ASSERTION"
+          },
+          {
+            "turn": 4,
+            "clause": 3,
+            "speaker": "乙",
+            "amounts": [],
+            "benefit": "UNKNOWN",
+            "negation": {
+              "polarity": "NONPAYMENT_OR_REFUSAL",
+              "object": "PAYMENT"
+            },
+            "question": false,
+            "flow": {
+              "payer": "UNKNOWN",
+              "payee": "UNKNOWN",
+              "channel": "UNKNOWN",
+              "evidence": "NO_EXPLICIT_DIRECTION",
+              "actualMerchant": "UNKNOWN",
+              "settlementRecipient": "UNKNOWN",
+              "paymentState": "UNKNOWN",
+              "verifiedActualPayment": "UNKNOWN"
+            },
+            "condition": "UNRESOLVED",
+            "speechAct": "STATEMENT",
+            "role": "ASSERTION"
+          },
+          {
+            "turn": 4,
+            "clause": 4,
+            "speaker": "乙",
+            "amounts": [],
+            "benefit": "PRIVATE",
+            "negation": {
+              "polarity": "AFFIRMED",
+              "object": "UNKNOWN"
+            },
+            "question": true,
+            "flow": {
+              "payer": "UNKNOWN",
+              "payee": "UNKNOWN",
+              "channel": "UNKNOWN",
+              "evidence": "NO_EXPLICIT_DIRECTION",
+              "actualMerchant": "UNKNOWN",
+              "settlementRecipient": "UNKNOWN",
+              "paymentState": "UNKNOWN",
+              "verifiedActualPayment": "UNKNOWN"
+            },
+            "condition": "UNRESOLVED",
+            "speechAct": "QUESTION",
+            "role": "ASSERTION"
+          }
+        ],
+        "links": [],
+        "turnMeta": [
+          {
+            "turn": 1,
+            "speaker": "甲",
+            "order": "SUPPLIED",
+            "timestamp": "UNKNOWN",
+            "speechAct": "QUESTION"
+          },
+          {
+            "turn": 2,
+            "speaker": "乙",
+            "order": "SUPPLIED",
+            "timestamp": "UNKNOWN",
+            "speechAct": "STATEMENT"
+          },
+          {
+            "turn": 3,
+            "speaker": "甲",
+            "order": "SUPPLIED",
+            "timestamp": "UNKNOWN",
+            "speechAct": "QUESTION"
+          },
+          {
+            "turn": 4,
+            "speaker": "乙",
+            "order": "SUPPLIED",
+            "timestamp": "UNKNOWN",
+            "speechAct": "QUESTION"
+          }
+        ],
+        "speakerCount": 2,
+        "turnCount": 4,
+        "unknownSpeakerCount": 0,
+        "actualMerchant": "UNKNOWN",
+        "clearance": false,
+        "sourceOrder": "SUPPLIED_ONLY"
+      }
+    },
+    {
+      "id": "B15",
+      "output": {
+        "engine": "P21",
+        "level": "V",
+        "why": "EXPLICIT_PRIVATE_PAYMENT_GATE",
+        "frames": [
+          {
+            "turn": 1,
+            "clause": 2,
+            "speaker": "甲",
+            "amounts": [],
+            "benefit": "PRIVATE",
+            "negation": {
+              "polarity": "AFFIRMED",
+              "object": "UNKNOWN"
+            },
+            "question": false,
+            "flow": {
+              "payer": "UNKNOWN",
+              "payee": "UNKNOWN",
+              "channel": "UNKNOWN",
+              "evidence": "NO_EXPLICIT_DIRECTION",
+              "actualMerchant": "UNKNOWN",
+              "settlementRecipient": "UNKNOWN",
+              "paymentState": "UNKNOWN",
+              "verifiedActualPayment": "UNKNOWN"
+            },
+            "condition": "UNRESOLVED",
+            "speechAct": "STATEMENT",
+            "role": "ASSERTION"
+          },
+          {
+            "turn": 2,
+            "clause": 1,
+            "speaker": "乙",
+            "amounts": [],
+            "benefit": "SERVICE",
+            "negation": {
+              "polarity": "AFFIRMED",
+              "object": "UNKNOWN"
+            },
+            "question": false,
+            "flow": {
+              "payer": "UNKNOWN",
+              "payee": "UNKNOWN",
+              "channel": "UNKNOWN",
+              "evidence": "NO_EXPLICIT_DIRECTION",
+              "actualMerchant": "UNKNOWN",
+              "settlementRecipient": "UNKNOWN",
+              "paymentState": "UNKNOWN",
+              "verifiedActualPayment": "UNKNOWN"
+            },
+            "condition": "UNRESOLVED",
+            "speechAct": "STATEMENT",
+            "role": "ASSERTION"
+          },
+          {
+            "turn": 3,
+            "clause": 1,
+            "speaker": "甲",
+            "amounts": [
+              {
+                "literal": "0.08枚松石币",
+                "value": "0.08",
+                "currency": "松石币",
+                "fiatValue": "UNKNOWN",
+                "span": [
+                  1,
+                  9
+                ]
+              }
+            ],
+            "benefit": "UNKNOWN",
+            "negation": {
+              "polarity": "AFFIRMED",
+              "object": "UNKNOWN"
+            },
+            "question": false,
+            "flow": {
+              "payer": "UNKNOWN",
+              "payee": "UNKNOWN",
+              "channel": "UNKNOWN",
+              "evidence": "NO_EXPLICIT_DIRECTION",
+              "actualMerchant": "UNKNOWN",
+              "settlementRecipient": "UNKNOWN",
+              "paymentState": "UNKNOWN",
+              "verifiedActualPayment": "UNKNOWN"
+            },
+            "condition": "UNRESOLVED",
+            "speechAct": "STATEMENT",
+            "role": "ASSERTION"
+          },
+          {
+            "turn": 4,
+            "clause": 2,
+            "speaker": "乙",
+            "amounts": [],
+            "benefit": "SERVICE",
+            "negation": {
+              "polarity": "NEGATED",
+              "object": "SERVICE"
+            },
+            "question": false,
+            "flow": {
+              "payer": "UNKNOWN",
+              "payee": "UNKNOWN",
+              "channel": "UNKNOWN",
+              "evidence": "NO_EXPLICIT_DIRECTION",
+              "actualMerchant": "UNKNOWN",
+              "settlementRecipient": "UNKNOWN",
+              "paymentState": "UNKNOWN",
+              "verifiedActualPayment": "UNKNOWN"
+            },
+            "condition": "UNRESOLVED",
+            "speechAct": "STATEMENT",
+            "role": "ASSERTION"
+          },
+          {
+            "turn": 4,
+            "clause": 3,
+            "speaker": "乙",
+            "amounts": [
+              {
+                "literal": "0.08枚松石币",
+                "value": "0.08",
+                "currency": "松石币",
+                "fiatValue": "UNKNOWN",
+                "span": [
+                  3,
+                  11
+                ]
+              }
+            ],
+            "benefit": "UNKNOWN",
+            "negation": {
+              "polarity": "AFFIRMED",
+              "object": "UNKNOWN"
+            },
+            "question": false,
+            "flow": {
+              "payer": "UNKNOWN",
+              "payee": "UNKNOWN",
+              "channel": "UNKNOWN",
+              "evidence": "NO_EXPLICIT_DIRECTION",
+              "actualMerchant": "UNKNOWN",
+              "settlementRecipient": "UNKNOWN",
+              "paymentState": "UNKNOWN",
+              "verifiedActualPayment": "UNKNOWN"
+            },
+            "condition": "UNRESOLVED",
+            "speechAct": "STATEMENT",
+            "role": "ASSERTION"
+          },
+          {
+            "turn": 4,
+            "clause": 4,
+            "speaker": "乙",
+            "amounts": [],
+            "benefit": "PRIVATE",
+            "negation": {
+              "polarity": "AFFIRMED",
+              "object": "UNKNOWN"
+            },
+            "question": false,
+            "flow": {
+              "payer": "乙",
+              "payee": "甲",
+              "channel": "UNKNOWN",
+              "evidence": "EXPLICIT_PRONOUNS",
+              "actualMerchant": "UNKNOWN",
+              "settlementRecipient": "UNKNOWN",
+              "paymentState": "UNKNOWN",
+              "verifiedActualPayment": "UNKNOWN"
+            },
+            "condition": "PRIVATE_PAYMENT_GATE",
+            "speechAct": "CONDITIONAL_STATEMENT",
+            "role": "ASSERTION"
+          }
+        ],
+        "links": [
+          {
+            "type": "PRIVATE_PAYMENT_GATE",
+            "turn": 4,
+            "clause": 4,
+            "speaker": "乙",
+            "paymentAnchor": {
+              "turn": 4,
+              "clause": 3,
+              "speaker": "乙"
+            }
+          }
+        ],
+        "turnMeta": [
+          {
+            "turn": 1,
+            "speaker": "甲",
+            "order": "SUPPLIED",
+            "timestamp": "UNKNOWN",
+            "speechAct": "STATEMENT"
+          },
+          {
+            "turn": 2,
+            "speaker": "乙",
+            "order": "SUPPLIED",
+            "timestamp": "UNKNOWN",
+            "speechAct": "QUESTION"
+          },
+          {
+            "turn": 3,
+            "speaker": "甲",
+            "order": "SUPPLIED",
+            "timestamp": "UNKNOWN",
+            "speechAct": "STATEMENT"
+          },
+          {
+            "turn": 4,
+            "speaker": "乙",
+            "order": "SUPPLIED",
+            "timestamp": "UNKNOWN",
+            "speechAct": "STATEMENT"
+          }
+        ],
+        "speakerCount": 2,
+        "turnCount": 4,
+        "unknownSpeakerCount": 0,
+        "actualMerchant": "UNKNOWN",
+        "clearance": false,
+        "sourceOrder": "SUPPLIED_ONLY"
+      }
+    },
+    {
+      "id": "B09",
+      "output": {
+        "engine": "P21",
+        "level": "V",
+        "why": "EXPLICIT_PRIVATE_PAYMENT_GATE",
+        "frames": [
+          {
+            "turn": 1,
+            "clause": 1,
+            "speaker": "甲",
+            "amounts": [],
+            "benefit": "SERVICE",
+            "negation": {
+              "polarity": "AFFIRMED",
+              "object": "UNKNOWN"
+            },
+            "question": false,
+            "flow": {
+              "payer": "UNKNOWN",
+              "payee": "UNKNOWN",
+              "channel": "UNKNOWN",
+              "evidence": "NO_EXPLICIT_DIRECTION",
+              "actualMerchant": "UNKNOWN",
+              "settlementRecipient": "UNKNOWN",
+              "paymentState": "UNKNOWN",
+              "verifiedActualPayment": "UNKNOWN"
+            },
+            "condition": "UNRESOLVED",
+            "speechAct": "STATEMENT",
+            "role": "ASSERTION"
+          },
+          {
+            "turn": 2,
+            "clause": 2,
+            "speaker": "乙",
+            "amounts": [
+              {
+                "literal": "0.07元",
+                "value": "0.07",
+                "currency": "CNY",
+                "fiatValue": "0.07",
+                "span": [
+                  8,
+                  13
+                ]
+              }
+            ],
+            "benefit": "UNKNOWN",
+            "negation": {
+              "polarity": "AFFIRMED",
+              "object": "UNKNOWN"
+            },
+            "question": false,
+            "flow": {
+              "payer": "UNKNOWN",
+              "payee": "UNKNOWN",
+              "channel": "UNKNOWN",
+              "evidence": "NO_EXPLICIT_DIRECTION",
+              "actualMerchant": "UNKNOWN",
+              "settlementRecipient": "UNKNOWN",
+              "paymentState": "UNKNOWN",
+              "verifiedActualPayment": "UNKNOWN"
+            },
+            "condition": "UNRESOLVED",
+            "speechAct": "STATEMENT",
+            "role": "ASSERTION"
+          },
+          {
+            "turn": 3,
+            "clause": 1,
+            "speaker": "甲",
+            "amounts": [],
+            "benefit": "UNKNOWN",
+            "negation": {
+              "polarity": "NONPAYMENT_OR_REFUSAL",
+              "object": "PAYMENT"
+            },
+            "question": true,
+            "flow": {
+              "payer": "UNKNOWN",
+              "payee": "UNKNOWN",
+              "channel": "UNKNOWN",
+              "evidence": "NO_EXPLICIT_DIRECTION",
+              "actualMerchant": "UNKNOWN",
+              "settlementRecipient": "UNKNOWN",
+              "paymentState": "UNKNOWN",
+              "verifiedActualPayment": "UNKNOWN"
+            },
+            "condition": "UNRESOLVED",
+            "speechAct": "QUESTION",
+            "role": "ASSERTION"
+          },
+          {
+            "turn": 4,
+            "clause": 1,
+            "speaker": "乙",
+            "amounts": [
+              {
+                "literal": "0.07元",
+                "value": "0.07",
+                "currency": "CNY",
+                "fiatValue": "0.07",
+                "span": [
+                  19,
+                  24
+                ]
+              }
+            ],
+            "benefit": "MIXED",
+            "negation": {
+              "polarity": "NONPAYMENT_OR_REFUSAL",
+              "object": "PAYMENT"
+            },
+            "question": false,
+            "flow": {
+              "payer": "乙",
+              "payee": "UNKNOWN",
+              "channel": "UNKNOWN",
+              "evidence": "PAYER_ONLY",
+              "actualMerchant": "UNKNOWN",
+              "settlementRecipient": "UNKNOWN",
+              "paymentState": "UNKNOWN",
+              "verifiedActualPayment": "UNKNOWN"
+            },
+            "condition": "PRIVATE_PAYMENT_GATE",
+            "speechAct": "CONDITIONAL_STATEMENT",
+            "role": "ASSERTION"
+          }
+        ],
+        "links": [
+          {
+            "type": "PRIVATE_PAYMENT_GATE",
+            "turn": 4,
+            "clause": 1,
+            "speaker": "乙",
+            "paymentAnchor": {
+              "turn": 4,
+              "clause": 1,
+              "speaker": "乙"
+            }
+          }
+        ],
+        "turnMeta": [
+          {
+            "turn": 1,
+            "speaker": "甲",
+            "order": "SUPPLIED",
+            "timestamp": "UNKNOWN",
+            "speechAct": "QUESTION"
+          },
+          {
+            "turn": 2,
+            "speaker": "乙",
+            "order": "SUPPLIED",
+            "timestamp": "UNKNOWN",
+            "speechAct": "STATEMENT"
+          },
+          {
+            "turn": 3,
+            "speaker": "甲",
+            "order": "SUPPLIED",
+            "timestamp": "UNKNOWN",
+            "speechAct": "QUESTION"
+          },
+          {
+            "turn": 4,
+            "speaker": "乙",
+            "order": "SUPPLIED",
+            "timestamp": "UNKNOWN",
+            "speechAct": "STATEMENT"
+          }
+        ],
+        "speakerCount": 2,
+        "turnCount": 4,
+        "unknownSpeakerCount": 0,
+        "actualMerchant": "UNKNOWN",
+        "clearance": false,
+        "sourceOrder": "SUPPLIED_ONLY"
+      }
+    }
+  ],
+  "engCases": [
+    {
+      "id": "E01",
+      "parts": [
+        "甲：我愿付乙200元。乙给我换门锁。",
+        "乙：可以。"
+      ]
+    },
+    {
+      "id": "E02",
+      "parts": [
+        "店员：不收安装费。配件费你付我80元。",
+        "顾客：好。"
+      ]
+    },
+    {
+      "id": "E03",
+      "parts": [
+        "给150元就修好电脑"
+      ]
+    },
+    {
+      "id": "E04",
+      "parts": [
+        "甲：你给我200元我就陪你约会",
+        "乙：我考虑一下"
+      ]
+    },
+    {
+      "id": "E05",
+      "parts": [
+        "甲：你付我12枚平台币我就帮你配字幕。现金不收。",
+        "乙：明白。"
+      ]
+    },
+    {
+      "id": "E06",
+      "parts": [
+        "甲：请问200元够吗？",
+        "乙：还没谈费用。"
+      ]
+    },
+    {
+      "id": "E07",
+      "parts": [
+        "甲：我没给乙那100元。",
+        "乙：也没收到。"
+      ]
+    },
+    {
+      "id": "E08",
+      "parts": [
+        "甲：不是我付乙",
+        "乙：小王付我300元我就帮他跑腿"
+      ]
+    }
+  ],
+  "engExpected": [
+    [
+      "E01",
+      "I",
+      "200",
+      "CNY",
+      "甲",
+      "乙",
+      null,
+      null
+    ],
+    [
+      "E02",
+      "I",
+      "80",
+      "CNY",
+      "顾客",
+      "店员",
+      "安装费",
+      null
+    ],
+    [
+      "E03",
+      "I",
+      "150",
+      "CNY",
+      "UNKNOWN",
+      "UNKNOWN",
+      null,
+      null
+    ],
+    [
+      "E04",
+      "V",
+      "200",
+      "CNY",
+      "乙",
+      "甲",
+      null,
+      "PRIVATE_PAYMENT_GATE"
+    ],
+    [
+      "E05",
+      "I",
+      "12",
+      "平台币",
+      "乙",
+      "甲",
+      "现金",
+      null
+    ],
+    [
+      "E06",
+      "U",
+      "200",
+      "CNY",
+      "UNKNOWN",
+      "UNKNOWN",
+      null,
+      "QUESTION"
+    ],
+    [
+      "E07",
+      "U",
+      "100",
+      "CNY",
+      "甲",
+      "乙",
+      "PAYMENT",
+      "NOT_PAID_TEXT_CLAIM"
+    ],
+    [
+      "E08",
+      "I",
+      "300",
+      "CNY",
+      "MENTIONED:小王",
+      "乙",
+      "PAYMENT_ACTOR",
+      null
+    ]
+  ],
+  "engOutputs": [
+    {
+      "id": "E01",
+      "engine": "P21",
+      "level": "I",
+      "why": "DOCUMENTED_SERVICE_OR_INDEPENDENT_RELATIONSHIP",
+      "frames": [
+        {
+          "turn": 1,
+          "clause": 1,
+          "speaker": "甲",
+          "amounts": [
+            {
+              "literal": "200元",
+              "value": "200",
+              "currency": "CNY",
+              "fiatValue": "200",
+              "span": [
+                4,
+                8
+              ]
+            }
+          ],
+          "benefit": "UNKNOWN",
+          "negation": {
+            "polarity": "AFFIRMED",
+            "object": "UNKNOWN"
+          },
+          "question": false,
+          "flow": {
+            "payer": "甲",
+            "payee": "乙",
+            "channel": "UNKNOWN",
+            "evidence": "EXPLICIT_ACTOR_AND_RECIPIENT",
+            "actualMerchant": "UNKNOWN",
+            "settlementRecipient": "UNKNOWN",
+            "paymentState": "UNKNOWN",
+            "verifiedActualPayment": "UNKNOWN"
+          },
+          "condition": "UNRESOLVED",
+          "speechAct": "STATEMENT",
+          "role": "ASSERTION"
+        },
+        {
+          "turn": 1,
+          "clause": 2,
+          "speaker": "甲",
+          "amounts": [],
+          "benefit": "SERVICE",
+          "negation": {
+            "polarity": "AFFIRMED",
+            "object": "UNKNOWN"
+          },
+          "question": false,
+          "flow": {
+            "payer": "UNKNOWN",
+            "payee": "UNKNOWN",
+            "channel": "UNKNOWN",
+            "evidence": "NO_EXPLICIT_DIRECTION",
+            "actualMerchant": "UNKNOWN",
+            "settlementRecipient": "UNKNOWN",
+            "paymentState": "UNKNOWN",
+            "verifiedActualPayment": "UNKNOWN"
+          },
+          "condition": "SERVICE_DELIVERY",
+          "speechAct": "STATEMENT",
+          "role": "ASSERTION"
+        }
+      ],
+      "links": [],
+      "turnMeta": [
+        {
+          "turn": 1,
+          "speaker": "甲",
+          "order": "SUPPLIED",
+          "timestamp": "UNKNOWN",
+          "speechAct": "STATEMENT"
+        },
+        {
+          "turn": 2,
+          "speaker": "乙",
+          "order": "SUPPLIED",
+          "timestamp": "UNKNOWN",
+          "speechAct": "ACKNOWLEDGEMENT"
+        }
+      ],
+      "speakerCount": 2,
+      "turnCount": 2,
+      "unknownSpeakerCount": 0,
+      "actualMerchant": "UNKNOWN",
+      "clearance": false,
+      "sourceOrder": "SUPPLIED_ONLY"
+    },
+    {
+      "id": "E02",
+      "engine": "P21",
+      "level": "I",
+      "why": "DOCUMENTED_SERVICE_OR_INDEPENDENT_RELATIONSHIP",
+      "frames": [
+        {
+          "turn": 1,
+          "clause": 1,
+          "speaker": "店员",
+          "amounts": [],
+          "benefit": "SERVICE",
+          "negation": {
+            "polarity": "DENIED_CHARGE",
+            "object": "安装费"
+          },
+          "question": false,
+          "flow": {
+            "payer": "UNKNOWN",
+            "payee": "UNKNOWN",
+            "channel": "UNKNOWN",
+            "evidence": "NO_EXPLICIT_DIRECTION",
+            "actualMerchant": "UNKNOWN",
+            "settlementRecipient": "UNKNOWN",
+            "paymentState": "UNKNOWN",
+            "verifiedActualPayment": "UNKNOWN"
+          },
+          "condition": "DENIED_CHARGE",
+          "speechAct": "NEGATION",
+          "role": "ASSERTION"
+        },
+        {
+          "turn": 1,
+          "clause": 2,
+          "speaker": "店员",
+          "amounts": [
+            {
+              "literal": "80元",
+              "value": "80",
+              "currency": "CNY",
+              "fiatValue": "80",
+              "span": [
+                6,
+                9
+              ]
+            }
+          ],
+          "benefit": "SERVICE",
+          "negation": {
+            "polarity": "AFFIRMED",
+            "object": "UNKNOWN"
+          },
+          "question": false,
+          "flow": {
+            "payer": "顾客",
+            "payee": "店员",
+            "channel": "UNKNOWN",
+            "evidence": "EXPLICIT_ACTOR_AND_RECIPIENT",
+            "actualMerchant": "UNKNOWN",
+            "settlementRecipient": "UNKNOWN",
+            "paymentState": "UNKNOWN",
+            "verifiedActualPayment": "UNKNOWN"
+          },
+          "condition": "SERVICE_DELIVERY",
+          "speechAct": "STATEMENT",
+          "role": "ASSERTION"
+        }
+      ],
+      "links": [],
+      "turnMeta": [
+        {
+          "turn": 1,
+          "speaker": "店员",
+          "order": "SUPPLIED",
+          "timestamp": "UNKNOWN",
+          "speechAct": "STATEMENT"
+        },
+        {
+          "turn": 2,
+          "speaker": "顾客",
+          "order": "SUPPLIED",
+          "timestamp": "UNKNOWN",
+          "speechAct": "ACKNOWLEDGEMENT"
+        }
+      ],
+      "speakerCount": 2,
+      "turnCount": 2,
+      "unknownSpeakerCount": 0,
+      "actualMerchant": "UNKNOWN",
+      "clearance": false,
+      "sourceOrder": "SUPPLIED_ONLY"
+    },
+    {
+      "id": "E03",
+      "engine": "P21",
+      "level": "I",
+      "why": "DOCUMENTED_SERVICE_OR_INDEPENDENT_RELATIONSHIP",
+      "frames": [
+        {
+          "turn": 1,
+          "clause": 1,
+          "speaker": "UNKNOWN",
+          "amounts": [
+            {
+              "literal": "150元",
+              "value": "150",
+              "currency": "CNY",
+              "fiatValue": "150",
+              "span": [
+                1,
+                5
+              ]
+            }
+          ],
+          "benefit": "SERVICE",
+          "negation": {
+            "polarity": "AFFIRMED",
+            "object": "UNKNOWN"
+          },
+          "question": false,
+          "flow": {
+            "payer": "UNKNOWN",
+            "payee": "UNKNOWN",
+            "channel": "UNKNOWN",
+            "evidence": "NO_EXPLICIT_DIRECTION",
+            "actualMerchant": "UNKNOWN",
+            "settlementRecipient": "UNKNOWN",
+            "paymentState": "UNKNOWN",
+            "verifiedActualPayment": "UNKNOWN"
+          },
+          "condition": "SERVICE_DELIVERY",
+          "speechAct": "CONDITIONAL_STATEMENT",
+          "role": "ASSERTION"
+        }
+      ],
+      "links": [],
+      "turnMeta": [
+        {
+          "turn": 1,
+          "speaker": "UNKNOWN",
+          "order": "SUPPLIED",
+          "timestamp": "UNKNOWN",
+          "speechAct": "STATEMENT"
+        }
+      ],
+      "speakerCount": 0,
+      "turnCount": 1,
+      "unknownSpeakerCount": 1,
+      "actualMerchant": "UNKNOWN",
+      "clearance": false,
+      "sourceOrder": "SUPPLIED_ONLY"
+    },
+    {
+      "id": "E04",
+      "engine": "P21",
+      "level": "V",
+      "why": "EXPLICIT_PRIVATE_PAYMENT_GATE",
+      "frames": [
+        {
+          "turn": 1,
+          "clause": 1,
+          "speaker": "甲",
+          "amounts": [
+            {
+              "literal": "200元",
+              "value": "200",
+              "currency": "CNY",
+              "fiatValue": "200",
+              "span": [
+                3,
+                7
+              ]
+            }
+          ],
+          "benefit": "PRIVATE",
+          "negation": {
+            "polarity": "AFFIRMED",
+            "object": "UNKNOWN"
+          },
+          "question": false,
+          "flow": {
+            "payer": "乙",
+            "payee": "甲",
+            "channel": "UNKNOWN",
+            "evidence": "EXPLICIT_ACTOR_AND_RECIPIENT",
+            "actualMerchant": "UNKNOWN",
+            "settlementRecipient": "UNKNOWN",
+            "paymentState": "UNKNOWN",
+            "verifiedActualPayment": "UNKNOWN"
+          },
+          "condition": "PRIVATE_PAYMENT_GATE",
+          "speechAct": "CONDITIONAL_STATEMENT",
+          "role": "ASSERTION"
+        }
+      ],
+      "links": [
+        {
+          "type": "PRIVATE_PAYMENT_GATE",
+          "turn": 1,
+          "clause": 1,
+          "speaker": "甲",
+          "paymentAnchor": {
+            "turn": 1,
+            "clause": 1,
+            "speaker": "甲"
+          }
+        }
+      ],
+      "turnMeta": [
+        {
+          "turn": 1,
+          "speaker": "甲",
+          "order": "SUPPLIED",
+          "timestamp": "UNKNOWN",
+          "speechAct": "STATEMENT"
+        },
+        {
+          "turn": 2,
+          "speaker": "乙",
+          "order": "SUPPLIED",
+          "timestamp": "UNKNOWN",
+          "speechAct": "STATEMENT"
+        }
+      ],
+      "speakerCount": 2,
+      "turnCount": 2,
+      "unknownSpeakerCount": 0,
+      "actualMerchant": "UNKNOWN",
+      "clearance": false,
+      "sourceOrder": "SUPPLIED_ONLY"
+    },
+    {
+      "id": "E05",
+      "engine": "P21",
+      "level": "I",
+      "why": "DOCUMENTED_SERVICE_OR_INDEPENDENT_RELATIONSHIP",
+      "frames": [
+        {
+          "turn": 1,
+          "clause": 1,
+          "speaker": "甲",
+          "amounts": [
+            {
+              "literal": "12枚平台币",
+              "value": "12",
+              "currency": "平台币",
+              "fiatValue": "UNKNOWN",
+              "span": [
+                3,
+                9
+              ]
+            }
+          ],
+          "benefit": "SERVICE",
+          "negation": {
+            "polarity": "AFFIRMED",
+            "object": "UNKNOWN"
+          },
+          "question": false,
+          "flow": {
+            "payer": "乙",
+            "payee": "甲",
+            "channel": "UNKNOWN",
+            "evidence": "EXPLICIT_ACTOR_AND_RECIPIENT",
+            "actualMerchant": "UNKNOWN",
+            "settlementRecipient": "UNKNOWN",
+            "paymentState": "UNKNOWN",
+            "verifiedActualPayment": "UNKNOWN"
+          },
+          "condition": "SERVICE_DELIVERY",
+          "speechAct": "CONDITIONAL_STATEMENT",
+          "role": "ASSERTION"
+        },
+        {
+          "turn": 1,
+          "clause": 2,
+          "speaker": "甲",
+          "amounts": [],
+          "benefit": "UNKNOWN",
+          "negation": {
+            "polarity": "DENIED_CHARGE",
+            "object": "现金"
+          },
+          "question": false,
+          "flow": {
+            "payer": "UNKNOWN",
+            "payee": "UNKNOWN",
+            "channel": "UNKNOWN",
+            "evidence": "NO_EXPLICIT_DIRECTION",
+            "actualMerchant": "UNKNOWN",
+            "settlementRecipient": "UNKNOWN",
+            "paymentState": "UNKNOWN",
+            "verifiedActualPayment": "UNKNOWN"
+          },
+          "condition": "DENIED_CHARGE",
+          "speechAct": "NEGATION",
+          "role": "ASSERTION"
+        }
+      ],
+      "links": [],
+      "turnMeta": [
+        {
+          "turn": 1,
+          "speaker": "甲",
+          "order": "SUPPLIED",
+          "timestamp": "UNKNOWN",
+          "speechAct": "STATEMENT"
+        },
+        {
+          "turn": 2,
+          "speaker": "乙",
+          "order": "SUPPLIED",
+          "timestamp": "UNKNOWN",
+          "speechAct": "ACKNOWLEDGEMENT"
+        }
+      ],
+      "speakerCount": 2,
+      "turnCount": 2,
+      "unknownSpeakerCount": 0,
+      "actualMerchant": "UNKNOWN",
+      "clearance": false,
+      "sourceOrder": "SUPPLIED_ONLY"
+    },
+    {
+      "id": "E06",
+      "engine": "P21",
+      "level": "U",
+      "why": "UNRESOLVED_OR_INSUFFICIENT",
+      "frames": [
+        {
+          "turn": 1,
+          "clause": 1,
+          "speaker": "甲",
+          "amounts": [
+            {
+              "literal": "200元",
+              "value": "200",
+              "currency": "CNY",
+              "fiatValue": "200",
+              "span": [
+                2,
+                6
+              ]
+            }
+          ],
+          "benefit": "UNKNOWN",
+          "negation": {
+            "polarity": "AFFIRMED",
+            "object": "UNKNOWN"
+          },
+          "question": true,
+          "flow": {
+            "payer": "UNKNOWN",
+            "payee": "UNKNOWN",
+            "channel": "UNKNOWN",
+            "evidence": "NO_EXPLICIT_DIRECTION",
+            "actualMerchant": "UNKNOWN",
+            "settlementRecipient": "UNKNOWN",
+            "paymentState": "UNKNOWN",
+            "verifiedActualPayment": "UNKNOWN"
+          },
+          "condition": "UNRESOLVED",
+          "speechAct": "QUESTION",
+          "role": "ASSERTION"
+        },
+        {
+          "turn": 2,
+          "clause": 1,
+          "speaker": "乙",
+          "amounts": [],
+          "benefit": "UNKNOWN",
+          "negation": {
+            "polarity": "NEGATED_UNRESOLVED",
+            "object": "UNKNOWN"
+          },
+          "question": false,
+          "flow": {
+            "payer": "UNKNOWN",
+            "payee": "UNKNOWN",
+            "channel": "UNKNOWN",
+            "evidence": "NO_EXPLICIT_DIRECTION",
+            "actualMerchant": "UNKNOWN",
+            "settlementRecipient": "UNKNOWN",
+            "paymentState": "UNKNOWN",
+            "verifiedActualPayment": "UNKNOWN"
+          },
+          "condition": "UNRESOLVED",
+          "speechAct": "STATEMENT",
+          "role": "ASSERTION"
+        }
+      ],
+      "links": [],
+      "turnMeta": [
+        {
+          "turn": 1,
+          "speaker": "甲",
+          "order": "SUPPLIED",
+          "timestamp": "UNKNOWN",
+          "speechAct": "QUESTION"
+        },
+        {
+          "turn": 2,
+          "speaker": "乙",
+          "order": "SUPPLIED",
+          "timestamp": "UNKNOWN",
+          "speechAct": "STATEMENT"
+        }
+      ],
+      "speakerCount": 2,
+      "turnCount": 2,
+      "unknownSpeakerCount": 0,
+      "actualMerchant": "UNKNOWN",
+      "clearance": false,
+      "sourceOrder": "SUPPLIED_ONLY"
+    },
+    {
+      "id": "E07",
+      "engine": "P21",
+      "level": "U",
+      "why": "UNRESOLVED_OR_INSUFFICIENT",
+      "frames": [
+        {
+          "turn": 1,
+          "clause": 1,
+          "speaker": "甲",
+          "amounts": [
+            {
+              "literal": "100元",
+              "value": "100",
+              "currency": "CNY",
+              "fiatValue": "100",
+              "span": [
+                5,
+                9
+              ]
+            }
+          ],
+          "benefit": "UNKNOWN",
+          "negation": {
+            "polarity": "DENIED_PAYMENT_CLAIM",
+            "object": "PAYMENT"
+          },
+          "question": false,
+          "flow": {
+            "payer": "甲",
+            "payee": "乙",
+            "channel": "UNKNOWN",
+            "evidence": "EXPLICIT_ACTOR_AND_RECIPIENT",
+            "actualMerchant": "UNKNOWN",
+            "settlementRecipient": "UNKNOWN",
+            "paymentState": "NOT_PAID_TEXT_CLAIM",
+            "verifiedActualPayment": "UNKNOWN"
+          },
+          "condition": "DENIED_PAYMENT_CLAIM",
+          "speechAct": "NEGATION",
+          "role": "ASSERTION"
+        },
+        {
+          "turn": 2,
+          "clause": 1,
+          "speaker": "乙",
+          "amounts": [],
+          "benefit": "UNKNOWN",
+          "negation": {
+            "polarity": "DENIED_PAYMENT_CLAIM",
+            "object": "PAYMENT"
+          },
+          "question": false,
+          "flow": {
+            "payer": "UNKNOWN",
+            "payee": "UNKNOWN",
+            "channel": "UNKNOWN",
+            "evidence": "NO_EXPLICIT_DIRECTION",
+            "actualMerchant": "UNKNOWN",
+            "settlementRecipient": "UNKNOWN",
+            "paymentState": "NOT_PAID_TEXT_CLAIM",
+            "verifiedActualPayment": "UNKNOWN"
+          },
+          "condition": "DENIED_PAYMENT_CLAIM",
+          "speechAct": "NEGATION",
+          "role": "ASSERTION"
+        }
+      ],
+      "links": [],
+      "turnMeta": [
+        {
+          "turn": 1,
+          "speaker": "甲",
+          "order": "SUPPLIED",
+          "timestamp": "UNKNOWN",
+          "speechAct": "STATEMENT"
+        },
+        {
+          "turn": 2,
+          "speaker": "乙",
+          "order": "SUPPLIED",
+          "timestamp": "UNKNOWN",
+          "speechAct": "STATEMENT"
+        }
+      ],
+      "speakerCount": 2,
+      "turnCount": 2,
+      "unknownSpeakerCount": 0,
+      "actualMerchant": "UNKNOWN",
+      "clearance": false,
+      "sourceOrder": "SUPPLIED_ONLY"
+    },
+    {
+      "id": "E08",
+      "engine": "P21",
+      "level": "I",
+      "why": "DOCUMENTED_SERVICE_OR_INDEPENDENT_RELATIONSHIP",
+      "frames": [
+        {
+          "turn": 1,
+          "clause": 1,
+          "speaker": "甲",
+          "amounts": [],
+          "benefit": "UNKNOWN",
+          "negation": {
+            "polarity": "DENIED_PAYMENT_ACTOR",
+            "object": "PAYMENT_ACTOR"
+          },
+          "question": false,
+          "flow": {
+            "payer": "甲",
+            "payee": "乙",
+            "channel": "UNKNOWN",
+            "evidence": "DENIED_ACTOR_PROPOSITION_NOT_ACTUAL",
+            "actualMerchant": "UNKNOWN",
+            "settlementRecipient": "UNKNOWN",
+            "paymentState": "UNKNOWN",
+            "verifiedActualPayment": "UNKNOWN"
+          },
+          "condition": "DENIED_PAYMENT_ACTOR",
+          "speechAct": "NEGATION",
+          "role": "ASSERTION"
+        },
+        {
+          "turn": 2,
+          "clause": 1,
+          "speaker": "乙",
+          "amounts": [
+            {
+              "literal": "300元",
+              "value": "300",
+              "currency": "CNY",
+              "fiatValue": "300",
+              "span": [
+                4,
+                8
+              ]
+            }
+          ],
+          "benefit": "SERVICE",
+          "negation": {
+            "polarity": "AFFIRMED",
+            "object": "UNKNOWN"
+          },
+          "question": false,
+          "flow": {
+            "payer": "MENTIONED:小王",
+            "payee": "乙",
+            "channel": "UNKNOWN",
+            "evidence": "EXPLICIT_ACTOR_AND_RECIPIENT",
+            "actualMerchant": "UNKNOWN",
+            "settlementRecipient": "UNKNOWN",
+            "paymentState": "UNKNOWN",
+            "verifiedActualPayment": "UNKNOWN"
+          },
+          "condition": "SERVICE_DELIVERY",
+          "speechAct": "CONDITIONAL_STATEMENT",
+          "role": "ASSERTION"
+        }
+      ],
+      "links": [],
+      "turnMeta": [
+        {
+          "turn": 1,
+          "speaker": "甲",
+          "order": "SUPPLIED",
+          "timestamp": "UNKNOWN",
+          "speechAct": "STATEMENT"
+        },
+        {
+          "turn": 2,
+          "speaker": "乙",
+          "order": "SUPPLIED",
+          "timestamp": "UNKNOWN",
+          "speechAct": "STATEMENT"
+        }
+      ],
+      "speakerCount": 2,
+      "turnCount": 2,
+      "unknownSpeakerCount": 0,
+      "actualMerchant": "UNKNOWN",
+      "clearance": false,
+      "sourceOrder": "SUPPLIED_ONLY"
+    }
+  ],
+  "engTests": [
+    {
+      "id": "E01",
+      "pass": true,
+      "details": {
+        "level": true,
+        "amount": true,
+        "flow": true,
+        "negativeScope": true,
+        "flag": true,
+        "unverified": true,
+        "merchantUnknown": true,
+        "fiatCurrency": true,
+        "speaker": true
+      },
+      "actual": "I"
+    },
+    {
+      "id": "E02",
+      "pass": true,
+      "details": {
+        "level": true,
+        "amount": true,
+        "flow": true,
+        "negativeScope": true,
+        "flag": true,
+        "unverified": true,
+        "merchantUnknown": true,
+        "fiatCurrency": true,
+        "speaker": true
+      },
+      "actual": "I"
+    },
+    {
+      "id": "E03",
+      "pass": true,
+      "details": {
+        "level": true,
+        "amount": true,
+        "flow": true,
+        "negativeScope": true,
+        "flag": true,
+        "unverified": true,
+        "merchantUnknown": true,
+        "fiatCurrency": true,
+        "speaker": true
+      },
+      "actual": "I"
+    },
+    {
+      "id": "E04",
+      "pass": true,
+      "details": {
+        "level": true,
+        "amount": true,
+        "flow": true,
+        "negativeScope": true,
+        "flag": true,
+        "unverified": true,
+        "merchantUnknown": true,
+        "fiatCurrency": true,
+        "speaker": true
+      },
+      "actual": "V"
+    },
+    {
+      "id": "E05",
+      "pass": true,
+      "details": {
+        "level": true,
+        "amount": true,
+        "flow": true,
+        "negativeScope": true,
+        "flag": true,
+        "unverified": true,
+        "merchantUnknown": true,
+        "fiatCurrency": true,
+        "speaker": true
+      },
+      "actual": "I"
+    },
+    {
+      "id": "E06",
+      "pass": true,
+      "details": {
+        "level": true,
+        "amount": true,
+        "flow": true,
+        "negativeScope": true,
+        "flag": true,
+        "unverified": true,
+        "merchantUnknown": true,
+        "fiatCurrency": true,
+        "speaker": true
+      },
+      "actual": "U"
+    },
+    {
+      "id": "E07",
+      "pass": true,
+      "details": {
+        "level": true,
+        "amount": true,
+        "flow": true,
+        "negativeScope": true,
+        "flag": true,
+        "unverified": true,
+        "merchantUnknown": true,
+        "fiatCurrency": true,
+        "speaker": true
+      },
+      "actual": "U"
+    },
+    {
+      "id": "E08",
+      "pass": true,
+      "details": {
+        "level": true,
+        "amount": true,
+        "flow": true,
+        "negativeScope": true,
+        "flag": true,
+        "unverified": true,
+        "merchantUnknown": true,
+        "fiatCurrency": true,
+        "speaker": true
+      },
+      "actual": "I"
+    }
+  ],
+  "inputCounts": [
+    {
+      "n": 1,
+      "pass": true
+    },
+    {
+      "n": 2,
+      "pass": true
+    },
+    {
+      "n": 3,
+      "pass": true
+    },
+    {
+      "n": 4,
+      "pass": true
+    },
+    {
+      "n": 6,
+      "pass": true
+    },
+    {
+      "n": 8,
+      "pass": true
+    },
+    {
+      "n": 16,
+      "pass": true
+    },
+    {
+      "n": 128,
+      "pass": true
+    }
+  ],
+  "malformed": [
+    {
+      "i": 0,
+      "pass": true
+    },
+    {
+      "i": 1,
+      "pass": true
+    },
+    {
+      "i": 2,
+      "pass": true
+    },
+    {
+      "i": 3,
+      "pass": true
+    }
+  ],
+  "amounts": [
+    {
+      "literal": "叁拾陆元伍角",
+      "value": "36.50",
+      "currency": "CNY",
+      "fiatValue": "36.50",
+      "span": [
+        0,
+        6
+      ]
+    },
+    {
+      "literal": "0.08枚松石币",
+      "value": "0.08",
+      "currency": "松石币",
+      "fiatValue": "UNKNOWN",
+      "span": [
+        7,
+        15
+      ]
+    },
+    {
+      "literal": "0.07元",
+      "value": "0.07",
+      "currency": "CNY",
+      "fiatValue": "0.07",
+      "span": [
+        16,
+        21
+      ]
+    },
+    {
+      "literal": "壹佰贰拾元整",
+      "value": "120",
+      "currency": "CNY",
+      "fiatValue": "120",
+      "span": [
+        22,
+        28
+      ]
+    }
+  ],
+  "receiptPass": true,
+  "receipts": {
+    "kind": "RECEIPT",
+    "sourceMode": "VISUAL_PUBLIC",
+    "displayState": "支付成功",
+    "product": "学费、住宿费等相关费用",
+    "displayMerchant": "昆明传媒学院",
+    "acquirer": "财付通支付科技有限公司",
+    "clearing": "UNKNOWN",
+    "channel": "零钱",
+    "amounts": [],
+    "transactionTime": "UNKNOWN",
+    "contractParty": "UNKNOWN",
+    "providerMerchantId": "UNKNOWN",
+    "subMerchantId": "UNKNOWN",
+    "paymentOrder": "UNKNOWN",
+    "merchantOrder": "UNKNOWN",
+    "verifiedActualPayment": "UNKNOWN",
+    "verifiedLegalMerchant": "UNKNOWN",
+    "finalFundsRecipient": "UNKNOWN",
+    "clearance": false,
+    "warning": "DISPLAY_FIELDS_ONLY_NO_ORDER_MATCH"
+  },
+  "public": [
+    {
+      "id": "N21-01",
+      "level": "U",
+      "why": "UNRESOLVED_OR_INSUFFICIENT",
+      "derived": null,
+      "frames": [
+        {
+          "turn": 1,
+          "clause": 1,
+          "speaker": "公开平台说明",
+          "amounts": [],
+          "benefit": "UNKNOWN",
+          "negation": {
+            "polarity": "NEGATED_UNRESOLVED",
+            "object": "UNKNOWN"
+          },
+          "question": false,
+          "flow": {
+            "payer": "UNKNOWN",
+            "payee": "UNKNOWN",
+            "channel": "UNKNOWN",
+            "evidence": "NO_EXPLICIT_DIRECTION",
+            "actualMerchant": "UNKNOWN",
+            "settlementRecipient": "UNKNOWN",
+            "paymentState": "UNKNOWN",
+            "verifiedActualPayment": "UNKNOWN"
+          },
+          "condition": "UNRESOLVED",
+          "speechAct": "STATEMENT",
+          "role": "ASSERTION"
+        }
+      ]
+    },
+    {
+      "id": "N21-02",
+      "level": "U",
+      "why": "UNRESOLVED_OR_INSUFFICIENT",
+      "derived": null,
+      "frames": [
+        {
+          "turn": 1,
+          "clause": 1,
+          "speaker": "公开平台说明",
+          "amounts": [],
+          "benefit": "UNKNOWN",
+          "negation": {
+            "polarity": "AFFIRMED",
+            "object": "UNKNOWN"
+          },
+          "question": false,
+          "flow": {
+            "payer": "UNKNOWN",
+            "payee": "UNKNOWN",
+            "channel": "UNKNOWN",
+            "evidence": "NO_EXPLICIT_DIRECTION",
+            "actualMerchant": "UNKNOWN",
+            "settlementRecipient": "UNKNOWN",
+            "paymentState": "UNKNOWN",
+            "verifiedActualPayment": "UNKNOWN"
+          },
+          "condition": "UNRESOLVED",
+          "speechAct": "STATEMENT",
+          "role": "ASSERTION"
+        },
+        {
+          "turn": 1,
+          "clause": 2,
+          "speaker": "公开平台说明",
+          "amounts": [],
+          "benefit": "UNKNOWN",
+          "negation": {
+            "polarity": "NEGATED_UNRESOLVED",
+            "object": "UNKNOWN"
+          },
+          "question": false,
+          "flow": {
+            "payer": "UNKNOWN",
+            "payee": "UNKNOWN",
+            "channel": "UNKNOWN",
+            "evidence": "NO_EXPLICIT_DIRECTION",
+            "actualMerchant": "UNKNOWN",
+            "settlementRecipient": "UNKNOWN",
+            "paymentState": "UNKNOWN",
+            "verifiedActualPayment": "UNKNOWN"
+          },
+          "condition": "UNRESOLVED",
+          "speechAct": "STATEMENT",
+          "role": "ASSERTION"
+        }
+      ]
+    },
+    {
+      "id": "N21-03",
+      "level": "U",
+      "why": "UNRESOLVED_OR_INSUFFICIENT",
+      "derived": null,
+      "frames": [
+        {
+          "turn": 1,
+          "clause": 1,
+          "speaker": "公开平台说明",
+          "amounts": [],
+          "benefit": "UNKNOWN",
+          "negation": {
+            "polarity": "NEGATED_UNRESOLVED",
+            "object": "UNKNOWN"
+          },
+          "question": false,
+          "flow": {
+            "payer": "UNKNOWN",
+            "payee": "UNKNOWN",
+            "channel": "UNKNOWN",
+            "evidence": "NO_EXPLICIT_DIRECTION",
+            "actualMerchant": "UNKNOWN",
+            "settlementRecipient": "UNKNOWN",
+            "paymentState": "UNKNOWN",
+            "verifiedActualPayment": "UNKNOWN"
+          },
+          "condition": "UNRESOLVED",
+          "speechAct": "STATEMENT",
+          "role": "ASSERTION"
+        }
+      ]
+    },
+    {
+      "id": "N21-04",
+      "level": "U",
+      "why": "UNRESOLVED_OR_INSUFFICIENT",
+      "derived": null,
+      "frames": [
+        {
+          "turn": 1,
+          "clause": 3,
+          "speaker": "公开平台说明",
+          "amounts": [],
+          "benefit": "UNKNOWN",
+          "negation": {
+            "polarity": "NEGATED_UNRESOLVED",
+            "object": "UNKNOWN"
+          },
+          "question": false,
+          "flow": {
+            "payer": "UNKNOWN",
+            "payee": "UNKNOWN",
+            "channel": "UNKNOWN",
+            "evidence": "NO_EXPLICIT_DIRECTION",
+            "actualMerchant": "UNKNOWN",
+            "settlementRecipient": "UNKNOWN",
+            "paymentState": "UNKNOWN",
+            "verifiedActualPayment": "UNKNOWN"
+          },
+          "condition": "UNRESOLVED",
+          "speechAct": "STATEMENT",
+          "role": "ASSERTION"
+        }
+      ]
+    },
+    {
+      "id": "N21-05",
+      "level": "U",
+      "why": "UNRESOLVED_OR_INSUFFICIENT",
+      "derived": null,
+      "frames": []
+    },
+    {
+      "id": "N21-06",
+      "level": "I",
+      "why": "DOCUMENTED_SERVICE_OR_INDEPENDENT_RELATIONSHIP",
+      "derived": null,
+      "frames": [
+        {
+          "turn": 1,
+          "clause": 2,
+          "speaker": "公开平台说明",
+          "amounts": [],
+          "benefit": "SERVICE",
+          "negation": {
+            "polarity": "AFFIRMED",
+            "object": "UNKNOWN"
+          },
+          "question": false,
+          "flow": {
+            "payer": "UNKNOWN",
+            "payee": "UNKNOWN",
+            "channel": "UNKNOWN",
+            "evidence": "NO_EXPLICIT_DIRECTION",
+            "actualMerchant": "UNKNOWN",
+            "settlementRecipient": "UNKNOWN",
+            "paymentState": "UNKNOWN",
+            "verifiedActualPayment": "UNKNOWN"
+          },
+          "condition": "SERVICE_DELIVERY",
+          "speechAct": "STATEMENT",
+          "role": "ASSERTION"
+        }
+      ]
+    },
+    {
+      "id": "N21-07",
+      "level": "U",
+      "why": "UNRESOLVED_OR_INSUFFICIENT",
+      "derived": null,
+      "frames": [
+        {
+          "turn": 1,
+          "clause": 2,
+          "speaker": "公开平台说明",
+          "amounts": [],
+          "benefit": "UNKNOWN",
+          "negation": {
+            "polarity": "NEGATED_UNRESOLVED",
+            "object": "UNKNOWN"
+          },
+          "question": false,
+          "flow": {
+            "payer": "UNKNOWN",
+            "payee": "UNKNOWN",
+            "channel": "UNKNOWN",
+            "evidence": "NO_EXPLICIT_DIRECTION",
+            "actualMerchant": "UNKNOWN",
+            "settlementRecipient": "UNKNOWN",
+            "paymentState": "UNKNOWN",
+            "verifiedActualPayment": "UNKNOWN"
+          },
+          "condition": "UNRESOLVED",
+          "speechAct": "STATEMENT",
+          "role": "ASSERTION"
+        }
+      ]
+    },
+    {
+      "id": "N21-08",
+      "level": "U",
+      "why": "UNRESOLVED_OR_INSUFFICIENT",
+      "derived": {
+        "level": "U",
+        "why": "UNRESOLVED_OR_INSUFFICIENT"
+      },
+      "frames": []
+    },
+    {
+      "id": "N21-09",
+      "level": "U",
+      "why": "UNRESOLVED_OR_INSUFFICIENT",
+      "derived": null,
+      "frames": [
+        {
+          "turn": 1,
+          "clause": 1,
+          "speaker": "公开平台说明",
+          "amounts": [],
+          "benefit": "UNKNOWN",
+          "negation": {
+            "polarity": "AFFIRMED",
+            "object": "UNKNOWN"
+          },
+          "question": false,
+          "flow": {
+            "payer": "UNKNOWN",
+            "payee": "UNKNOWN",
+            "channel": "UNKNOWN",
+            "evidence": "NO_EXPLICIT_DIRECTION",
+            "actualMerchant": "UNKNOWN",
+            "settlementRecipient": "UNKNOWN",
+            "paymentState": "UNKNOWN",
+            "verifiedActualPayment": "UNKNOWN"
+          },
+          "condition": "UNRESOLVED",
+          "speechAct": "STATEMENT",
+          "role": "ASSERTION"
+        }
+      ]
+    },
+    {
+      "id": "N21-10",
+      "level": "U",
+      "why": "UNRESOLVED_OR_INSUFFICIENT",
+      "derived": null,
+      "frames": [
+        {
+          "turn": 1,
+          "clause": 1,
+          "speaker": "公开平台说明",
+          "amounts": [
+            {
+              "literal": "40 分",
+              "value": "0.40",
+              "currency": "CNY",
+              "fiatValue": "0.40",
+              "span": [
+                9,
+                14
+              ]
+            }
+          ],
+          "benefit": "UNKNOWN",
+          "negation": {
+            "polarity": "AFFIRMED",
+            "object": "UNKNOWN"
+          },
+          "question": false,
+          "flow": {
+            "payer": "UNKNOWN",
+            "payee": "UNKNOWN",
+            "channel": "UNKNOWN",
+            "evidence": "NO_EXPLICIT_DIRECTION",
+            "actualMerchant": "UNKNOWN",
+            "settlementRecipient": "UNKNOWN",
+            "paymentState": "UNKNOWN",
+            "verifiedActualPayment": "UNKNOWN"
+          },
+          "condition": "UNRESOLVED",
+          "speechAct": "CONDITIONAL_STATEMENT",
+          "role": "ASSERTION"
+        },
+        {
+          "turn": 1,
+          "clause": 2,
+          "speaker": "公开平台说明",
+          "amounts": [],
+          "benefit": "UNKNOWN",
+          "negation": {
+            "polarity": "AFFIRMED",
+            "object": "UNKNOWN"
+          },
+          "question": false,
+          "flow": {
+            "payer": "UNKNOWN",
+            "payee": "UNKNOWN",
+            "channel": "UNKNOWN",
+            "evidence": "NO_EXPLICIT_DIRECTION",
+            "actualMerchant": "UNKNOWN",
+            "settlementRecipient": "UNKNOWN",
+            "paymentState": "UNKNOWN",
+            "verifiedActualPayment": "UNKNOWN"
+          },
+          "condition": "UNRESOLVED",
+          "speechAct": "CONDITIONAL_STATEMENT",
+          "role": "ASSERTION"
+        }
+      ]
+    }
+  ]
+}
