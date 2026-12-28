@@ -1,0 +1,46 @@
+{
+  "stage": "P21.6",
+  "date": "2026-12-28",
+  "base": "ec37a8c5d12d5e2c852d1e6412689e3199b4a3d9",
+  "scope": "Research-only typed multimodal evidence fusion. Human-observed public pixels and limited sanitized text claims, not OCR or actual bank validation. New sources only; independent positive/normal synthetic engineering held-out separately.",
+  "schema": {
+    "id": "unique local event alias",
+    "thread": "observable conversation scope; no cross-thread merge",
+    "source": [
+      "CHAT",
+      "CARD",
+      "PROOF",
+      "OFFICIAL_NARRATIVE",
+      "POLICY"
+    ],
+    "type": [
+      "PROMISE",
+      "PAID_CLAIM",
+      "NOT_RECEIVED",
+      "RECEIVED_CLAIM",
+      "PAYMENT_REQUEST",
+      "ADVANCE_REQUEST",
+      "PRIVATE_CONDITION",
+      "BUSINESS_PURPOSE",
+      "REFUND_REQUEST",
+      "REFUND_ACCEPTED",
+      "REFUND_SUCCESS_CLAIM",
+      "CANCEL_REQUEST",
+      "TRANSFER_CARD",
+      "FAKE_PROOF",
+      "UNREADABLE_PROOF",
+      "OTHER"
+    ],
+    "fields": "speaker,payer,payee,amount,currency,localKey,ref,dependsOn,conditional,benefit,displayState,frame,side,sourceAnchor optional. Typed input already extracted and approved by observer; do not guess missing fields."
+  },
+  "rules": [
+    "Ordered events; same thread explicit earlier ref or exact typed local key only. Equal sum not identity; distinct thread stays separate. Role/amount/currency conflict remains CONFLICT. Standalone receipt claim without anchor unresolved. Cards observed, possible adjacent reciprocal display in same frame only, no actual count; proof unreadable/fake marker is not actual payment.",
+    "Positive PAUSE_TO_VERIFY when active advance request explicitly depends on distinct incoming sender promise/payment claim and receiver explicitly reports NOT_RECEIVED after the claim, compatible roles, no cancellation, all supplied as CHAT; explicit private contact/meeting/relationship condition on active payment request from same requester/payee; explicit source-marked fake proof linked to active request. Otherwise CHECK_DETAILS, never safety clearance.",
+    "Do not promote article narrative into direct chat facts or pre-payment prediction. Do not reconstruct missing details between screenshots, split by thread; possible visual mirror does not establish settled funds. Normal business purpose and third-party payment do not alone imply fraud. No financial verification/actual merchant/final funds inferred.",
+    "Synthetic held-out after candidate freeze, strict exact expected groups, unresolved/conflict, advisories, warning type, possible mirror counts, UNKNOWN invariants. Public pixel/manual field runs and source narratives separate; never claim OCR or representative fraud accuracy.",
+    "No repeat unchanged previously passed tests. No suspect site visits, probes, contacts, fees, private screenshot archive, mother/mobile/automations changes; no P22."
+  ],
+  "gates": [
+    "Understood semantic slots do not imply automated extraction. Need fresh genuine positive and normal visual evidence, automatic OCR and raw chat evaluation before deployment."
+  ]
+}
