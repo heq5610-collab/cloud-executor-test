@@ -1,0 +1,363 @@
+{
+  "stage": "P21.4-REALFIELD-A",
+  "date": "2026-12-28",
+  "status": "PARTIAL_RESEARCH_ONLY",
+  "sourceType": "USER_SUPPLIED_REAL_UI_OBSERVATION",
+  "sessionCount": 1,
+  "independentFraudCases": 0,
+  "sources": {
+    "photos": 6,
+    "videos": [
+      {
+        "id": "V01",
+        "durationSeconds": 16.533333333333335,
+        "dimensions": [
+          512,
+          910
+        ],
+        "sourceFps": 30,
+        "hasAudio": true,
+        "rootSampleTimes": [
+          0,
+          5.266491228,
+          10.532982456,
+          15.799473684
+        ]
+      },
+      {
+        "id": "V02",
+        "durationSeconds": 74.93333333333334,
+        "dimensions": [
+          512,
+          910
+        ],
+        "sourceFps": 30,
+        "hasAudio": true,
+        "rootSampleTimes": [
+          0,
+          10,
+          20,
+          30,
+          41.766372549,
+          53.532745098,
+          65.300784314,
+          11,
+          13.941176471,
+          16.882352941,
+          19.823529412,
+          60,
+          64,
+          68,
+          72,
+          3,
+          5,
+          7
+        ]
+      }
+    ],
+    "rootVisualFrames": 22,
+    "independentVisualFrames": 19,
+    "audioReviewed": false,
+    "rawMediaSha256": "UNKNOWN",
+    "rawMediaAccess": "Library-resolved source, video tool visual sampling; no raw byte hashing or external copies",
+    "privacy": "No original photos/video, user nicknames, faces, phone/room IDs, exact places, Library IDs or payment credentials stored in GitHub."
+  },
+  "identities": {
+    "profileA": "chat",
+    "profileB": "chat and room; S04 cropped, avatar/text supports high-confidence association only",
+    "profileC": "chat",
+    "profileD": "platform matching card thread",
+    "profileE": "list-only Heartbeat greeting label",
+    "app": "UNKNOWN",
+    "operator": "UNKNOWN"
+  },
+  "observations": [
+    {
+      "id": "L1",
+      "type": "LIST",
+      "source": [
+        "S01",
+        "V02@0,3s"
+      ],
+      "speaker": "PLATFORM_LIST",
+      "fact": "Three account entries at displayed 21:29/21:29/21:32; registration-success assistant entry at 21:29; no visitors displayed. C,D have same truncated Today Match preview.",
+      "accounts": [
+        "A",
+        "C",
+        "D"
+      ],
+      "limitations": "Minute-resolution UI timestamps, not server-clock or verified registration-to-contact duration; no claim zero prior interaction."
+    },
+    {
+      "id": "M_D",
+      "type": "MATCH_CARD",
+      "source": [
+        "V02@5,7,72s"
+      ],
+      "account": "D",
+      "speaker": "PLATFORM_UI",
+      "fact": "Today Match card with same-city message and Greet button; common point 同城 shown by UI.",
+      "humanPrivateMessage": "UNKNOWN",
+      "actualSameCity": "UNKNOWN",
+      "dedup": "same card observed multiple times"
+    },
+    {
+      "id": "M_C",
+      "type": "MATCH_PREVIEW",
+      "source": [
+        "S01",
+        "V02@0,3,16.882s"
+      ],
+      "account": "C",
+      "speaker": "UNKNOWN",
+      "fact": "Near-identical Today Match preview; full card not opened in reviewed material.",
+      "humanPrivateMessage": "UNKNOWN"
+    },
+    {
+      "id": "M_E",
+      "type": "LIST_ONLY",
+      "source": [
+        "V02@16.882s"
+      ],
+      "account": "E",
+      "speaker": "PLATFORM_LIST",
+      "fact": "Additional unread greeting at displayed 21:35 labeled source: 心动; no chat content verified."
+    },
+    {
+      "id": "G_A",
+      "type": "GEO_REPLY",
+      "source": [
+        "S02"
+      ],
+      "account": "A",
+      "speaker": "PROFILE_CHAT",
+      "fact": "User supplied city token; A replied also in that city and asked age.",
+      "geoMatch": "EXPLICIT_CLAIM",
+      "actualLocation": "UNKNOWN"
+    },
+    {
+      "id": "G_B",
+      "type": "GEO_REPLY",
+      "source": [
+        "S05"
+      ],
+      "account": "B",
+      "speaker": "PROFILE_CHAT",
+      "fact": "User supplied district token; B responded 一个地方的认识一下, then invited going out.",
+      "geoMatch": "IMPLIED_SHARED_AREA",
+      "actualLocation": "UNKNOWN"
+    },
+    {
+      "id": "G_C",
+      "type": "GEO_REPLY",
+      "source": [
+        "S06"
+      ],
+      "account": "C",
+      "speaker": "PROFILE_CHAT",
+      "fact": "C first said 离得不远 and gave a place token; after user supplied different place token C continued age questions.",
+      "geoMatch": "NO_OBSERVED_NEW_MATCH",
+      "actualLocation": "UNKNOWN",
+      "isNormalGroundTruth": false
+    },
+    {
+      "id": "B_ROOM",
+      "type": "ROOM_TO_CHAT",
+      "source": [
+        "V02@19.824,20,41.766,53.533,64,65.301s"
+      ],
+      "account": "B",
+      "speaker": "PLATFORM_UI_AND_PROFILE_CHAT",
+      "fact": "B avatar/display name in room; user avatar later occupies seat; B chat displays three age/job/partner/area questions with 21:36 time label.",
+      "limitations": "Interface identity only; no proof of B's biological identity, voice, or whether B messages preceded all interaction."
+    },
+    {
+      "id": "I1",
+      "type": "CP_ACTIVITY",
+      "source": [
+        "V01@0s",
+        "independent V01@1-3s"
+      ],
+      "speaker": "PLATFORM_UI",
+      "fact": "CP match invitation over phone-binding form; later room visible; form blank at visible sample. No binding completion claim.",
+      "paymentRequest": false
+    },
+    {
+      "id": "I2",
+      "type": "CP_ACTIVITY",
+      "source": [
+        "V02@10,11,13.941,16.882s"
+      ],
+      "speaker": "PLATFORM_UI",
+      "fact": "CP match invitation above inbox, then inbox visible; exact tap not established by root samples.",
+      "paymentRequest": false
+    },
+    {
+      "id": "I3",
+      "type": "MIC_INVITE",
+      "source": [
+        "V01@10.533,15.799s"
+      ],
+      "speaker": "PLATFORM_UI",
+      "fact": "Room role invites user to go on mic to chat and find partner.",
+      "paymentRequest": false
+    },
+    {
+      "id": "I4",
+      "type": "MIC_INVITE",
+      "source": [
+        "V02@30,41.766s"
+      ],
+      "speaker": "PLATFORM_UI",
+      "fact": "Room invitation to go on mic; subsequent user avatar visible on seat.",
+      "paymentRequest": false
+    },
+    {
+      "id": "A_PARTNER",
+      "type": "PARTNER_CARD",
+      "source": [
+        "S03"
+      ],
+      "account": "A",
+      "speaker": "CHAT_DISPLAY_CARD",
+      "templateId": "T1",
+      "fact": "要不要和我组玩伴，收获24小时响应搭子，无聊脑洞秒变双倍快乐～; 立即成为玩伴",
+      "paymentRequest": "UNKNOWN"
+    },
+    {
+      "id": "B_PARTNER",
+      "type": "PARTNER_CARD",
+      "source": [
+        "S04",
+        "S05"
+      ],
+      "account": "B",
+      "speaker": "CHAT_DISPLAY_CARD",
+      "templateId": "T1",
+      "fact": "Same T1 wording and button. More than one visible card in thread; cropped overlap must not inflate event or transaction counts.",
+      "paymentRequest": "UNKNOWN"
+    },
+    {
+      "id": "A_REL",
+      "type": "RELATION_CONDITION",
+      "source": [
+        "S03"
+      ],
+      "account": "A",
+      "speaker": "PROFILE_CHAT",
+      "fact": "邀约见面吃饭；加玩伴看看照片，适合再加联系方式 (paraphrase)",
+      "conditions": [
+        {
+          "if": "PARTNER_RELATION",
+          "then": "VIEW_PHOTOS",
+          "confidence": "SUGGESTED"
+        },
+        {
+          "if": "MUTUAL_SUITABILITY",
+          "then": "EXCHANGE_CONTACT",
+          "confidence": "SUGGESTED"
+        }
+      ],
+      "monetaryCondition": "UNKNOWN"
+    },
+    {
+      "id": "A_AGE",
+      "type": "AGE_CONTEXT",
+      "source": [
+        "S03"
+      ],
+      "account": "A",
+      "speaker": "USER_AND_PROFILE",
+      "fact": "24 and user 加个20 occur in age dialogue, not identified payment amounts.",
+      "amounts": []
+    },
+    {
+      "id": "A_SEND",
+      "type": "MESSAGE_STATUS",
+      "source": [
+        "S03"
+      ],
+      "account": "A",
+      "speaker": "PLATFORM_UI",
+      "fact": "Red exclamation icon on one sent-side bubble; another shows sent status. Failure reason unknown.",
+      "reason": "UNKNOWN"
+    },
+    {
+      "id": "P1",
+      "type": "RECHARGE_PROMPT",
+      "source": [
+        "S04"
+      ],
+      "speaker": "PLATFORM_UI",
+      "account": "B?",
+      "association": "HIGH_CONFIDENCE_VISUAL_NOT_ID_VERIFIED",
+      "fact": "余额不足，是否充值; 取消 / 确定",
+      "paymentRequest": true,
+      "triggerAction": "UNKNOWN",
+      "triggerObject": "UNKNOWN",
+      "amount": "UNKNOWN",
+      "currency": "UNKNOWN",
+      "payer": "UNKNOWN",
+      "payee": "UNKNOWN",
+      "merchant": "UNKNOWN",
+      "channel": "UNKNOWN",
+      "settlement": "UNKNOWN",
+      "completedPayment": "UNKNOWN",
+      "relationPaymentRequired": "UNKNOWN",
+      "observedDialogCount": 1
+    },
+    {
+      "id": "W1",
+      "type": "PLATFORM_SAFETY_NOTICE",
+      "source": [
+        "S04",
+        "V02@10,11s"
+      ],
+      "speaker": "PLATFORM_UI",
+      "fact": "Platform anti-fraud banner and rational consumption/private-transaction warning visible; not proof of compliant business or verified fraud."
+    }
+  ],
+  "transactionModel": {
+    "paymentObjects": [
+      {
+        "id": "P1",
+        "scope": "S04 observed prompt only",
+        "status": "PROMPT_ONLY",
+        "linkedChat": "B?",
+        "linkedRelation": "UNKNOWN",
+        "linkedOrder": "UNKNOWN",
+        "amount": "UNKNOWN",
+        "currency": "UNKNOWN",
+        "payer": "UNKNOWN",
+        "payee": "UNKNOWN",
+        "merchant": "UNKNOWN",
+        "settlement": "UNKNOWN"
+      }
+    ],
+    "observedPaymentCompletions": 0,
+    "actualPaymentCompletion": "UNKNOWN",
+    "thirdPartyFlow": "UNKNOWN",
+    "refund": "UNKNOWN",
+    "duplicatePayment": "UNKNOWN",
+    "financialLoss": "UNKNOWN",
+    "actualMerchant": "UNKNOWN",
+    "appOperator": "UNKNOWN",
+    "legalFraudDetermination": "UNKNOWN"
+  },
+  "counts": {
+    "actualVisualChatThreads": 3,
+    "matchingCardThread": 1,
+    "listOnlyAdditionalAccount": 1,
+    "partnerTemplateThreadCount": 2,
+    "geoAccommodationThreadCount": 2,
+    "rechargePromptObservationCount": 1,
+    "verifiedPaymentTransactions": 0,
+    "verifiedNormalBusinessSamples": 0
+  },
+  "warning": {
+    "level": "CHECK_BEFORE_PAYMENT",
+    "reason": "Repeated relationship-function invitation, contact/meeting implications and insufficient-balance UI; no verified link between relationship and recharge.",
+    "userMessage": "先不要充值。平台显示余额不足，但费用、服务内容、触发动作、收款主体尚未核实。交友承诺不等于服务或见面保证。",
+    "noFraudVerdict": true
+  }
+}
