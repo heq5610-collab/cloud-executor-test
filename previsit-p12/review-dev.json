@@ -1,0 +1,94 @@
+{
+  "request": {
+    "caseId": "test",
+    "accountId": "B",
+    "orderId": "1"
+  },
+  "tests": [
+    {
+      "i": 1,
+      "proof": null,
+      "review": "unverified",
+      "level": "V",
+      "clearance": false
+    },
+    {
+      "i": 1,
+      "proof": {
+        "caseId": "test",
+        "accountId": "B",
+        "orderId": "1",
+        "current": true,
+        "independent": true
+      },
+      "review": "matched-record",
+      "level": "V",
+      "clearance": false
+    },
+    {
+      "i": 1,
+      "proof": {
+        "caseId": "test",
+        "accountId": "C",
+        "orderId": "1",
+        "current": true,
+        "independent": true
+      },
+      "review": "unverified",
+      "level": "V",
+      "clearance": false
+    },
+    {
+      "i": 1,
+      "proof": {
+        "caseId": "test",
+        "accountId": "B",
+        "orderId": "1",
+        "current": false,
+        "independent": true
+      },
+      "review": "unverified",
+      "level": "V",
+      "clearance": false
+    },
+    {
+      "i": 8,
+      "proof": {
+        "caseId": "test",
+        "accountId": "B",
+        "orderId": "1",
+        "current": true,
+        "independent": true
+      },
+      "review": "conflict",
+      "level": "S",
+      "clearance": false
+    },
+    {
+      "i": 13,
+      "proof": {
+        "caseId": "test",
+        "accountId": "B",
+        "orderId": "1",
+        "current": true,
+        "independent": true
+      },
+      "review": "conflict",
+      "level": "S",
+      "clearance": false
+    },
+    {
+      "i": 19,
+      "proof": {
+        "caseId": "test",
+        "accountId": "B",
+        "orderId": "1",
+        "current": true,
+        "independent": true
+      },
+      "review": "conflict",
+      "level": "S",
+      "clearance": false
+    }
+  ]
+}
