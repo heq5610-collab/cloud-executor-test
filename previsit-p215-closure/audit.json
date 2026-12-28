@@ -1,0 +1,16 @@
+{
+  "checks": {
+    "unique": true,
+    "closed6": true,
+    "resolved1": true,
+    "refund0verified": true,
+    "amount": true,
+    "window": true,
+    "unmatched": true,
+    "private": true
+  },
+  "all_pass": true,
+  "independent_review": "Subagent independently read Library OCR summaries for IMG_7127–7133: 7/7 IDs match and completed status; one termination phrase independently visible in OCR; 996 and 1654 corroborated. No pixel-level independent read; OCR star/closure interpretations unreliable, primary visual transcript controls. Independent arithmetic confirms four numbered window closures and one unnumbered candidate; no exact set membership.",
+  "source_web": "7 known IDs attempted: 6 inaccessible, 1 page-not-found; not evidence of deletion.",
+  "status": "PARTIAL"
+}
