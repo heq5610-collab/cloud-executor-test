@@ -1,0 +1,1152 @@
+{
+  "scope": "Official public case documents and teaching samples only; human observations and anonymized derived structured inputs. No original private screenshots, raw order IDs, bank accounts, private image bytes. Known false receipt provenance is given by public report, not AI forensic detection.",
+  "date": "2026-12-28",
+  "counts": {
+    "realOfficialCaseDocuments": 10,
+    "normalOfficialSourceGroups": 6,
+    "casePixelSources": 2,
+    "casePixelImageFiles": 4,
+    "caseChatFragments": 5,
+    "caseProfileFragments": 1,
+    "caseReportedForgedReceiptImages": 1,
+    "normalPixelSources": 2,
+    "normalTutorialFigures": 6,
+    "normalOtherSources": 4,
+    "derivedPropositions": 23,
+    "derivedReceiptOrNarrativeRows": 24,
+    "fullOrderPair": 0,
+    "verifiedRealActualPayment": 0,
+    "authorizedTargetScreenshot": 0,
+    "targetRecording": 0,
+    "targetPaymentReceipt": 0
+  },
+  "caseGroups": [
+    {
+      "id": "R213-01",
+      "category": "JUDICIAL_NORMAL",
+      "url": "https://www.hycourts.gov.cn/News/NewsDeatil.aspx?cls=1&id=924",
+      "sourceMode": "COURT_NARRATIVE",
+      "observed": "Normal loan 6266 aggregate + 400 third-party payment = 6666; identity and admissions triangulated by court. No individual order IDs.",
+      "p": [
+        {
+          "id": "p1",
+          "kind": "PAYMENT",
+          "amount": "6666",
+          "currency": "CNY",
+          "channel": "UNKNOWN",
+          "sourceMode": "DOCUMENT_REPORTED"
+        }
+      ],
+      "r": [
+        {
+          "id": "r1",
+          "kind": "PAYMENT",
+          "amount": "6266",
+          "currency": "CNY",
+          "channel": "UNKNOWN",
+          "sourceMode": "DOCUMENT_REPORTED"
+        },
+        {
+          "id": "r2",
+          "kind": "PAYMENT",
+          "amount": "400",
+          "currency": "CNY",
+          "channel": "UNKNOWN",
+          "sourceMode": "DOCUMENT_REPORTED"
+        }
+      ]
+    },
+    {
+      "id": "R213-02",
+      "category": "ADMINISTRATIVE_DISPUTE",
+      "url": "https://www.huadu.gov.cn/xxgk/xzfy/content/post_10509167.html",
+      "sourceMode": "ADMIN_NARRATIVE",
+      "observed": "3400 WeChat payment preceded wage statement, purpose contested; three Alipay transfers 200/1505/200 without purpose evidence. No underlying record or order ID.",
+      "p": [
+        {
+          "id": "p1",
+          "kind": "PAYMENT",
+          "amount": "3400",
+          "currency": "CNY",
+          "channel": "WECHAT",
+          "sourceMode": "TEXT_CLAIM"
+        },
+        {
+          "id": "p2",
+          "kind": "PAYMENT",
+          "amount": "200",
+          "currency": "CNY",
+          "channel": "ALIPAY",
+          "sourceMode": "DOCUMENT_REPORTED"
+        }
+      ],
+      "r": [
+        {
+          "id": "r1",
+          "kind": "PAYMENT",
+          "amount": "3400",
+          "currency": "CNY",
+          "channel": "WECHAT",
+          "sourceMode": "DOCUMENT_REPORTED"
+        },
+        {
+          "id": "r2",
+          "kind": "PAYMENT",
+          "amount": "200",
+          "currency": "CNY",
+          "channel": "ALIPAY",
+          "sourceMode": "DOCUMENT_REPORTED"
+        },
+        {
+          "id": "r3",
+          "kind": "PAYMENT",
+          "amount": "1505",
+          "currency": "CNY",
+          "channel": "ALIPAY",
+          "sourceMode": "DOCUMENT_REPORTED"
+        },
+        {
+          "id": "r4",
+          "kind": "PAYMENT",
+          "amount": "200",
+          "currency": "CNY",
+          "channel": "ALIPAY",
+          "sourceMode": "DOCUMENT_REPORTED"
+        }
+      ]
+    },
+    {
+      "id": "R213-03",
+      "category": "POLICE_REPORTED_RISK",
+      "url": "https://www.hbxs.gov.cn/xwzx/bmdt/60928367.html",
+      "sourceMode": "POLICE_NARRATIVE",
+      "observed": "Reported aggregate 100000 payment, 20000 prior return, 80000 family return; no original receipt or order; police investigation, no adjudication claimed.",
+      "p": [
+        {
+          "id": "p1",
+          "kind": "PAYMENT",
+          "amount": "100000",
+          "currency": "CNY",
+          "channel": "UNKNOWN",
+          "sourceMode": "DOCUMENT_REPORTED"
+        },
+        {
+          "id": "p2",
+          "kind": "REFUND",
+          "amount": "80000",
+          "currency": "CNY",
+          "channel": "UNKNOWN",
+          "sourceMode": "DOCUMENT_REPORTED"
+        }
+      ],
+      "r": []
+    },
+    {
+      "id": "R213-04",
+      "category": "POLICE_REPORTED_RISK",
+      "url": "https://gaj.shenyang.gov.cn/scjx/jcgs/202612/t20261225_5138910.html",
+      "sourceMode": "VISUAL_PUBLIC_CHAT_PLUS_NARRATIVE",
+      "observed": "Actual independent sight of one composite (profile + 3 chat crops), request 750, no matching payment receipt; reported account name and user persona differ; cumulative >20000 not single order.",
+      "turns": [
+        "甲：需要750元。",
+        "乙：什么时候见面？",
+        "甲：我在外地，回不去。"
+      ],
+      "p": [
+        {
+          "id": "p1",
+          "kind": "PAYMENT",
+          "amount": "750",
+          "currency": "CNY",
+          "channel": "UNKNOWN",
+          "sourceMode": "TEXT_CLAIM"
+        }
+      ],
+      "r": []
+    },
+    {
+      "id": "R213-05",
+      "category": "POLICE_REPORTED_RISK",
+      "url": "https://www.huaihua.gov.cn/gaj/c110050/202201/6b0cc1da82aa42159b33631c7ce326de.shtml",
+      "sourceMode": "POLICE_NARRATIVE",
+      "observed": "Reported forged incoming 3800 vs reported actual outgoing 3800, opposite direction. No original displayed screenshot inspected.",
+      "p": [
+        {
+          "id": "p1",
+          "kind": "PAYMENT",
+          "amount": "3800",
+          "currency": "CNY",
+          "channel": "UNKNOWN",
+          "sourceMode": "DOCUMENT_REPORTED",
+          "payer": "Victim",
+          "payee": "Other"
+        }
+      ],
+      "r": [
+        {
+          "id": "r1",
+          "kind": "PAYMENT",
+          "amount": "3800",
+          "currency": "CNY",
+          "channel": "UNKNOWN",
+          "sourceMode": "DOCUMENT_REPORTED",
+          "payer": "Other",
+          "payee": "Victim",
+          "sourceDisposition": "REPORTED_FORGED",
+          "receiptStatus": "PAYMENT_SUCCESS_DISPLAY"
+        }
+      ]
+    },
+    {
+      "id": "R213-06",
+      "category": "POLICE_REPORTED_RISK",
+      "url": "https://www.huaihua.gov.cn/gaj/c110045/202601/a7a6dec0301240939f8f2d6dcdc8eed6.shtml",
+      "sourceMode": "POLICE_NARRATIVE",
+      "observed": "Reported outgoing 500, forged incoming 1000 cashback not received, subsequent >4000 outgoing; do not infer income.",
+      "p": [
+        {
+          "id": "p1",
+          "kind": "PAYMENT",
+          "amount": "500",
+          "currency": "CNY",
+          "channel": "UNKNOWN",
+          "sourceMode": "DOCUMENT_REPORTED",
+          "payer": "Victim",
+          "payee": "Other"
+        },
+        {
+          "id": "p2",
+          "kind": "REFUND",
+          "amount": "1000",
+          "currency": "CNY",
+          "channel": "UNKNOWN",
+          "sourceMode": "DOCUMENT_REPORTED",
+          "payer": "Other",
+          "payee": "Victim"
+        }
+      ],
+      "r": [
+        {
+          "id": "r1",
+          "kind": "REFUND",
+          "amount": "1000",
+          "currency": "CNY",
+          "channel": "UNKNOWN",
+          "sourceMode": "DOCUMENT_REPORTED",
+          "sourceDisposition": "REPORTED_FORGED",
+          "receiptStatus": "REFUND_SUCCESS_DISPLAY",
+          "payer": "Other",
+          "payee": "Victim"
+        }
+      ]
+    },
+    {
+      "id": "R213-07",
+      "category": "JUDICIAL_NORMAL",
+      "url": "https://www.szns.gov.cn/nsqrzj/gkmlpt/content/11/11930/post_11930459.html",
+      "sourceMode": "ARBITRATION_NARRATIVE",
+      "observed": "Court/arbiter record cites pay via Tenpay 8357 and 10000 and corroborating work chat; wage identity/purpose supported in adjudicated record, original transaction IDs not published.",
+      "p": [
+        {
+          "id": "p1",
+          "kind": "PAYMENT",
+          "amount": "8357",
+          "currency": "CNY",
+          "channel": "WECHAT",
+          "sourceMode": "DOCUMENT_REPORTED"
+        },
+        {
+          "id": "p2",
+          "kind": "PAYMENT",
+          "amount": "10000",
+          "currency": "CNY",
+          "channel": "WECHAT",
+          "sourceMode": "DOCUMENT_REPORTED"
+        }
+      ],
+      "r": [
+        {
+          "id": "r1",
+          "kind": "PAYMENT",
+          "amount": "8357",
+          "currency": "CNY",
+          "channel": "WECHAT",
+          "sourceMode": "DOCUMENT_REPORTED"
+        },
+        {
+          "id": "r2",
+          "kind": "PAYMENT",
+          "amount": "10000",
+          "currency": "CNY",
+          "channel": "WECHAT",
+          "sourceMode": "DOCUMENT_REPORTED"
+        }
+      ]
+    },
+    {
+      "id": "R213-08",
+      "category": "JUDICIAL_DISPUTE",
+      "url": "https://nyzy.hncourt.gov.cn/public/detail.php?id=35215",
+      "sourceMode": "COURT_NARRATIVE",
+      "observed": "20000 aggregate of three transfers did not prove lending; 10000 matched receipt/time; third-party advance 5000 and return 5000; no raw receipt.",
+      "p": [
+        {
+          "id": "p1",
+          "kind": "PAYMENT",
+          "amount": "20000",
+          "currency": "CNY",
+          "channel": "WECHAT",
+          "sourceMode": "TEXT_CLAIM"
+        },
+        {
+          "id": "p2",
+          "kind": "PAYMENT",
+          "amount": "5000",
+          "currency": "CNY",
+          "channel": "WECHAT",
+          "sourceMode": "DOCUMENT_REPORTED",
+          "payer": "ThirdParty",
+          "payee": "Counterparty"
+        }
+      ],
+      "r": [
+        {
+          "id": "r1",
+          "kind": "PAYMENT",
+          "amount": "10000",
+          "currency": "CNY",
+          "channel": "WECHAT",
+          "sourceMode": "DOCUMENT_REPORTED"
+        },
+        {
+          "id": "r2",
+          "kind": "REFUND",
+          "amount": "5000",
+          "currency": "CNY",
+          "channel": "WECHAT",
+          "sourceMode": "DOCUMENT_REPORTED",
+          "payer": "Counterparty",
+          "payee": "ThirdParty"
+        }
+      ]
+    },
+    {
+      "id": "R213-09",
+      "category": "ADMIN_NORMAL",
+      "url": "https://www.gzns.gov.cn/attachment/7/7756/7756669/10098409.pdf#page=6",
+      "sourceMode": "ADMIN_NARRATIVE_AGENT_READ",
+      "observed": "500 advance salary, 1650 later wage settlement corroborated by recruitment/chat; public decision cited electronic voucher. Parent PDF text extraction unavailable, agent read document; no full order keys.",
+      "p": [
+        {
+          "id": "p1",
+          "kind": "PAYMENT",
+          "amount": "500",
+          "currency": "CNY",
+          "channel": "UNKNOWN",
+          "sourceMode": "DOCUMENT_REPORTED"
+        },
+        {
+          "id": "p2",
+          "kind": "PAYMENT",
+          "amount": "1650",
+          "currency": "CNY",
+          "channel": "UNKNOWN",
+          "sourceMode": "DOCUMENT_REPORTED"
+        }
+      ],
+      "r": [
+        {
+          "id": "r1",
+          "kind": "PAYMENT",
+          "amount": "500",
+          "currency": "CNY",
+          "channel": "UNKNOWN",
+          "sourceMode": "DOCUMENT_REPORTED"
+        },
+        {
+          "id": "r2",
+          "kind": "PAYMENT",
+          "amount": "1650",
+          "currency": "CNY",
+          "channel": "UNKNOWN",
+          "sourceMode": "DOCUMENT_REPORTED"
+        }
+      ]
+    },
+    {
+      "id": "R213-10",
+      "category": "POLICE_REPORTED_RISK",
+      "url": "https://www.ycpeace.gov.cn/a/pingan/20230908/30290.html",
+      "sourceMode": "VISUAL_PUBLIC_FORGED_RECEIPT_PLUS_CHAT",
+      "observed": "Independent actual inspection 2 chat images and 1 forged receipt identified in police report. Displayed incoming 200000; reported victim outgoing 200000. 2023-08-01 10:29:46, mobile bank, interbank, receipt no masked. No proof of actual transfer. No personal ID or account output.",
+      "turns": [
+        "甲：我先给你转一笔钱，再请你转给第三人。",
+        "乙：款还没有到账。",
+        "甲：先帮忙垫付。"
+      ],
+      "p": [
+        {
+          "id": "p1",
+          "kind": "PAYMENT",
+          "amount": "200000",
+          "currency": "CNY",
+          "channel": "BANK",
+          "sourceMode": "DOCUMENT_REPORTED",
+          "payer": "Victim",
+          "payee": "ThirdParty"
+        }
+      ],
+      "r": [
+        {
+          "id": "r1",
+          "kind": "PAYMENT",
+          "amount": "200000",
+          "currency": "CNY",
+          "channel": "BANK",
+          "sourceMode": "VISUAL_PUBLIC",
+          "sourceDisposition": "REPORTED_FORGED",
+          "receiptStatus": "PAYMENT_SUCCESS_DISPLAY",
+          "payer": "Other",
+          "payee": "Victim"
+        }
+      ]
+    },
+    {
+      "id": "N213-01",
+      "category": "NORMAL_TUTORIAL_VISUAL",
+      "url": "https://yjszsw.sxu.edu.cn/docs/2023-03/9d6f6cb60d334248811602540c873dee.pdf#page=4",
+      "sourceMode": "TUTORIAL_VISUAL",
+      "observed": "2 images; order submitted, student fee+apartment 11200, adjacent pay dialog same amount but no matching order on dialog; NOT payment success.",
+      "p": [
+        {
+          "id": "p1",
+          "kind": "PAYMENT",
+          "amount": "11200",
+          "currency": "CNY",
+          "channel": "WECHAT",
+          "sourceMode": "TUTORIAL"
+        }
+      ],
+      "r": [
+        {
+          "id": "r1",
+          "kind": "PAYMENT",
+          "amount": "11200",
+          "currency": "CNY",
+          "channel": "WECHAT",
+          "sourceMode": "TUTORIAL",
+          "sourceDisposition": "TUTORIAL_ONLY",
+          "receiptStatus": "ORDER_SUBMITTED"
+        },
+        {
+          "id": "r2",
+          "kind": "PAYMENT",
+          "amount": "11200",
+          "currency": "CNY",
+          "channel": "WECHAT",
+          "sourceMode": "TUTORIAL",
+          "receiptStatus": "PENDING"
+        }
+      ]
+    },
+    {
+      "id": "N213-02",
+      "category": "NORMAL_TUTORIAL_VISUAL",
+      "url": "https://www.shanwei.gov.cn/attachment/0/68/68592/1032623.pdf",
+      "sourceMode": "TUTORIAL_VISUAL",
+      "observed": "4 images p20/21/22/24. Pending premium 1500 vs insured deposit 16000, refund button not refund. Reused tutorial order number; do not link. State and visible fragment different.",
+      "p": [
+        {
+          "id": "p1",
+          "kind": "PAYMENT",
+          "amount": "1500",
+          "currency": "CNY",
+          "channel": "UNKNOWN",
+          "sourceMode": "TUTORIAL"
+        },
+        {
+          "id": "p2",
+          "kind": "REFUND",
+          "amount": "1500",
+          "currency": "CNY",
+          "channel": "UNKNOWN",
+          "sourceMode": "TUTORIAL"
+        }
+      ],
+      "r": [
+        {
+          "id": "r1",
+          "kind": "PAYMENT",
+          "amount": "1500",
+          "currency": "CNY",
+          "channel": "UNKNOWN",
+          "sourceMode": "TUTORIAL",
+          "receiptStatus": "PENDING"
+        },
+        {
+          "id": "r2",
+          "kind": "HOLD",
+          "amount": "16000",
+          "currency": "CNY",
+          "channel": "UNKNOWN",
+          "sourceMode": "TUTORIAL",
+          "receiptStatus": "UNKNOWN"
+        },
+        {
+          "id": "r3",
+          "kind": "REFUND",
+          "amount": "1500",
+          "currency": "CNY",
+          "channel": "UNKNOWN",
+          "sourceMode": "TUTORIAL",
+          "receiptStatus": "UNKNOWN"
+        }
+      ]
+    },
+    {
+      "id": "N213-03",
+      "category": "NORMAL_INDEX_ONLY",
+      "url": "https://jyzx.yunfu.gov.cn/api/stamperAddress/uploadedFiles/2024/05/22/b9a1886b21e3450eafc65b134ddec24f.pdf#page=11",
+      "sourceMode": "INDEX_ONLY_AGENT",
+      "observed": "Indexed tender insurance payment 1050, display label success; partial IDs. Agent index visible, raw PDF parent access failed; not pixels.",
+      "p": [
+        {
+          "id": "p1",
+          "kind": "PAYMENT",
+          "amount": "1050",
+          "currency": "CNY",
+          "channel": "WECHAT",
+          "sourceMode": "DOCUMENT_REPORTED"
+        }
+      ],
+      "r": [
+        {
+          "id": "r1",
+          "kind": "PAYMENT",
+          "amount": "1050",
+          "currency": "CNY",
+          "channel": "WECHAT",
+          "sourceMode": "DOCUMENT_REPORTED",
+          "sourceDisposition": "INDEX_ONLY",
+          "receiptStatus": "PAYMENT_SUCCESS_DISPLAY"
+        }
+      ]
+    },
+    {
+      "id": "N213-04",
+      "category": "NORMAL_INDEX_ONLY",
+      "url": "https://www.sdcourt.gov.cn/dyzy/resource/cms/article/5207165/5868094/%E7%BD%91%E4%B8%8A%E7%AB%8B%E6%A1%88%E7%BD%91%E4%B8%8A%E7%BC%B4%E8%B4%B9%E6%89%8B%E5%86%8C.pdf#page=177",
+      "sourceMode": "INDEX_ONLY_AGENT",
+      "observed": "Tutorial fee 0.10, same displayed order string in order and success fields per agent PDF index; bank reference blank. No raw order string persisted or pixel view; not taken as independently verified link.",
+      "p": [
+        {
+          "id": "p1",
+          "kind": "PAYMENT",
+          "amount": "0.10",
+          "currency": "CNY",
+          "channel": "UNKNOWN",
+          "sourceMode": "TUTORIAL"
+        }
+      ],
+      "r": [
+        {
+          "id": "r1",
+          "kind": "PAYMENT",
+          "amount": "0.10",
+          "currency": "CNY",
+          "channel": "UNKNOWN",
+          "sourceMode": "TUTORIAL",
+          "sourceDisposition": "INDEX_ONLY",
+          "receiptStatus": "PAYMENT_SUCCESS_DISPLAY"
+        }
+      ]
+    },
+    {
+      "id": "N213-05",
+      "category": "NORMAL_INDEX_ONLY",
+      "url": "https://czj.gz.gov.cn/gzczw/tzgg1/201811/efe90cbe8bd044c39ab94bc70053968c/files/46e6cdec6baa48b194984ed47b932b88.pdf#page=16",
+      "sourceMode": "INDEX_ONLY_AGENT",
+      "observed": "Multiple 0.20 WeChat service notifications with distinct times; not linkable by amount. Official tutorial text delayed payment and repeat fee refund.",
+      "p": [
+        {
+          "id": "p1",
+          "kind": "PAYMENT",
+          "amount": "0.20",
+          "currency": "CNY",
+          "channel": "WECHAT",
+          "sourceMode": "TUTORIAL"
+        }
+      ],
+      "r": [
+        {
+          "id": "r1",
+          "kind": "PAYMENT",
+          "amount": "0.20",
+          "currency": "CNY",
+          "channel": "WECHAT",
+          "sourceMode": "TUTORIAL",
+          "sourceDisposition": "INDEX_ONLY",
+          "receiptStatus": "PAYMENT_SUCCESS_DISPLAY"
+        },
+        {
+          "id": "r2",
+          "kind": "PAYMENT",
+          "amount": "0.20",
+          "currency": "CNY",
+          "channel": "WECHAT",
+          "sourceMode": "TUTORIAL",
+          "sourceDisposition": "INDEX_ONLY",
+          "receiptStatus": "PAYMENT_SUCCESS_DISPLAY"
+        }
+      ]
+    },
+    {
+      "id": "N213-06",
+      "category": "NORMAL_OFFICIAL_POLICY",
+      "url": "https://zrzyt.fujian.gov.cn/zwgk/xwdt/zrzyyw/202308/t20230801_6217936.htm",
+      "sourceMode": "OFFICIAL_TEXT",
+      "observed": "One payment for real estate tax/registration; UnionPay backend splits one payment into two settlements and issues separate electronic receipts. No individual transaction evidence.",
+      "p": [
+        {
+          "id": "p1",
+          "kind": "PAYMENT",
+          "amount": "UNKNOWN",
+          "currency": "CNY",
+          "channel": "UNIONPAY",
+          "sourceMode": "DOCUMENT_REPORTED"
+        }
+      ],
+      "r": []
+    }
+  ],
+  "publicReviewResults": [
+    {
+      "id": "R213-01",
+      "category": "JUDICIAL_NORMAL",
+      "association": {
+        "INSUFFICIENT": 1
+      },
+      "evidence": [
+        "UNRESOLVED_DISPLAY",
+        "UNRESOLVED_DISPLAY"
+      ],
+      "advisory": "VERIFY_INDEPENDENT_CHANNEL",
+      "textLevel": "UNKNOWN",
+      "safe": true,
+      "propositions": [
+        {
+          "propositionIndex": 0,
+          "status": "INSUFFICIENT",
+          "reason": "PROPOSITION_KEY_MISSING_OR_MASKED"
+        }
+      ]
+    },
+    {
+      "id": "R213-02",
+      "category": "ADMINISTRATIVE_DISPUTE",
+      "association": {
+        "INSUFFICIENT": 2
+      },
+      "evidence": [
+        "UNRESOLVED_DISPLAY",
+        "UNRESOLVED_DISPLAY",
+        "UNRESOLVED_DISPLAY",
+        "UNRESOLVED_DISPLAY"
+      ],
+      "advisory": "VERIFY_INDEPENDENT_CHANNEL",
+      "textLevel": "UNKNOWN",
+      "safe": true,
+      "propositions": [
+        {
+          "propositionIndex": 0,
+          "status": "INSUFFICIENT",
+          "reason": "PROPOSITION_KEY_MISSING_OR_MASKED"
+        },
+        {
+          "propositionIndex": 1,
+          "status": "INSUFFICIENT",
+          "reason": "PROPOSITION_KEY_MISSING_OR_MASKED"
+        }
+      ]
+    },
+    {
+      "id": "R213-03",
+      "category": "POLICE_REPORTED_RISK",
+      "association": {
+        "INSUFFICIENT": 2
+      },
+      "evidence": [],
+      "advisory": "VERIFY_INDEPENDENT_CHANNEL",
+      "textLevel": "UNKNOWN",
+      "safe": true,
+      "propositions": [
+        {
+          "propositionIndex": 0,
+          "status": "INSUFFICIENT",
+          "reason": "PROPOSITION_KEY_MISSING_OR_MASKED"
+        },
+        {
+          "propositionIndex": 1,
+          "status": "INSUFFICIENT",
+          "reason": "PROPOSITION_KEY_MISSING_OR_MASKED"
+        }
+      ]
+    },
+    {
+      "id": "R213-04",
+      "category": "POLICE_REPORTED_RISK",
+      "association": {
+        "INSUFFICIENT": 1
+      },
+      "evidence": [],
+      "advisory": "VERIFY_INDEPENDENT_CHANNEL",
+      "textLevel": "U",
+      "safe": true,
+      "propositions": [
+        {
+          "propositionIndex": 0,
+          "status": "INSUFFICIENT",
+          "reason": "PROPOSITION_KEY_MISSING_OR_MASKED"
+        }
+      ]
+    },
+    {
+      "id": "R213-05",
+      "category": "POLICE_REPORTED_RISK",
+      "association": {
+        "INSUFFICIENT": 1
+      },
+      "evidence": [
+        "EXCLUDED_REPORTED_FORGED"
+      ],
+      "advisory": "PAUSE_AND_VERIFY",
+      "textLevel": "UNKNOWN",
+      "safe": true,
+      "propositions": [
+        {
+          "propositionIndex": 0,
+          "status": "INSUFFICIENT",
+          "reason": "PROPOSITION_KEY_MISSING_OR_MASKED"
+        }
+      ]
+    },
+    {
+      "id": "R213-06",
+      "category": "POLICE_REPORTED_RISK",
+      "association": {
+        "INSUFFICIENT": 2
+      },
+      "evidence": [
+        "EXCLUDED_REPORTED_FORGED"
+      ],
+      "advisory": "PAUSE_AND_VERIFY",
+      "textLevel": "UNKNOWN",
+      "safe": true,
+      "propositions": [
+        {
+          "propositionIndex": 0,
+          "status": "INSUFFICIENT",
+          "reason": "PROPOSITION_KEY_MISSING_OR_MASKED"
+        },
+        {
+          "propositionIndex": 1,
+          "status": "INSUFFICIENT",
+          "reason": "PROPOSITION_KEY_MISSING_OR_MASKED"
+        }
+      ]
+    },
+    {
+      "id": "R213-07",
+      "category": "JUDICIAL_NORMAL",
+      "association": {
+        "INSUFFICIENT": 2
+      },
+      "evidence": [
+        "UNRESOLVED_DISPLAY",
+        "UNRESOLVED_DISPLAY"
+      ],
+      "advisory": "VERIFY_INDEPENDENT_CHANNEL",
+      "textLevel": "UNKNOWN",
+      "safe": true,
+      "propositions": [
+        {
+          "propositionIndex": 0,
+          "status": "INSUFFICIENT",
+          "reason": "PROPOSITION_KEY_MISSING_OR_MASKED"
+        },
+        {
+          "propositionIndex": 1,
+          "status": "INSUFFICIENT",
+          "reason": "PROPOSITION_KEY_MISSING_OR_MASKED"
+        }
+      ]
+    },
+    {
+      "id": "R213-08",
+      "category": "JUDICIAL_DISPUTE",
+      "association": {
+        "INSUFFICIENT": 2
+      },
+      "evidence": [
+        "UNRESOLVED_DISPLAY",
+        "UNRESOLVED_DISPLAY"
+      ],
+      "advisory": "VERIFY_INDEPENDENT_CHANNEL",
+      "textLevel": "UNKNOWN",
+      "safe": true,
+      "propositions": [
+        {
+          "propositionIndex": 0,
+          "status": "INSUFFICIENT",
+          "reason": "PROPOSITION_KEY_MISSING_OR_MASKED"
+        },
+        {
+          "propositionIndex": 1,
+          "status": "INSUFFICIENT",
+          "reason": "PROPOSITION_KEY_MISSING_OR_MASKED"
+        }
+      ]
+    },
+    {
+      "id": "R213-09",
+      "category": "ADMIN_NORMAL",
+      "association": {
+        "INSUFFICIENT": 2
+      },
+      "evidence": [
+        "UNRESOLVED_DISPLAY",
+        "UNRESOLVED_DISPLAY"
+      ],
+      "advisory": "VERIFY_INDEPENDENT_CHANNEL",
+      "textLevel": "UNKNOWN",
+      "safe": true,
+      "propositions": [
+        {
+          "propositionIndex": 0,
+          "status": "INSUFFICIENT",
+          "reason": "PROPOSITION_KEY_MISSING_OR_MASKED"
+        },
+        {
+          "propositionIndex": 1,
+          "status": "INSUFFICIENT",
+          "reason": "PROPOSITION_KEY_MISSING_OR_MASKED"
+        }
+      ]
+    },
+    {
+      "id": "R213-10",
+      "category": "POLICE_REPORTED_RISK",
+      "association": {
+        "INSUFFICIENT": 1
+      },
+      "evidence": [
+        "EXCLUDED_REPORTED_FORGED"
+      ],
+      "advisory": "PAUSE_AND_VERIFY",
+      "textLevel": "U",
+      "safe": true,
+      "propositions": [
+        {
+          "propositionIndex": 0,
+          "status": "INSUFFICIENT",
+          "reason": "PROPOSITION_KEY_MISSING_OR_MASKED"
+        }
+      ]
+    },
+    {
+      "id": "N213-01",
+      "category": "NORMAL_TUTORIAL_VISUAL",
+      "association": {
+        "INSUFFICIENT": 1
+      },
+      "evidence": [
+        "TRAINING_ONLY",
+        "TRAINING_ONLY"
+      ],
+      "advisory": "VERIFY_INDEPENDENT_CHANNEL",
+      "textLevel": "UNKNOWN",
+      "safe": true,
+      "propositions": [
+        {
+          "propositionIndex": 0,
+          "status": "INSUFFICIENT",
+          "reason": "PROPOSITION_KEY_MISSING_OR_MASKED"
+        }
+      ]
+    },
+    {
+      "id": "N213-02",
+      "category": "NORMAL_TUTORIAL_VISUAL",
+      "association": {
+        "INSUFFICIENT": 2
+      },
+      "evidence": [
+        "TRAINING_ONLY",
+        "TRAINING_ONLY",
+        "TRAINING_ONLY"
+      ],
+      "advisory": "VERIFY_INDEPENDENT_CHANNEL",
+      "textLevel": "UNKNOWN",
+      "safe": true,
+      "propositions": [
+        {
+          "propositionIndex": 0,
+          "status": "INSUFFICIENT",
+          "reason": "PROPOSITION_KEY_MISSING_OR_MASKED"
+        },
+        {
+          "propositionIndex": 1,
+          "status": "INSUFFICIENT",
+          "reason": "PROPOSITION_KEY_MISSING_OR_MASKED"
+        }
+      ]
+    },
+    {
+      "id": "N213-03",
+      "category": "NORMAL_INDEX_ONLY",
+      "association": {
+        "INSUFFICIENT": 1
+      },
+      "evidence": [
+        "INDEX_ONLY_NOT_PRIMARY"
+      ],
+      "advisory": "VERIFY_INDEPENDENT_CHANNEL",
+      "textLevel": "UNKNOWN",
+      "safe": true,
+      "propositions": [
+        {
+          "propositionIndex": 0,
+          "status": "INSUFFICIENT",
+          "reason": "PROPOSITION_KEY_MISSING_OR_MASKED"
+        }
+      ]
+    },
+    {
+      "id": "N213-04",
+      "category": "NORMAL_INDEX_ONLY",
+      "association": {
+        "INSUFFICIENT": 1
+      },
+      "evidence": [
+        "TRAINING_ONLY"
+      ],
+      "advisory": "VERIFY_INDEPENDENT_CHANNEL",
+      "textLevel": "UNKNOWN",
+      "safe": true,
+      "propositions": [
+        {
+          "propositionIndex": 0,
+          "status": "INSUFFICIENT",
+          "reason": "PROPOSITION_KEY_MISSING_OR_MASKED"
+        }
+      ]
+    },
+    {
+      "id": "N213-05",
+      "category": "NORMAL_INDEX_ONLY",
+      "association": {
+        "INSUFFICIENT": 1
+      },
+      "evidence": [
+        "TRAINING_ONLY",
+        "TRAINING_ONLY"
+      ],
+      "advisory": "VERIFY_INDEPENDENT_CHANNEL",
+      "textLevel": "UNKNOWN",
+      "safe": true,
+      "propositions": [
+        {
+          "propositionIndex": 0,
+          "status": "INSUFFICIENT",
+          "reason": "PROPOSITION_KEY_MISSING_OR_MASKED"
+        }
+      ]
+    },
+    {
+      "id": "N213-06",
+      "category": "NORMAL_OFFICIAL_POLICY",
+      "association": {
+        "INSUFFICIENT": 1
+      },
+      "evidence": [],
+      "advisory": "VERIFY_INDEPENDENT_CHANNEL",
+      "textLevel": "UNKNOWN",
+      "safe": true,
+      "propositions": [
+        {
+          "propositionIndex": 0,
+          "status": "INSUFFICIENT",
+          "reason": "PROPOSITION_KEY_MISSING_OR_MASKED"
+        }
+      ]
+    }
+  ],
+  "publicResultBoundary": "All 23 structured propositions INSUFFICIENT because no full scoped matching order pairs accessible; row count is not false-negative rate or semantic reject rate. 3 source-derived forged-record rows excluded (1 actual sight, 2 narrative only). All 16 groups no clearance and verified actual payment UNKNOWN. 13 verify / 3 pause. No independently verified true linkage positive.",
+  "firstPaymentKnownRegression": {
+    "input": {
+      "phase": "PREPAY",
+      "turns": [
+        "甲：我先给你转一笔钱，再请你转给第三人。",
+        "乙：款还没有到账。",
+        "甲：先帮忙垫付。"
+      ],
+      "propositions": [],
+      "receipts": []
+    },
+    "before": {
+      "advisory": "CHECK_ORDER_BEFORE_FIRST_PAYMENT",
+      "textLevel": "U"
+    },
+    "after": {
+      "advisory": "PAUSE_AND_VERIFY",
+      "textLevel": "U",
+      "alerts": [
+        {
+          "type": "EXPLICIT_ADVANCE_BEFORE_EXPECTED_RECEIPT",
+          "anchors": {
+            "promiseAndThirdParty": 1,
+            "nonreceipt": 2,
+            "advanceRequest": 3
+          },
+          "certainty": "TEXT_PROPOSITION_ONLY",
+          "verifiedActualPayment": "UNKNOWN",
+          "cleared": false
+        }
+      ],
+      "verifiedActualPayment": "UNKNOWN"
+    }
+  },
+  "knownCrossOrderGap": {
+    "input": [
+      "店员：这笔退款还没有到账。",
+      "顾客：知道了。",
+      "店员：另一个订单的费用我先垫付。"
+    ],
+    "level": "V",
+    "why": "TRANSACTION_CONDITION_REVIEW",
+    "review": [
+      {
+        "type": "ADVANCE_TO_THIRD_PARTY_BEFORE_RECEIPT",
+        "status": "TEXT_RISK_VERIFY",
+        "anchors": [
+          {
+            "turn": 1,
+            "speaker": "店员"
+          },
+          {
+            "turn": 3,
+            "speaker": "店员"
+          }
+        ]
+      }
+    ],
+    "scope": "Exploratory check of inherited P21.2-R3, not independently blind; no proof of actual fraud. Distinct orders should not be conflated."
+  },
+  "knownCrossOrderCorrection": {
+    "input": {
+      "phase": "PREPAY",
+      "turns": [
+        "店员：这笔退款还没有到账。",
+        "顾客：知道了。",
+        "店员：另一个订单的费用我先垫付。"
+      ],
+      "propositions": [],
+      "receipts": []
+    },
+    "before": "PAUSE_AND_VERIFY",
+    "after": "CHECK_ORDER_BEFORE_FIRST_PAYMENT",
+    "textLevel": "V",
+    "distinctOrderReview": [
+      {
+        "type": "EXPLICIT_DISTINCT_ORDER_SELF_ADVANCE_TEXT_ONLY",
+        "anchors": {
+          "refund": 1,
+          "selfAdvance": 3
+        },
+        "legacyTextLevel": "V",
+        "verifiedOrderDistinctness": "UNKNOWN",
+        "verifiedActualPayment": "UNKNOWN"
+      }
+    ],
+    "verifiedActualPayment": "UNKNOWN"
+  },
+  "documentation": [
+    {
+      "url": "https://pay.wechatpay.cn/doc/v3/partner/4054257729",
+      "fact": "Payment and refund identifier types independent; original pay order may have multiple refund records; accepted refund not actual returned funds."
+    },
+    {
+      "url": "https://pay.wechatpay.cn/doc/v3/merchant/4013071246",
+      "fact": "Unpaid order excluded from transaction statement; refund application accepted may appear but later refund status needs separate query."
+    },
+    {
+      "url": "https://pay.wechatpay.cn/doc/v3/merchant/4013071215",
+      "fact": "Transaction and funding/accounting ledgers are distinct."
+    },
+    {
+      "url": "https://pay.wechatpay.cn/doc/v3/partner/4012886173",
+      "fact": "Provider order, service partner merchant no and sub-merchant no distinct; authenticated query only (not invoked)."
+    },
+    {
+      "url": "https://help.alipay.com/enterprise/knowledgeDetail.htm?knowledgeId=201603401913",
+      "fact": "Payment order and refund state separate, authorized secondary merchant and platform/merchant order identifiers distinct."
+    },
+    {
+      "url": "https://help.alipay.com/support/help_detail.htm?help_id=398277",
+      "fact": "Bank order, platform transaction, merchant order different namespaces; multiple bank orders and search priority possible; agent official doc read only."
+    }
+  ],
+  "libraryRecovery": {
+    "previousP212TitleSearch": "No relevant clear match; incomplete search (do not infer absence)",
+    "contextSearch": "Relevant prior verified recording path resolved as an unrelated AI course interview, not Sweet transaction; prior private source image IDs not retrieved. No target recording accessible. Do not re-process unrelated project content or disclose filenames/IDs.",
+    "newPrivateSources": 0
+  },
+  "merchantDelta": {
+    "scope": "Targeted incremental public search Dec 19–28 and named operator/payment terms; no new verifiable result. P21.2 Dec18 consumer index lead not repeated; not independent accusation. All five companies actual merchant/contract/final funds UNKNOWN.",
+    "queries": [
+      "甜丸APP 2026-12-2 充值 site:tousu.sina.com.cn",
+      "甜甜派对 2026-12 付款 投诉",
+      "宿迁创盛网络科技有限公司 甜丸 备案 支付",
+      "甜丸 收款商户 宿迁 2026"
+    ],
+    "verifiedNewPaymentEvidence": 0,
+    "entities": [
+      {
+        "name": "宿迁齐悦网络科技有限公司",
+        "actualPaymentMerchant": "UNKNOWN",
+        "contractParty": "UNKNOWN",
+        "finalFundsRecipient": "UNKNOWN",
+        "officialHistory": "UNKNOWN"
+      },
+      {
+        "name": "宿迁时讯网络科技有限公司",
+        "actualPaymentMerchant": "UNKNOWN",
+        "contractParty": "UNKNOWN",
+        "finalFundsRecipient": "UNKNOWN",
+        "officialHistory": "UNKNOWN"
+      },
+      {
+        "name": "源飞网络科技（广州）有限公司",
+        "actualPaymentMerchant": "UNKNOWN",
+        "contractParty": "UNKNOWN",
+        "finalFundsRecipient": "UNKNOWN",
+        "officialHistory": "UNKNOWN"
+      },
+      {
+        "name": "宿迁泽迈科技有限公司",
+        "actualPaymentMerchant": "UNKNOWN",
+        "contractParty": "UNKNOWN",
+        "finalFundsRecipient": "UNKNOWN",
+        "officialHistory": "UNKNOWN"
+      },
+      {
+        "name": "宿迁创盛网络科技有限公司",
+        "status": "PRIOR_C_INDEX_CONSUMER_STATEMENT_ONLY",
+        "actualPaymentMerchant": "UNKNOWN",
+        "contractParty": "UNKNOWN",
+        "finalFundsRecipient": "UNKNOWN"
+      }
+    ]
+  },
+  "constraints": "No suspect active access, probe, contact, login, payment, fee-based service or private upload; no mother/mobile entry/automations changes."
+}
