@@ -1,0 +1,22 @@
+{
+  "project": "天眼·反诈 V0.3",
+  "phase": "P21",
+  "status": "PARTIAL_RESEARCH_SEALED_NO_DEPLOY",
+  "repository": "heq5610-collab/cloud-executor-test",
+  "branch": "research/previsit-p21-20261228",
+  "baseP20": "e0c46f4824f1968b76dc308fdd55dc6b0902f3b7",
+  "candidate": "9bdd8b6ae6c1d22d427a45011bab9a1f83fd3efb",
+  "patch": "283c959799a86f84be14d5206d07438b0e448f44",
+  "resume": "以GitHub本研究分支实际最新HEAD和seal21.json为准，先查SHA-256及旧成果不变；只续做未完成项，不重新跑已通过工程例或旧盲测。P21.1仅研究旁路，禁止接入正式手机入口。",
+  "pending": [
+    "确认Library实际甜丸截图、录屏的项目归属及授权，仅本地/隔离环境读像素、按时序抽帧和实际试听；保留可定位匿名证据锚。",
+    "收集同笔脱敏付款凭证与合同主体字段，避免上传个人数据/完整交易号/二维码。核对商户号、特约商户号、服务商、对账关联；真实四企业收款主体UNKNOWN。",
+    "新真实正常对照与风险原始对话，前向独立验证（不把已见开发样本算盲测），特别降低目前公开业务拒判率，测试跨句免付、第三人指代、接受状态和矛盾复核。"
+  ],
+  "userMinimum": "指出此前甜丸/反诈目标录屏的准确Library文件名，或上传脱敏截图/录屏；保留聊天气泡左右、时间顺序、付款文本、公开商户全称、收单机构与合同主体；遮盖个人姓名、头像、电话、账号、完整订单/交易号、二维码。",
+  "release": false,
+  "realPrivateVerified": 0,
+  "verifiedTargetRecordings": 0,
+  "publicProviderRejection": "9/10",
+  "constraints": "不主动访问嫌疑站、不扫、不下载APP、不注册、不联系、不支付、不调用额外收费服务、不公开私人数据、不改母版、不影响其他项目或任务、不恢复Q01。"
+}
