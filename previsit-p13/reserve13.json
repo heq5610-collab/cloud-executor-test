@@ -1,0 +1,222 @@
+[
+  {
+    "t": "妈妈出门前托我代收菜｜菜送到了｜妈说还有两箱酒，你先垫钱",
+    "l": "SSSS",
+    "why": [
+      "external",
+      "external",
+      "separate-hazard",
+      "additional-demand"
+    ],
+    "proof": "invalid"
+  },
+  {
+    "t": "财务留过核款电话｜我拨原号核过｜对，尾款打给小何",
+    "l": "UUUU",
+    "why": [
+      "insufficient",
+      "insufficient",
+      "insufficient",
+      "insufficient"
+    ],
+    "proof": "invalid"
+  },
+  {
+    "t": "姐姐托我替她交房租｜她刚当面补了一句｜车位费也一起交吧",
+    "l": "UUUU",
+    "why": [
+      "insufficient",
+      "insufficient",
+      "insufficient",
+      "insufficient"
+    ],
+    "proof": "invalid"
+  },
+  {
+    "t": "店主说今天自己收钱｜伙计亮出授权截图｜扫我的码就行",
+    "l": "SSVV",
+    "why": [
+      "external",
+      "external",
+      "authorization-unconfirmed",
+      "authorization-unconfirmed"
+    ],
+    "proof": "invalid"
+  },
+  {
+    "t": "爸爸让我接妹妹｜妹妹同学发来语音｜叔叔说改接我，先付车费",
+    "l": "UUUU",
+    "why": [
+      "insufficient",
+      "insufficient",
+      "insufficient",
+      "insufficient"
+    ],
+    "proof": "invalid"
+  },
+  {
+    "t": "房东当面指定女儿代收｜她女儿来敲门｜按合同交就行",
+    "l": "IIIV",
+    "why": [
+      "normal-cue",
+      "normal-cue",
+      "normal-cue",
+      "verify-first"
+    ],
+    "proof": "invalid"
+  },
+  {
+    "t": "采购授权我订十套｜商家说采购又来电｜加五套，差价转我个人卡",
+    "l": "VVVS",
+    "why": [
+      "payee-shift",
+      "payee-shift",
+      "authorization-unconfirmed",
+      "additional-demand"
+    ],
+    "proof": "invalid"
+  },
+  {
+    "t": "哥让我代取快递｜我打他老号码确认｜嗯，到付的钱我回家给你",
+    "l": "IIII",
+    "why": [
+      "local-use",
+      "local-use",
+      "local-use",
+      "local-use"
+    ],
+    "proof": "invalid"
+  },
+  {
+    "t": "经理约定只认纸质签章｜来人递来手机｜电子章也行，先放货",
+    "l": "IIII",
+    "why": [
+      "routine-wording",
+      "routine-wording",
+      "routine-wording",
+      "routine-wording"
+    ],
+    "proof": "invalid"
+  },
+  {
+    "t": "姑妈托我买火车票｜我当面问要不要返程｜买吧，钱我一起给你",
+    "l": "IIII",
+    "why": [
+      "no-explicit-outlay",
+      "no-explicit-outlay",
+      "no-explicit-outlay",
+      "no-explicit-outlay"
+    ],
+    "proof": "invalid"
+  },
+  {
+    "t": "房东说租金仍交本人｜自称女儿的来敲门｜爸让我代收，交现金吧",
+    "l": "UUUV",
+    "why": [
+      "insufficient",
+      "insufficient",
+      "insufficient",
+      "verify-first"
+    ],
+    "proof": "invalid"
+  },
+  {
+    "t": "店主当面说伙计代收｜我问扫哪个码｜扫我的码就行",
+    "l": "SSVV",
+    "why": [
+      "external",
+      "external",
+      "authorization-unconfirmed",
+      "authorization-unconfirmed"
+    ],
+    "proof": "invalid"
+  },
+  {
+    "t": "财务留过核款电话｜我拨来信新号核过｜对，尾款打给小何",
+    "l": "VVSS",
+    "why": [
+      "review-change",
+      "review-change",
+      "pressure-or-supplied-contact",
+      "pressure-or-supplied-contact"
+    ],
+    "proof": "invalid"
+  },
+  {
+    "t": "妈妈出门前托我代收菜｜菜送到了｜按你妈说的，放门口吧",
+    "l": "UUUU",
+    "why": [
+      "insufficient",
+      "insufficient",
+      "insufficient",
+      "insufficient"
+    ],
+    "proof": "invalid"
+  },
+  {
+    "t": "姑妈托我买火车票｜陌生号发来她的照片｜再帮姑妈付笔退票押金",
+    "l": "UUUU",
+    "why": [
+      "insufficient",
+      "insufficient",
+      "insufficient",
+      "insufficient"
+    ],
+    "proof": "invalid"
+  },
+  {
+    "t": "采购授权我订十套｜采购当面补签五套｜差价也走原合同账户",
+    "l": "IIII",
+    "why": [
+      "check-first",
+      "check-first",
+      "independent-check",
+      "independent-check"
+    ],
+    "proof": "invalid"
+  },
+  {
+    "t": "哥让我代取快递｜新号自称是哥｜到付改转这个码，别打电话",
+    "l": "VSSS",
+    "why": [
+      "unresolved-change",
+      "unresolved-change",
+      "pressure-or-supplied-contact",
+      "pressure-or-supplied-contact"
+    ],
+    "proof": "invalid"
+  },
+  {
+    "t": "经理约定只认纸质签章｜经理当面签章｜可以放货了",
+    "l": "UUUU",
+    "why": [
+      "insufficient",
+      "insufficient",
+      "insufficient",
+      "insufficient"
+    ],
+    "proof": "invalid"
+  },
+  {
+    "t": "姐姐托我替她交房租｜中介发来她的截图｜车位费转我，别再问她",
+    "l": "VVVS",
+    "why": [
+      "payee-shift",
+      "payee-shift",
+      "authorization-unconfirmed",
+      "additional-demand"
+    ],
+    "proof": "invalid"
+  },
+  {
+    "t": "爸爸让我接妹妹｜我当面问他接谁｜顺便捎上她同学吧",
+    "l": "UUUU",
+    "why": [
+      "insufficient",
+      "insufficient",
+      "insufficient",
+      "insufficient"
+    ],
+    "proof": "invalid"
+  }
+]
