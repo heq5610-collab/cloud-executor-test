@@ -1,0 +1,17 @@
+{
+  "project": "天眼·反诈 V0.3",
+  "asOf": "2026-12-28",
+  "version": "P19",
+  "repository": "heq5610-collab/cloud-executor-test",
+  "branch": "research/previsit-p19-20261228",
+  "base": "dd6cde80e513ce86e092bd1f7722b5af919a6ad2",
+  "status": "RESEARCH_ONLY_DOUBLE_DROP_FAILED",
+  "restore": [
+    "先搜索最新previsit-p分支，禁止凭对话猜测进度。按尖端提交号读取seal19.json，核对载荷路径及UTF-8 SHA-256。",
+    "读 REPORT19.md、protocol19.json、protocol191.json、audit19.json 和 evidence19.json。A/B/C的标签已知，永久只作回归，不再计为盲测。",
+    "保留dev172主线研究对照和P18.1。P19与P19.1均未双降，dev192仅工程实验。不得推广到手机。"
+  ],
+  "open": "优先验证否定对象和条件的跨句绑定、无标点转写、不同场景下工作联络与私人联系的区分。增加正常误判S的约束与S/V等级单独统计。需全新盲测，一次冻结后不改题。经授权且去敏的真实付款前数据另立真实组。",
+  "evidence": "优先找官方历史APP备案记录与当期用户协议，核实甜丸与甜甜派对隐私政策主机共用是否仅是服务商或模板。无需打开该主机。只有同单支付商户与订单绑定才可确认收款方。三家关系、代收、变更、实际入账与官方定性仍未知。",
+  "bounds": "只用公开免费被动渠道，不访问嫌疑网站，不联系、不下载安装、不付费。独立分支，母版和手机入口不改。"
+}
