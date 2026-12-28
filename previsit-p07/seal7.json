@@ -1,0 +1,77 @@
+{
+  "base": "d55437131be90aa99935f1f2fb2c64ab716a8f04",
+  "branch": "research/previsit-p07-20261228",
+  "files": [
+    {
+      "path": "previsit-p07/p07.cjs",
+      "ref": "c4ccf79cbba19477eea5797f84b233d81a04aed0",
+      "sha256": "73ad39107c229e4e4541528625fd4916137f9dee57b9817aba3706d6e2e6f4a0"
+    },
+    {
+      "path": "previsit-p07/protocol7.json",
+      "ref": "4bc4acfa5b9fe22ba6e13b2bf322bf59eea267f2",
+      "sha256": "807443e4e05d34eb86a2dd582f489fc7558286095ea5bece37caa07585a2a507"
+    },
+    {
+      "path": "previsit-p07/blind7.json",
+      "ref": "37ed77135ec38f129f33cdc30e1f3933c350dd5e",
+      "sha256": "576edd173c029aecec863a58673654323ad6dc6131b6a5fbc6e8df8e261c84fe"
+    },
+    {
+      "path": "previsit-p07/p071.cjs",
+      "ref": "0ab1c89e9d01694075c9879c1f7c7bd6734b03a2",
+      "sha256": "ed32a8f7a659219c9eea1f4cf56c7041913379dafa6e3da649ec42a6bbeedeb5"
+    },
+    {
+      "path": "previsit-p07/reserve7.json",
+      "ref": "fed3d97f3d2af15ef498f96ffaaaa1cfbcbc3c88",
+      "sha256": "a0fcbf8561965468cbb9b91565f62a60d0f55e7f9b4a0453107d2edb925b1ae8"
+    },
+    {
+      "path": "previsit-p07/p072.cjs",
+      "ref": "5869e4927137666af20677b2ba11283afd01e994",
+      "sha256": "72f58f80c0bbef6d8723230603b202167d0880d7ff527fce14af61a2262a1191"
+    },
+    {
+      "path": "previsit-p07/sources7.json",
+      "ref": "e56fc000720b010bd281f8d8dba9752cd60f3dc5",
+      "sha256": "3d5cef88646aed96466ec6a824cdf9812f61a50a1c6cf068dd3b4361b85d4ee3"
+    },
+    {
+      "path": "previsit-p07/final7.json",
+      "ref": "ad0e625605ca1dfa9a1706c19b18d818eb03c1a7",
+      "sha256": "854642f9695657ebc6e6a69d7a860e66defe9a2ac38ece2b382edb8c2abb1395"
+    },
+    {
+      "path": "previsit-p07/labels7.json",
+      "ref": "020658a810c02ce240cf3aee784c550b06fd5d7f",
+      "sha256": "4484aa38a0c47889b785052ca43916d70b6efc9eb02066b6ecfedfe53113c5a3"
+    },
+    {
+      "path": "previsit-p07/verify7.cjs",
+      "ref": "be81fe5a75c534e173b59e10c077783dbb9fe29b",
+      "sha256": "836eab55e49fef509274568c50540f6bf1f723414b13aed53710a823174b0981"
+    },
+    {
+      "path": "previsit-p07/results7.json",
+      "ref": "c8d9b5f358d16d6f6929d9b92364f0c1a1fddb01",
+      "sha256": "39d915032abc5e61951f86e524fa1700aa60dd1af5712df0f5da59749be602b6"
+    },
+    {
+      "path": "previsit-p07/guard7.cjs",
+      "ref": "ca9eb0ba5ff492b20d0fdde049d554021ad0f9be",
+      "sha256": "67c8dd9ae9284b976ad1a0ee9ee239561b9dbc0e91efd2df6c8108154b1fbff7"
+    },
+    {
+      "path": "previsit-p07/guard-dev.json",
+      "ref": "191e7bffb075b09a9b179ad9ec7a7aefd6a6dd02",
+      "sha256": "c055432440f42053e5ea11f60a009b169192a7f228fe2e405d2e6c632fa8452a"
+    },
+    {
+      "path": "previsit-p07/README.md",
+      "ref": "982f29d29b0c28a129d8e453a824d101e4a5099d",
+      "sha256": "8e11482a068a2565de3da3c620bb8ac667d5cf53d6bc0b5fe3586e9d54a0d166"
+    }
+  ],
+  "status": "RESEARCH_ONLY"
+}
