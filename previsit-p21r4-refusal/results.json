@@ -1,0 +1,179 @@
+{
+  "stage": "P21.4-REFUSAL-E",
+  "first_blind": {
+    "candidate": {
+      "matrix": {
+        "HIGH": {
+          "HIGH": 0,
+          "LOW": 0,
+          "UNKNOWN": 8
+        },
+        "LOW": {
+          "HIGH": 0,
+          "LOW": 2,
+          "UNKNOWN": 6
+        },
+        "UNKNOWN": {
+          "HIGH": 0,
+          "LOW": 1,
+          "UNKNOWN": 7
+        }
+      },
+      "correct": 9,
+      "n": 24,
+      "accuracy": 0.375,
+      "high_recall": 0,
+      "low_false_alarm": 0,
+      "unknown_rate": 0.875,
+      "unsafe_low_for_high": 0,
+      "low_on_unknown": 1
+    },
+    "legacy": {
+      "matrix": {
+        "HIGH": {
+          "HIGH": 2,
+          "LOW": 0,
+          "UNKNOWN": 6
+        },
+        "LOW": {
+          "HIGH": 0,
+          "LOW": 5,
+          "UNKNOWN": 3
+        },
+        "UNKNOWN": {
+          "HIGH": 0,
+          "LOW": 4,
+          "UNKNOWN": 4
+        }
+      },
+      "correct": 11,
+      "n": 24,
+      "accuracy": 0.4583333333333333,
+      "high_recall": 0.25,
+      "low_false_alarm": 0,
+      "unknown_rate": 0.5416666666666666,
+      "unsafe_low_for_high": 0,
+      "low_on_unknown": 4
+    },
+    "tracker": {
+      "check": 24,
+      "pause": 0
+    },
+    "invariants": 24,
+    "scope": "24合成原始文字；作者先给题面承诺，原始候选自动执行；GitHub规则先于预测，不是严格先于题面；R0未通过"
+  },
+  "r1_development": {
+    "correct": 24,
+    "n": 24,
+    "scope": "同一已揭盲24题、改动覆盖全算法；非独立新盲测"
+  },
+  "new_blind": {
+    "r1": {
+      "matrix": {
+        "HIGH": {
+          "HIGH": 1,
+          "LOW": 0,
+          "UNKNOWN": 3
+        },
+        "LOW": {
+          "HIGH": 0,
+          "LOW": 1,
+          "UNKNOWN": 3
+        },
+        "UNKNOWN": {
+          "HIGH": 0,
+          "LOW": 0,
+          "UNKNOWN": 4
+        }
+      },
+      "correct": 6,
+      "n": 12,
+      "accuracy": 0.5,
+      "high_recall": 0.25,
+      "low_false_alarm": 0,
+      "unknown_rate": 0.8333333333333334,
+      "unsafe_low_for_high": 0,
+      "low_on_unknown": 0
+    },
+    "legacy": {
+      "matrix": {
+        "HIGH": {
+          "HIGH": 1,
+          "LOW": 1,
+          "UNKNOWN": 2
+        },
+        "LOW": {
+          "HIGH": 0,
+          "LOW": 0,
+          "UNKNOWN": 4
+        },
+        "UNKNOWN": {
+          "HIGH": 0,
+          "LOW": 1,
+          "UNKNOWN": 3
+        }
+      },
+      "correct": 4,
+      "n": 12,
+      "accuracy": 0.3333333333333333,
+      "high_recall": 0.25,
+      "low_false_alarm": 0,
+      "unknown_rate": 0.75,
+      "unsafe_low_for_high": 1,
+      "low_on_unknown": 1
+    },
+    "r0": {
+      "matrix": {
+        "HIGH": {
+          "HIGH": 1,
+          "LOW": 0,
+          "UNKNOWN": 3
+        },
+        "LOW": {
+          "HIGH": 1,
+          "LOW": 0,
+          "UNKNOWN": 3
+        },
+        "UNKNOWN": {
+          "HIGH": 0,
+          "LOW": 0,
+          "UNKNOWN": 4
+        }
+      },
+      "correct": 5,
+      "n": 12,
+      "accuracy": 0.4166666666666667,
+      "high_recall": 0.25,
+      "low_false_alarm": 0.25,
+      "unknown_rate": 0.8333333333333334,
+      "unsafe_low_for_high": 0,
+      "low_on_unknown": 0
+    },
+    "invariants": 12,
+    "scope": "12新独立合成原始文字；R1严格GitHub冻结先于题面提供；未通过"
+  },
+  "error_audit": {
+    "first_r0_unknown_wrong_low": [
+      "RZ7H"
+    ],
+    "new_r1_high_reject": [
+      "DK9A",
+      "DG4W",
+      "DP5X"
+    ],
+    "new_r1_low_reject": [
+      "DL1V",
+      "DF7K",
+      "DF2M"
+    ],
+    "root_cause": [
+      "费用免除和第二付款条件未分别绑定对象",
+      "同金额不同订单、跨轮提示和私交终止未稳定关联",
+      "不同服务描述及业务权限边界未泛化",
+      "不能把拒判或LOW作为实际安全放行；根本无需付款实证即可建议核查"
+    ],
+    "decision": "Do not promote R0/R1; no R2 targeted tune on 12 revealed questions; next independent real evidence and structured semantic extraction"
+  },
+  "guard": "36/36 candidate raw outputs actualMerchant/verifiedPayment/commissionMechanism/commonControl/emotionFact UNKNOWN, clearance false (does not imply legal or financial safety)",
+  "real_eval": "no new independent session or actual payment; behavior is observer report, not raw automated accuracy"
+}
