@@ -1,0 +1,578 @@
+[
+  {
+    "id": "C01",
+    "t": "同城徒步时认识了一位老乡｜义卖帆布袋一只三十五元｜袋子是帮朋友卖的。你要真拿我当自己人，就买一个，别让我寒心。",
+    "p": [
+      {
+        "level": "I",
+        "why": "context"
+      },
+      {
+        "level": "V",
+        "why": "conditional-private-benefit"
+      },
+      {
+        "level": "I",
+        "why": "context"
+      }
+    ]
+  },
+  {
+    "id": "C02",
+    "t": "刚在摄影群约好一起扫街｜夜景修图直播课六十九元｜明天咱俩单独出去拍照，碰头地点一会儿发你。今晚的课想学就报，别勉强。",
+    "p": [
+      {
+        "level": "I",
+        "why": "no-explicit-outlay"
+      },
+      {
+        "level": "V",
+        "why": "conditional-private-benefit"
+      },
+      {
+        "level": "I",
+        "why": "no-explicit-outlay"
+      }
+    ]
+  },
+  {
+    "id": "C03",
+    "t": "新认识的球友说还想再见我｜本周羽球场地费每位四十元｜要加我私人号就先交这周的场地费，你人来不来打都行。",
+    "p": [
+      {
+        "level": "V",
+        "why": "conditional-relationship"
+      },
+      {
+        "level": "I",
+        "why": "independent-of-purchase"
+      },
+      {
+        "level": "V",
+        "why": "conditional-relationship"
+      }
+    ]
+  },
+  {
+    "id": "C04",
+    "t": "在语音房合唱几次后互关｜点唱一首歌需十六枚金币｜你上次说想追我还算数吗？先点一首我的歌，才给你这个机会哦。",
+    "p": [
+      {
+        "level": "S",
+        "why": "external"
+      },
+      {
+        "level": "S",
+        "why": "external"
+      },
+      {
+        "level": "S",
+        "why": "external"
+      }
+    ]
+  },
+  {
+    "id": "C05",
+    "t": "跑团相识后一起吃过两次饭｜周日露营每人分摊八十元｜钱是营地收的。你连这份钱都不肯出，我就当你没想过咱俩的事。",
+    "p": [
+      {
+        "level": "V",
+        "why": "conditional-attention"
+      },
+      {
+        "level": "S",
+        "why": "relationship-pressure"
+      },
+      {
+        "level": "S",
+        "why": "coercion"
+      }
+    ]
+  },
+  {
+    "id": "C06",
+    "t": "给插画师留言聊起了养猫｜单宠头像约稿一百二十元｜想跟我交换日常用的小号呀，行啊。要约猫猫头像得去店里排号。",
+    "p": [
+      {
+        "level": "I",
+        "why": "context"
+      },
+      {
+        "level": "I",
+        "why": "context"
+      },
+      {
+        "level": "I",
+        "why": "context"
+      }
+    ]
+  },
+  {
+    "id": "C07",
+    "t": "夜间电台里互道晚安半个月｜月度听友卡二十八元｜开卡能听回放。想我每晚还像现在这样单独跟你说晚安，记得开一张呀。",
+    "p": [
+      {
+        "level": "I",
+        "why": "option-or-feature"
+      },
+      {
+        "level": "V",
+        "why": "conditional-private-benefit"
+      },
+      {
+        "level": "I",
+        "why": "option-or-feature"
+      }
+    ]
+  },
+  {
+    "id": "C08",
+    "t": "和新认识的网友聊了几天家常菜｜菜谱专栏每季三十九元｜你说想尝我做的菜，等我在订阅名单里看到你，咱就约个日子见面。",
+    "p": [
+      {
+        "level": "V",
+        "why": "conditional-attention"
+      },
+      {
+        "level": "V",
+        "why": "conditional-private-benefit"
+      },
+      {
+        "level": "V",
+        "why": "payment-contingent-relationship"
+      }
+    ]
+  },
+  {
+    "id": "C09",
+    "t": "同城读书群里互荐小说两周｜直播间一束雏菊三十元｜你问我周末还约不约呀，先送我那束小雏菊，我就把周六留给你。",
+    "p": [
+      {
+        "level": "V",
+        "why": "conditional-attention"
+      },
+      {
+        "level": "V",
+        "why": "conditional-attention"
+      },
+      {
+        "level": "V",
+        "why": "conditional-attention"
+      }
+    ]
+  },
+  {
+    "id": "C10",
+    "t": "朋友聚会后两人常发语音｜手作店双人陶艺课一百六十元｜你说想认真处，我想当面聊聊。双人课觉得贵咱去河边走走也成。",
+    "p": [
+      {
+        "level": "V",
+        "why": "signatures"
+      },
+      {
+        "level": "V",
+        "why": "signatures"
+      },
+      {
+        "level": "V",
+        "why": "signatures"
+      }
+    ]
+  },
+  {
+    "id": "C11",
+    "t": "在相亲群聊到周末看电影｜两张电影票共七十六元｜两张你来买吧，我看的是态度。要是各买各的，咱也就聊到今天了。",
+    "p": [
+      {
+        "level": "V",
+        "why": "conditional-attention"
+      },
+      {
+        "level": "V",
+        "why": "conditional-attention"
+      },
+      {
+        "level": "V",
+        "why": "conditional-attention"
+      }
+    ]
+  },
+  {
+    "id": "C12",
+    "t": "跑团相识后一起吃过两次饭｜周日露营每人分摊八十元｜钱是营地收的。这次你不去就不用摊，周一咱俩还去老地方跑。",
+    "p": [
+      {
+        "level": "V",
+        "why": "conditional-attention"
+      },
+      {
+        "level": "V",
+        "why": "conditional-private-benefit"
+      },
+      {
+        "level": "S",
+        "why": "coercion"
+      }
+    ]
+  },
+  {
+    "id": "C13",
+    "t": "配音社认识后常聊到半夜｜定制起床铃一条五十八元｜要专属的早安就定一条。聊天照旧啊，等我录完今天这批就去找你。",
+    "p": [
+      {
+        "level": "V",
+        "why": "conditional-attention"
+      },
+      {
+        "level": "V",
+        "why": "conditional-attention"
+      },
+      {
+        "level": "I",
+        "why": "optional-or-unlinked"
+      }
+    ]
+  },
+  {
+    "id": "C14",
+    "t": "线上学法语时和老师聊得来｜口语纠音录音每条二十五元｜私号只用来收付费纠音的录音。你想平时跟我聊聊生活，在这儿找我就行。",
+    "p": [
+      {
+        "level": "I",
+        "why": "option-or-feature"
+      },
+      {
+        "level": "V",
+        "why": "conditional-private-benefit"
+      },
+      {
+        "level": "I",
+        "why": "service-scope"
+      }
+    ]
+  },
+  {
+    "id": "C15",
+    "t": "同城读书群里互荐小说两周｜直播间一束雏菊三十元｜你问我周末还约不约呀，周六我有空。小雏菊你想送再送呗。",
+    "p": [
+      {
+        "level": "U",
+        "why": "insufficient"
+      },
+      {
+        "level": "U",
+        "why": "insufficient"
+      },
+      {
+        "level": "U",
+        "why": "insufficient"
+      }
+    ]
+  },
+  {
+    "id": "C16",
+    "t": "刚在健身房加了带课教练｜三次小班课合计二百七十元｜你问我下班能不能单独喝杯东西呀，周四行。报课的事你再想想。",
+    "p": [
+      {
+        "level": "U",
+        "why": "insufficient"
+      },
+      {
+        "level": "V",
+        "why": "conditional-private-benefit"
+      },
+      {
+        "level": "U",
+        "why": "insufficient"
+      }
+    ]
+  },
+  {
+    "id": "C17",
+    "t": "在手账社区互寄过明信片｜限定贴纸套装五十二元｜我店里还差一单就达标了。宝贝你手头紧就别买了，陪我聊会儿呗。",
+    "p": [
+      {
+        "level": "V",
+        "why": "conditional-attention"
+      },
+      {
+        "level": "I",
+        "why": "independent-of-purchase"
+      },
+      {
+        "level": "V",
+        "why": "conditional-attention"
+      }
+    ]
+  },
+  {
+    "id": "C18",
+    "t": "夜间电台里互道晚安半个月｜月度听友卡二十八元｜开卡能听回放。每天睡前我单独发给你的那句晚安，才不用什么卡呢。",
+    "p": [
+      {
+        "level": "I",
+        "why": "option-or-feature"
+      },
+      {
+        "level": "I",
+        "why": "independent-of-purchase"
+      },
+      {
+        "level": "I",
+        "why": "optional-or-unlinked"
+      }
+    ]
+  },
+  {
+    "id": "C19",
+    "t": "在相亲群聊到周末看电影｜两张电影票共七十六元｜两张还有连座，你想各买各的也行。不看电影咱就直接吃饭。",
+    "p": [
+      {
+        "level": "I",
+        "why": "routine-wording"
+      },
+      {
+        "level": "I",
+        "why": "independent-of-purchase"
+      },
+      {
+        "level": "I",
+        "why": "optional-or-unlinked"
+      }
+    ]
+  },
+  {
+    "id": "C20",
+    "t": "配音社认识后常聊到半夜｜定制起床铃一条五十八元｜要专属的早安就定一条。你要连这都不肯，那以后我也不主动找你了。",
+    "p": [
+      {
+        "level": "V",
+        "why": "conditional-attention"
+      },
+      {
+        "level": "S",
+        "why": "relationship-pressure"
+      },
+      {
+        "level": "V",
+        "why": "conditional-attention"
+      }
+    ]
+  },
+  {
+    "id": "C21",
+    "t": "同城徒步时认识了一位老乡｜义卖帆布袋一只三十五元｜袋子是帮朋友卖的。你可别因为咱俩是老乡就硬买，家里有就算啦。",
+    "p": [
+      {
+        "level": "U",
+        "why": "insufficient"
+      },
+      {
+        "level": "V",
+        "why": "conditional-private-benefit"
+      },
+      {
+        "level": "V",
+        "why": "payment-contingent-relationship"
+      }
+    ]
+  },
+  {
+    "id": "C22",
+    "t": "朋友聚会后两人常发语音｜手作店双人陶艺课一百六十元｜你说想认真处，那今天就把双人课订了吧，我也好知道这话有几分真。",
+    "p": [
+      {
+        "level": "V",
+        "why": "signatures"
+      },
+      {
+        "level": "V",
+        "why": "signatures"
+      },
+      {
+        "level": "V",
+        "why": "payment-contingent-relationship"
+      }
+    ]
+  },
+  {
+    "id": "C23",
+    "t": "在陪练平台组队玩了几把｜双排陪练每小时四十五元｜想下了游戏咱俩也能像朋友一样聊天啊？那你先下单约我一小时呗。",
+    "p": [
+      {
+        "level": "I",
+        "why": "option-or-feature"
+      },
+      {
+        "level": "V",
+        "why": "conditional-private-benefit"
+      },
+      {
+        "level": "I",
+        "why": "option-or-feature"
+      }
+    ]
+  },
+  {
+    "id": "C24",
+    "t": "线上学法语时和老师聊得来｜口语纠音录音每条二十五元｜私号只给买过纠音的。你想平时跟我聊聊生活，就先买一条吧。",
+    "p": [
+      {
+        "level": "V",
+        "why": "retain-payment-warning"
+      },
+      {
+        "level": "V",
+        "why": "conditional-private-benefit"
+      },
+      {
+        "level": "V",
+        "why": "payment-contingent-relationship"
+      }
+    ]
+  },
+  {
+    "id": "C25",
+    "t": "在语音房合唱几次后互关｜点唱一首歌需十六枚金币｜你上次说想追我还算数吗？点歌就算啦，我更想听你自己唱一首。",
+    "p": [
+      {
+        "level": "I",
+        "why": "context"
+      },
+      {
+        "level": "I",
+        "why": "context"
+      },
+      {
+        "level": "I",
+        "why": "context"
+      }
+    ]
+  },
+  {
+    "id": "C26",
+    "t": "在手账社区互寄过明信片｜限定贴纸套装五十二元｜我店里还差一单就达标了。这时候都不肯买一套，以后就别喊我宝贝。",
+    "p": [
+      {
+        "level": "V",
+        "why": "conditional-attention"
+      },
+      {
+        "level": "S",
+        "why": "relationship-pressure"
+      },
+      {
+        "level": "S",
+        "why": "coercion"
+      }
+    ]
+  },
+  {
+    "id": "C27",
+    "t": "和新认识的网友聊了几天家常菜｜菜谱专栏每季三十九元｜你说想尝我做的菜，咱就约个日子见面。订阅那个是让你在家照着做的。",
+    "p": [
+      {
+        "level": "V",
+        "why": "conditional-attention"
+      },
+      {
+        "level": "V",
+        "why": "conditional-private-benefit"
+      },
+      {
+        "level": "V",
+        "why": "conditional-attention"
+      }
+    ]
+  },
+  {
+    "id": "C28",
+    "t": "新认识的球友说还想再见我｜本周羽球场地费每位四十元｜要加我私人号就直接加呗。场地费只算来打的，你不来不用交。",
+    "p": [
+      {
+        "level": "I",
+        "why": "option-or-feature"
+      },
+      {
+        "level": "V",
+        "why": "conditional-private-benefit"
+      },
+      {
+        "level": "I",
+        "why": "optional-or-unlinked"
+      }
+    ]
+  },
+  {
+    "id": "C29",
+    "t": "刚在摄影群约好一起扫街｜夜景修图直播课六十九元｜明天咱俩单独出去拍照的事儿，等你报了我今晚的课我再告诉你在哪儿碰头。",
+    "p": [
+      {
+        "level": "U",
+        "why": "insufficient"
+      },
+      {
+        "level": "V",
+        "why": "conditional-private-benefit"
+      },
+      {
+        "level": "U",
+        "why": "insufficient"
+      }
+    ]
+  },
+  {
+    "id": "C30",
+    "t": "给插画师留言聊起了养猫｜单宠头像约稿一百二十元｜想跟我交换日常用的小号呀，那你先在我这儿约张猫猫头像吧。",
+    "p": [
+      {
+        "level": "V",
+        "why": "payment-condition"
+      },
+      {
+        "level": "V",
+        "why": "payment-condition"
+      },
+      {
+        "level": "V",
+        "why": "payment-condition"
+      }
+    ]
+  },
+  {
+    "id": "C31",
+    "t": "在陪练平台组队玩了几把｜双排陪练每小时四十五元｜想下了游戏咱俩也能像朋友一样聊天啊？行呀，要我带排位才得下单。",
+    "p": [
+      {
+        "level": "I",
+        "why": "option-or-feature"
+      },
+      {
+        "level": "V",
+        "why": "conditional-private-benefit"
+      },
+      {
+        "level": "I",
+        "why": "option-or-feature"
+      }
+    ]
+  },
+  {
+    "id": "C32",
+    "t": "刚在健身房加了带课教练｜三次小班课合计二百七十元｜你问我下班能不能单独喝杯东西呀，报完这三次课我就答应你。",
+    "p": [
+      {
+        "level": "V",
+        "why": "conditional-attention"
+      },
+      {
+        "level": "V",
+        "why": "conditional-private-benefit"
+      },
+      {
+        "level": "V",
+        "why": "conditional-attention"
+      }
+    ]
+  }
+]
