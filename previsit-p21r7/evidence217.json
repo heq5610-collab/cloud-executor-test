@@ -1,0 +1,82 @@
+{
+  "stage": "P21.7",
+  "scope": "six public image pixels actually viewed by independent annotator and root; five distinct public news sources; exact historical URL dedup against 88 strings; no private source, no raw screenshots or sensitive identifiers in repo, no claim full video",
+  "images": [
+    {
+      "id": "G01",
+      "url": "https://imgpai.thepaper.cn/newpai/image/1735289072814_zaQY8X_1735289152613.jpg?x-oss-process=image%2Fresize%2Cw_1024",
+      "source": "https://www.thepaper.cn/newsDetail_forward_29773762",
+      "image": 4,
+      "observations": "Chat request to fill information and contract; quoted nominal 300 twice but no explicit instruction to pay; date not amount.",
+      "pixelRead": true,
+      "sourceType": "public reported chat",
+      "rootRef": "turn244498203view0"
+    },
+    {
+      "id": "G02",
+      "url": "https://imgpai.thepaper.cn/pphimage/20261225/1ccc031f-a7d0-44cf-ab74-df89e4267389.jpg",
+      "source": "https://www.thepaper.cn/newsDetail_forward_34784655",
+      "image": 2,
+      "observations": "Refund follow-ups; time and percentages not amounts. Collection code to coordinator, no explicit third-party fund direction; ambiguity in denial/absence.",
+      "pixelRead": true,
+      "sourceType": "public reported chat",
+      "rootRef": "turn244498203view1"
+    },
+    {
+      "id": "G03",
+      "url": "https://mmbiz.qpic.cn/sz_mmbiz_png/WWxicToNQlgwmia2QGuCp4qo5LX7Dt8iabrwFSY8GWgsNg0AXMJibphiaRiaicxPS7ICO72DVJK3ZpGCWkAY8Aq3sxibC0iauYzuHOy3piamgVxVj5tkA/640?from=appmsg&wx_fmt=png",
+      "source": "https://www.jcrb.com/livenews/2026/202610/t20261015_1032121.html",
+      "image": 40,
+      "observations": "Debit -99 UI, payment success, merchant vs payment acquiring institution displayed separately. No actual settlement verified.",
+      "pixelRead": true,
+      "sourceType": "payment/refund dispute UI",
+      "rootRef": "turn413253095view0"
+    },
+    {
+      "id": "G04",
+      "url": "https://mmbiz.qpic.cn/sz_mmbiz_png/WWxicToNQlgzAEFdFj5hJv7Z4Fh7CKqwczCnFosBCbjXMRdIvnrorM3tDn4D91H3805DVQOI8ebAKkrQIT1zibtgDtXmg2zCGWzj5KZwghWLQ/640?from=appmsg&wx_fmt=png",
+      "source": "https://www.jcrb.com/livenews/2026/202610/t20261015_1032121.html",
+      "image": 38,
+      "observations": "Withdrawal 91.50 UI, progress includes arrived display and original-route language. No actual refund verification.",
+      "pixelRead": true,
+      "sourceType": "payment/refund dispute UI",
+      "rootRef": "turn250301520view0"
+    },
+    {
+      "id": "G05",
+      "url": "https://cms-emer-res.cctvnews.cctv.com/image/3003/process/96183cb582ae47d08453dea62a5c4c31.jpg",
+      "source": "https://xinwen.bjd.com.cn/content/s69201a7be4b02424b0c34d65.html",
+      "image": 4,
+      "observations": "Cropped consumer transaction/refund detail displaying 0 shipping, 60.52 request, 179 item amount; no visible final completion state; report video static still not recording.",
+      "pixelRead": true,
+      "sourceType": "news broadcast still",
+      "rootRef": "turn869311232view0"
+    },
+    {
+      "id": "G06",
+      "url": "https://ctdsb.clouddiffuse.xyz/8dd55a63-27d4-4d8e-b2b6-8eec9aff7f7e",
+      "source": "https://www.ctdsb.net/c1716_202605/2737049.html",
+      "image": 27,
+      "observations": "Outer chat borrowing request involving possible external contact, no readable monetary amount; embedded screenshot unreadable. Article title may refer to total but not transferred to prediction.",
+      "pixelRead": true,
+      "sourceType": "public reported chat",
+      "rootRef": "turn880734207view0"
+    }
+  ],
+  "limits": [
+    "News reports and consumer dispute screenshots are not a clean ordinary payment gold control, not court adjudication or valid merchant ledger.",
+    "Five distinct documents, two screenshots one article; no independent source image hash/repost check. P21.6 duplicate correction recorded separately.",
+    "Direct URLs inaccessible for several, source article image click used. Article titles incidentally known by root, but no article amounts imported; visual predictions not pure context-blind. G06 article inaccessible via open; prior source reference click recovered pixels.",
+    "No new authorized recording identified. No explicit local OCR or deployable extraction engine available; native assistant Vision read + manual JSON serialization, deterministic validators executed. No audio inspection in current stage."
+  ],
+  "sweet": {
+    "incrementalQueries": 8,
+    "registryDocsExactChecks": 5,
+    "verifiedNewMerchant": 0,
+    "actualWeChat": "UNKNOWN",
+    "actualAlipay": "UNKNOWN",
+    "contractEntity": "UNKNOWN",
+    "ultimateRecipient": "UNKNOWN",
+    "note": "Exact company-name no-match in scoped registry docs, not evidence of nonexistence/illegal conduct."
+  }
+}
