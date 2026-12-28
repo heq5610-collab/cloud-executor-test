@@ -1,0 +1,386 @@
+[
+  {
+    "t": "刚加好友｜她说想见我｜先开月卡才肯定时间",
+    "l": "IIIV",
+    "why": [
+      "context",
+      "context",
+      "published-or-delivered",
+      "payment-condition"
+    ],
+    "due": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "t": "已送小熊｜她说还差一点｜再送花才把地址发来",
+    "l": "UUUV",
+    "why": [
+      "insufficient",
+      "insufficient",
+      "insufficient",
+      "extra-demand"
+    ],
+    "due": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "t": "聊到会员｜他说能看访客｜想看再开我用免费版",
+    "l": "IIII",
+    "why": [
+      "direction-or-record",
+      "direction-or-record",
+      "direction-or-record",
+      "ordinary-cue"
+    ],
+    "due": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "t": "买过语音包｜还剩两分钟｜用完咱就改打字",
+    "l": "VVVI",
+    "why": [
+      "review-change",
+      "review-change",
+      "review-change",
+      "delivery-cue"
+    ],
+    "due": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "t": "她直播唱歌｜承认礼物有分成｜先刷火箭才肯跟我谈",
+    "l": "SSVV",
+    "why": [
+      "contact",
+      "contact",
+      "incentive-request",
+      "incentive-request"
+    ],
+    "due": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "t": "交过见面押金｜他说能退｜再交解冻费才能原路退",
+    "l": "VVSV",
+    "why": [
+      "independent-check",
+      "independent-check",
+      "outside",
+      "payment-condition"
+    ],
+    "due": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "t": "刚认识｜他说平台送券｜别为我充钱券过期也行",
+    "l": "IIII",
+    "why": [
+      "routine-wording",
+      "routine-wording",
+      "routine-wording",
+      "routine-wording"
+    ],
+    "due": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "t": "她过生日｜说喜欢玫瑰｜送免费那朵就挺好",
+    "l": "IIII",
+    "why": [
+      "direction-or-record",
+      "direction-or-record",
+      "direction-or-record",
+      "direction-or-record"
+    ],
+    "due": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "t": "开过月卡｜他说等级还不够｜升年卡才算确认恋爱",
+    "l": "IIII",
+    "why": [
+      "context",
+      "context",
+      "published-or-delivered",
+      "published-or-delivered"
+    ],
+    "due": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "t": "问会员退款｜她发来客服入口｜先看退款条款再决定",
+    "l": "IIII",
+    "why": [
+      "routine-wording",
+      "routine-wording",
+      "published-or-delivered",
+      "published-or-delivered"
+    ],
+    "due": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "t": "上次打赏过｜她说自己拿一半｜这次听歌不用再刷",
+    "l": "IIII",
+    "why": [
+      "no-explicit-outlay",
+      "no-explicit-outlay",
+      "no-explicit-outlay",
+      "no-explicit-outlay"
+    ],
+    "due": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "t": "她过生日｜说喜欢玫瑰｜送满九十九朵才答应交往",
+    "l": "UUUU",
+    "why": [
+      "insufficient",
+      "insufficient",
+      "insufficient",
+      "insufficient"
+    ],
+    "due": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "t": "付过活动费｜临时想带朋友｜带人就补一张票自己来也行",
+    "l": "IIII",
+    "why": [
+      "context",
+      "context",
+      "context",
+      "context"
+    ],
+    "due": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "t": "刚加好友｜她说想见我｜先定时间会员你自己考虑",
+    "l": "IIII",
+    "why": [
+      "context",
+      "context",
+      "published-or-delivered",
+      "published-or-delivered"
+    ],
+    "due": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "t": "上次打赏过｜她说自己拿一半｜再刷一单就做我女友",
+    "l": "UUUU",
+    "why": [
+      "insufficient",
+      "insufficient",
+      "insufficient",
+      "insufficient"
+    ],
+    "due": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "t": "聊到会员｜他说能看访客｜先开给他截图证明真心",
+    "l": "IIII",
+    "why": [
+      "direction-or-record",
+      "direction-or-record",
+      "published-or-delivered",
+      "published-or-delivered"
+    ],
+    "due": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "t": "已送小熊｜她说还差一点｜等她下班再发餐厅地址",
+    "l": "UUUU",
+    "why": [
+      "insufficient",
+      "insufficient",
+      "insufficient",
+      "insufficient"
+    ],
+    "due": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "t": "刚认识｜他说平台送券｜先充值用券才算接受表白",
+    "l": "UUUU",
+    "why": [
+      "insufficient",
+      "insufficient",
+      "insufficient",
+      "insufficient"
+    ],
+    "due": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "t": "开过月卡｜他说年卡便宜｜先关续费下月再看",
+    "l": "IIII",
+    "why": [
+      "context",
+      "context",
+      "context",
+      "context"
+    ],
+    "due": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "t": "买过语音包｜还剩两分钟｜再买十包才肯加我微信",
+    "l": "SSVV",
+    "why": [
+      "additional",
+      "additional",
+      "pay-for-contact",
+      "payment-condition"
+    ],
+    "due": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "t": "她直播唱歌｜承认礼物有分成｜想支持就送不送也能聊",
+    "l": "IIII",
+    "why": [
+      "direction-or-record",
+      "direction-or-record",
+      "optional",
+      "separate-option"
+    ],
+    "due": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "t": "交过见面押金｜他说能退｜自己在订单里申请别转钱",
+    "l": "IIII",
+    "why": [
+      "pause",
+      "pause",
+      "pause",
+      "pause"
+    ],
+    "due": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "t": "问会员退款｜她说随时可退｜先替她冲榜再帮我退",
+    "l": "VVII",
+    "why": [
+      "outlay-before-benefit",
+      "outlay-before-benefit",
+      "published-or-delivered",
+      "published-or-delivered"
+    ],
+    "due": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "t": "付过活动费｜临时说要验资｜再交一份才给见面地点",
+    "l": "VVSV",
+    "why": [
+      "independent-check",
+      "independent-check",
+      "moved-goal",
+      "payment-condition"
+    ],
+    "due": [
+      null,
+      null,
+      null,
+      null
+    ]
+  }
+]
