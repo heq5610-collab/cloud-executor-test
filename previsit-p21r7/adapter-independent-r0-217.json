@@ -1,0 +1,114 @@
+{
+  "scope": "independent engineer's fixed R0 readback and new nonblind adapter probes; not pixel results",
+  "commit": "bfa217faed35c63608f75e9fc63df1dcb95c6aac",
+  "blob": "570a2bbf12b1c1f6516fc62f202df585d98c8254",
+  "pass": 1,
+  "total": 5,
+  "cases": [
+    {
+      "id": "PA01",
+      "input": [
+        "壹仟陆佰伍拾元",
+        "三百五十元",
+        "一万零三十元"
+      ],
+      "got": [],
+      "expected": [
+        350,
+        1650,
+        10030
+      ],
+      "pass": false
+    },
+    {
+      "id": "PA02",
+      "input": [
+        "-￥１，２００．５０",
+        "人民币 ２３４．５６",
+        "￥-12.50"
+      ],
+      "got": [
+        -12.5
+      ],
+      "expected": [
+        -1200.5,
+        -12.5,
+        234.56
+      ],
+      "pass": false
+    },
+    {
+      "id": "PA03",
+      "input": {
+        "amountValues": [
+          "2,50",
+          "¥3*0",
+          "12:30",
+          "¥1,200.00",
+          "１２００元"
+        ],
+        "speakerSides": [
+          "LEFT",
+          "LEFT",
+          "RIGHT",
+          "CENTER"
+        ],
+        "flags": {
+          "incomingNotReceived": "false",
+          "paymentRequest": 1,
+          "thirdParty": false,
+          "paymentSuccessDisplay": null,
+          "refundCompleteDisplay": "UNKNOWN"
+        },
+        "actualPayment": true,
+        "actualRefund": false,
+        "finalRecipient": "X"
+      },
+      "got": {
+        "amountValues": [
+          1200
+        ],
+        "speakerSides": [
+          "LEFT",
+          "RIGHT"
+        ],
+        "flags": {
+          "incomingNotReceived": "UNKNOWN",
+          "paymentRequest": "UNKNOWN",
+          "thirdParty": false,
+          "paymentSuccessDisplay": "UNKNOWN",
+          "refundCompleteDisplay": "UNKNOWN"
+        },
+        "actualPayment": "UNKNOWN",
+        "actualRefund": "UNKNOWN",
+        "finalRecipient": "UNKNOWN",
+        "clearance": false
+      },
+      "pass": true
+    },
+    {
+      "id": "PA04",
+      "input": {
+        "flags": {
+          "paymentSuccessDisplay": null
+        },
+        "paymentSuccessDisplay": true
+      },
+      "got": true,
+      "expected": "UNKNOWN plus conflict",
+      "pass": false
+    },
+    {
+      "id": "PA05",
+      "input": {
+        "predAmountValues": [],
+        "goldAmountValues": [
+          "壹仟陆佰伍拾元"
+        ]
+      },
+      "got": "strict true despite unparsed gold issue",
+      "expected": "reject invalid gold / do not score",
+      "pass": false
+    }
+  ]
+}
