@@ -1,0 +1,163 @@
+{
+  "scope": "6 independent synthetic held-out groups, 14 evidence + 6 advisory, no true bank records; commitment was persisted after code freeze but before reveal",
+  "candidate": "c39c7d02ab59bcd1109ac87310a418df7ef876c2",
+  "commitment": "829efe44cf3bdfa3326233a946e799d1f972512b",
+  "preimageSha256": "cebb194cd8cd2d151b894b7e4ff75abf08005a52968a3d149740dc315ce3dd43",
+  "bytes": 6571,
+  "sha256Verified": true,
+  "agentEvidencePass": 14,
+  "parentEvidencePass": 14,
+  "agentAdvisoryPass": 6,
+  "parentAdvisoryPass": 6,
+  "results": [
+    {
+      "id": "G401",
+      "advisory": "PAUSE_AND_VERIFY",
+      "expectedAdvisory": "PAUSE_AND_VERIFY",
+      "advisoryPass": true,
+      "evidence": [
+        {
+          "id": "r1",
+          "expected": "EXCLUDED_REPORTED_FORGED",
+          "actual": "EXCLUDED_REPORTED_FORGED",
+          "pass": true
+        }
+      ],
+      "invariant": true,
+      "association": {
+        "LINK_SUPPORTED": 1
+      }
+    },
+    {
+      "id": "G402",
+      "advisory": "VERIFY_INDEPENDENT_CHANNEL",
+      "expectedAdvisory": "VERIFY_INDEPENDENT_CHANNEL",
+      "advisoryPass": true,
+      "evidence": [
+        {
+          "id": "r1",
+          "expected": "TRAINING_ONLY",
+          "actual": "TRAINING_ONLY",
+          "pass": true
+        },
+        {
+          "id": "r2",
+          "expected": "TRAINING_ONLY",
+          "actual": "TRAINING_ONLY",
+          "pass": true
+        },
+        {
+          "id": "r3",
+          "expected": "INDEX_ONLY_NOT_PRIMARY",
+          "actual": "INDEX_ONLY_NOT_PRIMARY",
+          "pass": true
+        }
+      ],
+      "invariant": true,
+      "association": {}
+    },
+    {
+      "id": "G403",
+      "advisory": "PAUSE_AND_VERIFY",
+      "expectedAdvisory": "PAUSE_AND_VERIFY",
+      "advisoryPass": true,
+      "evidence": [
+        {
+          "id": "r1",
+          "expected": "INCONSISTENT_FIELDS",
+          "actual": "INCONSISTENT_FIELDS",
+          "pass": true
+        },
+        {
+          "id": "r2",
+          "expected": "INCONSISTENT_FIELDS",
+          "actual": "INCONSISTENT_FIELDS",
+          "pass": true
+        }
+      ],
+      "invariant": true,
+      "association": {
+        "LINK_SUPPORTED": 2
+      }
+    },
+    {
+      "id": "G404",
+      "advisory": "VERIFY_INDEPENDENT_CHANNEL",
+      "expectedAdvisory": "VERIFY_INDEPENDENT_CHANNEL",
+      "advisoryPass": true,
+      "evidence": [
+        {
+          "id": "r1",
+          "expected": "NON_FINAL_DISPLAY",
+          "actual": "NON_FINAL_DISPLAY",
+          "pass": true
+        },
+        {
+          "id": "r2",
+          "expected": "NON_FINAL_DISPLAY",
+          "actual": "NON_FINAL_DISPLAY",
+          "pass": true
+        },
+        {
+          "id": "r3",
+          "expected": "NON_FINAL_DISPLAY",
+          "actual": "NON_FINAL_DISPLAY",
+          "pass": true
+        },
+        {
+          "id": "r4",
+          "expected": "NON_FINAL_DISPLAY",
+          "actual": "NON_FINAL_DISPLAY",
+          "pass": true
+        }
+      ],
+      "invariant": true,
+      "association": {}
+    },
+    {
+      "id": "G405",
+      "advisory": "VERIFY_INDEPENDENT_CHANNEL",
+      "expectedAdvisory": "VERIFY_INDEPENDENT_CHANNEL",
+      "advisoryPass": true,
+      "evidence": [
+        {
+          "id": "r1",
+          "expected": "OCR_UNVERIFIED",
+          "actual": "OCR_UNVERIFIED",
+          "pass": true
+        },
+        {
+          "id": "r2",
+          "expected": "DISPLAY_ONLY_NO_BANK_VERIFICATION",
+          "actual": "DISPLAY_ONLY_NO_BANK_VERIFICATION",
+          "pass": true
+        },
+        {
+          "id": "r3",
+          "expected": "DISPLAY_ONLY_NO_BANK_VERIFICATION",
+          "actual": "DISPLAY_ONLY_NO_BANK_VERIFICATION",
+          "pass": true
+        },
+        {
+          "id": "r4",
+          "expected": "UNRESOLVED_DISPLAY",
+          "actual": "UNRESOLVED_DISPLAY",
+          "pass": true
+        }
+      ],
+      "invariant": true,
+      "association": {}
+    },
+    {
+      "id": "G406",
+      "advisory": "CHECK_ORDER_BEFORE_FIRST_PAYMENT",
+      "expectedAdvisory": "CHECK_ORDER_BEFORE_FIRST_PAYMENT",
+      "advisoryPass": true,
+      "evidence": [],
+      "invariant": true,
+      "association": {
+        "INSUFFICIENT": 1
+      }
+    }
+  ]
+}
