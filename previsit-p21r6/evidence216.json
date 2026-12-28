@@ -1,0 +1,110 @@
+{
+  "stage": "P21.6",
+  "date": "2026-12-28",
+  "scope": "public sources only; sanitized paraphrases and typed aliases; 6 source documents, 20 inspected evidence images (13 official risk, 7 comparison) by independent evidence agents; root re-opened key images/article; no raw screenshots copied into repo; 8 cut/context scenarios are not independent case sample",
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://www.yp.gov.cn/contents/2022/03/10/receive-7b90f5a6-61bc-4611-8a47-91c421d38fe3.html",
+      "date": "2022-03-10",
+      "kind": "official risk publicity (multiple examples, not one continuous case)",
+      "images": 8,
+      "anchors": "article images 70–77",
+      "observation": "70 earlier promise left to right, right to assist with payment to superior; 71 own available 35000 not incoming arrival; 72 recipient states not received, sender claims deducted and urges advance; meal invitation not explicit paid condition; 74–76 different participant imagery and overlapping text, no receiver confirmation; 77 source-marked fake receipt displayed 980000, no explicit connection with example",
+      "rootRecheck": "70,72 actual pixels",
+      "limits": "No authentic bank settlement, no cross-example merge; no 980000 linked to actual transaction."
+    },
+    {
+      "id": "S2",
+      "url": "https://chinapeace.gov.cn/chinapeace/c100066/2021-10/21/content_12550520.shtml",
+      "date": "2021-10-21",
+      "kind": "official risk case",
+      "images": 5,
+      "anchors": "30,31,32,33,35",
+      "observation": "30 sender claims transfer done; receipt too small; 31 recipient would wait for incoming receipt before sending to third party; 32 denies receipt then sender requests advance then deduct after arrival; 33 outgoing proof image only; 35 separate advance 80000 requested, card not legible",
+      "rootRecheck": "article, images 31,32 actual pixels",
+      "limits": "Article monetary totals and component descriptions are inconsistent; no exact actual sum; images not independent bank records."
+    },
+    {
+      "id": "S3",
+      "url": "https://www.thepaper.cn/newsDetail_forward_27069728",
+      "date": "2024-04-17",
+      "kind": "court public commercial contract dispute evidence (not clean normal, not adjudicated fraud)",
+      "images": 4,
+      "anchors": "2,3,4,5",
+      "observation": "2850 outgoing detail display accepted; 16650 two reciprocal card displays same frame; buyer asks shipment, seller asks payment; later no-shipment/cancel talk not private benefit exchange. Court confirms 300x65=19500, freight advance 2850 to staff, 16650 to seller and orders return 19500 due to nonshipment.",
+      "rootRecheck": "court article and image 3 (reciprocal 16650)",
+      "limits": "No independent bank ledger or proof of execution of refund order. Third-party role and allocation from court narrative, not pixels alone; display mirror candidate only."
+    },
+    {
+      "id": "S4",
+      "url": "https://szb.xdplus.cn/xdkb/pc/attachment/202412/12/5afc9b54-ca8d-47aa-81de-46ef7c385c7d.pdf",
+      "date": "2024-12-12",
+      "kind": "ordinary retail report",
+      "images": 1,
+      "anchors": "A6 lower retail UI",
+      "observation": "payment success display 8499.15, price 9999 subsidy 1499.85; visible retail shop SuNing Yixing, commodity purchase not private benefit",
+      "rootRecheck": "article PDF text",
+      "limits": "No actual clearance or identified payer, no order number/payment date established, newspaper date not transfer date."
+    },
+    {
+      "id": "S5",
+      "url": "https://finance.sina.com.cn/tech/roll/2023-03-15/doc-imykxtwx4829761.shtml",
+      "date": "2023-03-15",
+      "kind": "consumer refund process report",
+      "images": 1,
+      "anchors": "user-submitted refund-progress composite",
+      "observation": "application, review, refund processing and completion displayed, amount/date masked; right pane separate complaint process",
+      "limits": "Not verified refund到账; not matched two different panels."
+    },
+    {
+      "id": "S6",
+      "url": "https://www.bjnews.com.cn/news/2016/02/17/394341.html",
+      "date": "2016-02-17",
+      "kind": "consumer dispute compensation report",
+      "images": 1,
+      "anchors": "income image 16EA56FA5000.jpg",
+      "observation": "2016-02-16 income displayed 1900; article claims compensation distinct from original disputed bill; no definitive payout identity from image",
+      "limits": "No bank ledger or merchant confirmation; not clean normal."
+    }
+  ],
+  "supplementalNotScored": [
+    {
+      "url": "https://gaj.shenyang.gov.cn/scjx/jcgs/202612/t20261225_5138910.html",
+      "note": "2026-12-25 police story, chat-only; 750 request + separate meeting refusal, no clear explicit payment-for-meeting condition or card. Narrative payer/recipient not inferred from pixels."
+    },
+    {
+      "url": "https://www.ycpeace.gov.cn/a/pingan/20250808/36233.html",
+      "note": "public police chat-only, phone selection/delivery, no explicit payment condition or card; not scored."
+    },
+    {
+      "url": "https://www.thepaper.cn/newsDetail_forward_7433732",
+      "note": "court narrative; two payments 10600 and return 1000, unrelated generic illustration excluded."
+    },
+    {
+      "url": "https://www.cqn.com.cn/ms/content/2026-03/13/content_9148261.htm",
+      "note": "consumer association report four refund payments and consumer confirmation; narrative only."
+    }
+  ],
+  "sweet": {
+    "companies": [
+      "宿迁齐悦网络科技有限公司",
+      "宿迁时讯网络科技有限公司",
+      "源飞网络科技（广州）有限公司",
+      "宿迁泽迈科技有限公司"
+    ],
+    "queryScope": "independent evidence agent date-limited ~10 incremental public search queries; after Dec 27/Dec 28; old Dec 26-27 complaints excluded",
+    "newVerifiedMerchantCount": 0,
+    "actualWeChatMerchant": "UNKNOWN",
+    "actualAlipayMerchant": "UNKNOWN",
+    "contractEntity": "UNKNOWN",
+    "ultimateFundsRecipient": "UNKNOWN",
+    "conclusion": "No additional independently verifiable new payment evidence from scoped queries; no inference of fraud from association, historical complaints or domains. No visit to suspect websites."
+  },
+  "library": {
+    "status": "no newly identifiable relevant material by targeted metadata search of 甜丸/天眼/反诈; sole title hit was unrelated creative video; excluded",
+    "originalRecording": "NOT_RECOVERED",
+    "newPrivateReceipts": "NOT_RECOVERED",
+    "limitations": "metadata search not proof of absence; environment failed; no materialization attempted for unidentified media; history of successful extraction not treated as new evidence."
+  }
+}
