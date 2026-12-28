@@ -1,0 +1,24 @@
+{
+  "scope": "P21–P21.6 fixed evidence/resume audit; 88 URL strings, 54 visual/article identifiers; exact URL/identifier only; no prior tests rerun",
+  "correction": {
+    "priorClaim": "P21.6 6 sources / 20 images observed (not all newly independent)",
+    "duplicate": "https://chinapeace.gov.cn/chinapeace/c100066/2021-10/21/content_12550520.shtml",
+    "earlier": "previsit-p21r2/evidence212.json lines 15–24, 61–76; images 29,31,32",
+    "reused": "P21.6 evidence216.json S2 images 30,31,32,33,35",
+    "confirmedRepeatedFrames": [
+      31,
+      32
+    ],
+    "correctedInterpretation": "6 sources/20 images observed, at most 5 additional source documents and 18 additional images relative to checked P21–P21.5 evidence. No evidence of additional exact duplicates in other five P21.6 URLs; earlier stages and reposted images not exhaustively deduplicated. Original sealed records preserved; not an additional independent case for repeated source."
+  },
+  "newSources": [
+    "https://www.thepaper.cn/newsDetail_forward_29773762",
+    "https://www.thepaper.cn/newsDetail_forward_34784655",
+    "https://www.jcrb.com/livenews/2026/202610/t20261015_1032121.html",
+    "https://xinwen.bjd.com.cn/content/s69201a7be4b02424b0c34d65.html",
+    "https://www.ctdsb.net/c1716_202605/2737049.html"
+  ],
+  "exactNewSourceMatches": 0,
+  "library": "No precise relevant new authorized recording identified; historical one was unrelated interview, no private material opened; targeted title search for 充值/付款/转账/交易记录 and simplified follow-up no matches. No conclusion that files do not exist.",
+  "sweet": "8 additional merchant/official registry searches with old complaints excluded; 5 Jiangsu regulator documents checked full names, 0 exact matches; no new verified merchants, no conclusion of nonexistence/noncompliance; all actual entities/funds UNKNOWN."
+}
