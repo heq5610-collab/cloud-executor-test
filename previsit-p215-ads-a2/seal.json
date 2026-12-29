@@ -1,0 +1,30 @@
+{
+  "format": 1,
+  "work": "天眼·反诈 V0.3 P21.5 ADS-A2",
+  "date": "2026-12-29",
+  "timezone": "Asia/Shanghai",
+  "status": "PARTIAL_SEALED",
+  "directory": "previsit-p215-ads-a2/",
+  "branch": "research/previsit-p215-ads-a2-e5d7538c-20261229",
+  "base": "e5d7538cd04fb2484a896db92331419579912981",
+  "contentCommit": "8ad5f34e942719de4e430867facdfa61cf1e4a47",
+  "scope": "仅封存增量目录下16项原始字节，清单自身摘要另附回执。首版盲测12/16。原题回归和模拟页面测试不能替代真实验证。",
+  "sha256": {
+    "CARD.md": "d589b6629214bbcd6130c34281ddb3090d32b7fb012c87d38b81d273260675c4",
+    "REPORT.md": "2051f459a34324f4cf2f05b937af3bffdb75694cca8cd2519ff9e2172e7b2cb9",
+    "RESUME.md": "7433b15e4a3306a5febe2061569ffeac7b01950d6141ef14a8fb5e245abbc1bc",
+    "answers.json": "794d89ba1c97d547d8b7660268e3b17f5ca3991b597b36524eef1bb8b7122f96",
+    "audit.json": "1105f33bdceb99e607e9768fd53f7d891d8f75a23ec861240f5b30022091a13f",
+    "blind-score.json": "1054ca2c6b16dd0591b30a968cd040699ada7645561069537f2b10dc769c4f77",
+    "candidate.cjs": "e99d997b8f1af5fa32259416060c514176b7877c643298f322b590f892e72f2b",
+    "development.json": "26b96d13a5fa2e581b87314a9c18118e95492efe3a43a8c842b5fdc2393dad6a",
+    "licensing.json": "cce13a4e92d55826b56154ae63fa497c48ddf53638bf1b4d370edc02e99b2e03",
+    "preclick.html": "927ecfde6a1a723449f8cda7a06b29290c7b4fab601a0dcb7a33c2cdf86041e6",
+    "predictions.json": "99bb9c1004032936f9d2b52df9f7f29be05d8f6be2fe39e4a21b2ff985d9345b",
+    "preview.cjs": "f7eaf7eb1107987cde1c2ebce8e0e329159602f2b420a4e0b547e1feb2109606",
+    "protocol.json": "1e234f262ee6e8db7e11b035574f96e05a218e8a3d5e6f84028cf75d4745e62c",
+    "public-samples.json": "754ea15385e343fba5f57e6324ed3f0d3efa1ef51b5fa4504f702ddac03910aa",
+    "ui-test.cjs": "854a33239473d1e1f3501cf14e339eba6e23550a044ba620be4a574ba699a9a8",
+    "verify.cjs": "069ea6b3d7828f04ab5f1ca5b82c0144ac18df52e88e88d15052a82564f8ba61"
+  }
+}
