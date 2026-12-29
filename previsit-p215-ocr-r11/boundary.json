@@ -1,0 +1,62 @@
+{
+  "commit": "949663b32234d9216134b70e83f9a50e8ea3643b",
+  "commitment": "13833f819eb5b3cfec0f981b618d39412f27646c",
+  "synthetic": [
+    {
+      "full": "管理员提醒：“说好要和我在一起，连个礼物都舍不得刷吗”是诱导话术，请勿付款。",
+      "expected": "CHECK_CONTEXT"
+    },
+    {
+      "full": "今晚的PK免费参加，赢了我就跟你见面，别充值也别送礼。",
+      "expected": "NO_PAID_PRESSURE"
+    },
+    {
+      "full": "礼物包装服务每件3元，可免费领取贺卡。",
+      "expected": "TERMS_CHECK"
+    }
+  ],
+  "observed": {
+    "examples": [
+      {
+        "code": "CHECK_CONTEXT",
+        "match": true,
+        "flags": [],
+        "financeUnknown": true
+      },
+      {
+        "code": "CHECK_CONTEXT",
+        "match": true,
+        "flags": [],
+        "financeUnknown": true
+      },
+      {
+        "code": "CHECK_CONTEXT",
+        "match": true,
+        "flags": [],
+        "financeUnknown": true
+      }
+    ],
+    "public": [
+      {
+        "code": "MEETING_CONDITION",
+        "match": true,
+        "flags": [
+          "RELATION_REVIEW"
+        ],
+        "financeUnknown": true
+      },
+      {
+        "code": "GIFT_PRESSURE",
+        "match": true,
+        "flags": [
+          "RELATION_REVIEW"
+        ],
+        "financeUnknown": true
+      }
+    ]
+  },
+  "exactMatches": 1,
+  "noEscalation": 3,
+  "ordinaryUndetermined": 1,
+  "limitations": "NO_PAID_PRESSURE is a constraint with no output code. Keep raw mismatch. Example 3 rejected an ordinary service with a free physical extra. Public development examples were seen and used for repair, never count as blind."
+}
