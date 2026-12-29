@@ -1,0 +1,32 @@
+{
+  "date": "2026-12-29",
+  "project": "天眼·反诈 P21.5 ADS-A3",
+  "status": "PARTIAL_SEALED",
+  "repo": "heq5610-collab/cloud-executor-test",
+  "branch": "research/previsit-p215-ads-a3-89e37af1-20261229",
+  "base": "89e37af1ba217347cfdb492e12e08b4fcaa78a28",
+  "contentCommit": "8233906864b4c5aea0d53aa512f5ca4fae5a38db",
+  "scope": "This directory only. SHA-256 of raw UTF-8 text, including original line endings. Excludes seal itself. Financial OCR failed. No production release.",
+  "sha256": {
+    "CARD.md": "bd47097d4d3cd74fee55a56dc210828eb39e1f600f66205151382c058ec807b1",
+    "REPORT.md": "2a6c24d1432f3c808a538788a9229e8d1e98b0b17c4ea97253cdac990c2d91fd",
+    "RESUME.md": "970d58cf032e26edd7670e121e5a81d84cbe80777796e6185be903eb8e52c68b",
+    "answers.json": "83736073e0a32470f2e0e168c3e182a32c6d37570032577d68490b5613000ab3",
+    "audit.json": "55019b3b5d498f9869a6586a5b64e466fc9864ea59b9399b398c68f8c2af90e6",
+    "distribution.json": "72316b001b4d84671f265c10ef77438d7a22837346e678b97b3cc61f82dccd07",
+    "first-score.json": "d9cac40b048586e82ebc26a85646bf6e6da9b59c4e1a5c6ddb35c794b4f28030",
+    "frozen.cjs": "b9b87641aed4431721e3f9b9dbfb9258d6273cac6f4de1dd902c62362a14aa89",
+    "independent.json": "567a322a0b1ebca6e36b6f7d8bbabc6bce4ad161e284a0883e72f210d6899b3a",
+    "number-checks.json": "10edeada910f632abaf365bdb1000503111c8daece68834813409be31a013985",
+    "page-test.cjs": "dce6355f9e65752db537ada2cbd84bc1b2911d0eb54288b973571660c05b2e98",
+    "phone.html": "7afec26029fd9062050183a4ca33e97a8b648cbe6b190de6bc1a9a7b40b5ac9f",
+    "pixel-check.cjs": "638d6c727a3ef4a2390de6ca1c3d43f05fb4c9766df43b1b4816ddf3f815d796",
+    "predictions.json": "ea783f1e9b491a8a5d0fbf1d7ca03dea7f754044880e3dea49add9210a667f7c",
+    "protocol.json": "f7a097521e817deae281517cdfb4662024ceb09907bc1ce1b527fc551f96a698",
+    "public-lock.json": "fb2515d9398ce931bfff08b19fde3af86d7565f30e536f64f137bb45f2903b3b",
+    "public-results.json": "1453a00160b69190a99c6417d854a4898820de51a118670df54f7cf0e5a7ed9a",
+    "screen.cjs": "0254a6e6fe00329b7e47504128657cd56a2c5078093b1b7dd368f53d1737398d",
+    "targeted.json": "6f5d318b151a5efbeb32380da8cbbe45bc258fce152daf07f1bfb7b5ae12ac5b",
+    "verify.cjs": "517fdfa1ac43d9bf7b4d1024d0a75d8b5b202ff9b6f5cc0891a0db06e049c555"
+  }
+}
