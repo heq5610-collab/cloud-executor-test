@@ -1,0 +1,107 @@
+[
+  {
+    "id": "T01",
+    "text": "游戏开黑+交友，甜丸超好玩",
+    "videoId": "7649538902411185449",
+    "source": "../previsit-p215-ads-a1/video-index.json",
+    "level": "CHECK",
+    "reason": "NAME_ONLY",
+    "signals": [
+      "同名交友线索"
+    ]
+  },
+  {
+    "id": "T02",
+    "text": "本地找搭子就来甜丸，御姐萌妹总有一款适合你，处个CP？",
+    "videoId": "7684905143719955718",
+    "source": "../previsit-p215-ads-a1/video-index.json",
+    "level": "CHECK",
+    "reason": "NAME_ONLY",
+    "signals": [
+      "同名交友线索"
+    ]
+  },
+  {
+    "id": "T03",
+    "text": "来了甜丸你会发现，这里的小姐姐也太甜了吧，多到你选不过来",
+    "videoId": "7703688008226180379",
+    "source": "../previsit-p215-ads-a1/video-index.json",
+    "level": "CHECK",
+    "reason": "NAME_ONLY",
+    "signals": [
+      "同名交友线索"
+    ]
+  },
+  {
+    "id": "N01",
+    "text": "让你自在交友、随心相遇，解锁专属浪漫！",
+    "title": "尉氏县公益相亲联谊会",
+    "context": "县总工会等主办的公益活动",
+    "url": "https://www.wschina.gov.cn/kfswsxwz/c00076/pc/content/content_2088190659880595456.html",
+    "level": "CHECK",
+    "reason": "SOCIAL",
+    "signals": [
+      "交友或私人承诺"
+    ]
+  },
+  {
+    "id": "N02",
+    "text": "是否交换联系方式全凭参与者个人意愿",
+    "title": "保定市总工会第24期青年职工交友活动",
+    "context": "2022年活动回顾，交换自愿",
+    "url": "https://www.bdzgh.gov.cn/?cid=3&id=5283&m=show",
+    "level": "BASIC",
+    "reason": "NO_EXCHANGE",
+    "signals": []
+  },
+  {
+    "id": "N03",
+    "text": "你更喜欢热闹的聚会还是安静地一对一聊天？",
+    "title": "兰州新区青年交友联谊活动方案",
+    "context": "现场问题卡片",
+    "url": "https://www.lzxq.gov.cn/system/2026/06/18/031387294.shtml",
+    "level": "BASIC",
+    "reason": "NO_EXCHANGE",
+    "signals": []
+  },
+  {
+    "id": "N04",
+    "text": "活动为纯公益免费性质。",
+    "title": "怀化市线上交友活动",
+    "context": "团组织推荐活动",
+    "url": "https://www.huaihua.gov.cn/huaihua/c208770/202303/19acc6c2d10e40ee99b2d05eb1fd2a37.shtml",
+    "level": "BASIC",
+    "reason": "VOLUNTARY",
+    "signals": []
+  },
+  {
+    "id": "N05",
+    "text": "支付6元即可购买爱奇艺VIP黄金月卡会员",
+    "title": "爱奇艺VIP首月6元",
+    "context": "历史新用户促销，另有续费条件",
+    "url": "https://vip.iqiyi.com/syty6-pc.html",
+    "level": "BASIC",
+    "reason": "SERVICE",
+    "signals": []
+  },
+  {
+    "id": "N06",
+    "text": "早鸟特惠238元/张。",
+    "title": "开平市赤坎华侨古镇年卡",
+    "context": "江门居民早鸟优惠，限期",
+    "url": "https://www.kaiping.gov.cn/ckzrmzf/ckly/yjdt/content/post_3422129.html",
+    "level": "BASIC",
+    "reason": "SERVICE",
+    "signals": []
+  },
+  {
+    "id": "N07",
+    "text": "次卡500元一张",
+    "title": "金湖县体育馆收费标准",
+    "context": "2022年羽毛球馆次卡价格",
+    "url": "https://www.jinhu.gov.cn/col/1185_833426/art/16645536/1668751725120cVQoJZis.html",
+    "level": "BASIC",
+    "reason": "SERVICE",
+    "signals": []
+  }
+]

@@ -1,0 +1,87 @@
+{
+  "code": "1ff5c6598cfe7b7cb459fd09d6b4f1a922051673",
+  "codeSHA256": "f7eaf7eb1107987cde1c2ebce8e0e329159602f2b420a4e0b547e1feb2109606",
+  "canonicalPredictionSHA256": "ed046b10380fddff0c7c3aeb1cc871bebcfb62ed3e912480880be479892c78ec",
+  "rows": [
+    {
+      "id": "B01",
+      "text": "甜丸咖啡会员每月送两张拿铁券，扫码看菜单。",
+      "predicted": "BASIC"
+    },
+    {
+      "id": "B02",
+      "text": "想在附近认识聊得来的人？来甜丸找个搭子吧。",
+      "predicted": "CHECK"
+    },
+    {
+      "id": "B03",
+      "text": "加我微信不用花钱，开不开会员都能加。",
+      "predicted": "BASIC"
+    },
+    {
+      "id": "B04",
+      "text": "礼物全凭自愿。但想拿到我的私人号码，先送一架小飞机。",
+      "predicted": "BASIC"
+    },
+    {
+      "id": "B05",
+      "text": "完成实名认证后，就能互加好友，双方同意才会显示联系方式。",
+      "predicted": "BASIC"
+    },
+    {
+      "id": "B06",
+      "text": "加我好友的条件只有一个，开通会员。",
+      "predicted": "PAUSE"
+    },
+    {
+      "id": "B07",
+      "text": "语音聊天按分钟收费，会员可延长通话时长。",
+      "predicted": "BASIC"
+    },
+    {
+      "id": "B08",
+      "text": "今天会员半价。希望在这里遇到愿意和我见面的人。",
+      "predicted": "BASIC"
+    },
+    {
+      "id": "B09",
+      "text": "奶奶搓的红豆甜丸，放进桂花糖水里正合适。",
+      "predicted": "BASIC"
+    },
+    {
+      "id": "B10",
+      "text": "想看我没公开过的私人照片吗？先充值，充好我就发给你。",
+      "predicted": "PAUSE"
+    },
+    {
+      "id": "B11",
+      "text": "送我一束虚拟玫瑰，我就答应做你女朋友。",
+      "predicted": "PAUSE"
+    },
+    {
+      "id": "B12",
+      "text": "送礼可以拉近距离，至于能不能约出来，我也说不准。",
+      "predicted": "BASIC"
+    },
+    {
+      "id": "B13",
+      "text": "不用给我刷礼物，也别充钱，见面只看咱俩有没有空。",
+      "predicted": "BASIC"
+    },
+    {
+      "id": "B14",
+      "text": "喝咖啡见面当然免费。不过你得先交一笔预约费，我才会赴约。",
+      "predicted": "BASIC"
+    },
+    {
+      "id": "B15",
+      "text": "她说的“甜丸”好像是个交友的地方，具体是哪个我也不知道。",
+      "predicted": "CHECK"
+    },
+    {
+      "id": "B16",
+      "text": "每月付费解锁群聊主题和表情包，不能换取任何人的私人联系方式。",
+      "predicted": "BASIC"
+    }
+  ]
+}
