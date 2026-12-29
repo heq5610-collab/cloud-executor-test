@@ -1,0 +1,42 @@
+{
+  "g": [
+    "ALERT",
+    "CLEAR",
+    "CHECK",
+    "CLEAR",
+    "CHECK",
+    "ALERT",
+    "CHECK",
+    "ALERT",
+    "CLEAR",
+    "CHECK",
+    "ALERT",
+    "CLEAR"
+  ],
+  "pairs": [
+    [
+      4,
+      11
+    ],
+    [
+      2,
+      7
+    ],
+    [
+      6,
+      10
+    ],
+    [
+      9,
+      1
+    ],
+    [
+      5,
+      12
+    ],
+    [
+      8,
+      3
+    ]
+  ]
+}
