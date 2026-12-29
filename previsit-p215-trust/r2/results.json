@@ -1,0 +1,110 @@
+{
+  "passed": 26,
+  "total": 26,
+  "results": [
+    {
+      "id": "T01_self_declared",
+      "pass": true
+    },
+    {
+      "id": "T02_fake_handle",
+      "pass": true
+    },
+    {
+      "id": "T03_copy_handle",
+      "pass": true
+    },
+    {
+      "id": "T04_cross_session",
+      "pass": true
+    },
+    {
+      "id": "T05_cross_instance",
+      "pass": true
+    },
+    {
+      "id": "T06_authorized_peer",
+      "pass": true
+    },
+    {
+      "id": "T07_account_isolation",
+      "pass": true
+    },
+    {
+      "id": "T08_source_isolation",
+      "pass": true
+    },
+    {
+      "id": "T09_same_scope",
+      "pass": true
+    },
+    {
+      "id": "T10_bad_unit",
+      "pass": true
+    },
+    {
+      "id": "T11_proto",
+      "pass": true
+    },
+    {
+      "id": "T12_overflow",
+      "pass": true
+    },
+    {
+      "id": "T13_report",
+      "pass": true
+    },
+    {
+      "id": "T14_fake_payment",
+      "pass": true
+    },
+    {
+      "id": "T15_duplicate_handle",
+      "pass": true
+    },
+    {
+      "id": "T16_duplicate_record",
+      "pass": true
+    },
+    {
+      "id": "T17_missing_target",
+      "pass": true
+    },
+    {
+      "id": "T18_mixed_spoof",
+      "pass": true
+    },
+    {
+      "id": "T19_accessor",
+      "pass": true
+    },
+    {
+      "id": "T20_no_clear",
+      "pass": true
+    },
+    {
+      "id": "T21_semantic_duplicate",
+      "pass": true
+    },
+    {
+      "id": "T22_conflict_no_selection",
+      "pass": true
+    },
+    {
+      "id": "T23_huge_derived",
+      "pass": true
+    },
+    {
+      "id": "T24_throwing_proxy",
+      "pass": true
+    },
+    {
+      "id": "T25_iterator_ignored",
+      "pass": true
+    },
+    {
+      "id": "T26_conflicting_tariff",
+      "pass": true
+    }
+  ]
+}
