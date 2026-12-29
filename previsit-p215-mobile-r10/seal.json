@@ -1,0 +1,30 @@
+{
+  "name": "天眼·反诈 V0.3 P21.5 R10.1",
+  "date": "2026-12-29",
+  "repo": "heq5610-collab/cloud-executor-test",
+  "base": "9b3711a40ca87abce45fa03d881ef9a63f8b31f8",
+  "prev": "previsit-p215-vision-r9/",
+  "home": "previsit-p215-mobile-r10/",
+  "branch": "research/previsit-p215-mobile-r10-9b3711a4-20261229",
+  "status": "PARTIAL_SEALED",
+  "contentCommit": "0b8f2d648b667acc0cbb55dc07a3c5ee083b9881",
+  "entry": "Phone10_1.js",
+  "ios": "VisionCompare10.swift",
+  "guide": "RESUME.md",
+  "scope": "Raw UTF-8 files except seal.json. No private images or OCR. No iOS runtime or actual paired pixel results. No merchant or commission proof.",
+  "sha256": {
+    "Phone10.js": "1530dd2b878123d0578a3aa72c83fb7dc4e9901124219dd45a6ca5cba3c1feb9",
+    "Phone10_1.js": "a8e36132adf14d15c3d728a4dfdb12f28140f982f44b23b5b0c621d9d6c42b3a",
+    "REPORT.md": "3e5cb8b639cd6a6b423123ed7901950338d3ccb9b2028ee5a2db1b4026e33fcb",
+    "RESUME.md": "4476300fec300fec8a053a3f781dd5e0b1ac860187bc65501d4a96cf1b6f211b",
+    "TightBands10.js": "fbb011cdddb890064cd0c7b6ca535a84db8d2fc9a64fc742f8db86c1d3876e72",
+    "VisionCompare10.swift": "08e28ca6ddcbbbf8d994e6c4c6c1e658ab427073c6f531103da4b0fa77984b7f",
+    "audit.json": "e474f8f415851038bf2747338e95991d6e5232129b7ebcdcdc46f212c3052da9",
+    "evidence.json": "4f6a575ccad3343b77f188346953dc8ef8bb2d2bb21fd8ea59f26504bb466bd2",
+    "geometry.cjs": "53a2a5fd36bee1fd3dd8c539251b484b4751f44ea2084ba1eddbbd7521b1d9a2",
+    "lock.json": "c9a917241fdbfef4e7de438987e55871857c579ba769113ce1d4b162531231e0",
+    "outcomes.json": "36c82cdb40ded9e15840ffa8c7b45f2bfedd0f6e5c09db9303980ac6604f94ac",
+    "predictions.json": "b5b8835d3b1eb2727add73718ab77f06b0116ecfbb665a41f94ebeb165bef4f8",
+    "verify.cjs": "2dfe1046cdfd5a447e2bdaa912e3a0a4ad1136c2b0b252f26e3e600ac3185d3c"
+  }
+}
