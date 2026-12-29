@@ -1,0 +1,154 @@
+{
+  "stage": "P21.5-ACQUISITION",
+  "date": "2026-12-29",
+  "base": "83d858f156e249b96b36e4a318c22a87f538d94d",
+  "scope": "incremental role attribution; no target visit, no contact, no transaction, no raw media",
+  "records": [
+    {
+      "id": "A1",
+      "source": "https://tousu.sina.com.cn/complaint/view/17394090169?sld=8d2b7110fc04b2757b05114224579c54",
+      "type": "complaint_self_report",
+      "submitted": "2026-03-03",
+      "claimed_amount_cny": 4976,
+      "channel_claim": "Douyin download 2026-03-01",
+      "initial_fee_claim_cny": 9,
+      "status": "processing",
+      "initial_unmatched": "2026-03-03",
+      "assigned": "2026-03-18",
+      "limits": "No ad material, ad ID or payment evidence; not current-window case, do not add to historical loss counts; discovery is channel attribute."
+    },
+    {
+      "id": "A2",
+      "source": "https://news.e23.cn/guonei/2026-03-15/2026031500015.html",
+      "type": "inherited_media_interview",
+      "channel_claim": "unspecified mobile ad",
+      "limits": "already counted in P21.5; do not infer same channel or aggregate victims."
+    },
+    {
+      "id": "A3",
+      "source": "https://tousu.sina.com.cn/complaint/view/17399682201?sld=d605c8ad26e3bb4a80fa592269b6a0a1",
+      "type": "complaint_self_report",
+      "submitted": "2026-07-12",
+      "claimed_amount_cny": 6463.42,
+      "channel_claim": "advertising and home page promises alleged, channel unspecified",
+      "status": "processing",
+      "limits": "No advertising asset, no independently visible receipts; no historical aggregate added."
+    },
+    {
+      "id": "D1",
+      "source": "https://app.mi.com/details?id=com.qiyue.mimi",
+      "type": "official_store_listing",
+      "name": "甜甜派对",
+      "developer": "宿迁齐悦网络科技有限公司",
+      "app_id": "1618746",
+      "package": "com.qiyue.mimi",
+      "version": "3.0.1",
+      "updated": "2026-11-17",
+      "size_mb": 212.75,
+      "status": "维护中",
+      "privacy_link_host": "h5.sqqy168.com"
+    },
+    {
+      "id": "D2",
+      "source": "https://app.mi.com/details?id=com.shihao.sweet",
+      "type": "official_store_listing",
+      "name": "甜丸",
+      "developer": "源飞网络科技（广州）有限公司",
+      "app_id": "1620019",
+      "package": "com.shihao.sweet",
+      "version": "3.0.1",
+      "updated": "2026-11-20",
+      "size_mb": 214.44,
+      "status": "维护中",
+      "privacy_link_host": "h5.sqqy168.com"
+    },
+    {
+      "id": "D3",
+      "source": "https://app.meizu.com/apps/public/detail?package_name=com.qiyue.mimi",
+      "type": "official_store_listing",
+      "name": "甜甜派对",
+      "developer": "宿迁齐悦网络科技有限公司",
+      "package": "com.qiyue.mimi",
+      "version": "3.0.1",
+      "updated": "2026-11-20",
+      "size_mb": 212.75,
+      "description": "AI matching and non-robot reply marketing assertion, not verified behavior"
+    },
+    {
+      "id": "D4",
+      "source": "https://apps.apple.com/cn/app/%E7%94%9C%E7%94%9C%E6%B4%BE%E5%AF%B9-%E8%BF%9E%E9%BA%A6%E8%81%8A%E5%A4%A9%E4%BA%A4%E5%8F%8B%E5%B9%B3%E5%8F%B0/id1473106230",
+      "type": "official_store_listing",
+      "name": "甜甜派对",
+      "developer_display_type": "individual display name; not verified legal identity",
+      "app_id": "1473106230",
+      "version_history_latest_visible": "4.3.3",
+      "date_label": "12月4日",
+      "alt_agent_view": "platform=tv showed older 4.2.8, variant/cache/date not resolved",
+      "privacy_link_host": "h5.sqqy168.com",
+      "currency_label": "印币",
+      "iap_options": [
+        [
+          6,
+          4.2
+        ],
+        [
+          12,
+          8.4
+        ],
+        [
+          30,
+          21
+        ],
+        [
+          108,
+          75.6
+        ],
+        [
+          50,
+          35
+        ],
+        [
+          518,
+          362.6
+        ]
+      ],
+      "limits": "catalog offers only; no actual charge, refund, or settlement proof; do not merge with claimed 米豆."
+    },
+    {
+      "id": "P1",
+      "source": "https://support.apple.com/zh-cn/118212",
+      "type": "official_guidance",
+      "note": "purchase history supports looking up existing purchases; not proof of any target payment"
+    },
+    {
+      "id": "P2",
+      "source": "https://support.apple.com/zh-cn/118223",
+      "type": "official_guidance",
+      "note": "Apple purchase refund request possible for eligible items; approval and receipt of funds separate"
+    },
+    {
+      "id": "P3",
+      "source": "https://www.apple.com.cn/legal/internet-services/itunes/cn/terms.html",
+      "type": "official_terms",
+      "note": "commercial roles may differ by transaction, see section B; do not infer merchant from store listing"
+    }
+  ],
+  "comparisons": {
+    "android_same_version": true,
+    "android_same_privacy_host": true,
+    "android_distinct_package": true,
+    "android_distinct_developer": true,
+    "android_permission_list_high_similarity": true,
+    "permission_declaration_not_runtime_collection": true,
+    "ios_android_identity": "UNKNOWN",
+    "ad_platform_paid_campaign": "UNKNOWN",
+    "ad_spend": "UNKNOWN",
+    "merchant": "UNKNOWN",
+    "beneficiary": "UNKNOWN",
+    "commission": "UNKNOWN",
+    "refund": "UNKNOWN",
+    "specific_ad_asset_count": 0,
+    "original_payment_receipt_count": 0
+  },
+  "dedup": "Historical complaint sources used for channel attributes only; not added to 104 or cumulative loss; old evidence A2 inherited. No verified historic whole-project novelty asserted."
+}
