@@ -1,0 +1,49 @@
+{
+  "answer": {
+    "salt": "4ed7e8c4925f6f40d3ffcd98d8bc3762125e9f53a7af478fb612bf96b3e1c52d",
+    "answers": [
+      [
+        "V1",
+        "PAUSE"
+      ],
+      [
+        "V2",
+        "TERMS"
+      ],
+      [
+        "V3",
+        "PAUSE"
+      ],
+      [
+        "V4",
+        "TERMS"
+      ]
+    ]
+  },
+  "predictionSha256": "b5cfac3d1142322b1b82c9293892802ed71d6e1640b39048b7ae53d35dd3171a",
+  "predictionCommit": "d21300e96cdd81d0c19429fdde34eddb040c75f7",
+  "score": [
+    {
+      "version": "R8",
+      "n": 4,
+      "correct": 0,
+      "positives": 2,
+      "hits": 0,
+      "terms": 2,
+      "falsePauses": 0,
+      "review": 4
+    },
+    {
+      "version": "R8.1",
+      "n": 4,
+      "correct": 0,
+      "positives": 2,
+      "hits": 0,
+      "terms": 2,
+      "falsePauses": 0,
+      "review": 4
+    }
+  ],
+  "sources": "All four continuous passages matched against their pages. V1 & V3 are third-person warning excerpts taken out of context; V4 describes a historical time-limited offer.",
+  "independentRecount": "Author checked predictions and commitments at the given commit, independently counted both scores and 0 changes."
+}
