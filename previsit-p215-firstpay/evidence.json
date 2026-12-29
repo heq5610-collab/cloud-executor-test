@@ -20,14 +20,16 @@
       "type": "media_investigation",
       "url": "https://finance.sina.com.cn/jjxw/2026-01-21/doc-inhhzppz5528291.shtml",
       "facts": "报道记者观察伊对免费额度后收费，女性账号回复可得小额奖励。",
-      "limit": "媒体观察，不代表所有女性账号或具体案件，不是监管认定"
+      "limit": "媒体观察，不代表所有女性账号或具体案件，不是监管认定",
+      "status": "INDEPENDENT_MEDIA_CROSS_SUPPORT_NOT_NEW_PLATFORM"
     },
     {
       "id": "FP-E04",
       "type": "public_company_draft_disclosure",
       "url": "https://www1.hkexnews.hk/app/sehk/2026/108391/a131577/sehk26040103951.pdf#page=23",
-      "facts": "2026-04-01申请稿第152页，伊对/贴贴主持人分成20%-52%，存在等级差异。历史P21.5四目录未命中该资料",
-      "limit": "企业自述草稿，非当前实际结算凭证，不外推甜丸；未全面去重P21.4"
+      "facts": "2026-04-01申请稿第152页，伊对/贴贴主持人分成20%-52%。已在P21.4 field及reg目录收录，同源回读，不计新增。",
+      "limit": "企业自述草稿，非实际结算凭证，不外推甜丸",
+      "status": "HISTORICAL_RECHECK_NOT_NEW"
     },
     {
       "id": "FP-E05",
