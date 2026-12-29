@@ -1,0 +1,37 @@
+{
+  "date": "2026-12-29",
+  "project": "天眼·反诈 V0.3 P21.5 R6.3",
+  "status": "PARTIAL_SEALED",
+  "base": "114859c7dd9ba1fa97d5bf44c0fac48a762ca827",
+  "branch": "research/previsit-p215-terms-r6-114859c7-20261229",
+  "home": "previsit-p215-terms-r6/",
+  "contentCommit": "3408bfba8cc7fdd6cc3bca558d13f17a1239124c",
+  "entry": "TianyanPhoneR6.js",
+  "sha256": {
+    "REPORT.md": "caffe2cf6901da97defbef7f263d6c358335915c1d3a570bc07453b80b8dbe32",
+    "RESUME.md": "3a2b8d75c38c8eece2e653e15b3d0b9f595a9e5abdc71adbae757543b2e5f28d",
+    "TianyanPhoneR6.js": "dac9e0e8d4cbb3e8e5786cccfa085755f76c8888acfbb81cb61f784c20400c3e",
+    "audit.json": "be81087788a2b3453cca94b0ac08c94dd07c8b83bde0b6da02a0f226cac75fd5",
+    "candidate.js": "4fd9429d1653791b3f3f716765a2df2d47daf2d0c63620d299ba86688329bccd",
+    "commitmentK.json": "8008fddb3e0fb6a7f9f7532f2dca1d9429325b786dd4d0768539c4b76f686e47",
+    "commitmentV.json": "a6381b51df06389720ce7caaa7e8d4c0b16f215ed662df8e3a9622b43db2880e",
+    "core.js": "f2b841389fecc461c2a3ea8f4a49459cb631dffc2116ccb0ce8bff8067f0a670",
+    "evidence.json": "5e2601da859d58400943f76391c7c406815f81e976450a1ff9c6cba1e6b1e7db",
+    "holdout.json": "b4cab276ff100c7c174979ea9b46c8a5eb459fe228fd47fc7917fbc34cd108ef",
+    "predictions.json": "078662653643de509e04abef97466d7c151025acfa0e7ed6a60cb5ad366714a3",
+    "predictionsV.json": "49185fcb8372e72302f64b3474adadc9d0c2267932b0f8865046f7d01a73f0c2",
+    "public.json": "d5cf1ae84ad771cea08e8414d6d1dd4d1d09287b8b676f5a9832c6b47838f088",
+    "recount.cjs": "8ccb6453f454ca27fc9bbca524d66c2536c64027da2f3cece82e22bfcaffa5fa",
+    "reveal.json": "e90e2fae655689d300a7493c7e170bfb18d77be1c7575363c6e4102f5d24f56f",
+    "revealV.json": "900e95a8ecf4100a1eae4d03b99a81a57cec8e550fd0aaa839e6c79606034c07",
+    "review.js": "322c6a542b43f08fd7554a760f810b5061428640939553fd3d928ce0f6709e70",
+    "screens.json": "c61f1de898de6b18c837a14ad09227ff3e3f704898aed5c4e6ef08705c7b50ce"
+  },
+  "limits": [
+    "research only",
+    "OCR text, no pixels on device",
+    "K 1/3, V 1/4 incl one shared source, V2-V4 1/3",
+    "no new blind score after repairs",
+    "merchant, guild revenue, payout, refund credits and agency outcomes unverified"
+  ]
+}
