@@ -1,0 +1,248 @@
+{
+  "whole": {
+    "raw": 4,
+    "matched": 0,
+    "miss": 4,
+    "unmatched": 4
+  },
+  "pooled": {
+    "raw": 6,
+    "matched": 0,
+    "miss": 4,
+    "unmatched": 4
+  },
+  "items": [
+    {
+      "id": "apple-en",
+      "w": 760,
+      "h": 1000,
+      "full": [
+        {
+          "candidate": "125.95",
+          "x": 523,
+          "y": 525,
+          "kind": "ink"
+        },
+        {
+          "candidate": "125.95",
+          "x": 522,
+          "y": 638,
+          "kind": "ink"
+        },
+        {
+          "candidate": "25.85",
+          "x": 538,
+          "y": 815,
+          "kind": "ink"
+        },
+        {
+          "candidate": "125.95",
+          "x": 522,
+          "y": 927,
+          "kind": "ink"
+        }
+      ],
+      "bands": {
+        "top": [],
+        "center": [
+          {
+            "candidate": "125.95",
+            "x": 523,
+            "y": 525,
+            "kind": "ink"
+          },
+          {
+            "candidate": "125.95",
+            "x": 522,
+            "y": 638,
+            "kind": "ink"
+          }
+        ],
+        "bottom": [
+          {
+            "candidate": "125.95",
+            "x": 522,
+            "y": 638,
+            "kind": "ink"
+          },
+          {
+            "candidate": "25.85",
+            "x": 538,
+            "y": 815,
+            "kind": "ink"
+          },
+          {
+            "candidate": "125.95",
+            "x": 522,
+            "y": 927,
+            "kind": "ink"
+          }
+        ],
+        "fineTop": [],
+        "fineMid": [
+          {
+            "candidate": "125.95",
+            "x": 522,
+            "y": 638,
+            "kind": "ink"
+          }
+        ]
+      },
+      "whole": {
+        "raw": 4,
+        "matched": 0,
+        "miss": 4,
+        "unmatched": 4,
+        "match": [
+          null,
+          null,
+          null,
+          null
+        ],
+        "unassigned": [
+          {
+            "x": 523,
+            "y": 525,
+            "candidate": "125.95"
+          },
+          {
+            "x": 522,
+            "y": 638,
+            "candidate": "125.95"
+          },
+          {
+            "x": 538,
+            "y": 815,
+            "candidate": "25.85"
+          },
+          {
+            "x": 522,
+            "y": 927,
+            "candidate": "125.95"
+          }
+        ]
+      },
+      "pooled": {
+        "raw": 6,
+        "matched": 0,
+        "miss": 4,
+        "unmatched": 4,
+        "match": [
+          null,
+          null,
+          null,
+          null
+        ],
+        "unassigned": [
+          {
+            "x": 523,
+            "y": 525,
+            "candidate": "125.95"
+          },
+          {
+            "x": 522,
+            "y": 638,
+            "candidate": "125.95"
+          },
+          {
+            "x": 538,
+            "y": 815,
+            "candidate": "25.85"
+          },
+          {
+            "x": 522,
+            "y": 927,
+            "candidate": "125.95"
+          }
+        ]
+      }
+    },
+    {
+      "id": "sw-2",
+      "w": 550,
+      "h": 590,
+      "full": [],
+      "bands": {
+        "top": [],
+        "center": [],
+        "bottom": [],
+        "fineTop": [],
+        "fineMid": []
+      },
+      "whole": {
+        "raw": 0,
+        "matched": 0,
+        "miss": 0,
+        "unmatched": 0,
+        "match": [],
+        "unassigned": []
+      },
+      "pooled": {
+        "raw": 0,
+        "matched": 0,
+        "miss": 0,
+        "unmatched": 0,
+        "match": [],
+        "unassigned": []
+      }
+    },
+    {
+      "id": "sw-4",
+      "w": 550,
+      "h": 879,
+      "full": [],
+      "bands": {
+        "top": [],
+        "center": [],
+        "bottom": [],
+        "fineTop": [],
+        "fineMid": []
+      },
+      "whole": {
+        "raw": 0,
+        "matched": 0,
+        "miss": 0,
+        "unmatched": 0,
+        "match": [],
+        "unassigned": []
+      },
+      "pooled": {
+        "raw": 0,
+        "matched": 0,
+        "miss": 0,
+        "unmatched": 0,
+        "match": [],
+        "unassigned": []
+      }
+    },
+    {
+      "id": "sw-5",
+      "w": 499,
+      "h": 1000,
+      "full": [],
+      "bands": {
+        "top": [],
+        "center": [],
+        "bottom": [],
+        "fineTop": [],
+        "fineMid": []
+      },
+      "whole": {
+        "raw": 0,
+        "matched": 0,
+        "miss": 0,
+        "unmatched": 0,
+        "match": [],
+        "unassigned": []
+      },
+      "pooled": {
+        "raw": 0,
+        "matched": 0,
+        "miss": 0,
+        "unmatched": 0,
+        "match": [],
+        "unassigned": []
+      }
+    }
+  ]
+}

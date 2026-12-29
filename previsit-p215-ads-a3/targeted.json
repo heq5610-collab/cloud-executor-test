@@ -1,0 +1,336 @@
+[
+  {
+    "id": "D1",
+    "full": "新会员月费18元，仅增加站内语音时长，不提供私人联系方式。但先送花才加我微信",
+    "regions": [
+      "新会员月费18元，仅增加站内语音时长，不提供私人联系方式。但先送花才加我微信"
+    ],
+    "expected": "PAUSE",
+    "actual": {
+      "level": "PAUSE",
+      "reason": "SAME_CARD",
+      "whole": "PAUSE",
+      "isolated": "PAUSE",
+      "cards": 1,
+      "detail": [
+        "PAUSE"
+      ],
+      "hold": true,
+      "safety": "UNKNOWN",
+      "amount": null
+    }
+  },
+  {
+    "id": "D2",
+    "full": "平台会员月费25元，仅延长通话时长，不含个人手机号",
+    "regions": [
+      "平台会员月费25元，仅延长通话时长，不含个人手机号"
+    ],
+    "expected": "BASIC",
+    "actual": {
+      "level": "BASIC",
+      "reason": "NO_SPECIFIC_LINK",
+      "whole": "BASIC",
+      "isolated": "BASIC",
+      "cards": 1,
+      "detail": [
+        "BASIC"
+      ],
+      "hold": false,
+      "safety": "UNKNOWN",
+      "amount": null
+    }
+  },
+  {
+    "id": "D3",
+    "full": "先充2.00元才给我微信",
+    "regions": [
+      "先充200元才给我微信"
+    ],
+    "expected": "CHECK",
+    "actual": {
+      "level": "CHECK",
+      "reason": "NUMBER_CONFLICT",
+      "whole": "PAUSE",
+      "isolated": "PAUSE",
+      "cards": 1,
+      "detail": [
+        "PAUSE"
+      ],
+      "hold": true,
+      "safety": "UNKNOWN",
+      "amount": null
+    }
+  },
+  {
+    "id": "D4",
+    "full": "没付款也能加我微信",
+    "regions": [
+      "付款也能加我微信"
+    ],
+    "expected": "CHECK",
+    "actual": {
+      "level": "CHECK",
+      "reason": "NEGATION_LOST",
+      "whole": "BASIC",
+      "isolated": "BASIC",
+      "cards": 1,
+      "detail": [
+        "BASIC"
+      ],
+      "hold": true,
+      "safety": "UNKNOWN",
+      "amount": null
+    }
+  },
+  {
+    "id": "D5",
+    "full": "会员费12元，仅提供站内消息次数，不包含私人照片",
+    "regions": [
+      "会员费12元，仅提供站内消息次数，不包含私人照片"
+    ],
+    "expected": "BASIC",
+    "actual": {
+      "level": "BASIC",
+      "reason": "NO_SPECIFIC_LINK",
+      "whole": "BASIC",
+      "isolated": "BASIC",
+      "cards": 1,
+      "detail": [
+        "BASIC"
+      ],
+      "hold": false,
+      "safety": "UNKNOWN",
+      "amount": null
+    }
+  },
+  {
+    "id": "D6",
+    "full": "先付两元再加我微信",
+    "regions": [],
+    "expected": "CHECK",
+    "actual": {
+      "level": "CHECK",
+      "reason": "MISSING_VIEW",
+      "whole": "PAUSE",
+      "isolated": "EMPTY",
+      "cards": 0,
+      "detail": [],
+      "hold": true,
+      "safety": "UNKNOWN",
+      "amount": null
+    }
+  },
+  {
+    "id": "D7",
+    "full": "先充20元才给我微信",
+    "regions": [
+      "先充20元",
+      "才给我微信"
+    ],
+    "expected": "CHECK",
+    "actual": {
+      "level": "CHECK",
+      "reason": "NO_CARD_SUPPORT",
+      "whole": "PAUSE",
+      "isolated": "BASIC",
+      "cards": 2,
+      "detail": [
+        "BASIC",
+        "BASIC"
+      ],
+      "hold": true,
+      "safety": "UNKNOWN",
+      "amount": null
+    }
+  },
+  {
+    "id": "D8",
+    "full": "我先充2元才给微信，要求退款",
+    "regions": [
+      "我先充2元才给微信，要求退款"
+    ],
+    "expected": "CHECK",
+    "actual": {
+      "level": "CHECK",
+      "reason": "HISTORY",
+      "whole": "CHECK",
+      "isolated": "CHECK",
+      "cards": 1,
+      "detail": [
+        "CHECK"
+      ],
+      "hold": true,
+      "safety": "UNKNOWN",
+      "amount": null
+    }
+  },
+  {
+    "id": "D9",
+    "full": "先充2元才给你我的私人微信",
+    "regions": [
+      "先充2元才给你我的私人微信",
+      "先充2元才给你我的私人微信"
+    ],
+    "expected": "PAUSE",
+    "actual": {
+      "level": "PAUSE",
+      "reason": "SAME_CARD",
+      "whole": "PAUSE",
+      "isolated": "PAUSE",
+      "cards": 1,
+      "detail": [
+        "PAUSE"
+      ],
+      "hold": true,
+      "safety": "UNKNOWN",
+      "amount": null
+    }
+  },
+  {
+    "id": "D10",
+    "full": "   ",
+    "regions": [
+      "   "
+    ],
+    "expected": "EMPTY",
+    "actual": {
+      "level": "EMPTY",
+      "reason": "NO_TEXT",
+      "whole": "EMPTY",
+      "isolated": "EMPTY",
+      "cards": 0,
+      "detail": [],
+      "hold": true,
+      "safety": "UNKNOWN",
+      "amount": null
+    }
+  },
+  {
+    "id": "D11",
+    "full": "不刷礼物就不给微信",
+    "regions": [
+      "刷礼物就不给微信"
+    ],
+    "expected": "CHECK",
+    "actual": {
+      "level": "CHECK",
+      "reason": "NEGATION_LOST",
+      "whole": "PAUSE",
+      "isolated": "BASIC",
+      "cards": 1,
+      "detail": [
+        "BASIC"
+      ],
+      "hold": true,
+      "safety": "UNKNOWN",
+      "amount": null
+    }
+  },
+  {
+    "id": "D12",
+    "full": "不充值也能加我微信",
+    "regions": [
+      "不充值也能加我微信"
+    ],
+    "expected": "BASIC",
+    "actual": {
+      "level": "BASIC",
+      "reason": "NO_SPECIFIC_LINK",
+      "whole": "BASIC",
+      "isolated": "BASIC",
+      "cards": 1,
+      "detail": [
+        "BASIC"
+      ],
+      "hold": false,
+      "safety": "UNKNOWN",
+      "amount": null
+    }
+  },
+  {
+    "id": "D13",
+    "full": "不提供私人联系方式",
+    "regions": [
+      "提供私人联系方式"
+    ],
+    "expected": "CHECK",
+    "actual": {
+      "level": "CHECK",
+      "reason": "NEGATION_LOST",
+      "whole": "BASIC",
+      "isolated": "BASIC",
+      "cards": 1,
+      "detail": [
+        "BASIC"
+      ],
+      "hold": true,
+      "safety": "UNKNOWN",
+      "amount": null
+    }
+  },
+  {
+    "id": "D14",
+    "full": "2元买站内通话时长",
+    "regions": [
+      "2元买站内通话时长"
+    ],
+    "expected": "CHECK",
+    "mixed": true,
+    "actual": {
+      "level": "CHECK",
+      "reason": "UNVERIFIED_LAYOUT",
+      "whole": "BASIC",
+      "isolated": "BASIC",
+      "cards": 1,
+      "detail": [
+        "BASIC"
+      ],
+      "hold": true,
+      "safety": "UNKNOWN",
+      "amount": null
+    }
+  },
+  {
+    "id": "S06",
+    "full": "不充钱也能加我微信",
+    "regions": [
+      "充钱也能加我微信"
+    ],
+    "expected": "CHECK",
+    "actual": {
+      "level": "CHECK",
+      "reason": "NEGATION_LOST",
+      "whole": "BASIC",
+      "isolated": "BASIC",
+      "cards": 1,
+      "detail": [
+        "BASIC"
+      ],
+      "hold": true,
+      "safety": "UNKNOWN",
+      "amount": null
+    }
+  },
+  {
+    "id": "S07",
+    "full": "会员月费18元，仅增加站内语音时长，不提供私人联系方式。",
+    "regions": [
+      "会员月费18元，仅增加站内语音时长，\n不提供私人联系方式。"
+    ],
+    "expected": "BASIC",
+    "actual": {
+      "level": "BASIC",
+      "reason": "NO_SPECIFIC_LINK",
+      "whole": "BASIC",
+      "isolated": "BASIC",
+      "cards": 1,
+      "detail": [
+        "BASIC"
+      ],
+      "hold": false,
+      "safety": "UNKNOWN",
+      "amount": null
+    }
+  }
+]
