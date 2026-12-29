@@ -1,0 +1,56 @@
+{
+  "tests": [
+    {
+      "name": "claim download",
+      "pass": true
+    },
+    {
+      "name": "claim not paid placement",
+      "pass": true
+    },
+    {
+      "name": "asset alone",
+      "pass": true
+    },
+    {
+      "name": "verified placement",
+      "pass": true
+    },
+    {
+      "name": "store provider",
+      "pass": true
+    },
+    {
+      "name": "store not merchant",
+      "pass": true
+    },
+    {
+      "name": "verified receipt",
+      "pass": true
+    },
+    {
+      "name": "receipt not beneficiary",
+      "pass": true
+    },
+    {
+      "name": "verified settlement",
+      "pass": true
+    },
+    {
+      "name": "unverified commission",
+      "pass": true
+    },
+    {
+      "name": "closed not refund",
+      "pass": true
+    },
+    {
+      "name": "verified refund",
+      "pass": true
+    }
+  ],
+  "pass": 12,
+  "total": 12,
+  "independent": "commission and complaints subagents carried out separate passive retrieval; no direct merchant, commission, ad asset verified; cross-store listing verified by complaints agent and root; no underlying app binary or pixel review",
+  "status": "PARTIAL"
+}
