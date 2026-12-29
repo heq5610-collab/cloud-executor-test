@@ -1,0 +1,35 @@
+{
+  "project": "Tianyan V0.3 P21.5 TRUST R2",
+  "date": "2026-12-29",
+  "status": "PARTIAL_SEALED_RESEARCH_ONLY",
+  "base": "962835dc35332e0e608931d06622c97fe3ecd970",
+  "evidenceCommit": "1ad2674d7df25030906a8e55d6906211e2e6a0c8",
+  "branch": "research/previsit-p215-trust-20261229",
+  "sha256": {
+    "previsit-p215-trust/ingress.cjs": "00a1a0f98780b3ec31f91e90ea310683afa526719e38820687bf0b823c67e56c",
+    "previsit-p215-trust/test.cjs": "45b19cfa10af47c5df0c19e9c64c75b1f63dac97aceabcccf72643f0dda483f5",
+    "previsit-p215-trust/results.json": "7cd33992f5d77fa4de70854514661bb81c6301174b42de883a2ab2e4360990b7",
+    "previsit-p215-trust/REPORT.md": "1d28d148134e24db3a869e1d8ef7307e6804a0dbced3c917dc8a9785e32465b4",
+    "previsit-p215-trust/r2/ingress.cjs": "f59085ef44d6a4bd96484ebdceedfc4ef57aea2ab6878ac81dda7c3cdff134c7",
+    "previsit-p215-trust/r2/test.cjs": "46b46aa2b3c51060e4f888893ce2089298a14044412dea59e8ee07d2e204e71d",
+    "previsit-p215-trust/r2/results.json": "a871d599c112518e8e905e3fae0a66ddf740f2f794772be3a9fc0cca6e6d26e3",
+    "previsit-p215-trust/r2/AUDIT.md": "a991edba08e58183fcf2c9bd9ea5ef900186f5c5a56dae2d75c78aa5774b0409"
+  },
+  "audit": {
+    "initialExploratory": 8,
+    "initialIssues": 7,
+    "initialIndependentRegression": "20/20",
+    "r2IndependentRegression": "26/26",
+    "oldFourCounterexamples": "4/4 independently verified fixed",
+    "readback": "8/8 before seal",
+    "production": false
+  },
+  "pending": [
+    "private pixel OCR",
+    "host authentication and authorization",
+    "real normal-business validation",
+    "actual merchant and fund flow",
+    "complaint population reconciliation"
+  ],
+  "next": "Resume private executor and real-case extraction; do not rerun sealed engineering tests unless impacted; mother and P22 unchanged."
+}
