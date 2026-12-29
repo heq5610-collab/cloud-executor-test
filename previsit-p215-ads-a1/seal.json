@@ -1,0 +1,26 @@
+{
+  "format": 1,
+  "project": "天眼·反诈 V0.3 P21.5",
+  "work": "ADS-A1",
+  "date": "2026-12-29",
+  "timezone": "Asia/Shanghai",
+  "status": "PARTIAL_SEALED",
+  "branch": "research/previsit-p215-ads-a1-2f363610-20261229",
+  "directory": "previsit-p215-ads-a1/",
+  "base": "2f36361016e0300f7b75b6b49526899915b3217c",
+  "contentCommit": "d4aebe44b7563156133ce0ef6954cec3f7752c56",
+  "scope": "按仓库原始 UTF-8 字节计算，不含本清单。未封存网页、个人信息、用户原件。案件及归因待核。",
+  "sha256": {
+    "FIELD.md": "1c0bd55089f57caabe1573ea0c9f0a2008b1f9fb755b89609ab2ec1fb359d56b",
+    "REPORT.md": "b124473f436cc7a9cde3f4d5a5419ef13bfab2f32005d50845881d1235d14e44",
+    "RESUME.md": "66fb986310a573737b5ccda5729be986de3aceb535af3b265ad3527584d21022",
+    "audit.json": "b64c76b3c325ed7ae8e2376364e4f18c5b821c6fa73536aa9b013ff4250d5d32",
+    "cases.json": "e696315aea11bf19cd5862a3f05ca71ab946ede7a8a749b180e872241a41ab7d",
+    "compare-ad.cjs": "2ee5bff4df92c15f957172d13d4529517f537ed144c05a32309d227f7442511b",
+    "money.json": "4b1adae8a8b0634a5b33184d64a3fcd4a04d8bcb50bc64b0a72dde11627f7d1a",
+    "sources.json": "95b62736e7a76c9a5d535b4cfbe7fbcd88f305c770eb19a083c449971b484dfa",
+    "tests.cjs": "548a53df7a87ae2b5e669ec8293e8e4b95d62eb0681609c336330ee3f9db7410",
+    "verify.cjs": "6369de40f6fadb18dc60a00832f9325ba68eacb19df0426845d4795f9c8ecffa",
+    "video-index.json": "059a1b87d62717d9475407f2bf504f14968e4cb68653baf3080ba409a722cb51"
+  }
+}
