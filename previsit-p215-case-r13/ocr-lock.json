@@ -1,0 +1,97 @@
+{
+  "note": "Exploratory, after visual selection. Two independent visual readings. Same pixels, Decimal12 unchanged. Count magnitude and sign separately. Compare visible decimal magnitudes by location (one-to-one y within 12 pixels, horizontal within 20). Integers as unsupported, do not impute zeros. No signed payment inferences. Keep corrections separate.",
+  "zones": {
+    "top": [
+      0,
+      42
+    ],
+    "center": [
+      28,
+      76
+    ],
+    "bottom": [
+      56,
+      100
+    ],
+    "fineTop": [
+      12,
+      29
+    ],
+    "fineMid": [
+      54,
+      72
+    ]
+  },
+  "source": {
+    "P0": {
+      "webAsset": "https://cdsassets.apple.com/live/7WUAS350/images/ios/locale/zh-cn/ios-26-iphone-16-pro-app-store-name-purchase-history.png",
+      "base64TextSha": "a09f4bf1a0394dac5f15c49eb79c1c4a9d8f6acf25343d40ece3a1a5c55fbd93"
+    },
+    "P1": {
+      "webAsset": "https://www.shanwei.gov.cn/img/0/378/378832/1142902.png",
+      "base64TextSha": "fcd50b3f8800468665eb73c069e094b3f3a78d19e50f83831be47d0d0902c2cb"
+    },
+    "P2": {
+      "webAsset": "https://www.shanwei.gov.cn/img/0/378/378830/1142902.png",
+      "base64TextSha": "0604129d7096dd8a41bb50cd52cb0b00e07816ee9db51bf1286620bacfc775f9"
+    }
+  },
+  "references": {
+    "P0": [
+      [
+        545,
+        526,
+        "11.00"
+      ],
+      [
+        545,
+        638,
+        "11.00"
+      ]
+    ],
+    "P1": [
+      [
+        358,
+        494,
+        "158.19"
+      ],
+      [
+        358,
+        547,
+        "-158.19"
+      ],
+      [
+        363,
+        580,
+        "-85.42"
+      ],
+      [
+        363,
+        612,
+        "-72.77"
+      ]
+    ],
+    "P2": [
+      [
+        444,
+        320,
+        "1.78"
+      ],
+      [
+        440,
+        378,
+        "2.66"
+      ]
+    ]
+  },
+  "integers": {
+    "P1": [
+      "0",
+      "0"
+    ],
+    "P2": [
+      "2"
+    ]
+  },
+  "unknown": "obscured total in P2"
+}
