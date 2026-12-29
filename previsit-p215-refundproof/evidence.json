@@ -1,0 +1,125 @@
+{
+  "schema": "p215-refundproof-v1",
+  "date": "2026-12-29",
+  "parent": "d1c4a2453c6fba77c6b8bf19550cf223495743c1",
+  "candidateCommit": "54a8be2911e0cc9e7415d6643d092eeb5cb4b3ab",
+  "scope": "Reused real complaint photos, new text extraction engineering; no new cases and no pixel OCR. Private identifiers and raw text omitted.",
+  "realOCR": {
+    "source": "Library machine extracted text; image pointers only, no pixel bytes",
+    "rows": [
+      {
+        "id": "C1",
+        "idMatch": true,
+        "closingTimestampPresent": true,
+        "timestampCount": 3,
+        "unreadableSemantics": true
+      },
+      {
+        "id": "C2",
+        "idMatch": true,
+        "closingTimestampPresent": true,
+        "timestampCount": 2,
+        "unreadableSemantics": true
+      },
+      {
+        "id": "C3",
+        "idMatch": true,
+        "closingTimestampPresent": true,
+        "timestampCount": 3,
+        "unreadableSemantics": true
+      },
+      {
+        "id": "C4",
+        "idMatch": true,
+        "closingTimestampPresent": true,
+        "timestampCount": 3,
+        "unreadableSemantics": true
+      },
+      {
+        "id": "C5",
+        "idMatch": true,
+        "closingTimestampPresent": true,
+        "timestampCount": 3,
+        "unreadableSemantics": true
+      },
+      {
+        "id": "C6",
+        "idMatch": true,
+        "closingTimestampPresent": true,
+        "timestampCount": 4,
+        "unreadableSemantics": true
+      },
+      {
+        "id": "C7",
+        "idMatch": true,
+        "closingTimestampPresent": true,
+        "timestampCount": 3,
+        "unreadableSemantics": true
+      }
+    ],
+    "idMatches": 7,
+    "closingTimestampContained": 7,
+    "closureSemanticRecognized": 0,
+    "refundVerified": 0,
+    "distinctValidTimestamps": 21,
+    "notes": "A repeated timestamp may correspond to multiple actions; timestamp inclusion is not event-role recognition. One corrupted year was not repaired."
+  },
+  "closureAudit": {
+    "window": "2026-11-30 to 2026-12-29 inclusive (calendar-date interpretation, dashboard exact window UNKNOWN)",
+    "uniqueNumberedRows": 7,
+    "withinWindowByClosureDate": 4,
+    "outsideByClosureDate": 3,
+    "withdrawn": 6,
+    "reportedResolved": 1,
+    "verifiedRefunds": 0,
+    "distinctPersons": "UNKNOWN",
+    "unidentifiedAdditionalText": {
+      "claimedAmountCNY": 2605,
+      "closure": "2026-11-30",
+      "reason": "withdrawn",
+      "dedup": "UNKNOWN; excluded from numbered denominator"
+    },
+    "initialDateWindow": "3 clearly existed before window; remaining four first complaint date UNKNOWN; cannot infer 5 current dashboard completions"
+  },
+  "publicFunding": [
+    {
+      "source": "https://www.94lives.com/Tabs/goodsDetail?categoryId=2370",
+      "basis": "search index only",
+      "finding": "advertises Tiantian Party virtual token sales; same token label as some Tianwan complaints; authorization, app identity, real transactions and merchant UNKNOWN"
+    },
+    {
+      "source": "https://www.158card.com/card.php?page=94",
+      "basis": "search index only",
+      "finding": "advertises Tianwan virtual token sales; authorization, actual settlement and merchant UNKNOWN"
+    },
+    {
+      "source": "https://pay.wechatpay.cn/doc/v3/merchant/4013071246",
+      "basis": "official payment documentation",
+      "finding": "merchant ID, submerchant ID, original order ID, refund ID, application and success timestamps are distinct; no target receipt"
+    },
+    {
+      "source": "https://support.apple.com/zh-cn/118224",
+      "basis": "official support",
+      "finding": "refund approval and account credit are distinct"
+    },
+    {
+      "source": "https://blog.huya.com/policy/3241",
+      "basis": "official historical 2024 policy, not target",
+      "finding": "conditional guild and streamer share and bonuses; policy dates and bases required; not extrapolated"
+    },
+    {
+      "source": "https://www.douyu.com/protocal/club",
+      "basis": "official contract comparator, not target",
+      "finding": "registered share arrangements and bank settlement; no evidence of Tianwan use"
+    }
+  ],
+  "actualMerchant": "UNKNOWN",
+  "commissionRatio": "UNKNOWN",
+  "guildRelationship": "UNKNOWN",
+  "limitations": [
+    "third-party commercial listing is not proof of authorization or actual payment",
+    "no full 104 complainant dataset",
+    "no original receipt or pixel data",
+    "no real-case performance claim"
+  ]
+}
