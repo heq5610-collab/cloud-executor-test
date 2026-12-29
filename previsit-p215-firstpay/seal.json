@@ -1,0 +1,63 @@
+{
+  "stage": "P21.5-FIRSTPAY",
+  "status": "PARTIAL_SEALED",
+  "base": "6276917e81f980da07110347f6df2a87fbcba2f3",
+  "preseal": "fc4ef9715004879e56dda027b7eea387bc63694a",
+  "files": [
+    {
+      "path": "previsit-p215-firstpay/protocol.json",
+      "bytes": 1449,
+      "sha256": "c803ba0cd55f07c15d28ef0e36f7e44f2be3181fe3cbea1fc051a06e1aa4abfe",
+      "git_blob": "ab8418abdef9322a0d6fe36c68c4befb707d708d"
+    },
+    {
+      "path": "previsit-p215-firstpay/evidence.json",
+      "bytes": 3137,
+      "sha256": "f1e2a71e290331e5342dabdf4a70a5cc8c3a23f4789a3a62fb3a64bb3d8688f3",
+      "git_blob": "79c10cdd0d947eb4dcdac8690a45bb00e30c1cb7"
+    },
+    {
+      "path": "previsit-p215-firstpay/questions.json",
+      "bytes": 5837,
+      "sha256": "bd81b4cdef1f0bf4a8b0593db0716e34666fba1a94a5b999a4d8460ead70a69b",
+      "git_blob": "3e120c17942cd3970194d14a9665461f1c15b570"
+    },
+    {
+      "path": "previsit-p215-firstpay/commitment.json",
+      "bytes": 470,
+      "sha256": "7c6e1e4eb5db1a136f6f403f5ea660eb30d2cdbb545b51bef4e63625738df040",
+      "git_blob": "0aeb2cf5418f3dd8eccbe7f83e0e5953e0056f49"
+    },
+    {
+      "path": "previsit-p215-firstpay/predictions.json",
+      "bytes": 1708,
+      "sha256": "108aacbf314fa57e7d14f463c652e7e91bee1d7331cf8f084688aa36e96db982",
+      "git_blob": "72e7e7e9262867bbf1854b7a68903436dc285b28"
+    },
+    {
+      "path": "previsit-p215-firstpay/answers.json",
+      "bytes": 1759,
+      "sha256": "151bc7930e6e2fe7f58c03053363de5f12d189df39a7a247b0076121956d4391",
+      "git_blob": "b3f8d1fad21ba2ab0a6a6af5e498eb5d702e082e"
+    },
+    {
+      "path": "previsit-p215-firstpay/audit.json",
+      "bytes": 2654,
+      "sha256": "fae730527908ee80db04d0cf5b365704e3e17e78026b44e4595d4d73f4f1c317",
+      "git_blob": "077cf6af046923ceef5638ab63a817ecf223fa33"
+    },
+    {
+      "path": "previsit-p215-firstpay/REPORT.md",
+      "bytes": 1704,
+      "sha256": "9b055d481c61f6b9db53900a87af59b3d0f56bfc317527b4d2846434d7df9cbf",
+      "git_blob": "c2adf4fb0abe296fc52fcec97f9093bd9a5af2f9"
+    }
+  ],
+  "production": "unchanged",
+  "privateMediaUploaded": false,
+  "remaining": [
+    "target merchant and ad identity UNKNOWN",
+    "104 complaints incomplete",
+    "automated real chat independent validation pending"
+  ]
+}
