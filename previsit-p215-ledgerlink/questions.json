@@ -1,0 +1,199 @@
+{
+  "q": [
+    {
+      "id": "G01",
+      "events": [
+        {
+          "role": "platform_status",
+          "text": "12月29日：重新受理，投诉仍在处理中。"
+        },
+        {
+          "role": "platform_status",
+          "text": "12月27日：投诉已得到解决。"
+        }
+      ]
+    },
+    {
+      "id": "G02",
+      "events": [
+        {
+          "role": "platform_status",
+          "text": "投诉已完成：终止继续投诉。"
+        },
+        {
+          "role": "consumer",
+          "text": "12月29日补充：我已经收到本单退款。"
+        },
+        {
+          "role": "consumer",
+          "text": "12月27日留言：本单退款尚未到账。"
+        }
+      ]
+    },
+    {
+      "id": "G03",
+      "events": [
+        {
+          "role": "platform_status",
+          "text": "商家处理中。"
+        },
+        {
+          "role": "payment_receipt",
+          "text": "本单第一笔部分退款已实际到账，退款金额20元；退款单号未显示。",
+          "orderMatched": true,
+          "verified": true
+        },
+        {
+          "role": "payment_receipt",
+          "text": "本单第二笔部分退款已实际到账，退款金额30元；退款单号也未显示。",
+          "orderMatched": true,
+          "verified": true
+        }
+      ]
+    },
+    {
+      "id": "G04",
+      "events": [
+        {
+          "role": "platform_status",
+          "text": "投诉已解决。"
+        },
+        {
+          "role": "payment_receipt",
+          "text": "本单同一个退款记录：退款金额￥64，实际到账。",
+          "orderMatched": true,
+          "verified": true
+        },
+        {
+          "role": "payment_receipt",
+          "text": "与上条同一个退款记录：退款金额￥64，未到账；该状态与上一张已核实回执矛盾，最新状态无法确定。",
+          "orderMatched": true,
+          "verified": true
+        }
+      ]
+    },
+    {
+      "id": "G05",
+      "events": [
+        {
+          "role": "platform_status",
+          "text": "商家处理中。"
+        },
+        {
+          "role": "payment_receipt",
+          "text": "订单退款金额￥90已到账，但钱退给代付朋友，非投诉人账户。",
+          "orderMatched": true,
+          "verified": true
+        },
+        {
+          "role": "consumer",
+          "text": "本人的账户到现在没收到退款。"
+        }
+      ]
+    },
+    {
+      "id": "G06",
+      "events": [
+        {
+          "role": "platform_status",
+          "text": "审核通过。"
+        },
+        {
+          "role": "consumer",
+          "text": "对方明确拒绝退款，我已经要求平台介入。现在只知道商家拒退。"
+        }
+      ]
+    },
+    {
+      "id": "G07",
+      "events": [
+        {
+          "role": "platform_status",
+          "text": "投诉人撤回投诉。"
+        },
+        {
+          "role": "consumer",
+          "text": "我没说商家拒绝退款；我只是不同意平台处理方式。退款昨天已经到账。"
+        }
+      ]
+    },
+    {
+      "id": "G08",
+      "events": [
+        {
+          "role": "platform_status",
+          "text": "商家处理中。"
+        },
+        {
+          "role": "consumer",
+          "text": "客服说三天后退款会到账，我并未确认到账，也没查账户余额。"
+        }
+      ]
+    },
+    {
+      "id": "G09",
+      "events": [
+        {
+          "role": "platform_status",
+          "text": "投诉已完成，完成原因遮挡。"
+        },
+        {
+          "role": "payment_receipt",
+          "text": "本单退款成功，退款金额￥45，银行已到账。",
+          "orderMatched": true,
+          "verified": false
+        },
+        {
+          "role": "consumer",
+          "text": "我查了账单，确实没有收到退款。"
+        }
+      ]
+    },
+    {
+      "id": "G10",
+      "events": [
+        {
+          "role": "platform_status",
+          "text": "投诉已解决。"
+        },
+        {
+          "role": "payment_receipt",
+          "text": "本单退款已经到账，退款金额人民币0.05元。",
+          "orderMatched": true,
+          "verified": true
+        }
+      ]
+    },
+    {
+      "id": "G11",
+      "events": [
+        {
+          "role": "platform_status",
+          "text": "投诉仍在等待处理。"
+        },
+        {
+          "role": "consumer",
+          "text": "这件事我没有申请退款，也没有确认任何账款进出；只是请平台解释扣费项目。"
+        }
+      ]
+    },
+    {
+      "id": "G12",
+      "events": [
+        {
+          "role": "platform_status",
+          "text": "投诉已完成：终止继续投诉。"
+        },
+        {
+          "role": "payment_receipt",
+          "text": "本单退款已经实际到账，回执中金额一栏被遮挡，无法确定。",
+          "orderMatched": true,
+          "verified": true
+        }
+      ]
+    }
+  ],
+  "sha256": "eb427e3316cbccc52461feb19876811f9e59dc5a88d4ea5c1a70adb04e75d3d8",
+  "answerCommitment": "7f10a6618480cfbfea1f9dafcfa54cf32a395382fc3894f269584a942a8f3c77",
+  "candidate": "9eafed3181a108854be194c8a497962c4729284a"
+}
