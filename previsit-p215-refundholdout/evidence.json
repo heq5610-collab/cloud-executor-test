@@ -1,0 +1,52 @@
+{
+  "date": "2026-12-29",
+  "sources": [
+    {
+      "id": "17396992257",
+      "url": "https://tousu.sina.com.cn/complaint/view/17396992257?sld=89e8953034ef94a40bc0cfeea767e6e2",
+      "claimCNY": 487,
+      "claimedChannel": "WeChat",
+      "claimedOperator": "宿迁时讯网络科技有限公司",
+      "requestedRefundEntity": "源飞网络科技（广州）有限公司",
+      "publicStatus": "OPEN",
+      "verification": "public complaint, dates internally inconsistent, no visible receipt"
+    },
+    {
+      "id": "17398877190",
+      "url": "https://tousu.sina.com.cn/complaint/view/17398877190?sld=f1f6043e96fe2354bd967c435869c3c5",
+      "claimCNY": 351,
+      "claimedPayments": 6,
+      "claimedAssociatedEntity": "源飞网络科技（广州）有限公司",
+      "publicStatus": "OPEN",
+      "verification": "public complaint, no visible receipt"
+    }
+  ],
+  "dedup": "IDs absent from reviewed subset of historical evidence; full historical coverage unknown; do not count as confirmed newly discovered unique cases in project",
+  "publicComparison": [
+    {
+      "url": "https://pay.wechatpay.cn/doc/v3/partner/4013080623",
+      "scope": "acceptance, processing, closed, abnormal and success separate; actual credit requires separate evidence"
+    },
+    {
+      "url": "https://pay.wechatpay.cn/doc/v3/partner/4012072582",
+      "scope": "payment merchant not necessarily later allocation recipient; no evidence target uses this"
+    },
+    {
+      "url": "https://pay.wechatpay.cn/doc/v2/partner/4011984212",
+      "scope": "one original order can have multiple refund IDs"
+    },
+    {
+      "url": "https://support.apple.com/zh-cn/149045",
+      "scope": "iOS 27 extract text from image action supports tables/lists, no device test"
+    },
+    {
+      "url": "https://developer.apple.com/documentation/vision/recognizing-text-in-images.md",
+      "scope": "on-device Vision; no device test"
+    }
+  ],
+  "actualMerchant": "UNKNOWN",
+  "commission": "UNKNOWN",
+  "rawReceipts": 0,
+  "rawPixelOCR": 0,
+  "continuation": "fresh R2 holdout, local iPhone OCR offline test, actual original-order evidence; keep mother unchanged and P22 stopped"
+}
