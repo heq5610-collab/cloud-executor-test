@@ -1,0 +1,11 @@
+{
+  "baseline": "8cffca480074c06a82b1948ea4ad67ac2b94eb80",
+  "baselineSHA256": "27ca6d8d065e9ccdb6974d925b8a9bc0b9eec81bdcc6769d7d58f8446302485c",
+  "code": "6c3129c974c8b5ff30b41c5909b872585119d436",
+  "codeSHA256": "1da8cafd6916b96fadb69f4042287cccebeef3ca9a74f8c0039dd24b11b5e6d0",
+  "itemsSHA256": "8a02fda34cb51a84b66482dd40ad13fce10522e0149e9924eafef6a9d16ec531",
+  "commitment": "cac2d73dadaaf4412e659b0358e726031ed9d0a79fc04be984b3202169cd4cd0",
+  "size": 4,
+  "format": "SHA256(UTF8(JSON.stringify(items))) and SHA256(UTF8(JSON.stringify({salt,answers})))",
+  "task": "Independent provider. Four new public excerpts, two PAUSE and two TERMS. Same scoring method as lock.json, frozen R8 and R8.1."
+}
