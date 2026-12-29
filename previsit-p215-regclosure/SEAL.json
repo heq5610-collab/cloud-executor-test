@@ -1,0 +1,21 @@
+{
+  "stage": "P21.5-REGCLOSURE",
+  "state": "PARTIAL_SEALED",
+  "base": "165491bcd873348249240487cd2f6b5193a39eed",
+  "evidenceCommit": "9e01720dc529d3c046476e85806d7853d075448a",
+  "sha256": {
+    "previsit-p215-regclosure/evidence.json": "bf7d3c848f8af121c970168ef2091807160d46eabf68dab95c3f70bc1f61e4ac",
+    "previsit-p215-regclosure/audit.json": "5a90adff0f10dbb29617f6daacd93bcb6030cac2481896dcdda24a4d070869cd",
+    "previsit-p215-regclosure/REPORT.md": "c1ecb812b74604208d5ea88c5da01da7bca65f57ddbe28d79a807726e61714b6"
+  },
+  "structural_checks": "12/12",
+  "independent": "3 subagents, regulator public document/cases and image lists independently checked",
+  "pending": [
+    "104 unique complaints and exact 5 completed membership",
+    "target receipts, merchant, final beneficiary, commission, refund",
+    "target official disposition",
+    "private pixel OCR",
+    "live normal service transaction observation"
+  ],
+  "next": "Prioritize new verifiable complaint detail links / existing redacted receipts; no paid tests or site contact; preserve frozen trust research and production."
+}
