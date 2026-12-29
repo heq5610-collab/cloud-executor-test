@@ -1,0 +1,85 @@
+{
+  "lock": "fd7fa828d79ecc33d5964c366d183cbeb570c3a6",
+  "items": [
+    [
+      "V1",
+      "平台充值解锁私聊/视频/见面",
+      "https://gaj.wuhan.gov.cn/jmzx/jfts/202606/t20260602_2772052.html"
+    ],
+    [
+      "V2",
+      "自助洗衣房配有若干洗衣机，扫码付款后即可使用，标准洗衣3元/次，滚筒洗衣3.5元/次。",
+      "https://xsgzb.dlut.edu.cn/fxgd/xsgy.htm"
+    ],
+    [
+      "V3",
+      "需要购买会员做“数据”达到足够的积分后才能约“美女”。",
+      "https://aqc.hbjd.edu.cn/info/1400/8486.htm"
+    ],
+    [
+      "V4",
+      "2020年3月11日——2020年4月30日，市民年卡实行优惠政策，价格为80元/张",
+      "https://whhlyt.hunan.gov.cn/whhlyt/news/sxxw/202003/t20200311_11809319.html"
+    ]
+  ],
+  "dual": [
+    {
+      "version": "R8",
+      "pred": [
+        [
+          "V1",
+          "REVIEW",
+          "LEGACY",
+          "MIXED"
+        ],
+        [
+          "V2",
+          "REVIEW",
+          "LEGACY",
+          "MIXED"
+        ],
+        [
+          "V3",
+          "REVIEW",
+          "LEGACY",
+          "ATTRIBUTION"
+        ],
+        [
+          "V4",
+          "REVIEW",
+          "LEGACY",
+          "NO_BOUND_TERMS"
+        ]
+      ]
+    },
+    {
+      "version": "R8.1",
+      "pred": [
+        [
+          "V1",
+          "REVIEW",
+          "LEGACY",
+          "MIXED"
+        ],
+        [
+          "V2",
+          "REVIEW",
+          "LEGACY",
+          "MIXED"
+        ],
+        [
+          "V3",
+          "REVIEW",
+          "LEGACY",
+          "ATTRIBUTION"
+        ],
+        [
+          "V4",
+          "REVIEW",
+          "LEGACY",
+          "NO_BOUND_TERMS"
+        ]
+      ]
+    }
+  ]
+}
