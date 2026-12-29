@@ -1,0 +1,20 @@
+{
+  "scope": "development only; prior review at 256 px. Test the single-line fee disclosure, not button, footer or modal repeats. Same recording, same layout. No new cases.",
+  "image": [
+    512,
+    1108
+  ],
+  "private": "one subscription control; use local RGB PNGs only; no media or template persistence",
+  "trainSecond": 1,
+  "seconds": [
+    6,
+    11,
+    16
+  ],
+  "targets": {
+    "intro": "19",
+    "renewal": "49"
+  },
+  "test": "Evaluate both roles separately in full and merged zones. Never write a payment.",
+  "note": "Exposes the existing classify method to the local calibration routine; digit exemplars remain from A4."
+}
