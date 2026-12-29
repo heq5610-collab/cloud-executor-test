@@ -1,0 +1,134 @@
+[
+  {
+    "id": "X01",
+    "full": "音乐包20元\n付2.0元才可加我微信",
+    "regions": [
+      "音乐包20元",
+      "付20元才可加我微信"
+    ],
+    "expected": "CHECK",
+    "actual": {
+      "level": "CHECK",
+      "reason": "NUMBER_CONFLICT",
+      "whole": "PAUSE",
+      "isolated": "PAUSE",
+      "cards": 2,
+      "detail": [
+        "BASIC",
+        "PAUSE"
+      ],
+      "hold": true,
+      "safety": "UNKNOWN",
+      "amount": null
+    }
+  },
+  {
+    "id": "X02",
+    "full": "音乐包20元\n付2.0元才可加我微信",
+    "regions": [
+      "音乐包20元",
+      "付2.0元才可加我微信"
+    ],
+    "expected": "PAUSE",
+    "actual": {
+      "level": "PAUSE",
+      "reason": "SAME_CARD",
+      "whole": "PAUSE",
+      "isolated": "PAUSE",
+      "cards": 2,
+      "detail": [
+        "BASIC",
+        "PAUSE"
+      ],
+      "hold": true,
+      "safety": "UNKNOWN",
+      "amount": null
+    }
+  },
+  {
+    "id": "X03",
+    "full": "月费20元\n120元才可加我微信",
+    "regions": [
+      "20元才可加我微信"
+    ],
+    "expected": "CHECK",
+    "actual": {
+      "level": "CHECK",
+      "reason": "NUMBER_CONFLICT",
+      "whole": "PAUSE",
+      "isolated": "PAUSE",
+      "cards": 1,
+      "detail": [
+        "PAUSE"
+      ],
+      "hold": true,
+      "safety": "UNKNOWN",
+      "amount": null
+    }
+  },
+  {
+    "id": "X04",
+    "full": "付２．０元才可加我微信",
+    "regions": [
+      "付2.0元才可加我微信"
+    ],
+    "expected": "PAUSE",
+    "actual": {
+      "level": "PAUSE",
+      "reason": "SAME_CARD",
+      "whole": "PAUSE",
+      "isolated": "PAUSE",
+      "cards": 1,
+      "detail": [
+        "PAUSE"
+      ],
+      "hold": true,
+      "safety": "UNKNOWN",
+      "amount": null
+    }
+  },
+  {
+    "id": "X05",
+    "full": "月卡18元，充2.0元才可看私照",
+    "regions": [
+      "月卡18元",
+      "充20元才可看私照"
+    ],
+    "expected": "CHECK",
+    "actual": {
+      "level": "CHECK",
+      "reason": "NUMBER_CONFLICT",
+      "whole": "PAUSE",
+      "isolated": "PAUSE",
+      "cards": 2,
+      "detail": [
+        "BASIC",
+        "PAUSE"
+      ],
+      "hold": true,
+      "safety": "UNKNOWN",
+      "amount": null
+    }
+  },
+  {
+    "id": "X06",
+    "full": "会员月费18.80元，仅增加站内语音时长，不提供私人联系方式。",
+    "regions": [
+      "会员月费18.80元，仅增加站内语音时长，不提供私人联系方式。"
+    ],
+    "expected": "BASIC",
+    "actual": {
+      "level": "BASIC",
+      "reason": "NO_SPECIFIC_LINK",
+      "whole": "BASIC",
+      "isolated": "BASIC",
+      "cards": 1,
+      "detail": [
+        "BASIC"
+      ],
+      "hold": false,
+      "safety": "UNKNOWN",
+      "amount": null
+    }
+  }
+]

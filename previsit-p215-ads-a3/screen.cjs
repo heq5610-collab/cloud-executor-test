@@ -92,7 +92,12 @@ function screen(data) {
   const str=x=>typeof x==="string"?x:"";
   const normalize=s=>str(s).normalize("NFKC").toLowerCase()
     .replace(/[\u200b-\u200f\u2060\ufeff \t\u3000]/g,"").replace(/\r\n?/g,"\n");
-  const key=s=>s.replace(/[\s,.!?;，。！？：、:|"'“”「」]/g,"");
+  // Keep punctuation touching numbers. Delimit complete numeric tokens when
+  // comparing a card: "20" cannot match a "120" substring, nor a different card.
+  const key=s=>s.replace(/[\s,.!?;，。！？：、:|"'“”「」]/g,(c,i,t)=>
+    (c==="."||c===",")&&/\d/.test(t[i-1]||"")&&/\d/.test(t[i+1]||"")?c:"");
+  const anchor=s=>key(s).replace(/\d+(?:[.,]\d+)*/g,v=>"\u0002"+v+"\u0003");
+  const aligned=(s,t)=>anchor(s).includes(anchor(t));
   const result=(level,reason,whole="EMPTY",isolated="EMPTY",cards=0,detail=[])=>({
     level,reason,whole,isolated,cards,detail,hold:level!=="BASIC",safety:"UNKNOWN",amount:null
   });
@@ -153,13 +158,13 @@ function screen(data) {
      distinct.some(x=>missingNegative(key(full),key(x))||missingNegative(key(x),key(full))))return done("CHECK","NEGATION_LOST");
   // Preserve decimal boundaries in confirmation, never compute a payable amount.
   const amounts=s=>(s.match(/(?:¥)?\d+(?:\.\d+)?(?:元|块|米豆|钻|币)|¥\d+(?:\.\d+)?/g)||[]);
-  if(distinct.some(s=>amounts(s).some(t=>!amounts(full).includes(t))))return done("CHECK","NUMBER_CONFLICT");
+  if(distinct.some(s=>amounts(s).length&&(!aligned(full,s)||amounts(s).some(t=>!amounts(full).includes(t)))))return done("CHECK","NUMBER_CONFLICT");
   if(whole==="PAUSE"&&isolated!=="PAUSE")return done("CHECK","NO_CARD_SUPPORT");
   if(isolated==="PAUSE"&&whole!=="PAUSE")return done("CHECK","VIEW_MISMATCH");
   if(isolated==="PAUSE"){
-    const corroborated=distinct.some((s,i)=>levels[i]==="PAUSE"&&key(full).includes(key(s)));
+    const corroborated=distinct.some((s,i)=>levels[i]==="PAUSE"&&aligned(full,s));
     if(!corroborated)return done("CHECK","WORD_MISMATCH");
-    const qualified=distinct.some((s,i)=>levels[i]==="PAUSE"&&key(full).includes(key(s))&&
+    const qualified=distinct.some((s,i)=>levels[i]==="PAUSE"&&aligned(full,s)&&
       (!denied(full)||denied(s))&&(!service(full)||service(s)));
     if(!qualified)return done("CHECK","LOST_CONTEXT");
     return done("PAUSE","SAME_CARD");
@@ -168,7 +173,7 @@ function screen(data) {
   if(distinct.some((s,i)=>charge(s)&&distinct.some((t,j)=>i!==j&&privateLink(t)&&!service(t)&&!denied(t))))
     return done("CHECK","SEPARATE_CARDS");
   if(denied(full)!==distinct.some(denied)&&(charge(full)||privateLink(full)||distinct.some(charge)))return done("CHECK","NEGATION");
-  if(distinct.some(s=>!key(full).includes(key(s))))return done("CHECK","WORD_MISMATCH");
+  if(distinct.some(s=>!aligned(full,s)))return done("CHECK","WORD_MISMATCH");
   if(useful(full)&&!(/[\u3400-\u9fff]/.test(full)&&distinct.some(s=>/[\u3400-\u9fff]/.test(s))))return done("CHECK","LANGUAGE");
   return done("BASIC","NO_SPECIFIC_LINK");
 }
