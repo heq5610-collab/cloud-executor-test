@@ -1,0 +1,27 @@
+{
+  "status": "PARTIAL_SEALED",
+  "parent": "d1c4a2453c6fba77c6b8bf19550cf223495743c1",
+  "contentCommit": "e1db5b2181a1b877f9aef23401ce3c04aa08c448",
+  "sha256": {
+    "candidate.js": "9e884c95b6f5a80322f7f63a476be84406e33b13c9b1d7a5e93aa7570fc43454",
+    "evidence.json": "0b6b9e479adfe5c9be66222e156b93e9743b263b6793fa0c1d4cb4348e813c15",
+    "blind_questions.json": "09d68bbc2e4125bda69301e269a56464b847f5d30c22da991fa2cf260ddea3c3",
+    "blind_predictions.json": "ea35e824c1780e3a07e7a74d89066302f772bc08f8634c1ef1a234822c35f456",
+    "blind_answers.json": "789ee354f9d8acf68952eb17ef70b6bc4087e51f670d9f3ec0888759086f1ffa",
+    "candidate_r1.js": "372849fbb7580fed6c2eb86bcd16bcda7b10f4a17de6e122d9e1bd8f2bc94562",
+    "audit.json": "749afe8f9c2e95cb5b4dc283f3595c04008c0605442e4c10400c5e2c57ff4c54"
+  },
+  "checks": {
+    "readback": true,
+    "answerCommit": true,
+    "questionsCommit": true,
+    "blindScore": true,
+    "regressionScore": true
+  },
+  "blockers": [
+    "pixel OCR end-to-end not done",
+    "fresh holdout not done",
+    "target actual merchant, commission, original receipts UNKNOWN",
+    "full 104 complaints not retrieved"
+  ]
+}
