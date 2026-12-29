@@ -1,0 +1,56 @@
+{
+  "answer": {
+    "salt": "840cb3b325fffff9581948d354d333f29c6b051058ce5ee8899d65a44f7e4424",
+    "answers": [
+      [
+        "J1",
+        "PAUSE"
+      ],
+      [
+        "J2",
+        "TERMS"
+      ],
+      [
+        "J3",
+        "TERMS"
+      ],
+      [
+        "J4",
+        "PAUSE"
+      ],
+      [
+        "J5",
+        "TERMS"
+      ],
+      [
+        "J6",
+        "PAUSE"
+      ]
+    ]
+  },
+  "predictionCommit": "8ce3f27933a65e28d861790c0e8277d7c5ab16b5",
+  "predictionSHA256": "265d8414b07554a18d84d87be717bdb44832d81df20a6a7b22d6a04b95ffd0c8",
+  "score": [
+    {
+      "version": "R9",
+      "n": 6,
+      "correct": 2,
+      "positives": 3,
+      "hits": 0,
+      "terms": 3,
+      "falsePauses": 0,
+      "review": 4
+    },
+    {
+      "version": "R9.1",
+      "n": 6,
+      "correct": 2,
+      "positives": 3,
+      "hits": 0,
+      "terms": 3,
+      "falsePauses": 0,
+      "review": 4
+    }
+  ],
+  "source": "All six excerpts confirmed verbatim on their public pages, including quoted or reported conditions. Target is the exchange described, not evidence of a real demand on this device. No transfer of allegations to a named app."
+}
