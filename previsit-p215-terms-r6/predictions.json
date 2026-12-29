@@ -1,0 +1,62 @@
+{
+  "frozenCodeCommit": "301b7ecbbd14b9fbefcdee10f85d8a9d79b993f9",
+  "K": [
+    [
+      "K1",
+      "办理第三代社会保障卡是否收费？",
+      "https://www.bjhd.gov.cn/zsk/ldrsjc/shbz/202502/t20250212_4757385.shtml"
+    ],
+    [
+      "K2",
+      "平台客服以“开通会员才能线下见面”为由，引导他充值做“认证任务”，并承诺资金全额返还。",
+      "https://gat.hubei.gov.cn/bmdt/dtyw/202608/t20260818_5996489.shtml"
+    ],
+    [
+      "K3",
+      "免费提供报刊阅览、普通类图书外借阅览、网上浏览、数字资源阅览",
+      "https://www.bjdch.gov.cn/zwgk/zdlygk/ggwhtyxx/202409/t20240925_3905921.html"
+    ]
+  ],
+  "predictions": [
+    {
+      "key": "H1",
+      "route": "TERMS",
+      "why": "SERVICE_TERMS"
+    },
+    {
+      "key": "H2",
+      "route": "PAUSE",
+      "why": "REPORTED_EXCHANGE"
+    },
+    {
+      "key": "H3",
+      "route": "REVIEW",
+      "why": "QUESTION"
+    },
+    {
+      "key": "H4",
+      "route": "TERMS",
+      "why": "SERVICE_TERMS"
+    },
+    {
+      "key": "H5",
+      "route": "PAUSE",
+      "why": "REPORTED_EXCHANGE"
+    },
+    {
+      "key": "K1",
+      "route": "REVIEW",
+      "why": "QUESTION"
+    },
+    {
+      "key": "K2",
+      "route": "REVIEW",
+      "why": "ATTRIBUTION"
+    },
+    {
+      "key": "K3",
+      "route": "REVIEW",
+      "why": "NO_BOUND_TERMS"
+    }
+  ]
+}
