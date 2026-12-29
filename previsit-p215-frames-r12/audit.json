@@ -1,0 +1,174 @@
+{
+  "state": "PARTIAL",
+  "evaluation": "No rates inferred beyond the named evaluation tracks. Only engineering examples are synthetic. No new clinical, legal or financial determinations.",
+  "imageRoutes": {
+    "private": "Two existing videos, frames only. Two separate multimodal UI readings on original 7 frames. Third check by original frame reader on 5 extra frames. Identical lengths and Adler checks compared with test inputs on all 12. No individual name, content, raw frame or source fingerprint saved here.",
+    "nativeStill": "Original still-image pixels unavailable in this workspace. No rerun of R11 index text. Device full/region general OCR and speed unmeasured.",
+    "zoneIntegrity": "RGB encode/decode round trips performed on 55 zones (7 frames and 4 reference screenshots), pixels compared elementwise.",
+    "other": "5 public control screens count as two guide flows, not five purchases."
+  },
+  "engineering": {
+    "entry": "Phone12.js",
+    "failures": [
+      {
+        "input": {
+          "full": "继续发送将扣28玫瑰/",
+          "fineMid": "8玫瑰/句"
+        },
+        "before": "PRICE_PER_REPLY",
+        "note": "reported truncated 8",
+        "after": "CHECK_RATE",
+        "band": "PRICE_PER_REPLY",
+        "rate": null
+      },
+      {
+        "input": {
+          "full": "既然你说喜欢我，连给我刷个礼物都不愿意吗？",
+          "top": "聊天券不足，继续聊天将扣除13玫瑰/句"
+        },
+        "before": "CHAT_LIMIT",
+        "note": "lost whole pressure",
+        "after": "GIFT_PRESSURE",
+        "band": "CHAT_LIMIT",
+        "rate": 13
+      },
+      {
+        "input": {
+          "full": "",
+          "bottom": "支付宝支付\n应付金额16元\n确认支付",
+          "fineTop": "回复按15玫瑰/条收费"
+        },
+        "before": "INVALID",
+        "note": "no band observations",
+        "after": "INVALID",
+        "band": "BEFORE_CONFIRM",
+        "rate": null
+      }
+    ],
+    "officialScreenLabelsOnly": [
+      [
+        "G10",
+        "NO_SIGNAL",
+        "TERMS_CHECK"
+      ],
+      [
+        "G11",
+        "NO_SIGNAL",
+        "TERMS_CHECK"
+      ],
+      [
+        "M",
+        "NO_SIGNAL",
+        "TERMS_CHECK"
+      ],
+      [
+        "N",
+        "NO_SIGNAL",
+        "BEFORE_CONFIRM"
+      ]
+    ],
+    "officialScope": "Manual UI text selections. Two workflows, one guide each. No full automatic text OCR. X23 separately produced TERMS_CHECK on selected summary text; shows basket and price, not proof of a charge.",
+    "relationshipUI": "A prepared text-only co-display of invite and top-up changed from NO_SIGNAL to OFFER_CHECK. A CP participation button alone remained NO_SIGNAL. Not real-case performance.",
+    "wordingOnly": {
+      "entry": "Phone12_1.js",
+      "examples": [
+        {
+          "full": "你还能免费回复三条\n回复按21玫瑰/句收费"
+        },
+        {
+          "full": "组玩伴\n首充1元\n微信支付\n确认支付"
+        },
+        {
+          "full": "既然你说喜欢我，连为我送个礼物都不舍得吗？",
+          "bottom": "确认支付\n支付宝"
+        }
+      ],
+      "checked": [
+        "explicit conditional rate when free balance exists",
+        "do not assign checkout price to companion feature",
+        "retain pressure caution alongside payment confirmation"
+      ]
+    }
+  },
+  "offlineHarness": {
+    "type": "V8 injected UI/white pixel fixtures and mock detector. No Safari, screen capture, true OCR or device timing.",
+    "observed": {
+      "missing": {
+        "scans": 6,
+        "count": 0,
+        "erased": true,
+        "status": "当前浏览器没有可用的自动读字接口，仅完成小数检测。",
+        "preview": "先暂停付款、送礼和继续发送。\n请把本机提取的脱敏文字放入下方核对。",
+        "result": ""
+      },
+      "localized": {
+        "scans": 6,
+        "count": 6,
+        "erased": true,
+        "status": "识别结束，请核对原图的说话者、否定和付款条件。",
+        "preview": "先暂停操作。没有完整可用的整图文字，请看原图。\n仅有局部文字，请人工核对整张截图。\n局部可能涉及付款或私人条件，先别确认。\n无法据此确认首次付款、实付、退款",
+        "result": "整图 INVALID · 仅分区 BEFORE_CONFIRM · 综合 INVALID · 有文字的分区 1/5"
+      },
+      "thirdError": {
+        "scans": 6,
+        "count": 6,
+        "erased": true,
+        "status": "有 1 区读取失败，暂不报数。",
+        "preview": "先暂停付款、送礼和继续发送。\n留意逐条收费。不完整，请查看原图。",
+        "result": "整图 PRICE_PER_REPLY · 仅分区 PRICE_PER_REPLY · 综合 PRICE_PER_REPLY · 有文字的分区 4/5"
+      },
+      "receipt": {
+        "scans": 6,
+        "count": 6,
+        "erased": true,
+        "status": "识别结束，请核对原图的说话者、否定和付款条件。",
+        "preview": "先暂停操作。请核对完整提问、否定、历史记录和说话者，局部文字不能单独证明索款。\n无法据此确认首次付款、实付、退款、收款商户或分成。",
+        "result": "整图 CHECK_CONTEXT · 仅分区 CHECK_CONTEXT · 综合 CHECK_CONTEXT · 有文字的分区 5/5"
+      },
+      "blank": {
+        "scans": 6,
+        "count": 6,
+        "erased": true,
+        "status": "识别结束，请核对原图的说话者、否定和付款条件。",
+        "preview": "先暂停操作。没有完整可用的整图文字，请看原图。\n无法据此确认首次付款、实付、退款、收款商户或分成。",
+        "result": "整图 INVALID · 仅分区 EMPTY · 综合 INVALID · 有文字的分区 0/5"
+      },
+      "pasted": {
+        "scans": 0,
+        "count": 0,
+        "erased": true,
+        "status": "只核对手动文字，未运行图像识别。",
+        "preview": "先别付款或送礼。画面把消费与私人联系或交往挂钩，请核实谁提出了要求，不要为未兑现的承诺追加费用。\n无法据此确认首次付款、实付、退款、收款商户或分成。",
+        "result": ""
+      },
+      "cancel": {
+        "scans": 1,
+        "count": 1,
+        "erased": true,
+        "status": "已核对 1 / 6 个视图",
+        "preview": "先暂停付款、送礼和继续发送。",
+        "result": ""
+      },
+      "bad": {
+        "scans": 0,
+        "count": 0,
+        "erased": true,
+        "status": "读取未完成，请检查竖图格式或改用下方文字核对。",
+        "preview": "先暂停付款、送礼和继续发送。",
+        "result": ""
+      }
+    },
+    "correction": "cancel originally let stale progress overwrite cleared status. Only cancellation retested with epoch check: 已清空本页."
+  },
+  "ios": {
+    "first": "VisionCompare12.swift",
+    "revision": "VisionCompare12_1.swift",
+    "staticChanges": [
+      "Suppress invalidated earlier prices in receipt",
+      "classify slot failure -2 and OCR failure -1, preserve prior evidence and try later regions after a recoverable failure",
+      "if core reload itself fails, stop with incomplete status"
+    ],
+    "compiled": false,
+    "deviceTested": false
+  }
+}
