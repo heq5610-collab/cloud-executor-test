@@ -1,0 +1,177 @@
+{
+  "source": "Five extra offsets in the same two recordings. Separate reviewer verified visible labels on matching originals. A52 is soft but legible. Screens not independent. Not OCR of dialogue or confirmation texts.",
+  "rows": [
+    [
+      "A14",
+      "event"
+    ],
+    [
+      "A28",
+      "mic first"
+    ],
+    [
+      "A52",
+      "first"
+    ],
+    [
+      "B1",
+      "event"
+    ],
+    [
+      "B12",
+      "mic first"
+    ]
+  ],
+  "frames": {
+    "A14": {
+      "width": 512,
+      "height": 910,
+      "scores": {
+        "event": [
+          0.922,
+          0,
+          0.922,
+          0.922,
+          0,
+          0.922
+        ],
+        "mic": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "first": [
+          0.174,
+          0.174,
+          0,
+          0,
+          0.174,
+          0
+        ]
+      }
+    },
+    "A28": {
+      "width": 512,
+      "height": 910,
+      "scores": {
+        "event": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "mic": [
+          0.935,
+          0,
+          0.935,
+          0,
+          0,
+          0.242
+        ],
+        "first": [
+          0.874,
+          0.086,
+          0,
+          0.874,
+          0,
+          0
+        ]
+      }
+    },
+    "A52": {
+      "width": 512,
+      "height": 910,
+      "scores": {
+        "event": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "mic": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "first": [
+          0.815,
+          0,
+          0,
+          0.815,
+          0,
+          0
+        ]
+      }
+    },
+    "B1": {
+      "width": 512,
+      "height": 910,
+      "scores": {
+        "event": [
+          0.934,
+          0,
+          0.934,
+          0.934,
+          0,
+          0.934
+        ],
+        "mic": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "first": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    "B12": {
+      "width": 512,
+      "height": 910,
+      "scores": {
+        "event": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "mic": [
+          0.919,
+          0,
+          0.919,
+          0.915,
+          0,
+          0.919
+        ],
+        "first": [
+          0.684,
+          0,
+          0,
+          0.684,
+          0,
+          0
+        ]
+      }
+    }
+  }
+}
