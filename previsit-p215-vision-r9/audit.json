@@ -1,0 +1,490 @@
+{
+  "date": "2026-12-29",
+  "scope": "P21.5 R9.2b independent mobile research only",
+  "previous": {
+    "commit": "dfef643794307d19d85d17bb37a0007edfd185bc",
+    "sealSHA256": "4150b7e5a55fb13cc8e89bb1a045c25d88d05e60629442acd6c19dc8af299450",
+    "branch": "research/previsit-p215-screen-r8-bbe8fb09-20261229"
+  },
+  "status": "PARTIAL",
+  "study": {
+    "B": {
+      "n": 8,
+      "source": "predictions.json",
+      "scores": [
+        {
+          "version": "R8.2b",
+          "n": 8,
+          "correct": 4,
+          "positives": 3,
+          "hits": 0,
+          "terms": 3,
+          "falsePauses": 0,
+          "review": 6
+        },
+        {
+          "version": "R9",
+          "n": 8,
+          "correct": 5,
+          "positives": 3,
+          "hits": 1,
+          "terms": 3,
+          "falsePauses": 0,
+          "review": 5
+        }
+      ],
+      "privateMissKeys": [
+        "B1",
+        "B3"
+      ],
+      "normalReview": [
+        "B8"
+      ],
+      "reviewExpected": [
+        "B2",
+        "B6"
+      ],
+      "reviewer": "独立出题，冻结后公开答案，独立复算与主审一致。"
+    },
+    "J": {
+      "n": 6,
+      "source": "predictionsJ.json",
+      "scores": [
+        {
+          "version": "R9",
+          "n": 6,
+          "correct": 2,
+          "positives": 3,
+          "hits": 0,
+          "terms": 3,
+          "falsePauses": 0,
+          "review": 4
+        },
+        {
+          "version": "R9.1",
+          "n": 6,
+          "correct": 2,
+          "positives": 3,
+          "hits": 0,
+          "terms": 3,
+          "falsePauses": 0,
+          "review": 4
+        }
+      ],
+      "privateMissKeys": [
+        "J1",
+        "J4",
+        "J6"
+      ],
+      "normalReview": [
+        "J5"
+      ],
+      "reviewExpected": [],
+      "reviewer": "独立出题方回读预测和源码，承诺一致，复算两版共12个输出及理由吻合。"
+    },
+    "scope": "公开原文片段，三分类。私人交换漏报分母含 REVIEW，正常服务的 REVIEW 计拒判。不是图片、用户实付或真实风险发生率。二组题目及版本不同，禁止合并推算改善率。"
+  },
+  "mobile": {
+    "entry": "TianyanPhone9_2b.js",
+    "native": "VisionCompare9.swift",
+    "wholeSource": "同批真实照片的已有整图机器文字，共11张。保留机器识别错误与缺字，不使用文件描述。整图初次用机器文字不补字。",
+    "cueExperiment": "每图基于肉眼可见的局部内容，手工摘取脱敏文字，对照四字段前后差异。未把照片位置换算为真实 OCR 框，不能把人工摘录当作分区扫描。",
+    "counts": {
+      "BEFORE_CONFIRM": 4,
+      "CHAT_LIMIT": 1,
+      "TERMS_CHECK": 1,
+      "INVITE_CHECK": 2,
+      "TRIAL": 1,
+      "READ_FINE_PRINT": 1,
+      "NO_SIGNAL": 1
+    },
+    "compactInput": [
+      {
+        "screen": "P0",
+        "whole": "BEFORE_CONFIRM",
+        "withHumanCues": "BEFORE_CONFIRM",
+        "roseWhole": null,
+        "roseCued": null,
+        "couponCued": false,
+        "mutualCued": false,
+        "unknown": true
+      },
+      {
+        "screen": "P1",
+        "whole": "CHAT_LIMIT",
+        "withHumanCues": "CHAT_LIMIT",
+        "roseWhole": null,
+        "roseCued": null,
+        "couponCued": false,
+        "mutualCued": false,
+        "unknown": true
+      },
+      {
+        "screen": "P2",
+        "whole": "BEFORE_CONFIRM",
+        "withHumanCues": "BEFORE_CONFIRM",
+        "roseWhole": null,
+        "roseCued": null,
+        "couponCued": false,
+        "mutualCued": false,
+        "unknown": true
+      },
+      {
+        "screen": "P3",
+        "whole": "TERMS_CHECK",
+        "withHumanCues": "TERMS_CHECK",
+        "roseWhole": null,
+        "roseCued": null,
+        "couponCued": false,
+        "mutualCued": false,
+        "unknown": true
+      },
+      {
+        "screen": "P4",
+        "whole": "BEFORE_CONFIRM",
+        "withHumanCues": "BEFORE_CONFIRM",
+        "roseWhole": null,
+        "roseCued": 6,
+        "couponCued": true,
+        "mutualCued": true,
+        "unknown": true
+      },
+      {
+        "screen": "P5",
+        "whole": "BEFORE_CONFIRM",
+        "withHumanCues": "BEFORE_CONFIRM",
+        "roseWhole": null,
+        "roseCued": null,
+        "couponCued": false,
+        "mutualCued": false,
+        "unknown": true
+      },
+      {
+        "screen": "P6",
+        "whole": "INVITE_CHECK",
+        "withHumanCues": "INVITE_CHECK",
+        "roseWhole": null,
+        "roseCued": null,
+        "couponCued": false,
+        "mutualCued": false,
+        "unknown": true
+      },
+      {
+        "screen": "P7",
+        "whole": "INVITE_CHECK",
+        "withHumanCues": "INVITE_CHECK",
+        "roseWhole": null,
+        "roseCued": null,
+        "couponCued": false,
+        "mutualCued": false,
+        "unknown": true
+      },
+      {
+        "screen": "P8",
+        "whole": "TRIAL",
+        "withHumanCues": "TRIAL",
+        "roseWhole": null,
+        "roseCued": null,
+        "couponCued": false,
+        "mutualCued": false,
+        "unknown": true
+      },
+      {
+        "screen": "P9",
+        "whole": "READ_FINE_PRINT",
+        "withHumanCues": "PRICE_PER_REPLY",
+        "roseWhole": null,
+        "roseCued": 6,
+        "couponCued": true,
+        "mutualCued": true,
+        "unknown": true
+      },
+      {
+        "screen": "P11",
+        "whole": "NO_SIGNAL",
+        "withHumanCues": "NO_SIGNAL",
+        "roseWhole": null,
+        "roseCued": null,
+        "couponCued": false,
+        "mutualCued": false,
+        "unknown": true
+      }
+    ],
+    "newBridge": {
+      "source": "R9.2b 新接口。将整图机器文字中的分号模拟为换行，并对照人工局部提示。手机 JS 调用与模拟 Scriptable 对照。",
+      "rows": [
+        {
+          "screen": "P0",
+          "auto": "BEFORE_CONFIRM",
+          "cued": "BEFORE_CONFIRM",
+          "rateBefore": null,
+          "rateAfter": null,
+          "secretFieldsUnknown": true,
+          "bridgeMatches": true,
+          "mergeDiff": false
+        },
+        {
+          "screen": "P1",
+          "auto": "CHAT_LIMIT",
+          "cued": "CHAT_LIMIT",
+          "rateBefore": null,
+          "rateAfter": null,
+          "secretFieldsUnknown": true,
+          "bridgeMatches": true,
+          "mergeDiff": false
+        },
+        {
+          "screen": "P2",
+          "auto": "BEFORE_CONFIRM",
+          "cued": "BEFORE_CONFIRM",
+          "rateBefore": null,
+          "rateAfter": null,
+          "secretFieldsUnknown": true,
+          "bridgeMatches": true,
+          "mergeDiff": false
+        },
+        {
+          "screen": "P3",
+          "auto": "TERMS_CHECK",
+          "cued": "TERMS_CHECK",
+          "rateBefore": null,
+          "rateAfter": null,
+          "secretFieldsUnknown": true,
+          "bridgeMatches": true,
+          "mergeDiff": false
+        },
+        {
+          "screen": "P4",
+          "auto": "BEFORE_CONFIRM",
+          "cued": "BEFORE_CONFIRM",
+          "rateBefore": null,
+          "rateAfter": 6,
+          "secretFieldsUnknown": true,
+          "bridgeMatches": true,
+          "mergeDiff": false
+        },
+        {
+          "screen": "P5",
+          "auto": "BEFORE_CONFIRM",
+          "cued": "BEFORE_CONFIRM",
+          "rateBefore": null,
+          "rateAfter": null,
+          "secretFieldsUnknown": true,
+          "bridgeMatches": true,
+          "mergeDiff": false
+        },
+        {
+          "screen": "P6",
+          "auto": "INVITE_CHECK",
+          "cued": "INVITE_CHECK",
+          "rateBefore": null,
+          "rateAfter": null,
+          "secretFieldsUnknown": true,
+          "bridgeMatches": true,
+          "mergeDiff": false
+        },
+        {
+          "screen": "P7",
+          "auto": "INVITE_CHECK",
+          "cued": "INVITE_CHECK",
+          "rateBefore": null,
+          "rateAfter": null,
+          "secretFieldsUnknown": true,
+          "bridgeMatches": true,
+          "mergeDiff": false
+        },
+        {
+          "screen": "P8",
+          "auto": "TRIAL",
+          "cued": "TRIAL",
+          "rateBefore": null,
+          "rateAfter": null,
+          "secretFieldsUnknown": true,
+          "bridgeMatches": true,
+          "mergeDiff": false
+        },
+        {
+          "screen": "P9",
+          "auto": "READ_FINE_PRINT",
+          "cued": "PRICE_PER_REPLY",
+          "rateBefore": null,
+          "rateAfter": 6,
+          "secretFieldsUnknown": true,
+          "bridgeMatches": true,
+          "mergeDiff": false
+        },
+        {
+          "screen": "P11",
+          "auto": "NO_SIGNAL",
+          "cued": "NO_SIGNAL",
+          "rateBefore": null,
+          "rateAfter": null,
+          "secretFieldsUnknown": true,
+          "bridgeMatches": true,
+          "mergeDiff": false
+        }
+      ]
+    },
+    "unchangedButtonIDs": [
+      "P0",
+      "P2",
+      "P4",
+      "P5"
+    ],
+    "comparison": "前序同四张已有提示。没有新增按钮命中。P4、P9 中整图均缺失按条费率，人工线索恢复两张单价候选及抵券、互关限定，主提示改变一张。无像素级结果。",
+    "automaticPixelPairs": 0,
+    "deviceLatencyMS": null,
+    "deviceBuild": "UNTESTED",
+    "prepaymentTiming": "选择已有截图后提示。无法验证用户具体付款时点和是否首付，未拦截其他应用。",
+    "issues": [
+      "整图为空会拒绝合并，即使局部识别有内容也不能确认。",
+      "不同气泡、OCR换行或缩写可能导致拒判或误触发。跨行弱关联仅提示核实，不指认发话人。",
+      "否定或历史标志可能导致同屏其他内容也需要核对。",
+      "仅自动比对玫瑰每条或每句费率。没有自动同图来源鉴证，快捷指令必须从同一输入生成所有栏。"
+    ],
+    "privacy": "Only anonymous derived signals. No private OCR, bytes, aliases or case identifiers."
+  },
+  "secondary": {
+    "method": "同一图库文件的两个整图机器文本视图，核对相同文件和版本来源。两路可能相关。仅用于文字层检查。原始内容不随仓库发布。",
+    "rows": [
+      {
+        "key": "C3",
+        "mode": "GROUPED_REVIEW",
+        "why": "CANDIDATE_ONLY",
+        "sameTime": true,
+        "hasRawChineseReason": false,
+        "hasIndexReason": false
+      },
+      {
+        "key": "C4",
+        "mode": "EXACT",
+        "why": "CANDIDATE_ONLY",
+        "sameTime": true,
+        "hasRawChineseReason": false,
+        "hasIndexReason": false
+      },
+      {
+        "key": "C1",
+        "mode": "GROUPED_REVIEW",
+        "why": "CANDIDATE_ONLY",
+        "sameTime": true,
+        "hasRawChineseReason": false,
+        "hasIndexReason": false
+      },
+      {
+        "key": "C2",
+        "mode": "GROUPED_REVIEW",
+        "why": "CANDIDATE_ONLY",
+        "sameTime": true,
+        "hasRawChineseReason": false,
+        "hasIndexReason": true
+      },
+      {
+        "key": "C0",
+        "mode": null,
+        "why": "NO_ANCHOR",
+        "sameTime": false,
+        "hasRawChineseReason": false,
+        "hasIndexReason": false
+      },
+      {
+        "key": "C7",
+        "mode": "GROUPED_REVIEW",
+        "why": "CANDIDATE_ONLY",
+        "sameTime": true,
+        "hasRawChineseReason": false,
+        "hasIndexReason": false
+      },
+      {
+        "key": "C6",
+        "mode": null,
+        "why": "SECOND_KEY",
+        "sameTime": false,
+        "hasRawChineseReason": false,
+        "hasIndexReason": false
+      },
+      {
+        "key": "C5",
+        "mode": "GROUPED_REVIEW",
+        "why": "CANDIDATE_ONLY",
+        "sameTime": true,
+        "hasRawChineseReason": false,
+        "hasIndexReason": false
+      }
+    ],
+    "nDetails": 7,
+    "completionTimeMatches": 6,
+    "manualReviewOnGroupedID": 5,
+    "extraKeyRejected": 1,
+    "negativeCrossPairs": 42,
+    "negativeCrossRejected": 42,
+    "reasonFirst": 1,
+    "reasonSecondary": 0,
+    "addedReasons": 0,
+    "marketNoise": {
+      "case": "P4",
+      "indexedPairs": 6,
+      "visualRows": 9,
+      "additionalLongNumericTokens": 4,
+      "consistentWithLowerQuantity": 3,
+      "noise": 1,
+      "adoptedWithoutUnit": 0
+    }
+  },
+  "engineering": {
+    "old": [
+      "R9 工程探查10项中7项通过，混淆说话者、单位截断与复合单位共3项失败。R9.1 单独复核三项通过。",
+      "R9.1 新分区文字6项，3通过，2项否定丢失，1项数字断裂缺提醒。R9.2 对3项复验均通过，但断价提示来源描述有偏差。",
+      "R9.2 追加4项，1通过，跨行否定、免收和字母数字混淆各失败1项。R9.2a 独立复核这三项和来源描述共4项通过。"
+    ],
+    "corrections": {
+      "B": "B1、B3、B8 在 R9.1 受控修复，3/3。",
+      "J": "J1、J4、J5、J6 在 R9.2b 整图文字和单句接口独立复查，4/4。两组均属已揭晓错题，不回填原成绩。"
+    },
+    "multiLineDevelopment": {
+      "scope": "新接口开发检查。按独立服务行、先别充值、两行条件、单行条件、客服跨行、拆行礼物的顺序，不计入盲测。",
+      "signals": [
+        [
+          "TERMS_CHECK",
+          "核对服务标价"
+        ],
+        [
+          "CHECK_CONTEXT",
+          "请核对完整语境"
+        ],
+        [
+          "CHECK_LINK",
+          "核对跨行条件"
+        ],
+        [
+          "PRIVATE_CONDITION",
+          "私人交往附有消费条件"
+        ],
+        [
+          "CHECK_LINK",
+          "核对跨行条件"
+        ],
+        [
+          "CHECK_LINK",
+          "核对跨行条件"
+        ]
+      ]
+    },
+    "geometry": {
+      "scope": "模拟裁图控件、合成像素，验证全部输出行三个横坐标。未运行真机编码或字符识别。",
+      "fixtures": 5,
+      "rows": 10090,
+      "overlap": 3442,
+      "invalidInputs": 6
+    },
+    "swift": {
+      "reviewed": "6a9df0dd28c14001153b145ea9275577e89423e0",
+      "amended": "d9fa05c5eff22db161686919b48777ba70a28fb6",
+      "changes": "静态评审后固定 JS 摘要，选图后计入加载时间，禁止初读报数，分区出错保留初读提示，显式标注空图。无真机编译。"
+    }
+  },
+  "blocked": [
+    "故障执行环境不可用，当前能用的读图接口未向本地识别程序交付可裁剪像素。未把私人图片转交其他服务。",
+    "真实手机分区 OCR 对照、误报与漏报的独立改善、实际商户及分成、退款到账和监管处理仍未验收。"
+  ]
+}
