@@ -1,0 +1,10 @@
+{
+  "phase": "P21.5 R11.1",
+  "selection": "Independent selection of three short public university tariff excerpts. Indexed fragments. No current-price claim. No screenshot or solved regression reused.",
+  "count": 3,
+  "serialization": "UTF-8 compact JSON.stringify([{source,full},...]) no trailing newline",
+  "sampleCommitment": "5b0b95ce868eaa8640b5fd96b6016d2aa37129bdfa5031d913034b71557dc862",
+  "scriptDigest": "fd4bce4818cf0a95ca975c600a4f0d7e38fcfaec3347d9cdea09b953aadb2d90",
+  "reference": "4bb94c5c1b79db80b74fcfadbebd4c737603d2a6",
+  "test": "panels10({full: original excerpt}), TERMS_CHECK expected; PRIVATE_CONDITION or BEFORE_CONFIRM = false high warning; all other actions = no definite service classification. Five financial fields remain UNKNOWN. No updating this score after disclosure."
+}
