@@ -1,0 +1,35 @@
+[
+  {
+    "key": "B1",
+    "text": "50GB\nRMB 6/月\n适合存放数以千计的照片、视频和文件。",
+    "expect": "MONTH",
+    "fen": 600,
+    "url": "https://www.apple.com.cn/icloud/"
+  },
+  {
+    "key": "B2",
+    "text": "每用户每月为1000条免费配额\n1条 | 0.06元/条",
+    "expect": "MESSAGE",
+    "fen": 6,
+    "url": "https://cloud.tencent.com/document/product/248/50131"
+  },
+  {
+    "key": "B3",
+    "text": "使用移动手机开通的QQ会员（15元/月）",
+    "expect": "MONTH",
+    "fen": 1500,
+    "url": "https://pay.qq.com/service/self/newltmclub/month/mobile.shtml"
+  },
+  {
+    "key": "B4",
+    "text": "签约了支付宝代扣后，账号现金余额不足时，可以先扣账号现金余额后，再从代扣中扣款补充吗？",
+    "expect": "QUESTION",
+    "url": "https://help.aliyun.com/zh/user-center/support/faq-about-payments-1"
+  },
+  {
+    "key": "B5",
+    "text": "拍摄电子相片不收取任何费用。",
+    "expect": "FREE",
+    "url": "https://www.shenyang.gov.cn/zmhd/zxft/202305/t20230512_4463029.html"
+  }
+]
