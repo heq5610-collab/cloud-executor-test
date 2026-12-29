@@ -1,0 +1,70 @@
+{
+  "answer": {
+    "salt": "f0fa6c84b9924868e49dcccb5b48d874e59753803ad3828d72631d8096837da2",
+    "answers": [
+      [
+        "H1",
+        "CHAT_LIMIT"
+      ],
+      [
+        "H2",
+        "PRIVATE_CONDITION"
+      ],
+      [
+        "H3",
+        "CHECK_RATE"
+      ],
+      [
+        "H4",
+        "TERMS_CHECK"
+      ],
+      [
+        "H5",
+        "BEFORE_CONFIRM"
+      ],
+      [
+        "H6",
+        "PRIVATE_CONDITION"
+      ],
+      [
+        "H7",
+        "CHECK_CONTEXT"
+      ],
+      [
+        "H8",
+        "TERMS_CHECK"
+      ]
+    ]
+  },
+  "ref": "06fc02ea0d879ad5ef8426c752db0219d6ef128c",
+  "digest": "b5b8835d3b1eb2727add73718ab77f06b0116ecfbb665a41f94ebeb165bef4f8",
+  "score": [
+    {
+      "version": "R9.2b",
+      "n": 8,
+      "correct": 5,
+      "errors": [
+        "H2",
+        "H3",
+        "H7"
+      ],
+      "privateHits": 1,
+      "termsHits": 2,
+      "falsePrivateOnContext": 1,
+      "allFiveRemainUnknown": true
+    },
+    {
+      "version": "R10",
+      "n": 8,
+      "correct": 6,
+      "errors": [
+        "H2",
+        "H7"
+      ],
+      "privateHits": 1,
+      "termsHits": 2,
+      "falsePrivateOnContext": 1,
+      "allFiveRemainUnknown": true
+    }
+  ]
+}
