@@ -1,0 +1,39 @@
+{
+  "rows": 16,
+  "correct": 12,
+  "order": [
+    "PAUSE",
+    "CHECK",
+    "BASIC"
+  ],
+  "actualByPredicted": [
+    [
+      3,
+      0,
+      2
+    ],
+    [
+      0,
+      2,
+      2
+    ],
+    [
+      0,
+      0,
+      7
+    ]
+  ],
+  "errors": [
+    "B04",
+    "B08",
+    "B12",
+    "B14"
+  ],
+  "missPause": 2,
+  "falsePause": 0,
+  "commitment": "6a4386edb34c58728d0f2b1e32cbb26a9931d7f4",
+  "frozenProgram": "1ff5c6598cfe7b7cb459fd09d6b4f1a922051673",
+  "predictions": "cfaecd8c95a2588db9382246fbddff94560b5f68",
+  "verified": true,
+  "kind": "16个合成定向盲题。原文与答案摘要相符，预测由两方独立运行同一固定程序得到，精确匹配。"
+}
