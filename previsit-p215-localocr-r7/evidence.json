@@ -1,0 +1,98 @@
+{
+  "asOf": "2026-12-29",
+  "scope": "Third-party public sources. No suspect website or privacy link fetched. No app installation, contact, signup or purchase.",
+  "regulator": "江苏省通信管理局",
+  "category": "行政许可公示，信息服务业务（仅限互联网信息服务）",
+  "deduplicate": "按企业全称与许可证号去重。5条公开页面线索，3组许可证；历史同号不另计。日期均为页面发布时间。",
+  "licenses": [
+    {
+      "entity": "宿迁齐悦网络科技有限公司",
+      "license": "苏B2-20240410",
+      "source": "https://jsca.miit.gov.cn/ztzl/xzzfhxzcfdxyxxgs/shgs/xzxkgs/art/2025/art_2001839cc58445598e494e05452eeb35.html",
+      "published": "2025-05-26",
+      "batch": 4,
+      "access": "原文",
+      "earlier": {
+        "source": "https://jsca.miit.gov.cn/ztzl/xzzfhxzcfdxyxxgs/shgs/xzxkgs/art/2024/art_b1eb1a9ba3284a5fb634692f36f0867b.html",
+        "access": "仅官方域搜索索引",
+        "published": "2024-03-01",
+        "batch": 2
+      }
+    },
+    {
+      "entity": "宿迁时讯网络科技有限公司",
+      "license": "苏B2-20251534",
+      "source": "https://jsca.miit.gov.cn/ztzl/xzzfhxzcfdxyxxgs/shgs/xzxkgs/art/2026/art_eaf5d52eff464dfc94a74f5c3d3cd67f.html",
+      "published": "2026-07-01",
+      "batch": 4,
+      "row": 124,
+      "access": "原文",
+      "earlier": {
+        "source": "https://jsca.miit.gov.cn/ztzl/xzzfhxzcfdxyxxgs/shgs/xzxkgs/art/2025/art_fc173cc1a307438aa203701e3a46771e.html",
+        "access": "仅官方域搜索索引",
+        "published": "2025-07-25",
+        "batch": 6
+      }
+    },
+    {
+      "entity": "宿迁泽迈科技有限公司",
+      "license": "苏B2-20261720",
+      "source": "https://jsca.miit.gov.cn/ztzl/xzzfhxzcfdxyxxgs/shgs/xzxkgs/art/2026/art_98e8945d02f24df1900e6969e0bdbf27.html",
+      "published": "2026-07-01",
+      "batch": 5,
+      "row": 203,
+      "access": "原文"
+    }
+  ],
+  "unmatchedLead": "源飞网络科技（广州）有限公司本轮未在可核验的许可公示中确认号码。检索未得不代表无证。",
+  "scopeLimits": "三份公示未把许可与甜丸具体订单绑定。不确认当前有效性、APP 备案、行政处罚、主体转让、共同控制或支付资格。应用商店角色见上游 R6。",
+  "priorStorefront": "../previsit-p215-terms-r6/evidence.json",
+  "comparators": [
+    {
+      "target": "伊对",
+      "url": "https://www.mztoday.gov.cn/show/89550.html",
+      "title": "部分线上交友平台乱象调查",
+      "source": "新华每日电讯记者体验，今日绵竹转载",
+      "date": "2026-01-21",
+      "observation": "记者以不同身份体验时，记录到免费消息额度后付费，以及回复奖励和语音视频收益差异。与用户提供的聊天券及玫瑰计价图可以对照。",
+      "bound": "不能据此判断某一账号取得了多少收益。文中另一个未具名产品的拉新分成不可归给伊对。与甜丸分开。"
+    },
+    {
+      "target": "湖北利川另案，产品未作甜丸归属",
+      "url": "https://www.jsjc.gov.cn/shzs/fzzc/202507/t20250709_181916.shtml",
+      "date": "2025-07-09",
+      "source": "江苏检察网转载检察日报，二审维持原判",
+      "observation": "个案达标后实际交换过联系方式。后续冷处理，又要求继续送礼。代理通过群管理和记录业绩，检方综合培训话术、聊天、打卡、后台等证据。",
+      "bound": "已交换联系方式可以与先前付费条件并存。收费、聊天冷淡或不见面单项不足以认定欺诈。不得把本案个体、业绩或返费机制移作目标证据。"
+    }
+  ],
+  "target": {
+    "product": "甜丸",
+    "verifiedChannelReceiptCount": 0,
+    "paymentMerchant": null,
+    "commissionContract": null,
+    "agencySettlement": null,
+    "guildRate": null,
+    "transactionRefundProof": null,
+    "regulatoryDisposition": null,
+    "completionCohort": null
+  },
+  "evidenceRules": [
+    [
+      "款项",
+      "保留同单付款商户全称和交易状态，按原交易关联。优惠、虚拟币、充值标价、关系值分开，不以金额相同合并。"
+    ],
+    [
+      "佣金",
+      "核对协议适用期间、角色、计提基数、费率和对应的实际结算，奖补或返服务费单列。"
+    ],
+    [
+      "退款",
+      "申请、原路退回、部分退款、实际入账分别核实。同投诉号仅是流程关联。"
+    ],
+    [
+      "处置",
+      "只有指定产品和主体的有效处置或整改复查文书才能推进监管结论。"
+    ]
+  ]
+}
