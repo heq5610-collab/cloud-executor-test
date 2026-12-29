@@ -1,0 +1,86 @@
+[
+  {
+    "id": "G01",
+    "closure": "RESOLVED_REPORTED",
+    "refund": "UNKNOWN",
+    "amount": null,
+    "merchant": "UNKNOWN"
+  },
+  {
+    "id": "G02",
+    "closure": "WITHDRAWN",
+    "refund": "CLAIMED_NOT_RECEIVED",
+    "amount": null,
+    "merchant": "UNKNOWN"
+  },
+  {
+    "id": "G03",
+    "closure": "OPEN",
+    "refund": "VERIFIED_RECEIVED",
+    "amount": 30,
+    "merchant": "UNKNOWN"
+  },
+  {
+    "id": "G04",
+    "closure": "RESOLVED_REPORTED",
+    "refund": "VERIFIED_RECEIVED",
+    "amount": 64,
+    "merchant": "UNKNOWN"
+  },
+  {
+    "id": "G05",
+    "closure": "OPEN",
+    "refund": "VERIFIED_RECEIVED",
+    "amount": 90,
+    "merchant": "UNKNOWN"
+  },
+  {
+    "id": "G06",
+    "closure": "OPEN",
+    "refund": "UNKNOWN",
+    "amount": null,
+    "merchant": "UNKNOWN"
+  },
+  {
+    "id": "G07",
+    "closure": "WITHDRAWN",
+    "refund": "CLAIMED_RECEIVED",
+    "amount": null,
+    "merchant": "UNKNOWN"
+  },
+  {
+    "id": "G08",
+    "closure": "OPEN",
+    "refund": "CLAIMED_RECEIVED",
+    "amount": null,
+    "merchant": "UNKNOWN"
+  },
+  {
+    "id": "G09",
+    "closure": "UNKNOWN",
+    "refund": "CLAIMED_NOT_RECEIVED",
+    "amount": null,
+    "merchant": "UNKNOWN"
+  },
+  {
+    "id": "G10",
+    "closure": "RESOLVED_REPORTED",
+    "refund": "VERIFIED_RECEIVED",
+    "amount": 0.05,
+    "merchant": "UNKNOWN"
+  },
+  {
+    "id": "G11",
+    "closure": "OPEN",
+    "refund": "UNKNOWN",
+    "amount": null,
+    "merchant": "UNKNOWN"
+  },
+  {
+    "id": "G12",
+    "closure": "WITHDRAWN",
+    "refund": "UNKNOWN",
+    "amount": null,
+    "merchant": "UNKNOWN"
+  }
+]
