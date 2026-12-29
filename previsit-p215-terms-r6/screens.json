@@ -1,0 +1,233 @@
+{
+  "cohort": "19 previously seen user images, OCR segment only. Not holdout, not raw pixels. Keys inherited by image identity. No complaint numbers, names or excerpts.",
+  "prepay": 11,
+  "records": 8,
+  "triggerPresent": 9,
+  "merchantReceiptVerified": 0,
+  "commissionVerified": 0,
+  "refundReceiptVerified": 0,
+  "originalsNotIncluded": true,
+  "manualReference": {
+    "stopped": 6,
+    "consumerReportsResolution": 1,
+    "completionReasonReadByOCR": 1,
+    "unknownReasonByOCR": 6
+  },
+  "summary": {
+    "complaints": 104,
+    "replied": 5,
+    "completed": 5,
+    "linkedToTheseDetails": null
+  },
+  "rows": [
+    {
+      "key": "P0",
+      "route": "REVIEW",
+      "why": "OFFER",
+      "trigger": "PRICE_LIST",
+      "completion": "UNKNOWN",
+      "reason": "UNKNOWN",
+      "offerCount": 3,
+      "adjacentOnly": 3,
+      "financialFieldsUnknown": true
+    },
+    {
+      "key": "P1",
+      "route": "REVIEW",
+      "why": "QUOTA",
+      "trigger": "QUOTA_PROMPT",
+      "completion": "UNKNOWN",
+      "reason": "UNKNOWN",
+      "offerCount": 0,
+      "adjacentOnly": 0,
+      "financialFieldsUnknown": true
+    },
+    {
+      "key": "P2",
+      "route": "REVIEW",
+      "why": "OFFER",
+      "trigger": "CHECKOUT_OFFER",
+      "completion": "UNKNOWN",
+      "reason": "UNKNOWN",
+      "offerCount": 1,
+      "adjacentOnly": 0,
+      "financialFieldsUnknown": true
+    },
+    {
+      "key": "P3",
+      "route": "REVIEW",
+      "why": "OFFER",
+      "trigger": "PRICE_LIST",
+      "completion": "UNKNOWN",
+      "reason": "UNKNOWN",
+      "offerCount": 9,
+      "adjacentOnly": 0,
+      "financialFieldsUnknown": true
+    },
+    {
+      "key": "P4",
+      "route": "REVIEW",
+      "why": "OFFER",
+      "trigger": "PRICE_LIST",
+      "completion": "UNKNOWN",
+      "reason": "UNKNOWN",
+      "offerCount": 6,
+      "adjacentOnly": 0,
+      "financialFieldsUnknown": true
+    },
+    {
+      "key": "P5",
+      "route": "REVIEW",
+      "why": "COMPANION_AND_PROMPT",
+      "trigger": "BALANCE_DIALOG",
+      "completion": "UNKNOWN",
+      "reason": "UNKNOWN",
+      "offerCount": 0,
+      "adjacentOnly": 0,
+      "financialFieldsUnknown": true
+    },
+    {
+      "key": "P6",
+      "route": "REVIEW",
+      "why": "COMPANION_ONLY",
+      "trigger": "INVITE_ONLY",
+      "completion": "UNKNOWN",
+      "reason": "UNKNOWN",
+      "offerCount": 0,
+      "adjacentOnly": 0,
+      "financialFieldsUnknown": true
+    },
+    {
+      "key": "P7",
+      "route": "REVIEW",
+      "why": "COMPANION_ONLY",
+      "trigger": "INVITE_ONLY",
+      "completion": "UNKNOWN",
+      "reason": "UNKNOWN",
+      "offerCount": 0,
+      "adjacentOnly": 0,
+      "financialFieldsUnknown": true
+    },
+    {
+      "key": "P8",
+      "route": "REVIEW",
+      "why": "TRIAL",
+      "trigger": "TRIAL_NOTICE",
+      "completion": "UNKNOWN",
+      "reason": "UNKNOWN",
+      "offerCount": 0,
+      "adjacentOnly": 0,
+      "financialFieldsUnknown": true
+    },
+    {
+      "key": "P9",
+      "route": "REVIEW",
+      "why": "QUESTION",
+      "trigger": "UNKNOWN",
+      "completion": "UNKNOWN",
+      "reason": "UNKNOWN",
+      "offerCount": 0,
+      "adjacentOnly": 0,
+      "financialFieldsUnknown": true
+    },
+    {
+      "key": "P11",
+      "route": "REVIEW",
+      "why": "QUESTION",
+      "trigger": "UNKNOWN",
+      "completion": "UNKNOWN",
+      "reason": "UNKNOWN",
+      "offerCount": 0,
+      "adjacentOnly": 0,
+      "financialFieldsUnknown": true
+    },
+    {
+      "key": "C0",
+      "route": "OUT_OF_SCOPE",
+      "why": "DASHBOARD",
+      "trigger": "UNKNOWN",
+      "completion": "UNKNOWN",
+      "reason": "UNKNOWN",
+      "offerCount": 0,
+      "adjacentOnly": 0,
+      "financialFieldsUnknown": true
+    },
+    {
+      "key": "C1",
+      "route": "OUT_OF_SCOPE",
+      "why": "COMPLAINT",
+      "trigger": "UNKNOWN",
+      "completion": "LABEL_WITH_RATING",
+      "reason": "UNKNOWN",
+      "offerCount": 0,
+      "adjacentOnly": 0,
+      "financialFieldsUnknown": true
+    },
+    {
+      "key": "C2",
+      "route": "OUT_OF_SCOPE",
+      "why": "COMPLAINT",
+      "trigger": "UNKNOWN",
+      "completion": "DISPLAYED",
+      "reason": "STOPPED",
+      "offerCount": 0,
+      "adjacentOnly": 0,
+      "financialFieldsUnknown": true
+    },
+    {
+      "key": "C3",
+      "route": "OUT_OF_SCOPE",
+      "why": "COMPLAINT",
+      "trigger": "UNKNOWN",
+      "completion": "LABEL_WITH_RATING",
+      "reason": "UNKNOWN",
+      "offerCount": 0,
+      "adjacentOnly": 0,
+      "financialFieldsUnknown": true
+    },
+    {
+      "key": "C4",
+      "route": "OUT_OF_SCOPE",
+      "why": "COMPLAINT",
+      "trigger": "UNKNOWN",
+      "completion": "LABEL_WITH_RATING",
+      "reason": "UNKNOWN",
+      "offerCount": 0,
+      "adjacentOnly": 0,
+      "financialFieldsUnknown": true
+    },
+    {
+      "key": "C5",
+      "route": "OUT_OF_SCOPE",
+      "why": "COMPLAINT",
+      "trigger": "UNKNOWN",
+      "completion": "LABEL_WITH_RATING",
+      "reason": "UNKNOWN",
+      "offerCount": 0,
+      "adjacentOnly": 0,
+      "financialFieldsUnknown": true
+    },
+    {
+      "key": "C6",
+      "route": "OUT_OF_SCOPE",
+      "why": "COMPLAINT",
+      "trigger": "UNKNOWN",
+      "completion": "LABEL_WITH_RATING",
+      "reason": "UNKNOWN",
+      "offerCount": 0,
+      "adjacentOnly": 0,
+      "financialFieldsUnknown": true
+    },
+    {
+      "key": "C7",
+      "route": "OUT_OF_SCOPE",
+      "why": "COMPLAINT",
+      "trigger": "UNKNOWN",
+      "completion": "LABEL_WITH_RATING",
+      "reason": "UNKNOWN",
+      "offerCount": 0,
+      "adjacentOnly": 0,
+      "financialFieldsUnknown": true
+    }
+  ]
+}
