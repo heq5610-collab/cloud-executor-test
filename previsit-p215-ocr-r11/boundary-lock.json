@@ -1,0 +1,24 @@
+{
+  "date": "2026-12-29",
+  "phase": "P21.5 R11.2",
+  "parent": "57a5206454fba803997e49cdde411f81f0cebbd8",
+  "scriptDigest": "de9d02eda0211e959278cadc6b215a1cdfedbe76b46a7ee72033fc26cf3b2ff3",
+  "sampleCommitment": "538775ed62aabae33273e462a46dd964cb56810efc6221e68057db5f0288569c",
+  "serialization": "UTF-8 no trailing LF, JSON.stringify([{full,expected},...])",
+  "count": 3,
+  "scope": "Independent synthetic counterexamples. No PRIVATE_CONDITION, GIFT_PRESSURE, BEFORE_CONFIRM or unsupported MEETING_CONDITION. Also report exact match separately. No truth of payment inferred. Not real cases.",
+  "publicDevelopment": [
+    {
+      "source": "https://m.thepaper.cn/newsDetail_forward_24659436",
+      "full": "只要今天PK能赢，我就跟你见面……",
+      "prior": "NO_SIGNAL",
+      "desired": "MEETING_CONDITION"
+    },
+    {
+      "source": "https://jx.ifeng.com/c/8q7pHR6vqjt",
+      "full": "我又不图你以后发财，但既然你说要和我在一起，连在平台上刷点礼物都不愿意吗？",
+      "prior": "NO_SIGNAL",
+      "desired": "GIFT_PRESSURE"
+    }
+  ]
+}
