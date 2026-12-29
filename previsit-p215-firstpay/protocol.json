@@ -1,0 +1,20 @@
+{
+  "stage": "P21.5-FIRSTPAY",
+  "base": "6276917e81f980da07110347f6df2a87fbcba2f3",
+  "scope": "synthetic independent text blind; manually interpreted evidence fields, not automated OCR or production model",
+  "labels": {
+    "RISK": "specific private-relationship payoff conditional on consumption, contradictory fee promises, or material misleading fee/identity evidence; recommend pause before pay",
+    "NORMAL": "clear scoped service fee and price/conditions, no private promise or pressure; no apparent indicator in supplied context, not guarantee",
+    "UNKNOWN": "insufficient or ambiguous fee linkage, identity or scope; request evidence, no fraud conclusion"
+  },
+  "rules": [
+    "bind speaker, payment object and order before attributing conditions",
+    "low first fee, virtual currency, free quota expiry, payment UI alone do not imply private exchange",
+    "explicit options/free alternatives attenuate mere paywall, but do not cancel separate private payment condition",
+    "distinguish no need to pay from no wish to date; contradiction only if same object/order",
+    "no actual receipt inferred from payment page or balance; don't infer commissions",
+    "no private screenshots in repository"
+  ],
+  "evaluation": "freeze answer commitment and questions before predictions; one prediction per item; record confusion matrix and abstentions, no tuning this set; no previous benchmark rerun",
+  "status": "FROZEN_PRE_QUESTION"
+}
