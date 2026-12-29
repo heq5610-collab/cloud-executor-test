@@ -1,0 +1,20 @@
+{
+  "status": "CORRECTED_RESEARCH_ONLY",
+  "defects": [
+    "null input exception",
+    "unverified source could generate private relationship alert",
+    "non-CNY price incorrectly converted to CNY"
+  ],
+  "checks": {
+    "nullSafe": true,
+    "unknownSourceNoPrivate": true,
+    "usdNoCny": true,
+    "validSourcePrivate": true,
+    "validCny": true,
+    "unboundSeparate": true
+  },
+  "existingStructuredOutputUnchanged": true,
+  "sourceGate": "VERIFIED_CHAT_EXTRACT must be provided by a separately verified upstream process; not proof of real-world authenticity",
+  "production": "unchanged",
+  "limitations": "no malformed schema exhaustive validation; no pixel OCR or new real blind sample"
+}
