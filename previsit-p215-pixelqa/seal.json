@@ -1,0 +1,20 @@
+{
+  "status": "PARTIAL_SEALED",
+  "evidenceCommit": "076d4c58845e25dfd7fe8ef73590da6665d5f36c",
+  "sha256": "7d70303265fb7c26119297a46066d06536e7c5c404023a8c702376d7db665b6e",
+  "file": "previsit-p215-pixelqa/evidence.json",
+  "checks": {
+    "shaStandard": true,
+    "emptyVector": true,
+    "exactReadback": true,
+    "addedCount": true,
+    "coverage": true,
+    "roseRatio": true,
+    "noOCR": true,
+    "noFakePayment": true,
+    "noNewCases": true,
+    "parent": true,
+    "bonusSeparation": true
+  },
+  "scope": "Readback byte equality and structural consistency only, not independent visual/OCR accuracy or model evaluation."
+}
