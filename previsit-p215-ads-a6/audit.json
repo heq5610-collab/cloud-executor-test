@@ -1,0 +1,27 @@
+{
+  "chainBeforeSeal": [
+    "f79f9482a4bc082d8cea6c70f02b660079df6c15",
+    "2e38d20e0b567986ee7b1f9a61dd798effddd621",
+    "19a8500cb77bcd42558e8feb3da41c3759d7f33f",
+    "06004e8b3f8dd150f7e5f74b6eaec067abfdec5b",
+    "d77d45aba21f0c8bd84fe9f55620468d923d3840",
+    "bc8d8dfbfff60b4eb3f146b5bf14ed3a8f5ccfe2",
+    "6926bce90decef4999c99f3574fb4b8ae8536b55",
+    "427846c2327239c1ab7e09282ab88f06072517cd",
+    "71414b6cddd7f1a9d16e4835e511e41d95e270ca",
+    "0c70e64848d65f0d7da6118a2848c7a2c49f88b0",
+    "e09d96e8f6f605bff30a4fcac6e23934fc82f0a7",
+    "905c1504ce47fe0aa120312bd47b19b6ca1593dd",
+    "a73cb6a909cc64e6edd7e76a4b93e43bb3c0b603",
+    "30b207fee855244ac04006b8748e3efb225ec463"
+  ],
+  "directParentsVerified": 13,
+  "independent": "Independent auditor recomputed matrices, errors, commitments and chronology across all 3 panels. A5 verification separate. Synthetic panels not pooled. Phone and real-time payment unknown.",
+  "unseen1": "Challenge code already immutable before dual commitment. No changed thresholds. Only non-abstention was false alert #12.",
+  "unseen2": "Patch previously frozen, locked runner after protocol. Regression #5. Reject patch.",
+  "limitations": [
+    "Natural language speaker boundaries require punctuation. No authenticated order timelines or confirmed payment direction.",
+    "Role developer cases supplied as text, assume ordered regions and known order. Cannot confirm credits or spend. Do not use for automation.",
+    "Previous six private screenshots not uniquely established. No re-use of video sample as new evidence."
+  ]
+}

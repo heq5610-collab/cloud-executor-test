@@ -1,0 +1,33 @@
+{
+  "base": "f79f9482a4bc082d8cea6c70f02b660079df6c15",
+  "sha256": {
+    "A5-receipt.json": "40838e8ea4e1e2e92c4c4e5fc1de5d8a55eb04494c411225116606a586115569",
+    "REPORT.md": "5c437b7461e121735cabdb864dc68df639b30c603e3c92a6f35fc2f777de6c2c",
+    "RESUME.md": "8a038602588aa7c1b86865ea018f7f765c39a1d05c00b076dc1b7fa4b48880ba",
+    "audit.json": "0fe32abe571d19da87319317913c7c175931364c7ea9c844bb83d589d3671c6a",
+    "blind-metrics.json": "72fc37b9abd9768bba1b5c771b7c0776798252a5110a83459df0e38b9ca55bd1",
+    "blind-predictions.json": "64aa9762f6ed06ba90d33b82e72760cf3219c6a21d0b76514967bef3ff482bde",
+    "blind-protocol.json": "c5704f6cb30df71067bfe54682911c9b441058118311fdb747e5207bf38bc429",
+    "blind-questions.json": "af42b813aa8145d537f404b8d194a32215ef4626cb1624fd21e4807c09f37bfb",
+    "blind-reveal.json": "9f1cb9f4756bc2140e180a9491ccc4ce0a6db916d213579554ee195e6eab9bf9",
+    "classify.cjs": "405f5e6e1789fb9f24432375b5a19f4f61eaea73bfd1f72374e85e3bfa29bb67",
+    "counterexamples.json": "75aad4c3e0847c389361d534d9f507859b0926efcb267cb38ac2c9daf22dd400",
+    "engineering.json": "58417bfa82650f0778ff68846e3334734a48d10bb909ee1c69c344eb050026e9",
+    "evidence.json": "b75356d54d54d94fd9453699d77470c0ae9d1e7d5572211145c86a2b926abe41",
+    "metrics.json": "1047013b38db5723bc41a082f04de9afd2bbe64770c575c409e1d35f35f76f95",
+    "patched.cjs": "ad5d2869d464f46e1967391222b71e4445c5c7eacc1c5aeaf3237e42abc92c02",
+    "predictions.json": "e5a1b460f61f2999ea3530ddba308189d14f3e0f08e62ca4446017d87b978890",
+    "protocol.json": "3c490062c82828ae620ec772920a2b724ee9e16cdd4fd80de66d8b209b2f6996",
+    "questions.json": "2ed668e0131a87ad5c7b1ab4e427b839bfe4c6310e097ddcdd8299b612ef4cd9",
+    "reveal.json": "766ae0eda6cbf45bc4a383e0196752be53a9b596bddb21f6fc5e9c840b666064",
+    "role-dev.json": "5044208d4d25568ac0a8a91d663317746c99e42d73d0bd2dac39ee5887572457",
+    "roles.cjs": "f82fb8bd3b5141954302a41382b252412b0dab83b3a7d9bae34fa0818cc1fc64",
+    "score.cjs": "883b5ec4c01ea21f025e60501c8dfe7d8aef865d48a8a15504f571a5a53ba1c0",
+    "validation-metrics.json": "c552adadab3c09ec3bdd26b9be23eea37999b96420c892e3dd580f5757138f6b",
+    "validation-predictions.json": "bdee2af64d21487e65dcd55ef35b4cc6e1b15f09a4355a8849109aa68039b2d0",
+    "validation-protocol.json": "a88f11a82a361fc5eb5bf5f98ee9ae13b7e78db4f3dbda035f2bdff6bf4d29d8",
+    "validation-questions.json": "48407ddd7b4754585eeb8128a7850f0b493a96f099dcf48656e0ef02e5bf8b58",
+    "validation-reveal.json": "3484b1d5a047c1516b12215dfbdf3df628eb3fe515bca252349df4fd802cb26f",
+    "validation.cjs": "332ab2048d7e98fb4b68ec52f45b6c8094ec4cd125dca51efcf677fac35432f9"
+  }
+}
