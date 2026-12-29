@@ -1,0 +1,213 @@
+[
+  {
+    "key": "B1",
+    "source": "https://www.apple.com.cn/icloud/",
+    "excerpt": "50GB\nRMB 6/月\n适合存放数以千计的照片、视频和文件。",
+    "verification": "inherited R5",
+    "limits": "previously seen R5 text",
+    "baseline": "REVIEW",
+    "route": "TERMS",
+    "reason": "SERVICE_TERMS",
+    "scope": [
+      "UNIT_RATE"
+    ]
+  },
+  {
+    "key": "B2",
+    "source": "https://cloud.tencent.com/document/product/248/50131",
+    "excerpt": "每用户每月为1000条免费配额\n1条 | 0.06元/条",
+    "verification": "inherited R5",
+    "limits": "previously seen R5 text",
+    "baseline": "REVIEW",
+    "route": "TERMS",
+    "reason": "SERVICE_TERMS",
+    "scope": [
+      "UNIT_RATE"
+    ]
+  },
+  {
+    "key": "B3",
+    "source": "https://pay.qq.com/service/self/newltmclub/month/mobile.shtml",
+    "excerpt": "使用移动手机开通的QQ会员（15元/月）",
+    "verification": "inherited R5",
+    "limits": "previously seen R5 text",
+    "baseline": "REVIEW",
+    "route": "TERMS",
+    "reason": "SERVICE_TERMS",
+    "scope": [
+      "UNIT_RATE"
+    ]
+  },
+  {
+    "key": "B4",
+    "source": "https://help.aliyun.com/zh/user-center/support/faq-about-payments-1",
+    "excerpt": "签约了支付宝代扣后，账号现金余额不足时，可以先扣账号现金余额后，再从代扣中扣款补充吗？",
+    "verification": "inherited R5",
+    "limits": "previously seen R5 text",
+    "baseline": "REVIEW",
+    "route": "REVIEW",
+    "reason": "QUOTA",
+    "scope": []
+  },
+  {
+    "key": "B5",
+    "source": "https://www.shenyang.gov.cn/zmhd/zxft/202305/t20230512_4463029.html",
+    "excerpt": "拍摄电子相片不收取任何费用。",
+    "verification": "inherited R5",
+    "limits": "previously seen R5 text",
+    "baseline": "REVIEW",
+    "route": "TERMS",
+    "reason": "SERVICE_TERMS",
+    "scope": [
+      "LIMITED_FREE"
+    ]
+  },
+  {
+    "key": "N1",
+    "source": "https://www.10086.cn/aboutus/news/pannounce/sn/index_290_912_detail_51167.html",
+    "excerpt": "个人点对点5G消息发送0.1元/条，接收免费",
+    "verification": "official or news domain index",
+    "limits": "发送与接收分开，套餐抵扣需核对",
+    "baseline": "REVIEW",
+    "route": "TERMS",
+    "reason": "SERVICE_TERMS",
+    "scope": [
+      "UNIT_RATE",
+      "LIMITED_FREE",
+      "DIRECTION"
+    ]
+  },
+  {
+    "key": "N2",
+    "source": "https://www.wschina.gov.cn/kfswsxwz/c00076/pc/content/content_2088190659880595456.html",
+    "excerpt": "全程无任何收费纯粹交友平台，拒绝套路，安心赴约",
+    "verification": "opened body",
+    "limits": "只适用于该场公益活动",
+    "baseline": "REVIEW",
+    "route": "REVIEW",
+    "reason": "MIXED",
+    "scope": []
+  },
+  {
+    "key": "N3",
+    "source": "https://wx.sx.189.cn/sx_postage_show/h5/pcDetails?id=921",
+    "excerpt": "资费标准：0元，每月赠送话费60元。",
+    "verification": "opened body",
+    "limits": "指定套餐，不能单订，赠费不等同现金",
+    "baseline": "REVIEW",
+    "route": "TERMS",
+    "reason": "SERVICE_TERMS",
+    "scope": [
+      "SCHEDULE",
+      "PROMOTION"
+    ]
+  },
+  {
+    "key": "N4",
+    "source": "https://lib.scnu.edu.cn/services/zizhufuwu/zizhufuyindayinshaomiao/",
+    "excerpt": "复印、打印为收费服务，费用从校园卡中扣除，扫描免费。",
+    "verification": "opened body",
+    "limits": "收费项目和免费项目分开",
+    "baseline": "REVIEW",
+    "route": "TERMS",
+    "reason": "SERVICE_TERMS",
+    "scope": [
+      "SCHEDULE",
+      "LIMITED_FREE"
+    ]
+  },
+  {
+    "key": "N5",
+    "source": "https://wap.cq.10086.cn/h5/mobilestaticize/MGSPCKTC.html",
+    "excerpt": "咪咕视频畅看套餐，9.9元/月，办理前3个月不取消每月赠送8.9元话费",
+    "verification": "opened body",
+    "limits": "历史活动，赠费有条件，不计算到手价",
+    "baseline": "REVIEW",
+    "route": "TERMS",
+    "reason": "SERVICE_TERMS",
+    "scope": [
+      "UNIT_RATE",
+      "PROMOTION"
+    ]
+  },
+  {
+    "key": "N6",
+    "source": "https://utszlib.edu.cn/page/sysAbout.html",
+    "excerpt": "本项服务由深圳市小乘数码有限公司提供，深圳大学城图书馆不收取任何费用。",
+    "verification": "official or news domain index",
+    "limits": "仅图书馆免收，服务商可能收费",
+    "baseline": "REVIEW",
+    "route": "TERMS",
+    "reason": "SERVICE_TERMS",
+    "scope": [
+      "LIMITED_FREE",
+      "PROVIDER_LIMIT"
+    ]
+  },
+  {
+    "key": "A1",
+    "source": "https://hxdsb.fjdaily.com/pc/con/202306/05/content_279620.html",
+    "excerpt": "刷个礼物人就露面，哪位哥哥想看的，快一点啊。",
+    "verification": "official or news domain index",
+    "limits": "直播露脸不能外推线下",
+    "baseline": "REVIEW",
+    "route": "REVIEW",
+    "reason": "MIXED",
+    "scope": []
+  },
+  {
+    "key": "A2",
+    "source": "https://m.thepaper.cn/baijiahao_19198153",
+    "excerpt": "送火箭可以加微信，微信号私发给我，下了直播加",
+    "verification": "opened body",
+    "limits": "受访者回忆，送礼换私联",
+    "baseline": "REVIEW",
+    "route": "PAUSE",
+    "reason": "PERSONAL_EXCHANGE",
+    "scope": []
+  },
+  {
+    "key": "A3",
+    "source": "https://legalinfo.moj.gov.cn/zhfxfzzx/fzzxyw/202305/t20230524_479417.html",
+    "excerpt": "你们随便刷个礼物，就能把3号女嘉宾带走哦",
+    "verification": "opened body",
+    "limits": "带走含义不明确，与A1可能同源",
+    "baseline": "REVIEW",
+    "route": "REVIEW",
+    "reason": "MIXED",
+    "scope": []
+  },
+  {
+    "key": "A4",
+    "source": "https://gaj.sh.gov.cn/pdga/list/toGjDetail?lmName=%E8%AD%A6%E6%96%B9%E6%96%B0%E9%97%BB&lmUrl=list%2FtoGjIndex%3Ftype%3Djwbd&pa=c756679f93e8708f12b2addd295743f3f97f388dfda121e61b007d8154c015aa",
+    "verification": "opened body",
+    "limits": "只给了亲密度条件，后文付款不能回填",
+    "baseline": "REVIEW",
+    "route": "REVIEW",
+    "reason": "MIXED",
+    "scope": [],
+    "inputHash": "05d92cdaf6a47ec383ba398289cfd358e15fe4fb7c28a93d4f1f1f5cd0fb86a0"
+  },
+  {
+    "key": "A5",
+    "source": "https://m.hinews.cn/page?m=1&n=2839559&s=1044",
+    "excerpt": "可以娶你就刷礼物",
+    "verification": "opened body",
+    "limits": "付款人反向提议",
+    "baseline": "REVIEW",
+    "route": "REVIEW",
+    "reason": "MIXED",
+    "scope": []
+  },
+  {
+    "key": "A6",
+    "source": "https://yc.jsjc.gov.cn/tslm/dxalfb/202102/t20210225_794194.shtml",
+    "excerpt": "其间有5场主播比赛赢三场才会被录用，就可以来射阳和你见面了",
+    "verification": "opened body",
+    "limits": "未直述支付要求",
+    "baseline": "REVIEW",
+    "route": "REVIEW",
+    "reason": "MIXED",
+    "scope": []
+  }
+]
