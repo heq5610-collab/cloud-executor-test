@@ -1,0 +1,51 @@
+{
+  "date": "2026-12-29",
+  "status": "PARTIAL_SEALED / NO_GO",
+  "columns": [
+    "commit",
+    "ahead",
+    "behind",
+    "filesIncludingSeal",
+    "sealRawSHA256"
+  ],
+  "A5": {
+    "branch": "research/previsit-p215-ads-a5-close-fd701008-20261229",
+    "base": "c132b2c038cc7d06f5e31e86c551cb50f80d5ae0",
+    "result": [
+      "f79f9482a4bc082d8cea6c70f02b660079df6c15",
+      9,
+      0,
+      25,
+      "411da80522b14998b9969b6178568cc5ba74594f695220eeb76bcfa334809e55"
+    ]
+  },
+  "A6": {
+    "branch": "research/previsit-p215-ads-a6-f79f9482-20261229",
+    "base": "f79f9482a4bc082d8cea6c70f02b660079df6c15",
+    "result": [
+      "8aa2154f82d15f06273fb51e25dc11a9fdba1169",
+      14,
+      0,
+      29,
+      "b18afd4f85ac9e94f174af41087b0c8244bfa515b358148c86767f30458aa64b"
+    ],
+    "chain": [
+      "f79f9482a4bc082d8cea6c70f02b660079df6c15",
+      "2e38d20e0b567986ee7b1f9a61dd798effddd621",
+      "19a8500cb77bcd42558e8feb3da41c3759d7f33f",
+      "06004e8b3f8dd150f7e5f74b6eaec067abfdec5b",
+      "d77d45aba21f0c8bd84fe9f55620468d923d3840",
+      "bc8d8dfbfff60b4eb3f146b5bf14ed3a8f5ccfe2",
+      "6926bce90decef4999c99f3574fb4b8ae8536b55",
+      "427846c2327239c1ab7e09282ab88f06072517cd",
+      "71414b6cddd7f1a9d16e4835e511e41d95e270ca",
+      "0c70e64848d65f0d7da6118a2848c7a2c49f88b0",
+      "e09d96e8f6f605bff30a4fcac6e23934fc82f0a7",
+      "905c1504ce47fe0aa120312bd47b19b6ca1593dd",
+      "a73cb6a909cc64e6edd7e76a4b93e43bb3c0b603",
+      "30b207fee855244ac04006b8748e3efb225ec463",
+      "8aa2154f82d15f06273fb51e25dc11a9fdba1169"
+    ]
+  },
+  "checks": "Fixed SHA content equality, inventory, SHA256, direct parents, added paths only. No production change. No external charge. No live mobile verification."
+}
