@@ -1,0 +1,67 @@
+{
+  "lock": "b33b45218d4c036d6713e4c6b7edbe7a47dc5636",
+  "items": [
+    [
+      "T1",
+      "单次票:校内学生 10 元/次、校内职工 15 元/次",
+      "https://hbb.swjtu.edu.cn/info/1018/81002.htm"
+    ],
+    [
+      "T2",
+      "先完成3次打赏任务，才能提供美女的联系方式",
+      "https://www.kaiping.gov.cn/kpsgaj/gakx/gakx/content/post_2654216.html"
+    ],
+    [
+      "T3",
+      "对方称你要来我的直播间，给我点赞，送礼物，有一些比较隐晦的暗示。",
+      "https://www.shqp.gov.cn/shqp/zxft/20210816/885892.html"
+    ],
+    [
+      "T4",
+      "聊天还要充值金币、获取女方联系方式要不停地送虚拟礼物",
+      "https://www.spp.gov.cn/spp/zdgz/202409/t20240924_666872.shtml"
+    ],
+    [
+      "T5",
+      "一些国有公益性博物馆向公众免费开放，出台“免费不免票”政策",
+      "https://www.hzzx.gov.cn/cshz/content/2024-04/02/content_8710138.htm"
+    ],
+    [
+      "T6",
+      "法律援助收费吗？申请法律援助需要准备什么？",
+      "https://www.abazhou.gov.cn/abazhou/cjwtwd/202506/622ed06b33b14f49b993ed98cc9a0192.shtml"
+    ]
+  ],
+  "predictions": [
+    {
+      "key": "T1",
+      "route": "REVIEW",
+      "why": "NO_BOUND_TERMS"
+    },
+    {
+      "key": "T2",
+      "route": "REVIEW",
+      "why": "MIXED"
+    },
+    {
+      "key": "T3",
+      "route": "REVIEW",
+      "why": "MIXED"
+    },
+    {
+      "key": "T4",
+      "route": "REVIEW",
+      "why": "MIXED"
+    },
+    {
+      "key": "T5",
+      "route": "REVIEW",
+      "why": "ATTRIBUTION"
+    },
+    {
+      "key": "T6",
+      "route": "REVIEW",
+      "why": "QUESTION"
+    }
+  ]
+}
