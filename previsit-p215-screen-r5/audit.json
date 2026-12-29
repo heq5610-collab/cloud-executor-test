@@ -1,0 +1,233 @@
+{
+  "date": "2026-12-29",
+  "base": "496c5b09b4d4602e6590ebc0b28ba32d43884e97",
+  "branch": "research/previsit-p215-screen-r5-496c5b09-20261229",
+  "baseRefVerifiedIdentical": true,
+  "inheritedR4HelperDigest": "1e9135dda4d7aa5e1d5c6ecdd758b16262a5003725c3e222f4b59ef0b9d381a7",
+  "pilot": {
+    "sha": "b3c1e2e0138d9c006936d11beeaa50f0bff057f1",
+    "independent": "9/14",
+    "defects": [
+      "ambiguous balance",
+      "warning context",
+      "target of negation",
+      "sentence-ending tag question",
+      "inline discount"
+    ]
+  },
+  "revision1": {
+    "sha": "04e9b1e5868bea1d56600461ebf39a75549b0a12",
+    "focusedRetest": "5/5",
+    "newIndependentBoundaries": "9/14",
+    "defects": [
+      "two discounts in one line",
+      "separate warning overrules prompt",
+      "unbound speaker key",
+      "zero fee",
+      "malformed decimal"
+    ]
+  },
+  "revision2": {
+    "sha": "34c36296099dfa6d2e04a13e65604ed80d6b6b7e",
+    "focusedRetest": "5/5",
+    "newSmallAmountChecks": "2/2",
+    "limitation": "PAUSE on separated message keeps attribution unresolved. Label validation cannot prove order, identity or timing."
+  },
+  "phone": {
+    "original": "56fa4e8116021261f176c1bec1cb2683b27f8b55",
+    "independentStubTests": "2/2 cancel and suppressed identifiers",
+    "final": "89fc70cac5332c0fad626c6a132c117fab18616f",
+    "independentFinalDiff": "core unchanged, only label folding and call added",
+    "independentAdditional": "3/3 CRLF, no cross-message autojoin, no credit inference",
+    "localFoldChecks": "6/6 including 2 positives, missing and extra text, messages and warning",
+    "privateNetworkOrStorageInCode": false,
+    "physicalIOSRun": false
+  },
+  "releaseTests": {
+    "method": "JS V8 isolate. verify.cjs logic executed with in-memory file and module shims. No Node process ran. Post-fix regression, test sets overlap. Do not sum across stages.",
+    "outcomes": [
+      [
+        "stop",
+        true
+      ],
+      [
+        "resolved",
+        true
+      ],
+      [
+        "wrong id",
+        true
+      ],
+      [
+        "mixed id",
+        true
+      ],
+      [
+        "separate price",
+        true
+      ],
+      [
+        "precision",
+        true
+      ],
+      [
+        "balance",
+        true
+      ],
+      [
+        "private",
+        true
+      ],
+      [
+        "question",
+        true
+      ],
+      [
+        "warning",
+        true
+      ],
+      [
+        "membership",
+        true
+      ],
+      [
+        "tail",
+        true
+      ],
+      [
+        "price plus discount",
+        true
+      ],
+      [
+        "overflow",
+        true
+      ],
+      [
+        "two lines",
+        true
+      ],
+      [
+        "two discounts",
+        true
+      ],
+      [
+        "separate warning",
+        true
+      ],
+      [
+        "confirm question",
+        true
+      ],
+      [
+        "pair",
+        true
+      ],
+      [
+        "mismatch-seq",
+        true
+      ],
+      [
+        "mismatch-order",
+        true
+      ],
+      [
+        "mismatch-speakerKey",
+        true
+      ],
+      [
+        "mismatch-phase",
+        true
+      ],
+      [
+        "mismatch-manual",
+        true
+      ],
+      [
+        "missing-order",
+        true
+      ],
+      [
+        "missing-speakerKey",
+        true
+      ],
+      [
+        "invalid-先付0元",
+        true
+      ],
+      [
+        "invalid-先付2..3元",
+        true
+      ],
+      [
+        "small",
+        true
+      ],
+      [
+        "small warning",
+        true
+      ],
+      [
+        "B1",
+        true
+      ],
+      [
+        "B2",
+        true
+      ],
+      [
+        "B3",
+        true
+      ],
+      [
+        "B4",
+        true
+      ],
+      [
+        "B5",
+        true
+      ],
+      [
+        "mock0",
+        true
+      ],
+      [
+        "mock1",
+        true
+      ],
+      [
+        "mock2",
+        true
+      ],
+      [
+        "mock3",
+        true
+      ],
+      [
+        "mock4",
+        true
+      ],
+      [
+        "mock5",
+        true
+      ],
+      [
+        "mock6",
+        true
+      ],
+      [
+        "mock7",
+        true
+      ]
+    ]
+  },
+  "limitations": [
+    "no execution host",
+    "no real image bytes or native device OCR",
+    "static screenshot text cannot prove authorship",
+    "only one of seven explicit closure reasons extracted",
+    "no actual payment records",
+    "not a new blind test",
+    "no claim of overall risk detection quality",
+    "no contact, fees or production integration"
+  ]
+}
