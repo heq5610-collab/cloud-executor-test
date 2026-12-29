@@ -1,0 +1,32 @@
+{
+  "project": "天眼·反诈 V0.3 P21.5 R8.2b",
+  "date": "2026-12-29",
+  "status": "PARTIAL_SEALED",
+  "base": "bbe8fb09f177d269cbb9a1b5311b9fc97fb96cb7",
+  "branch": "research/previsit-p215-screen-r8-bbe8fb09-20261229",
+  "home": "previsit-p215-screen-r8/",
+  "contentCommit": "8f7f05bd27b8a86453f66f1ea329ec07f7e8c1f7",
+  "entry": "TianyanPhoneR8_2b.js",
+  "accessory": "ComplaintBands8.js",
+  "hashScope": "UTF-8 raw contents, excludes seal.json itself. No images, OCR of private material or user identifiers.",
+  "sha256": {
+    "ComplaintBands8.js": "83e953d3ea8cb95ad0f0c1388633dd941af5c9cd11ba9d5cd8cfab406f4cf6b8",
+    "REPORT.md": "9e8d7eb545f3db8abb4d0015f2d09f91710563476aed86730a76f748e9f3d90e",
+    "RESUME.md": "b6061be5f3c2329e2f1ef33784f510e3d385bcae6e041cd99954b56c43d2d3fe",
+    "TianyanPhoneR8.js": "27ca6d8d065e9ccdb6974d925b8a9bc0b9eec81bdcc6769d7d58f8446302485c",
+    "TianyanPhoneR8_1.js": "1da8cafd6916b96fadb69f4042287cccebeef3ca9a74f8c0039dd24b11b5e6d0",
+    "TianyanPhoneR8_2.js": "5d2355fa9449a73a03e2bb7d3d1fe78f2d1446fa3e58bff147c5cfee94f827ac",
+    "TianyanPhoneR8_2a.js": "36ff1a5b2ca0b66c1eef9c17974213f13a9824ebf38eab20783ed69e1e1f46c1",
+    "TianyanPhoneR8_2b.js": "d68fedb123f6919f55f938a197b18b380c5ae785af34862df28016ea3bc3d648",
+    "audit.json": "e208d9b3f4db2f36cb359926b44a612831de6147e3121fe01c2cf0135e560a39",
+    "checkBands.cjs": "737e036d84fa70e806a2697a47a804cd2b43047176d556ef4a01580c9e02f470",
+    "evidence.json": "d35ea3c050e3622e28d72d0b727da3044dc066161c4ebdcf2ee554eb199a52da",
+    "lock.json": "72c460d2a939e09f50cd0e45b2c334ac96b87e968dbfc60989c68dabea0e6b22",
+    "lockV.json": "e7e9caadffd1732de6fb791bedd3f4bfbe9b62d10c137c56c2bba0d226403008",
+    "outcomes.json": "4370b2e4374eb73ff8f802732e7232e84fbb0ff31c54f319c0e51f40645a4e31",
+    "outcomesV.json": "e92cb872d5890a7e4fe08b99714c3d398fc5cf8e27646dce862ee71677736d3e",
+    "predictions.json": "f41ad1293dbc3b9f34b26369a5b8308ebf327d5c917b997061d1d2514b8fd138",
+    "predictionsV.json": "b5cfac3d1142322b1b82c9293892802ed71d6e1640b39048b7ae53d35dd3171a",
+    "recount.cjs": "b7174a67ecb5616b8be263173961afce97b0812f8901da0b03387abdb779d21b"
+  }
+}
