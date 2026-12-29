@@ -1,0 +1,29 @@
+{
+  "status": "PARTIAL_SEALED",
+  "project": "Tianyan V0.3 P21.5 R5",
+  "date": "2026-12-29",
+  "base": "496c5b09b4d4602e6590ebc0b28ba32d43884e97",
+  "branch": "research/previsit-p215-screen-r5-496c5b09-20261229",
+  "contentCommit": "b6116e6a0f3afba3603f21c1653db7c8e76c1d15",
+  "sha256": {
+    "pilot.js": "c32a47e9bd129e9d21e20c6755179e9259e35d5dae77ea331ca42cc88304e1c9",
+    "screen.js": "3db7c07e44a70c3798638ea8e6e373b0368751e82522b8297830f424f013360f",
+    "screen_r2.js": "40c8d80675ba3f735b718be23e10a80cf09f746393ddfdf376c83a2d05db4439",
+    "TianyanPhone.js": "8645cfcd2c41916a3f0d0f4f5453c3e85dbebc928a82c5077f484affe1a7838a",
+    "controls.json": "7594e908c6f8624ce2ab13bd7b0ce98a46f477076d3315cd31c20beff49c250e",
+    "verify.cjs": "78561428f4f55b5a1aca77ec273438c9c7186b7ccd74ac18f8fb48bc44464141",
+    "measure.cjs": "c6c6926af37944827afc82bd5c869e228b10e81e862bd11ebb518cad5889d469",
+    "measurements.json": "764a9e58addfbffb3380f8a48a0d96e798cb4305aaf43b559416ba7a10b1efcb",
+    "PHONE.md": "bc125230020c4eadd948eb41de0dbdfa5a2368f87be1d8b7842d68970a99fcdc",
+    "evidence.json": "fd34b67889b15481774795f664c230ffb50bfd682863a28b58b23bf19b6c0d91",
+    "audit.json": "c6cb0ab67b13e0ce93db3212cb8a8582af51e22907134f4712096fe305a1b38d",
+    "REPORT.md": "9e8d042a09b20d2a25f4c6eab86449ae0d63a42aa7c8aa6e831f0a8ceb005dd6"
+  },
+  "limitations": [
+    "No on-device testing or image-byte OCR",
+    "no private sample publication",
+    "no verified merchant, commission or refund",
+    "no generalization score",
+    "not production"
+  ]
+}
