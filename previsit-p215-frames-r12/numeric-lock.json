@@ -1,0 +1,4 @@
+{
+  "plan": "Localize decimal digit strings, no classification or total. Pair independent full and five crops, use projected coordinates for duplicate removal. Compare against price instances, one instance per screen location. No model price in alert.",
+  "train": "Three official controls G10, G11, M. N old negative. Initial hit 1/5, 2 missed and 2 wrong (206.0). Fix slender one and open five. Only retest failed items, reuse original positive in G10. Validate on unseen non-sensitive MTR instructional screens from same guide, ids 22 and 23 if no private data. No retries on hold-out."
+}
