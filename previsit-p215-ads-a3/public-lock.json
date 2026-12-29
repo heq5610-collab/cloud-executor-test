@@ -1,0 +1,88 @@
+{
+  "prior": "08aaaf64acdc827768890b1dc27e0e675f62a29f",
+  "priorPath": "previsit-p215-case-r13/next.json",
+  "codeSHA256": "9a239b70be799601ef7ac221d09000a2bbf2550e89bfc27cac4c9945c1fb8391",
+  "zones": {
+    "top": [
+      0,
+      42
+    ],
+    "center": [
+      28,
+      76
+    ],
+    "bottom": [
+      56,
+      100
+    ],
+    "fineTop": [
+      12,
+      29
+    ],
+    "fineMid": [
+      54,
+      72
+    ]
+  },
+  "modules": {
+    "Pixels12.js": "16ffbcacfd5372578829b51a76b1cdf214aff7806be89942fb51a0be86339c8f",
+    "White13.js": "f35aa8ca45bfd9587f67a08e8072c1e8b7cfe6362be5877bd58a89b47e180d2a",
+    "Decimal13.js": "9a239b70be799601ef7ac221d09000a2bbf2550e89bfc27cac4c9945c1fb8391"
+  },
+  "sources": [
+    "https://support.apple.com/en-us/118212",
+    "https://www.shanwei.gov.cn/swybj/zwgk/ywgz/bszn/content/post_1142902.html"
+  ],
+  "method": "RGB or white-composited RGBA, unscaled. Two visual reviews. Displayed unmasked money with exactly two decimals, x ±20 y ±12 px, one-to-one by position, sign included. Match whole and pooled bands separately. Suppress only exact duplicates by x,y,signed candidate within a view of the same image. Count every unmatched candidate. No summing, no tuning.",
+  "items": [
+    {
+      "id": "apple-en",
+      "url": "https://cdsassets.apple.com/live/7WUAS350/images/ios/ios-26-iphone-16-pro-app-store-name-purchase-history.png",
+      "base64TextSha256": "79af388bfb03352dc29e524cc05352b25639fe3dde95f7a73130ff6ea233af99",
+      "reference": [
+        [
+          537,
+          525,
+          "25.95"
+        ],
+        [
+          537,
+          638,
+          "25.95"
+        ],
+        [
+          537,
+          814,
+          "25.95"
+        ],
+        [
+          537,
+          927,
+          "25.95"
+        ]
+      ],
+      "note": "two detail and two total rows, two months"
+    },
+    {
+      "id": "sw-2",
+      "url": "https://www.shanwei.gov.cn/img/0/378/378828/1142902.png",
+      "base64TextSha256": "b579b2b46380d8871f92f4883d8cc764bb246ec9c6501dae434aa8c9676baf51",
+      "reference": [],
+      "note": "masked amount"
+    },
+    {
+      "id": "sw-4",
+      "url": "https://www.shanwei.gov.cn/img/0/378/378829/1142902.png",
+      "base64TextSha256": "871343c9c7838cb01ccd02d875fc3700f782c12cdc98cc2a51f63fcbc373ac80",
+      "reference": [],
+      "note": "authorisation"
+    },
+    {
+      "id": "sw-5",
+      "url": "https://www.shanwei.gov.cn/img/0/378/378831/1142902.png",
+      "base64TextSha256": "bf862b8eae624601020b6c826349c82def02a820c61e7ba546709074f88a11a1",
+      "reference": [],
+      "note": "masked values and integers"
+    }
+  ]
+}
