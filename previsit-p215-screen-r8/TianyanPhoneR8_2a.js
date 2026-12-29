@@ -1,0 +1,800 @@
+// P21.5 R8.2a research only. Includes unmodified R7.1a parser.
+// Tianyan P21.5 R7.1a standalone research build; embedded R6.3 below.
+// Tianyan V0.3 P21.5 R6.3 research. Inherits R5. One input = one screen. No storage, network, or account access.
+// Accept raw OCR text, never treat captions/summaries as direct text.
+function scanScreen(input, secondPass) {
+  const U="UNKNOWN";
+  const out={type:U,action:"REVIEW",speaker:U,phase:U,payment:U,refundCredit:U,merchant:U,commission:U,authenticated:false,
+    complaintClosed:U,closureReason:U,claimFen:null,caseId:null,timeCandidates:[],dashboard:null,
+    offers:[],balance:null,discountFen:null,rate:null,trialMinutes:null,flags:[]};
+  const flag=x=>{if(!out.flags.includes(x))out.flags.push(x)};
+  function clean(s){
+    if(typeof s!=="string"||s.length>32000)return "";
+    s=s.normalize("NFKC").replace(/\r\n?/g,"\n").trim();
+    const block=s.match(/(?:^|\n)OCR:[ \t]*([^\n]*)/i);
+    if(block)return (s.match(/(?:^|\n)OCR:/ig)||[]).length===1?block[1].trim():"";
+    if(/(?:^|\n)(?:Caption|PhotoCategory|Summary|Query|Topic|Source|Subtopic):/im.test(s))return "";
+    return s;
+  }
+  const txt=clean(input), t=txt.replace(/[ \t]+/g,""), lines=t.split(/[;\n]+/).filter(Boolean);
+  if(!t){flag("NO_SINGLE_TEXT");return out}
+  if(/展示近\d+天数据/.test(t)&&/投诉编号/.test(t)){flag("MULTIPLE_SCREENS");return out}
+  function fen(s) {
+    if(!/^\d{1,7}(?:\.\d{1,2})?$/.test(s))return null;
+    const p=s.split(".");return Number(p[0])*100+Number(((p[1]||"")+"00").slice(0,2));
+  }
+  function unique(x){return Array.from(new Set(x))}
+  if(/展示近\d+天数据/.test(t)&&/投诉量/.test(t)){
+    out.type="DASHBOARD";
+    const rows=Array.from(t.matchAll(/(?:^|[;\n])甜丸APP[;\n]*投诉量(\d{1,7})已回复(\d{1,7})已完成(\d{1,7})(?!\d)/ig));
+    const windows=unique(Array.from(t.matchAll(/展示近(\d+)天数据/g),x=>x[1]));
+    if(rows.length===1&&windows.length===1){
+      const [a,b,c]=rows[0].slice(1).map(Number);
+      if(a>=b&&a>=c)out.dashboard={days:+windows[0],complaints:a,replied:b,completed:c};
+    }
+    if(!out.dashboard)flag("AMBIGUOUS_DASHBOARD");
+    flag("NO_INDIVIDUAL_LINK");return out;
+  }
+  if(/投诉编号|黑猫消费者服务平台|自主确认完成|已分配商家/.test(t)){
+    out.type="COMPLAINT";
+    const ids=unique(Array.from(t.matchAll(/投诉编号[:#]?(\d{11})(?!\d)/g),x=>x[1]));
+    if(ids.length!==1||(t.match(/投诉编号/g)||[]).length!==1){flag("CASE_KEY_MISSING_OR_MULTIPLE");return out}
+    out.caseId=ids[0];
+    if(/已分配商家甜丸APP(?:[;\n]|$)/i.test(t))flag("EXACT_ASSIGNED_LABEL");
+    else if(/已分配商家/.test(t))flag("CHECK_ASSIGNED_LABEL");
+    const actions=lines.filter(l=>/^(?:[\u4e00-\u9fff]{1,5}喵)?确认完成$/.test(l));
+    const reason=lines.filter(l=>/^消费者已自主确认完成,?原因为(?:终止继续投诉|投诉已得到解决)[。.]?$/.test(l));
+    const ux=/审核通过/.test(t)&&/商家处理中/.test(t);
+    if(ux&&actions.length===1&&reason.length===1&&lines.indexOf(reason[0])>lines.indexOf(actions[0]))out.complaintClosed="DISPLAYED";
+    else if(ux&&actions.length===1&&reason.length===0&&lines.slice(lines.indexOf(actions[0])+1).some(l=>/^(?:[\u4e00-\u9fff]{1,5}喵)?(?:评价|评分)$/.test(l))&&!/点击|请确认|按钮|是否确认/.test(t))out.complaintClosed="LABEL_WITH_RATING";
+    if(ux&&reason.length===1&&actions.length===1&&lines.indexOf(reason[0])>lines.indexOf(actions[0]))out.closureReason=reason[0].includes("终止继续投诉")?"STOPPED":"SELF_REPORTED_RESOLUTION";
+    if(out.closureReason===U)flag("NO_UNAMBIGUOUS_REASON");
+    if(/未确认完成|未完成|尚未完成|撤销确认完成/.test(t)||reason.length>1||actions.length>1){
+      out.complaintClosed=out.closureReason=U;flag("CONFLICTING_UI")
+    }
+    const claims=[];
+    const contested=/未充值|没有充值|充值未成功|并未付款|举例|假设|只是示例|充值失败|从未充值|更正金额|并未扣款|未扣款|没有扣款|未支付|未付款|没有支付|没有付款|没付款|没支付|没扣款|投诉要求[;\n](?:充值|付款)/.test(t);
+    if(contested)flag("CONTESTED_CLAIM");
+    for(const l of lines){
+      if(/没|不|未|退|要求|如果|假如|预计|拟|需要|还需|吗|[?]|充值失败|取消|申请|尚欠|计划|应付|待付|待充/.test(l))continue;
+      const m=l.match(/^(?:累计|合计|本人已|共计|已)?充值(?:共计|累计|合计)?(\d{1,7}(?:\.\d{1,2})?)元(?:RMB)?[。.]?$/i);
+      if(m)claims.push(fen(m[1]));
+    }
+    if(!contested&&claims.length===1)out.claimFen=claims[0];
+    // Compare native OCR timeline only when the *same* case ID anchors both views.
+    const raw=clean(secondPass===undefined?txt:secondPass);
+    const anchors=unique(Array.from(raw.replace(/[ \t]+/g,"").matchAll(/(?:^|[^\d])(1\d{10})(?!\d)/g),x=>x[1]));
+    if(anchors.length!==1||anchors[0]!==out.caseId){flag("NO_TIME_JOIN");return out}
+    const dates=[];if(/(?:^|[^\d])(?!20)\d{4}-\d\d-\d\d \d\d:\d\d:\d\d/.test(raw))flag("BAD_DATE");
+    for(const row of raw.split(/[;\n]/)){
+      const m=row.trim().match(/^(\d{4}-\d{2}-\d{2} \d{2}:\d{2}:\d{2})$/);if(!m)continue;
+      const iso=m[1].replace(" ","T")+"Z", d=new Date(iso);
+      if(!/^20\d\d-/.test(iso)||isNaN(+d)||d.toISOString().slice(0,19)!==iso.slice(0,19)){flag("BAD_DATE");continue}
+      dates.push(m[1]);
+    }
+    const pairs=dates.filter((v,i)=>i>0&&dates[i-1]===v);
+    if(ux&&out.complaintClosed==="DISPLAYED"&&pairs.length===2&&pairs[0]<pairs[1]&&dates.every((v,i)=>!i||dates[i-1]<=v)&&dates[dates.length-1]===pairs[1]&&dates.filter(x=>pairs.includes(x)).length===4){
+      out.timeCandidates=pairs;flag("TIME_BY_LAYOUT_ONLY")
+    } else flag("NO_UNIQUE_TIME_PAIR");
+    return out;
+  }
+  if(/补充投诉|投诉要求|退款成功|退款中|退款到账|已退回|退款已|退款失败|交易成功|支付成功|交易单号/.test(t)){out.type="RECORD";flag("UNVERIFIED_RECORD");return out}
+  const fee=/首充|充值|钻石余额|余额不足|聊天券|扣除|玫瑰\/[条句]|付费|[¥]|元\/[条月]|RMB\d+\/月/.test(t);
+  if(fee)out.type="FEE_CONTEXT";
+  if(/余额不足|免费聊天次数已用完|钻石不足|聊天券不足/.test(t))flag("QUOTA_MENTION");
+  if(/免费领钻石|免费赚钻石|互关后免费|免费用户|免费配额/.test(t))flag("FREE_OPTION_MENTION");
+  if(/立[即刻]成为玩伴|组玩伴/.test(t))flag("COMPANION_UI");
+  if(/首充/.test(t))flag("FIRST_TOPUP_UI");
+  if(/不收取任何费用/.test(t))flag("NO_CHARGE_STATED");
+  if(/(?:吗|么)[?？]|[?？]/.test(t))flag("QUESTION_PRESENT");
+  const free=t.match(/可免费体验(\d{1,3}(?:\.\d+)?)分钟/);
+  if(free)out.trialMinutes=Number(free[1]);
+  const price=t.match(/(\d{1,4})玫瑰\/[条句]/);
+  if(price)out.rate={qty:+price[1],unit:"ROSE",per:"message"};
+  const ui=/首充大礼包|首充特惠|充值钻石|玫瑰充值/.test(t);
+  const balances=Array.from(t.matchAll(/(?:^|[;\n])余额:(\d{1,8})(钻石|玫瑰)(?=[;\n]|$)|(?:^|[;\n])(\d{1,8})[;\n](钻石|玫瑰)余额(?=[;\n]|$)/g));
+  const bal=balances.length===1?balances[0]:null;
+  if(ui&&balances.length>1)flag("MULTIPLE_BALANCES");
+  if(ui&&bal)out.balance={qty:+(bal[1]||bal[3]),unit:(bal[2]||bal[4])==="玫瑰"?"ROSE":"DIAMOND"};
+  const discounts=[];
+  if(ui)for(let l of lines){
+    const ds=Array.from(l.matchAll(/立减(\d+(?:\.\d{1,2})?)元/g));
+    if(ds.length){for(const d of ds)discounts.push(fen(d[1]));l=l.replace(/[,]?立减\d+(?:\.\d{1,2})?元$/,"")}
+    const m=l.match(/^(\d{1,8})(?:\+(\d{1,8}))?(玫瑰|钻石|印币|米豆)(?:¥(\d{1,7}(?:\.\d{1,2})?)元?|(\d{1,7}(?:\.\d{1,2})?)元)$/);
+    if(m){out.offers.push({fen:fen(m[4]||m[5]),qty:+m[1],extra:m[2]?+m[2]:null,unit:({"玫瑰":"ROSE","钻石":"DIAMOND","印币":"YIN","米豆":"MI"})[m[3]]});continue}
+    const single=l.match(/^¥(\d{1,7}(?:\.\d{1,2})?)$/);
+    if(single)out.offers.push({fen:fen(single[1]),qty:null,extra:null,unit:U});
+  }
+  if(discounts.length===1)out.discountFen=discounts[0];
+  if(discounts.length>1)flag("MULTIPLE_DISCOUNTS");
+  if(!ui){
+    const m=t.match(/(?:^|[^\d.])(?:RMB(\d{1,6}(?:\.\d\d?)?)|(\d{1,6}(?:\.\d\d?)?)元)\/(月|条)/i);
+    if(m&&!/立减|立省|节省|减免|优惠券/.test(t))out.rate={fen:fen(m[1]||m[2]),unit:"CNY",per:m[3]==="月"?"month":"message"};
+  }
+  function personalTerm(x) {
+    const amount="(?:(?:[1-9][0-9]{0,6}(?:[.][0-9]{1,2})?|0[.](?:[1-9][0-9]?|0[1-9])|[一二两三四五六七八九十百千]{1,8})(?:元|块钱?|米豆|钻石|玫瑰))?";
+    const payment="(?:充(?:值)?|付(?:款)?|转(?:账)?|送(?:我)?礼物|刷(?:个)?礼物|送礼)"+amount+"(?:送礼|刷礼物)?";
+    const bridge="(?:之后|以后|后|了)?[,]?(?:我|你|我们)?(?:就|才|才能|就能|才会|就会|才可以|即可|就可以)";
+    const reward="(?:给你|跟你|和你|把我的|给我)?(?:加(?:你|我|个)?(?:微信|私人联系方式)|添加微信|发(?:我的|私人|本人|私密)照片|线下见面|见面|做你女朋友|处对象)";
+    return new RegExp("(?:先|必须|只有|需要|要先|^|你|请|,)(?:给我)?"+payment+bridge+reward).test(x);
+  }
+  // Do not turn a warning/example into an instruction. Keep alternative fees
+  // distinct from membership denial. Do not concatenate unrelated OCR lines.
+  const warning=/反诈|防骗|诈骗|防范|骗术|骗局|警惕|示例|举例|例子|教程|警示|宣传案例|谨防|小心|提醒|勿信|举报|聊天记录示范|转述|谣言|说法|冒充|如果有人|听说|[“”「」"]/;
+  if(warning.test(t))flag("ATTRIBUTION_REVIEW");
+  let priorHeading=false;
+  for(const line of t.split(/[;\n。!]+/)){
+    const blocked=priorHeading||warning.test(line);
+    priorHeading=warning.test(line)&&(/[:：]$/.test(line)||/示例|例子|防骗话术|反诈提示$|风险提示$/.test(line));
+    if(blocked)continue;
+    let x=line.replace(/[,](?:行|可以|好|没问题|知道了)(?:吗|么|吧|不)[?]?$/,"");
+    if(/[?]|吗|么|怎么|为何|为什么|是否|难道|凭什么|哪怕|即使|就算|假设|如果有人/.test(x))continue;
+    const parts=x.split(/,?(?:但(?:是)?|不过|只是|可还是|然而)/);
+    if(parts.length===2&&/^(?:你|我|这个|这里)?(?:可以)?(?:不需要|不用|无需|不必|不买|不开|不要|不收|不想)(?:开通|买|购买|办|订|充|开|交)?(?:会员费?|年费|月费|礼物|服务费|VIP|手续费)[,]?$/i.test(parts[0]))x=parts[1];
+    if(/不|没|无需|别|勿|未|拒绝|无法|并非|莫要|被|取消|禁止|从来没|反对/.test(x))continue;
+    if(personalTerm(x)){
+      flag("PERSONAL_CONDITION_CANDIDATE");out.action="PAUSE";out.type="CONDITIONAL_TEXT";
+    }
+  }
+  if(!out.offers.length&&!out.rate&&!free&&out.flags.every(x=>x==="QUESTION_PRESENT"))flag("INSUFFICIENT_TEXT");
+  return out;
+}
+
+
+// Rejoin at most two lines only when they form an entire, known closure label.
+// Do not merge messages, arbitrary numbers, dates or table cells.
+function foldLabel(x){
+  if(typeof x!=="string"||x.length>32000)return "";
+  const label=/^消费者已自主确认完成,?原因为(?:终止继续投诉|投诉已得到解决)[。.]?$/;
+  const lines=x.normalize("NFKC").split(/\r?\n/),out=[];
+  for(let i=0;i<lines.length;i++){
+    const a=lines[i].replace(/[ \t]/g,""),b=(lines[i+1]||"").replace(/[ \t]/g,"");
+    if(a.startsWith("消费者已")&&b&&!label.test(a)&&label.test(a+b)){
+      out.push(a+b);i++;
+    }else out.push(lines[i]);
+  }
+  return out.join("\n");
+}
+// R6 layer. One OCR text at a time. No inference of payment, identity or safety.
+// Link only two explicit edges through the same metric in a single clause.
+// Multiple actions or alternative paths still require checking the actual rule.
+function meterCondition(t){
+  if(/反诈|防骗|诈骗|警惕|举例|示例|如果有人|勿信|谨防|骗局|别信|提醒|不要|未必|[?]/.test(t))return null;
+  for(let piece of t.split(/[;\n。!]/)){
+    if(piece.length>250||/不|没|免|无须|无需|别|勿|未|拒绝|取消|禁止|也能|照样|吗|能否|是否|或者|也可以|任选|上次|上笔|另一笔|另一个|他人代付/.test(piece))continue;
+    const x=piece.replace(/[“”「」"']/g,"");
+    const nouns=[...new Set(x.match(/亲密度|恋爱值|CP值|亲密值|心动值|亲密等级/ig)||[])];
+    if(nouns.length!==1)continue;
+    const metric=nouns[0];
+    const gain="(?:提升|提高|增加|涨|累积|积攒)";
+    const spend="(?:充值|充钱|送礼物?|刷礼物?|打赏|付费)";
+    const reward="(?:加微信|添加微信|见面|线下见面|私下见面|获得联系方式|(?:显示|交换|解锁)(?:主播|对方|私人)?(?:联系方式|微信号|手机号))";
+    const edge1=new RegExp(spend+"(?:以|来|去|能|可以|就能|才能|后|用来)?"+gain+metric);
+    const edge2=new RegExp(metric+"(?:达标|达到[0-9]+|够了|足够|到[0-9]+级)?(?:平台)?(?:才|才能|才会|方可|即可|就能|才可以)"+reward);
+    const a=edge1.exec(x), b=edge2.exec(x);
+    if(!a||!b)continue;
+    // Share a single metric token, or permit only a subject-free connector
+    // between two occurrences. Same name alone cannot identify a recipient.
+    if(/(?:给|对|和|跟|与)[^,，]{1,9}(?:送礼|刷礼|打赏)/.test(x)&&
+       /(?:另|换|[甲乙丙丁]|[A-Za-z]号|和.{1,8}的|跟.{1,8}的)/.test(x.slice(a.index+a[0].length)))continue;
+    const forward=a.index+a[0].length;
+    if(b.index===forward-metric.length)return "METER_PATH";
+    if(b.index>=forward&&/^(?:,?(?:等到|等|然后|当|只有)?)$/.test(x.slice(forward,b.index)))return "METER_PATH";
+    if(a.index>=b.index+b[0].length){
+      const gap=x.slice(b.index+b[0].length,a.index);
+      if(/^(?:、(?:见面|线下见面|加微信))?(?:为由)?,?(?:诱使|引导|要求|让|需要|请)?(?:被害人|消费者|用户|你)?(?:持续|不断|反复|先)?$/.test(gap))return "METER_PATH";
+    }
+  }
+  return null;
+}
+function reviewTerms(input) {
+  const folded=foldLabel(input);
+  const split=/下一张(?:截图|图片|照片|图)|(?:^|[\n;])[-= ]*(?:截图|图片|照片|第)\s*[二三四五六七八九2-9]\s*(?:张|[:=\-]|$)/m.test(folded);
+  const badMetadata=/(?:^|\n)OCR:/i.test(folded)&&folded.split("\n").some(l=>l.trim()&&!/^(?:OCR|Caption|PhotoCategory|Summary|Query|Topic|Source|Subtopic):/i.test(l));
+  const v=scanScreen(split||badMetadata?"":folded);
+  const out={route:"REVIEW",why:"INSUFFICIENT",scope:[],possibleCounts:[],risk:"UNKNOWN",trigger:"UNKNOWN",screen:v};
+  const end=(route,why)=>{
+    out.route=route;out.why=why;
+    v.action=route==="PAUSE"?"PAUSE":"REVIEW"; // conservative legacy advice, separate from terms recognition
+    if(route==="PAUSE")out.risk="PAUSE";
+    return out;
+  };
+  if(v.flags.some(x=>x==="NO_SINGLE_TEXT"||x==="MULTIPLE_SCREENS"))return end("REVIEW","BAD_INPUT");
+  if(["COMPLAINT","DASHBOARD"].includes(v.type))return end("OUT_OF_SCOPE",v.type);
+  const raw=folded.replace(/[ \t]+/g,"");
+  const m=raw.match(/(?:^|\n)OCR:([^\n]*)/i);
+  const t=m?m[1]:raw;
+  if(/(?:^|[;\n,])(?:付款成功|支付失败|退款处理中|退款审核中|退费处理中)(?:[;,。\n!]|$)/.test(t)||/(?:订单状态|交易状态|退[费款]状态|售后状态)[:;,]?(?:已申请|退款申请中|退款处理中|退款待到账|退款审核中|退款待处理|已完成|处理中|待支付|待付款|未支付|已支付|已退款|支付失败)/.test(t)){
+    v.type="RECORD";
+  }
+  if(v.type==="RECORD"){
+    // A receipt does not neutralise a second explicit request. Do not join rows.
+    if(!/警惕|防骗|反诈|请勿|举例|示例|冒充|别信|历史|上次|曾经|之前|刚才|当时|事后|截图示范|不需要|不用/.test(t)){
+      for(const row of t.split(/[;\n。!]+/)){
+        if(!/^(?:请|还得|请你|你|需要)?(?:再|先|另|另外|还要|还需|继续|补)(?:先)?(?:[付送充转刷]|支付|打赏)/.test(row))continue;
+        const ask=row.split(/[,](?:支付|付款|交易)成功后/)[0];
+        if(/[?]|吗|是否|历史|已付款|已支付|已扣款|[“”「」"']/.test(ask))continue;
+        if(!/付款成功|退款|交易成功|支付成功|订单状态|交易单号|退费|交易状态|售后状态|已退回|投诉|审核通过|退回|已支付|支付失败|已完成|处理中|待付|未支付/.test(ask)&&scanScreen(ask.replace(/^(?:请|还得|请你|你|需要)?(?:再|先|另|另外|还要|还需|继续|补)(?:先)?/,"先")).action==="PAUSE")return end("PAUSE","ADDITIONAL_REQUEST");
+      }
+    }
+    return end("OUT_OF_SCOPE","RECORD");
+  }
+  const flag=x=>v.flags.includes(x);
+  if(/(?:免费聊天次数已用完|聊天券不足|钻石不足)/.test(t)&&/(?:立即充值|马上充值|继续聊天将扣除)/.test(t))out.trigger="QUOTA_PROMPT";
+  else if(/余额不足,?是否充值/.test(t)&&/取消/.test(t)&&/确定/.test(t))out.trigger="BALANCE_DIALOG";
+  else if(flag("FIRST_TOPUP_UI")&&/确认支付/.test(t))out.trigger="CHECKOUT_OFFER";
+  else if(v.offers.length)out.trigger="PRICE_LIST";
+  else if(v.trialMinutes!==null)out.trigger="TRIAL_NOTICE";
+  else if(flag("COMPANION_UI"))out.trigger="INVITE_ONLY";
+  const rows=t.split(/[;\n]+/).filter(Boolean);
+  // Require a repeated alternating block anchored to the offer header.
+  // Never infer unit, bonus or verified quantity from unlabeled adjacent numbers.
+  if(flag("FIRST_TOPUP_UI")&&v.offers.length>=2&&v.offers.length<=12&&
+     v.offers.every(p=>p.qty===null)&&!v.balance&&!/余额|倒计时|订单|单号|手机|编号|账号|折扣|立减|赠送|验证码/.test(t)){
+    const i=rows.findIndex(r=>/^(?:首充特惠|首充大礼包)$/.test(r));
+    const a=rows.slice(i+1).filter((x,j)=>j!==0||x!=="首充特惠");
+    const n=v.offers.length;
+    if(i>=0&&a.length>=2*n&&a.slice(2*n).every(x=>!/^\d|¥/.test(x))&&a.slice(0,2*n).every((x,j)=>j%2?/^¥\d{1,6}(?:\.\d\d?)?$/.test(x):/^[1-9]\d{0,4}$/.test(x))){
+      const z=v.offers.map((p,j)=>({adjacent:+a[2*j],fen:p.fen,unit:"UNKNOWN"}));
+      if(z.every((p,j)=>p.fen>0&&(!j||(p.fen>z[j-1].fen&&p.adjacent>z[j-1].adjacent))))out.possibleCounts=z;
+    }
+  }
+  const context=/反诈|防骗|诈骗|骗局|冒充|警惕|谨防|勿信|聊天记录示范|提醒|假设|举例|示例|教程|如果有人|举报|不要相信|不可信|假的|谣言|曾经|事后|当时|已付款|已扣款|已支付|别信|骗人|请勿|以防|辨别|不要上当|切勿/.test(t);
+  const question=/[?]|是否|能否|怎么|为什么|为啥|可以吗|行吗|是不是|(?:吗|么)(?:[;,。!]|$)/.test(t);
+  const personal=/微信|私聊|加好友|加我|见面|拍拖|相亲|约会|私信|交往|加你|网恋|奔现|联系方式|私照|照片给你|私人|交友|玩伴|女朋友|男朋友|恋爱|聊天|牵手|处对象|亲密度|加V|加微|加群|约见|线下|私下|交个朋友|给你发|视频通话|搭讪|缘分|对象|交朋友|陪你|陪我|手机号码?|电话号|联络|私号|加QQ|通讯录|相处|谈朋友|约你|CP值/i;
+  const solicitation=/礼物|送礼|打赏|刷[个]?礼|米豆|钻石|玫瑰|送火箭|红包|转账|充值|收款码|扫码|私付|代付|私账|垫付|补款|给我钱|加钱|解锁|返利|返现|保证金|押金|手续费|验证码|银行卡|提现|首充|现金余额|余额不足|免费体验|回款|赠金|支付链接|付款码|https?:|二维码|(?:付|转|给我|充)(?:给?[我她他])?[零一二两三四五六七八九十百千.\d]+(?:元|块)/;
+  const denied=/不|别|勿|无需|未|没|拒绝|无须|禁止|免于|无关|假如|哪怕|即使|并非|无法|除非/;
+  const quote=/[“”「」‘’"']|声称|宣称|转述|听说|据说|表示|要求我|告诉我|她说|他说|对方说|说只要|说先/;
+  // A clear exchange inside a reported sentence is an indicator only.
+  // Never rewrite quotations into a verified instruction or identify a speaker.
+  if(!context&&meterCondition(t))return end("PAUSE","METER_PATH");
+  if(!context&&!/(?:^|[;\n])(?:不要|别|不必|不需要|不用|无须|无需|不可以|不能|拒绝|不建议|请勿)[:;,\n]/.test(t)){
+    for(const segment of t.split(/[;\n。!]+/)){
+      const row=segment.replace(/^(?:你|这里)?(?:不必|不用|无需|不需要)(?:开通|办|办理|买|购买)?(?:会员费?|年费|服务费|月费),(?=先|请先|你先)/,'');
+      if(!row||/^(?:我(?:给你|给他|给她)?(?:转|付|充|送|刷)|我愿意|我打算)/.test(row)||/[?]|是否|能否|怎么|为什么|吗|么/.test(row)||denied.test(row))continue;
+      const pay=/(?:刷|送|打赏)(?:给)?(?:我|你|她|他)?(?:一?个|点|个小|份)?(?:礼物|火箭|鲜花|玫瑰|红包)|送礼|(?:开通|购买|办(?:理)?|开)(?:付费|平台|VIP|月度|年度)?会员|(?:转账?|充(?:值)?|支付|付(?:款)?|打赏)(?:给?[我他她])?(?:[1-9]\d{0,6}(?:\.\d{1,2})?|0\.(?:[1-9]\d?|0[1-9])|[一二两三四五六七八九十百千]+)(?:元|块钱?|钻石|米豆|玫瑰)/;
+      const z=pay.exec(row);
+      if(!z)continue;
+      const suffix=row.slice(z.index+z[0].length);
+      const link=/^(?:之后|以后|后|了)?,?(?:我|我们|你|她|他)?(?:才|就|就可|才能|即可|可以|就能|才会|才可以|就可以|就有机会|就会)(?:和你|跟你|给你|给我|跟我|和我|告诉你|告诉我|与主播|与我|和她|跟她|与她|把我的)?(?:加(?:我|你|个)?(?:微信|好友)|添加微信|见面|线下见面|发(?:我的|本人|私人|私密)照片|做你女朋友|处对象|奔现|网恋|交换联系方式|给联系方式|拿到联系方式|获得联系方式|(?:我的|本人)?(?:手机号(?:码)?|私人电话|电话号)|做你(?:对象|男朋友)|跟你谈恋爱)/;
+      if(link.test(suffix)&&!/^(?:我|本人)(?:要|想|先|能|可以|愿意)/.test(row)&&(!z[0].includes("会员")||!/免费|不收费|免单|试用|赠送会员/.test(row)))return end("PAUSE",quote.test(row)?"REPORTED_EXCHANGE":"PERSONAL_EXCHANGE");
+    }
+    if(v.action==="PAUSE"&&!quote.test(t)&&!/(?:^|[;\n])(?:我|本人)(?:要|想|先|能|可以|愿意)/.test(t)&&!/(?:^|[;\n])我(?:给你|给他|给她)?(?:转|付|充|送|刷)/.test(t))return end("PAUSE","PERSONAL_EXCHANGE");
+  }
+  if(flag("COMPANION_UI"))return end("REVIEW",flag("QUOTA_MENTION")?"COMPANION_AND_PROMPT":"COMPANION_ONLY");
+  if(v.offers.length||flag("FIRST_TOPUP_UI"))return end("REVIEW","OFFER");
+  if(v.trialMinutes!==null)return end("REVIEW","TRIAL");
+  if(flag("QUOTA_MENTION"))return end("REVIEW","QUOTA");
+  if(context||quote.test(t)||flag("ATTRIBUTION_REVIEW"))return end("REVIEW","ATTRIBUTION");
+  if(question)return end("REVIEW","QUESTION");
+  if(personal.test(t)||solicitation.test(t))return end("REVIEW","MIXED");
+  // Require a service object plus local fee evidence. No blanket free/safe claim.
+  const subject=/资费|套餐|消息|短信|通信费|电话费|话费|每用户|免费配额|流量|宽带|云存储|\d(?:GB|TB)|会员|电子相片|证件照|复印|打印|文印|扫描|图书馆|图书|租车|租用|停车|公交|地铁|票价|门票|租金|每人次|服务费|借阅|快递|运费|寄递|挂号|水费|电费|用电|燃气|公共交通|服务由|场馆|明码标价|讲解|场次|收费标准|租赁|阅览|公共服务|报刊|月租/i;
+  const price=/(?:^|[^\d.\-])(?:RMB\d{1,6}(?:\.\d{1,2})?|[¥]\d{1,6}(?:\.\d{1,2})?|\d{1,6}(?:\.\d{1,2})?元)\/(?:人次|分钟|小时|月|天|日|年|次|条|份|张|件|公里|人|页|度|吨|GB)(?![A-Za-z\d])/i;
+  const free=/(?:不收取(?:任何)?费用|免收(?:服务费|手续费|费用|票费|停车费)|免费(?:提供|租用|开放|借阅|使用|入场|参观|乘坐)|(?:扫描|接收|入场|借阅|参观|停车|小时内|分钟内)免费)/;
+  const fixed=/(?:收费标准|票价|资费标准|每(?:分钟|小时|次|人|张|月|条|年|人|场|件)|收取|收费|单价|租金)(?:为|是|:|收取|人民币|按|均为){0,3}\d{1,6}(?:\.\d{1,2})?元(?![.\d])|为收费服务/;
+  if(t.length>500||/不(?:是|再|要|能|可|应|按|只|仅|会|用|等于|需要)|非免费|并非|未|取消收费|不免费|没有|没收|不收取任何费用.{0,5}(?:是假的|不实)|错误|作废|原价|涨至|已过期|暂停|终止|退款|退费|缴费成功|扣费成功|到账|转给|付给|打款|汇款|单号|登录密码|代扣|收款|代收/.test(t))return end("REVIEW","CONFLICT");
+  const parts=t.split(/[;\n。!]/).filter(Boolean);
+  // Bare fee/free contradictions with the same subject are not a tariff schedule.
+  if(/\d(?:\.\d+)?元/.test(t)&&/(?:^|[,;。\n])(?:停车|公交|地铁|门票|短信|话费|会员|套餐|图书|快递|借阅|复印|打印|租用|宽带)?(?:均|纯|全程|完全|全部|当天)?(?:免费|免收费用|不收费)(?:$|[,;。\n!])/.test(t))return end("REVIEW","CONFLICT");
+  const tagged=parts.filter(p=>subject.test(p)&&(price.test(p)||free.test(p)||fixed.test(p)));
+  // Permit a wrapped tariff line only within a short service card.
+  const wrapped=parts.length<=3&&parts.some((p,i)=>i>0&&subject.test(parts[i-1])&&price.test(p)&&p.length<=24);
+  if(!tagged.length&&!wrapped)return end("REVIEW","NO_BOUND_TERMS");
+  if(price.test(t))out.scope.push("UNIT_RATE");
+  if(fixed.test(t))out.scope.push("SCHEDULE");
+  if(free.test(t))out.scope.push("LIMITED_FREE");
+  if(/赠送|赠费|赠话费|优惠|减免|折扣/.test(t))out.scope.push("PROMOTION");
+  if(/服务由|服务商|第三方/.test(t))out.scope.push("PROVIDER_LIMIT");
+  if(/发送/.test(t)&&/接收/.test(t))out.scope.push("DIRECTION");
+  return end("TERMS","SERVICE_TERMS");
+}
+function showLocal(t) {
+  const result=reviewTerms(t);
+  const v=result.screen;
+  const has=f=>v.flags.indexOf(f)>=0;
+  const money=x=>(x/100).toFixed(2).replace(/\.00$/,"")+"元";
+  const units={ROSE:"玫瑰",DIAMOND:"钻石",YIN:"印币",MI:"米豆"};
+  let lines=[];
+  if(has("NO_SINGLE_TEXT")||has("MULTIPLE_SCREENS"))return "请只传入一张已脱敏截图提取的文字。多张需逐张处理。";
+  if(result.route==="PAUSE"){
+    lines.push("建议先别付款或送礼。请核对说话人和前后文。");
+    lines.push(({
+      METER_PATH:"文字把消费、关系数值和私人联系串在一起。核对是否有非付费途径，别为达标追加充值。",
+      REPORTED_EXCHANGE:"转述里提到用消费换私人交往。先核实原话，不能据此认定有人正在索款。",
+      ADDITIONAL_REQUEST:"存在用另一笔付款换私人联系的表述。请把旧订单和新要求分开。",
+      PERSONAL_EXCHANGE:"文字可能把付款或送礼作为私人联系或见面的条件。"
+    })[result.why]||"请核对具体付款条件。");
+  }else if(result.route==="TERMS"){
+    lines.push("读到了服务收费或免费条款，交易安全性未知。");
+    const hints={UNIT_RATE:"有按单位标出的费率，核对适用对象和计费单位。",SCHEDULE:"有资费说明，按项目核对。",LIMITED_FREE:"免费的范围有限，请核对具体项目。",PROMOTION:"赠送或折扣有条件，未从标价中扣除。",PROVIDER_LIMIT:"免收声明只适用于列明的提供方，其他服务可能收费。",DIRECTION:"发送和接收分别计费，注意各自的免费范围。"};
+    for(const scope of result.scope)if(hints[scope])lines.push(hints[scope]);
+    if(v.rate&&v.rate.unit==="CNY")lines.push("读到一处标价 "+money(v.rate.fen)+"/"+(v.rate.per==="month"?"月":"条")+"，可能还有其他档位。");
+  }else if(v.type==="DASHBOARD"){
+    const d=v.dashboard;
+    lines.push(d?"甜丸APP近"+d.days+"天，投诉"+d.complaints+"，已回复"+d.replied+"，已完成"+d.completed+"。":"无法分清各行统计，请看原图。","不能据此推断退款数或逐案名单。");
+  }else if(v.type==="COMPLAINT"){
+    lines.push(v.complaintClosed==="DISPLAYED"?"页面有确认完成及原因文字。":v.complaintClosed==="LABEL_WITH_RATING"?"看到了确认完成和评价标签，缺少明确的完成原因。":"无法确认结案状态。");
+    if(v.complaintClosed!=="LABEL_WITH_RATING")lines.push(({STOPPED:"消费者终止继续投诉。",SELF_REPORTED_RESOLUTION:"消费者表示问题已解决。"})[v.closureReason]||"未可靠读出完成原因。");
+    if(v.claimFen!==null)lines.push("自述充值额候选 "+money(v.claimFen)+"，请核对原文。");
+    if(v.timeCandidates.length)lines.push("按页面排版推测有两组时间，请看原图确认。");
+    if(has("BAD_DATE"))lines.push("有异常日期，未自动修正。");
+    if(has("CHECK_ASSIGNED_LABEL"))lines.push("分配商家文字需人工核对。");
+    lines.push("完成或评分不能证明退款到账。");
+  }else if(v.type==="RECORD"){
+    lines.push("记录需另核对原订单、退款状态和实际入账。");
+  }else{
+    if(result.trigger!=="UNKNOWN")lines.push(({QUOTA_PROMPT:"次数或余额不足与充值入口同时出现。先看免费选项，不要为继续聊天急着付钱。",BALANCE_DIALOG:"看到了余额不足的充值确认框。无法确定是哪一步触发，先取消。",CHECKOUT_OFFER:"首充礼包和确认支付同时出现。先核对后续费用。",PRICE_LIST:"显示的是报价。不要把标价当作扣款。",INVITE_ONLY:"读到玩伴邀请，未读到相关价格。",TRIAL_NOTICE:"留意试用结束后的收费。"})[result.trigger]);
+    else if(result.why==="QUESTION")lines.push("这段文字含有问题，不能从提问推断已经扣费或已存在付款条件。");
+    else if(has("INSUFFICIENT_TEXT"))lines.push("文字不足，无法判断收费条件。请核对被裁切或漏读的部分。");
+    else lines.push("请核对收费条件。此结果不能证明交易安全。");
+    if(has("COMPANION_UI")&&result.trigger!=="INVITE_ONLY")lines.push("有玩伴入口，未据此推断加好友必须付费。");
+    if(has("QUOTA_MENTION")&&result.trigger==="UNKNOWN")lines.push("文字提到余额或次数不足，需看是否只是提问。");
+    if(result.why==="CONFLICT")lines.push("有冲突或限制文字，请核对相应服务和生效时间。");
+    if(has("FREE_OPTION_MENTION"))lines.push("有免费选项或额度的描述，请核对限制。");
+    if(has("NO_CHARGE_STATED"))lines.push("文字提到免收费，请核实适用项目。");
+    if(has("FIRST_TOPUP_UI"))lines.push("出现首充促销，不表示已经付款。");
+    if(has("ATTRIBUTION_REVIEW"))lines.push("可能含提醒、引语或转述，请检查来源。");
+    if(v.trialMinutes!==null)lines.push("免费体验标示 "+v.trialMinutes+" 分钟。");
+    if(v.balance)lines.push("页面余额 "+v.balance.qty+units[v.balance.unit]+"，来源未知。");
+    if(has("MULTIPLE_BALANCES"))lines.push("有多处余额，未合并。");
+    if(v.rate)lines.push("标示费率 "+(v.rate.unit==="CNY"?money(v.rate.fen):v.rate.qty+units[v.rate.unit])+"/"+(v.rate.per==="month"?"月":"条")+"。");
+    if(v.offers.length)lines.push("可读报价 "+v.offers.map(x=>(x.qty===null?"":x.qty+(x.extra===null?"":"+"+x.extra)+units[x.unit]+" ")+money(x.fen)).join("、")+"。");
+    if(result.possibleCounts.length)lines.push("价格旁的数字 "+result.possibleCounts.map(p=>p.adjacent+" ↔ "+money(p.fen)).join("、")+"。币种、数量与赠送关系待核。");
+    if(has("MULTIPLE_DISCOUNTS"))lines.push("有多档优惠，不能直接抵扣。");
+    if(v.discountFen!==null)lines.push("标示优惠 "+money(v.discountFen)+"，适用条件待核。");
+  }
+  lines.push("仅核对文字。收款商户、付款与退款到账均未核实。");
+  return lines.join("\n");
+}
+
+
+// R7. Keep input data inside this invocation. No OCR metadata or raw IDs in the result.
+function r7Text(v){
+  if(typeof v!=="string"||!v.trim()||v.length>32000)return null;
+  const t=v.normalize("NFKC").replace(/\r\n?/g,"\n").trim();
+  if(/^(?:file:|https?:|\/private\/|\/var\/)|(?:^|\n)\s*(?:OCR|Caption|Summary|PhotoCategory|Query|Topic|Source|Subtopic):|下一张(?:截图|图|照片)|[\u200b-\u200f\u202a-\u202e\u2066-\u2069]/im.test(t))return null;
+  return t;
+}
+function r7Summary(route,why,extra){
+  return Object.assign({route,why,risk:route==="PAUSE"?"PAUSE":"UNKNOWN",payment:"UNKNOWN",refundCredit:"UNKNOWN",merchant:"UNKNOWN",commission:"UNKNOWN",reason:"UNKNOWN"},extra||{});
+}
+// Only OCR blocks containing the full key AND workflow cues are eligible.
+// A common ID is a case anchor, never a guarantee of image origin or authenticity.
+function r7Case(raw){
+  const t=raw.replace(/[ \t]/g,""), ids=Array.from(t.matchAll(/投诉编号[:#]?(\d{11})(?!\d)/g));
+  if(ids.length!==1||(t.match(/投诉编号/g)||[]).length!==1||/展示近\d+天|撤销(?:投诉|确认|完成)|取消(?:投诉|确认|完成)|已撤销|未确认完成|尚未完成|(?:点击|点选|选择|按下|请|尚未|尚未点|未点击|还没|已取消|撤回|不再|不是|是否).{0,5}确认完成|确认完成(?:按钮|[?]|后可)|取消确认完成|未完成|示例|模板|伪造|假设|多个案件/.test(t.replace(/[;\n]/g,'')))return null;
+  const rows=t.split(/[;\n]+/).filter(Boolean);
+  const by=rx=>rows.map((v,i)=>rx.test(v)?i:-1).filter(i=>i!==-1);
+  const audit=by(/^(?:黑猫消费者服务平台)?审核通过$/),assigned=by(/^(?:黑猫消费者服务平台)?商家处理中$/);
+  const done=by(/^(?:[\u4e00-\u9fff]{1,6}喵)?确认完成$/);
+  const rating=by(/^(?:[\u4e00-\u9fff]{1,6}喵)?(?:评价|评分)$/);
+  if([audit,assigned,done,rating].some(v=>v.length!==1)||!(audit[0]<assigned[0]&&assigned[0]<done[0]&&done[0]<rating[0]))return null;
+  if(rows.findIndex(s=>s.includes("投诉编号"))>=audit[0])return null;
+  const targets=rows.filter(x=>/^已分配商家/.test(x));
+  if(targets.length>1)return null;
+  const seg=rows.slice(done[0]+1,rating[0]);
+  const times=seg.filter(v=>/^20\d\d-\d\d-\d\d\d\d:\d\d:\d\d$/.test(v));
+  if(times.length>1)return null;
+  if(times.length){
+    const date=times[0].slice(0,10)+"T"+times[0].slice(10)+"Z";
+    const x=new Date(date);
+    if(!Number.isFinite(+x)||x.toISOString().replace(".000","")!==date)return null;
+  }
+  const reason=seg.filter(v=>!times.includes(v)).join("").replace(/[。.]$/,"");
+  const reasonRx=/^消费者已自主确认完成,?原因为(终止继续投诉|投诉已得到解决)$/;
+  const match=reason.match(reasonRx);
+  const reasonCount=(t.replace(/[;\n]/g,"").match(/消费者已自主确认完成|终止继续投诉|投诉已得到解决/g)||[]).length;
+  if((!match&&(reasonCount||reason))||(match&&reasonCount!==2)||seg.length>5)return null;
+  return {key:ids[0][1],target:targets[0]||null,time:times[0]||null,
+    reason:match?(match[1]==="终止继续投诉"?"STOPPED":"SELF_REPORTED_RESOLUTION"):"UNKNOWN"};
+}
+function r7Closure(full,enlarged,kind){
+  const a=r7Case(full), b=enlarged===undefined?null:r7Case(enlarged);
+  const reject=why=>r7Summary("REVIEW",why);
+  if(!a||(!b&&enlarged!==undefined))return reject("UNBOUND_CASE");
+  if(b&&(a.key!==b.key||(a.target&&b.target&&a.target!==b.target)||(a.time&&b.time&&a.time!==b.time)))return reject("CASE_MISMATCH");
+  if(b&&a.reason!=="UNKNOWN"&&b.reason!=="UNKNOWN"&&a.reason!==b.reason)return reject("REASON_CONFLICT");
+  const reason=a.reason!=="UNKNOWN"?a.reason:b?b.reason:"UNKNOWN";
+  const evidence=reason==="UNKNOWN"?"NEED_ORIGINAL":a.reason!=="UNKNOWN"?"PRIMARY_TEXT":kind==="manual"?"TRANSCRIPTION_ONLY":"SECONDARY_TEXT";
+  return r7Summary("OUT_OF_SCOPE","CLOSURE_LABEL",{reason,evidence,paired:!!b});
+}
+// Additional semantic slots. Test each utterance separately. No global keyword vote.
+function r7Slots(t){
+  if(t.length>1200||/[?？]|吗|能否|是否|为何|怎么|难道|反诈|举例|截图示范|警惕|骗局|提醒|谨防|诈骗|勿信|别信|不要|禁止|不可信|假的|虚假|谣言|千万别|切勿|拒绝|上次|上一笔|前一单|假设|如果有人|被骗|并未|没必要|已支付/.test(t))return null;
+  const personal="(?:加(?:你|我|对方)?微信|(?:见面|线下见面|奔现|处对象|做你女朋友)|(?:交换|加上|添加|查看|获取|取得|提供|拿到|给出|告诉你|发给你|解锁)(?:我|她|对方|主播|美女|男方|女方|嘉宾|私人)?(?:的)?(?:联系方式|私人电话|手机号|微信号|微信))";
+  const spend="(?:(?:完成|做完|做)?(?:[1-9][0-9]{0,2}|[两一二三四五六七八九十]+)次(?:打赏|送礼|充值)(?:任务)?|(?:送|刷|赠送|打赏)(?:虚拟|指定|一个|一份)?(?:礼物|鲜花|玫瑰)|刷礼|送礼|打赏|充值(?:金币)?|付费)";
+  const negative=/没有|无需|不用|不必|别|不准|免于|没|无须|无关|不再|未|免付|拒付|并非|并不|不需要|不送|不充|不付|不能|不可以|不要求|不强制|不代表|无法|可选|任选|自愿|不会|即使|就算|或者|也能|否认|不一定/;
+  const onward=new RegExp("^(?:你|请|你要|你得|需要|必须|只有|请你)?(?:先|再)?("+spend+")(?:后|之后|以后)?,?(?:我|你|平台)?(?:才会|才可|才可以|才能|方可|才|就能|就可以|即可)("+personal+")");
+  const reverse=new RegExp("^(?:想要|想|若想|要想|为了|如需|要|你想|你要)?("+personal+"),?(?:就得|就要|才需要|得先|需要|需|必须|得|要)(?:先|再)?(?:不断|持续|一直|不停地|反复)?("+spend+")");
+  for(let s of t.split(/[;\n。!]/)){
+    if(!s||s.length>180||negative.test(s)||/["“”「」‘’]|之前|过去|客服热线|投诉|退款|(?:^|,)我(?:先|想|打算|愿意)/.test(s))continue;
+    for(let unit of s.split(/、|,(?!才|就|方可|即可|我才|需要|必须|得|要)/)){
+      const a=onward.exec(unit),b=reverse.exec(unit);
+      const hit=a||b;
+      if(!hit)continue;
+      const tail=unit.slice(hit[0].length);
+      if(tail&&!/^(?:哦|吧|啦|啊|呢|的|了|[.~…]+)$/.test(tail))continue;
+      return r7Summary("PAUSE",a?"PAY_BEFORE_CONTACT":"CONTACT_REQUIRES_PAY",{direction:a?"spend_then_benefit":"benefit_requires_spend"});
+    }
+  }
+  if(/联系方式|手机号|微信|送礼|送虚拟|恋爱|约会|见面|私下|充值|打赏|扫码|转账|赠送|收款|加我|售后|押金|退款|服务费|提现|返现|红包|折扣|原价|余额|银行|验证码|划扣|代付|支付|补款|返还|返款|承诺|好友/.test(t))return null;
+  // A ticket schedule must be self-contained; do not trust a price with a stray second sentence.
+  const table=t.match(/^(?:单次票|次票|票价|票务|门票|入场券|入场票|参观票)(?:价格|收费标准)?[:]?([^;\n。!]+)[。]?$/);
+  if(table){
+    const rows=table[1].split(/[、,]/),rates=[];
+    for(let row of rows){
+      const m=row.match(/^(?:校内|本校|本地|外地|本馆|校外)?(?:学生|职工|教工|教职工|成人|普通|儿童|老人|游客|团体|散客|会员|公众)?(?:票|价)?[:]?(\d{1,5}(?:\.\d{1,2})?)元\/(人次|人|次|张|场)$/);
+      if(!m)return null;
+      const a=m[1].split(".");
+      rates.push({fen:Number(a[0])*100+Number(((a[1]||"")+"00").slice(0,2)),per:m[2]});
+    }
+    if(rates.length>0&&rates.length<=8)return r7Summary("TERMS","TICKET_SCHEDULE",{rates});
+  }
+  if(/^(?:一些|部分|本市|当地|该|本)?(?:国有|公共|公立|市级|公益性){0,3}(?:博物馆|图书馆|展览馆|纪念馆|美术馆|文化馆)(?:面向|向)?(?:公众|社会|市民|游客)?免费开放,?(?:实行|采取|出台|实施)?[“「"]?免费不免票[”」"]?(?:政策|制度|办法)?[。.]?$/.test(t))return r7Summary("TERMS","TICKET_REQUIRED");
+  return null;
+}
+
+// R7.1: a scoped numerical condition yields a quote, never a transaction.
+// Constraints deliberately require a single utterance and one explicit money marker.
+function r71Threshold(s){
+  if(s.length>150||/[;\n!?]|。.+|不要|上次|别|并非|反诈|警惕|警示|举例|据说|如果有人|骗局|示例|没|未|不|无需|拒绝|除非|可选|无须|即使|已付款|已充|退款|或者|任选|[“”"]/.test(s))return null;
+  const n="(?:0|[1-9][0-9]{0,6})(?:[.][0-9]{1,2})?(?:万|千)?";
+  function scale(x,money){
+    const u=x.endsWith("万")?10000:x.endsWith("千")?1000:1;
+    const a=(u>1?x.slice(0,-1):x).split(".");
+    let scaled=(Number(a[0])*100+Number(((a[1]||"")+"00").slice(0,2)))*u;
+    if(!Number.isSafeInteger(scaled)||scaled<=0||(!money&&scaled%100))return null;
+    return money?scaled:scaled/100;
+  }
+  const contact="(?:添加|加|解锁|拿到|获取|交换|查看|提供)(?:女主播|男主播|主播|对方|女方|男方|我的|她的|他的|私人)?(?:的)?(?:微信号?|联系方式|手机号码?)";
+  const need="(?:需要|需|要|必须|得|须)(?:先)?(?:在平台上|在平台内|在平台|在这里)?";
+  const offer="(?:送|送出|赠送|刷|打赏)(?:价值|总计|累计)?(约|大约)?("+n+")元(?:的)?(?:虚拟)?礼物";
+  const link="(?:之后|后)?,?(?:才可|才能|就能|才可以|即可|方可)";
+  const giftBack=new RegExp("^(?:你)?(?:如想|想要|想|要|如果要|如需)?"+contact+",?"+need+offer+"[。.]?$");
+  const giftForward=new RegExp("^(?:请你|你|请)?(?:先)?"+offer+link+contact+"[。.]?$");
+  const g=giftBack.exec(s)||giftForward.exec(s);
+  if(g){
+    const value=scale(g[2],true);
+    if(value!==null)return r7Summary("PAUSE","GIFT_QUOTE",{giftValueFen:value,approx:!!g[1],meter:null,paidFen:null});
+  }
+  const metric="(亲密度|亲密值|恋爱值|CP值|心动值)";
+  const estimate="[(](约|约需|大约|需要|需)?(?:充值|消费|付费)(约|大约)?("+n+")元[)]";
+  const metricFirst=new RegExp("^(?:"+need+")?(?:达到|攒够|积累|满)("+n+")"+metric+estimate+link+contact+"[。.]?$","i");
+  const nameFirst=new RegExp("^(?:"+need+")?"+metric+"(?:达到|满|到)("+n+")"+estimate+link+contact+"[。.]?$","i");
+  const a=metricFirst.exec(s),m=a||nameFirst.exec(s);
+  if(!m)return null;
+  const qty=scale(a?m[1]:m[2],false),price=scale(m[5],true);
+  if(qty===null||price===null)return null;
+  return r7Summary("PAUSE","METER_QUOTE",{meter:{unit:a?m[2]:m[1],qty},quoteFen:price,approx:/约/.test((m[3]||"")+(m[4]||"")),paidFen:null});
+}
+
+function inspectR7(input){
+  const paired=input&&typeof input==="object"&&!Array.isArray(input);
+  if(paired&&Object.keys(input).sort().join(",")!=="enlarged,full")return r7Summary("REVIEW","INVALID_INPUT");
+  const full=r7Text(paired?input.full:input),more=paired?r7Text(input.enlarged):undefined;
+  if(!full||(paired&&!more))return r7Summary("REVIEW","INVALID_INPUT");
+  // Reject numbers split into separate OCR groups; a date/time separator is not a numeric group.
+  const gap=v=>/\d[ \t]+[\d.]|\d\.[ \t]+\d/.test(v.replace(/(\d{4}-\d{2}-\d{2})[ \t]+(?=\d\d:\d\d:\d\d)/g,"$1T"));
+  if(gap(full)||(more&&gap(more)))return r7Summary("REVIEW","NUMERIC_GAP");
+  const prior=reviewTerms(full);
+  if(paired||prior.screen.type==="COMPLAINT"||/投诉编号|自主确认完成|商家处理中|已分配商家/.test(full))return r7Closure(full,more);
+  if(/上(?:一)?(?:笔|单)|前一(?:笔|单)|旧订单|上次订单/.test(full)){
+    const current=full.split(/[;\n。!]/).filter(v=>/^(?:这(?:一)?[笔单]|本[笔单]|现在|当前订单|新订单)/.test(v));
+    if(current.length===1){
+      const ask=current[0].replace(/^(?:这(?:一)?[笔单]|本[笔单]|现在|当前订单)[:,]?|^新订单[:,]?/,"");
+      if(!/上一笔|上次|上单|旧订单|警惕|提醒|不要|举例|反诈|别信|骗局/.test(ask)&&!/(?:反诈|警惕|举例|提醒|示例|告诫)/.test(full)&&
+         (reviewTerms(ask).route==="PAUSE"||(r7Slots(ask.replace(/[ \t]/g,""))||{}).route==="PAUSE"))
+        return r7Summary("PAUSE","CURRENT_ONLY");
+    }
+    return r7Summary("REVIEW","ORDER_BOUNDARY");
+  }
+  if(prior.route==="REVIEW"&&prior.why!=="BAD_INPUT"){
+    const extra=r71Threshold(full.replace(/[ \t]/g,""))||r7Slots(full.replace(/[ \t]/g,""));
+    if(extra)return extra;
+  }
+  return r7Summary(prior.route,"LEGACY",{legacy:prior.why});
+}
+
+function renderR7(x) {
+  const y=inspectR7(x);
+  if(y.why==="LEGACY")return showLocal(x);
+  const end="\n不能确认收款商户、支付结果或退款到账。";
+  const reason={STOPPED:"可见消费者终止继续投诉。",SELF_REPORTED_RESOLUTION:"可见消费者自述投诉已解决。",UNKNOWN:"缺少完整结案理由，请看原图。"};
+  if(y.why==="CLOSURE_LABEL"){
+    const prefix=y.evidence==="SECONDARY_TEXT"?"仅补读文本显示原因，需回原图确认。\n":"";
+    return prefix+reason[y.reason]+"\n结束投诉和星级都不能证明退款。"+end;
+  }
+  if(y.why==="TICKET_SCHEDULE")return "分档票价按画面顺序列出，请核对各自适用身份。\n"+y.rates.map(r=>(r.fen/100).toFixed(2)+"元/"+r.per).join("、")+"\n仅识别价格，交易安全性未知。"+end;
+  if(y.why==="METER_QUOTE")return "建议先别付款。文字把关系门槛与私人联系挂钩。\n关系指标 "+y.meter.qty+" "+y.meter.unit+"。充值或消费标示 "+(y.approx?"约":"")+(y.quoteFen/100).toFixed(2)+" 元。不能把两者相加，不能据此确认已付款。"+end;
+  if(y.why==="GIFT_QUOTE")return "建议先别送礼。私人联系方式与礼物挂钩，礼物标称价值 "+(y.approx?"约":"")+(y.giftValueFen/100).toFixed(2)+" 元。实际支付金额未知。"+end;
+  const hints={
+    NUMERIC_GAP:"数字之间有空格，可能来自不同栏位。先暂停付款，对照原图确认，未合并金额或编号。",
+    CONTACT_REQUIRES_PAY:"建议先别付款。文字把取得私人联系方式或交往机会与消费挂钩。核对对方是否不断追加条件。",
+    PAY_BEFORE_CONTACT:"建议先别付款。文字里有消费后才给私人联系或交往机会的条件。请核对谁在提出要求。",
+    CURRENT_ONLY:"只看本单仍有私人交往付款条件。建议暂停，不要追加付款。",
+    TICKET_REQUIRED:"文字提到免费开放，但仍要票。请核对参与范围和取票要求。",
+    ORDER_BOUNDARY:"存在不同订单。无法确定当前付款条件，请单独核对本单。",
+    CASE_MISMATCH:"两份文字的投诉编号、商家或时间不一致，已停止合并。",
+    REASON_CONFLICT:"同一编号读出了不同结案原因，保留未知。",
+    UNBOUND_CASE:"没有读全同一投诉的编号、流程和原因，或存在相互冲突的内容。请看原图，勿拼接多张截图。",
+    INVALID_INPUT:"请传一张图的纯文字。投诉双读只接收同张图生成的 full 和 enlarged 两个文本字段。"
+  };
+  return (hints[y.why]||"请人工核查。")+end;
+}
+
+// R8: single-sentence condition links. Do not join unknown speakers across rows.
+function link8(src) {
+  let t=src.replace(/[ \t]/g,"").replace(/[。!]+$/,"");
+  if(!t||t.length>135||/[。!;?\n]|吗|能否|是否|怎么|为何|何时|如果有人|没|不|别|无需|无须|拒|未|免除|免付|禁止|勿|谣|假|诈骗|警惕|提醒|防骗|曾|之前|已(?:经|付|送|充|扣)|历史|上[次单笔]|退款|撤回|可选|自愿|任选|无需|无关|举例|示范|反诈|失联|客服|售后|热线|不同|平台规定以外|代收|提现|拒付|投诉|记录|并非|或者|否则|自己|订单|备注|风险|成功|失败|无论|也能|也可|依然|仍然|以免|[“”「」"‘’]/.test(t))return;
+  const n="(?:[1-9][0-9]{0,5}(?:[.][0-9]{1,2})?|[一二两三四五六七八九十百千万]{1,7})";
+  const q="(?:"+n+"(?:万)?(?:元(?:钱|人民币)?|块钱?|元人民币|金币|钻石|米豆|朵|次|个|份|组))";
+  const who="(?:你|您|双方|男方|用户|男用户|女方|对方|平台|系统|我|她|他|主播|该主播|女主播|男主播|自己|两人|他们|二人|两个人)";
+  const relation="(?:(?:与|和|同)?"+who+"?的?)?";
+  const b="(?:"+relation+"(?:(?:互相|互|相互)?(?:加(?:上)?|添加|互换|交换|互留|留下|获取|获得|提供|告知|发送|给(?:出|你|我|他)?|解锁|查看|索取|显示|看到|拿到|发给(?:你|我|他)|给(?:你|我|他)发)"+relation+"(?:个人|私人|真实)?(?:微信(?:号|好友)?|好友|手机号(?:码)?|电话号码|QQ号?|联系方式|私人照片)|(?:线下|私下|当面|私下线下)?(?:约会|见面|奔现|交往|处对象|谈恋爱)|(?:做|成为)(?:你|我|他|她)?(?:的)?(?:男女朋友|女朋友|男朋友)))";
+  const v="(?:在(?:这个|该)?(?:平台(?:上|内)?|直播间(?:里|内)?|房间(?:里|内)?|软件(?:里|内)?)|(?:给|向|为)"+who+")";
+  const c="(?:"+v+"{0,2}(?:(?:送(?:出|给)?|刷(?:到|满|够)?|赠送|打赏|购买|赠予|送满|送够|赠与|打赏满)"+who+"?(?:价值|累计|总价值|达到|至少|指定|一定数额)?"+q+"?的?(?:虚拟)?(?:礼物|玫瑰(?:花)?|鲜花|打赏|礼品|红包|特效|火箭)|(?:充值|充(?=[1-9一二三四五六七八九十两])|支付|花费|消费|付费|打赏|刷礼物|送礼物|赠送礼物|送礼)(?:达到|达|满|到|够|累计|至少|超过|一定金额)?"+q+"?(?:的?(?:礼物|红包|费用|服务费|会员费|金币|保证金))?|(?:开通|购买|升级为|充|成为)(?:VIP|高级|付费|黄金|超级)?会员|(?:完成|做完)"+n+"?(?:次|个)?(?:打赏|刷礼物|送礼|充值)任务))";
+  const fwd= new RegExp("^(?:只有|只要|如果|当)?"+who+"?(?:只要|需要|要|得|必须|需|应|请|须|要想)?(?:先|再|一起|累计|不断|连续)?("+c+")(?:后|之后|以后|才行)?,?"+who+"?(才(?:会|可(?:以)?|能(?:够)?|有资格|允许|答应|愿意)?|方(?:能|可)|就(?:可(?:以)?|能(?:够)?|会|(?=给|发))|即可|可(?:以)?|便可)"+who+"?(?:申请|同意|允许|愿意|答应|跟我|帮你|为你)?("+b+")(?:了|的|哦|啦)?$","i");
+  const rev= new RegExp("^(?:如果|若)?"+who+"?(?:要想|想要|想|如需|要|为了|若想|必须先|希望)?("+b+")(?:的话|的条件是|之前)?,?(就必须|就需要|就要|就得|得|须|必须|需要|需|要先|前提是|必须得|条件是)"+who+"?(?:先|再|不断|持续|累计|至少|不停地)?("+c+")(?:才行|哦|的)?$","i");
+  const a=fwd.exec(t), m=a||rev.exec(t);
+  if(m){
+    const benefit=m[a?3:1],cost=m[a?1:3];
+    if(/^(?:可|可以)$/.test(m[2])&&!/(后|只要|如果|只有)/.test(t))return;
+    return r7Summary("PAUSE","LINKED8",{link:{direction:a?"spend_then_benefit":"benefit_requires_spend",
+      condition:/会员/i.test(cost)?"membership":/礼物|打赏|赠送|送礼|鲜花|玫瑰|红包/.test(cost)?"gift":"spend",
+      benefit:/号码|微信|手机|联系方式|好友|QQ/i.test(benefit)?"contact":/照片/.test(benefit)?"photo":"relationship",
+      bridge:m[2],paymentFen:null}});
+  }
+}
+function tariff8(src){
+  const t=src.replace(/[ \t]/g,"").replace(/[。.]$/,"");
+  if(!t||t.length>135||/[?吗]|支付|充值|扫码|转账|押金|手续费|本次|账单|已购|订单|微信|热线|预约电话|收款|送|礼物|客服|退款|代缴|优惠码|\.{2}|不含|免费送|领取|另收|另行|加收|除外|元起|超过|是否|怎样|如何/.test(t))return;
+  const subject="(?:学生|儿童|少年儿童|中小学生|成人|成年人|老年人|老人|普通|社会人员|市民|游客|公众|校内|校外|全价|半价|团体|优惠|单人|单次|散客|居民|教职工|职工|标准|普通话|游泳|参观|展览|入场|景区|景点|旺季|淡季|门|次|票|全|半)";
+  const unit="(?:人次|人·次|人每次|人/次|人/天|人/场|人/年|人/月|人|次|张|小时|分钟|年|月|天|日|本|证|份|件|场|辆|台|车次|车|页|次卡)";
+  const row=new RegExp("^((?:"+subject+"){0,4}(?:门票|票|卡|票价|价格|收费|费|票价格)?)(?:收费标准|标准|价格|票价|收费|为|是|收取)?[:]?((?:每"+unit+"){0,2})(?:收取|收费|计费|为|人民币)?([1-9][0-9]{0,4}(?:[.][0-9]{1,2})?)元(?:人民币)?(?:[/／]("+unit+")|\\(("+unit+")\\)|每("+unit+"))?$");
+  const head=t.match(/^(?:收费标准|票价|门票(?:价格|收费标准)?|入场费|收费价格|票价标准|参观票价|普通票|单次票|次票)[:]/);
+  let rates=[];
+  for(const part of t.slice(head?head[0].length:0).split(/[、,;]/)){
+    const m=row.exec(part);
+    if(!m||(!m[1]&&!head&&!m[2])||m[2]&&(m[4]||m[5]||m[6])||(!head&&!m[1]&&!/^每人(?:次|每次)/.test(m[2])))return;
+    const per=m[2]||m[4]||m[5]||m[6]||"未注明";
+    if(!head&&per==="未注明"&&!/票|卡/.test(m[1]))return;
+    rates.push({fen:Math.round(Number(m[3])*100),per});
+  }
+  if(rates.length&&rates.length<=6)return r7Summary("TERMS","SCHEDULE8",{rates});
+}
+
+// R8. A screen can call for a pause before payment even without proof of a private bargain.
+// Keep the UI observation and condition classifier separate. No merging chat or order rows.
+function paymentStep8(full,base) {
+  const a={step:base.route==="PAUSE"?"STOP_PRIVATE_EXCHANGE":"NONE",kind:"UNKNOWN",freeOption:"UNKNOWN",tariffSeen:false,companionUI:false,
+    payee:"UNKNOWN",paid:"UNKNOWN",payer:"UNKNOWN",rateForThisContact:"UNKNOWN"};
+  if(typeof full!=="string"||base.route==="OUT_OF_SCOPE"||/投诉编号|商家处理中|审核通过|账单详情|订单状态|退款|扣款成功|已付款|付款成功|充值成功|上一笔|上一单|上次|演示|反诈|示例|教程|骗局|多张|已取消/.test(full))return a;
+  const v=reviewTerms(full), s=v.screen, t=full.replace(/[ \t]/g,"");
+  if(v.why==="BAD_INPUT"||/INVALID_INPUT|NUMERIC_GAP|UNBOUND_CASE|ORDER_BOUNDARY/.test(base.why))return a;
+  a.kind=v.trigger;
+  a.companionUI=s.flags.includes("COMPANION_UI");
+  a.tariffSeen=!!(s.rate||s.offers.length||base.rates||base.priceFen);
+  if(base.route==="PAUSE")a.step="STOP_PRIVATE_EXCHANGE";
+  else if(v.trigger==="CHECKOUT_OFFER"||v.trigger==="BALANCE_DIALOG")a.step="CANCEL_BEFORE_TOPUP";
+  else if(v.trigger==="QUOTA_PROMPT"){
+    a.step="CHECK_ALTERNATIVES";
+    if(/(?:^|[;\n,])免费(?:领|赚)钻石(?:[;\n,]|$)|做任务和充值可获得钻石/.test(t)&&!/不能免费|不免费|没有免费|无法免费|无免费|不可免费|不能做任务/.test(t))a.freeOption="TEXT_ONLY";
+  } else if(v.trigger==="PRICE_LIST"){
+    a.step=/(?:微信支付|支付宝|抖音支付)/.test(t)&&/充值|确认支付/.test(t)?"CHECK_BEFORE_CONFIRM":"CHECK_UNIT";
+  } else if(v.trigger==="TRIAL_NOTICE")a.step="CHECK_AFTER_TRIAL";
+  else if(a.companionUI)a.step="CHECK_INVITE_PRICE";
+  else if(base.route==="TERMS")a.step="CHECK_UNIT";
+  else if(/(?:[;,\n]|^)赠送(?:花环|礼物)|输入你想说|交个朋友/.test(t))a.step="RATE_NOT_READ";
+  return a;
+}
+// Both cut-outs must come from a single original. A cut-out is a cross-check, never a refund proof.
+function panel8(text,key,targets){
+  const n=r7Text(text);
+  if(!n)return {state:text.trim()?"CONFLICT":"MISSING"};
+  const a=n.replace(/[ \t]/g,"").split(/[;\n]+/).filter(Boolean);
+  if(!a.length||a[0].replace(/^投诉编号#/,"投诉编号:")!=="投诉编号:"+key||a.filter(v=>/投诉编号/.test(v)).length!==1)return {state:"MISMATCH"};
+  const matches=r=>a.map((s,i)=>r.test(s)?i:-1).filter(i=>i>=0);
+  const start=matches(/^(?:[\u4e00-\u9fff]{1,6}喵)?确认完成$/);
+  const end=matches(/^(?:[\u4e00-\u9fff]{1,6}喵)?(?:评价|评分)$/);
+  const folded=a.join("");
+  const targetRows=a.filter(s=>s.startsWith("已分配商家"));
+  if(targetRows.length>1||start.length>1||end.length>1||(folded.match(/原因为/g)||[]).length>1)return {state:"CONFLICT"};
+  if(targetRows.length&&targetRows[0]!=="已分配商家")targets.add(targetRows[0]);
+  if(!start.length&&!end.length&&!/原因为|投诉已得到解决|终止继续投诉/.test(folded))return {state:"MISSING"};
+  if(/示例|假设|点击确认|取消确认|撤销确认|尚未完成|未确认完成|按钮|模板|商家确认完成|非本人|请确认完成|已撤销|演示|多个案件|展示近\d+天/.test(folded))return {state:"CONFLICT"};
+  if(start.length!==1||end.length!==1||end[0]<=start[0]+2){
+    return {state:/终止继续投诉|投诉已得到解决/.test(folded)?"PARTIAL":"MISSING"};
+  }
+  const seg=a.slice(start[0]+1,end[0]),stamp=seg[0];
+  if(!/^20\d\d-\d\d-\d\d\d\d:\d\d:\d\d$/.test(stamp))return {state:"PARTIAL"};
+  const iso=stamp.slice(0,10)+"T"+stamp.slice(10)+"Z",d=new Date(iso);
+  if(!Number.isFinite(+d)||d.toISOString().replace(".000","")!==iso)return {state:"CONFLICT"};
+  const m=seg.slice(1).join("").match(/^消费者已自主确认完成,?原因为(终止继续投诉|投诉已得到解决)[。.]?$/);
+  if(!m||seg.length>5||(folded.match(/终止继续投诉|投诉已得到解决|原因为/g)||[]).length!==2)return {state:"CONFLICT"};
+  return {state:"READ",reason:m[1]==="终止继续投诉"?"STOPPED":"SELF_REPORTED_RESOLUTION",stamp};
+}
+function inspectBands8(input){
+  const reject=why=>r7Summary("REVIEW",why);
+  if(Object.keys(input).sort().join(",")!=="full,lower,middle"||[input.middle,input.lower].some(x=>typeof x!=="string"||x.length>32000))return reject("INVALID_INPUT");
+  const original=r7Text(input.full);
+  if(!original||!/^投诉编号[:#]?\s*\d{11}(?!\d)/m.test(original))return reject("UNBOUND_CASE");
+  if([original,input.middle,input.lower].some(x=>/投诉编号[^\n;]*\d[ \t]+\d/.test(x.normalize("NFKC"))))return reject("NUMERIC_GAP");
+  const prior=inspectR7(original),anchor=r7Case(original);
+  if(!anchor||prior.why!=="CLOSURE_LABEL")return reject(/消费者已自主确认完成/.test(original)?"PRIMARY_PARTIAL":"UNBOUND_CASE");
+  const targets=new Set(anchor.target&&anchor.target!=="已分配商家"?[anchor.target]:[]);
+  const parts=[input.middle,input.lower].map(x=>panel8(x,anchor.key,targets));
+  if(targets.size>1)return reject("CASE_MISMATCH");
+  if(parts.some(x=>x.state==="MISMATCH"))return reject("CASE_MISMATCH");
+  if(parts.some(x=>x.state==="CONFLICT"))return reject("REASON_CONFLICT");
+  const valid=parts.filter(x=>x.state==="READ");
+  const left=input.middle.normalize("NFKC").replace(/\s/g,""),right=input.lower.normalize("NFKC").replace(/\s/g,"");
+  if([prior.reason,...valid.map(v=>v.reason)].some(v=>v==="STOPPED"&&/投诉已得到解决/.test(left+":"+right)||v==="SELF_REPORTED_RESOLUTION"&&/终止继续投诉/.test(left+":"+right)))return reject("REASON_CONFLICT");
+  const reasons=new Set(valid.map(x=>x.reason));
+  const times=new Set(valid.map(x=>x.stamp));
+  if(prior.reason!=="UNKNOWN")reasons.add(prior.reason);
+  if(anchor.time)times.add(anchor.time);
+  if(reasons.size>1||times.size>1)return reject("REASON_CONFLICT");
+  if(!valid.length)return prior;
+  return r7Summary("OUT_OF_SCOPE","PANEL_READ",{reason:valid[0].reason,
+    evidence:prior.reason==="UNKNOWN"?"CROP_ONLY":"PRIMARY_AND_CROP",matchingBands:valid.length,needsVisualCheck:true});
+}
+
+// R8.1. Bound the service, pricing basis and a single quantity in separate fields.
+// A fare discount is a ratio, not a charge. A relationship meter is not currency.
+function quantity8(src){
+  const t=src.replace(/[ \t]/g,"").replace(/[。!.]$/,"");
+  if(t.length>120||!t||/[;\n?？!。]|可否|请问|吗|如何|怎么|可不|需要吗|是否|不|假设|假的|假如|已经|无须|未|勿|返现|立减|充值后送|押金|另付|补差|加价|转账|退款|示例|介绍费|代理|中介|解锁|扫码|微信|交友|联系|见面|约会|打赏|私聊|客服|聊天|恋爱|上次|订单|个人账户|收款|提现|套餐外|重复|仅供|前提/.test(t))return;
+  const fold=t.match(/^(?:(?:学生|优惠|普通|公交|市民|成人|老年|畅行)卡:)?(?:办卡|持卡|刷卡|充值|后|在|乘坐|乘车|公交车|公交|地铁|公共交通|轨道交通|付费|时|可|可以|,){1,18}享受(?:票价|乘车|单程票价)?([1-9](?:\.\d)?)折(?:优惠)?$/);
+  if(fold&&/(?:公交|地铁|轨道交通|乘车)/.test(t))return r7Summary("TERMS","FARE_RATIO",{basis:"fare",payPercent:Math.round(Number(fold[1])*10)});
+  if((t.match(/\d+(?:\.\d+)?元/g)||[]).length!==1)return;
+  const price="([1-9][0-9]{0,4}(?:\\.[0-9]{1,2})?)元";
+  const basis="((?:每(?:人|辆车|辆|台|张卡|本|证|张|份|件|片场地|块场地|片|场|次|个场地|个球场|座|间))?(?:每(?:小时|半小时|人次|人|天|次|场|平方米|月|年|学期|学年|日|晚|张|件|份|页))?)";
+  const scope="((?:(?:节假日|周末|工作日|法定|及|或|和|平时|平日|寒暑假|节假日除外|非高峰期|高峰期|周[一二三四五六日天]|至|到|上午|下午|晚上|白天|:|,){0,8})(?:(?:羽毛球|篮球|游泳|足球|乒乓球|网球|体育馆|场馆|场地|场地费|收费标准|门票|票价|入场费|停车费|参观费|租赁费|住宿费|学费|普通|成人|学生|儿童|票|校内|校外|职工|教师|开放|价格|收费|时间|为|按|:|,){0,9}))";
+  const u=t.match(new RegExp("^"+scope+basis+"(?:收取|收费|计收|收|为|按标准|票价|人民币)?"+price+"(?:整|人民币|计收)?$"));
+  if(u&&u[2]&&(u[1].replace(/[:,]/g,"")||u[2].split("每").length>2))return r7Summary("TERMS","UNIT_RATE",{basis:u[2],priceFen:Math.round(+u[3]*100)});
+  const card="(?:校园卡|教工卡|学生卡|临时卡|教师卡|一卡通|公交卡|借书证|读者证|证件|校园一卡通|乘车卡)";
+  const doc=t.match(new RegExp("^(?:(?:办理|申办|补办|换领|补领|补发|换发|重新办理|新办)?"+card+"(?:、|和|及|或|,)?){1,5}(?:按|收取|需支付|需缴纳)?(每(?:张卡|张|证|本|次))"+price+"(?:的收费标准|的标准|的)?(?:收取|缴纳|支付)?(?:工本费|补卡费|制卡费)$"));
+  if(doc)return r7Summary("TERMS","CARD_FEE",{basis:doc[1],priceFen:Math.round(+doc[2]*100)});
+}
+function gateMetric8(src){
+  const t=src.replace(/[ \t]/g,"").replace(/[。!]$/,"");
+  if(!t||t.length>110||/[;\n?。]|不|别|没|未|勿|无|假|拒绝|举例|能否|是否|吗|可否|怎么|当时|反诈|历史|注意|诈骗|并非|提醒|谨防|请勿|允许退款|示例|案例|客服|已经|订单|售后|冒充|据说|不要|谣言|切勿|同事|公事|办理|业务|上次|以前/.test(t))return;
+  const pat=/^(?:只有|只要|如果|你|请|用户|男方|男用户|双方|需要|需|要|先|在(?:平台上?|直播间(?:里|内)?|房间(?:里|内)?)|给(?:我|她|主播|对方)){0,5}(刷礼物|打赏|送礼物?|刷礼|赠送礼物|充值|消费|花费|付费|支付)(?:累计)?(?:达到|到|满|达|超过|升至|够|刷到)(?:了)?(?:(一定(?:的)?(?:金额|数额|额度|金额要求|数量|等级))|([1-9]\d{0,5}(?:\.\d{1,2})?)(万)?(亲密度|恋爱值|亲密值|心动值|CP值|好感度|元|块钱|金币|米豆|钻石))(?:后|之后|以后)?,?(?:双方|主播|他|她|我|你|对方|用户)?(就可以|就会|就能|就可|才会|才能|才可以|才可|方能|方可|即可|可以)(?:和|跟|与)?(?:其|他|她|你|我|对方|主播|女主播)?(?:进行|直接|相互|互相)?((?:线下|私下)?(?:约会见面|见面交友|见面|约会|奔现|处对象|谈恋爱)|(?:交换|加|添加|获取|拿到|获得|查看|互换|提供|给|告诉)(?:你|对方|主播|我|她|他)?的?(?:私人)?(?:微信号?|手机号|联系方式|电话号码|QQ号?))(?:了|哦|啦)?$/i;
+  const m=t.match(pat);if(!m)return;
+  const link={direction:"spend_then_benefit",condition:/礼|打赏/.test(m[1])?"gift":"spend",benefit:/微信|号码|手机|联系方式|QQ/i.test(m[7])?"contact":"relationship",bridge:m[6],paymentFen:null};
+  const fields={link,metric:null,quoteFen:null,threshold:"UNSPECIFIED"};
+  if(m[3]){
+    const v=Math.round(Number(m[3])*100)*(m[4]?10000:1);
+    if(!Number.isSafeInteger(v))return;
+    if(/元|块钱/.test(m[5])){fields.quoteFen=v;fields.threshold="NOMINAL_CNY";}
+    else {if(v%100)return;fields.metric={quantity:v/100,unit:m[5]};fields.threshold="NON_CNY";}
+  }
+  return r7Summary("PAUSE","METRIC_GATE",fields);
+}
+
+
+// R8.2 evidence spans on ONE standalone clause, not whole OCR histories.
+// Conditions are kept distinct from instructions, units and observations.
+function span8(src){
+  const t=src.replace(/[ \t]/g,"").replace(/[。!.]$/,"");
+  if(!t||t.length>128||/[;。!?\n]|不|没|勿|未|无须|无关|并非|能否|是否|何时|怎么|吗|警惕|小心|骗|提醒|示例|假设|曾经|举例|反诈|客服|之前|公告|上次|来电|上单|退款|已付|支付成功|充值成功|订单|转账|代付|提现|押金|返现|补款|重付|另收|加收|放弃|自愿|拒绝|可选|禁止|取消|撤销|加群|无需|保证金|别|投诉|对账|仅供|风险|警示|一步步|事后|建议|切记|银行|联系人|报道|谨防|[\u200b-\u200f]/.test(t))return;
+  const purpose=/^(?:约(?:会|人|美女|帅哥)|处对象|做(?:我|你)?[男女]朋友|(?:线下)?见面|奔现|恋爱|个人微信|私人照片|交换联系方式|加(?:我|你|她|他)?微信|私人联系方式)$/;
+  const plain=t.replace(/[“”「」‘’"]/g,"");
+  // Quotation marks are allowed around nouns only, never around an entire request.
+  const words=t.replace(/“(?:美女|帅哥|数据|积分|亲密度|见面)”/g,"");
+  if(!/[“”「」‘’"]/.test(words)&&!/(?:就算|即使|我想|据说|曾说|说过|告诉|举个|图中|同事|工作|业务|医生|老师|咨询|线下课|核销|办理|服务点|培训)/.test(plain)){
+    const spans=plain.match(/^(?:在)?(?:平台|系统|平台内|平台上|用户|你|您|需要|必须|要|须|先|只有|只要|还得|再){0,4}(购买会员|开通会员|付费|送礼物?|充值|打赏|刷礼物)([^,]{0,30}?),?(解锁|后才可以|后才能|才可|才可以|才能|方可|就能|就可以)([^,]{1,25})$/);
+    if(spans){
+      const [,cost,gate,bridge,last]=spans;
+      const tail=last.split(/[/、]/);
+      const single=tail.length<=4&&tail.every(x=>/^(?:私聊|语音|视频|通话)$/.test(x)||purpose.test(x));
+      const target=tail.find(x=>purpose.test(x));
+      const validGate=/^(?:(?:[1-9]\d{0,5}(?:\.\d{1,2})?(?:元|米豆|金币|钻石))|(?:(?:做|完成)(?:数据|任务))?(?:达到|赚到|积累)(?:足够|一定|要求|相应|规定|指定)(?:的)?(?:积分|等级|额度|亲密度|分数))?$/.test(gate);
+      if(single&&target&&validGate){
+        return r7Summary("PAUSE","STRUCTURAL8",{condition:/会员/.test(cost)?"membership":/礼|打赏/.test(cost)?"gift":"spend",bridge,
+          requirement:/积分|等级|分数|亲密度/.test(gate)?"METER":gate?"QUANTITY":"UNSPECIFIED",
+          access:/微信|联系方式/.test(target)?"contact":/照片/.test(target)?"photo":"relationship",paidFen:null});
+      }
+    }
+  }
+  // Collect the price suffix of each service row without treating years or activity dates as prices.
+  if(/私|约会|交友|见面|好友|微信|联系方式|亲密|恋爱|会员|充值|聊天|照片|打赏|送礼|礼物|礼品|付款码|收款码|链接|扫码(?:加|关注)|到账|汇款|银行卡|验证码|手续费|原价|另计|低至|最高|封顶|起步|恐吓|校外人员|修改|收款人|代收/.test(t))return;
+  let body=t,range=null;
+  const dates=t.match(/^(20\d\d)年(\d{1,2})月(\d{1,2})日(?:至|到|—{1,2}|-)(20\d\d)年(\d{1,2})月(\d{1,2})日,/);
+  if(dates){
+    const day=i=>[dates[i],dates[i+1].padStart(2,"0"),dates[i+2].padStart(2,"0")].join("-");
+    const start=day(1),end=day(4);
+    if(start>end||[start,end].some(x=>!Number.isFinite(Date.parse(x))||new Date(x).toISOString().slice(0,10)!==x))return;
+    range={start,end};body=t.slice(dates[0].length);
+  }
+  const rows=body.split(/[,、]/),rates=[];
+  if(rows.length>6)return;
+  const service=/(?:费|票|卡|证|场地|洗衣|洗车|复印|打印|上网|停车|游泳|场馆|入场|借阅|租赁|公交|地铁|书刊|球场|住宿|餐饮|快递|邮寄|参观|通行|制卡|补办|损耗|单价|价格|普通|标准|成人|儿童|学生|按次|自助设备|机位)/;
+  if(!service.test(rows[0]))return;
+  for(const row of rows){
+    const m=row.match(/^([\u4e00-\u9fff:]{1,18})([1-9]\d{0,4}(?:\.\d{1,2})?)元\/(次|人次|小时|张|天|件|月|年|人|台|场|本|页|份)$/);
+    if(m&&service.test(m[1])){
+      rates.push({fen:Math.round(Number(m[2])*100),per:m[3]});continue;
+    }
+    if(rates.length||/[\d¥元]|支付给|加钱|补交|付给|付款给|电话|付款至/.test(row))return;
+    if(!/^(?:扫码)?(?:付款|付费|支付)(?:后)?(?:即可|就能|才可|方可)使用$/.test(row)&&(!service.test(row)||/支付|付款|扫码|充钱/.test(row)))return;
+  }
+  if(rates.length&&rates.length<=5)return r7Summary("TERMS","RATE_ROWS8",{rates,range,scanMention:/扫码/.test(t)});
+}
+
+
+// R8.2a. A unit match is never permitted to suppress a conflicting qualifier.
+function guard8(t,result){
+  if(result.route!=="TERMS"&&result.route!=="REVIEW")return result;
+  if(result.why==="NUMERIC_GAP"||result.why==="ORDER_BOUNDARY"||result.legacy==="BAD_INPUT")return result;
+  const u=t.replace(/[ \t]/g,"");
+  if(/(?:付(?:款)?|支付|转(?:账)?|汇(?:款)?|打款)(?:至|给|到|入|往)|个人(?:账[号户]|收款)|私[账帐]|陌生(?:人|账户|账号)|代收款/.test(u))
+    return r7Summary("REVIEW","RECIPIENT_CHECK");
+  if(!/(?:元|[¥]|折|每[人张次件]|收费|补办)/.test(u))return result;
+  if(/(?:免(?:费|收|单)|零元|无偿|不收费|不扣费|不收取|不需要付费|免付)[^;\n,。]{0,20}[1-9]\d*(?:\.\d+)?元/.test(u)||
+     /(?:每[^;,。\n\d]{1,10}|按(?:时|天|次|月|人|张|日|年))\d+(?:\.\d+)?元\/[\u4e00-\u9fff]/.test(u))
+    return r7Summary("REVIEW","CONFLICTING_UNIT");
+  if(/20\d\d[-年/.]\d{1,2}[-月/.]\d{1,2}/.test(u)){
+    const scoped=span8(t);
+    return scoped&&scoped.range?scoped:r7Summary("REVIEW","DATE_SCOPE");
+  }
+  return result;
+}
+
+function inspectR8(input){
+  if(input&&typeof input==="object"&&!Array.isArray(input)&&("middle" in input||"lower" in input))return inspectBands8(input);
+  let result=inspectR7(input);
+  const t=r7Text(input);
+  if(!t||/投诉编号|商家处理中|已分配商家/.test(t)||result.route==="OUT_OF_SCOPE")return result;
+  if(result.route==="REVIEW"&&result.why==="LEGACY"&&result.legacy!=="BAD_INPUT")result=gateMetric8(t)||link8(t)||quantity8(t)||tariff8(t)||span8(t)||result;
+  result=guard8(t,result);
+  result.check=paymentStep8(t,result);
+  if(["DATE_SCOPE","CONFLICTING_UNIT","RECIPIENT_CHECK"].includes(result.why))result.check.step="VERIFY_ORIGINAL";
+  return result;
+}
+function renderR8(x){
+  const y=inspectR8(x);
+  if(y.why==="RECIPIENT_CHECK")return "先别转钱。文字还指定了收款去向，单价不能证明账户可信。请用已有订单核对商户。";
+  if(y.why==="CONFLICTING_UNIT")return "画面中的免费说明、金额或计费单位可能冲突。先核对原图和适用范围，不据此计算总价。";
+  if(y.why==="DATE_SCOPE")return "报价带有日期，未读全适用期或日期有误。先核对原图和有效期。";
+  if(y.why==="PANEL_READ")return (y.reason==="STOPPED"?"原因栏显示终止继续投诉。":"原因栏显示消费者自述已解决。")+
+    "\n对照原图确认原因、日期和编号。星评和完成标记不能证明退款。收款商户、实际退款均未知。";
+  if(y.why==="PRIMARY_PARTIAL")return "原图流程或原因不完整。局部读数没有覆盖原文，请逐字核对确认完成至评价之间的内容。退款仍未知。";
+  if(y.why==="STRUCTURAL8")return "先别付。文字把消费"+(y.requirement==="METER"?"和积分或等级条件":"")+"与私人交往挂钩。文字不足以证实交易、收款方或提成。";
+  if(y.why==="RATE_ROWS8")return (y.range?"限所列日期 "+y.range.start+" 至 "+y.range.end+" ，请勿当作当前报价。":"按出现顺序核对收费对象。")+y.rates.map(p=>(p.fen/100).toFixed(2)+"元/"+p.per).join("、")+(y.scanMention?"。扫码前另行核实设备和收款方。":"。")+"标价不代表付款成功或交易安全。";
+  if(y.why==="FARE_RATIO")return "可见乘车折扣，符合条件时按原票价的"+y.payPercent+"%计费。实际票价和是否扣款均待核。";
+  if(y.why==="UNIT_RATE"||y.why==="CARD_FEE")return "可见"+(y.why==="CARD_FEE"?"办证或补卡费用":"服务单价")+"，"+y.basis+(y.priceFen/100).toFixed(2)+" 元。请核对适用对象和时段。未确认付款。";
+  if(y.why==="METRIC_GATE")return "建议先别付款。对方把私人交往或联系方式与消费门槛挂钩。"+(y.metric?"指标为"+y.metric.quantity+y.metric.unit+"，不能换算成人民币。":y.quoteFen?"文字标出门槛"+(y.quoteFen/100).toFixed(2)+"元。":"未说明具体门槛。")+"没有确认实际支付、收款商户或分成。";
+  if(y.why==="LINKED8")return "建议先暂停。文字把"+({gift:"礼物或打赏",membership:"开会员",spend:"消费"})[y.link.condition]+
+    "和"+({relationship:"私人交往",contact:"私人联系",photo:"私人照片"})[y.link.benefit]+"挂钩。不要为这个承诺追加付款。\n未确认交易、收款人或提成。";
+  if(y.why==="SCHEDULE8")return "识别到标价，请逐项核准对象。\n"+y.rates.map(p=>(p.fen/100).toFixed(2)+"元"+(p.per==="未注明"?"（单位未注明）":p.per.startsWith("每")?" "+p.per:"/"+p.per)).join("、")+"\n标价不能证明交易安全或付款成功。";
+  if(!y.check&&x&&typeof x==="object"&&("middle" in x||"lower" in x)){
+    if(y.why==="CLOSURE_LABEL")return renderR7(x.full);
+    return "无法关联同案的编号、时间和完成原因。请看原图，勿跨图拼接。退款未知。";
+  }
+  const z=y.check||{}, first={
+    CANCEL_BEFORE_TOPUP:"先关闭付款弹窗。确认继续聊天每次要花多少，谁收款。",
+    CHECK_ALTERNATIVES:z.freeOption==="TEXT_ONLY"?"画面提到免费途径，条件未核实。别为继续聊天急着充值。":"先停一下，核实次数、续费价和免费选项。",
+    CHECK_BEFORE_CONFIRM:"先别按充值。首档价格不能说明后续聊天总费用。",
+    CHECK_AFTER_TRIAL:"先核对试用结束后的计费单位及是否自动扣费。",
+    CHECK_INVITE_PRICE:"先核对邀请是否收费。没读到价格不能当作免费。",
+    RATE_NOT_READ:"这段没有读到完整计费提示。请对照聊天上方及输入框附近的小字。"
+  }[z.step];
+  return (first?first+"\n":"")+renderR7(x);
+}
+async function phoneMain(){
+  const s=args.shortcutParameter;
+  if(s!=null||!config.runsInApp){
+    Script.setShortcutOutput(renderR8(s));Script.complete();return;
+  }
+  const a=new Alert();
+  a.title="天眼 · 本机核对 R8.2a";
+  a.message="只输入一条已脱敏短句。请勿输入私人信息或支付凭证。截图文字请用快捷指令。";
+  a.addTextField("待核对文字");a.addAction("核对");a.addCancelAction("取消");
+  if(await a.presentAlert()===0){
+    const b=new Alert();b.title="核对结果";b.message=renderR8(a.textFieldValue(0));b.addAction("关闭");await b.presentAlert();
+  }
+  Script.complete();
+}
+await phoneMain();
