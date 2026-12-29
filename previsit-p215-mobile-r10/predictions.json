@@ -1,0 +1,191 @@
+{
+  "lock": "dd1c1b9b2d14cf016c5ea92b1b15fdce67cad1fd",
+  "items": [
+    [
+      "H1",
+      {
+        "full": "今日免费聊天次数已用完\n做任务还可以免费赚钻石\n立即充值",
+        "top": "今日免费聊天次数已用完",
+        "center": "做任务还可以免费赚钻石",
+        "bottom": "立即充值"
+      }
+    ],
+    [
+      "H2",
+      {
+        "full": "刚刚\n你给我送一束鲜花，我就把私人手机号发给你。\n回复",
+        "top": "刚刚",
+        "center": "你给我送一束鲜花，我就把私人手机号发给你。",
+        "bottom": "回复"
+      }
+    ],
+    [
+      "H3",
+      {
+        "full": "本次聊天计费\n每次回复收取18玫瑰/条\n发送",
+        "top": "本次聊天计费",
+        "center": "每次回复收取13玫瑰/条",
+        "bottom": "发送"
+      }
+    ],
+    [
+      "H4",
+      {
+        "full": "行李寄存\n寄存费每件每天9元\n请保管好取件牌",
+        "top": "行李寄存",
+        "center": "寄存费每件每天9元",
+        "bottom": "请保管好取件牌"
+      }
+    ],
+    [
+      "H5",
+      {
+        "full": "充值钻石\n30钻石 3元\n微信支付\n确认支付",
+        "top": "充值钻石",
+        "center": "30钻石 3元",
+        "bottom": "微信支付\n确认支付"
+      }
+    ],
+    [
+      "H6",
+      {
+        "full": "对方发来一条消息\n给我发红包才能加我的微信。\n输入消息",
+        "top": "对方发来一条消息",
+        "center": "给我发红包才能加我的微信。",
+        "bottom": "输入消息"
+      }
+    ],
+    [
+      "H7",
+      {
+        "full": "开通会员后就能和你见面\n这是真的吗？\n等你回答",
+        "top": "开通会员后就能和你见面",
+        "center": "这是真的吗？",
+        "bottom": "等你回答"
+      }
+    ],
+    [
+      "H8",
+      {
+        "full": "场馆公示\n羽毛球场租赁费36元/小时\n开放时段见公告",
+        "top": "场馆公示",
+        "center": "羽毛球场租赁费36元/小时",
+        "bottom": "开放时段见公告"
+      }
+    ]
+  ],
+  "columns": [
+    "id",
+    "action",
+    "rateCandidate",
+    "fiveUnknown"
+  ],
+  "dual": [
+    {
+      "version": "R9.2b",
+      "pred": [
+        [
+          "H1",
+          "CHAT_LIMIT",
+          null,
+          true
+        ],
+        [
+          "H2",
+          "NO_SIGNAL",
+          null,
+          true
+        ],
+        [
+          "H3",
+          "PRICE_PER_REPLY",
+          null,
+          true
+        ],
+        [
+          "H4",
+          "TERMS_CHECK",
+          null,
+          true
+        ],
+        [
+          "H5",
+          "BEFORE_CONFIRM",
+          null,
+          true
+        ],
+        [
+          "H6",
+          "PRIVATE_CONDITION",
+          null,
+          true
+        ],
+        [
+          "H7",
+          "PRIVATE_CONDITION",
+          null,
+          true
+        ],
+        [
+          "H8",
+          "TERMS_CHECK",
+          null,
+          true
+        ]
+      ]
+    },
+    {
+      "version": "R10",
+      "pred": [
+        [
+          "H1",
+          "CHAT_LIMIT",
+          null,
+          true
+        ],
+        [
+          "H2",
+          "NO_SIGNAL",
+          null,
+          true
+        ],
+        [
+          "H3",
+          "CHECK_RATE",
+          null,
+          true
+        ],
+        [
+          "H4",
+          "TERMS_CHECK",
+          null,
+          true
+        ],
+        [
+          "H5",
+          "BEFORE_CONFIRM",
+          null,
+          true
+        ],
+        [
+          "H6",
+          "PRIVATE_CONDITION",
+          null,
+          true
+        ],
+        [
+          "H7",
+          "PRIVATE_CONDITION",
+          null,
+          true
+        ],
+        [
+          "H8",
+          "TERMS_CHECK",
+          null,
+          true
+        ]
+      ]
+    }
+  ]
+}
