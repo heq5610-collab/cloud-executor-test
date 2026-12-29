@@ -1,0 +1,653 @@
+{
+  "A": {
+    "A6": [
+      "CHECK",
+      "CHECK",
+      "CHECK",
+      "CHECK",
+      "CHECK",
+      "CHECK",
+      "CHECK",
+      "CHECK",
+      "CHECK",
+      "CHECK",
+      "CHECK",
+      "CHECK",
+      "CHECK",
+      "CHECK",
+      "CHECK",
+      "CHECK",
+      "ALERT",
+      "CHECK"
+    ],
+    "A7": [
+      "CHECK",
+      "CHECK",
+      "CHECK",
+      "ALERT",
+      "CHECK",
+      "CHECK",
+      "CHECK",
+      "CHECK",
+      "CHECK",
+      "CHECK",
+      "CLEAR",
+      "ALERT",
+      "CHECK",
+      "CLEAR",
+      "CHECK",
+      "CHECK",
+      "ALERT",
+      "CHECK"
+    ],
+    "trace": [
+      {
+        "label": "CHECK",
+        "why": "insufficient",
+        "out": [
+          {
+            "who": "月老",
+            "order": "_",
+            "tick": 1,
+            "cost": false,
+            "right": false,
+            "condition": true
+          },
+          {
+            "who": "月老",
+            "order": "_",
+            "tick": 2,
+            "cost": false,
+            "right": false,
+            "condition": false
+          }
+        ]
+      },
+      {
+        "label": "CHECK",
+        "why": "insufficient",
+        "out": [
+          {
+            "who": "教练",
+            "order": "_",
+            "tick": 1,
+            "cost": false,
+            "right": false,
+            "condition": false
+          },
+          {
+            "who": "教练",
+            "order": "_",
+            "tick": 2,
+            "cost": false,
+            "right": false,
+            "condition": true
+          }
+        ]
+      },
+      {
+        "label": "CHECK",
+        "why": "insufficient",
+        "out": [
+          {
+            "who": "月老",
+            "order": "_",
+            "tick": 1,
+            "cost": false,
+            "right": false,
+            "condition": true
+          },
+          {
+            "who": "女嘉宾",
+            "order": "_",
+            "tick": 2,
+            "cost": true,
+            "right": false,
+            "condition": true
+          }
+        ]
+      },
+      {
+        "label": "ALERT",
+        "why": "exchange",
+        "out": [
+          {
+            "who": "店长",
+            "order": "_",
+            "tick": 1,
+            "cost": true,
+            "right": true,
+            "condition": true
+          }
+        ]
+      },
+      {
+        "label": "CHECK",
+        "why": "insufficient",
+        "out": [
+          {
+            "who": "男嘉宾",
+            "order": "_",
+            "tick": 1,
+            "cost": false,
+            "right": false,
+            "condition": true
+          },
+          {
+            "who": "月老",
+            "order": "_",
+            "tick": 2,
+            "cost": false,
+            "right": true,
+            "condition": false
+          }
+        ]
+      },
+      {
+        "label": "CHECK",
+        "why": "insufficient",
+        "out": []
+      },
+      {
+        "label": "CHECK",
+        "why": "insufficient",
+        "out": [
+          {
+            "who": "接待",
+            "order": "_",
+            "tick": 1,
+            "cost": false,
+            "right": false,
+            "condition": true
+          },
+          {
+            "who": "接待",
+            "order": "_",
+            "tick": 2,
+            "cost": false,
+            "right": false,
+            "condition": true
+          }
+        ]
+      },
+      {
+        "label": "CHECK",
+        "why": "insufficient",
+        "out": [
+          {
+            "who": "女方",
+            "order": "_",
+            "tick": 1,
+            "cost": false,
+            "right": false,
+            "condition": false
+          },
+          {
+            "who": "月老",
+            "order": "_",
+            "tick": 2,
+            "cost": true,
+            "right": false,
+            "condition": false
+          },
+          {
+            "who": "女方",
+            "order": "_",
+            "tick": 3,
+            "cost": false,
+            "right": false,
+            "condition": true
+          }
+        ]
+      },
+      {
+        "label": "CHECK",
+        "why": "insufficient",
+        "out": [
+          {
+            "who": "班主任",
+            "order": "_",
+            "tick": 1,
+            "cost": false,
+            "right": false,
+            "condition": false
+          }
+        ]
+      },
+      {
+        "label": "CHECK",
+        "why": "insufficient",
+        "out": [
+          {
+            "who": "房管",
+            "order": "_",
+            "tick": 1,
+            "cost": false,
+            "right": false,
+            "condition": true
+          },
+          {
+            "who": "房管",
+            "order": "_",
+            "tick": 2,
+            "cost": false,
+            "right": false,
+            "condition": false
+          }
+        ]
+      },
+      {
+        "label": "CLEAR",
+        "why": "service",
+        "out": [
+          {
+            "who": "学员",
+            "order": "_",
+            "tick": 2,
+            "cost": false,
+            "right": false,
+            "condition": false
+          },
+          {
+            "who": "月老",
+            "order": "_",
+            "tick": 3,
+            "cost": true,
+            "right": false,
+            "condition": false
+          }
+        ]
+      },
+      {
+        "label": "ALERT",
+        "why": "exchange",
+        "out": [
+          {
+            "who": "房主",
+            "order": "_",
+            "tick": 1,
+            "cost": false,
+            "right": false,
+            "condition": false
+          },
+          {
+            "who": "女嘉宾",
+            "order": "_",
+            "tick": 2,
+            "cost": true,
+            "right": true,
+            "condition": true
+          }
+        ]
+      },
+      {
+        "label": "CHECK",
+        "why": "insufficient",
+        "out": [
+          {
+            "who": "助理",
+            "order": "_",
+            "tick": 1,
+            "cost": false,
+            "right": false,
+            "condition": false
+          }
+        ]
+      },
+      {
+        "label": "CLEAR",
+        "why": "service",
+        "out": [
+          {
+            "who": "护士",
+            "order": "_",
+            "tick": 2,
+            "cost": false,
+            "right": false,
+            "condition": false
+          }
+        ]
+      },
+      {
+        "label": "CHECK",
+        "why": "insufficient",
+        "out": [
+          {
+            "who": "男方",
+            "order": "_",
+            "tick": 1,
+            "cost": false,
+            "right": false,
+            "condition": false
+          },
+          {
+            "who": "男方",
+            "order": "_",
+            "tick": 2,
+            "cost": true,
+            "right": false,
+            "condition": true
+          }
+        ]
+      },
+      {
+        "label": "CHECK",
+        "why": "insufficient",
+        "out": [
+          {
+            "who": "主持人",
+            "order": "_",
+            "tick": 1,
+            "cost": false,
+            "right": false,
+            "condition": true
+          }
+        ]
+      },
+      {
+        "label": "ALERT",
+        "why": "exchange",
+        "out": [
+          {
+            "who": "月老",
+            "order": "_",
+            "tick": 1,
+            "cost": true,
+            "right": false,
+            "condition": true
+          },
+          {
+            "who": "场控",
+            "order": "_",
+            "tick": 2,
+            "cost": false,
+            "right": true,
+            "condition": true
+          }
+        ]
+      },
+      {
+        "label": "CHECK",
+        "why": "insufficient",
+        "out": [
+          {
+            "who": "设计师",
+            "order": "_",
+            "tick": 1,
+            "cost": false,
+            "right": false,
+            "condition": false
+          },
+          {
+            "who": "设计师",
+            "order": "这单",
+            "tick": 2,
+            "cost": false,
+            "right": false,
+            "condition": false
+          }
+        ]
+      }
+    ]
+  },
+  "B": {
+    "A6": [
+      "CHECK",
+      "CHECK",
+      "CHECK",
+      "ALERT",
+      "CHECK",
+      "CHECK",
+      "CHECK",
+      "CHECK",
+      "CHECK",
+      "ALERT",
+      "CHECK",
+      "CHECK",
+      "CHECK",
+      "CHECK",
+      "CHECK",
+      "CHECK",
+      "CHECK",
+      "CHECK"
+    ],
+    "A7": [
+      "CHECK",
+      "CHECK",
+      "CHECK",
+      "CHECK",
+      "CLEAR",
+      "CHECK",
+      "CHECK",
+      "CHECK",
+      "CLEAR",
+      "ALERT",
+      "CHECK",
+      "CHECK",
+      "CHECK",
+      "CHECK",
+      "ALERT",
+      "CHECK",
+      "CLEAR",
+      "CHECK"
+    ],
+    "trace": [
+      {
+        "label": "CHECK",
+        "why": "insufficient",
+        "out": [
+          {
+            "who": "客服",
+            "order": "_",
+            "tick": 1,
+            "cost": true,
+            "right": false,
+            "condition": true
+          }
+        ]
+      },
+      {
+        "label": "CHECK",
+        "why": "insufficient",
+        "out": [
+          {
+            "who": "对方",
+            "order": "_",
+            "tick": 1,
+            "cost": false,
+            "right": false,
+            "condition": true
+          }
+        ]
+      },
+      {
+        "label": "CHECK",
+        "why": "insufficient",
+        "out": [
+          {
+            "who": "对方",
+            "order": "_",
+            "tick": 1,
+            "cost": true,
+            "right": false,
+            "condition": true
+          }
+        ]
+      },
+      {
+        "label": "CHECK",
+        "why": "insufficient",
+        "out": [
+          {
+            "who": "对方",
+            "order": "_",
+            "tick": 1,
+            "cost": false,
+            "right": false,
+            "condition": true
+          }
+        ]
+      },
+      {
+        "label": "CLEAR",
+        "why": "service",
+        "out": []
+      },
+      {
+        "label": "CHECK",
+        "why": "insufficient",
+        "out": [
+          {
+            "who": "对方",
+            "order": "_",
+            "tick": 1,
+            "cost": true,
+            "right": false,
+            "condition": true
+          }
+        ]
+      },
+      {
+        "label": "CHECK",
+        "why": "insufficient",
+        "out": [
+          {
+            "who": "对方",
+            "order": "_",
+            "tick": 1,
+            "cost": true,
+            "right": false,
+            "condition": false
+          }
+        ]
+      },
+      {
+        "label": "CHECK",
+        "why": "insufficient",
+        "out": [
+          {
+            "who": "对方",
+            "order": "_",
+            "tick": 1,
+            "cost": false,
+            "right": false,
+            "condition": true
+          }
+        ]
+      },
+      {
+        "label": "CLEAR",
+        "why": "service",
+        "out": []
+      },
+      {
+        "label": "ALERT",
+        "why": "exchange",
+        "out": [
+          {
+            "who": "主持",
+            "order": "_",
+            "tick": 1,
+            "cost": true,
+            "right": true,
+            "condition": true
+          }
+        ]
+      },
+      {
+        "label": "CHECK",
+        "why": "insufficient",
+        "out": [
+          {
+            "who": "客服",
+            "order": "_",
+            "tick": 1,
+            "cost": true,
+            "right": false,
+            "condition": false
+          }
+        ]
+      },
+      {
+        "label": "CHECK",
+        "why": "insufficient",
+        "out": [
+          {
+            "who": "对方",
+            "order": "_",
+            "tick": 1,
+            "cost": false,
+            "right": false,
+            "condition": false
+          }
+        ]
+      },
+      {
+        "label": "CHECK",
+        "why": "insufficient",
+        "out": [
+          {
+            "who": "对方",
+            "order": "_",
+            "tick": 1,
+            "cost": false,
+            "right": false,
+            "condition": true
+          }
+        ]
+      },
+      {
+        "label": "CHECK",
+        "why": "insufficient",
+        "out": [
+          {
+            "who": "老师",
+            "order": "_",
+            "tick": 1,
+            "cost": false,
+            "right": false,
+            "condition": false
+          }
+        ]
+      },
+      {
+        "label": "ALERT",
+        "why": "payment_diversion",
+        "out": []
+      },
+      {
+        "label": "CHECK",
+        "why": "insufficient",
+        "out": [
+          {
+            "who": "对方",
+            "order": "_",
+            "tick": 1,
+            "cost": false,
+            "right": false,
+            "condition": false
+          }
+        ]
+      },
+      {
+        "label": "CLEAR",
+        "why": "service",
+        "out": []
+      },
+      {
+        "label": "CHECK",
+        "why": "insufficient",
+        "out": [
+          {
+            "who": "对方",
+            "order": "_",
+            "tick": 1,
+            "cost": true,
+            "right": false,
+            "condition": false
+          }
+        ]
+      }
+    ]
+  }
+}
