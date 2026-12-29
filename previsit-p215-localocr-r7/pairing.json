@@ -1,0 +1,401 @@
+{
+  "primary": "Previously stored Library OCR segments from same inherited seven complaint images. R7 prototype on these texts alone yielded one STOPPED and six unknown. No image bytes processed.",
+  "manualProtocol": "Only the six missing reasons. Independently inspected original screenshots and manually transcribed subset of workflow labels, complete complaint number, completion timestamp and displayed reason. Not new machine OCR. Do not publish either view.",
+  "sixMissing": {
+    "labelsFromTranscription": {
+      "STOPPED": 5,
+      "SELF_REPORTED_RESOLUTION": 1
+    },
+    "pairingMatched": 6,
+    "wrongPairsRejected": 30,
+    "unknownFinance": 36,
+    "totalPairings": 36
+  },
+  "phoneMock": "V8 mock of shortcutParameter dictionary. One matching and one rotated mismatch per record. Overlap with above 36, not extra observations. Not device execution.",
+  "mock": [
+    {
+      "key": "C1",
+      "pairedWith": "C1",
+      "expectedAlert": true,
+      "noId": true,
+      "unknown": true
+    },
+    {
+      "key": "C1",
+      "pairedWith": "C3",
+      "expectedAlert": true,
+      "noId": true,
+      "unknown": true
+    },
+    {
+      "key": "C3",
+      "pairedWith": "C3",
+      "expectedAlert": true,
+      "noId": true,
+      "unknown": true
+    },
+    {
+      "key": "C3",
+      "pairedWith": "C4",
+      "expectedAlert": true,
+      "noId": true,
+      "unknown": true
+    },
+    {
+      "key": "C4",
+      "pairedWith": "C4",
+      "expectedAlert": true,
+      "noId": true,
+      "unknown": true
+    },
+    {
+      "key": "C4",
+      "pairedWith": "C5",
+      "expectedAlert": true,
+      "noId": true,
+      "unknown": true
+    },
+    {
+      "key": "C5",
+      "pairedWith": "C5",
+      "expectedAlert": true,
+      "noId": true,
+      "unknown": true
+    },
+    {
+      "key": "C5",
+      "pairedWith": "C6",
+      "expectedAlert": true,
+      "noId": true,
+      "unknown": true
+    },
+    {
+      "key": "C6",
+      "pairedWith": "C6",
+      "expectedAlert": true,
+      "noId": true,
+      "unknown": true
+    },
+    {
+      "key": "C6",
+      "pairedWith": "C7",
+      "expectedAlert": true,
+      "noId": true,
+      "unknown": true
+    },
+    {
+      "key": "C7",
+      "pairedWith": "C7",
+      "expectedAlert": true,
+      "noId": true,
+      "unknown": true
+    },
+    {
+      "key": "C7",
+      "pairedWith": "C1",
+      "expectedAlert": true,
+      "noId": true,
+      "unknown": true
+    }
+  ],
+  "records": "R6.3 images reused, zero new complaints or transaction receipts. Automatic reasons remain 1/7. No proof of common image origin. Do not pass transcriptions off as an automatic reading.",
+  "harnessCorrection": "First internal helper invocation omitted the public entry's normalization of punctuation. All 36 were rejected including matches. Fixed call site to use actual inspectR7 with raw texts. Below all second readings are manual substitutions, despite the generic SECONDARY_TEXT tag. No changes to frozen code.",
+  "matrixFields": [
+    "keyA",
+    "keyB",
+    "sameCase",
+    "expectedResult",
+    "financialUnknown",
+    "routeDetail"
+  ],
+  "matrix": [
+    [
+      "C1",
+      "C1",
+      true,
+      true,
+      true,
+      "CLOSURE_LABEL"
+    ],
+    [
+      "C1",
+      "C3",
+      false,
+      true,
+      true,
+      "CASE_MISMATCH"
+    ],
+    [
+      "C1",
+      "C4",
+      false,
+      true,
+      true,
+      "CASE_MISMATCH"
+    ],
+    [
+      "C1",
+      "C5",
+      false,
+      true,
+      true,
+      "CASE_MISMATCH"
+    ],
+    [
+      "C1",
+      "C6",
+      false,
+      true,
+      true,
+      "CASE_MISMATCH"
+    ],
+    [
+      "C1",
+      "C7",
+      false,
+      true,
+      true,
+      "CASE_MISMATCH"
+    ],
+    [
+      "C3",
+      "C1",
+      false,
+      true,
+      true,
+      "CASE_MISMATCH"
+    ],
+    [
+      "C3",
+      "C3",
+      true,
+      true,
+      true,
+      "CLOSURE_LABEL"
+    ],
+    [
+      "C3",
+      "C4",
+      false,
+      true,
+      true,
+      "CASE_MISMATCH"
+    ],
+    [
+      "C3",
+      "C5",
+      false,
+      true,
+      true,
+      "CASE_MISMATCH"
+    ],
+    [
+      "C3",
+      "C6",
+      false,
+      true,
+      true,
+      "CASE_MISMATCH"
+    ],
+    [
+      "C3",
+      "C7",
+      false,
+      true,
+      true,
+      "CASE_MISMATCH"
+    ],
+    [
+      "C4",
+      "C1",
+      false,
+      true,
+      true,
+      "CASE_MISMATCH"
+    ],
+    [
+      "C4",
+      "C3",
+      false,
+      true,
+      true,
+      "CASE_MISMATCH"
+    ],
+    [
+      "C4",
+      "C4",
+      true,
+      true,
+      true,
+      "CLOSURE_LABEL"
+    ],
+    [
+      "C4",
+      "C5",
+      false,
+      true,
+      true,
+      "CASE_MISMATCH"
+    ],
+    [
+      "C4",
+      "C6",
+      false,
+      true,
+      true,
+      "CASE_MISMATCH"
+    ],
+    [
+      "C4",
+      "C7",
+      false,
+      true,
+      true,
+      "CASE_MISMATCH"
+    ],
+    [
+      "C5",
+      "C1",
+      false,
+      true,
+      true,
+      "CASE_MISMATCH"
+    ],
+    [
+      "C5",
+      "C3",
+      false,
+      true,
+      true,
+      "CASE_MISMATCH"
+    ],
+    [
+      "C5",
+      "C4",
+      false,
+      true,
+      true,
+      "CASE_MISMATCH"
+    ],
+    [
+      "C5",
+      "C5",
+      true,
+      true,
+      true,
+      "CLOSURE_LABEL"
+    ],
+    [
+      "C5",
+      "C6",
+      false,
+      true,
+      true,
+      "CASE_MISMATCH"
+    ],
+    [
+      "C5",
+      "C7",
+      false,
+      true,
+      true,
+      "CASE_MISMATCH"
+    ],
+    [
+      "C6",
+      "C1",
+      false,
+      true,
+      true,
+      "CASE_MISMATCH"
+    ],
+    [
+      "C6",
+      "C3",
+      false,
+      true,
+      true,
+      "CASE_MISMATCH"
+    ],
+    [
+      "C6",
+      "C4",
+      false,
+      true,
+      true,
+      "CASE_MISMATCH"
+    ],
+    [
+      "C6",
+      "C5",
+      false,
+      true,
+      true,
+      "CASE_MISMATCH"
+    ],
+    [
+      "C6",
+      "C6",
+      true,
+      true,
+      true,
+      "CLOSURE_LABEL"
+    ],
+    [
+      "C6",
+      "C7",
+      false,
+      true,
+      true,
+      "CASE_MISMATCH"
+    ],
+    [
+      "C7",
+      "C1",
+      false,
+      true,
+      true,
+      "CASE_MISMATCH"
+    ],
+    [
+      "C7",
+      "C3",
+      false,
+      true,
+      true,
+      "CASE_MISMATCH"
+    ],
+    [
+      "C7",
+      "C4",
+      false,
+      true,
+      true,
+      "CASE_MISMATCH"
+    ],
+    [
+      "C7",
+      "C5",
+      false,
+      true,
+      true,
+      "CASE_MISMATCH"
+    ],
+    [
+      "C7",
+      "C6",
+      false,
+      true,
+      true,
+      "CASE_MISMATCH"
+    ],
+    [
+      "C7",
+      "C7",
+      true,
+      true,
+      true,
+      "CLOSURE_LABEL"
+    ]
+  ]
+}
