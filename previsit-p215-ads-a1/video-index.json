@@ -1,6 +1,6 @@
 {
   "asOf": "2026-12-29",
-  "method": "平台公开搜索索引。按视频ID去重。标题去首尾空白并移除站点后缀后取UTF-8 SHA-256。复搜同一索引只确认可重复定位，不增加独立证人。未下载视频或访问外链。页面无可读正文，原视频画面、发布者、广告标、在投状况及主体均待查。时间按索引原样，不转换时区。",
+  "method": "平台公开搜索索引。按视频ID去重。标题去首尾空白并移除站点后缀后取UTF-8 SHA-256。复搜同一索引只确认可重复定位，不增加独立证人。未下载视频或访问外链。页面无可读正文，原视频画面、发布者、广告标、在投状况及主体均待查。时间按索引原样，不转换时区。 indexTitle 为检索标题元数据，不含站点名。摘要按该字段原样计算。",
   "queries": [
     "“甜丸” “刷抖音”",
     "site:douyin.com 来甜丸 游戏开黑",
@@ -23,7 +23,10 @@
       "packageConfirmed": null,
       "impressionTime": null,
       "afterReport": null,
-      "spend": null
+      "spend": null,
+      "indexTitle": "游戏开黑+交友，甜丸超好玩",
+      "adStatus": "UNKNOWN",
+      "sourceType": "SEARCH_INDEX_ONLY"
     },
     {
       "platform": "抖音",
@@ -40,7 +43,10 @@
       "packageConfirmed": null,
       "impressionTime": null,
       "afterReport": null,
-      "spend": null
+      "spend": null,
+      "indexTitle": "本地找搭子就来甜丸，御姐萌妹总有一款适合你，处个CP？",
+      "adStatus": "UNKNOWN",
+      "sourceType": "SEARCH_INDEX_ONLY"
     },
     {
       "platform": "抖音",
@@ -57,7 +63,10 @@
       "packageConfirmed": null,
       "impressionTime": null,
       "afterReport": null,
-      "spend": null
+      "spend": null,
+      "indexTitle": "来了甜丸你会发现，这里的小姐姐也太甜了吧，多到你选不过来",
+      "adStatus": "UNKNOWN",
+      "sourceType": "SEARCH_INDEX_ONLY"
     }
   ]
 }
