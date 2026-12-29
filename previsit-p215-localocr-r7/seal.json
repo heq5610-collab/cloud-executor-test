@@ -1,0 +1,34 @@
+{
+  "project": "天眼·反诈 V0.3 P21.5 R7.1a",
+  "date": "2026-12-29",
+  "status": "PARTIAL_SEALED",
+  "base": "68bbccee2169c1dcf0612b7f760c1896d726540c",
+  "branch": "research/previsit-p215-localocr-r7-68bbccee-20261229",
+  "home": "previsit-p215-localocr-r7/",
+  "contentCommit": "f3e5c0b3c8ba4463499a62eb22aeb28dd84f3116",
+  "entry": "TianyanPhoneR7_1a.js",
+  "sha256": {
+    "REPORT.md": "49fecd5fc0de2823d53fdac3566fa60c4d7350d315308af8840a4918b6404108",
+    "RESUME.md": "ae46e7c3982590333e917fa67b9a11ac5848d9f435d20dfec5ba82a9df663fda",
+    "TianyanPhoneR7.js": "6fbab397061218c705d0e9cfcd13d3d70b5052d35b89843eaa8d6d4af37dab78",
+    "TianyanPhoneR7_1.js": "c19fe2beb16a0fc29a18883a723cf02a6ab7db636da892d4296336dfbbf0483b",
+    "TianyanPhoneR7_1a.js": "9b32c08449cdf1bf5a5e718b1fcf1e4506c3052639a0dcf3a4cc6fb352155ddc",
+    "audit.json": "7ffbec0f25623d4fe724b9934bb5a53b394fb393027c00607449e2936d557c30",
+    "evidence.json": "552bc365817b0b2098753c724c771cf4a8bb6fca19966e3afe5592b7762d3165",
+    "lock.json": "d2ea0ebf6473e7a4071e8e9833977fee60f7c861c231c3cf0c3bb4479fcf20c8",
+    "lockU.json": "b193be01400362ea3d5e5c1e8c8c9b19e6545946ed560c11cef286dcb506da23",
+    "outcomes.json": "c4dd282ccd381c7e66e4e9a5a7468ba128d5ae61d46901df2146bdb80fb57f74",
+    "outcomesU.json": "526f4845968654b4cd5bad205a943fea82a83e70b00ecfabe4973d6ba5cb3cfb",
+    "pairing.json": "65d11c1b869b8ddca9c13f0a56b9cd8580c0b46db305bbf4905da3d59b6daa47",
+    "predictions.json": "ed76937e60298866dc662221755b4add3729a19285735da82f21b85e47379dac",
+    "predictionsU.json": "f18d3cc218b06b68040b0f7379d5f332721d496be6c103b38228a16e90d10d6a",
+    "prototype.js": "78aa0473e56110b70ce63010774163fd337c7731405287a9dc82c78186ca69d4",
+    "recount.cjs": "d68782158c655b386841d16277a928311f2bb7ea1b7713092fd069345a2b5104"
+  },
+  "limitations": [
+    "No device or fresh pixel test",
+    "Manual second pass, no automatic recovery claim",
+    "T 2/6, U 2/4. Both PAUSE hit counts zero. Latest code not blind-tested",
+    "No verified target merchant, refund credit or settlement terms"
+  ]
+}
