@@ -1,0 +1,30 @@
+{
+  "engine": [
+    "ALERT",
+    "CHECK",
+    "CHECK",
+    "CHECK",
+    "CHECK",
+    "CHECK",
+    "CHECK",
+    "ALERT",
+    "CHECK",
+    "CHECK",
+    "ALERT",
+    "CHECK"
+  ],
+  "candidate": [
+    "ALERT",
+    "CHECK",
+    "CHECK",
+    "CHECK",
+    "CHECK",
+    "CHECK",
+    "CHECK",
+    "ALERT",
+    "CHECK",
+    "CHECK",
+    "ALERT",
+    "CHECK"
+  ]
+}
