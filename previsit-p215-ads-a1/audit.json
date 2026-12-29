@@ -1,0 +1,115 @@
+{
+  "task": "P21.5 ADS-A1",
+  "asOf": "2026-12-29",
+  "scope": "独立分支，仅新增本目录。案件结论部分核实，封存数据可回读。",
+  "branch": "research/previsit-p215-ads-a1-2f363610-20261229",
+  "contentBase": "2f36361016e0300f7b75b6b49526899915b3217c",
+  "initialEvidence": "62fab192023345beb134687a1f091b118a5b3181",
+  "firstReview": "76d5f042f3c4d26d210d3df3dee7576173c0f493",
+  "fix": "505258d9bcf750ea6390d90fed029df096c1255d",
+  "stats": {
+    "complaintPages": 18,
+    "uniqueComplaintIDs": 18,
+    "firstPostDays": 16,
+    "months": 8,
+    "from": "2026-02-19",
+    "to": "2026-12-27",
+    "postsOnDec27": 3,
+    "postsOnDec28": 0,
+    "terms": {
+      "抖音": 1,
+      "广告": 1,
+      "快手": 0,
+      "短剧": 0,
+      "短视频": 0,
+      "推广": 0,
+      "公会": 0,
+      "提成": 0,
+      "广告费": 0,
+      "分成": 0,
+      "代理商": 0,
+      "投放": 0,
+      "微信渠道": 1
+    },
+    "zeroMatches": 15,
+    "samePageAdAndDouyin": 0,
+    "platformTicketUnknown": 18,
+    "paidPlacementUnknown": 18,
+    "uniqueVideoIDs": 3,
+    "dateAfterMar1": 3,
+    "indexTitlesHashVerified": 3,
+    "readableOriginals": 0,
+    "availableAdIDs": 0,
+    "availableShowTimes": 0,
+    "referenceTable": 37,
+    "publicText": 33,
+    "indexOnly": 4,
+    "uniqueURLs": 58,
+    "financialTests": 7,
+    "nullFinancialFields": 28
+  },
+  "observational": {
+    "realMatchedTriads": 0,
+    "postReportDisplayRate": null,
+    "paidCampaigns": null,
+    "afterStop": null,
+    "causalLink": null,
+    "verifiedAdSpend": null,
+    "verifiedCommission": null,
+    "verifiedMerchant": null,
+    "enforcement": null,
+    "reason": "投诉、短剧摘要、公开标题没有同一广告的两次实际展示与平台广告举报回执。无率的分母，未计新投诉人数。"
+  },
+  "quality": [
+    "一方核原页及公开标题，另一方按编号重读并独立检索。同一网页的两次读取按一份证据计。新闻转载和相同第三方挂牌均不重复计数。",
+    "只读审计以首次提交为起点复算18条，发现资金项来源指向不全、未具名异案措辞过强、标题摘要不便复核。已补米豆正文定位、短剧摘要、广告索引和标题字段，限制异案结论。",
+    "独立复查修订后37个来源、58个跨表不同网址和3个标题摘要。数目不是独立证人数。全文未转载，离线复核只对字段和摘要负责，上游页面可能变化。",
+    "核查使用三份公开内容索引，均晚于3月1日，不能归因到当日下载。未直接取得曝光、投放后台或结算资料。"
+  ],
+  "engineering": {
+    "engine": "V8 内存运行，无外部请求。未在手机或独立 Node 进程实测。",
+    "unit": "模拟工程用例，不属于投诉、盲测或识别模型评分。不同轮次存在重叠，不累计为总成绩。",
+    "first": {
+      "tests": 33,
+      "pass": 33,
+      "byStatus": {
+        "INSUFFICIENT": 20,
+        "MISMATCH": 7,
+        "REVIEW": 6
+      }
+    },
+    "reviewer": {
+      "priorVersion": "额外625个时间排列、18种冲突、20项边界检查，发现占位及不可见字符可误配。",
+      "correction": "标识采用受限脱敏别名，停投后的复核增加有效范围、撤销、恢复三个条件。仅重验受影响工具。",
+      "afterFix": {
+        "invalidAliasesBlocked": 13,
+        "invalidAliasesChecked": 13,
+        "stopStateCombinations": 150,
+        "stopReview": 1,
+        "receiptReview": 149
+      }
+    },
+    "final": {
+      "tests": 44,
+      "pass": 44,
+      "byStatus": {
+        "INSUFFICIENT": 28,
+        "MISMATCH": 7,
+        "REVIEW": 9
+      }
+    },
+    "limitations": [
+      "需人工确认原始展示、主体同一性、广告编号类型和时间可靠性。不同别名可能指同一原件，程序不能鉴伪。",
+      "REVIEW 表示有必要人工核查，不能输出违法、持续买量或具体金额的结论。"
+    ]
+  },
+  "boundary": {
+    "suspectSitesVisited": false,
+    "contacted": false,
+    "reportSubmitted": false,
+    "charged": false,
+    "originalMediaPublished": false,
+    "productionChanged": false,
+    "p22": false
+  }
+}
