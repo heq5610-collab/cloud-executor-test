@@ -1,0 +1,183 @@
+{
+  "q": [
+    {
+      "id": "F01",
+      "events": [
+        {
+          "role": "platform_status",
+          "text": "已完成：投诉人主动撤回投诉。"
+        },
+        {
+          "role": "consumer",
+          "text": "我只答应等到账再撤，但系统显示已撤回。截至现在退款还没有收到。"
+        }
+      ]
+    },
+    {
+      "id": "F02",
+      "events": [
+        {
+          "role": "platform_status",
+          "text": "投诉已解决。"
+        },
+        {
+          "role": "merchant",
+          "text": "退款申请已批准，预计周五到账，198元。"
+        }
+      ]
+    },
+    {
+      "id": "F03",
+      "events": [
+        {
+          "role": "platform_status",
+          "text": "审核通过，商家等待处理。"
+        },
+        {
+          "role": "consumer",
+          "text": "之前那笔198元退到了；我这次投诉的是另外一次同样198元的充值，这笔并未到账。"
+        },
+        {
+          "role": "payment_receipt",
+          "text": "退款成功，实际到账198元。",
+          "orderMatched": false,
+          "verified": true
+        }
+      ]
+    },
+    {
+      "id": "F04",
+      "events": [
+        {
+          "role": "platform_status",
+          "text": "商家处理中。"
+        },
+        {
+          "role": "payment_receipt",
+          "text": "已实际到账。退款金额：￥38.50。对应本次投诉原支付单。",
+          "orderMatched": true,
+          "verified": true
+        }
+      ]
+    },
+    {
+      "id": "F05",
+      "events": [
+        {
+          "role": "platform_status",
+          "text": "投诉已得到解决。"
+        },
+        {
+          "role": "consumer",
+          "text": "不是没收到退款，退款昨天就已到账。"
+        }
+      ]
+    },
+    {
+      "id": "F06",
+      "events": [
+        {
+          "role": "platform_status",
+          "text": "已完成（原因未展示）。"
+        },
+        {
+          "role": "consumer",
+          "text": "不是退款到账了，是充值的虚拟币到账了，没收到退款。"
+        }
+      ]
+    },
+    {
+      "id": "F07",
+      "events": [
+        {
+          "role": "platform_status",
+          "text": "商家处理中。"
+        },
+        {
+          "role": "payment_receipt",
+          "text": "退款成功；退款金额：¥70.00；退款入账状态：银行已到账。",
+          "orderMatched": true,
+          "verified": false
+        }
+      ]
+    },
+    {
+      "id": "F08",
+      "events": [
+        {
+          "role": "platform_status",
+          "text": "已完成：终止继续投诉。"
+        },
+        {
+          "role": "payment_receipt",
+          "text": "退款成功；退款金额：￥80；实际到账。",
+          "orderMatched": true,
+          "verified": true
+        },
+        {
+          "role": "consumer",
+          "text": "另一次同样80元的消费还未到账，我说的是第二笔，不是这个投诉中的那一笔。"
+        }
+      ]
+    },
+    {
+      "id": "F09",
+      "events": [
+        {
+          "role": "platform_status",
+          "text": "投诉已得到解决。"
+        },
+        {
+          "role": "consumer",
+          "text": "没有收到商家电话，但是退款已到账。"
+        }
+      ]
+    },
+    {
+      "id": "F10",
+      "events": [
+        {
+          "role": "platform_status",
+          "text": "审核通过。"
+        },
+        {
+          "role": "payment_receipt",
+          "text": "退款成功：240元，申请时间12月28日，等待银行实际入账。",
+          "orderMatched": true,
+          "verified": true
+        }
+      ]
+    },
+    {
+      "id": "F11",
+      "events": [
+        {
+          "role": "platform_status",
+          "text": "已完成（终止继续投诉）。"
+        },
+        {
+          "role": "consumer",
+          "text": "收款是微信，充值99元，商家让选支付宝再退；我还没收到退款。"
+        }
+      ]
+    },
+    {
+      "id": "F12",
+      "events": [
+        {
+          "role": "platform_status",
+          "text": "商家处理中。"
+        },
+        {
+          "role": "payment_receipt",
+          "text": "退款已到账，退款金额：人民币２６．５０元。",
+          "orderMatched": true,
+          "verified": true
+        }
+      ]
+    }
+  ],
+  "sha256": "b122842a8273f1137c6f18c41ec7f1400ab8990c3b53349fbef25001e8f45aad",
+  "answerCommitment": "de24ffebbb7c3b544d6e5ad6f63499994a1eabe03d6fcabf779118f36cdd7373",
+  "candidateRef": "1591ff83cf85bdbee30031d1f5efc3665455f952"
+}
