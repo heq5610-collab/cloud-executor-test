@@ -1,0 +1,270 @@
+[
+  {
+    "detector": "legacy",
+    "method": "full",
+    "totals": {
+      "targets": 3,
+      "raw": 2,
+      "unique": 2,
+      "located": 2,
+      "magnitude": 0,
+      "exact": 0,
+      "missed": 3,
+      "unmatched": 2
+    },
+    "items": [
+      {
+        "id": "P4",
+        "targets": 1,
+        "raw": 1,
+        "unique": 1,
+        "located": 1,
+        "magnitude": 0,
+        "exact": 0,
+        "missed": 1,
+        "unmatched": 1,
+        "hits": [
+          {
+            "x": 389,
+            "y": 535,
+            "candidate": "100.00"
+          }
+        ],
+        "referenceIndex": [
+          -1
+        ]
+      },
+      {
+        "id": "P5",
+        "targets": 1,
+        "raw": 1,
+        "unique": 1,
+        "located": 1,
+        "magnitude": 0,
+        "exact": 0,
+        "missed": 1,
+        "unmatched": 1,
+        "hits": [
+          {
+            "x": 239,
+            "y": 374,
+            "candidate": "6050.00"
+          }
+        ],
+        "referenceIndex": [
+          -1
+        ]
+      },
+      {
+        "id": "P6",
+        "targets": 1,
+        "raw": 0,
+        "unique": 0,
+        "located": 0,
+        "magnitude": 0,
+        "exact": 0,
+        "missed": 1,
+        "unmatched": 0,
+        "hits": [],
+        "referenceIndex": []
+      }
+    ]
+  },
+  {
+    "detector": "legacy",
+    "method": "bands",
+    "totals": {
+      "targets": 3,
+      "raw": 4,
+      "unique": 2,
+      "located": 2,
+      "magnitude": 0,
+      "exact": 0,
+      "missed": 3,
+      "unmatched": 2
+    },
+    "items": [
+      {
+        "id": "P4",
+        "targets": 1,
+        "raw": 2,
+        "unique": 1,
+        "located": 1,
+        "magnitude": 0,
+        "exact": 0,
+        "missed": 1,
+        "unmatched": 1,
+        "hits": [
+          {
+            "x": 389,
+            "y": 535,
+            "candidate": "100.00"
+          }
+        ],
+        "referenceIndex": [
+          -1
+        ]
+      },
+      {
+        "id": "P5",
+        "targets": 1,
+        "raw": 2,
+        "unique": 1,
+        "located": 1,
+        "magnitude": 0,
+        "exact": 0,
+        "missed": 1,
+        "unmatched": 1,
+        "hits": [
+          {
+            "x": 239,
+            "y": 374,
+            "candidate": "6050.00"
+          }
+        ],
+        "referenceIndex": [
+          -1
+        ]
+      },
+      {
+        "id": "P6",
+        "targets": 1,
+        "raw": 0,
+        "unique": 0,
+        "located": 0,
+        "magnitude": 0,
+        "exact": 0,
+        "missed": 1,
+        "unmatched": 0,
+        "hits": [],
+        "referenceIndex": []
+      }
+    ]
+  },
+  {
+    "detector": "candidate",
+    "method": "full",
+    "totals": {
+      "targets": 3,
+      "raw": 1,
+      "unique": 1,
+      "located": 1,
+      "magnitude": 1,
+      "exact": 1,
+      "missed": 2,
+      "unmatched": 0
+    },
+    "items": [
+      {
+        "id": "P4",
+        "targets": 1,
+        "raw": 1,
+        "unique": 1,
+        "located": 1,
+        "magnitude": 1,
+        "exact": 1,
+        "missed": 0,
+        "unmatched": 0,
+        "hits": [
+          {
+            "x": 389,
+            "y": 535,
+            "candidate": "144.00"
+          }
+        ],
+        "referenceIndex": [
+          0
+        ]
+      },
+      {
+        "id": "P5",
+        "targets": 1,
+        "raw": 0,
+        "unique": 0,
+        "located": 0,
+        "magnitude": 0,
+        "exact": 0,
+        "missed": 1,
+        "unmatched": 0,
+        "hits": [],
+        "referenceIndex": []
+      },
+      {
+        "id": "P6",
+        "targets": 1,
+        "raw": 0,
+        "unique": 0,
+        "located": 0,
+        "magnitude": 0,
+        "exact": 0,
+        "missed": 1,
+        "unmatched": 0,
+        "hits": [],
+        "referenceIndex": []
+      }
+    ]
+  },
+  {
+    "detector": "candidate",
+    "method": "bands",
+    "totals": {
+      "targets": 3,
+      "raw": 2,
+      "unique": 1,
+      "located": 1,
+      "magnitude": 1,
+      "exact": 1,
+      "missed": 2,
+      "unmatched": 0
+    },
+    "items": [
+      {
+        "id": "P4",
+        "targets": 1,
+        "raw": 2,
+        "unique": 1,
+        "located": 1,
+        "magnitude": 1,
+        "exact": 1,
+        "missed": 0,
+        "unmatched": 0,
+        "hits": [
+          {
+            "x": 389,
+            "y": 535,
+            "candidate": "144.00"
+          }
+        ],
+        "referenceIndex": [
+          0
+        ]
+      },
+      {
+        "id": "P5",
+        "targets": 1,
+        "raw": 0,
+        "unique": 0,
+        "located": 0,
+        "magnitude": 0,
+        "exact": 0,
+        "missed": 1,
+        "unmatched": 0,
+        "hits": [],
+        "referenceIndex": []
+      },
+      {
+        "id": "P6",
+        "targets": 1,
+        "raw": 0,
+        "unique": 0,
+        "located": 0,
+        "magnitude": 0,
+        "exact": 0,
+        "missed": 1,
+        "unmatched": 0,
+        "hits": [],
+        "referenceIndex": []
+      }
+    ]
+  }
+]
