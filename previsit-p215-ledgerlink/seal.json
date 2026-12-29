@@ -1,0 +1,30 @@
+{
+  "status": "PARTIAL_SEALED",
+  "parent": "9eafed3181a108854be194c8a497962c4729284a",
+  "contentCommit": "ff74110132b3f5661059772df8436282a4bfef44",
+  "sha256": {
+    "questions.json": "0e4d4a4590397e8ba78065c4c38a9ccaf60e6d9858d34807ec7fbf7dff5f90c5",
+    "predictions.json": "566130536fe8d05a8fef30ba07c3c6f8257fd4902a034ea3080fd71103d768c4",
+    "answers.json": "e41ea5f4e8becd34bb42b63e86eb8d43824d85d160fc38af20988e60dae1b9b6",
+    "semantic_r3.js": "1c82110379ddc31ff934510c7ab45fafb2f544ad25162a7fc63a9ab3eee7bbf8",
+    "ledger_v2.js": "36e2a28e9d2f026cbda28bc046947abd8bc4efc4135f6609760e4868dfa0f3e2",
+    "linked_assessment.js": "70b3db9fea2c8c51c8bc856ee499d1aa94ca40a55b789fa0052666b7f0e49fdc",
+    "audit.json": "6f49f87d109cf3c92c2ab24cc96853794cde884074550c3ede15942dbd48622e",
+    "evidence.json": "c8ecc840aaad3b9bc597256300369334f1a2f4632ee8fcf341a3ea0b533fddba"
+  },
+  "checks": {
+    "question": true,
+    "answer": true,
+    "predictionsExact": true,
+    "independentBlindScore": true,
+    "regression": true,
+    "oldEngineering": true,
+    "newEng": true
+  },
+  "blockers": [
+    "R3 genuine unseen holdout",
+    "actual OCR and verified receipts",
+    "merchant and commission unknown",
+    "full 104 complaint corpus not obtained"
+  ]
+}
