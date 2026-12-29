@@ -1,0 +1,23 @@
+{
+  "status": "PARTIAL_SEALED",
+  "parent": "dcbacb386f91e7a0ea38de4fdb55b047fdf1b9a6",
+  "contentCommit": "5b276db30924585f8505b77466156a11fb3904ab",
+  "sha256": {
+    "engineering_cases.json": "6ffa5d86af0fd17d42b2f96e0c4c63f4ebcb7bcf55ce30fae8cabd4f1e5598d0",
+    "observations.json": "1a922076f7b4f78f3c9a579aed7809299497e80874c68650cdc3a3e9c450ed2b",
+    "results.json": "9139e0b356956e10afc564f6be3ee90ff144aa49ce458a03d477917f6c6958ca",
+    "advisory.js": "b87eb68e30a9219ff2723761b2abd9bf53893af6e219d69955bfeee564c21724",
+    "advisory_v2.js": "1e9135dda4d7aa5e1d5c6ecdd758b16262a5003725c3e222f4b59ef0b9d381a7",
+    "audit.json": "0e0ae285803488946a2b0ea18d10e1b2b1759c80d2888e84694933c6d8035969",
+    "REPORT.md": "6cbc0fa2964ddf35bde47d6f3eec9b3956d9307bfa0f73ce9ac0a72508c9d4bd"
+  },
+  "scope": "structured advisory only, no P22 or production promotion",
+  "blockers": [
+    "real OCR",
+    "real receipts",
+    "actual merchant and commission",
+    "full complaint corpus",
+    "real normal business validation",
+    "independent 1 retrospective scope discrepancy"
+  ]
+}
