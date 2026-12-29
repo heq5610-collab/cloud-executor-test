@@ -1,0 +1,560 @@
+{
+  "tests": [
+    {
+      "id": "S1",
+      "source": "INDEX_OCR",
+      "checks": {
+        "quality": true,
+        "prices": true,
+        "free": true,
+        "discount": true,
+        "balance": true,
+        "offers": true,
+        "productGate": true,
+        "noPrivate": true,
+        "unknownPayment": true
+      },
+      "pass": true,
+      "v0Price": [
+        1
+      ],
+      "v1Price": [
+        1
+      ],
+      "v0Quality": "PARTIAL_PRICE_ONLY",
+      "v1Quality": "PARTIAL_UI",
+      "decision": "REVIEW_MARKETING",
+      "free": [],
+      "offers": [],
+      "balance": null,
+      "discounts": []
+    },
+    {
+      "id": "S2",
+      "source": "INDEX_OCR",
+      "checks": {
+        "quality": true,
+        "prices": true,
+        "free": true,
+        "discount": true,
+        "balance": true,
+        "offers": true,
+        "productGate": true,
+        "noPrivate": true,
+        "unknownPayment": true
+      },
+      "pass": true,
+      "v0Price": [],
+      "v1Price": [],
+      "v0Quality": "INSUFFICIENT_PRICE_CONTEXT",
+      "v1Quality": "PARTIAL_UI",
+      "decision": "INSUFFICIENT",
+      "free": [
+        {
+          "description": "免费体验4.5分钟",
+          "verifiedUsable": false
+        }
+      ],
+      "offers": [],
+      "balance": null,
+      "discounts": []
+    },
+    {
+      "id": "S3",
+      "source": "INDEX_OCR",
+      "checks": {
+        "quality": true,
+        "prices": true,
+        "free": true,
+        "discount": true,
+        "balance": true,
+        "offers": true,
+        "productGate": true,
+        "noPrivate": true,
+        "unknownPayment": true
+      },
+      "pass": true,
+      "v0Price": [],
+      "v1Price": [
+        1,
+        6,
+        30,
+        108,
+        288,
+        500
+      ],
+      "v0Quality": "INSUFFICIENT_PRICE_CONTEXT",
+      "v1Quality": "PARTIAL_UI",
+      "decision": "INSUFFICIENT",
+      "free": [],
+      "offers": [
+        {
+          "quantity": 10,
+          "bonus": null,
+          "tokenUnit": "玫瑰",
+          "priceCny": 1,
+          "bonusInclusion": "UNKNOWN"
+        },
+        {
+          "quantity": 60,
+          "bonus": null,
+          "tokenUnit": "玫瑰",
+          "priceCny": 6,
+          "bonusInclusion": "UNKNOWN"
+        },
+        {
+          "quantity": 300,
+          "bonus": null,
+          "tokenUnit": "玫瑰",
+          "priceCny": 30,
+          "bonusInclusion": "UNKNOWN"
+        },
+        {
+          "quantity": 1080,
+          "bonus": null,
+          "tokenUnit": "玫瑰",
+          "priceCny": 108,
+          "bonusInclusion": "UNKNOWN"
+        },
+        {
+          "quantity": 2880,
+          "bonus": null,
+          "tokenUnit": "玫瑰",
+          "priceCny": 288,
+          "bonusInclusion": "UNKNOWN"
+        },
+        {
+          "quantity": 5000,
+          "bonus": null,
+          "tokenUnit": "玫瑰",
+          "priceCny": 500,
+          "bonusInclusion": "UNKNOWN"
+        }
+      ],
+      "balance": {
+        "value": 0,
+        "unit": "玫瑰",
+        "origin": "UNKNOWN"
+      },
+      "discounts": [
+        0.99
+      ]
+    },
+    {
+      "id": "S6",
+      "source": "DIRECT_READ_OCR",
+      "checks": {
+        "quality": true,
+        "prices": true,
+        "free": true,
+        "discount": true,
+        "balance": true,
+        "offers": true,
+        "productGate": true,
+        "noPrivate": true,
+        "unknownPayment": true
+      },
+      "pass": true,
+      "v0Price": [
+        1,
+        28,
+        98
+      ],
+      "v1Price": [
+        1,
+        28,
+        98
+      ],
+      "v0Quality": "PARTIAL_PRICE_ONLY",
+      "v1Quality": "PARTIAL_UI",
+      "decision": "REVIEW_MARKETING",
+      "free": [],
+      "offers": [],
+      "balance": null,
+      "discounts": []
+    },
+    {
+      "id": "S7",
+      "source": "INDEX_OCR",
+      "checks": {
+        "quality": true,
+        "prices": true,
+        "free": true,
+        "discount": true,
+        "balance": true,
+        "offers": true,
+        "productGate": true,
+        "noPrivate": true,
+        "unknownPayment": true
+      },
+      "pass": true,
+      "v0Price": [],
+      "v1Price": [],
+      "v0Quality": "INSUFFICIENT_PRICE_CONTEXT",
+      "v1Quality": "PARTIAL_UI",
+      "decision": "REVIEW_PRODUCT_COST",
+      "free": [
+        {
+          "description": "免费领钻石，条件未验证",
+          "verifiedUsable": false
+        }
+      ],
+      "offers": [],
+      "balance": null,
+      "discounts": []
+    },
+    {
+      "id": "S8",
+      "source": "INDEX_OCR",
+      "checks": {
+        "quality": true,
+        "prices": true,
+        "free": true,
+        "discount": true,
+        "balance": true,
+        "offers": true,
+        "productGate": true,
+        "noPrivate": true,
+        "unknownPayment": true
+      },
+      "pass": true,
+      "v0Price": [],
+      "v1Price": [
+        1,
+        8,
+        28,
+        98,
+        50,
+        198,
+        598,
+        1098,
+        2998
+      ],
+      "v0Quality": "INSUFFICIENT_PRICE_CONTEXT",
+      "v1Quality": "PARTIAL_UI",
+      "decision": "INSUFFICIENT",
+      "free": [],
+      "offers": [
+        {
+          "quantity": 20,
+          "bonus": null,
+          "tokenUnit": "钻石",
+          "priceCny": 1,
+          "bonusInclusion": "UNKNOWN"
+        },
+        {
+          "quantity": 100,
+          "bonus": 20,
+          "tokenUnit": "钻石",
+          "priceCny": 8,
+          "bonusInclusion": "UNKNOWN"
+        },
+        {
+          "quantity": 350,
+          "bonus": 70,
+          "tokenUnit": "钻石",
+          "priceCny": 28,
+          "bonusInclusion": "UNKNOWN"
+        },
+        {
+          "quantity": 1380,
+          "bonus": 150,
+          "tokenUnit": "钻石",
+          "priceCny": 98,
+          "bonusInclusion": "UNKNOWN"
+        },
+        {
+          "quantity": 650,
+          "bonus": null,
+          "tokenUnit": "钻石",
+          "priceCny": 50,
+          "bonusInclusion": "UNKNOWN"
+        },
+        {
+          "quantity": 3000,
+          "bonus": null,
+          "tokenUnit": "钻石",
+          "priceCny": 198,
+          "bonusInclusion": "UNKNOWN"
+        },
+        {
+          "quantity": 9000,
+          "bonus": null,
+          "tokenUnit": "钻石",
+          "priceCny": 598,
+          "bonusInclusion": "UNKNOWN"
+        },
+        {
+          "quantity": 16800,
+          "bonus": null,
+          "tokenUnit": "钻石",
+          "priceCny": 1098,
+          "bonusInclusion": "UNKNOWN"
+        },
+        {
+          "quantity": 46000,
+          "bonus": null,
+          "tokenUnit": "钻石",
+          "priceCny": 2998,
+          "bonusInclusion": "UNKNOWN"
+        }
+      ],
+      "balance": {
+        "value": 24,
+        "unit": "钻石",
+        "origin": "UNKNOWN"
+      },
+      "discounts": []
+    },
+    {
+      "id": "S8-RAW",
+      "source": "DIRECT_READ_GARBLED_REDACTED",
+      "checks": {
+        "quality": true,
+        "prices": true,
+        "free": true,
+        "discount": true,
+        "balance": true,
+        "offers": true,
+        "productGate": true,
+        "noPrivate": true,
+        "unknownPayment": true
+      },
+      "pass": true,
+      "v0Price": [],
+      "v1Price": [],
+      "v0Quality": "INSUFFICIENT_PRICE_CONTEXT",
+      "v1Quality": "INSUFFICIENT_CONTEXT",
+      "decision": "INSUFFICIENT",
+      "free": [],
+      "offers": [],
+      "balance": null,
+      "discounts": []
+    }
+  ],
+  "structuredChecks": {
+    "threadIsolation": true,
+    "nominalOnly": true,
+    "y2NoTariff": true,
+    "m1NoFreeMutual": true,
+    "m2NoTariff": true,
+    "reportedSeparate": true,
+    "allUnknown": true,
+    "balanceSeparate": true
+  },
+  "structuredResult": {
+    "decision": "KEEP_THREADS_SEPARATE",
+    "clearance": false,
+    "threads": [
+      {
+        "thread": "Y1",
+        "roles": [
+          "UI",
+          "UI",
+          "UI",
+          "UI"
+        ],
+        "decision": "REVIEW_PRODUCT_COST",
+        "uiGate": true,
+        "privateGate": false,
+        "marketing": false,
+        "quotes": [
+          {
+            "kind": "TOKEN_TARIFF",
+            "value": 6,
+            "unit": "ROSE",
+            "source": "HISTORICAL_PHOTO_EXTRACT",
+            "readable": true
+          },
+          {
+            "kind": "PRICE",
+            "value": 1,
+            "unit": "CNY",
+            "source": "HISTORICAL_PHOTO_EXTRACT",
+            "readable": true
+          },
+          {
+            "kind": "BALANCE",
+            "value": 0,
+            "unit": "ROSE",
+            "source": "HISTORICAL_PHOTO_EXTRACT",
+            "readable": true
+          }
+        ],
+        "freeOptions": [
+          {
+            "description": "互关后免费（显示）",
+            "verifiedUsable": false
+          },
+          {
+            "description": "其他免费用户（显示）",
+            "verifiedUsable": false
+          }
+        ],
+        "derived": [
+          {
+            "order": "nominal_quote_basis_Y1",
+            "cnyPerUnit": 0.6,
+            "per": "MESSAGE",
+            "nominalOnly": true
+          }
+        ],
+        "merchant": "UNKNOWN",
+        "actualPayment": "UNKNOWN",
+        "refund": "UNKNOWN",
+        "beneficiary": "UNKNOWN",
+        "clearance": false
+      },
+      {
+        "thread": "Y2",
+        "roles": [
+          "UI"
+        ],
+        "decision": "REVIEW_MARKETING",
+        "uiGate": false,
+        "privateGate": false,
+        "marketing": true,
+        "quotes": [
+          {
+            "kind": "PRICE",
+            "value": 1,
+            "unit": "CNY",
+            "source": "HISTORICAL_PHOTO_EXTRACT",
+            "readable": true
+          }
+        ],
+        "freeOptions": [
+          {
+            "description": "免费体验4.5分钟（显示）",
+            "verifiedUsable": false
+          }
+        ],
+        "derived": [],
+        "merchant": "UNKNOWN",
+        "actualPayment": "UNKNOWN",
+        "refund": "UNKNOWN",
+        "beneficiary": "UNKNOWN",
+        "clearance": false
+      },
+      {
+        "thread": "M1",
+        "roles": [
+          "UI"
+        ],
+        "decision": "REVIEW_PRODUCT_COST",
+        "uiGate": true,
+        "privateGate": false,
+        "marketing": true,
+        "quotes": [],
+        "freeOptions": [
+          {
+            "description": "免费领钻石（条件未知）",
+            "verifiedUsable": false
+          }
+        ],
+        "derived": [],
+        "merchant": "UNKNOWN",
+        "actualPayment": "UNKNOWN",
+        "refund": "UNKNOWN",
+        "beneficiary": "UNKNOWN",
+        "clearance": false
+      },
+      {
+        "thread": "M2",
+        "roles": [
+          "UI",
+          "UI"
+        ],
+        "decision": "REVIEW_MARKETING",
+        "uiGate": false,
+        "privateGate": false,
+        "marketing": true,
+        "quotes": [
+          {
+            "kind": "PRICE",
+            "value": 1,
+            "unit": "CNY",
+            "source": "HISTORICAL_PHOTO_EXTRACT",
+            "readable": true
+          },
+          {
+            "kind": "BALANCE",
+            "value": 24,
+            "unit": "DIAMOND",
+            "source": "HISTORICAL_PHOTO_EXTRACT",
+            "readable": true
+          }
+        ],
+        "freeOptions": [],
+        "derived": [],
+        "merchant": "UNKNOWN",
+        "actualPayment": "UNKNOWN",
+        "refund": "UNKNOWN",
+        "beneficiary": "UNKNOWN",
+        "clearance": false
+      },
+      {
+        "thread": "T1",
+        "roles": [
+          "UNKNOWN"
+        ],
+        "decision": "INSUFFICIENT",
+        "uiGate": false,
+        "privateGate": false,
+        "marketing": false,
+        "quotes": [
+          {
+            "kind": "MENTION",
+            "value": 298,
+            "unit": "UNKNOWN",
+            "source": "ASR_UNATTRIBUTED",
+            "readable": true
+          }
+        ],
+        "freeOptions": [],
+        "derived": [],
+        "merchant": "UNKNOWN",
+        "actualPayment": "UNKNOWN",
+        "refund": "UNKNOWN",
+        "beneficiary": "UNKNOWN",
+        "clearance": false
+      },
+      {
+        "thread": "T2",
+        "roles": [
+          "UNKNOWN"
+        ],
+        "decision": "INSUFFICIENT",
+        "uiGate": false,
+        "privateGate": false,
+        "marketing": false,
+        "quotes": [
+          {
+            "kind": "USER_REPORTED_PRICE",
+            "value": 2,
+            "unit": "CNY",
+            "source": "USER_REPORT",
+            "readable": true
+          }
+        ],
+        "freeOptions": [],
+        "derived": [],
+        "merchant": "UNKNOWN",
+        "actualPayment": "UNKNOWN",
+        "refund": "UNKNOWN",
+        "beneficiary": "UNKNOWN",
+        "clearance": false
+      }
+    ]
+  },
+  "ocrPass": 7,
+  "ocrTotal": 7,
+  "structuredPass": 8,
+  "structuredTotal": 8,
+  "limitations": "development regressions on reused real-source extracts; v1 tuned after inspecting v0 limitations; no independent automated real-chat/visual OCR benchmark, index not pixel OCR",
+  "comparison": {
+    "v0_price_fields": 4,
+    "v1_price_fields": 19,
+    "scope": "same inspected developer samples; counts are price fields, not independent transactions"
+  }
+}
