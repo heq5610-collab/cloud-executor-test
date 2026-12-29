@@ -1,0 +1,138 @@
+{
+  "scope": "manual interpretation of already visible user-supplied captures, plus one separately labeled firsthand report; no pixels, avatars, names, IDs, location or payment proof persisted; no original screenshot bytes; not ground truth of fraud or a statistical test",
+  "observations": [
+    {
+      "id": "R1",
+      "desc": "Visible screenshot: application displays per-message virtual-currency cost and free alternatives; no payment transaction confirmed. Same capture also reports insufficient coupon.",
+      "records": [
+        {
+          "id": "1",
+          "kind": "price",
+          "speaker": "platform",
+          "source": "screenshot_observation",
+          "phase": "pre_payment",
+          "session": "a",
+          "publicService": true,
+          "disclosed": true,
+          "freeAlternative": true,
+          "virtualUnit": "rose",
+          "unitsPerMessage": 6
+        },
+        {
+          "id": "2",
+          "kind": "balance",
+          "speaker": "platform",
+          "source": "screenshot_observation",
+          "phase": "pre_payment",
+          "session": "a"
+        }
+      ],
+      "expected": "REVIEW",
+      "target": "a",
+      "scope": "pre_payment"
+    },
+    {
+      "id": "R2",
+      "desc": "Visible screenshot: first recharge offer with a countdown; payment options only; not proof of a merchant or completed transfer.",
+      "records": [
+        {
+          "id": "1",
+          "kind": "promotion",
+          "speaker": "platform",
+          "source": "screenshot_observation",
+          "phase": "pre_payment",
+          "session": "a",
+          "amountFen": 100,
+          "countdown": true
+        }
+      ],
+      "expected": "REVIEW",
+      "target": "a",
+      "scope": "pre_payment"
+    },
+    {
+      "id": "R3",
+      "desc": "Visible screenshot: platform offers free virtual units as well as recharge after quota exhaustion.",
+      "records": [
+        {
+          "id": "1",
+          "kind": "balance",
+          "speaker": "platform",
+          "source": "screenshot_observation",
+          "phase": "pre_payment",
+          "session": "a",
+          "freeAlternative": true
+        },
+        {
+          "id": "2",
+          "kind": "promotion",
+          "speaker": "platform",
+          "source": "screenshot_observation",
+          "phase": "pre_payment",
+          "session": "a"
+        }
+      ],
+      "expected": "REVIEW",
+      "target": "a",
+      "scope": "pre_payment"
+    },
+    {
+      "id": "R4",
+      "desc": "Visible screenshot: counterparty invites a companion relationship and suggests contact after companion status; precise fee not shown in this capture. UI templates not attributed to a human operator.",
+      "records": [
+        {
+          "id": "1",
+          "kind": "personal_condition",
+          "speaker": "counterparty",
+          "source": "screenshot_observation",
+          "phase": "pre_payment",
+          "session": "a",
+          "benefit": "private_contact",
+          "conditionExplicit": true,
+          "paymentRequired": "UNKNOWN"
+        }
+      ],
+      "expected": "REVIEW",
+      "target": "a",
+      "scope": "pre_payment"
+    },
+    {
+      "id": "R5",
+      "desc": "Separate firsthand user report links a small fee to companion status and photo/chat access. Not verified by receipt or a single continuous capture.",
+      "records": [
+        {
+          "id": "1",
+          "kind": "personal_condition",
+          "speaker": "user",
+          "source": "user_report",
+          "phase": "pre_payment",
+          "session": "a",
+          "benefit": "personal_photo",
+          "conditionExplicit": true,
+          "paymentRequired": true,
+          "amountFen": 200
+        }
+      ],
+      "expected": "PAUSE",
+      "target": "a",
+      "scope": "pre_payment"
+    },
+    {
+      "id": "R6",
+      "desc": "Visible screenshot: insufficient balance recharge dialogue; obscures chat, no verified causal link to a personal benefit.",
+      "records": [
+        {
+          "id": "1",
+          "kind": "balance",
+          "speaker": "platform",
+          "source": "screenshot_observation",
+          "phase": "pre_payment",
+          "session": "a"
+        }
+      ],
+      "expected": "REVIEW",
+      "target": "a",
+      "scope": "pre_payment"
+    }
+  ]
+}
