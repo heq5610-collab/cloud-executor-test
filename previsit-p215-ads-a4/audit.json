@@ -1,0 +1,166 @@
+{
+  "study": "P21.5 ADS-A4",
+  "status": "PARTIAL",
+  "date": "2026-12-29",
+  "parent": "6acf7b381fe476b89d71e27a54b7743211353a67",
+  "sequence": {
+    "lock": "aa180bf725c9a1a3808da4b938d3bc393ce9b885",
+    "variant": "16667ca26cff024be3c92fdb0b606def433c8dfb",
+    "prediction": "67f97b18dd32826accb8915ecaca9c7bbfe94f59",
+    "reveal": "cf6d0a99100d366873f61ac8ca431952587caea0",
+    "correction": "779403d6efa61742a3fa3418199d298c2896017f",
+    "supplementLock": "71fad0ee42291d988be92e2603a36a37a3ccb049",
+    "supplementPrediction": "bb32f3a64ea18ca1a2b5d76837bc26b420be4d07",
+    "supplementReveal": "36f9f5035954d5a97c5179925c9b27430390c9bb"
+  },
+  "predictionHashes": [
+    "5dd4f3e0bae2e750f15a17f3243190a48a8d3743fd58418e59783622bf1a4254",
+    "6ed419efdf67a89ab36c8ee0dff4e53a24cc065ca3bec9fe5a4d14e521079c6e"
+  ],
+  "answerHashes": [
+    "7ad5511268af87b12e68b2d07c5e1469f760e2951dbb600f02563a0de6219e62",
+    "6fe1d320c33697163169613b20d29615a0b5416a91dddd7acd57cf2bf2f1d1e0"
+  ],
+  "independence": "独立助手选图及目视标注并提交答案承诺，主审先冻结程序再取字节，预测固定后揭盲，独立回读并复算。均在同一平台协作，非外部第三方鉴定。内容时间顺序可按Git父链核验。",
+  "review": "主审在预测提交后目视核对6图。第一组仅有4+2+7处符合口径。第二组每张1处。金额是图上的显示位置，不能当作交易事件。",
+  "correction": "仅首组整图错项9个作训练，含分区有冲突的0.00。按标注框截取连通组件，52个数字/符号原型，不上传原图。没有用首组给修正版报新成绩。",
+  "first": {
+    "legacy": "Decimal13",
+    "candidate": "A4 first",
+    "counts": [
+      [
+        "legacy",
+        "full",
+        {
+          "targets": 13,
+          "raw": 11,
+          "unique": 11,
+          "located": 10,
+          "magnitude": 0,
+          "exact": 0,
+          "missed": 13,
+          "unmatched": 11
+        }
+      ],
+      [
+        "legacy",
+        "bands",
+        {
+          "targets": 13,
+          "raw": 16,
+          "unique": 12,
+          "located": 10,
+          "magnitude": 1,
+          "exact": 1,
+          "missed": 12,
+          "unmatched": 11
+        }
+      ],
+      [
+        "candidate",
+        "full",
+        {
+          "targets": 13,
+          "raw": 10,
+          "unique": 10,
+          "located": 9,
+          "magnitude": 4,
+          "exact": 4,
+          "missed": 9,
+          "unmatched": 6
+        }
+      ],
+      [
+        "candidate",
+        "bands",
+        {
+          "targets": 13,
+          "raw": 16,
+          "unique": 11,
+          "located": 9,
+          "magnitude": 5,
+          "exact": 5,
+          "missed": 8,
+          "unmatched": 6
+        }
+      ]
+    ],
+    "confirmedGains": 0,
+    "comment": "分区比整图多一个精确命中，但另一区同一位置同时出现80.00。9个无冲突且两路同读的整图候选里仅4个精确匹配。confirmedGains仅指可采信的分区独有增益。"
+  },
+  "second": {
+    "legacy": "A4 first",
+    "candidate": "A4 correction",
+    "counts": [
+      [
+        "legacy",
+        "full",
+        {
+          "targets": 3,
+          "raw": 2,
+          "unique": 2,
+          "located": 2,
+          "magnitude": 0,
+          "exact": 0,
+          "missed": 3,
+          "unmatched": 2
+        }
+      ],
+      [
+        "legacy",
+        "bands",
+        {
+          "targets": 3,
+          "raw": 4,
+          "unique": 2,
+          "located": 2,
+          "magnitude": 0,
+          "exact": 0,
+          "missed": 3,
+          "unmatched": 2
+        }
+      ],
+      [
+        "candidate",
+        "full",
+        {
+          "targets": 3,
+          "raw": 1,
+          "unique": 1,
+          "located": 1,
+          "magnitude": 1,
+          "exact": 1,
+          "missed": 2,
+          "unmatched": 0
+        }
+      ],
+      [
+        "candidate",
+        "bands",
+        {
+          "targets": 3,
+          "raw": 2,
+          "unique": 1,
+          "located": 1,
+          "magnitude": 1,
+          "exact": 1,
+          "missed": 2,
+          "unmatched": 0
+        }
+      ]
+    ],
+    "note": "地区界面用来查金额字符串能否读对，不验证算法是否识别币种。两图版式相似。"
+  },
+  "restrictions": {
+    "privatePixels": 0,
+    "phoneHardware": false,
+    "negativeReferences": 0,
+    "integerEvidence": "out of scope",
+    "firstPaymentLatency": null,
+    "paymentAmountsEnabled": false,
+    "productionChanges": false,
+    "thirdPartyTesting": false,
+    "grandTotal": "DO_NOT_POOL"
+  },
+  "evidence": "不将检索摘要误作直接原文，来源命中与证实订单分别计数。未发出举报或联系他人。"
+}

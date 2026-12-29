@@ -1,0 +1,183 @@
+{
+  "scope": "2026-12-29. 只做增量对照和证据边界修正。未将同名产品合并。",
+  "dedup": {
+    "agentScope": "独立复核报告覆盖37个相关研究目录中的56份材料，不代表全量网帖。主审另有针对性回读。",
+    "corrected": [
+      {
+        "id": "H1",
+        "from": "../previsit-p21r4-sweet-identity/REPORT.md",
+        "item": "360条目4686211的开发者差别已见于P21.4，不重复计新。两个更新时间均非企业变更日。"
+      },
+      {
+        "id": "D18",
+        "from": "../previsit-p215/evidence.json",
+        "item": "12月18日列表标题含创盛、投诉对象为甜丸，未编号无金额。旧线索。创盛与初恋星球以及许可也已在案。",
+        "url": "https://zj.tousu.sina.com.cn/?wm=3292_9010"
+      },
+      {
+        "id": "H2",
+        "from": "../previsit-p215-ads-a2/licensing.json",
+        "item": "A2待核时讯，早期P21.5已收录，现回到省通信管理局原文核对第124行企业名及许可证号。状态为历史公示已核。"
+      }
+    ]
+  },
+  "licenses": [
+    {
+      "name": "宿迁齐悦网络科技有限公司",
+      "date": "2025-05-26",
+      "number": "苏B2-20240410",
+      "url": "https://jsca.miit.gov.cn/ztzl/xzzfhxzcfdxyxxgs/shgs/xzxkgs/art/2025/art_2001839cc58445598e494e05452eeb35.html",
+      "check": "A2_RETAINED"
+    },
+    {
+      "name": "宿迁泽迈科技有限公司",
+      "date": "2026-07-01",
+      "number": "苏B2-20261720",
+      "url": "https://jsca.miit.gov.cn/ztzl/xzzfhxzcfdxyxxgs/shgs/xzxkgs/art/2026/art_98e8945d02f24df1900e6969e0bdbf27.html",
+      "check": "A2_RETAINED"
+    },
+    {
+      "name": "宿迁创盛网络科技有限公司",
+      "date": "2025-04-10",
+      "number": "苏B2-20250390",
+      "url": "https://jsca.miit.gov.cn/ztzl/xzzfhxzcfdxyxxgs/shgs/xzxkgs/art/2025/art_020afbf2a3e34af48e4df12c6b8c184f.html",
+      "check": "P215_RETAINED"
+    },
+    {
+      "name": "宿迁时讯网络科技有限公司",
+      "date": "2026-07-01",
+      "number": "苏B2-20251534",
+      "url": "https://jsca.miit.gov.cn/ztzl/xzzfhxzcfdxyxxgs/shgs/xzxkgs/art/2026/art_eaf5d52eff464dfc94a74f5c3d3cd67f.html",
+      "check": "A2_PENDING_CORRECTED_2026_BATCH4_ITEM124"
+    },
+    {
+      "name": "源飞网络科技（广州）有限公司",
+      "date": null,
+      "url": null,
+      "number": null,
+      "check": "UNKNOWN"
+    }
+  ],
+  "licenseScope": "江苏省通信管理局公示中信息服务业务记录，非APP备案或当前监管状态。未找到同标准的源飞许可原文，不据此认定无证。",
+  "distributions": [
+    {
+      "product": "甜丸",
+      "store": "360",
+      "storeId": "4686211",
+      "url": "https://m.app.so.com/detail/index?id=4686211",
+      "version": "2.9.8",
+      "displayedUpdate": "2026-10-26 18:33:13",
+      "developer": "源飞网络科技（广州）有限公司",
+      "kind": "SEARCH_INDEX",
+      "excerptSHA256": "baa8444cc7f0be8f0e33eae6c332f0266057c4eff4892b6719de4cf30b2fecc1",
+      "increment": "ALREADY_RECORDED"
+    },
+    {
+      "product": "甜丸",
+      "store": "360",
+      "storeId": "4686211",
+      "url": "https://m.app.so.com/detail/index?id=4686211",
+      "version": "3.0.2",
+      "displayedUpdate": "2026-11-30 16:56:11",
+      "developer": "宿迁泽迈科技有限公司",
+      "kind": "DIRECT",
+      "excerptSHA256": "baa8444cc7f0be8f0e33eae6c332f0266057c4eff4892b6719de4cf30b2fecc1",
+      "increment": "ALREADY_RECORDED"
+    },
+    {
+      "product": "甜丸",
+      "store": "小米",
+      "storeId": "1620019",
+      "url": "https://app.mi.com/details?id=com.shihao.sweet",
+      "version": "2.9.5",
+      "displayedUpdate": "2026-09-22",
+      "developer": "源飞网络科技（广州）有限公司",
+      "kind": "SEARCH_INDEX",
+      "excerptSHA256": "baa8444cc7f0be8f0e33eae6c332f0266057c4eff4892b6719de4cf30b2fecc1",
+      "increment": "HISTORICAL_TEXT_PAIR_ONLY"
+    },
+    {
+      "product": "初恋星球",
+      "store": "小米",
+      "storeId": "1709050",
+      "url": "https://app.mi.com/details?id=com.chuangsheng.tianu",
+      "version": "1.8.5",
+      "displayedUpdate": "2026-09-23",
+      "developer": "宿迁创盛网络科技有限公司",
+      "kind": "SEARCH_INDEX",
+      "excerptSHA256": "baa8444cc7f0be8f0e33eae6c332f0266057c4eff4892b6719de4cf30b2fecc1",
+      "increment": "HISTORICAL_TEXT_PAIR_ONLY"
+    }
+  ],
+  "excerptMethod": "各商店的检索文字中选取最后一个温暖交友标题起连续八行，去外侧空白及检索行号，按原顺序 LF 拼接，末尾无换行。摘要不是整页摘要。与原 A3 小米两份简介的 description8SHA 比对。",
+  "pair": "补齐初恋星球旧索引日期，并与甜丸旧索引建立同一段文案的关系。不同商店编号互不替代。检索快照不能确认该日期实际在架或首次使用日期。",
+  "newClues": [
+    {
+      "id": "CL-1228",
+      "classification": "ONE_UNLOCATED_COMPLAINT_INDEX",
+      "product": "初恋星球",
+      "date": "2026-12-28",
+      "reported": "投诉人自述多次充米豆，希望换来陪聊和交往，要求退款。",
+      "amountsCNY": [
+        98,
+        58,
+        30,
+        9
+      ],
+      "claimedTotalCNY": 195,
+      "duplicateIndexHits": 2,
+      "identicalSummaries": 1,
+      "query": "site:tousu.sina.com.cn \"初恋星球\" \"米豆\" 充值 195",
+      "locator": "动态混排列表索引，直开不同详情页未取得该条记录。不得取混排页面编号作为投诉编号。",
+      "complaintId": null,
+      "receipt": null,
+      "merchant": null,
+      "refund": null,
+      "addToTianwanCases": false,
+      "addToLoss": false
+    },
+    {
+      "id": "CL-1202",
+      "classification": "SAME_NAME_VIDEO_INDEX_ONLY",
+      "dateTimeAsListed": "2026-12-02 12:48",
+      "product": "初恋星球",
+      "url": "https://www.douyin.com/video/7714564082568809779",
+      "videoId": "7714564082568809779",
+      "query": "\"初恋星球\" \"同城\" site:douyin.com 交友",
+      "note": "标题含同城交友语境，直接打开平台视频页未得正文。无广告标记、展示或目标包名证据。",
+      "paid": null,
+      "advertiser": null,
+      "destination": null,
+      "linkToComplaint": null
+    }
+  ],
+  "regulatory": [
+    {
+      "topic": "信息变更时主办者的备案手续",
+      "url": "https://wap.miit.gov.cn/jgsj/xgj/wjfb/art/2023/art_dd783a581c9644a4aee10afa582811db.html"
+    },
+    {
+      "topic": "分发提供者实名核验、更新审核、投诉反馈，第19、20、22条",
+      "url": "https://www.cac.gov.cn/2022-06/14/c_1656821626455324.htm"
+    },
+    {
+      "topic": "算法推荐广告档案及平台举报处置，第15、16条",
+      "url": "https://www.samr.gov.cn/zw/zfxxgk/fdzdgknr/fgs/art/2023/art_d93a579afd45413e8576e4623fab348f.html"
+    }
+  ],
+  "result": {
+    "additionalVerifiedTianwanComplaints": 0,
+    "additionalPaymentVouchers": 0,
+    "matchedTransactions": 0,
+    "actualMerchant": null,
+    "settlement": null,
+    "guildShare": null,
+    "adAgency": null,
+    "adCost": null,
+    "paidAdDisplay": null,
+    "continuedAfterReport": null,
+    "dec28TianwanDouyinPost": null,
+    "commonControl": null,
+    "verifiedRegulatoryDecision": null
+  }
+}

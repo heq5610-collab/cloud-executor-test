@@ -1,0 +1,239 @@
+[
+  {
+    "prior": [
+      {
+        "id": "P1",
+        "fullStatuses": [
+          [
+            "SAME_READING_NOT_VERIFIED"
+          ],
+          [
+            "SAME_READING_NOT_VERIFIED"
+          ],
+          [
+            "CONFLICT"
+          ],
+          [
+            "SAME_READING_NOT_VERIFIED"
+          ]
+        ],
+        "unconfirmedBandHits": 1,
+        "anyConflict": true,
+        "amount": null,
+        "orderId": null,
+        "payee": null,
+        "payment": "UNKNOWN",
+        "refund": "UNKNOWN",
+        "action": "CHECK_ORIGINAL"
+      },
+      {
+        "id": "P2",
+        "fullStatuses": [
+          [
+            "SAME_READING_NOT_VERIFIED"
+          ]
+        ],
+        "unconfirmedBandHits": 0,
+        "anyConflict": false,
+        "amount": null,
+        "orderId": null,
+        "payee": null,
+        "payment": "UNKNOWN",
+        "refund": "UNKNOWN",
+        "action": "CHECK_ORIGINAL"
+      },
+      {
+        "id": "P3",
+        "fullStatuses": [
+          [
+            "SAME_READING_NOT_VERIFIED"
+          ],
+          [
+            "SAME_READING_NOT_VERIFIED"
+          ],
+          [
+            "SAME_READING_NOT_VERIFIED"
+          ],
+          [
+            "SAME_READING_NOT_VERIFIED"
+          ],
+          [
+            "SAME_READING_NOT_VERIFIED"
+          ],
+          [
+            "SAME_READING_NOT_VERIFIED"
+          ]
+        ],
+        "unconfirmedBandHits": 0,
+        "anyConflict": false,
+        "amount": null,
+        "orderId": null,
+        "payee": null,
+        "payment": "UNKNOWN",
+        "refund": "UNKNOWN",
+        "action": "CHECK_ORIGINAL"
+      }
+    ],
+    "revised": [
+      {
+        "id": "P1",
+        "fullStatuses": [
+          [
+            "SAME_READING_NOT_VERIFIED"
+          ],
+          [
+            "SAME_READING_NOT_VERIFIED"
+          ],
+          [
+            "CONFLICT"
+          ],
+          [
+            "SAME_READING_NOT_VERIFIED"
+          ]
+        ],
+        "unconfirmedBandHits": 1,
+        "anyConflict": true,
+        "amount": null,
+        "orderId": null,
+        "payee": null,
+        "payment": "UNKNOWN",
+        "refund": "UNKNOWN",
+        "action": "CHECK_ORIGINAL"
+      },
+      {
+        "id": "P2",
+        "fullStatuses": [
+          [
+            "SAME_READING_NOT_VERIFIED"
+          ],
+          [
+            "SAME_READING_NOT_VERIFIED"
+          ]
+        ],
+        "unconfirmedBandHits": 0,
+        "anyConflict": false,
+        "amount": null,
+        "orderId": null,
+        "payee": null,
+        "payment": "UNKNOWN",
+        "refund": "UNKNOWN",
+        "action": "CHECK_ORIGINAL"
+      },
+      {
+        "id": "P3",
+        "fullStatuses": [
+          [
+            "SAME_READING_NOT_VERIFIED"
+          ],
+          [
+            "SAME_READING_NOT_VERIFIED"
+          ],
+          [
+            "SAME_READING_NOT_VERIFIED"
+          ],
+          [
+            "SAME_READING_NOT_VERIFIED"
+          ]
+        ],
+        "unconfirmedBandHits": 0,
+        "anyConflict": false,
+        "amount": null,
+        "orderId": null,
+        "payee": null,
+        "payment": "UNKNOWN",
+        "refund": "UNKNOWN",
+        "action": "CHECK_ORIGINAL"
+      }
+    ]
+  },
+  {
+    "prior": [
+      {
+        "id": "P4",
+        "fullStatuses": [
+          [
+            "SAME_READING_NOT_VERIFIED"
+          ]
+        ],
+        "unconfirmedBandHits": 0,
+        "anyConflict": false,
+        "amount": null,
+        "orderId": null,
+        "payee": null,
+        "payment": "UNKNOWN",
+        "refund": "UNKNOWN",
+        "action": "CHECK_ORIGINAL"
+      },
+      {
+        "id": "P5",
+        "fullStatuses": [
+          [
+            "SAME_READING_NOT_VERIFIED"
+          ]
+        ],
+        "unconfirmedBandHits": 0,
+        "anyConflict": false,
+        "amount": null,
+        "orderId": null,
+        "payee": null,
+        "payment": "UNKNOWN",
+        "refund": "UNKNOWN",
+        "action": "CHECK_ORIGINAL"
+      },
+      {
+        "id": "P6",
+        "fullStatuses": [],
+        "unconfirmedBandHits": 0,
+        "anyConflict": false,
+        "amount": null,
+        "orderId": null,
+        "payee": null,
+        "payment": "UNKNOWN",
+        "refund": "UNKNOWN",
+        "action": "CHECK_ORIGINAL"
+      }
+    ],
+    "revised": [
+      {
+        "id": "P4",
+        "fullStatuses": [
+          [
+            "SAME_READING_NOT_VERIFIED"
+          ]
+        ],
+        "unconfirmedBandHits": 0,
+        "anyConflict": false,
+        "amount": null,
+        "orderId": null,
+        "payee": null,
+        "payment": "UNKNOWN",
+        "refund": "UNKNOWN",
+        "action": "CHECK_ORIGINAL"
+      },
+      {
+        "id": "P5",
+        "fullStatuses": [],
+        "unconfirmedBandHits": 0,
+        "anyConflict": false,
+        "amount": null,
+        "orderId": null,
+        "payee": null,
+        "payment": "UNKNOWN",
+        "refund": "UNKNOWN",
+        "action": "CHECK_ORIGINAL"
+      },
+      {
+        "id": "P6",
+        "fullStatuses": [],
+        "unconfirmedBandHits": 0,
+        "anyConflict": false,
+        "amount": null,
+        "orderId": null,
+        "payee": null,
+        "payment": "UNKNOWN",
+        "refund": "UNKNOWN",
+        "action": "CHECK_ORIGINAL"
+      }
+    ]
+  }
+]
