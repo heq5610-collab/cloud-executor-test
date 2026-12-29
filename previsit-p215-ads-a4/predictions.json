@@ -1,0 +1,415 @@
+[
+  {
+    "id": "P1",
+    "w": 691,
+    "h": 1000,
+    "legacy": {
+      "full": [
+        {
+          "candidate": "682.65",
+          "x": 172,
+          "y": 624,
+          "kind": "ink"
+        },
+        {
+          "candidate": "317.45",
+          "x": 148,
+          "y": 663,
+          "kind": "ink"
+        },
+        {
+          "candidate": "90.00",
+          "x": 134,
+          "y": 746,
+          "kind": "ink"
+        },
+        {
+          "candidate": "186.10",
+          "x": 353,
+          "y": 927,
+          "kind": "ink"
+        }
+      ],
+      "bands": {
+        "top": [],
+        "center": [
+          {
+            "candidate": "682.65",
+            "x": 172,
+            "y": 624,
+            "kind": "ink"
+          },
+          {
+            "candidate": "317.45",
+            "x": 148,
+            "y": 663,
+            "kind": "ink"
+          },
+          {
+            "candidate": "0.00",
+            "x": 144,
+            "y": 746,
+            "kind": "ink"
+          }
+        ],
+        "bottom": [
+          {
+            "candidate": "682.65",
+            "x": 172,
+            "y": 624,
+            "kind": "ink"
+          },
+          {
+            "candidate": "317.45",
+            "x": 148,
+            "y": 663,
+            "kind": "ink"
+          },
+          {
+            "candidate": "90.00",
+            "x": 134,
+            "y": 746,
+            "kind": "ink"
+          },
+          {
+            "candidate": "186.10",
+            "x": 353,
+            "y": 927,
+            "kind": "ink"
+          }
+        ],
+        "fineTop": [],
+        "fineMid": [
+          {
+            "candidate": "682.65",
+            "x": 172,
+            "y": 624,
+            "kind": "ink"
+          },
+          {
+            "candidate": "317.45",
+            "x": 148,
+            "y": 663,
+            "kind": "ink"
+          }
+        ]
+      }
+    },
+    "candidate": {
+      "full": [
+        {
+          "candidate": "682.55",
+          "x": 172,
+          "y": 624,
+          "kind": "ink"
+        },
+        {
+          "candidate": "8317.05",
+          "x": 133,
+          "y": 663,
+          "kind": "ink"
+        },
+        {
+          "candidate": "80.00",
+          "x": 134,
+          "y": 746,
+          "kind": "ink"
+        },
+        {
+          "candidate": "2106.19",
+          "x": 338,
+          "y": 926,
+          "kind": "ink"
+        }
+      ],
+      "bands": {
+        "top": [],
+        "center": [
+          {
+            "candidate": "682.55",
+            "x": 172,
+            "y": 624,
+            "kind": "ink"
+          },
+          {
+            "candidate": "8317.05",
+            "x": 133,
+            "y": 663,
+            "kind": "ink"
+          },
+          {
+            "candidate": "0.00",
+            "x": 144,
+            "y": 746,
+            "kind": "ink"
+          }
+        ],
+        "bottom": [
+          {
+            "candidate": "682.55",
+            "x": 172,
+            "y": 624,
+            "kind": "ink"
+          },
+          {
+            "candidate": "8317.05",
+            "x": 133,
+            "y": 663,
+            "kind": "ink"
+          },
+          {
+            "candidate": "80.00",
+            "x": 134,
+            "y": 746,
+            "kind": "ink"
+          },
+          {
+            "candidate": "2106.19",
+            "x": 338,
+            "y": 926,
+            "kind": "ink"
+          }
+        ],
+        "fineTop": [],
+        "fineMid": [
+          {
+            "candidate": "682.55",
+            "x": 172,
+            "y": 624,
+            "kind": "ink"
+          },
+          {
+            "candidate": "8317.05",
+            "x": 133,
+            "y": 663,
+            "kind": "ink"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "P2",
+    "w": 485,
+    "h": 1000,
+    "legacy": {
+      "full": [
+        {
+          "candidate": "182.40",
+          "x": 367,
+          "y": 420,
+          "kind": "ink"
+        }
+      ],
+      "bands": {
+        "top": [],
+        "center": [
+          {
+            "candidate": "182.40",
+            "x": 367,
+            "y": 420,
+            "kind": "ink"
+          }
+        ],
+        "bottom": [],
+        "fineTop": [],
+        "fineMid": []
+      }
+    },
+    "candidate": {
+      "full": [
+        {
+          "candidate": "82.00",
+          "x": 170,
+          "y": 161,
+          "kind": "ink"
+        },
+        {
+          "candidate": "82.40",
+          "x": 379,
+          "y": 420,
+          "kind": "ink"
+        }
+      ],
+      "bands": {
+        "top": [
+          {
+            "candidate": "82.00",
+            "x": 170,
+            "y": 161,
+            "kind": "ink"
+          }
+        ],
+        "center": [
+          {
+            "candidate": "82.40",
+            "x": 379,
+            "y": 420,
+            "kind": "ink"
+          }
+        ],
+        "bottom": [],
+        "fineTop": [
+          {
+            "candidate": "82.00",
+            "x": 170,
+            "y": 161,
+            "kind": "ink"
+          }
+        ],
+        "fineMid": []
+      }
+    }
+  },
+  {
+    "id": "P3",
+    "w": 485,
+    "h": 1000,
+    "legacy": {
+      "full": [
+        {
+          "candidate": "0000.08",
+          "x": 65,
+          "y": 447,
+          "kind": "ink"
+        },
+        {
+          "candidate": "0790.82",
+          "x": 244,
+          "y": 447,
+          "kind": "ink"
+        },
+        {
+          "candidate": "130.22",
+          "x": 333,
+          "y": 524,
+          "kind": "ink"
+        },
+        {
+          "candidate": "189.92",
+          "x": 347,
+          "y": 798,
+          "kind": "ink"
+        },
+        {
+          "candidate": "109.02",
+          "x": 347,
+          "y": 871,
+          "kind": "ink"
+        },
+        {
+          "candidate": "199.92",
+          "x": 347,
+          "y": 945,
+          "kind": "ink"
+        }
+      ],
+      "bands": {
+        "top": [],
+        "center": [
+          {
+            "candidate": "0000.08",
+            "x": 65,
+            "y": 447,
+            "kind": "ink"
+          },
+          {
+            "candidate": "0790.82",
+            "x": 244,
+            "y": 447,
+            "kind": "ink"
+          },
+          {
+            "candidate": "130.22",
+            "x": 333,
+            "y": 524,
+            "kind": "ink"
+          }
+        ],
+        "bottom": [
+          {
+            "candidate": "189.92",
+            "x": 347,
+            "y": 798,
+            "kind": "ink"
+          },
+          {
+            "candidate": "109.02",
+            "x": 347,
+            "y": 871,
+            "kind": "ink"
+          },
+          {
+            "candidate": "199.92",
+            "x": 347,
+            "y": 945,
+            "kind": "ink"
+          }
+        ],
+        "fineTop": [],
+        "fineMid": []
+      }
+    },
+    "candidate": {
+      "full": [
+        {
+          "candidate": "99.92",
+          "x": 343,
+          "y": 524,
+          "kind": "ink"
+        },
+        {
+          "candidate": "99.92",
+          "x": 357,
+          "y": 798,
+          "kind": "ink"
+        },
+        {
+          "candidate": "99.92",
+          "x": 357,
+          "y": 871,
+          "kind": "ink"
+        },
+        {
+          "candidate": "899.92",
+          "x": 347,
+          "y": 944,
+          "kind": "ink"
+        }
+      ],
+      "bands": {
+        "top": [],
+        "center": [
+          {
+            "candidate": "99.92",
+            "x": 343,
+            "y": 524,
+            "kind": "ink"
+          }
+        ],
+        "bottom": [
+          {
+            "candidate": "99.92",
+            "x": 357,
+            "y": 798,
+            "kind": "ink"
+          },
+          {
+            "candidate": "99.92",
+            "x": 357,
+            "y": 871,
+            "kind": "ink"
+          },
+          {
+            "candidate": "899.92",
+            "x": 347,
+            "y": 944,
+            "kind": "ink"
+          }
+        ],
+        "fineTop": [],
+        "fineMid": []
+      }
+    }
+  }
+]
