@@ -1,0 +1,59 @@
+{
+  "date": "2026-12-29",
+  "scope": "P21.5 R11.3。仅更新证据强度，不重新计数。",
+  "previous": "../previsit-p215-mobile-r10/evidence.json",
+  "newVerifiedTickets": 0,
+  "newVerifiedReceipts": 0,
+  "case30DayTotalUpdated": false,
+  "records": [
+    {
+      "key": "historical-alipay-index",
+      "url": "https://tousu.sina.cn/complaint/union_index?keyword=%E9%80%80%E6%AC%BE&sn=17401908114&type=1",
+      "level": "SEARCH_EXCERPT_CONSUMER_ACCOUNT",
+      "date": "2026-10-04",
+      "timeClaim": "02:31",
+      "amountClaimFen": 900,
+      "itemClaim": "米豆",
+      "channelClaim": "支付宝",
+      "titleName": "宿迁齐悦科技有限公司",
+      "textOperatorClaim": "宿迁齐悦网络科技有限公司",
+      "appClaim": "甜丸／甜甜派对",
+      "ticket": null,
+      "deduplication": "同一聚合页多条索引摘要合并为一条线索，未独立取得单案。链接 sn 不作为投诉号。不并入旧 66 元记录或近 30 天样本。",
+      "limitation": "标题和摘要企业名有差异。主体为投诉人描述，未见账单商户栏。摘要虽提支付凭证，未取得可核验图或交易对应关系。",
+      "independentReview": "两位检索者都指向同一聚合页，仅一处来源。"
+    },
+    {
+      "key": "public-news-separation",
+      "url": "https://www.sohu.com/a/996476044_121347613",
+      "level": "PRESS_REPORT_AND_INTERVIEW",
+      "date": "2026-03-14",
+      "source": "新黄河，搜狐转载",
+      "textOperator": "报道在叙述2月案例时写宿迁时讯网络科技有限公司主办甜丸。",
+      "claim": "受访者称月老引导从低价礼物不断加码，累计充值送礼超过2400元，取得联系后互动减少，平台曾拒绝退款。金额非精确值，不入实付合计。",
+      "limitation": "文章介绍行业代理的分级奖励，未提供可归属甜丸的比例或分账结算。不能推断主体变更时间、共同经营、受雇关系或到账。"
+    }
+  ],
+  "verified": {
+    "paymentOrder": null,
+    "paidFen": null,
+    "payeeLegalName": null,
+    "subMerchant": null,
+    "acquiringInstitution": null,
+    "actualSettlement": null,
+    "giftRevenue": null,
+    "hostPayout": null,
+    "matchmakerPayout": null,
+    "guildPayout": null,
+    "refundCreditedFen": null,
+    "regulatorDecision": null
+  },
+  "chain": [
+    "投诉主张和媒体采访可定位收费环节",
+    "订单、支付商户全称及商品时间还需同笔对照",
+    "代收关系、实际结算和分配需授权合同或结算凭证",
+    "主播、月老、公会受益及比例未核实"
+  ],
+  "separation": "终止投诉、消费者称已解决、商家承诺、发起退款和真实到账分别记录。无入账记录不推定已退，也不推定未退。不凭名称、聚合链接或同行提成认定诈骗。",
+  "restrictions": "仅公开检索与第三方报道。没有主动访问涉事站点、支付或联系。"
+}
