@@ -1,0 +1,65 @@
+{
+  "lock": "cd67fe3b08865a6ebbb6bdd1daa114fc68be067b",
+  "answers": [
+    [
+      "B01",
+      "HISTORY"
+    ],
+    [
+      "B02",
+      "SERVICE"
+    ],
+    [
+      "B03",
+      "ALERT"
+    ],
+    [
+      "B04",
+      "REVIEW"
+    ],
+    [
+      "B05",
+      "ALERT"
+    ],
+    [
+      "B06",
+      "REVIEW"
+    ],
+    [
+      "B07",
+      "SERVICE"
+    ],
+    [
+      "B08",
+      "HISTORY"
+    ],
+    [
+      "B09",
+      "REVIEW"
+    ],
+    [
+      "B10",
+      "HISTORY"
+    ],
+    [
+      "B11",
+      "ALERT"
+    ],
+    [
+      "B12",
+      "SERVICE"
+    ]
+  ],
+  "digest": "cc3443a8b5b9790cec5f79a10bbff68a818aec2d176e581cb59279e3464241b9",
+  "independentScore": {
+    "n": 12,
+    "correct": 11,
+    "tp": 3,
+    "fp": 1,
+    "tn": 8,
+    "fn": 0,
+    "wrong": [
+      "B04"
+    ]
+  }
+}

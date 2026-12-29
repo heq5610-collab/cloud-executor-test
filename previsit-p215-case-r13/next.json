@@ -1,0 +1,33 @@
+{
+  "readBeforeTest": false,
+  "code": "9a239b70be799601ef7ac221d09000a2bbf2550e89bfc27cac4c9945c1fb8391",
+  "method": "Lock before image display. New steps from the same sources, with related layouts. Include all accessible, readable images. Only visible, unambiguous money with exactly two decimals. Exact signed amount and x/y tolerances as in ocr-lock, count all unmatched candidates. No new tuning on these images; no merging across images.",
+  "images": [
+    "https://support.apple.com/en-us/118212 purchase history",
+    "汕尾市医疗保障局 同一指南 2.png",
+    "同页 4.jpg",
+    "同页 5.jpg"
+  ],
+  "zones": {
+    "top": [
+      0,
+      42
+    ],
+    "center": [
+      28,
+      76
+    ],
+    "bottom": [
+      56,
+      100
+    ],
+    "fineTop": [
+      12,
+      29
+    ],
+    "fineMid": [
+      54,
+      72
+    ]
+  }
+}
