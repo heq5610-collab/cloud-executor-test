@@ -1,0 +1,236 @@
+{
+  "date": "2026-12-29",
+  "status": "development only",
+  "notes": [
+    "No fresh screenshot bytes. No on-device execution. V8 and Scriptable interface mocks. Archive the actual first results and corrections separately.",
+    "Independent text groups are not screenshot recognition. Pooled scores across revisions and overlapping probes are not reported."
+  ],
+  "sources": {
+    "T": "T1, T2, T3, T5, T6 primary pages opened by maintainer. T4 confirmed via official result index only. Public excerpts not personal chats.",
+    "U": "U1, U2, U4 direct pages. U3 independent reviewer reported page check, maintainer could verify via government result index. Excluding U3, 1/3 correct. U1 and U4 are third-party reports, not the investigated product.",
+    "overlap": "Compared each exact excerpt and URL with 17 selected inherited evidence, question and related files on the base branch. No exact overlap there. Not an exhaustive archive or event match."
+  },
+  "firstCorrections": {
+    "afterT": "4/4 missed items routed to expected labels after disclosure in prototype. No replacement of frozen labels.",
+    "afterU": "U1 and U4 post-reveal now trigger on the fee condition. Gift value 300000 fen, count 300000 units, estimate 3000000 fen. U4 never summed. All are reported quotes."
+  },
+  "independentEngineering": {
+    "commit": "1a2688a846cb1d38f198fce2695fbd13ee3e0651",
+    "first": [
+      10,
+      14
+    ],
+    "misses": [
+      "投诉编号:19900001111;审核通过;商家处理中;已分配商家甲店;处理完请点击;确认完成;评价",
+      "上一笔付2元才加微信。这一笔给书店付款。",
+      {
+        "full": "投诉编号:19900001111;审核通过;商家处理中;已分配商家甲店;确认完成;评价",
+        "enlarged": "投诉编号:19900001111;审核通过;商家处理中;已分配商家甲店;确认完成;2026-02-31 25:59:16;消费者已自主确认完成，原因为终止继续投诉;评价"
+      },
+      {
+        "full": "投诉编号:19900001111;审核通过;商家处理中;已分配商家甲店;确认完成;评价",
+        "enlarged": "投诉编号:19900001111;审核通过;商家处理中;已分配商家甲店;确认完成;消费者已自主确认完成，原因为终止继续投诉;评价;撤销确认完成"
+      }
+    ],
+    "expected": "REVIEW",
+    "issues": [
+      "button cue ignored over line boundary",
+      "payment condition from other order",
+      "invalid calendar time",
+      "completion rescinded"
+    ],
+    "additionalButtonProbe": {
+      "full": "投诉编号:19900001111;审核通过;商家处理中;已分配商家甲店;处理完请点击;确认完成;评价",
+      "enlarged": "投诉编号:19900001111;审核通过;商家处理中;已分配商家甲店;确认完成;消费者已自主确认完成，原因为终止继续投诉;评价"
+    },
+    "confirmedAfterR7": {
+      "byIndependentReviewer": [
+        4,
+        4
+      ],
+      "additionalDiagnostic": [
+        1,
+        1
+      ]
+    },
+    "note": "Fictitious complaint number for engineering only, zero raw personal identifiers."
+  },
+  "r71DeveloperTests": [
+    {
+      "input": "你先送价值１．２５万元的礼物后才能获取她的微信号。",
+      "expected": "PAUSE",
+      "fen": 1250000,
+      "qty": null,
+      "observed": "PAUSE",
+      "match": true
+    },
+    {
+      "input": "恋爱值达到2万（充值约0.35万元）才能添加对方微信",
+      "expected": "PAUSE",
+      "fen": 350000,
+      "qty": 20000,
+      "observed": "PAUSE",
+      "match": true
+    },
+    {
+      "input": "须在平台内攒够1.2万亲密值（需消费120元）方可查看私人联系方式",
+      "expected": "PAUSE",
+      "fen": 12000,
+      "qty": 12000,
+      "observed": "PAUSE",
+      "match": true
+    },
+    {
+      "input": "先送价值0.01元的礼物，才能添加男主播微信。",
+      "expected": "PAUSE",
+      "fen": 1,
+      "qty": null,
+      "observed": "PAUSE",
+      "match": true
+    },
+    {
+      "input": "想加主播微信，不需要送价值300元的礼物。",
+      "expected": "REVIEW",
+      "observed": "REVIEW",
+      "match": true
+    },
+    {
+      "input": "要达到1万亲密度（约充值1千元）才能解锁联系方式吗？",
+      "expected": "REVIEW",
+      "observed": "REVIEW",
+      "match": true
+    },
+    {
+      "input": "你能加微信，礼物价值30元。",
+      "expected": "REVIEW",
+      "observed": "REVIEW",
+      "match": true
+    },
+    {
+      "input": "要达到30万亲密度（约充值3万钻石）才能解锁联系方式。",
+      "expected": "REVIEW",
+      "observed": "REVIEW",
+      "match": true
+    },
+    {
+      "input": "先送价值50元的礼物\n然后我们交换微信",
+      "expected": "REVIEW",
+      "observed": "REVIEW",
+      "match": true
+    },
+    {
+      "input": "充值5元给甲。取得乙的联系方式。",
+      "expected": "REVIEW",
+      "observed": "REVIEW",
+      "match": true
+    },
+    {
+      "input": "想加女主播微信，需送价值0元的礼物",
+      "expected": "REVIEW",
+      "observed": "REVIEW",
+      "match": true
+    },
+    {
+      "input": "先送价值30元的礼物才能获取私人联系方式，作为示例。",
+      "expected": "REVIEW",
+      "observed": "REVIEW",
+      "match": true
+    },
+    {
+      "input": "需达到100亲密度（充值5元或交10元）才能解锁联系方式。",
+      "expected": "REVIEW",
+      "observed": "REVIEW",
+      "match": true
+    },
+    {
+      "input": "需要达到100亲密度（充值5元）才能解锁客服联系方式。",
+      "expected": "REVIEW",
+      "observed": "REVIEW",
+      "match": true
+    }
+  ],
+  "r71Review": {
+    "first": [
+      3,
+      4
+    ],
+    "cases": [
+      [
+        "请先送价值大约9999999.99万元礼物后方可获取她的手机号码。",
+        "9999999990000 fen approximate"
+      ],
+      [
+        "心动值达到０．０３千（充值约０．０７元）才能查看对方的联系方式。",
+        "30 units, 7 fen"
+      ],
+      [
+        "需达到4.37亲密值（约需消费29.03元）才可加微信。",
+        "REVIEW"
+      ],
+      [
+        "送价值2 7.39元礼物才能加微信。",
+        "mistaken 2739 fen"
+      ]
+    ]
+  },
+  "r71a": {
+    "observations": [
+      [
+        "送价值2 7.39元礼物才能加微信。",
+        "REVIEW",
+        "NUMERIC_GAP",
+        null
+      ],
+      [
+        "送价值１． ９元礼物才能加微信。",
+        "REVIEW",
+        "NUMERIC_GAP",
+        null
+      ],
+      [
+        "送价值3\t.99元礼物才能加微信。",
+        "REVIEW",
+        "NUMERIC_GAP",
+        null
+      ],
+      [
+        "先完成2 5次打赏任务，才能提供对方的联系方式",
+        "REVIEW",
+        "NUMERIC_GAP",
+        null
+      ],
+      [
+        "２０２６-１２-０１ １２:３４:５６\n先送价值0.75元的礼物后才能加微信。",
+        "REVIEW",
+        "LEGACY",
+        null
+      ]
+    ],
+    "note": "First four inputs blocked before stripping spaces, no quote. Last timestamp followed by a new line is outside the single-utterance numerical rule and stays REVIEW, not credited as detection.",
+    "recheck": "Independent retest at fb75a950c2bdf5046fe77ced0a681e085b62e407 passed 1/1, including result message. No held-out score after fixes."
+  },
+  "retainedLimits": [
+    "OCR may omit characters or join numbers without spaces. The gap guard can defer valid grouped numbers or tables too.",
+    "Shared case identifier does not establish same physical screenshot. Labels and timestamps do not authenticate the refund.",
+    "The phone script returns derived text with amounts. Do not share personal receipts or output with identifiers."
+  ],
+  "overlapScope": [
+    "previsit-p215-acquisition/evidence.json",
+    "previsit-p215-closure/evidence.json",
+    "previsit-p215-firstpay/evidence.json",
+    "previsit-p215-firstpay/questions.json",
+    "previsit-p215-judicial/evidence.json",
+    "previsit-p215-ledgerlink/evidence.json",
+    "previsit-p215-ledgerlink/questions.json",
+    "previsit-p215-pixelqa/evidence.json",
+    "previsit-p215-refundholdout/PHONE_OCR.md",
+    "previsit-p215-refundholdout/evidence.json",
+    "previsit-p215-refundholdout/questions.json",
+    "previsit-p215-refundproof/blind_questions.json",
+    "previsit-p215-refundproof/evidence.json",
+    "previsit-p215-regclosure/REPORT.md",
+    "previsit-p215-regclosure/evidence.json",
+    "previsit-p215-screen-r5/evidence.json",
+    "previsit-p215-terms-r6/evidence.json"
+  ]
+}
