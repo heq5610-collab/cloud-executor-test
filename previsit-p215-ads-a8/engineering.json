@@ -1,0 +1,42 @@
+{
+  "tests": {
+    "blank": true,
+    "format": true,
+    "long": true,
+    "alert": true,
+    "check": true,
+    "service": true,
+    "reset": true,
+    "wipe": true,
+    "hide": true,
+    "noNetworkOrStorage": true
+  },
+  "mode": "in-memory V8 mocked DOM with actual embedded candidate. No browser rendering, phone or speed verification. No payment actions or OCR.",
+  "controls": {
+    "scope": "Two nonblind official historical text excerpts, added speaker and punctuation. No current tariff, transaction or pixel claim.",
+    "columns": [
+      "text",
+      "A7",
+      "hybrid",
+      "candidate"
+    ],
+    "rows": [
+      [
+        "铁路：行李保管费，超过免费保管期限，每日核收，3元/件。",
+        "CHECK",
+        "CLEAR",
+        "CLEAR"
+      ],
+      [
+        "故宫：每台讲解器押金100元，半价租用费5元。",
+        "CHECK",
+        "CHECK",
+        "CHECK"
+      ]
+    ],
+    "sources": [
+      "https://kyfw.12306.cn/otn/gonggao/deliveryPrice.html",
+      "https://www.dpm.org.cn/activity/education/226367.html"
+    ]
+  }
+}

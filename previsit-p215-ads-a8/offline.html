@@ -1,0 +1,59 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; form-action 'none'; base-uri 'none'"><title>天眼 · 首付前核对</title>
+<style>*{box-sizing:border-box}body{font:17px/1.65 system-ui;color:#18333e;background:#eef4f3;margin:0}main{max-width:670px;margin:4vh auto;padding:24px}small{letter-spacing:2px;color:#21645f}h1{font-size:29px;margin:.4em 0}textarea,button,output{display:block;border-radius:12px;padding:14px;font:inherit}textarea{width:100%;border:1px solid #7a9993;resize:vertical}button{border:none;background:#135654;color:white;margin:12px 8px 12px 0;display:inline-block}#wipe{background:white;color:#154645}output{background:white;border-left:5px solid #ce942c}output[data-state=ALERT]{border-color:#ba4031;color:#942e24}footer{font-size:14px;color:#46616b;margin-top:24px}</style>
+<main><small>天眼 · A8　离线研究版</small><h1>付款前，先核对条件</h1>
+<p>只试用虚构或脱敏对话。每行写说话人、冒号和原话，保留前后条件。不要输入账户、订单号或验证码。</p>
+<label for="msg">付款前的对话</label><textarea id="msg" maxlength="3000" rows="7" autocomplete="off" spellcheck="false" placeholder="我：这笔钱是买什么？&#10;对方：先送礼物，我才加你微信。"></textarea>
+<button id="test">检查付款条件</button><button id="wipe">清空</button>
+<output id="result" aria-live="polite">等待输入。此工具无法确认交易安全。</output>
+<footer>本页只在当前页面处理文字，不上传、不自动付款。不能读取屏幕或验证身份。遇到要求绕开支付提示、花钱换取私人联系的情况，请暂停付款并通过官方渠道核实。</footer></main>
+<script>(()=>{const module={};"use strict";
+function build(train){
+ const split=x=>x.normalize("NFKC").replace(/[ \t]/g,"").split(/(?<=[。?!;\n])(?=[^,:。?!;\n]{1,12}:)/).map(t=>[t.slice(0,t.indexOf(":")),t.slice(t.indexOf(":")+1)]).filter(([w])=>!/^(我|用户|本人|顾客|客户|买家|消费者|求助者|学员)$/.test(w));
+ return function infer(x){
+  const trace=[],orders=new Map();let id="_",step=0,normal=false,uncertain=false,alert=false;const exposed=new Set();
+  for(const [who,body] of split(x))for(const part of body.split(/(?=订单[甲乙丙AB12]|[甲乙AB]单|另一单|这单|上笔|这笔|下笔|第二单|第一单)/)){
+   const key=part.match(/^(订单[甲乙丙AB12]|[甲乙AB]单|另一单|这单|上笔|这笔|下笔|第二单|第一单)/);
+   if(key)id=key[0];step++;
+   let s=part.replace(/参加/g,"出席").replace(/不卖|不交换/g,"不提供").replace(/退款单先别管[,。]/g,"").replace(/我没这么说/g,"不确定").replace(/(?:别信|不要相信|谨防|警惕|举例|有人说|不要听|切勿|请勿|千万别|勿信)[^。;!]*/g,"")
+    .replace(/(?:不收|不必|不需要|不用|无需|不要求|别给|不要|不提供|不含|禁止|不涉及|并非|不是让|与.{0,6}无关)[^,。;!但]{0,24}/g,"")
+    .replace(/不(?:充|送|刷|买|付).{0,8}(?:也能|也可以|照样|也行)[^,。!]*/g,"");
+   if(!s)continue;
+   const uncertainHere=/不清楚|不确定|再说吧|没看|没定|查一下|不知道|没说|还没|没讲|没听|待定|等通知|等我|没问|没弄|分不清|不明|核实|看情况|等.{0,5}通知|先别|不晓得|没确认|再问|没想好|说不准|没解释|暂时|没看懂|等会|问问/.test(s);
+   if(uncertainHere){uncertain=true;orders.delete(id);continue}
+   const business=/自习室|蛋糕|尾款|洗车|连载|专栏阅读|纠音|点歌|唱你点|课|教学|培训|辅导|学费|诊断|诊疗|咨询|律师|医生|问诊|心理|翻译|口译|导游|陪练|教练|摄影|样片|写真|相纸|冲印|打印|照片制作|精修|拍摄|排版|设计费|拍照|票|剧场|演出|场地|球馆|健身|游泳|理发|剪发|寄存|行李|打车|车费|停车|快递|运费|配送|餐费|饭钱|饭费|餐厅|咖啡|奶茶|外卖|饮料|云盘|存储|备份|软件|流量包|宽带|来电|工本费|维修|锁芯|挂号|医院|酒店|住宿|民宿|商品|便利店|超市|书店|水电|教材|家教|售后|报名费|分摊|AA制|场馆|租金|门诊|理疗|洗衣|订单配送/.test(s);
+   const privateClaim=/删了|删除|断交|绝交|私人|私下|私照|私信|处对象|[男女]朋友|恋爱|约会|奔现|分手|拉黑|情侣|亲事|牵手|谈对象|跟我|加我|加她|加他|交往|在一起|处CP|见父母|确定关系|做我|个人号|私号/i.test(s);
+   const right=privateClaim||/微信|加.{0,3}好友|互加|手机号|电话|号码|联系方式|联系|通过.{0,4}申请|回.{0,4}消息|聊天|单聊|私聊|单独|见面|见你|见她|约你|交友|相亲|照片|自拍|陪你|语音|视频|踢|赶出|走人|离开|退群|移出|滚|留下|不理/.test(s);
+   const inbound=/我给你|我们给你|我转给你|我替你付|我们退|退给你|原路退|系统赠|免费送|白送|平台送|赠送的|我送你/.test(s)&&!/你先|你给我|你转|你付|你得|自费|你自己/.test(s);
+   const cost=!inbound&&/卖|转给|发给我|给我发|掏钱|消费|充值|充.{0,5}[元块币豆]|花钱|自费|付|打赏|红包|买|刷|送.{0,8}(礼|币|豆|花|心|钻|星|车|卡)|礼物|礼品|充钱|转账|转.{0,6}(钱|款|元|块)|交钱|交.{0,5}费|点亮|开通|会员|玩伴|守护|粉丝牌|结.{0,5}账|清.{0,4}单|心愿单|垫|续费|[零一二三四五六七八九十百两\d]+[块元]/.test(s);
+   const link=/卖|才|就|先|得|只|必须|不然|否则|要么|前提|条件|以后|之后|完了|再|换|到账|够|到了|点亮|解锁|凭|到位|通过|即可|不许|免谈|除非|不.{0,12}(踢|别|不|没|滚)|不给|不下|舍不得|诚意|门槛/.test(s);
+   let old=orders.get(id)||{};if(step-old.step>2)old={};
+   const e={who,id,step,cost,right,link,business,inbound};trace.push(e);
+   if(/绕开|避开|别管提示|躲过|绕过|别让.{0,4}拦/.test(s)&&/改|拆|换|转|扫/.test(s))alert=true;
+   if(business&&!privateClaim){
+    normal=true;
+    orders.set(id,{who,id,step,cost,link,right:false});
+    if(old.cost&&!old.right)exposed.delete(id);
+    continue
+   }
+   if(inbound){orders.delete(id);continue}
+   if((cost||old.cost)&&(right||old.right)&&(link||old.link))alert=true;
+   if(right||cost)exposed.add(id);
+   orders.set(id,e)
+  }
+  const rules=alert?"ALERT":normal&&!uncertain&&!exposed.size?"CLEAR":"CHECK";
+  const near=[];
+  if(/没这么说|说法不一|没同意|尚未核实/.test(x))return {label:"CHECK",trace,near};
+  return {label:rules,trace,near}
+ }
+}
+module.exports=build;
+
+const run=module.exports([]),el=id=>document.getElementById(id),box=el('msg'),out=el('result');
+function reset(){out.dataset.state='';out.textContent='等待输入。此工具无法确认交易安全。'}
+box.oninput=reset;
+el('wipe').onclick=()=>{box.value='';reset()};
+el('test').onclick=()=>{const x=box.value.trim();
+ if(!x||x.length>3000||!/[：:]/.test(x)){reset();out.textContent='请按“说话人：原话”输入脱敏对话。';return}
+ const v=run(x);out.dataset.state=v.label;
+ out.textContent=({ALERT:'请暂停付款。对话可能把付款与私人权益绑定，或要求避开支付提示。',CHECK:'条件不清，请暂停付款。核实谁收钱、交付什么、拒付会怎样。',CLEAR:'识别到具体服务描述。仍可能漏判，请核实商户、订单、价格及续费条件。'})[v.label];
+};window.addEventListener('pagehide',()=>el('wipe').onclick());})();</script></html>
