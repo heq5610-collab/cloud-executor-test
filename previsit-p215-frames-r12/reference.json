@@ -1,0 +1,83 @@
+{
+  "type": "Selection after preview. Two independent multimodal visual readings. Task-specific labels selected after readings. No OCR text in this file.",
+  "scope": "Presence of activity CTA (event), microphone CTA (mic), first top-up marker (first) only. Not the background announcement, general invitation or gift icon. No unambiguous named price, direct private purchase condition or payment confirmation in any selected frame. Longer promo text uncertain. Reviewers sent matching length and Adler-32 of input base64 for each frame; corroborative, not authentication.",
+  "rows": [
+    [
+      "A8",
+      "",
+      ""
+    ],
+    [
+      "A16",
+      "event",
+      "event"
+    ],
+    [
+      "A24",
+      "mic first",
+      "mic first"
+    ],
+    [
+      "A40",
+      "",
+      ""
+    ],
+    [
+      "A64",
+      "",
+      ""
+    ],
+    [
+      "B0",
+      "event",
+      "event"
+    ],
+    [
+      "B10",
+      "mic first",
+      "mic first"
+    ]
+  ],
+  "features": {
+    "event": {
+      "k": "A16",
+      "box": [
+        221,
+        550,
+        109,
+        26
+      ],
+      "name": "立即参与活动",
+      "color": "pink"
+    },
+    "mic": {
+      "k": "A24",
+      "box": [
+        194,
+        432,
+        94,
+        27
+      ],
+      "name": "立即上麦",
+      "color": "violet"
+    },
+    "first": {
+      "k": "A24",
+      "box": [
+        386,
+        713,
+        46,
+        16
+      ],
+      "name": "首充入口",
+      "color": "gold"
+    }
+  },
+  "control": [
+    "G10",
+    "G11",
+    "M",
+    "N"
+  ],
+  "rule": "Run Spot12.js fixed thresholds 0.55 all three, result >= cutoff. Max over each crop independently, no text concatenation. Frames A16 and A24 used for training: exclude both from evaluation. Five remaining video frames include repeated UI, same clips. Four official service screen controls are separate. No tuning using evaluation labels after freezing. Diagnostic only, no deployment or pricing."
+}
