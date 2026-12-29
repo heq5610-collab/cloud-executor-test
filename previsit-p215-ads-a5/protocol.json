@@ -1,0 +1,67 @@
+{
+  "version": "P21.5 ADS-A5 2026-12-29",
+  "base": "c132b2c038cc7d06f5e31e86c551cb50f80d5ae0",
+  "source": [
+    "https://pay.wechatpay.cn/static/applyment_guide/applyment_detail_store.shtml",
+    "https://pay.wechatpay.cn/static/applyment_guide/applyment_detail_website.shtml"
+  ],
+  "images": [
+    {
+      "id": "W1",
+      "source": 0,
+      "url": "https://gtimg.wechatpay.cn/pay/img/applyment_guide/store/jsapi/4.jpg",
+      "base64Sha256": "a9914c1741450fb82b020c6e8f26d4daa488b1d03690a813f57e339f61500b4d"
+    },
+    {
+      "id": "W2",
+      "source": 1,
+      "url": "https://gtimg.wechatpay.cn/pay/img/applyment_guide/website/native/2.jpg",
+      "base64Sha256": "a8ba5414f391943bf0674c43bb3ec751a27818563fb505b4c77f91a22bedaadf"
+    },
+    {
+      "id": "W3",
+      "source": 0,
+      "url": "https://gtimg.wechatpay.cn/pay/img/applyment_guide/store/qrcode/2.jpg",
+      "base64Sha256": "6e82a9da531233e6fa93dde3f05c93ce0c273dd7af56d140148e05efe467d867"
+    },
+    {
+      "id": "W4",
+      "source": 1,
+      "url": "https://gtimg.wechatpay.cn/pay/img/applyment_guide/website/native/3.jpg",
+      "base64Sha256": "72e2a14747896a3820a767e24cd83b8c67a9af81d2f32b2a8fd07c60ac1128b6"
+    }
+  ],
+  "commitment": "a1106493253de40f3020dddc25be679c698e51ced67a83adbfe51d3f5d9ac8de",
+  "gold": "Independent visually marked [id, center x, center y, decimal string, role] rows, compact UTF8 JSON, no LF. All visible CNY amounts, repeated positions distinct. No payment evidence. 166x295 RGBA web renderings only. Selection predates developer access. References approximate.",
+  "zones": [
+    [
+      0,
+      30
+    ],
+    [
+      20,
+      51
+    ],
+    [
+      40,
+      72
+    ],
+    [
+      60,
+      90
+    ],
+    [
+      76,
+      100
+    ]
+  ],
+  "scoring": "Per image and view pool equal amount centers within 2px across zones. One-to-one matches by exact decimal and |dx|<=10 |dy|<=6. Count surplus candidates even next to a hit. Check positions only separately. Report roles separately as abstentions unless text evidence is present. Pixel-only code never outputs a financial fact. Compare locked A4 correction vs adaptive contrast A5 for these new images only. No change after reading the images until predictions frozen and gold revealed. Any post hoc repair is development only.",
+  "prior": {
+    "frames-r12/Pixels12.js": "16ffbcacfd5372578829b51a76b1cdf214aff7806be89942fb51a0be86339c8f",
+    "case-r13/White13.js": "f35aa8ca45bfd9587f67a08e8072c1e8b7cfe6362be5877bd58a89b47e180d2a",
+    "case-r13/Decimal13.js": "9a239b70be799601ef7ac221d09000a2bbf2550e89bfc27cac4c9945c1fb8391",
+    "ads-a4/fit.cjs": "833f8b36e33c1edfe4fefe08639e79c3f90778724082cac387174c4ccaf6e1c0",
+    "ads-a4/correction.cjs": "ccea69630e8758423dad2b73ca4f802346e81394cd823fe1ef943e95ac90cb57",
+    "ads-a4/glyphs.json": "a84a02bb81c19978e542c08964f997d42b4d7ecc937a9a70759cdf56edf0de84"
+  }
+}
