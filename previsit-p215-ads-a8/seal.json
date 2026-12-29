@@ -1,0 +1,27 @@
+{
+  "base": "3dc1d466e1ab2e9c17d238399d179c266b78b47b",
+  "sha256": {
+    "C-metrics.json": "c1af475eab44ba10f31f62718498772b14ea6abd3347bfa017dd82f336a8d614",
+    "C-predictions.json": "fb832c9153a240421236a25cce8ebbca5805f862cf09b00aeffe9532278ea640",
+    "C-protocol.json": "14eada16a93cb23a9d5ce8a49a1a6966e463f94c3841d92b532756e647fc858d",
+    "C-questions.json": "8ed72ded27746c6121e4776960ffeb931b5fe0e18d2a2e0da6cbba73736eaaa0",
+    "C-reveal.json": "cbae4ca037432f8b82b707a16045636305168ac262cf11633372a985bec55863",
+    "C-score.cjs": "d21f091764eefaca031ac884811ffb861884dcbedbfebcd34e65d51c73474967",
+    "REPORT.md": "8c160ccbfd79c52b77702eeac60afbe7e4ea7612920ceb75c5deb27bcea72372",
+    "RESUME.md": "e8d2b646c02be72b4336ec57874128c8b641a05a1b0f17946d97e8918fb118aa",
+    "audit.json": "5bd4fbede73c75e9299a0391b1ecc717150f404d24123a79a15683bc3b58d064",
+    "candidate.cjs": "aa0091622a31c5871f001c30b822c987586c0af9bba6ef81e522141fda470f4b",
+    "development.json": "9cf92fcd9bead2e52e3a01ff926e1a1bb6f11778f8db2fa72677c3c7a68c1cf4",
+    "engine.cjs": "6dab97340f613c9efd2a1bda3b4f773f7bf9794434b3e04f4ecfaf445710734f",
+    "engineering.json": "4619438334d26ffbef08caa652be2554d9539b250b34dcf16bf900cfab3e15ac",
+    "evidence.json": "0e6a7091572231e1dfa080f063362a81dabd6f5c0329917fbbc7134b8fb25f93",
+    "metrics.json": "abbbc5db5ee6e106ff355b390c9996682d25dddf1c9e588ec406a48c03f60b3b",
+    "offline.html": "b67a824aca514a0e5fd64a837fac9d395c2bea4a18a55f60c9382795ab355f91",
+    "predictions.json": "b0d5a3f63e7a4db63316607c49610cd51843144dc7591f072d503ee23cd474b5",
+    "protocol.json": "985116a724667b918f23b7dce412875dda75d00162009cd4912386b264bae4d9",
+    "questions.json": "8839f5f4fe4b3dee46f32b654ae20b556a78c8e6a878b5a12dc05680f4b76a65",
+    "reveal.json": "00c2c12224c8cac2dbad12db706f41457502131fb159ba863c737dcaa1fdac34",
+    "score.cjs": "75892647fb16446dbc08d9ec36d0f588c0ba7c72b8becdd5f5db41534da3f649",
+    "training.json": "25d50297fdf4e876d7461e149cb7a91faaa2563ac0016ef42325c92a22f3f994"
+  }
+}

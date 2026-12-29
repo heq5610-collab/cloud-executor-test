@@ -1,0 +1,17 @@
+{
+  "chainBeforeSeal": [
+    "3dc1d466e1ab2e9c17d238399d179c266b78b47b",
+    "1659810e0877dac257ffff82b39199b4c2d5c2f1",
+    "8a46ab80559c4737152314c5f1fe05a3b0f24514",
+    "2760f648f44ea8d7840f244228c6ba544d051aa6",
+    "fbcce23b55b9223acd76b8acebadc9ae83bce4c5",
+    "258fd1c15769729765053f07d6b198d5794f3b6f",
+    "1c23ed113a3d051e7a2b0a74f581c5a4b6596504",
+    "1cfa1cd270a1e7520cbe5725cc8682b2b3e8ef9e",
+    "cd4dffe24d40eda4c9d437b27670e9b376407714",
+    "f3dbc02893c50fd90035eb71b20c09bee14a1a2d"
+  ],
+  "prior": "3dc1d466e1ab2e9c17d238399d179c266b78b47b",
+  "checks": "Independent recomputation of all metrics, pair coverage, commitments and parent chronology. Training sorted 105 unique exact synthetic A6 and A7 records; 44 new unique prompts; no semantic deduplication. Pair indices disclosed with answers and not independently committed. Authors A and C same. Related rows not independent transactions.",
+  "gate": "Failed: A false alert increased. C unchanged. No real phone result."
+}
