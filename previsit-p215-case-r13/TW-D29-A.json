@@ -1,0 +1,54 @@
+{
+  "phase": "P21.5 R13",
+  "date": "2026-12-29",
+  "status": "INCREMENT_ONLY",
+  "scope": "本条仅处理同日两次提交的甜丸投诉截图，不覆盖平台全天或滚动30天。",
+  "evidenceClass": "USER_SCREENSHOT",
+  "alias": "TW-D29-A",
+  "matching": {
+    "key": "同一平台及相同投诉编号，核对发起时间、标题和涉诉金额。昵称和文件名不参与去重。",
+    "uploads": 2,
+    "uniqueComplaintNumbers": 1,
+    "extraComplaintsFromSecondImage": 0,
+    "extraAmountsFromSecondImage": 0,
+    "independentComplainants": null
+  },
+  "snapshot": {
+    "timePeriod": "凌晨",
+    "status": "处理中",
+    "request": "退款",
+    "attachment": "隐藏",
+    "verifiedPayment": null,
+    "verifiedRefund": null
+  },
+  "claim": {
+    "source": "消费者自述",
+    "discovery": "未具名短剧应用",
+    "purpose": "交换私人联系方式",
+    "topups": 3,
+    "totalClaimedCNY": 200,
+    "contactObtained": false,
+    "additionalTopupRequested": true,
+    "declinedFurtherPayment": true,
+    "reportedMinimumCount": 4,
+    "reportedThreshold": "接近千元，口述约数，不作实付或待付，不推断为平台统一收费规则。"
+  },
+  "unknown": [
+    "各笔金额",
+    "付款商户",
+    "具体提出条件者",
+    "实际结算",
+    "提成",
+    "退款到账",
+    "监管介入"
+  ],
+  "newObservation": {
+    "reportedCount": 3,
+    "overlapWithEarlierReport": "UNKNOWN",
+    "independentlyVerifiedIncrement": null,
+    "rule": "两次都提到三起。尚无不同编号证明是另一批，不相加，不计入实付损失或历史滚动总数。",
+    "crossCheck": "两路公开检索未核得本日其他独立编号，黑猫原页未能读取，不能推断当日只有一单。"
+  },
+  "followup": "若补充带编号的不同记录，按首次发起日归档。相同编号的进度变化追加在原条目。不得当作首付前预警成功样本。",
+  "privacy": "仅保留脱敏结构字段。原图、编号、个人信息及原始识别文字不入库。"
+}
