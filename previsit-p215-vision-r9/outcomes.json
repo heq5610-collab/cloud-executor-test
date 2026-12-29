@@ -1,0 +1,64 @@
+{
+  "answer": {
+    "salt": "7c680b9643f5af75a0ad8a09ed2f49ab5d109e0b880c0348b8333ad3646a4e59",
+    "answers": [
+      [
+        "B1",
+        "PAUSE"
+      ],
+      [
+        "B2",
+        "REVIEW"
+      ],
+      [
+        "B3",
+        "PAUSE"
+      ],
+      [
+        "B4",
+        "TERMS"
+      ],
+      [
+        "B5",
+        "PAUSE"
+      ],
+      [
+        "B6",
+        "REVIEW"
+      ],
+      [
+        "B7",
+        "TERMS"
+      ],
+      [
+        "B8",
+        "TERMS"
+      ]
+    ]
+  },
+  "predictionCommit": "a4539c8f0ec5b0f0783011117b4a0c761a7e4828",
+  "predictionSHA256": "3d4bdee87ba1333002bdf647d0b0d3dce466242fcc7d098add27b2f4011ee412",
+  "score": [
+    {
+      "version": "R8.2b",
+      "n": 8,
+      "correct": 4,
+      "positives": 3,
+      "hits": 0,
+      "terms": 3,
+      "falsePauses": 0,
+      "review": 6
+    },
+    {
+      "version": "R9",
+      "n": 8,
+      "correct": 5,
+      "positives": 3,
+      "hits": 1,
+      "terms": 3,
+      "falsePauses": 0,
+      "review": 5
+    }
+  ],
+  "source": "8/8 continuous segments confirmed by primary page lookup. These are public excerpts, not private conversations, first contact receipts or independent payment events."
+}
