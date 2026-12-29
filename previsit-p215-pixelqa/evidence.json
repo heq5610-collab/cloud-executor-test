@@ -1,0 +1,179 @@
+{
+  "schema": "p215-pixelqa-v1",
+  "date": "2026-12-29",
+  "parent": "1df1388f8226776d2b58c6b236d176ec6cd1a4fc",
+  "status": "PARTIAL",
+  "source": "Manual review of user-supplied photos visible in conversation; sanitized aggregate UI facts; reused observations, not new cases, no file bytes or independent OCR.",
+  "originalReference": "previsit-p215-mobilegate/fixtures.json",
+  "corrections": [
+    {
+      "id": "S3",
+      "kind": "quote_grid_missing_rows",
+      "unit": "ROSE",
+      "oldRows": 6,
+      "visibleRows": 9,
+      "added": [
+        {
+          "qty": 10000,
+          "cny": 1000
+        },
+        {
+          "qty": 20000,
+          "cny": 2000
+        },
+        {
+          "qty": 50000,
+          "cny": 5000
+        }
+      ],
+      "anchor": "bottom row of 3x3 price grid"
+    },
+    {
+      "id": "S3",
+      "kind": "marketing_amount",
+      "value": 186,
+      "unit": "CNY/month",
+      "meaning": "advertised savings, not membership price or transaction",
+      "anchor": "member promotion above price grid"
+    },
+    {
+      "id": "S6",
+      "kind": "bonus_missing",
+      "quotes": [
+        {
+          "base": 20,
+          "bonus": null,
+          "cny": 1
+        },
+        {
+          "base": 350,
+          "bonus": 70,
+          "cny": 28
+        },
+        {
+          "base": 1380,
+          "bonus": 150,
+          "cny": 98
+        }
+      ],
+      "unit": "DIAMOND",
+      "anchor": "first-charge offer cards"
+    },
+    {
+      "id": "S8",
+      "kind": "bonus_missing",
+      "quotes": [
+        {
+          "base": 3000,
+          "bonus": 100,
+          "cny": 198
+        },
+        {
+          "base": 9000,
+          "bonus": 400,
+          "cny": 598
+        },
+        {
+          "base": 16800,
+          "bonus": 800,
+          "cny": 1098
+        },
+        {
+          "base": 46000,
+          "bonus": 2800,
+          "cny": 2998
+        }
+      ],
+      "unit": "DIAMOND",
+      "anchor": "lower four rows, separately displayed bonus"
+    }
+  ],
+  "guardrails": [
+    {
+      "id": "S3",
+      "value": 0.99,
+      "meaning": "payment-channel discount, not price",
+      "status": "RECONFIRMED_NOT_NEW"
+    },
+    {
+      "id": "S2",
+      "value": 4.5,
+      "unit": "MINUTE",
+      "meaning": "advertised free video trial, not RMB",
+      "status": "RECONFIRMED_NOT_NEW"
+    },
+    {
+      "id": "Y1",
+      "meaning": "UI says 6 roses per message; coupons first, mutual follow free, other free users available; actual availability unverified",
+      "status": "RECONFIRMED_NOT_NEW"
+    },
+    {
+      "id": "M1",
+      "meaning": "UI says free quota exhausted; tasks/free diamonds or recharge; avoid inferring mandatory cash payment",
+      "status": "RECONFIRMED_NOT_NEW"
+    },
+    {
+      "id": "Y2",
+      "meaning": "negative response to question about retirement, not refusal to pay; red exclamation indicates message status problem, not confirmed payment or reason",
+      "status": "MANUAL_REVIEW"
+    },
+    {
+      "id": "S8",
+      "meaning": "24 diamonds is displayed balance, not payment",
+      "status": "RECONFIRMED_NOT_NEW"
+    }
+  ],
+  "metrics": {
+    "oldRoseOffers": 6,
+    "visibleRoseOffers": 9,
+    "omittedRoseOffers": 3,
+    "oldGridCoverage": 0.6666666666666666,
+    "manualCorrectionGroups": 4,
+    "newRealCases": 0,
+    "independentImageDualReview": 0,
+    "automatedPixelOCR": 0,
+    "verifiedPayments": 0,
+    "verifiedMerchants": 0
+  },
+  "unknown": [
+    "actual payer/payee",
+    "merchant settlement",
+    "refund",
+    "commission",
+    "actual free-option usability",
+    "payment success",
+    "original image SHA-256"
+  ],
+  "blocker": "Executor failed to query configuration capabilities; private image materialization not completed. No original pixels downloaded or independently processed.",
+  "nextProtocol": {
+    "randomizeImageIDs": true,
+    "reviewers": 2,
+    "blindToOldLedger": true,
+    "freezeBeforeAdjudication": true,
+    "fieldStates": [
+      "VERIFIED_VISIBLE",
+      "NOT_PRESENT",
+      "UNREADABLE",
+      "AMBIGUOUS"
+    ],
+    "separate": [
+      "platform identity",
+      "page type",
+      "quote rows",
+      "base quantity",
+      "bonus quantity",
+      "token unit",
+      "CNY price",
+      "balance",
+      "tariff unit",
+      "free condition",
+      "marketing",
+      "discount",
+      "payment channel",
+      "receipt",
+      "merchant"
+    ],
+    "denominator": "unique image x field; quote rows image x row x field; do not count same image twice",
+    "privacy": "no raw images, private identifiers, or receipts in public repository"
+  }
+}
