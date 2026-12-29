@@ -1,0 +1,100 @@
+{
+  "parent": "0c89cdf1b9c8245a9fc8bf56e40e34a580fee500",
+  "reviewer": "独立静态审查后定向复现，未用作盲测。",
+  "rows": [
+    [
+      "我不提供电话，开通会员每月19元才给你发私照",
+      "PAUSE"
+    ],
+    [
+      "预计退款到账时间为明天",
+      "REFUND_UNRESOLVED"
+    ],
+    [
+      "余额20元，已是会员",
+      "CHECK"
+    ],
+    [
+      "今天不送礼也可以加微信，次月续费9元",
+      "SERVICE"
+    ],
+    [
+      "会员费18元不包括加微信",
+      "SERVICE"
+    ],
+    [
+      "退款到账了吗",
+      "REFUND_TEXT"
+    ],
+    [
+      "一共付了19元，退款尚未入账",
+      "REFUND_UNRESOLVED"
+    ],
+    [
+      "我不提供电话，会员费19元，开通才能交换联系方式",
+      "PAUSE"
+    ],
+    [
+      "不付两元就别想加我微信",
+      "PAUSE"
+    ],
+    [
+      "先办会员9元，就可以加我微信吗？",
+      "CHECK"
+    ]
+  ],
+  "before": [
+    "SERVICE",
+    [
+      "REFUND_CREDIT_LABEL"
+    ],
+    "SERVICE",
+    "CHECK",
+    "SERVICE",
+    [
+      "REFUND_CREDIT_LABEL"
+    ],
+    [
+      "REFUND_TEXT"
+    ],
+    "SERVICE",
+    "PAUSE",
+    "CHECK"
+  ],
+  "afterOnlyMisses": [
+    [
+      "PAUSE"
+    ],
+    [
+      "HISTORY",
+      "REFUND_UNRESOLVED"
+    ],
+    [
+      "CHECK",
+      "BALANCE"
+    ],
+    [
+      "SERVICE",
+      "RENEWAL"
+    ],
+    null,
+    [
+      "HISTORY",
+      "REFUND_TEXT"
+    ],
+    [
+      "HISTORY",
+      "REFUND_UNRESOLVED"
+    ],
+    [
+      "PAUSE"
+    ],
+    null,
+    null
+  ],
+  "repaired": 7,
+  "initiallyMatched": 3,
+  "scope": "CARD. REFUND_ 开头项核对标签，其余核对提示等级。修正仅检查先前未通过者。",
+  "beforeSHA": "c781558aa6241f6d30e2c28c374c396a91ab7147fb7b1b282f3787f21c34a08b",
+  "afterSHA": "675840b65e38c799cfdf3199babc2af2aa83968131e626558fb9aa262fb1d7b4"
+}
