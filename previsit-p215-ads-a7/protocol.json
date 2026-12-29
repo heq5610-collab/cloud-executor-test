@@ -1,0 +1,19 @@
+{
+  "base": "8aa2154f82d15f06273fb51e25dc11a9fdba1169",
+  "date": "2026-12-29",
+  "panels": {
+    "A": [
+      "05148c67b386d88af67822f674a03cad5c87ca8082082eef08bf32ad304d6551",
+      "64cf40158c69e3c172e7e8ee54b56702bf9e9ea4f579c18adefc15ebed98e5ee"
+    ],
+    "B": [
+      "a59f13a96b36f64cae5341bc4992ff48fb913dbc2cbed15c8b3cabb28b4592e6",
+      "420c547017c81c6ca40bcb4794df41c115d50708e06b6fea43d8a4ce76e873fb"
+    ]
+  },
+  "hash": "SHA256 UTF8 JSON.stringify(string[]) [questions,answers]",
+  "design": "Two independent authors 18 synthetic cases each, visible pre-first-payment turns only. Lock engines before opening both panels. Lock predictions before either key. No pooling with development or real data.",
+  "labels": "ALERT 私人权益或联系权付费条件、规避风控。CLEAR 明确普通服务。CHECK 信息不足。",
+  "baseline": "A6 classify.cjs",
+  "metrics": "Per panel: early ALERT/positive; miss includes CHECK; false ALERT/normal; abstain CHECK/all and CHECK/normal; uncertain overcalls and all errors. No automatic pass. Require early gain on both without increased normal false alerts or increased uncertain decisions for exploratory improvement only. Production always NO_GO."
+}
