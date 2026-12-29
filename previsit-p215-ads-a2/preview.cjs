@@ -1,0 +1,74 @@
+"use strict";
+// One observation only. No network, storage, telemetry, URL handling or entity adjudication.
+function preview(input) {
+  const original = typeof input === "string" ? input : "";
+  const source=original.normalize("NFKC").toLowerCase().replace(/[\u200b-\u200f\ufeff\u2060]/g,"");
+  const clean=source.replace(/[ \t\u3000]/g,"").replace(/[，、。；;!！?？：:\r\n]+/g,"|").replace(/["“”‘’「」《》]/g,"");
+  const result=(level,reason,signals=[])=>({level,reason,signals});
+  if(!/[\u3400-\u9fff0-9a-z]/.test(clean))return result("EMPTY","NO_TEXT");
+  if(original.length>800)return result("CHECK","TOO_LONG");
+  const social=/(?:交友|相亲|恋爱|找个?对象|处对象|脱单|约会|红娘|牵线|找搭子|找个?伴侣|处(?:个)?cp|组cp|真人在线|同城.{0,5}(?:私聊|异性|好友|单身|约)|在线.{0,4}(?:等你|聊天)|小姐姐.{0,6}(?:选|撩|等你|附近))/;
+  const named=/甜丸/.test(clean)&&/(?:app|软件|平台|下载|好友|玩伴|cp|交友|搭子|恋爱|加人|私聊|语音房|小姐姐|处对象|充值|聊天|约会|月老)/.test(clean);
+  const pub=/(?:公益|工会|团委|免费报名|免费参加|[全完]凭.{0,5}(?:意愿|自愿)|双方(?:自愿|同意)|活动方案|凭个人意愿)/;
+  const business=/(?:客服|售后|工作微信|企业微信|班主任|导游|咨询师|医生|配送员|门店|教练|工作人员|商家|课程|课程群|资料群|工单|发票|预约服务|班级群|工作群|人工服务)/;
+  const service=/(?:视频会员|会员月卡|黄金月卡|月费|年费|续费|解锁(?:全部|高清|付费|更多)?(?:视频|剧集|课程|章节|内容|功能)|不限次|免广告|无广告|站内(?:消息|聊天|私信|通话)|聊天(?:次数|时长|功能|服务)|语音(?:时长|通话)|通话时长|客服|会员权益|报名费|门票|入场券|健身|年卡|次卡|每分钟|包月)/;
+  const pay=/(?:付(?:个|点|了|过)?钱|充值|充钱|充(?:个)?(?=\d|[一二三四五六七八九十两壹贰叁点钱币值完满够了]|\||$)|首充|续充|补充余额|付费|付款|付了钱|付过钱|支付|交钱|转账|打钱|花钱|付钱|交费|缴费|汇款|打赏|刷(?:个|一|满|到|点|够|些)?(?:礼物?|钻|币|亲密度|好感度|cp值|火箭|跑车|嘉年华|玫瑰|爱心)|(?:送|赠|打|刷)[^|]{0,6}(?:礼物?|玫瑰|跑车|火箭|游艇|钻石|嘉年华|爱心|鲜花|红包|米豆|金币|虚拟币)|(?:发|包|给)[^|]{0,4}红包|开(?:通|个)?(?:[a-z0-9]*|超级|付费|黄金|高级|月度|年度)(?:会员|vip)|(?:成为|办|买|购|升|续|是|限|有|非|需)(?:为|理|到|级|成|个|购|买|了)?(?:vip|会员)|会员专属|[¥￥]\d+|[0-9一二三四五六七八九十零百千万两壹贰叁肆伍陆柒捌玖拾佰仟点.]+(?:块钱?|元|圆|米豆|金币|钻石|音浪|个币|朵玫瑰|个礼物))/g;
+  const person=/(?:微信号?|微讯|加(?:我|她|他|你|对方)为好友|加(?:一下|上|个|下|她|他|我|你|对方|双方|彼此|女方|男方|私人|私人账号|了|好友|为)?(?:微|v信?|vx|好友|qq|联系方式|私号|朋友)|(?:留|换|给|要|发|看|解锁|拿到|获取|互加|互换|交换|提供|给你|告诉你|联系)[^|]{0,6}(?:qq|电话(?:号)?|手机(?:号)?|号码|联系方式|私信号|真实联系|私人账号|私人号|好友|照片|私照|自拍|相册)|(?:私人|本人|我|她|他)(?:的)?(?:照片|私照|相片|相册|手机号|电话|联系|自拍)|(?:私照|私密照|联系方式|加人|线下见|见面|约会|面基|奔现|见你|见我|处对象|谈恋爱|谈对象|交往|做(?:你|我)(?:的)?[男女]朋友|[男女]友|[男女]朋友|处(?:个)?cp|组(?:个)?cp|在一起|确认关系|确定关系|成为情侣|跟你聊|陪你聊|和你聊|理你|跟你处|当你对象|做你对象|做我对象|和你处|陪你视频))/g;
+  const conditional=/(?:才能|才会|才可|才能|才给|才让|才有|才发|才肯|才见|才加|才行|才陪|才跟|再给|就给|就把|就能|就可|就发|就加|就见|就和|就跟|就做|就陪|就让|就把|就理|可以|即可|便可|方可|就能|就能|后[才就可再]|后$|完成后|必须|先|只要|只有|需(?:要)?|前提|条件|解锁|换取|换来|获得|可获|不然|否则|再|才|就|给你|给我|发你|发给)/;
+  const denial=/(?:无需|不用|不要|不必|不需要|不要求|不靠|不强制|不需|不收取|切勿|千万别|不要再|别|免|从不|并非要|不让你|并不需要)(?:任何|额外|再|先|给我|你|去|为此|购买|开通|必须|一定|花|付)?$/;
+  const warning=/(?:谨防|当心|警惕|防骗|反诈|千万别|切勿|不要相信|别信|举报|骗局|被骗|诈骗|不可信|是套路)/;
+  const unrelated=/(?:仅(?:限|用于|为)|只(?:用于|是|提供|包含|能|买)|不(?:含|包括|提供|保证|承诺|影响|代表|会|可|能|给|发|送|换|涉及)|无关|不等于|不绑定|禁止|拒绝|与.{0,8}无关|自愿交换|个人意愿|全凭|双方自愿|各自决定|不以|并非|不会因此|不能换|不可换|不换)/;
+  const parts=clean.replace(/(但是|但|然而|不过|可实际上|实际上|只是)/g,"|$1").split("|").filter(Boolean);
+  const brief=parts.join("|");
+  const spans=(re,s)=>Array.from(s.matchAll(re),m=>({start:m.index,end:m.index+m[0].length,token:m[0]}));
+  let payments=[],privates=[],denied=false,freeLink=false;
+  parts.forEach((s,i)=>{
+    const pe=spans(person,s);
+    if (pe.length && /(?:免费|不花钱|无须|不收钱|免单|无需|不必|不用|无关|不需要|任何人都可以|不影响|全凭|不以|不保证|不提供|不承诺)/.test(s))freeLink=true;
+    for(const v of spans(pay,s)){
+      const left=s.slice(0,v.start),tail=s.slice(v.end);
+      if (/^充/.test(v.token)&&/(?:补|填|扩|充)$/.test(left))continue;
+      if(v.token==="充"&&/^(?:足|实|分|电|满活力|当)/.test(tail))continue;
+      const blocked=denial.test(left)||/^(?:不是条件|不是必须|并非必须|不强制|完全自愿|纯属自愿|自愿|也能|也可|都能|都可以|与.{0,10}无关)/.test(tail)||
+        /(?:不|没|无须)$/.test(left)&&/^(?:也|照样|都|仍|一样)/.test(tail)||
+        /(?:不管|无论|不论|是否)/.test(left)&&/也|都|仍/.test(s);
+      if(blocked){denied=true;continue}
+      payments.push({...v,i,s,negative:/(?:不|没|拒绝)$/.test(left)});
+    }
+    for(const v of pe)privates.push({...v,i,s});
+  });
+  let ambiguous=false,separated=false;
+  for(const p of payments)for(const t of privates) {
+    if(Math.abs(p.i-t.i)>2)continue;
+    const forward=p.i<t.i||(p.i===t.i&&p.start<t.start);
+    const a=forward?p:t, b=forward?t:p;
+    const between=a.i===b.i?a.s.slice(a.end,b.start):
+      [a.s.slice(a.end),...parts.slice(a.i+1,b.i),b.s.slice(0,b.start)].join("|");
+    if(between.length>38)continue;
+    const frame=parts.slice(a.i,b.i+1).join("|");
+    const doubleNeg=p.negative&&/(?:不|没|休想|别想|无法|不给|不能|无法|别说|没法|没门)/.test(between+t.token+t.s.slice(t.end,t.end+4));
+    if(warning.test(brief)){ambiguous=true;continue}
+    if(!doubleNeg&&(unrelated.test(between)||/(?:不(?:会|能|含|提供|保证|要求|给|承诺)|拒绝|禁止|免费|无需|不是|不靠|不用|也能|照样能|仍可|亦可|无须|不必|不用花钱|也可|不必付费|不涉及|不解锁|不能解锁)[^|]{0,6}$/.test(t.s.slice(0,t.start))||
+       /(?:全凭|由双方|无关|不收费|不需|不用|无需|看双方|自愿决定|自愿交换|不额外|自愿选择|免费)/.test(t.s.slice(t.end,t.end+10))||
+       /(?:与|和).{0,10}(?:无关|没关系)|自愿互加|不以.{0,20}为条件/.test(frame))){separated=true;continue}
+    if(/(?:读者|粉丝|线下|作者|品牌|新书|明星|签售|校友|新生)?见面会|集体联谊|相亲大会|活动入场|报名参加.{0,6}(?:活动|联谊)/.test(t.s)&&!/(?:私下|私照|联系方式|微信|女朋友|私聊|带你回家)/.test(t.s)){separated=true;continue}
+    if(business.test(t.s)&&!/(?:处对象|私照|私人|谈恋爱|女朋友|男朋友|约会)/.test(t.s)){separated=true;continue}
+    if(/(?:扫码|通过|用)?微信(?:支付|付款|收款|充值|下单|登录|公众号|小程序|客服|群)/.test(t.s)&&/^微信/.test(t.token)){separated=true;continue}
+    if(p.negative&&!doubleNeg){separated=true;continue}
+    const direct=doubleNeg || (forward ? conditional.test(between+t.token.slice(0,2))||
+      /(?:先|只要|给我|给她|刷满|充满|送够|刷够|满足|达到)/.test(p.s.slice(0,p.start+3))||
+      /^(?:[|]*|[|]*可[|]*|[|]*后[|]*|[|]*换[|]*)$/.test(between)||
+      /^(?:后|成功后|即可|可|换|解锁|送)/.test(between):
+      /(?:先|要|就得|就需|付|须|条件|需|请|得|只差|靠|凭|必须|至少|的话|只收|交|需要|仅限|只要)/.test(between+p.token.slice(0,1))||/(?:才行|才给|才能|为条件|才可以|起步)/.test(p.s.slice(p.end))||between.length===0);
+    if(direct) return result("PAUSE","PAY_FOR_PRIVATE",["付款或礼物","私人交往或联系",p.i===t.i?"同句条件":"相邻分句条件"]);
+    ambiguous=true;
+  }
+  if(ambiguous)return result("CHECK","UNCLEAR_LINK",["费用与私人结果同时出现"]);
+  if(denied||separated||freeLink)return result("BASIC","NO_EXCHANGE");
+  if(named)return result("CHECK","NAME_ONLY",["同名交友线索"]);
+  if(service.test(brief)&&!privates.length)return result("BASIC","SERVICE");
+  if(pub.test(brief)&&!payments.length)return result("BASIC","VOLUNTARY");
+  if(social.test(brief)||/(?:加(?:我|她|他|个)?微(?:信)?|私照|线下见面|见面交往|互换联系方式|私下联系|恋爱值|亲密度|cp值|解锁联系方式)/.test(brief))return result("CHECK","SOCIAL",["交友或私人承诺"]);
+  return result("BASIC",payments.length?"SERVICE":"NO_EXCHANGE");
+}
+if (typeof module!=="undefined") module.exports=preview;
