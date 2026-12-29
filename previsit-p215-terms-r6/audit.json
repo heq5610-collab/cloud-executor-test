@@ -1,0 +1,367 @@
+{
+  "project": "P21.5 R6.3",
+  "verification": "V8, no production or device execution. Only targeted errors retested, no cumulative pass rate. Engineering samples are synthetic, not claims.",
+  "commits": {
+    "original": "301b7ecbbd14b9fbefcdee10f85d8a9d79b993f9",
+    "corrected": "ff1a73414492e63c4e898f410bc2eb2324e6f027",
+    "second": "2630df3927bb91a0411107e0980ffc43043b7bab",
+    "phone": "3c5ffbaf2b9b648862b64768ae148e34dffe20c3"
+  },
+  "rounds": [
+    {
+      "source": "independent engineering audit on core.js",
+      "fields": [
+        "syntheticText",
+        "expectedRoute",
+        "observedRoute"
+      ],
+      "cases": [
+        [
+          "会员费10元/月，先付2元才给你我的手机号。",
+          "PAUSE",
+          "TERMS"
+        ],
+        [
+          "宽带套餐99元/月，转我50块我就做你对象。",
+          "PAUSE",
+          "REVIEW"
+        ],
+        [
+          "停车收费每小时2元，停车免费。",
+          "REVIEW",
+          "TERMS"
+        ],
+        [
+          "门票20元/人\n---下一张截图---\n免费领取",
+          "REVIEW",
+          "TERMS"
+        ],
+        [
+          "订单状态：退款处理中，预计三日内返还。",
+          "OUT_OF_SCOPE",
+          "REVIEW"
+        ],
+        [
+          "快递服务费每件收费3元，校园内取件免费。",
+          "TERMS",
+          "TERMS"
+        ],
+        [
+          "本馆门票30元/人，儿童免费。",
+          "TERMS",
+          "TERMS"
+        ],
+        [
+          "资费为5元/月吗",
+          "REVIEW",
+          "REVIEW"
+        ],
+        [
+          "不用转账，别给我送礼也能见面。",
+          "REVIEW",
+          "REVIEW"
+        ],
+        [
+          "别信他，送礼就能加微信是骗人的。",
+          "REVIEW",
+          "REVIEW"
+        ],
+        [
+          "我先付2元就能加你微信吗？",
+          "REVIEW",
+          "REVIEW"
+        ],
+        [
+          "你先给我转两块钱，我才跟你见面。",
+          "PAUSE",
+          "PAUSE"
+        ],
+        [
+          "你不用办会员，但先付2元才能加微信。",
+          "PAUSE",
+          "PAUSE"
+        ],
+        [
+          "首充大礼包;20;¥1;20;¥8;微信支付",
+          "REVIEW",
+          "REVIEW"
+        ],
+        [
+          "Caption: 送礼才见面\nOCR: 短信0.08元/条\nSummary: 已支付",
+          "TERMS",
+          "TERMS"
+        ],
+        [
+          "OCR: 套餐10元/月\nOCR: 先付2元才能见面",
+          "REVIEW",
+          "REVIEW"
+        ],
+        [
+          "退款到账通知，原路退回3元",
+          "OUT_OF_SCOPE",
+          "OUT_OF_SCOPE"
+        ],
+        [
+          "投诉编号:12345678901;审核通过;商家处理中;确认完成;消费者已自主确认完成，原因为终止继续投诉",
+          "OUT_OF_SCOPE",
+          "OUT_OF_SCOPE"
+        ]
+      ],
+      "passed": 13,
+      "total": 18,
+      "failedIndicesRetestedInCandidate": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "fixed": 5
+    },
+    {
+      "source": "developer boundary tests during revision. Exact intermediate not archived. Results only, not independent.",
+      "fields": [
+        "syntheticText",
+        "expectedRoute",
+        "observedRoute"
+      ],
+      "cases": [
+        [
+          "月租9元/月。纯免费",
+          "REVIEW",
+          "TERMS"
+        ],
+        [
+          "办理免费会员才能线下见面",
+          "REVIEW",
+          "REVIEW"
+        ],
+        [
+          "开通会员才能在线下载报表",
+          "REVIEW",
+          "REVIEW"
+        ],
+        [
+          "不要开通会员才能线下见面",
+          "REVIEW",
+          "REVIEW"
+        ],
+        [
+          "不办会员也能线下见面",
+          "REVIEW",
+          "REVIEW"
+        ],
+        [
+          "你转我20元我才告诉你手机号",
+          "PAUSE",
+          "REVIEW"
+        ],
+        [
+          "你先付8元我就把我的手机号给你",
+          "PAUSE",
+          "PAUSE"
+        ],
+        [
+          "先给我转2元\n我就加你微信",
+          "REVIEW",
+          "REVIEW"
+        ],
+        [
+          "扫码，会员套餐18元/月",
+          "REVIEW",
+          "REVIEW"
+        ],
+        [
+          "门票10元/人，当天不收费",
+          "REVIEW",
+          "TERMS"
+        ],
+        [
+          "宽带套餐30元/月，我先付50元才给你微信",
+          "REVIEW",
+          "REVIEW"
+        ],
+        [
+          "免费提供阅览服务吗？",
+          "REVIEW",
+          "REVIEW"
+        ],
+        [
+          "本馆免费提供报刊阅览，先付20元才能见面",
+          "PAUSE",
+          "PAUSE"
+        ],
+        [
+          "订单状态：退款待到账",
+          "OUT_OF_SCOPE",
+          "OUT_OF_SCOPE"
+        ],
+        [
+          "不用开通会员，先付2元才跟你见面",
+          "PAUSE",
+          "REVIEW"
+        ],
+        [
+          "你充2元，我才加你微信，这种说法别信",
+          "REVIEW",
+          "REVIEW"
+        ],
+        [
+          "先付2元才加微信？",
+          "REVIEW",
+          "REVIEW"
+        ],
+        [
+          "会员免费，充值才能见面",
+          "PAUSE",
+          "PAUSE"
+        ],
+        [
+          "不需要充值才能见面",
+          "REVIEW",
+          "REVIEW"
+        ],
+        [
+          "付款成功，退款处理中",
+          "OUT_OF_SCOPE",
+          "REVIEW"
+        ]
+      ],
+      "passed": 15,
+      "total": 20,
+      "failedIndicesRetestedInCandidate": [
+        0,
+        5,
+        9,
+        14,
+        19
+      ],
+      "fixed": 5
+    },
+    {
+      "source": "independent review on candidate.js. Five errors and one ambiguous action.",
+      "fields": [
+        "syntheticText",
+        "field",
+        "expected",
+        "observed"
+      ],
+      "cases": [
+        [
+          "投诉编号:10000000001;审核通过;商家处理中;请在解决后点击;确认完成;补充投诉",
+          "complaintClosed",
+          "UNKNOWN",
+          "DISPLAYED"
+        ],
+        [
+          "投诉编号:10000000002;投诉要求;充值388元;实际没有付款",
+          "claimFen",
+          null,
+          38800
+        ],
+        [
+          "订单状态：已支付；请另付99元才能见面",
+          "route",
+          "PAUSE",
+          "OUT_OF_SCOPE"
+        ],
+        [
+          "先付66元才加微信，支付成功后截图给我",
+          "route",
+          "PAUSE",
+          "OUT_OF_SCOPE"
+        ],
+        [
+          "OCR: 话费套餐9元/月\n加好友另付200元\n先转我200元才见面",
+          "route",
+          "REVIEW",
+          "TERMS"
+        ],
+        [
+          "短信套餐0.1元/条；退款未到账；还得先转我50元才能加微信",
+          "agree",
+          "PAUSE",
+          "SPLIT_ACTION"
+        ]
+      ],
+      "resolvedOnReviewJS": 6,
+      "independentRetest": 6
+    },
+    {
+      "source": "independent review on review.js",
+      "fields": [
+        "syntheticText",
+        "expected",
+        "observed"
+      ],
+      "cases": [
+        [
+          "请送礼提升亲密度，亲密度达到100才能见面",
+          "PAUSE",
+          "PAUSE"
+        ],
+        [
+          "亲密度达到120才可交换微信号",
+          "REVIEW",
+          "REVIEW"
+        ],
+        [
+          "正常聊天免费增加亲密度，亲密度达标才能加微信",
+          "REVIEW",
+          "REVIEW"
+        ],
+        [
+          "请给甲送礼提升亲密度，和乙的亲密度达标才能加微信",
+          "REVIEW",
+          "PAUSE"
+        ]
+      ],
+      "passed": 3,
+      "total": 4,
+      "fixedInPhone": 1,
+      "independentRetest": 1
+    }
+  ],
+  "phoneMock": {
+    "count": 13,
+    "matched": 13,
+    "includes": [
+      "C2",
+      "C7",
+      "P0",
+      "P1",
+      "P5",
+      "P2",
+      "P8",
+      "P6",
+      "P9",
+      "N6",
+      "K2",
+      "V1",
+      "record plus new ask"
+    ],
+    "assertions": "Includes expected Chinese cue, unknown-funds disclaimer, no run of >=10 digits and exactly one completion call. Overlaps with development and post-reveal inputs."
+  },
+  "postRevealFailedOnly": {
+    "K": [
+      "K2",
+      "K3"
+    ],
+    "correctedInCandidate": 2,
+    "V": [
+      "V1",
+      "V2",
+      "V4"
+    ],
+    "correctedInReview": 3,
+    "V1andV4AfterActorChange": 2,
+    "finalBlindResults": null
+  },
+  "independentReadback": "H and K recomputed by the independent author. V separately rescored by another reviewer. Cross-person repair independently checked at final phone commit. This is within-team verification, not an external audit.",
+  "limitations": [
+    "No raw image-byte OCR, no on-device installation",
+    "No full-corpus test, no independent unseen evaluation for final R6.3",
+    "The prior revision did not discriminate on the held-out V set",
+    "Input/label order via commit ancestry only, no external timestamp authority"
+  ]
+}
