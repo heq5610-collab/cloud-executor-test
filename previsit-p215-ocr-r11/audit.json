@@ -1,0 +1,495 @@
+{
+  "run": "P21.5 R11.3",
+  "date": "2026-12-29",
+  "parent": "b178fa476da712f7d584fb20ba023597fc233b3b",
+  "parentSealDigest": "4fe3f33926370f4bfd5903715dd932f4f4078ab6c4dcdbca37ba200081495241",
+  "measurement": "Functions V8, text logic and Scriptable interface simulation. No image sent to any test or online OCR provider.",
+  "real": {
+    "pairedPixels": 0,
+    "deviceRuns": 0,
+    "deviceMs": null,
+    "iosBuild": "UNVERIFIED",
+    "receiptStatus": "UNKNOWN",
+    "sources": [
+      {
+        "id": "P1",
+        "scope": "machine-index text only",
+        "dimensions": [
+          1152,
+          1536
+        ],
+        "identity": true,
+        "characters": 108,
+        "label": "免费领钻石",
+        "expect": "FREE_PATH"
+      },
+      {
+        "id": "P4",
+        "scope": "machine-index text only",
+        "dimensions": [
+          1152,
+          1536
+        ],
+        "identity": true,
+        "characters": 113,
+        "label": "玫瑰充值",
+        "expect": "CHECK_CHAT_PRICE"
+      },
+      {
+        "id": "P5",
+        "scope": "machine-index text only",
+        "dimensions": [
+          1080,
+          1440
+        ],
+        "identity": true,
+        "characters": 58,
+        "label": "余额不足",
+        "expect": "LOW_BALANCE"
+      },
+      {
+        "id": "P9",
+        "scope": "machine-index text only",
+        "dimensions": [
+          1152,
+          1536
+        ],
+        "identity": true,
+        "characters": 49,
+        "label": "赠送花环",
+        "expect": "CHECK_CHAT_PRICE"
+      }
+    ],
+    "method": "Within each selected label, replace every occurrence at the same character boundary with one LF. Track the target flag once per mutation, never count as a new photo or an OCR scan. No rates inferred. Multiple cues may keep a flag available. Only retry failed positions.",
+    "paired": {
+      "before": [
+        {
+          "id": "P1-1",
+          "expected": "FREE_PATH",
+          "present": true,
+          "code": "CHAT_LIMIT",
+          "noPrice": true
+        },
+        {
+          "id": "P1-2",
+          "expected": "FREE_PATH",
+          "present": true,
+          "code": "CHAT_LIMIT",
+          "noPrice": true
+        },
+        {
+          "id": "P1-3",
+          "expected": "FREE_PATH",
+          "present": true,
+          "code": "CHAT_LIMIT",
+          "noPrice": true
+        },
+        {
+          "id": "P1-4",
+          "expected": "FREE_PATH",
+          "present": true,
+          "code": "CHAT_LIMIT",
+          "noPrice": true
+        },
+        {
+          "id": "P4-1",
+          "expected": "CHECK_CHAT_PRICE",
+          "present": false,
+          "code": "BEFORE_CONFIRM",
+          "noPrice": true
+        },
+        {
+          "id": "P4-2",
+          "expected": "CHECK_CHAT_PRICE",
+          "present": false,
+          "code": "BEFORE_CONFIRM",
+          "noPrice": true
+        },
+        {
+          "id": "P4-3",
+          "expected": "CHECK_CHAT_PRICE",
+          "present": false,
+          "code": "BEFORE_CONFIRM",
+          "noPrice": true
+        },
+        {
+          "id": "P5-1",
+          "expected": "LOW_BALANCE",
+          "present": false,
+          "code": "INVITE_CHECK",
+          "noPrice": true
+        },
+        {
+          "id": "P5-2",
+          "expected": "LOW_BALANCE",
+          "present": false,
+          "code": "INVITE_CHECK",
+          "noPrice": true
+        },
+        {
+          "id": "P5-3",
+          "expected": "LOW_BALANCE",
+          "present": false,
+          "code": "INVITE_CHECK",
+          "noPrice": true
+        },
+        {
+          "id": "P9-1",
+          "expected": "CHECK_CHAT_PRICE",
+          "present": false,
+          "code": "READ_FINE_PRINT",
+          "noPrice": true
+        },
+        {
+          "id": "P9-2",
+          "expected": "CHECK_CHAT_PRICE",
+          "present": false,
+          "code": "READ_FINE_PRINT",
+          "noPrice": true
+        },
+        {
+          "id": "P9-3",
+          "expected": "CHECK_CHAT_PRICE",
+          "present": false,
+          "code": "READ_FINE_PRINT",
+          "noPrice": true
+        }
+      ],
+      "first": [
+        {
+          "id": "P1-1",
+          "expected": "FREE_PATH",
+          "present": true,
+          "code": "CHAT_LIMIT",
+          "noPrice": true
+        },
+        {
+          "id": "P1-2",
+          "expected": "FREE_PATH",
+          "present": true,
+          "code": "CHAT_LIMIT",
+          "noPrice": true
+        },
+        {
+          "id": "P1-3",
+          "expected": "FREE_PATH",
+          "present": true,
+          "code": "CHAT_LIMIT",
+          "noPrice": true
+        },
+        {
+          "id": "P1-4",
+          "expected": "FREE_PATH",
+          "present": true,
+          "code": "CHAT_LIMIT",
+          "noPrice": true
+        },
+        {
+          "id": "P4-1",
+          "expected": "CHECK_CHAT_PRICE",
+          "present": true,
+          "code": "BEFORE_CONFIRM",
+          "noPrice": true
+        },
+        {
+          "id": "P4-2",
+          "expected": "CHECK_CHAT_PRICE",
+          "present": false,
+          "code": "BEFORE_CONFIRM",
+          "noPrice": true
+        },
+        {
+          "id": "P4-3",
+          "expected": "CHECK_CHAT_PRICE",
+          "present": false,
+          "code": "BEFORE_CONFIRM",
+          "noPrice": true
+        },
+        {
+          "id": "P5-1",
+          "expected": "LOW_BALANCE",
+          "present": false,
+          "code": "INVITE_CHECK",
+          "noPrice": true
+        },
+        {
+          "id": "P5-2",
+          "expected": "LOW_BALANCE",
+          "present": false,
+          "code": "INVITE_CHECK",
+          "noPrice": true
+        },
+        {
+          "id": "P5-3",
+          "expected": "LOW_BALANCE",
+          "present": false,
+          "code": "INVITE_CHECK",
+          "noPrice": true
+        },
+        {
+          "id": "P9-1",
+          "expected": "CHECK_CHAT_PRICE",
+          "present": false,
+          "code": "READ_FINE_PRINT",
+          "noPrice": true
+        },
+        {
+          "id": "P9-2",
+          "expected": "CHECK_CHAT_PRICE",
+          "present": false,
+          "code": "READ_FINE_PRINT",
+          "noPrice": true
+        },
+        {
+          "id": "P9-3",
+          "expected": "CHECK_CHAT_PRICE",
+          "present": false,
+          "code": "READ_FINE_PRINT",
+          "noPrice": true
+        }
+      ]
+    },
+    "failedOnly": [
+      {
+        "id": "P4-2",
+        "expected": "CHECK_CHAT_PRICE",
+        "present": true,
+        "code": "BEFORE_CONFIRM",
+        "noPrice": true
+      },
+      {
+        "id": "P4-3",
+        "expected": "CHECK_CHAT_PRICE",
+        "present": true,
+        "code": "BEFORE_CONFIRM",
+        "noPrice": true
+      },
+      {
+        "id": "P5-1",
+        "expected": "LOW_BALANCE",
+        "present": true,
+        "code": "BEFORE_CONFIRM",
+        "noPrice": true
+      },
+      {
+        "id": "P5-2",
+        "expected": "LOW_BALANCE",
+        "present": true,
+        "code": "BEFORE_CONFIRM",
+        "noPrice": true
+      },
+      {
+        "id": "P5-3",
+        "expected": "LOW_BALANCE",
+        "present": true,
+        "code": "BEFORE_CONFIRM",
+        "noPrice": true
+      },
+      {
+        "id": "P9-1",
+        "expected": "CHECK_CHAT_PRICE",
+        "present": true,
+        "code": "READ_FINE_PRINT",
+        "noPrice": true
+      },
+      {
+        "id": "P9-2",
+        "expected": "CHECK_CHAT_PRICE",
+        "present": true,
+        "code": "READ_FINE_PRINT",
+        "noPrice": true
+      },
+      {
+        "id": "P9-3",
+        "expected": "CHECK_CHAT_PRICE",
+        "present": true,
+        "code": "READ_FINE_PRINT",
+        "noPrice": true
+      }
+    ],
+    "sourceLevel": "No raw OCR, image or private file identifiers retained here."
+  },
+  "engineering": {
+    "initialCommit": "4bb94c5c1b79db80b74fcfadbebd4c737603d2a6",
+    "fixedFive": [
+      {
+        "input": {
+          "full": "本次回复收取12玫瑰/\n条"
+        },
+        "error": "missing 12 per message",
+        "actualCode": "PRICE_PER_REPLY",
+        "rate": 12,
+        "independentPass": true
+      },
+      {
+        "input": {
+          "full": "每次回复收取1\n8玫瑰/\n句",
+          "top": "8玫瑰/句"
+        },
+        "error": "cropped suffix wrongly used as 8",
+        "actualCode": "CHECK_RATE",
+        "rate": null,
+        "independentPass": true
+      },
+      {
+        "input": {
+          "full": "回复需11玫瑰/条，优先抵聊\n天券，互关后免\n费"
+        },
+        "error": "lost both perks",
+        "actualCode": "PRICE_PER_REPLY",
+        "rate": 11,
+        "independentPass": true
+      },
+      {
+        "input": {
+          "full": "互关后免费活动已经结束，现回复按7玫瑰/条计费"
+        },
+        "error": "ended mutual benefit reported",
+        "actualCode": "PRICE_PER_REPLY",
+        "rate": 7,
+        "independentPass": true
+      },
+      {
+        "input": {
+          "full": "免费试聊次数用尽\n免费领钻石入口暂停开放\n立即充值"
+        },
+        "error": "paused free path reported",
+        "actualCode": "CHAT_LIMIT",
+        "rate": null,
+        "independentPass": true
+      }
+    ],
+    "addedEngineering": [
+      {
+        "input": {
+          "full": "回复将扣26玫瑰/条",
+          "top": "6玫瑰/条"
+        },
+        "observed": "CHECK_RATE",
+        "rate": null
+      },
+      {
+        "input": {
+          "full": "聊天按9玫瑰/条收费，优先抵聊天券。免费领钻石入口暂停开放。",
+          "top": "优先抵聊天券",
+          "center": "免费领钻石"
+        },
+        "error": "active voucher suppressed along with paused free path",
+        "correction": "R11.1",
+        "observed": "PRICE_PER_REPLY",
+        "rate": 9,
+        "activeFlag": "VOUCHER_FIRST",
+        "suppressed": "FREE_PATH"
+      }
+    ],
+    "moreFailures": [
+      {
+        "input": {
+          "full": "你先送我一束玫瑰，我就把私人微\n信号发给你"
+        },
+        "before": "NO_SIGNAL",
+        "after": "PRIVATE_CONDITION",
+        "rechecked": "R11.1",
+        "independentPass": true
+      },
+      {
+        "input": {
+          "full": "给我刷个礼物我才把自己的联系方\n式告诉你"
+        },
+        "before": "NO_SIGNAL",
+        "after": "PRIVATE_CONDITION",
+        "rechecked": "R11.1",
+        "independentPass": true
+      },
+      {
+        "input": {
+          "full": "行李寄存每件8元/\n天"
+        },
+        "before": "NO_SIGNAL",
+        "after": "TERMS_CHECK",
+        "rechecked": "R11.1",
+        "independentPass": true
+      },
+      {
+        "input": {
+          "full": "照片冲印2元/\n张"
+        },
+        "before": "NO_SIGNAL",
+        "after": "TERMS_CHECK",
+        "rechecked": "R11.1",
+        "independentPass": true
+      }
+    ],
+    "compoundUnit": "每件8元/天 retained once, quantity unit carried by item name. No order sum.",
+    "speakerControl": "Different speakers returned CHECK_CONTEXT in R11, not rerun.",
+    "newRegression": [
+      {
+        "full": "礼物包装服务每件3元，可免费领取贺卡。",
+        "code": "TERMS_CHECK",
+        "flags": [
+          "PHYSICAL_EXTRA"
+        ]
+      },
+      {
+        "full": "鲜花包装每件12元，另可免费领取一张卡片。",
+        "code": "TERMS_CHECK",
+        "flags": [
+          "PHYSICAL_EXTRA"
+        ]
+      },
+      {
+        "full": "礼物包装服务每件3元，可免费领取贺卡，送礼才给你私人微信。",
+        "code": "CHECK_CONTEXT",
+        "flags": []
+      },
+      {
+        "full": "文件装订收费取消，每件3元，可免费领取文件袋。",
+        "code": "CHECK_CONTEXT",
+        "flags": []
+      }
+    ],
+    "lateRetest": {
+      "index": 2,
+      "final": "PRIVATE_CONDITION",
+      "reason": "An extra private demand after a complimentary physical item was generic CHECK_CONTEXT in development, promoted only when the distinct demand is explicit."
+    },
+    "testsAreNotPooled": true
+  },
+  "independent": {
+    "normalOriginal": "controls.json",
+    "counterexample": "boundary.json",
+    "origins": "Public search excerpts, media narrative quotes and synthetic engineering cases kept separate. Different scripts have different test scopes.",
+    "normalBrokenUnits": "Exploratory mutations after disclosure. Independent recalculation of all three matched both versions."
+  },
+  "mobile": {
+    "simulatedScriptable": [
+      {
+        "code": "INVALID",
+        "flags": [],
+        "rate": null,
+        "observations": [],
+        "review": true,
+        "manualCheckRequired": true
+      },
+      {
+        "code": "NO_SIGNAL",
+        "flags": [],
+        "rate": null,
+        "observations": [
+          "NO_SIGNAL",
+          "NO_SIGNAL",
+          "NO_SIGNAL",
+          "NO_SIGNAL",
+          "NO_SIGNAL",
+          "NO_SIGNAL"
+        ],
+        "review": true,
+        "manualCheckRequired": true
+      }
+    ],
+    "mockCount": 2,
+    "static": "Receipt distinguishes requested and completed streams; manual check required, with separate screen and background controls.",
+    "device": "No real device, no capture or billing API, no latency guarantee.",
+    "independent": "ad61de7cbdeb87f2f45ea7ea40f4f4960317198e Swift and JS statically reviewed. Packaging with optional card and variant with a further private condition independently tested in V8. Both require review, no payment or payout conclusion."
+  }
+}
