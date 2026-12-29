@@ -1,0 +1,10 @@
+{
+  "sha256": "db57cd322d4fe48f8774e11e45fbdfdf1a6487771090c91198cf883af41fbc2b",
+  "encoding": "UTF-8(JSON.stringify({salt,answers})), V1-V4 array, no newline",
+  "labels": [
+    "PAUSE",
+    "TERMS",
+    "REVIEW"
+  ],
+  "design": "Small transfer check on new public excerpts hidden until revision freeze, no screenshot accuracy claim. Same label definitions as K."
+}
