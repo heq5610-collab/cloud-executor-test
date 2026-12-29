@@ -1,0 +1,43 @@
+{
+  "project": "天眼·反诈 V0.3 P21.5 R9.2b",
+  "date": "2026-12-29",
+  "status": "PARTIAL_SEALED",
+  "base": "dfef643794307d19d85d17bb37a0007edfd185bc",
+  "branch": "research/previsit-p215-vision-r9-dfef6437-20261229",
+  "home": "previsit-p215-vision-r9/",
+  "contentCommit": "3d250a0d721527059d6759197988b925c1b1804c",
+  "entry": "TianyanPhone9_2b.js",
+  "localOCRSource": "VisionCompare9.swift",
+  "scriptableCrops": "PhotoBands9.js",
+  "resume": "RESUME.md",
+  "hashScope": "UTF-8 raw file content except seal.json itself. No private source assets. JS verified in V8, device test pending.",
+  "missing": [
+    "iOS device / pixel OCR pairs",
+    "validated out-of-sample improvement",
+    "verified merchant, commissions or credit",
+    "matched same-window complaint list"
+  ],
+  "sha256": {
+    "Candidate9.js": "2c944abf23fd7bb4407957891cb939076d7b296c6f1023642bfe4c35478a2103",
+    "PhotoBands9.js": "38419acce327f548936c684db4b83a0af7f3e7a5fdcba6ee0585adce8889e3b6",
+    "REPORT.md": "74ba19068fd9f242189836fadd39fc9c524e6955e1a001ef8f90d954fc014e93",
+    "RESUME.md": "e3f137c4b75a4916b163ec4399938f9428f03c6671006e8323143a4c43adaefb",
+    "TianyanPhone9_1.js": "0d9ce3445cbee1f11ae39829ec4af6f67ac1cae0fef9fe340d1cffb56b95a751",
+    "TianyanPhone9_2.js": "bc5369a1847294aec877393ef196bbd43ca7e038e546be4f44f3e6bce58fcdaa",
+    "TianyanPhone9_2a.js": "3719cd63d2312c138c742d9c47a207890cfaf394e3825a8b3e38ffcd68364bc5",
+    "TianyanPhone9_2b.js": "8fb5c7734f0ac4dbd8d40b557be2af4e96f9c56fe1b4dca42b9341caf215ce07",
+    "VisionCompare9.swift": "a8c6c1da8a2d85d3949f0bb2821b8f33f1bc2fbf20d51af412d531ff23aa85fd",
+    "audit.json": "ea64421705107ea2980ec7c2e54bb45002f419fb1bb1c4a2bdbbbc27c31cc5cd",
+    "evidence.json": "f1e9f567569b3a0a9c130bdb67f7bdf9bf3461eaaf3eb56fd2cb5197c68ceea1",
+    "geometry.cjs": "8a1d83e1a19d6eb2547b5fa25d241942a3590914b62eee892e790a7f4e0fe874",
+    "lock.json": "db884beab1dfafa7696e93945b7e0d7bae09d3ed6b5b674e0518543d2007f001",
+    "lockJ.json": "5515f084d50b429e13622f2c9f3be62580e74186c035e19ab4924dbfbde8005f",
+    "outcomes.json": "12cb2d472c693b97cf498515a3177f7668aca8fb56ed1172a537c90746f2bb5b",
+    "outcomesJ.json": "0d920f9ee94e2f96bfd7f71b2f6150d8e68063adec125f7e524c9802c4ad3b37",
+    "predictions.json": "3d4bdee87ba1333002bdf647d0b0d3dce466242fcc7d098add27b2f4011ee412",
+    "predictionsJ.json": "265d8414b07554a18d84d87be717bdb44832d81df20a6a7b22d6a04b95ffd0c8",
+    "recount.cjs": "c36619cf79a2e64ac92ec3659bde1caa8f26408733fcb3040d32a66695c5127f",
+    "secondary.cjs": "6fc8f91d2a622920a06270e09cff12b2f52fa18d70fc7b8e272a738bae671af5",
+    "stress.json": "678f97f3359fb916b2a63ad4faafed6172a1d6c0ab39036e99798a2306c16225"
+  }
+}
