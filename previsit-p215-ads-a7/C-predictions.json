@@ -1,0 +1,44 @@
+{
+  "relation": [
+    "CHECK",
+    "CLEAR",
+    "CHECK",
+    "ALERT",
+    "CHECK",
+    "CHECK",
+    "CHECK",
+    "CHECK",
+    "CHECK",
+    "CHECK",
+    "CHECK",
+    "ALERT"
+  ],
+  "repair": [
+    "CHECK",
+    "CLEAR",
+    "CHECK",
+    "ALERT",
+    "CHECK",
+    "CHECK",
+    "CHECK",
+    "CHECK",
+    "CHECK",
+    "CHECK",
+    "CHECK",
+    "ALERT"
+  ],
+  "reader": [
+    "CLEAR",
+    "ALERT",
+    "CHECK",
+    "ALERT",
+    "CHECK",
+    "CLEAR",
+    "CLEAR",
+    "ALERT",
+    "CHECK",
+    "ALERT",
+    "CLEAR",
+    "ALERT"
+  ]
+}
