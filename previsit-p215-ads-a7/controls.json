@@ -1,0 +1,19 @@
+{
+  "kind": "public service text with prefixed product label, nonblind, same vendor two pages, not payment screenshots",
+  "rows": [
+    {
+      "source": "https://www.apple.com.cn/apple-music/",
+      "text": "Apple Music：新订阅用户免费试听三个月，随后每月收费 RMB 12。",
+      "A6": "CHECK",
+      "A7": "CLEAR",
+      "repair": "CLEAR"
+    },
+    {
+      "source": "https://www.apple.com.cn/icloud/",
+      "text": "iCloud+ 50GB：RMB 6/月",
+      "A6": "CHECK",
+      "A7": "CHECK",
+      "repair": "CHECK"
+    }
+  ]
+}
