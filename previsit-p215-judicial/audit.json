@@ -1,0 +1,77 @@
+{
+  "engineering": [
+    {
+      "name": "consumer closed no resolution",
+      "pass": true
+    },
+    {
+      "name": "consumer resolved no payout",
+      "pass": true
+    },
+    {
+      "name": "private complaint not official mediation",
+      "pass": true
+    },
+    {
+      "name": "official mediation termination no penalty",
+      "pass": true
+    },
+    {
+      "name": "official case opened no penalty",
+      "pass": true
+    },
+    {
+      "name": "official penalty distinct",
+      "pass": true
+    },
+    {
+      "name": "allegation not conviction",
+      "pass": true
+    },
+    {
+      "name": "case civil not criminal",
+      "pass": true
+    },
+    {
+      "name": "documented conviction",
+      "pass": true
+    },
+    {
+      "name": "service quantity fulfilled",
+      "pass": true
+    },
+    {
+      "name": "partial delivery",
+      "pass": true
+    },
+    {
+      "name": "unknown contract",
+      "pass": true
+    },
+    {
+      "name": "court order not paid",
+      "pass": true
+    },
+    {
+      "name": "actual refund verified",
+      "pass": true
+    },
+    {
+      "name": "article27 no private trigger",
+      "pass": true
+    },
+    {
+      "name": "article27 documented trigger",
+      "pass": true
+    }
+  ],
+  "mathChecks": {
+    "sum": true,
+    "share": true,
+    "platform": true,
+    "company": true,
+    "balance": true
+  },
+  "independent_sources": "complaints agent independently retrieved comparable cases; commission agent independently searched target official actions; no new target disposition confirmed",
+  "limits": "engineered tests with explicit evidence flags, not independent blind test, not legal classifier; no target conviction or administrative action inferred"
+}
