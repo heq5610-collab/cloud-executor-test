@@ -1,0 +1,29 @@
+{
+  "status": "PARTIAL_SEALED",
+  "parent": "1591ff83cf85bdbee30031d1f5efc3665455f952",
+  "contentCommit": "4939ba392f79433e818d210cb49fb8f6efb8b130",
+  "sha256": {
+    "PHONE_OCR.md": "8856edb6e459864976313f78fe74b02359cf2acbb584d36f10c08185307ae910",
+    "questions.json": "fd64e93f50b94931933610a511b785a462e9b1fe71d8c02a7ac556d51e8b740e",
+    "predictions.json": "0760cfa6b828d6cee5194f98cebcfe8f5a55240e113dcc2a6125ed6264215f54",
+    "answers.json": "9fdfd5bde37b4ebfb600ed75e7804ea7940bd3e61831c59431c9b9e063dd69e6",
+    "candidate_r2.js": "e5d0c9cf2c6704f6f2921e4c26d940c1217abddf2dbbc013ba0571ffcb7042d1",
+    "refund_ledger.js": "fda739e4e378b6a7794456447e16827c17fecbd3cd23f943d3dbb86125d2a80a",
+    "audit.json": "de0eb67ddaacb858b9eee4295e6231b040dd86bc2f8da4d4bc363466daa8073c",
+    "evidence.json": "bb361e094a1c857d4b953ed82db3a4ebba0567b3b4d8d1bcfba0ea71bce6934a"
+  },
+  "checks": {
+    "question": true,
+    "answer": true,
+    "predictionExact": true,
+    "blindAndIndependent": true,
+    "regression": true,
+    "ledger": true
+  },
+  "blockers": [
+    "R2 fresh unseen validation",
+    "phone offline run and actual pixel OCR",
+    "verified target merchant/commission/receipts",
+    "full complaint corpus"
+  ]
+}
