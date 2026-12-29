@@ -1,0 +1,510 @@
+[
+  {
+    "detector": "legacy",
+    "method": "full",
+    "totals": {
+      "targets": 13,
+      "raw": 11,
+      "unique": 11,
+      "located": 10,
+      "magnitude": 0,
+      "exact": 0,
+      "missed": 13,
+      "unmatched": 11
+    },
+    "items": [
+      {
+        "id": "P1",
+        "targets": 4,
+        "raw": 4,
+        "unique": 4,
+        "located": 3,
+        "magnitude": 0,
+        "exact": 0,
+        "missed": 4,
+        "unmatched": 4,
+        "hits": [
+          {
+            "x": 172,
+            "y": 624,
+            "candidate": "682.65"
+          },
+          {
+            "x": 148,
+            "y": 663,
+            "candidate": "317.45"
+          },
+          {
+            "x": 134,
+            "y": 746,
+            "candidate": "90.00"
+          },
+          {
+            "x": 353,
+            "y": 927,
+            "candidate": "186.10"
+          }
+        ],
+        "referenceIndex": [
+          -1,
+          -1,
+          -1,
+          -1
+        ]
+      },
+      {
+        "id": "P2",
+        "targets": 2,
+        "raw": 1,
+        "unique": 1,
+        "located": 1,
+        "magnitude": 0,
+        "exact": 0,
+        "missed": 2,
+        "unmatched": 1,
+        "hits": [
+          {
+            "x": 367,
+            "y": 420,
+            "candidate": "182.40"
+          }
+        ],
+        "referenceIndex": [
+          -1
+        ]
+      },
+      {
+        "id": "P3",
+        "targets": 7,
+        "raw": 6,
+        "unique": 6,
+        "located": 6,
+        "magnitude": 0,
+        "exact": 0,
+        "missed": 7,
+        "unmatched": 6,
+        "hits": [
+          {
+            "x": 65,
+            "y": 447,
+            "candidate": "0000.08"
+          },
+          {
+            "x": 244,
+            "y": 447,
+            "candidate": "0790.82"
+          },
+          {
+            "x": 333,
+            "y": 524,
+            "candidate": "130.22"
+          },
+          {
+            "x": 347,
+            "y": 798,
+            "candidate": "189.92"
+          },
+          {
+            "x": 347,
+            "y": 871,
+            "candidate": "109.02"
+          },
+          {
+            "x": 347,
+            "y": 945,
+            "candidate": "199.92"
+          }
+        ],
+        "referenceIndex": [
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1
+        ]
+      }
+    ]
+  },
+  {
+    "detector": "legacy",
+    "method": "bands",
+    "totals": {
+      "targets": 13,
+      "raw": 16,
+      "unique": 12,
+      "located": 10,
+      "magnitude": 1,
+      "exact": 1,
+      "missed": 12,
+      "unmatched": 11
+    },
+    "items": [
+      {
+        "id": "P1",
+        "targets": 4,
+        "raw": 9,
+        "unique": 5,
+        "located": 3,
+        "magnitude": 1,
+        "exact": 1,
+        "missed": 3,
+        "unmatched": 4,
+        "hits": [
+          {
+            "x": 172,
+            "y": 624,
+            "candidate": "682.65"
+          },
+          {
+            "x": 148,
+            "y": 663,
+            "candidate": "317.45"
+          },
+          {
+            "x": 144,
+            "y": 746,
+            "candidate": "0.00"
+          },
+          {
+            "x": 134,
+            "y": 746,
+            "candidate": "90.00"
+          },
+          {
+            "x": 353,
+            "y": 927,
+            "candidate": "186.10"
+          }
+        ],
+        "referenceIndex": [
+          -1,
+          -1,
+          2,
+          -1,
+          -1
+        ]
+      },
+      {
+        "id": "P2",
+        "targets": 2,
+        "raw": 1,
+        "unique": 1,
+        "located": 1,
+        "magnitude": 0,
+        "exact": 0,
+        "missed": 2,
+        "unmatched": 1,
+        "hits": [
+          {
+            "x": 367,
+            "y": 420,
+            "candidate": "182.40"
+          }
+        ],
+        "referenceIndex": [
+          -1
+        ]
+      },
+      {
+        "id": "P3",
+        "targets": 7,
+        "raw": 6,
+        "unique": 6,
+        "located": 6,
+        "magnitude": 0,
+        "exact": 0,
+        "missed": 7,
+        "unmatched": 6,
+        "hits": [
+          {
+            "x": 65,
+            "y": 447,
+            "candidate": "0000.08"
+          },
+          {
+            "x": 244,
+            "y": 447,
+            "candidate": "0790.82"
+          },
+          {
+            "x": 333,
+            "y": 524,
+            "candidate": "130.22"
+          },
+          {
+            "x": 347,
+            "y": 798,
+            "candidate": "189.92"
+          },
+          {
+            "x": 347,
+            "y": 871,
+            "candidate": "109.02"
+          },
+          {
+            "x": 347,
+            "y": 945,
+            "candidate": "199.92"
+          }
+        ],
+        "referenceIndex": [
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1
+        ]
+      }
+    ]
+  },
+  {
+    "detector": "candidate",
+    "method": "full",
+    "totals": {
+      "targets": 13,
+      "raw": 10,
+      "unique": 10,
+      "located": 9,
+      "magnitude": 4,
+      "exact": 4,
+      "missed": 9,
+      "unmatched": 6
+    },
+    "items": [
+      {
+        "id": "P1",
+        "targets": 4,
+        "raw": 4,
+        "unique": 4,
+        "located": 3,
+        "magnitude": 1,
+        "exact": 1,
+        "missed": 3,
+        "unmatched": 3,
+        "hits": [
+          {
+            "x": 172,
+            "y": 624,
+            "candidate": "682.55"
+          },
+          {
+            "x": 133,
+            "y": 663,
+            "candidate": "8317.05"
+          },
+          {
+            "x": 134,
+            "y": 746,
+            "candidate": "80.00"
+          },
+          {
+            "x": 338,
+            "y": 926,
+            "candidate": "2106.19"
+          }
+        ],
+        "referenceIndex": [
+          -1,
+          -1,
+          -1,
+          3
+        ]
+      },
+      {
+        "id": "P2",
+        "targets": 2,
+        "raw": 2,
+        "unique": 2,
+        "located": 2,
+        "magnitude": 0,
+        "exact": 0,
+        "missed": 2,
+        "unmatched": 2,
+        "hits": [
+          {
+            "x": 170,
+            "y": 161,
+            "candidate": "82.00"
+          },
+          {
+            "x": 379,
+            "y": 420,
+            "candidate": "82.40"
+          }
+        ],
+        "referenceIndex": [
+          -1,
+          -1
+        ]
+      },
+      {
+        "id": "P3",
+        "targets": 7,
+        "raw": 4,
+        "unique": 4,
+        "located": 4,
+        "magnitude": 3,
+        "exact": 3,
+        "missed": 4,
+        "unmatched": 1,
+        "hits": [
+          {
+            "x": 343,
+            "y": 524,
+            "candidate": "99.92"
+          },
+          {
+            "x": 357,
+            "y": 798,
+            "candidate": "99.92"
+          },
+          {
+            "x": 357,
+            "y": 871,
+            "candidate": "99.92"
+          },
+          {
+            "x": 347,
+            "y": 944,
+            "candidate": "899.92"
+          }
+        ],
+        "referenceIndex": [
+          2,
+          4,
+          5,
+          -1
+        ]
+      }
+    ]
+  },
+  {
+    "detector": "candidate",
+    "method": "bands",
+    "totals": {
+      "targets": 13,
+      "raw": 16,
+      "unique": 11,
+      "located": 9,
+      "magnitude": 5,
+      "exact": 5,
+      "missed": 8,
+      "unmatched": 6
+    },
+    "items": [
+      {
+        "id": "P1",
+        "targets": 4,
+        "raw": 9,
+        "unique": 5,
+        "located": 3,
+        "magnitude": 2,
+        "exact": 2,
+        "missed": 2,
+        "unmatched": 3,
+        "hits": [
+          {
+            "x": 172,
+            "y": 624,
+            "candidate": "682.55"
+          },
+          {
+            "x": 133,
+            "y": 663,
+            "candidate": "8317.05"
+          },
+          {
+            "x": 144,
+            "y": 746,
+            "candidate": "0.00"
+          },
+          {
+            "x": 134,
+            "y": 746,
+            "candidate": "80.00"
+          },
+          {
+            "x": 338,
+            "y": 926,
+            "candidate": "2106.19"
+          }
+        ],
+        "referenceIndex": [
+          -1,
+          -1,
+          2,
+          -1,
+          3
+        ]
+      },
+      {
+        "id": "P2",
+        "targets": 2,
+        "raw": 3,
+        "unique": 2,
+        "located": 2,
+        "magnitude": 0,
+        "exact": 0,
+        "missed": 2,
+        "unmatched": 2,
+        "hits": [
+          {
+            "x": 170,
+            "y": 161,
+            "candidate": "82.00"
+          },
+          {
+            "x": 379,
+            "y": 420,
+            "candidate": "82.40"
+          }
+        ],
+        "referenceIndex": [
+          -1,
+          -1
+        ]
+      },
+      {
+        "id": "P3",
+        "targets": 7,
+        "raw": 4,
+        "unique": 4,
+        "located": 4,
+        "magnitude": 3,
+        "exact": 3,
+        "missed": 4,
+        "unmatched": 1,
+        "hits": [
+          {
+            "x": 343,
+            "y": 524,
+            "candidate": "99.92"
+          },
+          {
+            "x": 357,
+            "y": 798,
+            "candidate": "99.92"
+          },
+          {
+            "x": 357,
+            "y": 871,
+            "candidate": "99.92"
+          },
+          {
+            "x": 347,
+            "y": 944,
+            "candidate": "899.92"
+          }
+        ],
+        "referenceIndex": [
+          2,
+          4,
+          5,
+          -1
+        ]
+      }
+    ]
+  }
+]
