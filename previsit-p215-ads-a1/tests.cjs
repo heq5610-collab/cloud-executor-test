@@ -6,7 +6,7 @@ function runTests(compareAd) {
   const first={...common,kind:"AD_IMPRESSION",liveDisplay:true,evidence:"F1",event:"E1",advertiser:"S1",creative:"C1",destination:"D1",shownAt:at("09:00")};
   const rc={...common,kind:"AD_PLATFORM_RECEIPT",ticket:"R1",receiptAt:at("10:00")};
   const second={...first,evidence:"F2",event:"E2",shownAt:at("14:01")};
-  const stop={action:"STOP_THIS_AD",actionChecked:true,scopeChecked:true,effectiveAt:at("14:00")};
+  const stop={action:"STOP_THIS_AD",actionChecked:true,scopeChecked:true,revoked:false,resumedAt:null,stopStillApplicable:true,effectiveAt:at("14:00")};
   const observed="OBSERVED_AFTER_RECEIPT_REVIEW";
   const fixtures=[
     ["incomplete","INCOMPLETE",{},null],
@@ -41,6 +41,17 @@ function runTests(compareAd) {
     ["before-stop",observed,{},stop,{shownAt:at("13:00")}],
     ["equal-stop",observed,{},stop,{shownAt:at("14:00")}],
     ["out-of-scope",observed,{},{...stop,scopeChecked:false}],
+    ["revoked",observed,{},{...stop,revoked:true}],
+    ["resumed",observed,{},{...stop,resumedAt:at("14:00")}],
+    ["scope-unknown",observed,{},{...stop,stopStillApplicable:null}],
+    ["pending-id","MISSING_adId",{adId:"待核实"},{adId:"待核实"},{adId:"待核实"}],
+    ["no-advertiser","MISSING_advertiser",{advertiser:"未提供"},{},{advertiser:"未提供"}],
+    ["missing-advertiser","MISSING_advertiser",{advertiser:"缺失"},{},{advertiser:"缺失"}],
+    ["fullwidth-na","MISSING_creative",{creative:"Ｎ／Ａ"},{},{creative:"Ｎ／Ａ"}],
+    ["zwsp-id","MISSING_account",{account:"\u200b"},{account:"\u200b"},{account:"\u200b"}],
+    ["zwsp-event","NO_IMPRESSION_PAIR",{},{},{event:"E1\u200b"}],
+    ["fw-file","NO_IMPRESSION_PAIR",{},{},{evidence:"Ｆ１"}],
+    ["template-id","MISSING_adId",{adId:"NOT_PROVIDED"},{adId:"NOT_PROVIDED"},{adId:"NOT_PROVIDED"}],
     ["after-stated-stop","OBSERVED_AFTER_STATED_STOP_REVIEW",{},stop]
   ];
   const result={tests:fixtures.length,pass:0,byStatus:{}};

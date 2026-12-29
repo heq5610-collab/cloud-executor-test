@@ -5,8 +5,10 @@ function compareAd(before, receipt, after) {
   const out = (code, status="INSUFFICIENT") => ({
     status, code, continuousBuying:"UNKNOWN", violation:"UNKNOWN", spend:null
   });
-  const valid = x => typeof x==="string" && x.trim()===x && !!x &&
-    !/^(?:unknown|unverified|unconfirmed|未核实|未确认|未知|待核|待查|不详|无|未取得|空|none|undefined|null|nan|n\/?a|[?？\-—]+|[0０]+)$/i.test(x);
+  // 只接受同案事先分配的 ASCII 别名，原始账号或个人资料不作为入参。
+  // 缺件用 null。禁止为占位文本分配别名。
+  const valid = x => typeof x==="string" && /^[A-Za-z0-9][A-Za-z0-9_-]{0,95}$/.test(x) &&
+    !/^(?:unknown|unverified|unconfirmed|missing|pending|notprovided|none|undefined|null|nan|na|tbd|tbc|notsure|nil|0+)$/i.test(x.replace(/[_-]/g,""));
   const time = s => {
     if (typeof s!=="string" || !/^(?:20\d{2})-\d{2}-\d{2}T\d{2}:\d{2}:\d{2}\+08:00$/.test(s)) return NaN;
     const t=Date.parse(s);
@@ -30,7 +32,8 @@ function compareAd(before, receipt, after) {
   }
   const a=time(before.shownAt), b=time(receipt.receiptAt), c=time(after.shownAt);
   if (![a,b,c].every(Number.isFinite) || !(a<b && b<c)) return out("TIMELINE_UNPROVEN");
-  if (receipt.action==="STOP_THIS_AD" && receipt.actionChecked===true && receipt.scopeChecked===true) {
+  if (receipt.action==="STOP_THIS_AD" && receipt.actionChecked===true && receipt.scopeChecked===true &&
+      receipt.revoked===false && receipt.resumedAt===null && receipt.stopStillApplicable===true) {
     const t=time(receipt.effectiveAt);
     if (Number.isFinite(t) && b<=t && t<c) return out("OBSERVED_AFTER_STATED_STOP_REVIEW","REVIEW");
   }
