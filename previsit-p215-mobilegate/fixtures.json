@@ -1,0 +1,224 @@
+{
+  "scope": "reused user-provided photo fragments, sanitized text only; not new cases or independent blind tests",
+  "quality": {
+    "photos": 9,
+    "directReadTransactionText": 1,
+    "directReadLegibleNonTransaction": 2,
+    "directReadGarbledOrIncomplete": 6,
+    "indexedUsableTransactionOrSystem": 6,
+    "indexNotIndependentImageOCR": true,
+    "pixelsReturned": false
+  },
+  "ocr": [
+    {
+      "id": "S1",
+      "source": "INDEX_OCR",
+      "text": "恭喜你获得首充大礼包; ¥1; 支付宝; 微信; 抖音; 确认支付; 活动还有",
+      "expected": {
+        "quality": "PARTIAL_UI",
+        "prices": [
+          1
+        ],
+        "free": 0
+      }
+    },
+    {
+      "id": "S2",
+      "source": "INDEX_OCR",
+      "text": "视频聊天; 可免费体验4.5分钟",
+      "expected": {
+        "quality": "PARTIAL_UI",
+        "prices": [],
+        "free": 1
+      }
+    },
+    {
+      "id": "S3",
+      "source": "INDEX_OCR",
+      "text": "玫瑰充值; 余额：0玫瑰; 10玫瑰 1元; 60玫瑰 6元; 300玫瑰 30元; 1080玫瑰 108元; 2880玫瑰 288元; 5000玫瑰 500元; 支付宝支付; 微信支付; 抖音支付 立减0.99元; 立即充值",
+      "expected": {
+        "quality": "PARTIAL_UI",
+        "prices": [
+          1,
+          6,
+          30,
+          108,
+          288,
+          500
+        ],
+        "free": 0,
+        "discounts": [
+          0.99
+        ],
+        "balance": 0,
+        "offers": 6
+      }
+    },
+    {
+      "id": "S6",
+      "source": "DIRECT_READ_OCR",
+      "text": "首充大礼包; 首充特惠; 20; ¥1; 350; ¥28; 1380; ¥98; 微信支付; 支付宝; 充值",
+      "expected": {
+        "quality": "PARTIAL_UI",
+        "prices": [
+          1,
+          28,
+          98
+        ],
+        "free": 0,
+        "offers": 0
+      }
+    },
+    {
+      "id": "S7",
+      "source": "INDEX_OCR",
+      "text": "温馨提示 免费聊天次数已用完，马上充值别错过缘分~ 免费领钻石 立即充值; 钻石不足，做任务和充值可获得钻石继续嗨聊！; AI定制礼物",
+      "expected": {
+        "quality": "PARTIAL_UI",
+        "prices": [],
+        "free": 1,
+        "productGate": true
+      }
+    },
+    {
+      "id": "S8",
+      "source": "INDEX_OCR",
+      "text": "充值钻石; 24; 钻石余额; 20钻石 ¥1; 100+20钻石 ¥8; 350+70钻石 ¥28; 1380+150钻石 ¥98; 650钻石 ¥50; 3000钻石 ¥198; 9000钻石 ¥598; 16800钻石 ¥1098; 46000钻石 ¥2998; 热卖",
+      "expected": {
+        "quality": "PARTIAL_UI",
+        "prices": [
+          1,
+          8,
+          28,
+          98,
+          50,
+          198,
+          598,
+          1098,
+          2998
+        ],
+        "free": 0,
+        "balance": 24,
+        "offers": 9
+      }
+    },
+    {
+      "id": "S8-RAW",
+      "source": "DIRECT_READ_GARBLED_REDACTED",
+      "text": "20% 4; 100+20%44; 350+70%44; 1380+150%4654; 65044 A; 3000844; 900084; 16800%4 48; 46000%54",
+      "expected": {
+        "quality": "INSUFFICIENT_CONTEXT",
+        "prices": [],
+        "free": 0
+      }
+    }
+  ],
+  "structured": [
+    {
+      "thread": "Y1",
+      "role": "UI",
+      "provenance": "HISTORICAL_PHOTO_EXTRACT",
+      "readable": true,
+      "gate": "PRODUCT",
+      "amountKind": "TOKEN_TARIFF",
+      "amount": 6,
+      "unit": "ROSE",
+      "per": "MESSAGE",
+      "order": "nominal_quote_basis_Y1",
+      "freeOption": "互关后免费（显示）"
+    },
+    {
+      "thread": "Y1",
+      "role": "UI",
+      "provenance": "HISTORICAL_PHOTO_EXTRACT",
+      "readable": true,
+      "freeOption": "其他免费用户（显示）"
+    },
+    {
+      "thread": "Y1",
+      "role": "UI",
+      "provenance": "HISTORICAL_PHOTO_EXTRACT",
+      "readable": true,
+      "amountKind": "PRICE",
+      "amount": 1,
+      "unit": "CNY",
+      "tokenQty": 10,
+      "tokenUnit": "ROSE",
+      "order": "nominal_quote_basis_Y1"
+    },
+    {
+      "thread": "Y1",
+      "role": "UI",
+      "provenance": "HISTORICAL_PHOTO_EXTRACT",
+      "readable": true,
+      "amountKind": "BALANCE",
+      "amount": 0,
+      "unit": "ROSE"
+    },
+    {
+      "thread": "Y2",
+      "role": "UI",
+      "provenance": "HISTORICAL_PHOTO_EXTRACT",
+      "readable": true,
+      "amountKind": "PRICE",
+      "amount": 1,
+      "unit": "CNY",
+      "marketing": true,
+      "freeOption": "免费体验4.5分钟（显示）"
+    },
+    {
+      "thread": "M1",
+      "role": "UI",
+      "provenance": "HISTORICAL_PHOTO_EXTRACT",
+      "readable": true,
+      "gate": "PRODUCT",
+      "freeOption": "免费领钻石（条件未知）",
+      "marketing": true
+    },
+    {
+      "thread": "M2",
+      "role": "UI",
+      "provenance": "HISTORICAL_PHOTO_EXTRACT",
+      "readable": true,
+      "amountKind": "PRICE",
+      "amount": 1,
+      "unit": "CNY",
+      "tokenQty": 20,
+      "tokenUnit": "DIAMOND",
+      "marketing": true
+    },
+    {
+      "thread": "M2",
+      "role": "UI",
+      "provenance": "HISTORICAL_PHOTO_EXTRACT",
+      "readable": true,
+      "amountKind": "BALANCE",
+      "amount": 24,
+      "unit": "DIAMOND"
+    },
+    {
+      "thread": "T1",
+      "role": "UNKNOWN",
+      "provenance": "ASR_UNATTRIBUTED",
+      "readable": true,
+      "amountKind": "MENTION",
+      "amount": 298,
+      "unit": "UNKNOWN"
+    },
+    {
+      "thread": "T2",
+      "role": "UNKNOWN",
+      "provenance": "USER_REPORT",
+      "readable": true,
+      "amountKind": "USER_REPORTED_PRICE",
+      "amount": 2,
+      "unit": "CNY"
+    }
+  ],
+  "notes": [
+    "Y1 nominal_quote_basis is a reference tariff pairing, not an actual order number",
+    "S1–S8 are screenshot pseudonyms, not separate cases; S8-RAW overlaps S8",
+    "S4, S5, S9 not tested as OCR text absent or non-transaction; 9-photo quality census separate from parser cohort",
+    "All merchant, payment, beneficiary and refund UNKNOWN; account IDs absent, thread IDs not actual user IDs"
+  ]
+}
