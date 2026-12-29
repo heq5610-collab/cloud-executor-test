@@ -1,0 +1,150 @@
+{
+  "asOf": "2026-12-29 Asia/Shanghai",
+  "scope": "从第三方公开网页回读。仅取已核实可见字段，区分发起、补充、评价和退款。不从隐藏内容推断姓名或金额。URL 来自公开索引，仅用于复核。与较早台账合并前按完整投诉编号去重，不假定本批都是新案。",
+  "directory": {
+    "mobileLink": "https://tousu.sina.cn/company/view/?couid=1005231&vt=4",
+    "pcFromComplaint": "https://tousu.sina.com.cn/company/view/?couid=1005231",
+    "matchedBy": "从公开投诉详情的商家链接回到甜丸APP。列表和30天计数返回模板变量，未得到逐案清单。已回复列表说明为已回复未完成，不能根据列表提示推断回复计数与完成计数的交集。",
+    "snapshot": {
+      "source": "此前用户提供的截图，保留汇总，不含私人原图。",
+      "days": 30,
+      "complaints": 104,
+      "replied": 5,
+      "completed": 5,
+      "linkedRecords": null,
+      "refundRate": null
+    }
+  },
+  "december": [
+    {
+      "ref": "17403764396",
+      "url": "https://tousu.sina.com.cn/complaint/view/17403764396?sld=9b763e617b2a77a083619fb2b6c951e5",
+      "when": "2026-12-26 23:56:14",
+      "claimCNY": 1450,
+      "platformAssignment": "甜丸APP",
+      "observedStatus": "处理中",
+      "verifiedPaidFen": null,
+      "verifiedRefundFen": null,
+      "verifiedMerchant": null,
+      "verifiedCommission": null,
+      "windowMember": null,
+      "explanation": "标题提到齐悦，消费者称送礼与加好友、见面有关，仍有未用米豆。未见余额证明或退款入账记录。"
+    },
+    {
+      "ref": "17403771450",
+      "url": "https://tousu.sina.com.cn/complaint/view/17403771450?sld=173aea7788cb6f389c7c08642ba43a6b",
+      "when": "2026-12-27 13:34:45",
+      "claimCNY": 3794,
+      "platformAssignment": "甜丸APP",
+      "observedStatus": "处理中",
+      "verifiedPaidFen": null,
+      "verifiedRefundFen": null,
+      "verifiedMerchant": null,
+      "verifiedCommission": null,
+      "windowMember": null,
+      "explanation": "标题与正文产品用词不一致，分配和正文指向甜丸。五项自述合计与页面金额一致，诉求段和补充另有冲突，暂停金额汇总。",
+      "listedCNY": [
+        998,
+        998,
+        298,
+        500,
+        1000
+      ],
+      "demandTextCNY": 37994,
+      "followupDescribedAsSingleCNY": 3794,
+      "conflicts": [
+        "金额",
+        "单笔或多笔",
+        "标题与正文用词"
+      ],
+      "quarantine": true
+    },
+    {
+      "ref": "17403774016",
+      "url": "https://tousu.sina.com.cn/complaint/view/17403774016?sld=0e131446be695ab41e7dfb7b365d4b42",
+      "when": "2026-12-27 15:54:39",
+      "claimCNY": 747,
+      "platformAssignment": "甜丸APP",
+      "observedStatus": "处理中",
+      "verifiedPaidFen": null,
+      "verifiedRefundFen": null,
+      "verifiedMerchant": null,
+      "verifiedCommission": null,
+      "windowMember": null,
+      "explanation": "读到金额、分配和补充节点。本次详情返回的正文缺失，未猜测具体诱因，也未据昵称合并。"
+    },
+    {
+      "ref": "17403777858",
+      "url": "https://tousu.sina.com.cn/complaint/view/17403777858?sld=61b916057a45626f5e526e45d2434edb",
+      "when": "2026-12-27 21:10:47",
+      "claimCNY": 1700,
+      "platformAssignment": "甜丸APP",
+      "observedStatus": "处理中",
+      "verifiedPaidFen": null,
+      "verifiedRefundFen": null,
+      "verifiedMerchant": null,
+      "verifiedCommission": null,
+      "windowMember": null,
+      "explanation": "正文称付费被用作确立关系或添加联系的条件。12月28日补充提到微信订单投诉和12315，尚无受理编号、处置书、退款凭证。补充不另计。",
+      "supplementAt": "2026-12-28 10:11:04"
+    }
+  ],
+  "crossRole": [
+    {
+      "ref": "17396992257",
+      "url": "https://tousu.sina.com.cn/complaint/view/17396992257?sld=89e8953034ef94a40bc0cfeea767e6e2",
+      "when": "2026-05-08 22:58:47",
+      "claimCNY": 487,
+      "platformAssignment": "甜丸APP",
+      "observedStatus": "处理中",
+      "verifiedPaidFen": null,
+      "verifiedRefundFen": null,
+      "verifiedMerchant": null,
+      "verifiedCommission": null,
+      "windowMember": null,
+      "explanation": "消费者称微信支付，文中将时讯列作运营方、要求源飞退款。黑猫曾提示时讯匹配未成功，后分配给甜丸APP。原文所列消费日期晚于发帖时刻的部分待核。不能把退款请求对象当作收款人。",
+      "claimedOperator": "宿迁时讯网络科技有限公司",
+      "requestedRefundFrom": "源飞网络科技（广州）有限公司",
+      "claimedChannel": "微信",
+      "quarantine": true
+    }
+  ],
+  "channelObservations": [
+    {
+      "url": "https://app.meizu.com/apps/public/detail?package_name=com.qiyue.mimi",
+      "product": "甜甜派对",
+      "packageInURL": "com.qiyue.mimi",
+      "at": "2026-11-20",
+      "version": "3.0.1",
+      "displayedCompany": "宿迁齐悦网络科技有限公司"
+    },
+    {
+      "url": "https://m.app.so.com/detail/index?id=4686211",
+      "product": "甜丸",
+      "at": "2026-11-30",
+      "version": "3.0.2",
+      "packageInText": null,
+      "displayedCompany": "宿迁泽迈科技有限公司"
+    }
+  ],
+  "reporting": [
+    {
+      "url": "https://www.ctdsb.net/c1716_202603/2686286.html",
+      "by": "新黄河，极目新闻刊载",
+      "at": "2026-03-14",
+      "scope": "报道将受访者使用的甜丸与时讯联系起来，受访者叙述月老、小礼物、升级送礼、加联系方式后冷淡和拒退。与本人直接举证、订单收据分开。报道中的代理奖励比例另有所指。不能移植到甜丸。"
+    }
+  ],
+  "open": [
+    "尚不能将104起投诉和5起已完成逐一对应。没有收到可归属本期的全部编号或原始列表。",
+    "1931、2669、993元三段用户材料没有可靠的案号匹配。不得把补充日期当作新发起日期。",
+    "未核验实际收款商户、代收协议、平台或公会结算、月老或主播提成、退款到账、监管处罚、整改复核。未核到不等于没有。",
+    "不做跨投诉金额汇总，不计算损失率或退款率，不根据店铺、许可、投诉或同名猜测运营转让或共同利益。"
+  ],
+  "proofNeeded": {
+    "payment": "已有脱敏支付详情中核对交易状态、商户全称、金额、时间、订单关联与商品。平台订单与支付渠道可用不同单号，需清楚的映射。",
+    "payout": "区分充值、实际花费、礼物接收与分成结算。需要同产品同期的生效规则与对应结算记录。",
+    "refund": "同笔原单、退款单、成功状态与原渠道入账一致，区分累计部分退款和全额退款，排除重复和撤销。",
+    "regulator": "受理凭证、机关答复或处罚决定、整改与复查材料分别登记，不能从投诉状态反推。"
+  }
+}
