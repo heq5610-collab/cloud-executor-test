@@ -1,0 +1,35 @@
+{
+  "stage": "P21.5-JUDICIAL",
+  "base_commit": "b261c719d2a65673ae68276db2ac07db4769fadd",
+  "preseal_commit": "5437279db86495cae9742679079ccfe177fa1eb7",
+  "files": [
+    {
+      "path": "previsit-p215-judicial/evidence.json",
+      "bytes": 5527,
+      "sha256": "85859f8397bfc5eadd175d8c5f0c221af7c9e3d281a806e3913c852f66051241",
+      "git_blob": "319216fa8a31c8dcfa0cf8a042586a49d753ef59"
+    },
+    {
+      "path": "previsit-p215-judicial/regulatory_gate.cjs",
+      "bytes": 3171,
+      "sha256": "a258f3ac6082c73f1c445c0fcc2548f80c77801c665fff0e7ff033b4c5da0b76",
+      "git_blob": "fe9fdd5101c17681cacfdaa8a59ca8ac4aaa4f58"
+    },
+    {
+      "path": "previsit-p215-judicial/audit.json",
+      "bytes": 1721,
+      "sha256": "ce89a0b72d68c5259f5d5a5b883d20f0fe13b3d17c32700e105f69692111fb93",
+      "git_blob": "8f071778d4cee1eda9dc6a288e62f78a4c10d8b4"
+    },
+    {
+      "path": "previsit-p215-judicial/REPORT.md",
+      "bytes": 1485,
+      "sha256": "81e2ce97cef4ccabb4d49f7ed0526f129db03b61065d7d1b92d7b2694ccd4ac9",
+      "git_blob": "5094be3a425f144d5275b6462527e66d2a9bd350"
+    }
+  ],
+  "status": "PARTIAL_SEALED_JUDICIAL",
+  "mother": "unchanged",
+  "private_media_uploaded": false,
+  "model_promotion": "NO"
+}
