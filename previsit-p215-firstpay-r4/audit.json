@@ -1,0 +1,56 @@
+{
+  "date": "2026-12-29",
+  "parent": "dcbacb386f91e7a0ea38de4fdb55b047fdf1b9a6",
+  "parentSHA256": "8/8 independently recomputed in root from GitHub exact bytes",
+  "firstCandidate": "02e390bb8a15f0e50ef4e27d3dbb262de509d3d6",
+  "correctedCandidate": "a9856f8a2a1a029574a17926718afa49c87eeeae",
+  "independentV1": {
+    "count": 18,
+    "pass": 16,
+    "fail": 2,
+    "issues": [
+      "post-payment excluded record incorrectly elevates pre-payment review",
+      "platform attributed statement from complaint accepted as service"
+    ]
+  },
+  "independentV2": {
+    "count": 12,
+    "pass": 11,
+    "fail": 1,
+    "originalDefectsFixed": 2,
+    "remaining": "unknown phase with explicit personal conditional payment in all-scope returns PAUSE; reviewer expected REVIEW. Retained as retrospective-only precaution, NOT a first payment prediction. Strict difference remains.",
+    "reportBy": "independent subagent, actual readback execution"
+  },
+  "root": {
+    "v1": {
+      "engineering": 12,
+      "manual": 6
+    },
+    "v2": {
+      "engineering": 12,
+      "targeted": 6,
+      "manual": 6
+    },
+    "note": "12/12, 6/6, 6/6 respectively; no statistical accuracy claim, no blindness"
+  },
+  "branchIncident": {
+    "attempted": "research/previsit-p215-firstpay-20261229",
+    "unexpectedExisting": true,
+    "addedOnly": "83f4564598fe59713357814811aa8a8da99d7410",
+    "comparison": "diverged, behind 51, ahead 1",
+    "disposition": "No destructive rollback or overwrite; isolated replacement branch verified identical to parent before write. Stray candidate not an accepted project checkpoint."
+  },
+  "unknown": [
+    "pixel OCR",
+    "real payment receipts",
+    "merchant",
+    "guild/commission",
+    "complete 104 complaints",
+    "real normal-business validation",
+    "independent first-pay field performance"
+  ],
+  "cost": "No paid service invoked",
+  "noTargetVisit": true,
+  "noMotherEdit": true,
+  "p22": false
+}
