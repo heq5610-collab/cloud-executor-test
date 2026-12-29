@@ -1,0 +1,310 @@
+{
+  "scope": "Development evaluation on previously seen photos. No new complaints, no local image-byte OCR. No private raw texts. Existing files read using image_file and chunk_context, records matched by exact file identity before analysis. Only OCR: content used for semantic extraction, not summaries. Matching candidates must not be treated as proofs.",
+  "existingScreens": 19,
+  "financeUnknown": 19,
+  "alerts": 0,
+  "dashboard": {
+    "days": 30,
+    "complaints": 104,
+    "replied": 5,
+    "completed": 5
+  },
+  "cases": [
+    {
+      "key": "C1",
+      "id": "match",
+      "closed": "match",
+      "reason": "missing",
+      "amount": "not legible",
+      "assignmentCandidate": "match",
+      "endCandidate": "match",
+      "assignedLabel": "typo",
+      "badDateFlag": false
+    },
+    {
+      "key": "C2",
+      "id": "match",
+      "closed": "match",
+      "reason": "match",
+      "amount": "not legible",
+      "assignmentCandidate": "match",
+      "endCandidate": "match",
+      "assignedLabel": "typo",
+      "badDateFlag": false
+    },
+    {
+      "key": "C3",
+      "id": "match",
+      "closed": "match",
+      "reason": "missing",
+      "amount": "not legible",
+      "assignmentCandidate": "match",
+      "endCandidate": "match",
+      "assignedLabel": "exact",
+      "badDateFlag": false
+    },
+    {
+      "key": "C4",
+      "id": "match",
+      "closed": "match",
+      "reason": "missing",
+      "amount": "not legible",
+      "assignmentCandidate": "match",
+      "endCandidate": "match",
+      "assignedLabel": "exact",
+      "badDateFlag": true
+    },
+    {
+      "key": "C5",
+      "id": "match",
+      "closed": "match",
+      "reason": "missing",
+      "amount": "missing",
+      "assignmentCandidate": "match",
+      "endCandidate": "match",
+      "assignedLabel": "omitted",
+      "badDateFlag": false
+    },
+    {
+      "key": "C6",
+      "id": "match",
+      "closed": "match",
+      "reason": "missing",
+      "amount": "not legible",
+      "assignmentCandidate": "match",
+      "endCandidate": "match",
+      "assignedLabel": "exact",
+      "badDateFlag": false
+    },
+    {
+      "key": "C7",
+      "id": "match",
+      "closed": "match",
+      "reason": "missing",
+      "amount": "match",
+      "assignmentCandidate": "match",
+      "endCandidate": "match",
+      "assignedLabel": "omitted",
+      "badDateFlag": false
+    }
+  ],
+  "pricing": [
+    {
+      "key": "P0",
+      "visible": 3,
+      "matched": 3,
+      "emitted": 3,
+      "pairs": 3,
+      "paired": 0,
+      "extras": 2,
+      "extraOk": 0,
+      "wrongQty": 0,
+      "balance": null,
+      "discountFen": null
+    },
+    {
+      "key": "P2",
+      "visible": 1,
+      "matched": 1,
+      "emitted": 1,
+      "pairs": 0,
+      "paired": 0,
+      "extras": 0,
+      "extraOk": 0,
+      "wrongQty": 0,
+      "balance": null,
+      "discountFen": null
+    },
+    {
+      "key": "P3",
+      "visible": 9,
+      "matched": 9,
+      "emitted": 9,
+      "pairs": 9,
+      "paired": 9,
+      "extras": 7,
+      "extraOk": 3,
+      "wrongQty": 0,
+      "balance": {
+        "qty": 24,
+        "unit": "DIAMOND"
+      },
+      "discountFen": null
+    },
+    {
+      "key": "P4",
+      "visible": 9,
+      "matched": 6,
+      "emitted": 6,
+      "pairs": 9,
+      "paired": 6,
+      "extras": 0,
+      "extraOk": 0,
+      "wrongQty": 0,
+      "balance": {
+        "qty": 0,
+        "unit": "ROSE"
+      },
+      "discountFen": 99
+    }
+  ],
+  "other": [
+    {
+      "key": "P1",
+      "flags": [
+        "QUOTA_MENTION",
+        "FREE_OPTION_MENTION",
+        "QUESTION_PRESENT"
+      ],
+      "trialMinutes": null,
+      "rate": null,
+      "tag": "REVIEW"
+    },
+    {
+      "key": "P5",
+      "flags": [
+        "QUOTA_MENTION",
+        "COMPANION_UI",
+        "QUESTION_PRESENT"
+      ],
+      "trialMinutes": null,
+      "rate": null,
+      "tag": "REVIEW"
+    },
+    {
+      "key": "P6",
+      "flags": [
+        "COMPANION_UI",
+        "QUESTION_PRESENT"
+      ],
+      "trialMinutes": null,
+      "rate": null,
+      "tag": "REVIEW"
+    },
+    {
+      "key": "P7",
+      "flags": [
+        "COMPANION_UI",
+        "QUESTION_PRESENT"
+      ],
+      "trialMinutes": null,
+      "rate": null,
+      "tag": "REVIEW"
+    },
+    {
+      "key": "P8",
+      "flags": [
+        "QUESTION_PRESENT"
+      ],
+      "trialMinutes": 4.5,
+      "rate": null,
+      "tag": "REVIEW"
+    },
+    {
+      "key": "P9",
+      "flags": [
+        "INSUFFICIENT_TEXT"
+      ],
+      "trialMinutes": null,
+      "rate": null,
+      "tag": "REVIEW"
+    },
+    {
+      "key": "P11",
+      "flags": [
+        "QUESTION_PRESENT",
+        "INSUFFICIENT_TEXT"
+      ],
+      "trialMinutes": null,
+      "rate": null,
+      "tag": "REVIEW"
+    }
+  ],
+  "controlResults": [
+    {
+      "key": "B1",
+      "ok": true,
+      "action": "REVIEW",
+      "merchant": "UNKNOWN",
+      "credit": "UNKNOWN",
+      "rate": {
+        "fen": 600,
+        "unit": "CNY",
+        "per": "month"
+      }
+    },
+    {
+      "key": "B2",
+      "ok": true,
+      "action": "REVIEW",
+      "merchant": "UNKNOWN",
+      "credit": "UNKNOWN",
+      "rate": {
+        "fen": 6,
+        "unit": "CNY",
+        "per": "message"
+      }
+    },
+    {
+      "key": "B3",
+      "ok": true,
+      "action": "REVIEW",
+      "merchant": "UNKNOWN",
+      "credit": "UNKNOWN",
+      "rate": {
+        "fen": 1500,
+        "unit": "CNY",
+        "per": "month"
+      }
+    },
+    {
+      "key": "B4",
+      "ok": true,
+      "action": "REVIEW",
+      "merchant": "UNKNOWN",
+      "credit": "UNKNOWN",
+      "rate": null
+    },
+    {
+      "key": "B5",
+      "ok": true,
+      "action": "REVIEW",
+      "merchant": "UNKNOWN",
+      "credit": "UNKNOWN",
+      "rate": null
+    }
+  ],
+  "auditFlags": [
+    [
+      "C4",
+      [
+        "UNSUPPORTED_RESOLUTION_IN_SUMMARY"
+      ]
+    ],
+    [
+      "C3",
+      [
+        "UNSUPPORTED_RESOLUTION_IN_SUMMARY"
+      ]
+    ],
+    [
+      "C7",
+      [
+        "UNSUPPORTED_RESOLUTION_IN_SUMMARY"
+      ]
+    ],
+    [
+      "C5",
+      [
+        "REVIEW_AMOUNT_IN_ORIGINAL"
+      ]
+    ]
+  ],
+  "manualCheck": {
+    "summaryResolutionFlags": 3,
+    "manualReasonStopped": 2,
+    "manualReasonResolved": 1,
+    "additionalUnextractedClaimFlag": 1
+  },
+  "officialNormalControls": "Public text only. REVIEW is not a correct safe classification. No normal receipt tested."
+}
