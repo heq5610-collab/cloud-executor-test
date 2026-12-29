@@ -1,0 +1,162 @@
+{
+  "claim": "Decimal positions only; same position across crops deduplicated, no money inference. RGB count for 11 fixtures in paired.json excludes the additional hold-out X23.",
+  "status": "Separate light-screen engineering experiment. No phone latency. X22 unavailable, X23 read once after lock. All prices are guide examples.",
+  "firstFull": {
+    "G10": [
+      "200.00"
+    ],
+    "G11": [],
+    "M": [
+      "206.0",
+      "206.0"
+    ],
+    "N": []
+  },
+  "correctionOnly": {
+    "G10": "top 22 percent patch recovered 100.00; not an independent new full pass",
+    "G11": [
+      "100.00"
+    ],
+    "M": [
+      "205.0",
+      "205.0"
+    ]
+  },
+  "expected": {
+    "G10": [
+      "100.00",
+      "200.00"
+    ],
+    "G11": [
+      "100.00"
+    ],
+    "M": [
+      "205.0",
+      "205.0"
+    ],
+    "N": [],
+    "X23": [
+      "205.0",
+      "205.0"
+    ]
+  },
+  "paired": {
+    "X23": {
+      "top": [
+        [
+          "205.0",
+          400,
+          250
+        ],
+        [
+          "205.0",
+          400,
+          313
+        ]
+      ],
+      "center": [
+        [
+          "205.0",
+          400,
+          313
+        ]
+      ],
+      "bottom": [],
+      "fineTop": [
+        [
+          "205.0",
+          400,
+          250
+        ]
+      ],
+      "fineMid": [],
+      "full": [
+        [
+          "205.0",
+          400,
+          250
+        ],
+        [
+          "205.0",
+          400,
+          313
+        ]
+      ]
+    },
+    "G10": {
+      "top": [
+        [
+          "100.00",
+          199,
+          172
+        ],
+        [
+          "200.00",
+          199,
+          304
+        ]
+      ],
+      "center": [
+        [
+          "200.00",
+          199,
+          304
+        ]
+      ],
+      "bottom": [],
+      "fineTop": [
+        [
+          "100.00",
+          199,
+          172
+        ]
+      ],
+      "fineMid": []
+    },
+    "G11": {
+      "top": [],
+      "center": [
+        [
+          "100.00",
+          41,
+          489
+        ]
+      ],
+      "bottom": [],
+      "fineTop": [],
+      "fineMid": []
+    },
+    "M": {
+      "top": [],
+      "center": [
+        [
+          "205.0",
+          62,
+          472
+        ],
+        [
+          "205.0",
+          62,
+          740
+        ]
+      ],
+      "bottom": [
+        [
+          "205.0",
+          62,
+          740
+        ]
+      ],
+      "fineTop": [],
+      "fineMid": []
+    },
+    "N": {
+      "top": [],
+      "center": [],
+      "bottom": [],
+      "fineTop": [],
+      "fineMid": []
+    }
+  },
+  "holdoutCrosscheck": "Independent visual check. 205.0 twice for one adult ticket and the total. Other numerals 1 for quantity and 1025 for points. No order or payment concluded."
+}
