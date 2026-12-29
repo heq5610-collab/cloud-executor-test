@@ -1,0 +1,222 @@
+{
+  "status": "PARTIAL_SEALED",
+  "date": "2026-12-29",
+  "branch": "research/previsit-p215-ads-a5-c132b2c0-20261229",
+  "base": "c132b2c038cc7d06f5e31e86c551cb50f80d5ae0",
+  "scope": "P21.5 ADS-A5，未上线，未接入正式手机入口，不启动P22。",
+  "orderVerifiedByAdjacentGitHubCompare": [
+    {
+      "commit": "dd2207432f152435a97ff0deb441684726a9c002",
+      "files": [
+        "protocol.json"
+      ]
+    },
+    {
+      "commit": "a7c74b2ed8e4f08ca6d71fcc43e3b07bee3734e0",
+      "files": [
+        "centers.cjs",
+        "paired.cjs"
+      ]
+    },
+    {
+      "commit": "317f2a021b4f7c7fd185d1e88a078563e2e83f02",
+      "files": [
+        "predictions.json"
+      ]
+    },
+    {
+      "commit": "e8100011d99c79a240477a4f6c2bc3d2f04cd3dd",
+      "files": [
+        "metrics.json",
+        "reveal.json",
+        "score.cjs",
+        "w4-dev.json"
+      ]
+    },
+    {
+      "commit": "11f7391188929b0a9940b815a665705cf125573f",
+      "files": [
+        "labels.cjs",
+        "terms-plan.json",
+        "terms.cjs"
+      ]
+    },
+    {
+      "commit": "0c89cdf1b9c8245a9fc8bf56e40e34a580fee500",
+      "files": [
+        "dom-check.cjs",
+        "engineering.json",
+        "phone.html",
+        "review.cjs",
+        "terms-results.json"
+      ]
+    },
+    {
+      "commit": "4a1705bd4e927b3ca2f9a6cb474de8fe238dae72",
+      "files": [
+        "counterexamples.json",
+        "phone.html",
+        "review.cjs"
+      ]
+    }
+  ],
+  "publicControls": {
+    "kind": "PRECOMMITTED_LABELS_LOCKED_CODE",
+    "keyHash": "a1106493253de40f3020dddc25be679c698e51ced67a83adbfe51d3f5d9ac8de",
+    "predictionHash": "8662f5d6fa9828b16e1064f9c56d00ef79dbd8e815930b523a9dbf5c7b785f2a",
+    "units": "five displayed amount positions over four related screens, not five transactions",
+    "correction": "A4 分类逻辑只替换左上角坐标为中心点。A5 的票为候选支持次数，同次不同通道可能重复，不代表独立证据。",
+    "independent": "标注者保管图像并执行事先锁定代码。另两路可读文档但取图失败。主审核预测紧凑摘要后落库，按事前摘要核验揭盲标签，使用单独一对一匹配复算，与保管者独立计数相符。另一复核者逐项检查六个依赖与代码差异。不是双盲或双路径像素复现。",
+    "priorsVerified": 6,
+    "scores": "metrics.json",
+    "deltaFullToPooled": 0,
+    "deltaA4ToA5": 0,
+    "W4Development": {
+      "input": "W4 only, cfg.images=[cfg.images[3]]",
+      "change": "paired.cjs [96,132,165,198] -> [54,68,82,96,132,165,198]",
+      "moduleSHA256": "07a7af03d3d7630e10a4736d45fe08802e66595b8d650d6d4fb5879856f3a646",
+      "outputHashCompact": "29eb92757e033d8e3e7d20eec166c1605d1ea55b18f583fcde31842e2add7340",
+      "promotion": false
+    }
+  },
+  "private": {
+    "textIndex": {
+      "count": 12,
+      "source": "文件库既有索引；非像素识别，部分乱码。全组来源先验为一条投诉截图与十一条待核多来源。仅能核字样。",
+      "pixelPairs": 0,
+      "chargePrompt": 2,
+      "withBalance": 1,
+      "missingSignalNotNegative": 10,
+      "merchantConfirmed": 0
+    },
+    "layout": "terms-results.json",
+    "roomClips": {
+      "kind": "DECIMAL_CANDIDATE_DIAGNOSTIC",
+      "recordings": 2,
+      "startAndSeconds": [
+        [
+          3,
+          13,
+          23,
+          33,
+          43,
+          53,
+          63,
+          73
+        ],
+        [
+          2,
+          6,
+          14
+        ]
+      ],
+      "render": [
+        256,
+        455
+      ],
+      "n": 11,
+      "rows": "[recordingIndex,sparseFrameIndex,devFull,devPooled,a4Full,a4Pooled] zero-based. For second clip original sampling at 2,6,10,14, index 2 dropped.",
+      "counts": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          2,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          3,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          4,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          5,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          6,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          7,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          3,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "change": "W4 开发版仅把几何检查改为 256×455。五条带，保留原像素比例。只筛带两位小数的数值候选，无整数识别、业务判定或付款证明。",
+      "qualification": "人工查看所选帧，未见可核同单支付凭证。候选为零不能推断无收费行为，金额召回率和误报率均不计算。仅查视觉。"
+    }
+  },
+  "software": {
+    "engine": "V8 in-memory Javascript. Failed external executor. No deployment. Node filesystem wrappers syntax checked only.",
+    "tests": "engineering.json 和 counterexamples.json 记录定向复核，未重跑已过样例。前一版界面在模拟 DOM 中检查 7 项。后续只核语法、嵌入一致、未发现网络和持久化接口，未验证真机。",
+    "fieldLimits": "用户选择来源，不验证说话人、真伪或付款事实。投诉/回顾状态由来源指定。未核来源直接 CHECK。多笔、问句、跨卡、省略式表达可能误判。不可当拦截系统。",
+    "paymentAutoFill": false
+  },
+  "evidence": "evidence.json",
+  "reviewsRoutedBySource": 4,
+  "writingPolicy": "仅研究分支新目录。无私人图片、视频、文件库标识、聊天原文、订单标识、个人联络信息或结算凭证。"
+}
