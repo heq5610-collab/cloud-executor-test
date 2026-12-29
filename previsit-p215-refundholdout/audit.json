@@ -1,0 +1,238 @@
+{
+  "blind": {
+    "all": 6,
+    "fields": {
+      "closure": 11,
+      "refund": 7,
+      "amount": 10,
+      "merchant": 12
+    },
+    "errors": [
+      {
+        "id": "F01",
+        "fields": [
+          "closure"
+        ]
+      },
+      {
+        "id": "F04",
+        "fields": [
+          "refund",
+          "amount"
+        ]
+      },
+      {
+        "id": "F05",
+        "fields": [
+          "refund"
+        ]
+      },
+      {
+        "id": "F08",
+        "fields": [
+          "refund"
+        ]
+      },
+      {
+        "id": "F09",
+        "fields": [
+          "refund"
+        ]
+      },
+      {
+        "id": "F12",
+        "fields": [
+          "refund",
+          "amount"
+        ]
+      }
+    ]
+  },
+  "postRevealRegression": {
+    "all": 12,
+    "fields": {
+      "closure": 12,
+      "refund": 12,
+      "amount": 12,
+      "merchant": 12
+    },
+    "errors": []
+  },
+  "predictionsR2": [
+    {
+      "id": "F01",
+      "closure": "WITHDRAWN",
+      "refund": "CLAIMED_NOT_RECEIVED",
+      "amount": null,
+      "merchant": "UNKNOWN"
+    },
+    {
+      "id": "F02",
+      "closure": "RESOLVED_REPORTED",
+      "refund": "UNKNOWN",
+      "amount": null,
+      "merchant": "UNKNOWN"
+    },
+    {
+      "id": "F03",
+      "closure": "OPEN",
+      "refund": "CLAIMED_NOT_RECEIVED",
+      "amount": null,
+      "merchant": "UNKNOWN"
+    },
+    {
+      "id": "F04",
+      "closure": "OPEN",
+      "refund": "VERIFIED_RECEIVED",
+      "amount": 38.5,
+      "merchant": "UNKNOWN"
+    },
+    {
+      "id": "F05",
+      "closure": "RESOLVED_REPORTED",
+      "refund": "CLAIMED_RECEIVED",
+      "amount": null,
+      "merchant": "UNKNOWN"
+    },
+    {
+      "id": "F06",
+      "closure": "UNKNOWN",
+      "refund": "CLAIMED_NOT_RECEIVED",
+      "amount": null,
+      "merchant": "UNKNOWN"
+    },
+    {
+      "id": "F07",
+      "closure": "OPEN",
+      "refund": "UNKNOWN",
+      "amount": null,
+      "merchant": "UNKNOWN"
+    },
+    {
+      "id": "F08",
+      "closure": "WITHDRAWN",
+      "refund": "VERIFIED_RECEIVED",
+      "amount": 80,
+      "merchant": "UNKNOWN"
+    },
+    {
+      "id": "F09",
+      "closure": "RESOLVED_REPORTED",
+      "refund": "CLAIMED_RECEIVED",
+      "amount": null,
+      "merchant": "UNKNOWN"
+    },
+    {
+      "id": "F10",
+      "closure": "OPEN",
+      "refund": "UNKNOWN",
+      "amount": null,
+      "merchant": "UNKNOWN"
+    },
+    {
+      "id": "F11",
+      "closure": "WITHDRAWN",
+      "refund": "CLAIMED_NOT_RECEIVED",
+      "amount": null,
+      "merchant": "UNKNOWN"
+    },
+    {
+      "id": "F12",
+      "closure": "OPEN",
+      "refund": "VERIFIED_RECEIVED",
+      "amount": 26.5,
+      "merchant": "UNKNOWN"
+    }
+  ],
+  "independentAudit": {
+    "all": 6,
+    "closure": 11,
+    "refund": 7,
+    "amount": 10,
+    "merchant": 12
+  },
+  "freezeOrder": [
+    "1591ff83cf85bdbee30031d1f5efc3665455f952",
+    "45ed39f78739587af03d6ef43336f59374fdf15a",
+    "9def329bce7f78703062d2ae3f8abbb2df8dab97",
+    "515b0fc3fb5a3ce3d2aab630f18dd9bccff1cab9"
+  ],
+  "engineeringOnly": [
+    {
+      "name": "two distinct partial refunds",
+      "out": {
+        "status": "CREDIT_OBSERVED",
+        "totalFen": 200,
+        "count": 2,
+        "pending": 0
+      },
+      "pass": true
+    },
+    {
+      "name": "same refund repeated",
+      "out": {
+        "status": "CREDIT_OBSERVED",
+        "totalFen": 100,
+        "count": 1,
+        "pending": 0
+      },
+      "pass": true
+    },
+    {
+      "name": "equal amount other order not merged",
+      "out": {
+        "status": "CREDIT_OBSERVED",
+        "totalFen": 100,
+        "count": 1,
+        "pending": 0
+      },
+      "pass": true
+    },
+    {
+      "name": "same identity conflicting amount",
+      "out": {
+        "status": "CONFLICT",
+        "totalFen": null,
+        "count": 1,
+        "pending": 0
+      },
+      "pass": true
+    },
+    {
+      "name": "approved but no credit",
+      "out": {
+        "status": "UNKNOWN",
+        "totalFen": null,
+        "count": 0,
+        "pending": 1
+      },
+      "pass": true
+    },
+    {
+      "name": "missing refund ID",
+      "out": {
+        "status": "UNKNOWN",
+        "totalFen": null,
+        "count": 0,
+        "pending": 1
+      },
+      "pass": true
+    },
+    {
+      "name": "target order unknown",
+      "out": {
+        "status": "UNKNOWN",
+        "totalFen": null,
+        "count": 0,
+        "reason": "NO_TARGET_ID"
+      },
+      "pass": true
+    }
+  ],
+  "limits": [
+    "R2 uses post-reveal corrections; fresh independent holdout not yet run",
+    "separate aggregator requires verified original order IDs and refund IDs, not integrated into classifier",
+    "merchant labels all UNKNOWN, no actual merchant ability measured",
+    "new real OCR pixel or payment receipt tests 0"
+  ]
+}
