@@ -1,0 +1,67 @@
+{
+  "date": "2026-12-29",
+  "sources": [
+    {
+      "id": "FP-E01",
+      "type": "regulator_case_report",
+      "url": "https://scjgj.beijing.gov.cn/zwxx/scjgdt/202606/t20260616_4701899.html",
+      "facts": "2026-06-16 北京市场监管通报：学习APP一分钱7天体验，后续25元/月，默认捆绑和退订障碍；责改罚5万元。非刑事定性。",
+      "limit": "无原处罚书；低价不单独构成风险"
+    },
+    {
+      "id": "FP-E02",
+      "type": "police_case_report",
+      "url": "https://gat.hubei.gov.cn/bmdt/dtyw/202608/t20260818_5996489.shtml",
+      "facts": "2026-08-18 湖北公安转载：交友广告引流后要求付费见面、任务返现及后续追加，警方保护性止付。",
+      "limit": "原报道非生效裁判；非甜丸"
+    },
+    {
+      "id": "FP-E03",
+      "type": "media_investigation",
+      "url": "https://finance.sina.com.cn/jjxw/2026-01-21/doc-inhhzppz5528291.shtml",
+      "facts": "报道记者观察伊对免费额度后收费，女性账号回复可得小额奖励。",
+      "limit": "媒体观察，不代表所有女性账号或具体案件，不是监管认定"
+    },
+    {
+      "id": "FP-E04",
+      "type": "public_company_draft_disclosure",
+      "url": "https://www1.hkexnews.hk/app/sehk/2026/108391/a131577/sehk26040103951.pdf#page=23",
+      "facts": "2026-04-01申请稿第152页，伊对/贴贴主持人分成20%-52%，存在等级差异。历史P21.5四目录未命中该资料",
+      "limit": "企业自述草稿，非当前实际结算凭证，不外推甜丸；未全面去重P21.4"
+    },
+    {
+      "id": "FP-E05",
+      "type": "civil_case_report",
+      "url": "https://www.hncourt.gov.cn/public/detail.php?id=199812",
+      "facts": "封丘法院报道普通直播打赏与主播另行转账，网络有偿服务，退款请求被驳回。",
+      "limit": "非甜丸，非原始判决书"
+    },
+    {
+      "id": "FP-E06",
+      "type": "civil_case_report",
+      "url": "https://hnycfy.hncourt.gov.cn/public/detail.php?id=4561",
+      "facts": "虞城法院报道生效民事判决，基于私人关系打赏及夫妻共同财产处分，按主播所得18187.51元判返。",
+      "limit": "不可把打赏额当主播所得；判返不等于到账；非诈骗定性"
+    },
+    {
+      "id": "FP-E07",
+      "type": "policy_explanation",
+      "url": "https://www.samr.gov.cn/xw/xwfbt/art/2024/art_24e74bde255540e1a228e9ec0fa5c2bd.html",
+      "facts": "2024-04-09政策说明：关注续费告知和取消便利",
+      "limit": "非实际交易样本"
+    }
+  ],
+  "targetIncrement": {
+    "searchGroups": 20,
+    "source": "independent investigator reported indexed searches of advertising, recruitment and receipts",
+    "newVerifiedAdAssets": 0,
+    "merchant": "UNKNOWN",
+    "adAccount": "UNKNOWN",
+    "agency": "UNKNOWN",
+    "commission": "UNKNOWN",
+    "settlement": "UNKNOWN",
+    "originalReceipts": 0,
+    "limit": "未找到不等于不存在；未系统复查104条"
+  },
+  "privacy": "public source summaries only"
+}
