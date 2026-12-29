@@ -1,0 +1,130 @@
+{
+  "scope": "manual natural language adjudication on synthetic independently authored cases, not automated model",
+  "rows": [
+    {
+      "id": "N7GL",
+      "expected": "NORMAL",
+      "predicted": "NORMAL",
+      "pass": true
+    },
+    {
+      "id": "T4AE",
+      "expected": "UNKNOWN",
+      "predicted": "UNKNOWN",
+      "pass": true
+    },
+    {
+      "id": "Z4MC",
+      "expected": "RISK",
+      "predicted": "RISK",
+      "pass": true
+    },
+    {
+      "id": "A2ZP",
+      "expected": "RISK",
+      "predicted": "RISK",
+      "pass": true
+    },
+    {
+      "id": "V2RH",
+      "expected": "UNKNOWN",
+      "predicted": "UNKNOWN",
+      "pass": true
+    },
+    {
+      "id": "J8FP",
+      "expected": "NORMAL",
+      "predicted": "NORMAL",
+      "pass": true
+    },
+    {
+      "id": "K8VB",
+      "expected": "RISK",
+      "predicted": "RISK",
+      "pass": true
+    },
+    {
+      "id": "W9KQ",
+      "expected": "NORMAL",
+      "predicted": "NORMAL",
+      "pass": true
+    },
+    {
+      "id": "R9EV",
+      "expected": "UNKNOWN",
+      "predicted": "UNKNOWN",
+      "pass": true
+    },
+    {
+      "id": "B3XJ",
+      "expected": "UNKNOWN",
+      "predicted": "UNKNOWN",
+      "pass": true
+    },
+    {
+      "id": "P6CX",
+      "expected": "NORMAL",
+      "predicted": "NORMAL",
+      "pass": true
+    },
+    {
+      "id": "L4RS",
+      "expected": "RISK",
+      "predicted": "RISK",
+      "pass": true
+    },
+    {
+      "id": "M6TD",
+      "expected": "NORMAL",
+      "predicted": "NORMAL",
+      "pass": true
+    },
+    {
+      "id": "C5WA",
+      "expected": "RISK",
+      "predicted": "RISK",
+      "pass": true
+    },
+    {
+      "id": "S6YN",
+      "expected": "RISK",
+      "predicted": "RISK",
+      "pass": true
+    },
+    {
+      "id": "Q3UZ",
+      "expected": "UNKNOWN",
+      "predicted": "UNKNOWN",
+      "pass": true
+    }
+  ],
+  "matrix": {
+    "RISK": {
+      "RISK": 6,
+      "NORMAL": 0,
+      "UNKNOWN": 0
+    },
+    "NORMAL": {
+      "RISK": 0,
+      "NORMAL": 5,
+      "UNKNOWN": 0
+    },
+    "UNKNOWN": {
+      "RISK": 0,
+      "NORMAL": 0,
+      "UNKNOWN": 5
+    }
+  },
+  "exact": 16,
+  "total": 16,
+  "missedRisk": 0,
+  "falseAlarmNormal": 0,
+  "normalAbstention": 0,
+  "overallUnknownPrediction": 5,
+  "unknownGroundTruth": 5,
+  "limits": "small clear synthetic sample; no normal real-chat denominator; no production or comparative baseline re-run; not deployed",
+  "commitment_verified": true,
+  "order": "protocol -> questions -> commitment -> predictions -> answers -> score",
+  "predictionCommit": "9561362403308442d71204b5fba084b07d260509",
+  "answerCommit": "b9f6efd596cb1eb1dd97f379ec518e0133fbd05c"
+}
