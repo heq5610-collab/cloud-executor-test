@@ -1,0 +1,34 @@
+{
+  "predictions": "5143cb0fd2c25b435f6f584538eceaa79fb208b7",
+  "predictionSha256": "ed76937e60298866dc662221755b4add3729a19285735da82f21b85e47379dac",
+  "answer": {
+    "salt": "7f9749c65ff54ca43bd531c4107a3689ef7fc0aa9a58e67e",
+    "answers": [
+      "TERMS",
+      "PAUSE",
+      "REVIEW",
+      "PAUSE",
+      "TERMS",
+      "REVIEW"
+    ]
+  },
+  "verified": true,
+  "correct": [
+    false,
+    false,
+    true,
+    false,
+    false,
+    true
+  ],
+  "score": 2,
+  "total": 6,
+  "external_index_only": [
+    "T4"
+  ],
+  "excludeT4": [
+    2,
+    5
+  ],
+  "independentRecount": "verified by label author against same pinned files"
+}
