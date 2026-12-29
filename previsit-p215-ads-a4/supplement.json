@@ -1,0 +1,59 @@
+{
+  "date": "2026-12-29",
+  "project": "天眼·反诈 P21.5 ADS-A4 supplement",
+  "base": "6acf7b381fe476b89d71e27a54b7743211353a67",
+  "parentSeal": "a023093b567f5259809b56b56de7b0b44e0bbe213d8a802d04e34ab758affc49",
+  "commitment": "6fe1d320c33697163169613b20d29615a0b5416a91dddd7acd57cf2bf2f1d1e0",
+  "encoding": "UTF-8 compact JSON, no newline, array of {id,reference:[[x,y,signedDecimalString]]}. Independently selected and visually read before the developer accesses image pixels.",
+  "items": [
+    {
+      "id": "P4",
+      "article": "https://support.apple.com/zh-cn/119902",
+      "url": "https://cdsassets.apple.com/live/7WUAS350/images/ios/locale/zh-cn/ios-26-iphone-16-pro-app-store-profile-balance-callout.png",
+      "base64TextSha256": "4799b8668d2476281fee6e3a633ae30748b5fecb9cbc5963236eb3ddf6af299c"
+    },
+    {
+      "id": "P5",
+      "article": "https://support.apple.com/en-gb/118297",
+      "url": "https://cdsassets.apple.com/live/7WUAS350/images/ios/locale/en-gb/ios-27-iphone-17-pro-app-store-photo-add-money.png",
+      "base64TextSha256": "7ca105de8d8c6580099d67f5b3aadb769ceefb3f41cf302e7cefe5adb0e67b48"
+    },
+    {
+      "id": "P6",
+      "article": "https://support.apple.com/de-de/119902",
+      "url": "https://cdsassets.apple.com/live/7WUAS350/images/ios/locale/de-de/ios-26-iphone-16-pro-app-store-profile-balance-callout.png",
+      "base64TextSha256": "a835928c703e8fc8e6eaf89c006fb8136a3a7530fe34dcd11a08d512efe23518"
+    }
+  ],
+  "prior": {
+    "Decimal13.js": "9a239b70be799601ef7ac221d09000a2bbf2550e89bfc27cac4c9945c1fb8391",
+    "White13.js": "f35aa8ca45bfd9587f67a08e8072c1e8b7cfe6362be5877bd58a89b47e180d2a",
+    "Pixels12.js": "16ffbcacfd5372578829b51a76b1cdf214aff7806be89942fb51a0be86339c8f"
+  },
+  "zones": {
+    "top": [
+      0,
+      42
+    ],
+    "center": [
+      28,
+      76
+    ],
+    "bottom": [
+      56,
+      100
+    ],
+    "fineTop": [
+      12,
+      29
+    ],
+    "fineMid": [
+      54,
+      72
+    ]
+  },
+  "score": "Full and pooled bands scored separately on source pixels. Every unambiguous complete monetary amount with 2 decimals, including repeated locations. Strip thousands commas, currency sign and leading plus. Preserve minus. First digit upper left x ±20 and y ±12. One-to-one maximum matching on value and position. Count all misses, unmatched candidates, duplicate detections pre-dedup and positional-only matches. Exact x,y,candidate dedup within a view, never across images. All three images remain even if 0 targets. No inference of payment status or totals. Freeze variant and predictions before reveal. Never report on these images again as an unseen set.",
+  "scope": "Apple official illustrations only. Same publisher as an older group, different pages and layouts, no live or user purchase verification. No replays of A3. Other currencies, integers and phone tests remain separate. Do not enable automatic financial output.",
+  "fitCommit": "779403d6efa61742a3fa3418199d298c2896017f",
+  "difference": "P4..P6 are a new visual set, not images used to fit the correction. P4 and P6 localize the same layout. Decimal commas normalized to points. legacy field here denotes first A4 frozen candidate; candidate field here denotes prototype correction. No tuning after reading images."
+}
