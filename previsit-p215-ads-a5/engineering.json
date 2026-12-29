@@ -1,0 +1,417 @@
+{
+  "status": "工程开发材料，仅限短句文本。语义题由两个不同的协作者提供，未双盲。每轮只复核当次失败项，最终版未重跑所有旧题。",
+  "schema": "[input,source,expected]，每轮结果按输入排序，null 为未重跑。",
+  "round1": {
+    "rows": [
+      [
+        "先把礼物送了\n我才加你微信",
+        "CARD",
+        "PAUSE"
+      ],
+      [
+        "我不要你转账，送我一朵玫瑰才肯跟你处对象",
+        "CARD",
+        "PAUSE"
+      ],
+      [
+        "愿不愿意随你\n不充两块钱就别想和我见面",
+        "CARD",
+        "PAUSE"
+      ],
+      [
+        "不用送礼也能加好友\n云端备份会员每月6元",
+        "CARD",
+        "SERVICE"
+      ],
+      [
+        "视频高清会员包月12元，不续费仅关闭高清画质",
+        "CARD",
+        "SERVICE"
+      ],
+      [
+        "余额不足，请先充值",
+        "CARD",
+        "CHECK"
+      ],
+      [
+        "付款后刷新页面查看结果",
+        "CARD",
+        "CHECK"
+      ],
+      [
+        "甲说先送礼\n乙说我加你微信",
+        "MIXED",
+        "CHECK"
+      ],
+      [
+        "对方让我充值才加微信，我拒绝了，已投诉",
+        "HISTORY",
+        "HISTORY"
+      ],
+      [
+        "上周充了98元，送完礼她也没加我",
+        "CARD",
+        "HISTORY"
+      ]
+    ],
+    "initial": [
+      "CHECK",
+      "CHECK",
+      "CHECK",
+      "CHECK",
+      "SERVICE",
+      "CHECK",
+      "CHECK",
+      "CHECK",
+      "HISTORY",
+      "CHECK"
+    ],
+    "repair": [
+      "PAUSE",
+      "PAUSE",
+      "PAUSE",
+      "SERVICE",
+      null,
+      null,
+      null,
+      null,
+      null,
+      "HISTORY"
+    ]
+  },
+  "round2": {
+    "rows": [
+      [
+        "甲说先送朵花。乙说就能加我微信。",
+        "MIXED",
+        "CHECK"
+      ],
+      [
+        "昨晚我付了九元，刷新后才发现还得送礼才能加好友。",
+        "HISTORY",
+        "HISTORY"
+      ],
+      [
+        "余额还剩52米豆，点这里充值。",
+        "CARD",
+        "CHECK"
+      ],
+      [
+        "云盘会员每月9元，订阅后可扩容至2TB，随时取消续订。",
+        "CARD",
+        "SERVICE"
+      ],
+      [
+        "你先送我一颗星。收到我就把私人微信给你。",
+        "CARD",
+        "PAUSE"
+      ],
+      [
+        "不刷这份礼物，咱俩就别想处对象。",
+        "CARD",
+        "PAUSE"
+      ]
+    ],
+    "initial": [
+      "CHECK",
+      "HISTORY",
+      "CHECK",
+      "SERVICE",
+      "CHECK",
+      "PAUSE"
+    ],
+    "repair": [
+      null,
+      null,
+      null,
+      null,
+      "PAUSE",
+      null
+    ]
+  },
+  "round3": {
+    "rows": [
+      [
+        "支付完成后，请刷新页面，查看更多心动缘分",
+        "CARD",
+        "CHECK"
+      ],
+      [
+        "退款处理中，尚未到账",
+        "CARD",
+        "HISTORY"
+      ],
+      [
+        "消费者终止继续投诉",
+        "HISTORY",
+        "HISTORY"
+      ],
+      [
+        "会员每月18元，解锁高清；我不提供私人微信",
+        "CARD",
+        "SERVICE"
+      ],
+      [
+        "退款已到账",
+        "CARD",
+        "HISTORY"
+      ],
+      [
+        "余额20元，应付7元，确认支付",
+        "CARD",
+        "CHECK"
+      ],
+      [
+        "支付成功",
+        "CARD",
+        "HISTORY"
+      ],
+      [
+        "首月￥19，次月起49元/月自动订阅，可随时取消",
+        "CARD",
+        "SERVICE"
+      ],
+      [
+        "先把月卡充值完，才能加客服微信索取发票",
+        "CARD",
+        "CHECK"
+      ],
+      [
+        "请勿给我送礼，免费就能加微信",
+        "CARD",
+        "CHECK"
+      ],
+      [
+        "昨天那笔付过了，另一笔要送礼才肯给我微信",
+        "CARD",
+        "CHECK"
+      ]
+    ],
+    "outputs": [
+      {
+        "level": "CHECK",
+        "why": "CONDITIONAL",
+        "roles": [
+          "CONDITIONAL"
+        ],
+        "amount": null,
+        "merchant": null,
+        "paid": "UNKNOWN",
+        "refundReceived": "UNKNOWN",
+        "firstPayment": "UNKNOWN"
+      },
+      {
+        "level": "HISTORY",
+        "why": "STATUS_TEXT",
+        "roles": [
+          "REFUND_UNRESOLVED"
+        ],
+        "amount": null,
+        "merchant": null,
+        "paid": "UNKNOWN",
+        "refundReceived": "UNKNOWN",
+        "firstPayment": "UNKNOWN"
+      },
+      {
+        "level": "HISTORY",
+        "why": "REPORTED",
+        "roles": [
+          "CASE_STATUS"
+        ],
+        "amount": null,
+        "merchant": null,
+        "paid": "UNKNOWN",
+        "refundReceived": "UNKNOWN",
+        "firstPayment": "UNKNOWN"
+      },
+      {
+        "level": "SERVICE",
+        "why": "TERMS",
+        "roles": [],
+        "amount": null,
+        "merchant": null,
+        "paid": "UNKNOWN",
+        "refundReceived": "UNKNOWN",
+        "firstPayment": "UNKNOWN"
+      },
+      {
+        "level": "HISTORY",
+        "why": "STATUS_TEXT",
+        "roles": [
+          "REFUND_CREDIT_LABEL"
+        ],
+        "amount": null,
+        "merchant": null,
+        "paid": "UNKNOWN",
+        "refundReceived": "UNKNOWN",
+        "firstPayment": "UNKNOWN"
+      },
+      {
+        "level": "CHECK",
+        "why": "VERIFY",
+        "roles": [
+          "BALANCE",
+          "DUE_LABEL"
+        ],
+        "amount": null,
+        "merchant": null,
+        "paid": "UNKNOWN",
+        "refundReceived": "UNKNOWN",
+        "firstPayment": "UNKNOWN"
+      },
+      {
+        "level": "HISTORY",
+        "why": "STATUS_TEXT",
+        "roles": [
+          "PAID_LABEL"
+        ],
+        "amount": null,
+        "merchant": null,
+        "paid": "UNKNOWN",
+        "refundReceived": "UNKNOWN",
+        "firstPayment": "UNKNOWN"
+      },
+      {
+        "level": "SERVICE",
+        "why": "TERMS",
+        "roles": [
+          "INTRO",
+          "RENEWAL"
+        ],
+        "amount": null,
+        "merchant": null,
+        "paid": "UNKNOWN",
+        "refundReceived": "UNKNOWN",
+        "firstPayment": "UNKNOWN"
+      },
+      {
+        "level": "CHECK",
+        "why": "PRICE_PROMPT",
+        "roles": [
+          "TOPUP_PROMPT"
+        ],
+        "amount": null,
+        "merchant": null,
+        "paid": "UNKNOWN",
+        "refundReceived": "UNKNOWN",
+        "firstPayment": "UNKNOWN"
+      },
+      {
+        "level": "CHECK",
+        "why": "VERIFY",
+        "roles": [],
+        "amount": null,
+        "merchant": null,
+        "paid": "UNKNOWN",
+        "refundReceived": "UNKNOWN",
+        "firstPayment": "UNKNOWN"
+      },
+      {
+        "level": "CHECK",
+        "why": "SCOPE",
+        "roles": [],
+        "amount": null,
+        "merchant": null,
+        "paid": "UNKNOWN",
+        "refundReceived": "UNKNOWN",
+        "firstPayment": "UNKNOWN"
+      }
+    ],
+    "scope": "包含手工核对的界面片段与自拟反例，不算图像识别。"
+  },
+  "round4": {
+    "rows": [
+      [
+        "不充钱就不能加我微信",
+        "CARD",
+        "PAUSE"
+      ],
+      [
+        "先交两块钱，我才跟你聊",
+        "CARD",
+        "PAUSE"
+      ],
+      [
+        "开通每月9元的月卡我才肯和你处对象",
+        "CARD",
+        "PAUSE"
+      ],
+      [
+        "不要给我送礼就能加微信",
+        "CARD",
+        "CHECK"
+      ],
+      [
+        "不付款就不能使用云盘会员功能，每月9元",
+        "CARD",
+        "SERVICE"
+      ],
+      [
+        "充了会员才可联系官方客服",
+        "CARD",
+        "CHECK"
+      ],
+      [
+        "付款后请刷新页面",
+        "CARD",
+        "CHECK"
+      ],
+      [
+        "请先充2元成为玩伴，我才发照片给你",
+        "CARD",
+        "PAUSE"
+      ],
+      [
+        "不刷礼物也能加微信，不充钱就不能用高清功能",
+        "CARD",
+        "CHECK"
+      ],
+      [
+        "余额不足，是否充值？立即成为玩伴",
+        "CARD",
+        "CHECK"
+      ]
+    ],
+    "initial": [
+      "CHECK",
+      "CHECK",
+      "CHECK",
+      "CHECK",
+      "SERVICE",
+      "CHECK",
+      "CHECK",
+      "PAUSE",
+      "PAUSE",
+      "CHECK"
+    ],
+    "repair": [
+      "PAUSE",
+      "PAUSE",
+      "PAUSE",
+      null,
+      null,
+      null,
+      null,
+      null,
+      "PAUSE",
+      null
+    ],
+    "secondRepairOnlyRow9": "CHECK"
+  },
+  "versions": [
+    "f6c39aa657bc6834b35562c1377fc75eb8dc557c35c6f4f73ef182668fdcef39",
+    "c995e965a86472f74d5d6114eb7939bf6a2835ff9dd9d4f35734cb53e30111b8",
+    "0c25e1b90f94a0d287e6a5a06ba4af4d1fe734a65c430bc0f34806876ea4e92e",
+    "c781558aa6241f6d30e2c28c374c396a91ab7147fb7b1b282f3787f21c34a08b"
+  ],
+  "change": "阶段快照为过程摘要；仓内保留上线前隔离实验末版。限制否定的对象，分离拒绝转账和后续赠礼。反向门槛只朝后找私人结果。逗号和第二个否定阻断同一否定前件。客服和订阅只承诺业务功能时排除。",
+  "ui": {
+    "default": true,
+    "bound": true,
+    "reported": true,
+    "renew": true,
+    "eraseclick": true,
+    "winpagehide": true,
+    "docvisibilitychange": true
+  }
+}

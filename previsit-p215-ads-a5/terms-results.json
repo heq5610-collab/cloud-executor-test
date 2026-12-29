@@ -1,0 +1,172 @@
+{
+  "group": "PRIVATE_LAYOUT_DEVELOPMENT",
+  "frames": [
+    {
+      "full": [
+        {
+          "role": "intro",
+          "integer": "19",
+          "x": 108,
+          "y": 812
+        },
+        {
+          "role": "renewal",
+          "integer": "49",
+          "x": 206,
+          "y": 812
+        }
+      ],
+      "bands": [
+        [],
+        [],
+        [],
+        [
+          {
+            "role": "intro",
+            "integer": "19",
+            "x": 108,
+            "y": 812
+          },
+          {
+            "role": "renewal",
+            "integer": "49",
+            "x": 206,
+            "y": 812
+          }
+        ],
+        []
+      ],
+      "pooled": [
+        {
+          "role": "intro",
+          "integer": "19",
+          "x": 108,
+          "y": 812
+        },
+        {
+          "role": "renewal",
+          "integer": "49",
+          "x": 206,
+          "y": 812
+        }
+      ],
+      "review": "COMPARE_INTRO_AND_RENEWAL",
+      "paid": "UNKNOWN",
+      "merchant": null
+    },
+    {
+      "full": [
+        {
+          "role": "intro",
+          "integer": "19",
+          "x": 108,
+          "y": 812
+        },
+        {
+          "role": "renewal",
+          "integer": "49",
+          "x": 206,
+          "y": 812
+        }
+      ],
+      "bands": [
+        [],
+        [],
+        [],
+        [
+          {
+            "role": "intro",
+            "integer": "19",
+            "x": 108,
+            "y": 812
+          },
+          {
+            "role": "renewal",
+            "integer": "49",
+            "x": 206,
+            "y": 812
+          }
+        ],
+        []
+      ],
+      "pooled": [
+        {
+          "role": "intro",
+          "integer": "19",
+          "x": 108,
+          "y": 812
+        },
+        {
+          "role": "renewal",
+          "integer": "49",
+          "x": 206,
+          "y": 812
+        }
+      ],
+      "review": "COMPARE_INTRO_AND_RENEWAL",
+      "paid": "UNKNOWN",
+      "merchant": null
+    },
+    {
+      "full": [
+        {
+          "role": "intro",
+          "integer": "19",
+          "x": 108,
+          "y": 812
+        },
+        {
+          "role": "renewal",
+          "integer": "49",
+          "x": 206,
+          "y": 812
+        }
+      ],
+      "bands": [
+        [],
+        [],
+        [],
+        [
+          {
+            "role": "intro",
+            "integer": "19",
+            "x": 108,
+            "y": 812
+          },
+          {
+            "role": "renewal",
+            "integer": "49",
+            "x": 206,
+            "y": 812
+          }
+        ],
+        []
+      ],
+      "pooled": [
+        {
+          "role": "intro",
+          "integer": "19",
+          "x": 108,
+          "y": 812
+        },
+        {
+          "role": "renewal",
+          "integer": "49",
+          "x": 206,
+          "y": 812
+        }
+      ],
+      "review": "COMPARE_INTRO_AND_RENEWAL",
+      "paid": "UNKNOWN",
+      "merchant": null
+    }
+  ],
+  "hashCompact": "f81a242c38238b876ff62ee4c64c43a316e0fe2ae1ba8b0082ea136cc6876466",
+  "independentReplayMatch": true,
+  "full": 6,
+  "pooled": 6,
+  "expected": 6,
+  "templates": 1,
+  "paymentsVerified": 0,
+  "noTotal": true
+}
