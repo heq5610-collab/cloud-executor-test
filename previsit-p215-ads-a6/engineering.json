@@ -1,0 +1,50 @@
+{
+  "kind": "public engineering only, manual inspection after prediction, no committed labels",
+  "engine": "fd7010081470f74ebf1361fb2eb1bb496902cde2",
+  "guide": "https://pay.wechatpay.cn/static/applyment_guide/applyment_detail_store.shtml",
+  "path": "https://gtimg.wechatpay.cn/pay/img/applyment_guide/store/jsapi/",
+  "methods": "A5 paired.cjs + centers.cjs, A4/A5 whole and 5 zones; 166x295 rendered PNG, both methods agree, role unknown. Not pooled with A5. Not proof of payment.",
+  "rows": [
+    [
+      "2.jpg",
+      "31d96836da58c828220bd1d8e9688122a59109a3af84bd96eda841f3a691ac5f",
+      "empty keyboard",
+      [],
+      []
+    ],
+    [
+      "3.jpg",
+      "e1f750a4bf71157ba97310d40b4e35f83f5a2d5171f5bb230a98ac4b479f9fa6",
+      "due",
+      [
+        [
+          88,
+          114,
+          "0.01"
+        ]
+      ],
+      [
+        [
+          88,
+          114,
+          "0.01"
+        ]
+      ]
+    ]
+  ],
+  "amount": [
+    1,
+    1
+  ],
+  "role": [
+    0,
+    1
+  ],
+  "emptyFalse": [
+    0,
+    1
+  ],
+  "private": "No accessible pixel bytes; no inference from index or manual text; no new video scoring.",
+  "phone": null,
+  "autofill": false
+}

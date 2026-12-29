@@ -1,0 +1,114 @@
+{
+  "date": "2026-12-29 Asia/Shanghai",
+  "sources": [
+    "https://tousu.sina.com.cn/complaint/view/17403777858?sld=61b916057a45626f5e526e45d2434edb",
+    "https://tousu.sina.com.cn/complaint/view/17403764396?sld=9b763e617b2a77a083619fb2b6c951e5",
+    "https://tousu.sina.com.cn/complaint/view/17394090169?sld=8d2b7110fc04b2757b05114224579c54",
+    "https://tousu.sina.cn/company/view/?couid=1005231&vt=4",
+    "https://app.mi.com/details?id=com.shihao.sweet",
+    "https://app.mi.com/details?id=com.qiyue.mimi",
+    "https://app.mi.com/details?id=com.chuangsheng.tianu",
+    "https://sj.qq.com/appdetail/com.shihao.sweet",
+    "https://www.samr.gov.cn/zw/zfxxgk/fdzdgknr/fgs/art/2023/art_d93a579afd45413e8576e4623fab348f.html"
+  ],
+  "cases": "按公开编号回查，不新增历史计数。每单均处理中，未取得可核商户及渠道到账凭证。投诉标题与当事人陈述不确认经营、支付、退款或责任。",
+  "caseRows": [
+    {
+      "source": 0,
+      "id": "17403777858",
+      "opened": "12-27 21:10:47",
+      "supplement": "12-28 10:11:04",
+      "note": "A1已有。自述累计1700元，补述微信支付、12315投诉，未核受理或处理，不是抖音原单。"
+    },
+    {
+      "source": 1,
+      "id": "17403764396",
+      "opened": "12-26",
+      "note": "标题齐悦，涉诉1450元，自述剩余米豆及申请退款。未核实付和退款。"
+    },
+    {
+      "source": 2,
+      "id": "17394090169",
+      "opened": "03-03",
+      "note": "标题时讯，自述3月1日抖音下载。没有付费广告ID，不能替代12月28日。"
+    }
+  ],
+  "window": {
+    "source": 3,
+    "oldOnly": [
+      104,
+      5
+    ],
+    "refreshed": false,
+    "delta": null,
+    "reason": "移动入口无法读取统计，保留继承口径，未独立复原该窗口。",
+    "refundStates": "主动终止、标记完成、回复、自述解决、同意退款、部分、全额、渠道入账独立，三单均不推定退款，UNKNOWN。"
+  },
+  "apps": [
+    [
+      "com.shihao.sweet",
+      4,
+      "源飞网络科技（广州）有限公司",
+      "小米开发者"
+    ],
+    [
+      "com.shihao.sweet",
+      7,
+      "宿迁泽迈科技有限公司",
+      "应用宝主办者"
+    ],
+    [
+      "com.qiyue.mimi",
+      5,
+      "宿迁齐悦网络科技有限公司",
+      "小米开发者"
+    ],
+    [
+      "com.chuangsheng.tianu",
+      6,
+      "宿迁创盛网络科技有限公司",
+      "小米开发者"
+    ]
+  ],
+  "adEvidence": {
+    "title": null,
+    "promotionVideo": null,
+    "consumerReport": [
+      2
+    ],
+    "paidImpression": null,
+    "dec28Douyin": null,
+    "dec29ShortDrama": "继承线索，平台未定",
+    "kuaishou": null,
+    "authority": 8,
+    "rule": "14–16、18条按角色核档、投放、投诉与下一级链接审核。同广告标识、主体、展示时间、举报回执及后续新曝光缺失，无法认定继续投放或失职。"
+  },
+  "ledgers": {
+    "ad": {
+      "advertiser": null,
+      "agency": null,
+      "account": null,
+      "creative": null,
+      "review": null,
+      "spend": null,
+      "CAC": null
+    },
+    "payment": {
+      "verifiedOrders": [],
+      "merchant": null,
+      "collector": null,
+      "settlement": null,
+      "contract": null,
+      "refundCredited": null
+    },
+    "reward": {
+      "verifiedTransfers": [],
+      "host": null,
+      "guild": null,
+      "matchmaker": null,
+      "reversals": null
+    }
+  },
+  "joins": [],
+  "nullMeaning": "UNKNOWN, not zero"
+}
