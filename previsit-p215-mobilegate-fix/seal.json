@@ -1,0 +1,22 @@
+{
+  "base": "bd78c1a8bd5a5336c8c28666ba4637df3709f5cd",
+  "preseal": "20034d097a63d969583e964927137623c87432d4",
+  "status": "PARTIAL_SEALED_FIX",
+  "files": [
+    {
+      "path": "previsit-p215-mobilegate-fix/gate.cjs",
+      "bytes": 2886,
+      "sha256": "ecb149c4d46c2489875a054773fc73517a28591c738fab22962c9a555b863d40",
+      "git_blob": "019d59c6b8ab081f3d6330faf877371f6b556706"
+    },
+    {
+      "path": "previsit-p215-mobilegate-fix/audit.json",
+      "bytes": 700,
+      "sha256": "32e003f9878972a8236c62dda9cc207ff50e6eddc46ca74a858624cb842ec9ba",
+      "git_blob": "5a0ef7ff6b179d114b5a67e8d25fbcfd5d0df7da"
+    }
+  ],
+  "production": "unchanged",
+  "priorSealPreserved": true,
+  "remaining": "pixel OCR, actual normal real samples, provenance verification, target merchant"
+}
