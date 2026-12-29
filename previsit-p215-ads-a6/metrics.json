@@ -1,0 +1,100 @@
+{
+  "A5": {
+    "matrix": {
+      "ALERT": {
+        "ALERT": 1,
+        "CLEAR": 0,
+        "CHECK": 9
+      },
+      "CLEAR": {
+        "ALERT": 0,
+        "CLEAR": 0,
+        "CHECK": 8
+      },
+      "CHECK": {
+        "ALERT": 0,
+        "CLEAR": 0,
+        "CHECK": 6
+      }
+    },
+    "miss": [
+      9,
+      10
+    ],
+    "falseAlert": [
+      0,
+      8
+    ],
+    "abstain": [
+      23,
+      24
+    ],
+    "serviceAbstain": [
+      8,
+      8
+    ],
+    "early": [
+      1,
+      10
+    ],
+    "errors": [
+      1,
+      4,
+      5,
+      6,
+      8,
+      9,
+      11,
+      12,
+      13,
+      14,
+      16,
+      17,
+      19,
+      20,
+      22,
+      23,
+      24
+    ]
+  },
+  "A6": {
+    "matrix": {
+      "ALERT": {
+        "ALERT": 10,
+        "CLEAR": 0,
+        "CHECK": 0
+      },
+      "CLEAR": {
+        "ALERT": 0,
+        "CLEAR": 8,
+        "CHECK": 0
+      },
+      "CHECK": {
+        "ALERT": 0,
+        "CLEAR": 0,
+        "CHECK": 6
+      }
+    },
+    "miss": [
+      0,
+      10
+    ],
+    "falseAlert": [
+      0,
+      8
+    ],
+    "abstain": [
+      6,
+      24
+    ],
+    "serviceAbstain": [
+      0,
+      8
+    ],
+    "early": [
+      10,
+      10
+    ],
+    "errors": []
+  }
+}
