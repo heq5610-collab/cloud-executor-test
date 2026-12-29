@@ -1,0 +1,130 @@
+{
+  "stage": "P21.5-JUDICIAL",
+  "base": "b261c719d2a65673ae68276db2ac07db4769fadd",
+  "date": "2026-12-29",
+  "cases": [
+    {
+      "id": "J01",
+      "type": "criminal_final_report",
+      "source": "https://www.fuyangyq.jcy.gov.cn/jcyw1/xsjc/202410/t20241008_6677043.shtml",
+      "date": "2024-10-08",
+      "finding": "court conviction upheld 2024-06-17; coordinated deception, objective platform and guild evidence, audited funds",
+      "scope": "unrelated case",
+      "payment": "case-specific audit over 200m CNY",
+      "evidence": [
+        "chat",
+        "testimony",
+        "objective platform records",
+        "training records",
+        "audit"
+      ],
+      "no_target_inference": true
+    },
+    {
+      "id": "J02",
+      "type": "criminal_sentence_report",
+      "source": "https://www.shangrao.jcy.gov.cn/zthd/yasfjcx/202407/t20240729_6583742.shtml",
+      "date": "2024-07-29",
+      "finding": "false identity and promises, court imposed punishment; appeal/finality not disclosed",
+      "scope": "unrelated case",
+      "payment": "reported illegal gain over 78000 CNY, not total payment",
+      "no_target_inference": true
+    },
+    {
+      "id": "J03",
+      "type": "civil_performed_contract",
+      "source": "https://xqq.nxfy.gov.cn/xqxwzx/xqfyzx/202606/t20260603_5091056.html",
+      "date": "2026-06-03",
+      "contract_fee": 4000,
+      "prepaid": 2000,
+      "balance": 2000,
+      "meetings_required": 2,
+      "meetings_delivered": 2,
+      "people_recommended": 3,
+      "finding": "court ordered balance payment; lack of relationship success not a breach in this case",
+      "no_target_inference": true
+    },
+    {
+      "id": "J04",
+      "type": "civil_partial_breach_final",
+      "source": "https://nyzy.hncourt.gov.cn/public/detail.php?id=33176",
+      "date": "2024-03-13",
+      "contract_fee": 4000,
+      "recommendations_required": [
+        5,
+        7
+      ],
+      "delivered": 2,
+      "refund_ordered": 2000,
+      "refund_received": null,
+      "finding": "partial performance and other circumstances; second instance upheld, actual payment not reported",
+      "no_target_inference": true
+    },
+    {
+      "id": "J05",
+      "type": "civil_mixed_gift_time",
+      "source": "https://www.jsfy.gov.cn/article/101360.html",
+      "date": "2024-10-21",
+      "finding": "pre-relationship entertainment payments valid; later extramarital gifts invalid on case-specific civil grounds; prior settlement binding; later return ordered",
+      "refund_ordered_approx_cny": 50000,
+      "refund_received": null,
+      "prior_settlement_cny": 85000,
+      "no_target_inference": true
+    },
+    {
+      "id": "J06",
+      "type": "civil_mediation_performed",
+      "source": "https://www.court.gov.cn/zixun/xiangqing/499991.html",
+      "date": "2026",
+      "total_cny": 91342,
+      "ordinary_gifts_cny": 16342,
+      "marriage_purpose_gifts_cny": 75000,
+      "platform_contract_rate": 0.5,
+      "company_retention_of_share_rate": 0.2,
+      "host_share_of_company_revenue_rate": 0.8,
+      "host_actual_received": 30000,
+      "refund_received_reported": 30000,
+      "finding": "court-published mediation and same-day performance; not a fraud conviction; rates not transferable",
+      "no_target_inference": true
+    }
+  ],
+  "regulation": {
+    "source": "https://www.samr.gov.cn/zw/zfxxgk/fdzdgknr/fgs/art/2026/art_e4d03a20c0fd49769e408c7bf3791ff5.html",
+    "authority": "SAMR order 121",
+    "effective": "2026-04-15",
+    "articles": {
+      "23": "termination can occur in multiple circumstances; notice within seven working days from decision",
+      "24": "on-site agreement documented except specified exceptions; records retained",
+      "25": "other dispute resolution routes possible",
+      "26": "sampling and follow-up optional mechanism",
+      "27": "if suspected violation clue discovered in mediation, verification within 15 working days, possible approved extension 15 working days, subject to special rules; mediation does not remove other responsibility",
+      "28": "concrete truthful clues and factual basis",
+      "35": "do not repeat same reporter same facts and party; new facts may be combined",
+      "36": "result notice where law provides",
+      "38": "statistics, warning, lawful disclosure",
+      "44": "information disclosure application distinct from complaint/report",
+      "3,9": "consumer dispute and suspected violation are separate tracks",
+      "31,32": "different jurisdiction for e-commerce and ads; entity role must be established"
+    },
+    "limits": "No individual submission or receipt, no target deadlines or violation finding inferred; holiday calendar not calculated."
+  },
+  "target_lookup": {
+    "entities": [
+      "宿迁齐悦网络科技有限公司",
+      "宿迁时讯网络科技有限公司",
+      "宿迁泽迈科技有限公司",
+      "源飞网络科技（广州）有限公司",
+      "宿迁创盛网络科技有限公司"
+    ],
+    "independent_search": "16 query groups reported by subagent; official domain and court cross-search; no newly verifiable target penalties, cases, dispositions or rectification found",
+    "status": "UNKNOWN",
+    "no_evidence_not_absence": true
+  },
+  "counts": {
+    "criminal_case_reports": 2,
+    "civil_case_reports": 4,
+    "actual_target_records_new": 0,
+    "blind_test_count": 0
+  },
+  "scope": "published summaries not underlying court files; independent comparator case set only; no raw private material, no target contact, no mother changes"
+}
