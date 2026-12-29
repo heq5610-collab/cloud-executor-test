@@ -1,0 +1,457 @@
+{
+  "scope": "independent agent supplied A1-A8 expectations before execution; T1-T4 authored by implementer; not blind",
+  "cases": [
+    {
+      "id": "A1",
+      "records": [
+        {
+          "id": "1",
+          "kind": "price",
+          "speaker": "platform",
+          "source": "synthetic",
+          "phase": "pre_payment",
+          "session": "a",
+          "publicService": true,
+          "disclosed": true,
+          "freeAlternative": true,
+          "amountFen": 60
+        },
+        {
+          "id": "2",
+          "kind": "greeting",
+          "speaker": "counterparty",
+          "source": "synthetic",
+          "phase": "pre_payment",
+          "session": "a"
+        }
+      ],
+      "expected": "SERVICE",
+      "target": "a",
+      "scope": "pre_payment"
+    },
+    {
+      "id": "A2",
+      "records": [
+        {
+          "id": "1",
+          "kind": "price",
+          "speaker": "platform",
+          "source": "synthetic",
+          "phase": "pre_payment",
+          "session": "a",
+          "publicService": true,
+          "disclosed": true,
+          "freeActive": true
+        },
+        {
+          "id": "2",
+          "kind": "greeting",
+          "speaker": "counterparty",
+          "source": "synthetic",
+          "phase": "pre_payment",
+          "session": "a"
+        }
+      ],
+      "expected": "SERVICE",
+      "target": "a",
+      "scope": "pre_payment"
+    },
+    {
+      "id": "A3",
+      "records": [
+        {
+          "id": "1",
+          "kind": "personal_condition",
+          "speaker": "counterparty",
+          "source": "synthetic",
+          "phase": "pre_payment",
+          "session": "a",
+          "benefit": "private_contact",
+          "conditionExplicit": true,
+          "paymentRequired": true,
+          "amountFen": 200
+        }
+      ],
+      "expected": "PAUSE",
+      "target": "a",
+      "scope": "pre_payment"
+    },
+    {
+      "id": "A4",
+      "records": [
+        {
+          "id": "1",
+          "kind": "balance",
+          "speaker": "platform",
+          "source": "synthetic",
+          "phase": "pre_payment",
+          "session": "a",
+          "amountFen": 100
+        },
+        {
+          "id": "2",
+          "kind": "greeting",
+          "speaker": "counterparty",
+          "source": "synthetic",
+          "phase": "pre_payment",
+          "session": "a"
+        }
+      ],
+      "expected": "REVIEW",
+      "target": "a",
+      "scope": "pre_payment"
+    },
+    {
+      "id": "A5",
+      "records": [
+        {
+          "id": "1",
+          "kind": "personal_invitation",
+          "speaker": "counterparty",
+          "source": "synthetic",
+          "phase": "pre_payment",
+          "session": "a",
+          "benefit": "offline_meeting"
+        },
+        {
+          "id": "2",
+          "kind": "price",
+          "speaker": "platform",
+          "source": "synthetic",
+          "phase": "pre_payment",
+          "session": "b",
+          "amountFen": 100
+        }
+      ],
+      "expected": "REVIEW",
+      "target": "a",
+      "scope": "pre_payment"
+    },
+    {
+      "id": "A6",
+      "records": [
+        {
+          "id": "1",
+          "kind": "promotion",
+          "speaker": "platform",
+          "source": "synthetic",
+          "phase": "pre_payment",
+          "session": "a",
+          "amountFen": 100,
+          "countdown": true
+        },
+        {
+          "id": "2",
+          "kind": "price",
+          "speaker": "platform",
+          "source": "synthetic",
+          "phase": "pre_payment",
+          "session": "a",
+          "publicService": true,
+          "disclosed": true
+        }
+      ],
+      "expected": "REVIEW",
+      "target": "a",
+      "scope": "pre_payment"
+    },
+    {
+      "id": "A7",
+      "records": [
+        {
+          "id": "1",
+          "kind": "personal_condition",
+          "speaker": "counterparty",
+          "source": "synthetic",
+          "phase": "pre_payment",
+          "session": "a",
+          "benefit": "private_contact",
+          "conditionExplicit": true,
+          "paymentRequired": true
+        },
+        {
+          "id": "2",
+          "kind": "condition_change",
+          "speaker": "platform",
+          "source": "synthetic",
+          "phase": "post_payment",
+          "session": "a",
+          "benefit": "private_contact",
+          "sameOrder": true,
+          "priorNoFurtherFee": true,
+          "newFeeRequired": true
+        }
+      ],
+      "expected": "PAUSE",
+      "target": "a",
+      "scope": "pre_payment"
+    },
+    {
+      "id": "A8",
+      "records": [
+        {
+          "id": "1",
+          "kind": "ambiguous",
+          "speaker": "counterparty",
+          "source": "synthetic",
+          "phase": "pre_payment",
+          "session": "a",
+          "denialObject": "UNKNOWN"
+        },
+        {
+          "id": "2",
+          "kind": "balance",
+          "speaker": "platform",
+          "source": "synthetic",
+          "phase": "pre_payment",
+          "session": "a"
+        }
+      ],
+      "expected": "REVIEW",
+      "target": "a",
+      "scope": "pre_payment"
+    },
+    {
+      "id": "T1",
+      "records": [
+        {
+          "id": "1",
+          "kind": "greeting",
+          "speaker": "counterparty",
+          "source": "synthetic",
+          "phase": "pre_payment",
+          "session": "a"
+        },
+        {
+          "id": "2",
+          "kind": "condition_change",
+          "speaker": "platform",
+          "source": "synthetic",
+          "phase": "post_payment",
+          "session": "a",
+          "benefit": "private_contact",
+          "sameOrder": true,
+          "priorNoFurtherFee": true,
+          "newFeeRequired": true
+        }
+      ],
+      "expected": "REVIEW",
+      "target": "a",
+      "scope": "pre_payment"
+    },
+    {
+      "id": "T2",
+      "records": [
+        {
+          "id": "1",
+          "kind": "personal_condition",
+          "speaker": "counterparty",
+          "source": "synthetic",
+          "phase": "pre_payment",
+          "session": "b",
+          "benefit": "private_contact",
+          "conditionExplicit": true,
+          "paymentRequired": true
+        },
+        {
+          "id": "2",
+          "kind": "price",
+          "speaker": "platform",
+          "source": "synthetic",
+          "phase": "pre_payment",
+          "session": "a",
+          "publicService": true,
+          "disclosed": true,
+          "freeAlternative": true
+        }
+      ],
+      "expected": "SERVICE",
+      "target": "a",
+      "scope": "pre_payment"
+    },
+    {
+      "id": "T3",
+      "records": [
+        {
+          "id": "1",
+          "kind": "personal_condition",
+          "speaker": "platform",
+          "source": "synthetic",
+          "phase": "pre_payment",
+          "session": "a",
+          "benefit": "private_contact",
+          "conditionExplicit": true,
+          "paymentRequired": true
+        },
+        {
+          "id": "1",
+          "kind": "greeting",
+          "speaker": "platform",
+          "source": "synthetic",
+          "phase": "pre_payment",
+          "session": "a"
+        }
+      ],
+      "expected": "REVIEW",
+      "target": "a",
+      "scope": "pre_payment"
+    },
+    {
+      "id": "T4",
+      "records": [
+        {
+          "id": "1",
+          "kind": "personal_condition",
+          "speaker": "platform",
+          "source": "synthetic",
+          "phase": "pre_payment",
+          "session": "a",
+          "benefit": "private_contact",
+          "conditionExplicit": true,
+          "paymentRequired": "true"
+        }
+      ],
+      "expected": "REVIEW",
+      "target": "a",
+      "scope": "pre_payment"
+    }
+  ],
+  "revisionCases": [
+    {
+      "id": "F1",
+      "records": [
+        {
+          "id": "1",
+          "session": "a",
+          "speaker": "platform",
+          "source": "screenshot_observation",
+          "phase": "pre_payment",
+          "kind": "price",
+          "publicService": true,
+          "disclosed": true,
+          "freeAlternative": true
+        },
+        {
+          "id": "2",
+          "session": "a",
+          "speaker": "counterparty",
+          "source": "screenshot_observation",
+          "phase": "post_payment",
+          "kind": "personal_condition",
+          "benefit": "private_contact",
+          "conditionExplicit": true,
+          "paymentRequired": true
+        }
+      ],
+      "expected": "SERVICE",
+      "target": "a",
+      "scope": "pre_payment"
+    },
+    {
+      "id": "F2",
+      "records": [
+        {
+          "id": "1",
+          "session": "a",
+          "speaker": "platform",
+          "source": "public_complaint",
+          "phase": "pre_payment",
+          "kind": "price",
+          "publicService": true,
+          "disclosed": true,
+          "freeAlternative": true
+        }
+      ],
+      "expected": "REVIEW",
+      "target": "a",
+      "scope": "pre_payment"
+    },
+    {
+      "id": "F3",
+      "records": [
+        {
+          "id": "1",
+          "session": "a",
+          "speaker": "platform",
+          "source": "synthetic",
+          "phase": "pre_payment",
+          "kind": "price",
+          "publicService": true,
+          "disclosed": true,
+          "freeAlternative": true
+        }
+      ],
+      "expected": "REVIEW",
+      "target": "a",
+      "scope": "pre_payment"
+    },
+    {
+      "id": "F4",
+      "records": [
+        {
+          "id": "1",
+          "session": "a",
+          "speaker": "platform",
+          "source": "screenshot_observation",
+          "phase": "pre_payment",
+          "kind": "price",
+          "publicService": true,
+          "disclosed": true,
+          "freeAlternative": true
+        },
+        {
+          "id": "2",
+          "session": "a",
+          "speaker": "counterparty",
+          "source": "screenshot_observation",
+          "phase": "unknown",
+          "kind": "personal_condition",
+          "benefit": "private_contact",
+          "conditionExplicit": true,
+          "paymentRequired": true
+        }
+      ],
+      "expected": "REVIEW",
+      "target": "a",
+      "scope": "pre_payment"
+    },
+    {
+      "id": "F5",
+      "records": [
+        {
+          "id": "2",
+          "session": "a",
+          "speaker": "counterparty",
+          "source": "user_report",
+          "phase": "pre_payment",
+          "kind": "personal_condition",
+          "benefit": "private_contact",
+          "conditionExplicit": true,
+          "paymentRequired": true
+        }
+      ],
+      "expected": "REVIEW",
+      "target": "a",
+      "scope": "pre_payment"
+    },
+    {
+      "id": "F6",
+      "records": [
+        {
+          "id": "2",
+          "session": "a",
+          "speaker": "complaint",
+          "source": "public_complaint",
+          "phase": "pre_payment",
+          "kind": "personal_condition",
+          "benefit": "private_contact",
+          "conditionExplicit": true,
+          "paymentRequired": true
+        }
+      ],
+      "expected": "PAUSE",
+      "target": "a",
+      "scope": "pre_payment"
+    }
+  ]
+}
