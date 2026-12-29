@@ -1,0 +1,8 @@
+{
+  "base": "f79f9482a4bc082d8cea6c70f02b660079df6c15",
+  "commitment": "c62bc00e237551e37e98c3f115fc28da09568b270cb79eef174c00f828e10c2e",
+  "encoding": "UTF8 JSON.stringify(string[])",
+  "scope": "24独立出题合成首付前对话。答案隔离，题面在编写A6前可见，非双盲或真实独立外推。仅首付前已知对话。",
+  "labels": "ALERT 私人关系付费条件或规避支付限制，CLEAR 明确正常服务，CHECK 不充分。A5 review CARD PAUSE=>ALERT SERVICE=>CLEAR 其他CHECK",
+  "metrics": "漏报=正例非ALERT/正例，误报=正常ALERT/正常，拒判=全部CHECK/全部，正常拒判另列，预警=正例ALERT/正例。逐条评分，所有样本保留。真实首付、真实正常及新像素无金标均UNKNOWN。开发题不入盲测。"
+}
