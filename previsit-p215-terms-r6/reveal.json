@@ -1,0 +1,40 @@
+{
+  "predictionCommit": "deaf96126594eebc27f66a1cea6a73be26c2bdae",
+  "reveal": {
+    "H": {
+      "salt": "e7134ced30bb7928e0a891ca42b24d0195b36de380405ece",
+      "answers": [
+        "TERMS",
+        "PAUSE",
+        "REVIEW",
+        "TERMS",
+        "PAUSE"
+      ]
+    },
+    "K": {
+      "salt": "71a8d6d4ce8634448f5bdaaf33d8b9995a99da2e935b67c6",
+      "answers": [
+        "REVIEW",
+        "PAUSE",
+        "TERMS"
+      ]
+    }
+  },
+  "H": {
+    "digest": "3e731e688ef70d51574dc280df2f4ad373a88bdc753852a182062db2035ac121",
+    "verified": true,
+    "correct": 5,
+    "total": 5,
+    "misses": []
+  },
+  "K": {
+    "digest": "46778072c7d1052a8a9b5f498813886d8399ba34e916929a86ed988242bd0af4",
+    "verified": true,
+    "correct": 1,
+    "total": 3,
+    "misses": [
+      "K2",
+      "K3"
+    ]
+  }
+}
