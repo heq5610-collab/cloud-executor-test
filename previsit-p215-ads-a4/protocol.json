@@ -1,0 +1,57 @@
+{
+  "date": "2026-12-29",
+  "project": "天眼·反诈 P21.5 ADS-A4",
+  "base": "6acf7b381fe476b89d71e27a54b7743211353a67",
+  "parentSeal": "a023093b567f5259809b56b56de7b0b44e0bbe213d8a802d04e34ab758affc49",
+  "commitment": "7ad5511268af87b12e68b2d07c5e1469f760e2951dbb600f02563a0de6219e62",
+  "encoding": "UTF-8 compact JSON, no newline, array of {id,reference:[[x,y,signedDecimalString]]}. Independently selected and visually read before the developer accesses image pixels.",
+  "items": [
+    {
+      "id": "P1",
+      "article": "https://support.apple.com/en-us/102534",
+      "url": "https://cdsassets.apple.com/live/7WUAS350/images/apple-pay/ios-27-iphone-17-pro-wallet-apple-card-pay-early.png",
+      "base64TextSha256": "aafdedf61cb973c0a9b22e284165afad42b9679a6d23d98e30ee612ea49fa543"
+    },
+    {
+      "id": "P2",
+      "article": "https://support.apple.com/en-us/105009",
+      "url": "https://cdsassets.apple.com/live/7WUAS350/images/apple-pay/ios-27-iphone-17-pro-wallet-apple-cash-card-transaction-receipt.png",
+      "base64TextSha256": "f45c0a9d4e51588ca45c0e9e1bbd10a1ef827e40202e014aa786d24d4f7b29cc"
+    },
+    {
+      "id": "P3",
+      "article": "https://support.apple.com/en-us/104950",
+      "url": "https://cdsassets.apple.com/live/7WUAS350/images/apple-pay/ios-26-iphone-17-pro-wallet-apple-card-monthly-installments-pay-early.png",
+      "base64TextSha256": "cce8260663d3e853446c628382e5263a7b256b3eb62425ee0e20096f4e8bd7d9"
+    }
+  ],
+  "prior": {
+    "Decimal13.js": "9a239b70be799601ef7ac221d09000a2bbf2550e89bfc27cac4c9945c1fb8391",
+    "White13.js": "f35aa8ca45bfd9587f67a08e8072c1e8b7cfe6362be5877bd58a89b47e180d2a",
+    "Pixels12.js": "16ffbcacfd5372578829b51a76b1cdf214aff7806be89942fb51a0be86339c8f"
+  },
+  "zones": {
+    "top": [
+      0,
+      42
+    ],
+    "center": [
+      28,
+      76
+    ],
+    "bottom": [
+      56,
+      100
+    ],
+    "fineTop": [
+      12,
+      29
+    ],
+    "fineMid": [
+      54,
+      72
+    ]
+  },
+  "score": "Full and pooled bands scored separately on source pixels. Every unambiguous complete monetary amount with 2 decimals, including repeated locations. Strip thousands commas, currency sign and leading plus. Preserve minus. First digit upper left x ±20 and y ±12. One-to-one maximum matching on value and position. Count all misses, unmatched candidates, duplicate detections pre-dedup and positional-only matches. Exact x,y,candidate dedup within a view, never across images. All three images remain even if 0 targets. No inference of payment status or totals. Freeze variant and predictions before reveal. Never report on these images again as an unseen set.",
+  "scope": "Apple official illustrations only. Same publisher as an older group, different pages and layouts, no live or user purchase verification. No replays of A3. Other currencies, integers and phone tests remain separate. Do not enable automatic financial output."
+}
