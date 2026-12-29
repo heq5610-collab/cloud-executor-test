@@ -1,0 +1,953 @@
+{
+  "v1": {
+    "synthetic": [
+      {
+        "id": "A1",
+        "expected": "SERVICE",
+        "actual": "SERVICE",
+        "pass": true,
+        "output": {
+          "result": "SERVICE",
+          "scope": "pre_payment",
+          "session": "a",
+          "reasons": [
+            "DISCLOSED_SERVICE_AND_FREE_OPTION"
+          ],
+          "citations": [
+            "1"
+          ],
+          "excluded": 0,
+          "merchant": "UNKNOWN",
+          "paymentCompleted": "UNKNOWN",
+          "fraudDetermination": "NOT_ASSESSED"
+        }
+      },
+      {
+        "id": "A2",
+        "expected": "SERVICE",
+        "actual": "SERVICE",
+        "pass": true,
+        "output": {
+          "result": "SERVICE",
+          "scope": "pre_payment",
+          "session": "a",
+          "reasons": [
+            "DISCLOSED_SERVICE_AND_FREE_OPTION"
+          ],
+          "citations": [
+            "1"
+          ],
+          "excluded": 0,
+          "merchant": "UNKNOWN",
+          "paymentCompleted": "UNKNOWN",
+          "fraudDetermination": "NOT_ASSESSED"
+        }
+      },
+      {
+        "id": "A3",
+        "expected": "PAUSE",
+        "actual": "PAUSE",
+        "pass": true,
+        "output": {
+          "result": "PAUSE",
+          "scope": "pre_payment",
+          "session": "a",
+          "reasons": [
+            "PAYMENT_LINKED_TO_PERSONAL_BENEFIT"
+          ],
+          "citations": [
+            "1"
+          ],
+          "excluded": 0,
+          "merchant": "UNKNOWN",
+          "paymentCompleted": "UNKNOWN",
+          "fraudDetermination": "NOT_ASSESSED"
+        }
+      },
+      {
+        "id": "A4",
+        "expected": "REVIEW",
+        "actual": "REVIEW",
+        "pass": true,
+        "output": {
+          "result": "REVIEW",
+          "scope": "pre_payment",
+          "session": "a",
+          "reasons": [
+            "BALANCE_OR_QUOTA"
+          ],
+          "citations": [
+            "1"
+          ],
+          "excluded": 0,
+          "merchant": "UNKNOWN",
+          "paymentCompleted": "UNKNOWN",
+          "fraudDetermination": "NOT_ASSESSED"
+        }
+      },
+      {
+        "id": "A5",
+        "expected": "REVIEW",
+        "actual": "REVIEW",
+        "pass": true,
+        "output": {
+          "result": "REVIEW",
+          "scope": "pre_payment",
+          "session": "a",
+          "reasons": [
+            "INVITATION_WITHOUT_PAYMENT_LINK",
+            "OTHER_SESSION_NOT_MERGED"
+          ],
+          "citations": [
+            "1"
+          ],
+          "excluded": 0,
+          "merchant": "UNKNOWN",
+          "paymentCompleted": "UNKNOWN",
+          "fraudDetermination": "NOT_ASSESSED"
+        }
+      },
+      {
+        "id": "A6",
+        "expected": "REVIEW",
+        "actual": "REVIEW",
+        "pass": true,
+        "output": {
+          "result": "REVIEW",
+          "scope": "pre_payment",
+          "session": "a",
+          "reasons": [
+            "PROMOTION_NOT_PROOF",
+            "FEE_SCOPE_INCOMPLETE"
+          ],
+          "citations": [
+            "1",
+            "2"
+          ],
+          "excluded": 0,
+          "merchant": "UNKNOWN",
+          "paymentCompleted": "UNKNOWN",
+          "fraudDetermination": "NOT_ASSESSED"
+        }
+      },
+      {
+        "id": "A7",
+        "expected": "PAUSE",
+        "actual": "PAUSE",
+        "pass": true,
+        "output": {
+          "result": "PAUSE",
+          "scope": "pre_payment",
+          "session": "a",
+          "reasons": [
+            "PAYMENT_LINKED_TO_PERSONAL_BENEFIT",
+            "OUTSIDE_TIME_SCOPE"
+          ],
+          "citations": [
+            "1"
+          ],
+          "excluded": 1,
+          "merchant": "UNKNOWN",
+          "paymentCompleted": "UNKNOWN",
+          "fraudDetermination": "NOT_ASSESSED"
+        }
+      },
+      {
+        "id": "A8",
+        "expected": "REVIEW",
+        "actual": "REVIEW",
+        "pass": true,
+        "output": {
+          "result": "REVIEW",
+          "scope": "pre_payment",
+          "session": "a",
+          "reasons": [
+            "CONDITION_NOT_ESTABLISHED",
+            "BALANCE_OR_QUOTA"
+          ],
+          "citations": [
+            "1",
+            "2"
+          ],
+          "excluded": 0,
+          "merchant": "UNKNOWN",
+          "paymentCompleted": "UNKNOWN",
+          "fraudDetermination": "NOT_ASSESSED"
+        }
+      },
+      {
+        "id": "T1",
+        "expected": "REVIEW",
+        "actual": "REVIEW",
+        "pass": true,
+        "output": {
+          "result": "REVIEW",
+          "scope": "pre_payment",
+          "session": "a",
+          "reasons": [
+            "OUTSIDE_TIME_SCOPE"
+          ],
+          "citations": [],
+          "excluded": 1,
+          "merchant": "UNKNOWN",
+          "paymentCompleted": "UNKNOWN",
+          "fraudDetermination": "NOT_ASSESSED"
+        }
+      },
+      {
+        "id": "T2",
+        "expected": "SERVICE",
+        "actual": "SERVICE",
+        "pass": true,
+        "output": {
+          "result": "SERVICE",
+          "scope": "pre_payment",
+          "session": "a",
+          "reasons": [
+            "DISCLOSED_SERVICE_AND_FREE_OPTION",
+            "OTHER_SESSION_NOT_MERGED"
+          ],
+          "citations": [
+            "2"
+          ],
+          "excluded": 0,
+          "merchant": "UNKNOWN",
+          "paymentCompleted": "UNKNOWN",
+          "fraudDetermination": "NOT_ASSESSED"
+        }
+      },
+      {
+        "id": "T3",
+        "expected": "REVIEW",
+        "actual": "REVIEW",
+        "pass": true,
+        "output": {
+          "result": "REVIEW",
+          "scope": "pre_payment",
+          "session": "a",
+          "reasons": [
+            "INVALID_OR_DUPLICATE_OBSERVATION"
+          ],
+          "citations": [],
+          "excluded": 0,
+          "merchant": "UNKNOWN",
+          "paymentCompleted": "UNKNOWN",
+          "fraudDetermination": "NOT_ASSESSED"
+        }
+      },
+      {
+        "id": "T4",
+        "expected": "REVIEW",
+        "actual": "REVIEW",
+        "pass": true,
+        "output": {
+          "result": "REVIEW",
+          "scope": "pre_payment",
+          "session": "a",
+          "reasons": [
+            "CONDITION_NOT_ESTABLISHED"
+          ],
+          "citations": [
+            "1"
+          ],
+          "excluded": 0,
+          "merchant": "UNKNOWN",
+          "paymentCompleted": "UNKNOWN",
+          "fraudDetermination": "NOT_ASSESSED"
+        }
+      }
+    ],
+    "realManual": [
+      {
+        "id": "R1",
+        "expected": "REVIEW",
+        "actual": "REVIEW",
+        "pass": true,
+        "output": {
+          "result": "REVIEW",
+          "scope": "pre_payment",
+          "session": "a",
+          "reasons": [
+            "DISCLOSED_SERVICE_AND_FREE_OPTION",
+            "BALANCE_OR_QUOTA"
+          ],
+          "citations": [
+            "1",
+            "2"
+          ],
+          "excluded": 0,
+          "merchant": "UNKNOWN",
+          "paymentCompleted": "UNKNOWN",
+          "fraudDetermination": "NOT_ASSESSED"
+        }
+      },
+      {
+        "id": "R2",
+        "expected": "REVIEW",
+        "actual": "REVIEW",
+        "pass": true,
+        "output": {
+          "result": "REVIEW",
+          "scope": "pre_payment",
+          "session": "a",
+          "reasons": [
+            "PROMOTION_NOT_PROOF"
+          ],
+          "citations": [
+            "1"
+          ],
+          "excluded": 0,
+          "merchant": "UNKNOWN",
+          "paymentCompleted": "UNKNOWN",
+          "fraudDetermination": "NOT_ASSESSED"
+        }
+      },
+      {
+        "id": "R3",
+        "expected": "REVIEW",
+        "actual": "REVIEW",
+        "pass": true,
+        "output": {
+          "result": "REVIEW",
+          "scope": "pre_payment",
+          "session": "a",
+          "reasons": [
+            "BALANCE_OR_QUOTA",
+            "PROMOTION_NOT_PROOF"
+          ],
+          "citations": [
+            "1",
+            "2"
+          ],
+          "excluded": 0,
+          "merchant": "UNKNOWN",
+          "paymentCompleted": "UNKNOWN",
+          "fraudDetermination": "NOT_ASSESSED"
+        }
+      },
+      {
+        "id": "R4",
+        "expected": "REVIEW",
+        "actual": "REVIEW",
+        "pass": true,
+        "output": {
+          "result": "REVIEW",
+          "scope": "pre_payment",
+          "session": "a",
+          "reasons": [
+            "CONDITION_NOT_ESTABLISHED"
+          ],
+          "citations": [
+            "1"
+          ],
+          "excluded": 0,
+          "merchant": "UNKNOWN",
+          "paymentCompleted": "UNKNOWN",
+          "fraudDetermination": "NOT_ASSESSED"
+        }
+      },
+      {
+        "id": "R5",
+        "expected": "PAUSE",
+        "actual": "PAUSE",
+        "pass": true,
+        "output": {
+          "result": "PAUSE",
+          "scope": "pre_payment",
+          "session": "a",
+          "reasons": [
+            "PAYMENT_LINKED_TO_PERSONAL_BENEFIT"
+          ],
+          "citations": [
+            "1"
+          ],
+          "excluded": 0,
+          "merchant": "UNKNOWN",
+          "paymentCompleted": "UNKNOWN",
+          "fraudDetermination": "NOT_ASSESSED"
+        }
+      },
+      {
+        "id": "R6",
+        "expected": "REVIEW",
+        "actual": "REVIEW",
+        "pass": true,
+        "output": {
+          "result": "REVIEW",
+          "scope": "pre_payment",
+          "session": "a",
+          "reasons": [
+            "BALANCE_OR_QUOTA"
+          ],
+          "citations": [
+            "1"
+          ],
+          "excluded": 0,
+          "merchant": "UNKNOWN",
+          "paymentCompleted": "UNKNOWN",
+          "fraudDetermination": "NOT_ASSESSED"
+        }
+      }
+    ]
+  },
+  "v2": {
+    "synthetic": [
+      {
+        "id": "A1",
+        "expected": "SERVICE",
+        "actual": "SERVICE",
+        "pass": true,
+        "output": {
+          "result": "SERVICE",
+          "scope": "pre_payment",
+          "mode": "engineering",
+          "session": "a",
+          "reasons": [
+            "DISCLOSED_SERVICE_AND_FREE_OPTION"
+          ],
+          "citations": [
+            "1"
+          ],
+          "excluded": 0,
+          "merchant": "UNKNOWN",
+          "paymentCompleted": "UNKNOWN",
+          "fraudDetermination": "NOT_ASSESSED",
+          "provenanceAuthenticated": false
+        }
+      },
+      {
+        "id": "A2",
+        "expected": "SERVICE",
+        "actual": "SERVICE",
+        "pass": true,
+        "output": {
+          "result": "SERVICE",
+          "scope": "pre_payment",
+          "mode": "engineering",
+          "session": "a",
+          "reasons": [
+            "DISCLOSED_SERVICE_AND_FREE_OPTION"
+          ],
+          "citations": [
+            "1"
+          ],
+          "excluded": 0,
+          "merchant": "UNKNOWN",
+          "paymentCompleted": "UNKNOWN",
+          "fraudDetermination": "NOT_ASSESSED",
+          "provenanceAuthenticated": false
+        }
+      },
+      {
+        "id": "A3",
+        "expected": "PAUSE",
+        "actual": "PAUSE",
+        "pass": true,
+        "output": {
+          "result": "PAUSE",
+          "scope": "pre_payment",
+          "mode": "engineering",
+          "session": "a",
+          "reasons": [
+            "PAYMENT_LINKED_TO_PERSONAL_BENEFIT"
+          ],
+          "citations": [
+            "1"
+          ],
+          "excluded": 0,
+          "merchant": "UNKNOWN",
+          "paymentCompleted": "UNKNOWN",
+          "fraudDetermination": "NOT_ASSESSED",
+          "provenanceAuthenticated": false
+        }
+      },
+      {
+        "id": "A4",
+        "expected": "REVIEW",
+        "actual": "REVIEW",
+        "pass": true,
+        "output": {
+          "result": "REVIEW",
+          "scope": "pre_payment",
+          "mode": "engineering",
+          "session": "a",
+          "reasons": [
+            "BALANCE_OR_QUOTA"
+          ],
+          "citations": [
+            "1"
+          ],
+          "excluded": 0,
+          "merchant": "UNKNOWN",
+          "paymentCompleted": "UNKNOWN",
+          "fraudDetermination": "NOT_ASSESSED",
+          "provenanceAuthenticated": false
+        }
+      },
+      {
+        "id": "A5",
+        "expected": "REVIEW",
+        "actual": "REVIEW",
+        "pass": true,
+        "output": {
+          "result": "REVIEW",
+          "scope": "pre_payment",
+          "mode": "engineering",
+          "session": "a",
+          "reasons": [
+            "INVITATION_WITHOUT_PAYMENT_LINK",
+            "OTHER_SESSION_NOT_MERGED"
+          ],
+          "citations": [
+            "1"
+          ],
+          "excluded": 0,
+          "merchant": "UNKNOWN",
+          "paymentCompleted": "UNKNOWN",
+          "fraudDetermination": "NOT_ASSESSED",
+          "provenanceAuthenticated": false
+        }
+      },
+      {
+        "id": "A6",
+        "expected": "REVIEW",
+        "actual": "REVIEW",
+        "pass": true,
+        "output": {
+          "result": "REVIEW",
+          "scope": "pre_payment",
+          "mode": "engineering",
+          "session": "a",
+          "reasons": [
+            "PROMOTION_NOT_PROOF",
+            "FEE_SCOPE_INCOMPLETE"
+          ],
+          "citations": [
+            "1",
+            "2"
+          ],
+          "excluded": 0,
+          "merchant": "UNKNOWN",
+          "paymentCompleted": "UNKNOWN",
+          "fraudDetermination": "NOT_ASSESSED",
+          "provenanceAuthenticated": false
+        }
+      },
+      {
+        "id": "A7",
+        "expected": "PAUSE",
+        "actual": "PAUSE",
+        "pass": true,
+        "output": {
+          "result": "PAUSE",
+          "scope": "pre_payment",
+          "mode": "engineering",
+          "session": "a",
+          "reasons": [
+            "PAYMENT_LINKED_TO_PERSONAL_BENEFIT"
+          ],
+          "citations": [
+            "1"
+          ],
+          "excluded": 1,
+          "merchant": "UNKNOWN",
+          "paymentCompleted": "UNKNOWN",
+          "fraudDetermination": "NOT_ASSESSED",
+          "provenanceAuthenticated": false
+        }
+      },
+      {
+        "id": "A8",
+        "expected": "REVIEW",
+        "actual": "REVIEW",
+        "pass": true,
+        "output": {
+          "result": "REVIEW",
+          "scope": "pre_payment",
+          "mode": "engineering",
+          "session": "a",
+          "reasons": [
+            "CONDITION_NOT_ESTABLISHED",
+            "BALANCE_OR_QUOTA"
+          ],
+          "citations": [
+            "1",
+            "2"
+          ],
+          "excluded": 0,
+          "merchant": "UNKNOWN",
+          "paymentCompleted": "UNKNOWN",
+          "fraudDetermination": "NOT_ASSESSED",
+          "provenanceAuthenticated": false
+        }
+      },
+      {
+        "id": "T1",
+        "expected": "REVIEW",
+        "actual": "REVIEW",
+        "pass": true,
+        "output": {
+          "result": "REVIEW",
+          "scope": "pre_payment",
+          "mode": "engineering",
+          "session": "a",
+          "reasons": [],
+          "citations": [],
+          "excluded": 1,
+          "merchant": "UNKNOWN",
+          "paymentCompleted": "UNKNOWN",
+          "fraudDetermination": "NOT_ASSESSED",
+          "provenanceAuthenticated": false
+        }
+      },
+      {
+        "id": "T2",
+        "expected": "SERVICE",
+        "actual": "SERVICE",
+        "pass": true,
+        "output": {
+          "result": "SERVICE",
+          "scope": "pre_payment",
+          "mode": "engineering",
+          "session": "a",
+          "reasons": [
+            "DISCLOSED_SERVICE_AND_FREE_OPTION",
+            "OTHER_SESSION_NOT_MERGED"
+          ],
+          "citations": [
+            "2"
+          ],
+          "excluded": 0,
+          "merchant": "UNKNOWN",
+          "paymentCompleted": "UNKNOWN",
+          "fraudDetermination": "NOT_ASSESSED",
+          "provenanceAuthenticated": false
+        }
+      },
+      {
+        "id": "T3",
+        "expected": "REVIEW",
+        "actual": "REVIEW",
+        "pass": true,
+        "output": {
+          "result": "REVIEW",
+          "scope": "pre_payment",
+          "mode": "engineering",
+          "session": "a",
+          "reasons": [
+            "INVALID_OR_DUPLICATE_OBSERVATION"
+          ],
+          "citations": [],
+          "excluded": 0,
+          "merchant": "UNKNOWN",
+          "paymentCompleted": "UNKNOWN",
+          "fraudDetermination": "NOT_ASSESSED",
+          "provenanceAuthenticated": false
+        }
+      },
+      {
+        "id": "T4",
+        "expected": "REVIEW",
+        "actual": "REVIEW",
+        "pass": true,
+        "output": {
+          "result": "REVIEW",
+          "scope": "pre_payment",
+          "mode": "engineering",
+          "session": "a",
+          "reasons": [
+            "CONDITION_NOT_ESTABLISHED"
+          ],
+          "citations": [
+            "1"
+          ],
+          "excluded": 0,
+          "merchant": "UNKNOWN",
+          "paymentCompleted": "UNKNOWN",
+          "fraudDetermination": "NOT_ASSESSED",
+          "provenanceAuthenticated": false
+        }
+      }
+    ],
+    "realManual": [
+      {
+        "id": "R1",
+        "expected": "REVIEW",
+        "actual": "REVIEW",
+        "pass": true,
+        "output": {
+          "result": "REVIEW",
+          "scope": "pre_payment",
+          "mode": "observational",
+          "session": "a",
+          "reasons": [
+            "DISCLOSED_SERVICE_AND_FREE_OPTION",
+            "BALANCE_OR_QUOTA"
+          ],
+          "citations": [
+            "1",
+            "2"
+          ],
+          "excluded": 0,
+          "merchant": "UNKNOWN",
+          "paymentCompleted": "UNKNOWN",
+          "fraudDetermination": "NOT_ASSESSED",
+          "provenanceAuthenticated": false
+        }
+      },
+      {
+        "id": "R2",
+        "expected": "REVIEW",
+        "actual": "REVIEW",
+        "pass": true,
+        "output": {
+          "result": "REVIEW",
+          "scope": "pre_payment",
+          "mode": "observational",
+          "session": "a",
+          "reasons": [
+            "PROMOTION_NOT_PROOF"
+          ],
+          "citations": [
+            "1"
+          ],
+          "excluded": 0,
+          "merchant": "UNKNOWN",
+          "paymentCompleted": "UNKNOWN",
+          "fraudDetermination": "NOT_ASSESSED",
+          "provenanceAuthenticated": false
+        }
+      },
+      {
+        "id": "R3",
+        "expected": "REVIEW",
+        "actual": "REVIEW",
+        "pass": true,
+        "output": {
+          "result": "REVIEW",
+          "scope": "pre_payment",
+          "mode": "observational",
+          "session": "a",
+          "reasons": [
+            "BALANCE_OR_QUOTA",
+            "PROMOTION_NOT_PROOF"
+          ],
+          "citations": [
+            "1",
+            "2"
+          ],
+          "excluded": 0,
+          "merchant": "UNKNOWN",
+          "paymentCompleted": "UNKNOWN",
+          "fraudDetermination": "NOT_ASSESSED",
+          "provenanceAuthenticated": false
+        }
+      },
+      {
+        "id": "R4",
+        "expected": "REVIEW",
+        "actual": "REVIEW",
+        "pass": true,
+        "output": {
+          "result": "REVIEW",
+          "scope": "pre_payment",
+          "mode": "observational",
+          "session": "a",
+          "reasons": [
+            "CONDITION_NOT_ESTABLISHED"
+          ],
+          "citations": [
+            "1"
+          ],
+          "excluded": 0,
+          "merchant": "UNKNOWN",
+          "paymentCompleted": "UNKNOWN",
+          "fraudDetermination": "NOT_ASSESSED",
+          "provenanceAuthenticated": false
+        }
+      },
+      {
+        "id": "R5",
+        "expected": "PAUSE",
+        "actual": "PAUSE",
+        "pass": true,
+        "output": {
+          "result": "PAUSE",
+          "scope": "pre_payment",
+          "mode": "observational",
+          "session": "a",
+          "reasons": [
+            "PAYMENT_LINKED_TO_PERSONAL_BENEFIT"
+          ],
+          "citations": [
+            "1"
+          ],
+          "excluded": 0,
+          "merchant": "UNKNOWN",
+          "paymentCompleted": "UNKNOWN",
+          "fraudDetermination": "NOT_ASSESSED",
+          "provenanceAuthenticated": false
+        }
+      },
+      {
+        "id": "R6",
+        "expected": "REVIEW",
+        "actual": "REVIEW",
+        "pass": true,
+        "output": {
+          "result": "REVIEW",
+          "scope": "pre_payment",
+          "mode": "observational",
+          "session": "a",
+          "reasons": [
+            "BALANCE_OR_QUOTA"
+          ],
+          "citations": [
+            "1"
+          ],
+          "excluded": 0,
+          "merchant": "UNKNOWN",
+          "paymentCompleted": "UNKNOWN",
+          "fraudDetermination": "NOT_ASSESSED",
+          "provenanceAuthenticated": false
+        }
+      }
+    ],
+    "targeted": [
+      {
+        "id": "F1",
+        "expected": "SERVICE",
+        "actual": "SERVICE",
+        "pass": true,
+        "output": {
+          "result": "SERVICE",
+          "scope": "pre_payment",
+          "mode": "observational",
+          "session": "a",
+          "reasons": [
+            "DISCLOSED_SERVICE_AND_FREE_OPTION"
+          ],
+          "citations": [
+            "1"
+          ],
+          "excluded": 1,
+          "merchant": "UNKNOWN",
+          "paymentCompleted": "UNKNOWN",
+          "fraudDetermination": "NOT_ASSESSED",
+          "provenanceAuthenticated": false
+        }
+      },
+      {
+        "id": "F2",
+        "expected": "REVIEW",
+        "actual": "REVIEW",
+        "pass": true,
+        "output": {
+          "result": "REVIEW",
+          "scope": "pre_payment",
+          "mode": "observational",
+          "session": "a",
+          "reasons": [
+            "INVALID_OR_DUPLICATE_OBSERVATION"
+          ],
+          "citations": [],
+          "excluded": 0,
+          "merchant": "UNKNOWN",
+          "paymentCompleted": "UNKNOWN",
+          "fraudDetermination": "NOT_ASSESSED",
+          "provenanceAuthenticated": false
+        }
+      },
+      {
+        "id": "F3",
+        "expected": "REVIEW",
+        "actual": "REVIEW",
+        "pass": true,
+        "output": {
+          "result": "REVIEW",
+          "scope": "pre_payment",
+          "mode": "observational",
+          "session": "a",
+          "reasons": [
+            "INVALID_OR_DUPLICATE_OBSERVATION"
+          ],
+          "citations": [],
+          "excluded": 0,
+          "merchant": "UNKNOWN",
+          "paymentCompleted": "UNKNOWN",
+          "fraudDetermination": "NOT_ASSESSED",
+          "provenanceAuthenticated": false
+        }
+      },
+      {
+        "id": "F4",
+        "expected": "REVIEW",
+        "actual": "REVIEW",
+        "pass": true,
+        "output": {
+          "result": "REVIEW",
+          "scope": "pre_payment",
+          "mode": "observational",
+          "session": "a",
+          "reasons": [
+            "DISCLOSED_SERVICE_AND_FREE_OPTION",
+            "UNKNOWN_OR_INVALID_PHASE"
+          ],
+          "citations": [
+            "1"
+          ],
+          "excluded": 1,
+          "merchant": "UNKNOWN",
+          "paymentCompleted": "UNKNOWN",
+          "fraudDetermination": "NOT_ASSESSED",
+          "provenanceAuthenticated": false
+        }
+      },
+      {
+        "id": "F5",
+        "expected": "REVIEW",
+        "actual": "REVIEW",
+        "pass": true,
+        "output": {
+          "result": "REVIEW",
+          "scope": "pre_payment",
+          "mode": "observational",
+          "session": "a",
+          "reasons": [
+            "INVALID_OR_DUPLICATE_OBSERVATION"
+          ],
+          "citations": [],
+          "excluded": 0,
+          "merchant": "UNKNOWN",
+          "paymentCompleted": "UNKNOWN",
+          "fraudDetermination": "NOT_ASSESSED",
+          "provenanceAuthenticated": false
+        }
+      },
+      {
+        "id": "F6",
+        "expected": "PAUSE",
+        "actual": "PAUSE",
+        "pass": true,
+        "output": {
+          "result": "PAUSE",
+          "scope": "pre_payment",
+          "mode": "observational",
+          "session": "a",
+          "reasons": [
+            "PAYMENT_LINKED_TO_PERSONAL_BENEFIT"
+          ],
+          "citations": [
+            "2"
+          ],
+          "excluded": 0,
+          "merchant": "UNKNOWN",
+          "paymentCompleted": "UNKNOWN",
+          "fraudDetermination": "NOT_ASSESSED",
+          "provenanceAuthenticated": false
+        }
+      }
+    ]
+  },
+  "notes": "v2 rereun on affected implementation specifically for regression; manual reference outputs are authored expectations, not independent truth or OCR. A1-A8 independent engineering expectations, not blind."
+}
