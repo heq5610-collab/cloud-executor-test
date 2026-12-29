@@ -1,0 +1,47 @@
+{
+  "stage": "P21.5-MOBILEGATE",
+  "status": "PARTIAL_SEALED",
+  "base": "634921fa32a4ca01343800a24d255b873c47fe66",
+  "preseal": "7a2e88d4a43d8ecb87de72a2f6931a4ffcb6ba81",
+  "files": [
+    {
+      "path": "previsit-p215-mobilegate/gate.cjs",
+      "bytes": 2558,
+      "sha256": "81aea6cdb9bd358971f308b404efb473541fc19a13fbecd144bff6a566dfc7a9",
+      "git_blob": "7f082d1c188b8b90b0ec7f899b096557c14ed8e5"
+    },
+    {
+      "path": "previsit-p215-mobilegate/ocr_gate.cjs",
+      "bytes": 2564,
+      "sha256": "c80c0df86db68cd5c112c991812215e58aac76a3b9859866bf60ffde2b005784",
+      "git_blob": "ffb4c6c156041c9a498b20888bf5f77f470dd5d9"
+    },
+    {
+      "path": "previsit-p215-mobilegate/fixtures.json",
+      "bytes": 5912,
+      "sha256": "c96f1c0f3efcce2694065d1bf61552697739ebea99f4a34a5cd60af4e11b52c7",
+      "git_blob": "4d6209db16c7fe99a46fcde9bed87351178df8d6"
+    },
+    {
+      "path": "previsit-p215-mobilegate/audit.json",
+      "bytes": 13145,
+      "sha256": "be52f47aba3f8eebc4cb11a2dc181ccb7b5ee5c25407e96a6a045acecb46f3a5",
+      "git_blob": "6ccf520a93220336cd3365099314caad17bcae05"
+    },
+    {
+      "path": "previsit-p215-mobilegate/REPORT.md",
+      "bytes": 1769,
+      "sha256": "44a637a3b41c1b0520bea4a9418c971826351b695836df54f36bd7d5de5c2322",
+      "git_blob": "400ceebc31cca62c8080ed040aa257e809bf3b26"
+    }
+  ],
+  "production": "unchanged",
+  "privateMediaUploaded": false,
+  "actualOCR": "BLOCKED_PIXEL_ACCESS",
+  "remaining": [
+    "real normal independent screenshots",
+    "pixel OCR holdout",
+    "target merchant UNKNOWN",
+    "104 complaint coverage incomplete"
+  ]
+}
