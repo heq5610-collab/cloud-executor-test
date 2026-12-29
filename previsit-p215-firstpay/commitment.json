@@ -1,0 +1,13 @@
+{
+  "question_sha256": "bd81b4cdef1f0bf4a8b0593db0716e34666fba1a94a5b999a4d8460ead70a69b",
+  "answer_sha256": "151bc7930e6e2fe7f58c03053363de5f12d189df39a7a247b0076121956d4391",
+  "answer_bytes": 1759,
+  "encoding": "UTF-8 compact JSON.stringify no trailing newline",
+  "label_mapping": {
+    "HIGH": "RISK",
+    "LOW": "NORMAL",
+    "UNKNOWN": "UNKNOWN"
+  },
+  "questions_commit": "d0be180a17392c543d16e870858637c908994f92",
+  "origin": "independent question author"
+}
