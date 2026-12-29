@@ -1,0 +1,28 @@
+{
+  "base": "8aa2154f82d15f06273fb51e25dc11a9fdba1169",
+  "sha256": {
+    "C-metrics.json": "efc76654dba9a8c2ade7811ca47904bca68601733339f92f0a00df97ab8f8519",
+    "C-predictions.json": "2a4b4fd720410bd15736caf0e401bbb99a4475be5d4f1179e97b35d90cbaefe3",
+    "C-protocol.json": "0cbff9c2b24f5a1fe25912ce2d99b83c3c44f2458ed6ce48813ac4655a808f58",
+    "C-questions.json": "c45396917e04dc06086ddd9abde79f685bd00e14b15d7a09e9ab8a4f8b6e88cd",
+    "C-reveal.json": "ab95b9b24b49d2f08b3a4548a31866b22bd041c13f8c450eb4ccb5f18884fd42",
+    "C-score.cjs": "23e31dc70aa98d162e4b46d8c73379020c69cc1ce45740fd92efa4b54a886a66",
+    "REPORT.md": "c458bae2669c9c42c926157a7d0c9e41b6e1232faa5b5a2f433402576faf49fc",
+    "RESUME.md": "dcaec01579213b588686104dc812e3b2b392a6cf0d6402e1cb50111203ec475a",
+    "audit.json": "0cf4792f8638ac1030a4c41ab470a55903838e1208961ab47eebe3766d727d81",
+    "baseline.json": "397d2c2c9962a42273253df02b56d2ab75d4f8915071197bb4251549a4c5989e",
+    "controls.json": "240ae53e3ae503d7e2b122430aa6b427bd3bf8d6f1347bf26ee804ce19e98967",
+    "corrections.json": "030f7b02e6bc02804e50b50bceacf187ac6b6731fa6f39d57eb534e1f050179e",
+    "development.json": "07fbc8e8ef006d5563f5f03fd63e07d07cbbf6d71fd6ada82ff6deb1bde7b6bb",
+    "evidence.json": "9b5e15c97571668ef8dfd150c0ede0d420cbd288b3806787a3939fe4b1ad7d03",
+    "guard-dev.cjs": "7e0742b40c413437d270684ed112eeb352cf7dc64ebe4eb80b8c74febe91203f",
+    "metrics.json": "33297b0ce54e9eed160421779806d22a1f727432c9d8ba8bd547872fef6e4c32",
+    "predictions.json": "86e9ebfb87e55948627dc96c3664683a48cdc4dff22f9a24ca2272a885bba121",
+    "protocol.json": "c84448abf4f86564c842b1fc1369445d9fa388b945a2973dd9ac2b7cc46a7f3e",
+    "questions.json": "fb3922f3efc1e8d72efa0465716722fd54433ee05724d6a841236f594bac8b5f",
+    "relation.cjs": "d9d40e8e5611941a2559358a6ef78c6e1c15835c3b46e2467697032bc280b2fb",
+    "repair.cjs": "2fd358951dcd6794492b80250c1fb46f5bfc0cfe1a5961ce58af47d9408bfa3b",
+    "reveal.json": "5b1c3ddf97f93bad71984eadfc46041d223f885643c2a2d201197cbdc887b8dd",
+    "score.cjs": "f138b2129342c63395a13be545a42638ad85e97d105ff49971257cd6166a96d8"
+  }
+}

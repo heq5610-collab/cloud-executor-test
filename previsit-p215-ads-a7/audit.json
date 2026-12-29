@@ -1,0 +1,24 @@
+{
+  "chain": [
+    "8aa2154f82d15f06273fb51e25dc11a9fdba1169",
+    "701407ee17f6b6f60c98749ffa61b581b6c42f26",
+    "515cbe62fec763f4cd19843a6c274d50ef52f565",
+    "b2bc5ae4dd85aab2dcd2c5106acced623f70e226",
+    "b1b56937c8eb3034c77bc4b8455bb5e70e8dbd38",
+    "8cd7164a8387823b032ea55927305edc8b347037",
+    "86cdedcb2a63bd332f511227b1b5907ae528dc72",
+    "7f7c7fa2a63f75c9690bfd5e8b6dcd5f5627d875",
+    "6741ab500ed0052809d427728bed2bf7032a586c",
+    "33024663f2180f9b56a7c81d545806894709f3cb"
+  ],
+  "prior": [
+    "8aa2154f82d15f06273fb51e25dc11a9fdba1169",
+    14,
+    0,
+    29,
+    "b18afd4f85ac9e94f174af41087b0c8244bfa515b358148c86767f30458aa64b"
+  ],
+  "review": "Separate recalculation of all A/B/C matrices, error indices, commitments and parent order passed. A7 fails pre-registered criterion. Uncertain cases in A/B 0/5 overcalls each. Ordering is by git parent, not clock.",
+  "sensitivity": "Post hoc remove A#7 and B#4,#15 because of prior bank attempt or displayed payment warning. A6 vs A7 early A 1/6 vs 2/6, B 1/5 vs 1/5; false A 0/6 vs 1/6 B 0/6 both. CHECK A 16/17 vs 12/17 B 15/16 vs 12/16.",
+  "limitations": "Synthetic, small, correlated author styles. Semantic reader is a separate agent, one pass on C, no device integration or repeatability guarantee. No known real-time first payment labels."
+}
