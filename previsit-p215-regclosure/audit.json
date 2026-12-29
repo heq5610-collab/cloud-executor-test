@@ -1,0 +1,63 @@
+{
+  "type": "structural evidence checks, not semantic blind test",
+  "checks": [
+    {
+      "id": "no_new_complaint",
+      "pass": true
+    },
+    {
+      "id": "no_target_merchant_or_refund",
+      "pass": true
+    },
+    {
+      "id": "case_ids_unique",
+      "pass": true
+    },
+    {
+      "id": "not_target",
+      "pass": true
+    },
+    {
+      "id": "no_receipt_claim",
+      "pass": true
+    },
+    {
+      "id": "agreement_not_payment",
+      "pass": true
+    },
+    {
+      "id": "order_not_payment",
+      "pass": true
+    },
+    {
+      "id": "service_not_refund",
+      "pass": true
+    },
+    {
+      "id": "actual_price_vs_event",
+      "pass": true
+    },
+    {
+      "id": "batches_dedup",
+      "pass": true
+    },
+    {
+      "id": "annex_consistency",
+      "pass": true
+    },
+    {
+      "id": "dedup_prior_count",
+      "pass": true
+    }
+  ],
+  "pass": 12,
+  "total": 12,
+  "cross_validation": {
+    "complaints": "4 inherited details, 0 incremental, 12/28 relays not recovered",
+    "policy": "independent double read 53号 and local gov cross-reprint",
+    "cases": "independent source classification and parent source return",
+    "miit": "two visual reviewers confirmed 26/25 and 10/15; no target match",
+    "jiangsu": "7,8 inherited; 9 incremental",
+    "controls": "independent search and parent direct read"
+  }
+}
