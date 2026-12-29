@@ -2,6 +2,7 @@
 // Bundle the exact bytes of TianyanPhone9_2b.js renamed PhoneCore.txt in Copy Bundle Resources.
 // No use of URLs from OCR. No screenshot capture, uploads, analytics or payment APIs.
 import Foundation
+import CryptoKit
 import SwiftUI
 import PhotosUI
 import ImageIO
@@ -12,7 +13,7 @@ private struct Verdict: Decodable, Sendable {
     let message: String
     let action: String
     let bands: [String]
-    let rate: Int?
+    let rate: Int? // Roses per reply only
 }
 
 private struct Snapshot: Sendable {
@@ -37,7 +38,10 @@ private actor Reader {
     private func script() throws -> JSContext {
         guard let url = Bundle.main.url(forResource: "PhoneCore", withExtension: "txt"),
               let js = JSContext() else { throw Failure.noCore }
-        let bundled = try String(contentsOf: url, encoding: .utf8)
+        let data = try Data(contentsOf: url)
+        let digest = SHA256.hash(data: data).map { String(format: "%02x", $0) }.joined()
+        guard digest == "8fb5c7734f0ac4dbd8d40b557be2af4e96f9c56fe1b4dca42b9341caf215ce07",
+              let bundled = String(data: data, encoding: .utf8) else { throw Failure.noCore }
         let parts = bundled.components(separatedBy: "async function phoneMain")
         guard parts.count == 2 else { throw Failure.noCore }
         _ = js.evaluateScript(parts[0])
@@ -57,8 +61,7 @@ private actor Reader {
         return try JSONDecoder().decode(Verdict.self, from: output)
     }
 
-    func analyze(_ bytes: Data, update: @Sendable @MainActor (Snapshot) -> Void) async throws {
-        let started = ProcessInfo.processInfo.systemUptime
+    func analyze(_ bytes: Data, started: TimeInterval, update: @Sendable @MainActor (Snapshot) -> Void) async throws {
         guard bytes.count <= 24_000_000,
               let src = CGImageSourceCreateWithData(bytes as CFData, nil),
               CGImageSourceGetCount(src) == 1 else { throw Failure.badImage }
@@ -101,7 +104,7 @@ private actor Reader {
     @State private var selected: PhotosPickerItem?
     @State private var token = UUID()
     @State private var result: Snapshot?
-    @State private var status = "只选一张已脱敏、保存在本机的竖图。建议断网操作。"
+    @State private var status = "只选一张已脱敏、保存在本机的竖图。请先断网，再选图。"
     @State private var firstTime: Int?
     private let reader = Reader()
     var body: some View {
@@ -127,7 +130,7 @@ private actor Reader {
                     if let snap = result {
                         let v = snap.final ?? snap.whole
                         Text(v.action).font(.headline)
-                        Text(v.message).padding().background(Color.orange.opacity(0.13))
+                        Text(snap.final == nil ? "先暂停付款和发送消息。整图提示尚待核对，请勿依据初读数字操作。" : v.message).padding().background(Color.orange.opacity(0.13))
                             .clipShape(RoundedRectangle(cornerRadius: 14))
                         Divider()
                         Text("整图初读  \(snap.whole.action)  \(firstTime ?? snap.elapsed) ms")
@@ -158,19 +161,25 @@ private actor Reader {
             .task(id:current) {
                 guard let chosen = selected else { return }
                 do {
+                    let started = ProcessInfo.processInfo.systemUptime
                     guard let data = try await chosen.loadTransferable(type:Data.self)
                     else { throw Failure.badImage }
                     try Task.checkCancellation()
-                    try await reader.analyze(data) { snap in
+                    try await reader.analyze(data, started: started) { snap in
                         guard token == current, chosen == selected, !Task.isCancelled else { return }
                         if snap.final == nil { firstTime = snap.elapsed }
                         result = snap
-                        status = snap.final == nil ? "初读待复核，分区识别中…" : "识别结束，仍需核对原图。"
+                        if snap.final == nil {
+                            status = "初读待复核，分区识别中…"
+                        } else if snap.lines.first == 0 || snap.final?.action == "整图缺失或格式错误" {
+                            status = "整图识别不完整，无法核实局部文字。请直接核对原图。"
+                        } else {
+                            status = "识别结束，仍需核对原图。"
+                        }
                     }
                 } catch {
                     guard token == current, chosen == selected, !Task.isCancelled else { return }
-                    result = nil
-                    status = "识别未完成。请暂停付款，核对图片格式、方向与本地资源。"
+                    status = result == nil ? "识别未完成。请暂停付款，核对图片格式、方向与本地资源。" : "分区识别失败。只保留整图初读，暂停操作并人工核对原图。"
                 }
             }
         }
