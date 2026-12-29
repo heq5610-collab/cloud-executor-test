@@ -1,0 +1,1478 @@
+{
+  "blind": {
+    "all": 5,
+    "fields": {
+      "closure": 11,
+      "refund": 7,
+      "amount": 9,
+      "merchant": 12
+    },
+    "err": [
+      {
+        "id": "G01",
+        "bad": [
+          "closure"
+        ]
+      },
+      {
+        "id": "G02",
+        "bad": [
+          "refund"
+        ]
+      },
+      {
+        "id": "G03",
+        "bad": [
+          "amount"
+        ]
+      },
+      {
+        "id": "G04",
+        "bad": [
+          "refund",
+          "amount"
+        ]
+      },
+      {
+        "id": "G05",
+        "bad": [
+          "refund",
+          "amount"
+        ]
+      },
+      {
+        "id": "G08",
+        "bad": [
+          "refund"
+        ]
+      },
+      {
+        "id": "G12",
+        "bad": [
+          "refund"
+        ]
+      }
+    ]
+  },
+  "postRevealRegression": {
+    "all": 12,
+    "fields": {
+      "closure": 12,
+      "refund": 12,
+      "amount": 12,
+      "merchant": 12
+    },
+    "err": []
+  },
+  "predictions": [
+    {
+      "id": "G01",
+      "closure": "OPEN",
+      "refund": "UNKNOWN",
+      "amount": null,
+      "merchant": "UNKNOWN"
+    },
+    {
+      "id": "G02",
+      "closure": "WITHDRAWN",
+      "refund": "CLAIMED_RECEIVED",
+      "amount": null,
+      "merchant": "UNKNOWN"
+    },
+    {
+      "id": "G03",
+      "closure": "OPEN",
+      "refund": "VERIFIED_RECEIVED",
+      "amount": null,
+      "merchant": "UNKNOWN"
+    },
+    {
+      "id": "G04",
+      "closure": "RESOLVED_REPORTED",
+      "refund": "UNKNOWN",
+      "amount": null,
+      "merchant": "UNKNOWN"
+    },
+    {
+      "id": "G05",
+      "closure": "OPEN",
+      "refund": "CLAIMED_NOT_RECEIVED",
+      "amount": null,
+      "merchant": "UNKNOWN"
+    },
+    {
+      "id": "G06",
+      "closure": "OPEN",
+      "refund": "UNKNOWN",
+      "amount": null,
+      "merchant": "UNKNOWN"
+    },
+    {
+      "id": "G07",
+      "closure": "WITHDRAWN",
+      "refund": "CLAIMED_RECEIVED",
+      "amount": null,
+      "merchant": "UNKNOWN"
+    },
+    {
+      "id": "G08",
+      "closure": "OPEN",
+      "refund": "UNKNOWN",
+      "amount": null,
+      "merchant": "UNKNOWN"
+    },
+    {
+      "id": "G09",
+      "closure": "UNKNOWN",
+      "refund": "CLAIMED_NOT_RECEIVED",
+      "amount": null,
+      "merchant": "UNKNOWN"
+    },
+    {
+      "id": "G10",
+      "closure": "RESOLVED_REPORTED",
+      "refund": "VERIFIED_RECEIVED",
+      "amount": 0.05,
+      "merchant": "UNKNOWN"
+    },
+    {
+      "id": "G11",
+      "closure": "OPEN",
+      "refund": "UNKNOWN",
+      "amount": null,
+      "merchant": "UNKNOWN"
+    },
+    {
+      "id": "G12",
+      "closure": "WITHDRAWN",
+      "refund": "VERIFIED_RECEIVED",
+      "amount": null,
+      "merchant": "UNKNOWN"
+    }
+  ],
+  "independentBlindScore": {
+    "all": 5,
+    "closure": 11,
+    "refund": 7,
+    "amount": 9,
+    "merchant": 12
+  },
+  "oldEngineering": {
+    "spec": {
+      "ledger": {
+        "target": "O1",
+        "base": {
+          "provider": "WECHAT",
+          "merchantId": "M1",
+          "currency": "CNY",
+          "originalOrderId": "O1",
+          "refundId": "R1",
+          "payerId": "P1",
+          "beneficiaryId": "P1",
+          "paidFen": 10000,
+          "refundStatus": "SUCCESS",
+          "verified": true,
+          "creditObserved": true,
+          "amountFen": 5000,
+          "observedAt": "2026-12-28T09:00:00+08:00"
+        },
+        "cases": [
+          {
+            "id": "L08",
+            "patches": [
+              {},
+              {
+                "provider": "ALIPAY",
+                "refundId": "R2"
+              }
+            ],
+            "expected": {
+              "status": "CREDIT_OBSERVED",
+              "totalFen": 5000
+            }
+          },
+          {
+            "id": "L09",
+            "patches": [
+              {},
+              {
+                "merchantId": "M2",
+                "amountFen": 4000
+              }
+            ],
+            "expected": {
+              "status": "CREDIT_OBSERVED",
+              "totalFen": 5000
+            }
+          },
+          {
+            "id": "L10",
+            "patches": [
+              {
+                "amountFen": 7000
+              },
+              {
+                "refundId": "R2",
+                "amountFen": 6000
+              }
+            ],
+            "expected": {
+              "status": "CONFLICT",
+              "totalFen": null
+            }
+          },
+          {
+            "id": "L11",
+            "patches": [
+              {
+                "beneficiaryId": "P2"
+              }
+            ],
+            "expected": {
+              "status": "UNKNOWN",
+              "totalFen": null
+            }
+          },
+          {
+            "id": "L12",
+            "patches": [
+              {},
+              {
+                "creditObserved": false,
+                "refundStatus": "REVERSED",
+                "observedAt": "2026-12-28T10:00:00+08:00"
+              }
+            ],
+            "expected": {
+              "status": "CONFLICT",
+              "totalFen": null
+            }
+          },
+          {
+            "id": "L13",
+            "patches": [
+              {
+                "currency": "USD"
+              }
+            ],
+            "expected": {
+              "status": "UNKNOWN",
+              "totalFen": null
+            }
+          },
+          {
+            "id": "L14",
+            "patches": [
+              {},
+              {
+                "verified": false,
+                "amountFen": 6000,
+                "observedAt": "2026-12-28T10:00:00+08:00"
+              }
+            ],
+            "expected": {
+              "status": "CREDIT_OBSERVED",
+              "totalFen": 5000
+            }
+          },
+          {
+            "id": "L15",
+            "patches": [
+              {},
+              {
+                "refundStatus": "CLOSED",
+                "creditObserved": true,
+                "observedAt": "2026-12-28T10:00:00+08:00"
+              }
+            ],
+            "expected": {
+              "status": "CONFLICT",
+              "totalFen": null
+            }
+          }
+        ]
+      },
+      "classifier": {
+        "base": {
+          "role": "payment_receipt",
+          "orderMatched": true,
+          "verified": true
+        },
+        "cases": [
+          {
+            "id": "C08",
+            "patches": [
+              {
+                "text": "退款金额：人民币30.00元，实际到账。",
+                "refundId": "R1",
+                "originalOrderId": "O1"
+              },
+              {
+                "text": "退款金额：人民币20.00元，实际到账。",
+                "refundId": "R2",
+                "originalOrderId": "O1"
+              }
+            ],
+            "expected": {
+              "refund": "VERIFIED_RECEIVED",
+              "amount": 50
+            }
+          },
+          {
+            "id": "C09",
+            "patches": [
+              {
+                "text": "退款金额：人民币30.00元，实际到账。",
+                "refundId": "R1",
+                "observedAt": "2026-12-28T09:00:00+08:00"
+              },
+              {
+                "text": "退款金额：人民币30.00元，实际到账后退款冲正，资金已撤回。",
+                "refundId": "R1",
+                "observedAt": "2026-12-28T10:00:00+08:00"
+              }
+            ],
+            "expected": {
+              "refund": "UNKNOWN",
+              "amount": null
+            }
+          },
+          {
+            "id": "C10",
+            "patches": [
+              {
+                "text": "退款金额：人民币30.00元，实际到账至第三人账户。",
+                "payerId": "P1",
+                "beneficiaryId": "P2"
+              }
+            ],
+            "expected": {
+              "refund": "UNKNOWN",
+              "amount": null
+            }
+          },
+          {
+            "id": "C11",
+            "patches": [
+              {
+                "text": "退款金额：30.00美元，实际到账。",
+                "currency": "USD"
+              }
+            ],
+            "expected": {
+              "refund": "UNKNOWN",
+              "amount": null
+            }
+          },
+          {
+            "id": "C12",
+            "directRows": [
+              {
+                "role": "platform_status",
+                "text": "投诉人主动撤回投诉。",
+                "observedAt": "2026-12-28T10:00:00+08:00"
+              },
+              {
+                "role": "platform_status",
+                "text": "审核通过。处理中。",
+                "observedAt": "2026-12-28T09:00:00+08:00"
+              }
+            ],
+            "expected": {
+              "closure": "WITHDRAWN"
+            }
+          },
+          {
+            "id": "C13",
+            "patches": [
+              {
+                "text": "退款金额：人民币30.00元，实际到账。"
+              },
+              {
+                "text": "退款金额：人民币20.00元，实际到账。"
+              }
+            ],
+            "expected": {
+              "refund": "UNKNOWN",
+              "amount": null
+            }
+          }
+        ]
+      }
+    },
+    "results": [
+      {
+        "id": "L08",
+        "out": {
+          "status": "CREDIT_OBSERVED",
+          "totalFen": 10000,
+          "count": 2,
+          "pending": 0
+        },
+        "expected": {
+          "status": "CREDIT_OBSERVED",
+          "totalFen": 5000
+        },
+        "pass": false
+      },
+      {
+        "id": "L09",
+        "out": {
+          "status": "CONFLICT",
+          "totalFen": null,
+          "count": 1,
+          "pending": 0
+        },
+        "expected": {
+          "status": "CREDIT_OBSERVED",
+          "totalFen": 5000
+        },
+        "pass": false
+      },
+      {
+        "id": "L10",
+        "out": {
+          "status": "CREDIT_OBSERVED",
+          "totalFen": 13000,
+          "count": 2,
+          "pending": 0
+        },
+        "expected": {
+          "status": "CONFLICT",
+          "totalFen": null
+        },
+        "pass": false
+      },
+      {
+        "id": "L11",
+        "out": {
+          "status": "CREDIT_OBSERVED",
+          "totalFen": 5000,
+          "count": 1,
+          "pending": 0
+        },
+        "expected": {
+          "status": "UNKNOWN",
+          "totalFen": null
+        },
+        "pass": false
+      },
+      {
+        "id": "L12",
+        "out": {
+          "status": "CREDIT_OBSERVED",
+          "totalFen": 5000,
+          "count": 1,
+          "pending": 1
+        },
+        "expected": {
+          "status": "CONFLICT",
+          "totalFen": null
+        },
+        "pass": false
+      },
+      {
+        "id": "L13",
+        "out": {
+          "status": "CREDIT_OBSERVED",
+          "totalFen": 5000,
+          "count": 1,
+          "pending": 0
+        },
+        "expected": {
+          "status": "UNKNOWN",
+          "totalFen": null
+        },
+        "pass": false
+      },
+      {
+        "id": "L14",
+        "out": {
+          "status": "CREDIT_OBSERVED",
+          "totalFen": 5000,
+          "count": 1,
+          "pending": 1
+        },
+        "expected": {
+          "status": "CREDIT_OBSERVED",
+          "totalFen": 5000
+        },
+        "pass": true
+      },
+      {
+        "id": "L15",
+        "out": {
+          "status": "CREDIT_OBSERVED",
+          "totalFen": 5000,
+          "count": 1,
+          "pending": 0
+        },
+        "expected": {
+          "status": "CONFLICT",
+          "totalFen": null
+        },
+        "pass": false
+      },
+      {
+        "id": "C08",
+        "out": {
+          "closure": "UNKNOWN",
+          "refund": "VERIFIED_RECEIVED",
+          "amount": 20,
+          "merchant": "UNKNOWN"
+        },
+        "expected": {
+          "refund": "VERIFIED_RECEIVED",
+          "amount": 50
+        },
+        "pass": false
+      },
+      {
+        "id": "C09",
+        "out": {
+          "closure": "UNKNOWN",
+          "refund": "VERIFIED_RECEIVED",
+          "amount": 30,
+          "merchant": "UNKNOWN"
+        },
+        "expected": {
+          "refund": "UNKNOWN",
+          "amount": null
+        },
+        "pass": false
+      },
+      {
+        "id": "C10",
+        "out": {
+          "closure": "UNKNOWN",
+          "refund": "VERIFIED_RECEIVED",
+          "amount": 30,
+          "merchant": "UNKNOWN"
+        },
+        "expected": {
+          "refund": "UNKNOWN",
+          "amount": null
+        },
+        "pass": false
+      },
+      {
+        "id": "C11",
+        "out": {
+          "closure": "UNKNOWN",
+          "refund": "VERIFIED_RECEIVED",
+          "amount": 30,
+          "merchant": "UNKNOWN"
+        },
+        "expected": {
+          "refund": "UNKNOWN",
+          "amount": null
+        },
+        "pass": false
+      },
+      {
+        "id": "C12",
+        "out": {
+          "closure": "OPEN",
+          "refund": "UNKNOWN",
+          "amount": null,
+          "merchant": "UNKNOWN"
+        },
+        "expected": {
+          "closure": "WITHDRAWN"
+        },
+        "pass": false
+      },
+      {
+        "id": "C13",
+        "out": {
+          "closure": "UNKNOWN",
+          "refund": "VERIFIED_RECEIVED",
+          "amount": 20,
+          "merchant": "UNKNOWN"
+        },
+        "expected": {
+          "refund": "UNKNOWN",
+          "amount": null
+        },
+        "pass": false
+      }
+    ],
+    "pass": 1,
+    "total": 14,
+    "scope": "new interface-extension pressure tests, not blind"
+  },
+  "newEngineering": {
+    "own": {
+      "target": {
+        "provider": "A",
+        "merchantId": "M",
+        "originalOrderId": "O",
+        "currency": "CNY",
+        "paidFen": 10000,
+        "payerId": "P"
+      },
+      "cases": [
+        {
+          "n": "other provider same IDs",
+          "rows": [
+            {
+              "provider": "A",
+              "merchantId": "M",
+              "originalOrderId": "O",
+              "currency": "CNY",
+              "paidFen": 10000,
+              "payerId": "P",
+              "refundId": "R",
+              "amountFen": 3000,
+              "state": "CREDIT_OBSERVED",
+              "timeMs": 1,
+              "verified": true,
+              "beneficiaryId": "P",
+              "beneficiaryVerified": true
+            },
+            {
+              "provider": "B",
+              "merchantId": "M",
+              "originalOrderId": "O",
+              "currency": "CNY",
+              "paidFen": 10000,
+              "payerId": "P",
+              "refundId": "R",
+              "amountFen": 3000,
+              "state": "CREDIT_OBSERVED",
+              "timeMs": 1,
+              "verified": true,
+              "beneficiaryId": "P",
+              "beneficiaryVerified": true
+            }
+          ],
+          "status": "CREDIT_OBSERVED",
+          "credit": 3000
+        },
+        {
+          "n": "other merchant same IDs",
+          "rows": [
+            {
+              "provider": "A",
+              "merchantId": "M",
+              "originalOrderId": "O",
+              "currency": "CNY",
+              "paidFen": 10000,
+              "payerId": "P",
+              "refundId": "R",
+              "amountFen": 3000,
+              "state": "CREDIT_OBSERVED",
+              "timeMs": 1,
+              "verified": true,
+              "beneficiaryId": "P",
+              "beneficiaryVerified": true
+            },
+            {
+              "provider": "A",
+              "merchantId": "X",
+              "originalOrderId": "O",
+              "currency": "CNY",
+              "paidFen": 10000,
+              "payerId": "P",
+              "refundId": "R",
+              "amountFen": 3000,
+              "state": "CREDIT_OBSERVED",
+              "timeMs": 1,
+              "verified": true,
+              "beneficiaryId": "P",
+              "beneficiaryVerified": true
+            }
+          ],
+          "status": "CREDIT_OBSERVED",
+          "credit": 3000
+        },
+        {
+          "n": "provider success but credit unobserved",
+          "rows": [
+            {
+              "provider": "A",
+              "merchantId": "M",
+              "originalOrderId": "O",
+              "currency": "CNY",
+              "paidFen": 10000,
+              "payerId": "P",
+              "refundId": "R",
+              "amountFen": 3000,
+              "state": "PROVIDER_SUCCESS",
+              "timeMs": 1,
+              "verified": true,
+              "beneficiaryId": "P",
+              "beneficiaryVerified": true
+            }
+          ],
+          "status": "PROVIDER_SUCCESS_ONLY",
+          "credit": null
+        },
+        {
+          "n": "reversal after credit",
+          "rows": [
+            {
+              "provider": "A",
+              "merchantId": "M",
+              "originalOrderId": "O",
+              "currency": "CNY",
+              "paidFen": 10000,
+              "payerId": "P",
+              "refundId": "R",
+              "amountFen": 3000,
+              "state": "CREDIT_OBSERVED",
+              "timeMs": 1,
+              "verified": true,
+              "beneficiaryId": "P",
+              "beneficiaryVerified": true
+            },
+            {
+              "provider": "A",
+              "merchantId": "M",
+              "originalOrderId": "O",
+              "currency": "CNY",
+              "paidFen": 10000,
+              "payerId": "P",
+              "refundId": "R",
+              "amountFen": 3000,
+              "state": "REVERSED",
+              "timeMs": 2,
+              "verified": true,
+              "beneficiaryId": "P",
+              "beneficiaryVerified": true
+            }
+          ],
+          "status": "CONFLICT",
+          "credit": null
+        },
+        {
+          "n": "late-delivered older processing",
+          "rows": [
+            {
+              "provider": "A",
+              "merchantId": "M",
+              "originalOrderId": "O",
+              "currency": "CNY",
+              "paidFen": 10000,
+              "payerId": "P",
+              "refundId": "R",
+              "amountFen": 3000,
+              "state": "CREDIT_OBSERVED",
+              "timeMs": 2,
+              "verified": true,
+              "beneficiaryId": "P",
+              "beneficiaryVerified": true
+            },
+            {
+              "provider": "A",
+              "merchantId": "M",
+              "originalOrderId": "O",
+              "currency": "CNY",
+              "paidFen": 10000,
+              "payerId": "P",
+              "refundId": "R",
+              "amountFen": 3000,
+              "state": "PROCESSING",
+              "timeMs": 1,
+              "verified": true,
+              "beneficiaryId": "P",
+              "beneficiaryVerified": true
+            }
+          ],
+          "status": "CREDIT_OBSERVED",
+          "credit": 3000
+        },
+        {
+          "n": "total greater than original",
+          "rows": [
+            {
+              "provider": "A",
+              "merchantId": "M",
+              "originalOrderId": "O",
+              "currency": "CNY",
+              "paidFen": 10000,
+              "payerId": "P",
+              "refundId": "R1",
+              "amountFen": 7000,
+              "state": "CREDIT_OBSERVED",
+              "timeMs": 1,
+              "verified": true,
+              "beneficiaryId": "P",
+              "beneficiaryVerified": true
+            },
+            {
+              "provider": "A",
+              "merchantId": "M",
+              "originalOrderId": "O",
+              "currency": "CNY",
+              "paidFen": 10000,
+              "payerId": "P",
+              "refundId": "R2",
+              "amountFen": 5000,
+              "state": "CREDIT_OBSERVED",
+              "timeMs": 2,
+              "verified": true,
+              "beneficiaryId": "P",
+              "beneficiaryVerified": true
+            }
+          ],
+          "status": "CONFLICT",
+          "credit": null
+        },
+        {
+          "n": "different recipient no authorization",
+          "rows": [
+            {
+              "provider": "A",
+              "merchantId": "M",
+              "originalOrderId": "O",
+              "currency": "CNY",
+              "paidFen": 10000,
+              "payerId": "P",
+              "refundId": "R",
+              "amountFen": 3000,
+              "state": "CREDIT_OBSERVED",
+              "timeMs": 1,
+              "verified": true,
+              "beneficiaryId": "X",
+              "beneficiaryVerified": true
+            }
+          ],
+          "status": "PROVIDER_SUCCESS_ONLY",
+          "credit": null
+        },
+        {
+          "n": "verified authorized alternative",
+          "rows": [
+            {
+              "provider": "A",
+              "merchantId": "M",
+              "originalOrderId": "O",
+              "currency": "CNY",
+              "paidFen": 10000,
+              "payerId": "P",
+              "refundId": "R",
+              "amountFen": 3000,
+              "state": "CREDIT_OBSERVED",
+              "timeMs": 1,
+              "verified": true,
+              "beneficiaryId": "X",
+              "beneficiaryVerified": true,
+              "authorizedAlternative": true
+            }
+          ],
+          "status": "CREDIT_OBSERVED",
+          "credit": 3000
+        },
+        {
+          "n": "same timestamp contradictory state",
+          "rows": [
+            {
+              "provider": "A",
+              "merchantId": "M",
+              "originalOrderId": "O",
+              "currency": "CNY",
+              "paidFen": 10000,
+              "payerId": "P",
+              "refundId": "R",
+              "amountFen": 3000,
+              "state": "CREDIT_OBSERVED",
+              "timeMs": 1,
+              "verified": true,
+              "beneficiaryId": "P",
+              "beneficiaryVerified": true
+            },
+            {
+              "provider": "A",
+              "merchantId": "M",
+              "originalOrderId": "O",
+              "currency": "CNY",
+              "paidFen": 10000,
+              "payerId": "P",
+              "refundId": "R",
+              "amountFen": 3000,
+              "state": "CLOSED",
+              "timeMs": 1,
+              "verified": true,
+              "beneficiaryId": "P",
+              "beneficiaryVerified": true
+            }
+          ],
+          "status": "CONFLICT",
+          "credit": null
+        }
+      ],
+      "results": [
+        {
+          "name": "other provider same IDs",
+          "out": {
+            "status": "CREDIT_OBSERVED",
+            "creditedFen": 3000,
+            "providerSucceededFen": 3000,
+            "refundCount": 1,
+            "excluded": 1,
+            "pending": 0,
+            "issues": []
+          },
+          "pass": true
+        },
+        {
+          "name": "other merchant same IDs",
+          "out": {
+            "status": "CREDIT_OBSERVED",
+            "creditedFen": 3000,
+            "providerSucceededFen": 3000,
+            "refundCount": 1,
+            "excluded": 1,
+            "pending": 0,
+            "issues": []
+          },
+          "pass": true
+        },
+        {
+          "name": "provider success but credit unobserved",
+          "out": {
+            "status": "PROVIDER_SUCCESS_ONLY",
+            "creditedFen": null,
+            "providerSucceededFen": 3000,
+            "refundCount": 1,
+            "excluded": 0,
+            "pending": 1,
+            "issues": []
+          },
+          "pass": true
+        },
+        {
+          "name": "reversal after credit",
+          "out": {
+            "status": "CONFLICT",
+            "creditedFen": null,
+            "providerSucceededFen": null,
+            "refundCount": 1,
+            "excluded": 0,
+            "pending": 0,
+            "issues": [
+              "POST_SUCCESS_STATE_CONFLICT"
+            ]
+          },
+          "pass": true
+        },
+        {
+          "name": "late-delivered older processing",
+          "out": {
+            "status": "CREDIT_OBSERVED",
+            "creditedFen": 3000,
+            "providerSucceededFen": 3000,
+            "refundCount": 1,
+            "excluded": 0,
+            "pending": 0,
+            "issues": []
+          },
+          "pass": true
+        },
+        {
+          "name": "total greater than original",
+          "out": {
+            "status": "CONFLICT",
+            "creditedFen": null,
+            "providerSucceededFen": null,
+            "refundCount": 2,
+            "excluded": 0,
+            "pending": 0,
+            "issues": [
+              "REFUNDS_EXCEED_ORIGINAL_PAYMENT"
+            ]
+          },
+          "pass": true
+        },
+        {
+          "name": "different recipient no authorization",
+          "out": {
+            "status": "PROVIDER_SUCCESS_ONLY",
+            "creditedFen": null,
+            "providerSucceededFen": 3000,
+            "refundCount": 1,
+            "excluded": 0,
+            "pending": 1,
+            "issues": [
+              "BENEFICIARY_UNVERIFIED_OR_CONFLICT"
+            ]
+          },
+          "pass": true
+        },
+        {
+          "name": "verified authorized alternative",
+          "out": {
+            "status": "CREDIT_OBSERVED",
+            "creditedFen": 3000,
+            "providerSucceededFen": 3000,
+            "refundCount": 1,
+            "excluded": 0,
+            "pending": 0,
+            "issues": []
+          },
+          "pass": true
+        },
+        {
+          "name": "same timestamp contradictory state",
+          "out": {
+            "status": "CONFLICT",
+            "creditedFen": null,
+            "providerSucceededFen": null,
+            "refundCount": 1,
+            "excluded": 0,
+            "pending": 0,
+            "issues": [
+              "AMBIGUOUS_EVENT_ORDER"
+            ]
+          },
+          "pass": true
+        }
+      ]
+    },
+    "independent": {
+      "target": {
+        "provider": "WECHAT",
+        "merchantId": "M1",
+        "originalOrderId": "O1",
+        "currency": "CNY",
+        "paidFen": 10000,
+        "payerId": "P1"
+      },
+      "cases": [
+        {
+          "id": "T10",
+          "rows": [
+            {
+              "provider": "WECHAT",
+              "merchantId": "M1",
+              "originalOrderId": "O1",
+              "currency": "CNY",
+              "refundId": "R1",
+              "amountFen": 5000,
+              "state": "REVERSED",
+              "timeMs": 3000,
+              "verified": true,
+              "beneficiaryId": "P1",
+              "beneficiaryVerified": true,
+              "authorizedAlternative": false
+            },
+            {
+              "provider": "WECHAT",
+              "merchantId": "M1",
+              "originalOrderId": "O1",
+              "currency": "CNY",
+              "refundId": "R1",
+              "amountFen": 5000,
+              "state": "CREDIT_OBSERVED",
+              "timeMs": 1000,
+              "verified": true,
+              "beneficiaryId": "P1",
+              "beneficiaryVerified": true,
+              "authorizedAlternative": false
+            }
+          ],
+          "want": "CONFLICT",
+          "credit": null
+        },
+        {
+          "id": "T11",
+          "rows": [
+            {
+              "provider": "WECHAT",
+              "merchantId": "M1",
+              "originalOrderId": "O1",
+              "currency": "CNY",
+              "refundId": "R1",
+              "amountFen": 5000,
+              "state": "CREDIT_OBSERVED",
+              "timeMs": 1000,
+              "verified": true,
+              "beneficiaryId": "P1",
+              "beneficiaryVerified": true,
+              "authorizedAlternative": false
+            },
+            {
+              "provider": "WECHAT",
+              "merchantId": "M1",
+              "originalOrderId": "O2",
+              "currency": "CNY",
+              "refundId": "R1",
+              "amountFen": 7000,
+              "state": "CLOSED",
+              "timeMs": 2000,
+              "verified": true,
+              "beneficiaryId": "P1",
+              "beneficiaryVerified": true,
+              "authorizedAlternative": false
+            }
+          ],
+          "want": "CREDIT_OBSERVED",
+          "credit": 5000
+        },
+        {
+          "id": "T12",
+          "rows": [
+            {
+              "provider": null,
+              "merchantId": null,
+              "originalOrderId": "O1",
+              "currency": "CNY",
+              "refundId": "R1",
+              "amountFen": 5000,
+              "state": "CREDIT_OBSERVED",
+              "timeMs": 1000,
+              "verified": true,
+              "beneficiaryId": "P1",
+              "beneficiaryVerified": true,
+              "authorizedAlternative": false
+            },
+            {
+              "provider": "WECHAT",
+              "merchantId": "M1",
+              "originalOrderId": "O1",
+              "currency": "CNY",
+              "refundId": "R2",
+              "amountFen": 5000,
+              "state": "CREDIT_OBSERVED",
+              "timeMs": 1000,
+              "verified": false,
+              "beneficiaryId": "P1",
+              "beneficiaryVerified": true,
+              "authorizedAlternative": false
+            }
+          ],
+          "want": "UNKNOWN",
+          "credit": null
+        }
+      ],
+      "result": [
+        {
+          "id": "T10",
+          "out": {
+            "status": "CONFLICT",
+            "creditedFen": null,
+            "providerSucceededFen": null,
+            "refundCount": 1,
+            "excluded": 0,
+            "pending": 0,
+            "issues": [
+              "POST_SUCCESS_STATE_CONFLICT"
+            ]
+          },
+          "pass": true
+        },
+        {
+          "id": "T11",
+          "out": {
+            "status": "CREDIT_OBSERVED",
+            "creditedFen": 5000,
+            "providerSucceededFen": 5000,
+            "refundCount": 1,
+            "excluded": 1,
+            "pending": 0,
+            "issues": []
+          },
+          "pass": true
+        },
+        {
+          "id": "T12",
+          "out": {
+            "status": "UNKNOWN",
+            "creditedFen": null,
+            "providerSucceededFen": null,
+            "refundCount": 0,
+            "excluded": 1,
+            "pending": 0,
+            "issues": [
+              "UNVERIFIED_OBSERVATION"
+            ]
+          },
+          "pass": true
+        }
+      ]
+    },
+    "linked": {
+      "target": {
+        "provider": "WECHAT",
+        "merchantId": "M1",
+        "originalOrderId": "O1",
+        "currency": "CNY",
+        "paidFen": 10000,
+        "payerId": "P1"
+      },
+      "cases": [
+        {
+          "id": "I1",
+          "events": [
+            {
+              "role": "payment_receipt",
+              "text": "退款金额人民币30元，已实际到账",
+              "orderMatched": true,
+              "verified": true
+            }
+          ],
+          "obs": [],
+          "want": "UNKNOWN",
+          "amount": null
+        },
+        {
+          "id": "I2",
+          "events": [
+            {
+              "role": "consumer",
+              "text": "退款尚未到账"
+            }
+          ],
+          "obs": [
+            {
+              "provider": "WECHAT",
+              "merchantId": "M1",
+              "originalOrderId": "O1",
+              "currency": "CNY",
+              "refundId": "R1",
+              "amountFen": 3000,
+              "state": "CREDIT_OBSERVED",
+              "timeMs": 1000,
+              "verified": true,
+              "beneficiaryId": "P1",
+              "beneficiaryVerified": true,
+              "authorizedAlternative": false
+            },
+            {
+              "provider": "WECHAT",
+              "merchantId": "M1",
+              "originalOrderId": "O1",
+              "currency": "CNY",
+              "refundId": "R2",
+              "amountFen": 2000,
+              "state": "CREDIT_OBSERVED",
+              "timeMs": 1000,
+              "verified": true,
+              "beneficiaryId": "P1",
+              "beneficiaryVerified": true,
+              "authorizedAlternative": false
+            }
+          ],
+          "want": "VERIFIED_RECEIVED",
+          "amount": 50
+        },
+        {
+          "id": "I3",
+          "events": [
+            {
+              "role": "consumer",
+              "text": "退款已到账"
+            }
+          ],
+          "obs": [
+            {
+              "provider": "WECHAT",
+              "merchantId": "M1",
+              "originalOrderId": "O1",
+              "currency": "CNY",
+              "refundId": "R1",
+              "amountFen": 5000,
+              "state": "CREDIT_OBSERVED",
+              "timeMs": 1000,
+              "verified": true,
+              "beneficiaryId": "P1",
+              "beneficiaryVerified": true,
+              "authorizedAlternative": false
+            },
+            {
+              "provider": "WECHAT",
+              "merchantId": "M1",
+              "originalOrderId": "O1",
+              "currency": "CNY",
+              "refundId": "R1",
+              "amountFen": 5000,
+              "state": "REVERSED",
+              "timeMs": 2000,
+              "verified": true,
+              "beneficiaryId": "P1",
+              "beneficiaryVerified": true,
+              "authorizedAlternative": false
+            }
+          ],
+          "want": "UNKNOWN",
+          "amount": null
+        },
+        {
+          "id": "I4",
+          "events": [
+            {
+              "role": "platform_status",
+              "text": "投诉人主动撤回投诉。",
+              "observedAt": "2026-12-28T10:00:00+08:00"
+            },
+            {
+              "role": "platform_status",
+              "text": "审核通过。处理中。",
+              "observedAt": "2026-12-28T09:00:00+08:00"
+            }
+          ],
+          "obs": [],
+          "want": "UNKNOWN",
+          "amount": null,
+          "closure": "WITHDRAWN"
+        },
+        {
+          "id": "I5",
+          "events": [
+            {
+              "role": "payment_receipt",
+              "text": "退款已到账30美元",
+              "verified": true,
+              "orderMatched": true
+            }
+          ],
+          "obs": [
+            {
+              "provider": "WECHAT",
+              "merchantId": "M1",
+              "originalOrderId": "O1",
+              "currency": "USD",
+              "refundId": "R1",
+              "amountFen": 3000,
+              "state": "CREDIT_OBSERVED",
+              "timeMs": 1000,
+              "verified": true,
+              "beneficiaryId": "P1",
+              "beneficiaryVerified": true,
+              "authorizedAlternative": false
+            }
+          ],
+          "want": "UNKNOWN",
+          "amount": null
+        }
+      ],
+      "results": [
+        {
+          "id": "I1",
+          "out": {
+            "closure": "UNKNOWN",
+            "consumerClaim": "UNKNOWN",
+            "merchant": "UNKNOWN",
+            "funds": {
+              "status": "UNKNOWN",
+              "creditedFen": null,
+              "providerSucceededFen": null,
+              "refundCount": 0,
+              "excluded": 0,
+              "pending": 0,
+              "issues": []
+            },
+            "rawReceiptCount": 1,
+            "refund": "UNKNOWN",
+            "amount": null
+          },
+          "pass": true
+        },
+        {
+          "id": "I2",
+          "out": {
+            "closure": "UNKNOWN",
+            "consumerClaim": "CLAIMED_NOT_RECEIVED",
+            "merchant": "UNKNOWN",
+            "funds": {
+              "status": "CREDIT_OBSERVED",
+              "creditedFen": 5000,
+              "providerSucceededFen": 5000,
+              "refundCount": 2,
+              "excluded": 0,
+              "pending": 0,
+              "issues": []
+            },
+            "rawReceiptCount": 0,
+            "refund": "VERIFIED_RECEIVED",
+            "amount": 50
+          },
+          "pass": true
+        },
+        {
+          "id": "I3",
+          "out": {
+            "closure": "UNKNOWN",
+            "consumerClaim": "CLAIMED_RECEIVED",
+            "merchant": "UNKNOWN",
+            "funds": {
+              "status": "CONFLICT",
+              "creditedFen": null,
+              "providerSucceededFen": null,
+              "refundCount": 1,
+              "excluded": 0,
+              "pending": 0,
+              "issues": [
+                "POST_SUCCESS_STATE_CONFLICT"
+              ]
+            },
+            "rawReceiptCount": 0,
+            "refund": "UNKNOWN",
+            "amount": null
+          },
+          "pass": true
+        },
+        {
+          "id": "I4",
+          "out": {
+            "closure": "WITHDRAWN",
+            "consumerClaim": "UNKNOWN",
+            "merchant": "UNKNOWN",
+            "funds": {
+              "status": "UNKNOWN",
+              "creditedFen": null,
+              "providerSucceededFen": null,
+              "refundCount": 0,
+              "excluded": 0,
+              "pending": 0,
+              "issues": []
+            },
+            "rawReceiptCount": 0,
+            "refund": "UNKNOWN",
+            "amount": null
+          },
+          "pass": true
+        },
+        {
+          "id": "I5",
+          "out": {
+            "closure": "UNKNOWN",
+            "consumerClaim": "UNKNOWN",
+            "merchant": "UNKNOWN",
+            "funds": {
+              "status": "UNKNOWN",
+              "creditedFen": null,
+              "providerSucceededFen": null,
+              "refundCount": 0,
+              "excluded": 1,
+              "pending": 0,
+              "issues": []
+            },
+            "rawReceiptCount": 1,
+            "refund": "UNKNOWN",
+            "amount": null
+          },
+          "pass": true
+        }
+      ]
+    },
+    "total": 17,
+    "pass": 17
+  },
+  "freezeOrder": [
+    "9eafed3181a108854be194c8a497962c4729284a",
+    "eb3f02fb064df283169373860aa47bf1d03f53b6",
+    "ec1818388e616a38c5296953c5eee6a6419dd6c1",
+    "056f48036fd58641cd9475dfc88833865fbcd1ae"
+  ],
+  "limits": [
+    "post-reveal semantic candidate not independently validated",
+    "different tests and interface, do not claim 1/14 to 17/17 same-set improvement",
+    "all merchant labels unknown",
+    "strict linkage assumes authenticated structured input; no receipt authentication or OCR",
+    "providerSucceededFen includes observed credit by engineering convention; not separately verified provider status",
+    "reversal means conflict rather than false settlement",
+    "time parsing without year and partially dated events unresolved; no production integration"
+  ]
+}
