@@ -1,0 +1,133 @@
+{
+  "project": "P21.5 ADS-A3",
+  "status": "PARTIAL",
+  "clientDate": "2026-12-29",
+  "base": "89e37af1ba217347cfdb492e12e08b4fcaa78a28",
+  "commits": {
+    "protocol": "5ae4040d21eb6a94332b9a2428fd9f7d0fba1c7a",
+    "frozen": "5b51c3326abb5ba86bd4e938650df1cb773d48f7",
+    "prediction": "b90542aad8ffae59fd597512c5eb037375123aed",
+    "reveal": "5d2316f6036337718e6fc9994327d32b379a0fe0",
+    "publicLock": "367ba193dfa87f7fd37b4f8cd6d9d5db1576edf2",
+    "initialFix": "20170d478a559218278fe8e23444b954ceaed417",
+    "phone": "79dfa8b62e90d0b3e20f3041c0597e5f966881dd"
+  },
+  "method": "独立助手出题并保管标签。开发者见题前先锁代码，提交预测后才获标签。Git 只证明提交顺序。代码生成和验收都使用同一平台体系，非第三方机构鉴定。",
+  "sha256": {
+    "answers.json": "83736073e0a32470f2e0e168c3e182a32c6d37570032577d68490b5613000ab3",
+    "predictions.json": "ea783f1e9b491a8a5d0fbf1d7ca03dea7f754044880e3dea49add9210a667f7c",
+    "frozen.cjs": "b9b87641aed4431721e3f9b9dbfb9258d6273cac6f4de1dd902c62362a14aa89",
+    "screen.cjs": "0254a6e6fe00329b7e47504128657cd56a2c5078093b1b7dd368f53d1737398d",
+    "phone.html": "7afec26029fd9062050183a4ca33e97a8b648cbe6b190de6bc1a9a7b40b5ac9f"
+  },
+  "blind": {
+    "total": 10,
+    "correct": 8,
+    "labels": [
+      "PAUSE",
+      "CHECK",
+      "BASIC",
+      "EMPTY"
+    ],
+    "matrix": [
+      [
+        3,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        4,
+        1,
+        0
+      ],
+      [
+        0,
+        1,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ]
+    ],
+    "errors": [
+      "S06",
+      "S07"
+    ],
+    "falsePause": 0,
+    "missedPause": 0,
+    "expectedPause": 3,
+    "expectedOther": 7,
+    "actualCheck": 5,
+    "expectedCheck": 5,
+    "recheck": [
+      "S06",
+      "S07"
+    ]
+  },
+  "development": "targeted.json 属于 initialFix，14 项开发用例与 2 项揭盲错项通过。独立增量 independent.json 也是此时版本，8 项中 7 项通过。独立初测的 X01 对应 number-checks.json 的第一项。其余编号仅在各自文件内有效。",
+  "independentCorrection": "交叉复核只复测 X01，并追加上卡20元下卡120元、全角2.50元两项。分别 CHECK、CHECK、PAUSE。三项通过，未统计为盲测增益。",
+  "numericContext": {
+    "commit": "79dfa8b62e90d0b3e20f3041c0597e5f966881dd",
+    "development": 6,
+    "passed": 6,
+    "includeIndependentFailedCase": 1,
+    "verifiedCodeInHTML": true
+  },
+  "page": {
+    "environment": "V8 + mocked DOM and fake detector",
+    "checks": [
+      "manual fallback",
+      "exchange demo",
+      "service demo",
+      "edit revokes confirmation",
+      "hide clears",
+      "type gate",
+      "size gate",
+      "prepare",
+      "floor ceil band",
+      "review before decision",
+      "verified pair",
+      "crossed edge clears",
+      "OCR error",
+      "empty region",
+      "stale result after clear",
+      "no amount borrowed",
+      "offline static check"
+    ],
+    "browser": false,
+    "hardware": false,
+    "privatePixelCount": 0,
+    "phoneLatencyMs": null
+  },
+  "pixels": {
+    "module": "R13 fixed Decimal13.js",
+    "source": "四张官方页面示例，含同来源相关版式",
+    "whole": {
+      "raw": 4,
+      "matched": 0,
+      "miss": 4,
+      "unmatched": 4
+    },
+    "pooled": {
+      "raw": 6,
+      "matched": 0,
+      "miss": 4,
+      "unmatched": 4
+    },
+    "positionOnlyEach": 4,
+    "eligibleSigns": {
+      "minus": 0,
+      "nonnegative": 4
+    },
+    "status": "FAILED_SIGNED_VALUES",
+    "noTuning": true,
+    "review": "两人次独立目视核对。另由独立助手按公开锁表和预测重算，4 个坐标偏移分别 (-14,0)、(-15,0)、(+1,+1)、(-15,0)。无负数样例，不能验收负号。"
+  },
+  "separation": "只复测失败项和新发现的风险，不回跑原 A1、A2 和 R12/R13 通过项。仓库没有本轮个人图像、付款凭证、账号或家庭记录。"
+}
