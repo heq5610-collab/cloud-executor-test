@@ -1,0 +1,100 @@
+{
+  "asOf": "2026-12-29",
+  "scope": "Only public third-party listings, court, police and complaint sources. No target pages or linked privacy hosts opened. No purchase, contact, or private proof published. Rechecks do not count as newly discovered parties.",
+  "listings": [
+    {
+      "url": "https://app.mi.com/details?id=com.shihao.sweet",
+      "channel": "小米应用商店",
+      "product": "甜丸",
+      "package": "com.shihao.sweet",
+      "version": "3.0.1",
+      "updated": "2026-11-20",
+      "developer": "源飞网络科技（广州）有限公司",
+      "merchant": null
+    },
+    {
+      "url": "https://sj.qq.com/appdetail/com.shihao.sweet",
+      "channel": "应用宝",
+      "product": "甜丸",
+      "packageFromUrl": "com.shihao.sweet",
+      "version": "3.0.2",
+      "updated": "2026-12-04",
+      "developer": "宿迁泽迈科技有限公司",
+      "operatorLabel": "宿迁泽迈科技有限公司",
+      "merchant": null
+    },
+    {
+      "url": "https://apps.apple.com/cn/app/甜甜派对-连麦聊天交友平台/id1473106230?platform=tv",
+      "channel": "Apple",
+      "product": "甜甜派对",
+      "currencyLabel": "印币",
+      "priceTiers": 6,
+      "merchant": null
+    }
+  ],
+  "relationship": "All three pages display a policy link on h5.sqqy168.com. Only the outgoing host label was read. Host reuse cannot establish common control, ownership, settlement, an identity between apps or an exchange rate between currencies. Android observations differ in both channel and version. No same-channel transfer record.",
+  "otherLeads": [
+    {
+      "entity": "宿迁齐悦网络科技有限公司",
+      "basis": "消费者自述等历史线索。未取得与具体支付单相符的商户全称。",
+      "merchant": null
+    },
+    {
+      "entity": "宿迁时讯网络科技有限公司",
+      "basis": "保留前案待核线索。此轮未获得可核验的交易或变更文书。",
+      "merchant": null
+    }
+  ],
+  "complaintIndex": {
+    "url": "https://tousu.sina.cn/company/view/?couid=1005231&vt=4",
+    "status": "本次取不到明细，汇总数字来自所给截图。不能据此认定商户未回复或监管未介入。",
+    "unidentifiedCompletionCohort": 5
+  },
+  "comparatorsOnly": [
+    {
+      "url": "https://www.hncourt.gov.cn/public/detail.php?id=201964",
+      "authority": "河南省高级人民法院发布南阳法院典型案例，第三案",
+      "fact": "该案披露平台充值换金币、消费送礼、公会长与主播按约定分成及公会长抽佣。未公布具体分成比例。",
+      "limit": "案文列举其他平台。不能将一对写成伊对，不能将机制套给甜丸。",
+      "targetLink": false
+    },
+    {
+      "url": "https://gaj.sh.gov.cn/pdga/list/toGjDetail?lmName=%E8%AD%A6%E6%96%B9%E6%96%B0%E9%97%BB&lmUrl=list%2FtoGjIndex%3Ftype%3Djwbd&pa=c756679f93e8708f12b2addd295743f3f97f388dfda121e61b007d8154c015aa",
+      "authority": "上海浦东警方",
+      "fact": "披露的另案把付费、关系数值、取得联系方式相连，说明为何要核对门槛变化及到账账户。",
+      "limit": "该材料不建立甜丸收款或分账关系。",
+      "targetLink": false
+    }
+  ],
+  "followUp": [
+    [
+      "商户身份",
+      "既有渠道订单详情所示商户全称、渠道、时间、金额与应用内同一订单对应，避免只按同额匹配。"
+    ],
+    [
+      "资金归属",
+      "同单代收约定、对账单或结算凭证。支付渠道、商户和最终受益人分栏。"
+    ],
+    [
+      "提成",
+      "同产品同期间的公会协议、有效结算规则及可关联流水，分开计价基数、扣减和净入账。"
+    ],
+    [
+      "退款",
+      "同一原交易的退款流水及入账结果，分开部分、全额、多笔、撤销或在途。"
+    ],
+    [
+      "监管",
+      "具体部门受理编号、处置或整改文书及后续复查记录。"
+    ]
+  ],
+  "confirmedForTarget": {
+    "orderMerchant": null,
+    "ultimateBeneficiary": null,
+    "verifiedChannelReceiptCount": 0,
+    "commissionSchedule": null,
+    "verifiedRefundCredits": 0,
+    "regulatorDisposition": null,
+    "provenOfficialChangeDate": null
+  }
+}
