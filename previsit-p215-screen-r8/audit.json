@@ -1,0 +1,344 @@
+{
+  "asOf": "2026-12-29",
+  "limits": [
+    "交付仅供研究。内置脚本在 V8 运行，未运行 iOS、Scriptable 真机、真实 PNG 编码和系统识别动作。执行环境不可用。",
+    "复用已提取文字和对话内原图。新增图片切带验证只使用合成灰度坐标。文本端不会创建输入中不存在的字。",
+    "手动转录、合成工程测试、盲测、原有 OCR 四者的分母分开，修复验证不累加。"
+  ],
+  "entry": "4d1930a9c7bcdc6e4df938d257f19fedd0143d77",
+  "inherited": {
+    "base": "bbe8fb09f177d269cbb9a1b5311b9fc97fb96cb7",
+    "sealSHA256": "d82dbee5b87121297f7c1d81451b2002ceae555b98386e02b810e31878fd5a23",
+    "filesChecked": [
+      "TianyanPhoneR7_1a.js",
+      "REPORT.md",
+      "RESUME.md",
+      "audit.json",
+      "pairing.json"
+    ]
+  },
+  "panels": {
+    "script": "6dfb25c6544c68d8cc6c0fa5dfdb606155420487",
+    "syntheticRaster": {
+      "pages": [
+        {
+          "input": [
+            1290,
+            2796
+          ],
+          "output": [
+            [
+              1480,
+              1579
+            ],
+            [
+              1480,
+              1605
+            ]
+          ]
+        },
+        {
+          "input": [
+            1170,
+            2532
+          ],
+          "output": [
+            [
+              1480,
+              1577
+            ],
+            [
+              1480,
+              1602
+            ]
+          ]
+        },
+        {
+          "input": [
+            430,
+            932
+          ],
+          "output": [
+            [
+              710,
+              769
+            ],
+            [
+              710,
+              781
+            ]
+          ]
+        }
+      ],
+      "rejected": 6
+    },
+    "dimensions": "原图可见版面估计1290×2796。标题高度6.1%–11.2%，正文两带30%–73.5%、44.8%–89.1%。非通用模板。只针对完整竖屏详情。",
+    "independentVisual": {
+      "n": 7,
+      "stopped": 6,
+      "consumerReportedSolution": 1,
+      "receipts": 0,
+      "knownRefundResults": 0
+    },
+    "priorMachine": {
+      "clearReason": 1,
+      "unknown": 6
+    },
+    "partialSimulation": {
+      "version": "R8.2",
+      "method": "6个缺原因的既有整图OCR，另取人工转录标题和确认完成至评价片段。模拟一个裁带有完整段落，另一带仅有标题。其中一个原因跨行。只检验新接口和省略字段输出。不是实际二次OCR。",
+      "rows": [
+        {
+          "key": "C1",
+          "location": "lower",
+          "reason": "STOPPED",
+          "why": "PANEL_READ",
+          "masked": true,
+          "financeUnknown": true,
+          "showsReason": true
+        },
+        {
+          "key": "C3",
+          "location": "middle",
+          "reason": "STOPPED",
+          "why": "PANEL_READ",
+          "masked": true,
+          "financeUnknown": true,
+          "showsReason": true
+        },
+        {
+          "key": "C4",
+          "location": "lower",
+          "reason": "STOPPED",
+          "why": "PANEL_READ",
+          "masked": true,
+          "financeUnknown": true,
+          "showsReason": true
+        },
+        {
+          "key": "C5",
+          "location": "lower",
+          "reason": "STOPPED",
+          "why": "PANEL_READ",
+          "masked": true,
+          "financeUnknown": true,
+          "showsReason": true
+        },
+        {
+          "key": "C6",
+          "location": "lower",
+          "reason": "STOPPED",
+          "why": "PANEL_READ",
+          "masked": true,
+          "financeUnknown": true,
+          "showsReason": true
+        },
+        {
+          "key": "C7",
+          "location": "lower",
+          "reason": "SELF_REPORTED_RESOLUTION",
+          "why": "PANEL_READ",
+          "masked": true,
+          "financeUnknown": true,
+          "showsReason": true
+        }
+      ]
+    }
+  },
+  "actions": {
+    "version": "R8.2",
+    "source": "既有真实照片OCR文字，11段。仅新提醒字段和快捷指令入口。沿用旧代号，无原图、私人文字或编号。",
+    "rows": [
+      {
+        "screen": "P0",
+        "step": "CHECK_BEFORE_CONFIRM",
+        "trigger": "PRICE_LIST",
+        "route": "REVIEW",
+        "rateOrOffer": true,
+        "financeUnknown": true,
+        "buttonAdvice": true
+      },
+      {
+        "screen": "P1",
+        "step": "CHECK_ALTERNATIVES",
+        "trigger": "QUOTA_PROMPT",
+        "route": "REVIEW",
+        "rateOrOffer": false,
+        "financeUnknown": true,
+        "buttonAdvice": false
+      },
+      {
+        "screen": "P2",
+        "step": "CANCEL_BEFORE_TOPUP",
+        "trigger": "CHECKOUT_OFFER",
+        "route": "REVIEW",
+        "rateOrOffer": true,
+        "financeUnknown": true,
+        "buttonAdvice": true
+      },
+      {
+        "screen": "P3",
+        "step": "CHECK_UNIT",
+        "trigger": "PRICE_LIST",
+        "route": "REVIEW",
+        "rateOrOffer": true,
+        "financeUnknown": true,
+        "buttonAdvice": false
+      },
+      {
+        "screen": "P4",
+        "step": "CHECK_BEFORE_CONFIRM",
+        "trigger": "PRICE_LIST",
+        "route": "REVIEW",
+        "rateOrOffer": true,
+        "financeUnknown": true,
+        "buttonAdvice": true
+      },
+      {
+        "screen": "P5",
+        "step": "CANCEL_BEFORE_TOPUP",
+        "trigger": "BALANCE_DIALOG",
+        "route": "REVIEW",
+        "rateOrOffer": false,
+        "financeUnknown": true,
+        "buttonAdvice": true
+      },
+      {
+        "screen": "P6",
+        "step": "CHECK_INVITE_PRICE",
+        "trigger": "INVITE_ONLY",
+        "route": "REVIEW",
+        "rateOrOffer": false,
+        "financeUnknown": true,
+        "buttonAdvice": false
+      },
+      {
+        "screen": "P7",
+        "step": "CHECK_INVITE_PRICE",
+        "trigger": "INVITE_ONLY",
+        "route": "REVIEW",
+        "rateOrOffer": false,
+        "financeUnknown": true,
+        "buttonAdvice": false
+      },
+      {
+        "screen": "P8",
+        "step": "CHECK_AFTER_TRIAL",
+        "trigger": "TRIAL_NOTICE",
+        "route": "REVIEW",
+        "rateOrOffer": false,
+        "financeUnknown": true,
+        "buttonAdvice": false
+      },
+      {
+        "screen": "P9",
+        "step": "RATE_NOT_READ",
+        "trigger": "UNKNOWN",
+        "route": "REVIEW",
+        "rateOrOffer": false,
+        "financeUnknown": true,
+        "buttonAdvice": false
+      },
+      {
+        "screen": "P11",
+        "step": "NONE",
+        "trigger": "UNKNOWN",
+        "route": "REVIEW",
+        "rateOrOffer": false,
+        "financeUnknown": true,
+        "buttonAdvice": false
+      }
+    ],
+    "firstDraftIssue": "R8内部初稿在普通地域问答上也提示价格漏读，已去除过宽提示。",
+    "blindSpots": [
+      "P9 原图可见特定会话6玫瑰一条，文字未读到。RATE_NOT_READ 仅提示查原图。",
+      "P5 余额不足弹窗与玩伴同屏。无法据此推断2元、谁提出付款或确切触发动作。",
+      "P0 数量缺单位，P4 价目下排缺失，不能算出真实总价。P1 免费途径仅可见文字，条件未核实。"
+    ]
+  },
+  "development": [
+    {
+      "version": "R8.1",
+      "ids": [
+        "A1",
+        "A2",
+        "A3",
+        "A5",
+        "A6"
+      ],
+      "firstCorrected": 4,
+      "afterCorrection": 5,
+      "n": 5,
+      "notes": "已揭盲开发。A3 节假日中的假导致误拦，修正后单独复测A3。A2 保留30万亲密度，未换算为钱。"
+    },
+    {
+      "version": "R8.2",
+      "ids": [
+        "V1",
+        "V2",
+        "V3",
+        "V4"
+      ],
+      "firstCorrected": 3,
+      "afterCorrection": 4,
+      "n": 4,
+      "notes": "已揭盲开发。V3 提取积分时吞掉连接词，改用非贪婪分段，单独复测V3。V2 得到300与350分每次，V4保留历史期限。两组均无最终版独立准确率。"
+    }
+  ],
+  "engineering": [
+    {
+      "version": "R8",
+      "observed": "独立新造13组裁带，3组漏拒，另20条短句及追加诊断暴露口语漏检和主提醒与动作冲突。"
+    },
+    {
+      "version": "R8.1",
+      "commit": "6c3129c974c8b5ff30b41c5909b872585119d436",
+      "independentPass": 9,
+      "n": 9,
+      "scope": "两组商家冲突、重复节点、三个口语漏检、跨单提醒一致、两个退款边界。"
+    },
+    {
+      "version": "R8.2",
+      "commit": "778c57c2897149ed59a8e148b4d74bed2b1d2945",
+      "observed": "独立10条边界短句发现5处误判，另4条裁带有3项拒识或信息丢失。"
+    },
+    {
+      "version": "R8.2a",
+      "commit": "b4f1a3e0e6801e1b1b67d3a7b83b1d232d691101",
+      "independentPass": 7,
+      "n": 8,
+      "scope": "免费与价格、单位冲突、日期丢失、非法日期、陌生账户均修正。缺字仅提示人工，不覆盖原图。编号#兼容。空分配行与下一行拼接仍触发错误。"
+    },
+    {
+      "version": "R8.2b",
+      "commit": "4d1930a9c7bcdc6e4df938d257f19fedd0143d77",
+      "independentPass": 2,
+      "n": 2,
+      "scope": "只复核空商家行和未完成裁带时间相差一秒。前者保留原因并需目视，后者拒绝。主任务还核对商家冲突、商家确认完成不可代替消费者确认。",
+      "maintainer": [
+        [
+          "PANEL_READ",
+          "STOPPED",
+          "UNKNOWN"
+        ],
+        [
+          "REASON_CONFLICT",
+          "UNKNOWN",
+          "UNKNOWN"
+        ],
+        [
+          "CASE_MISMATCH",
+          "UNKNOWN",
+          "UNKNOWN"
+        ],
+        [
+          "REASON_CONFLICT",
+          "UNKNOWN",
+          "UNKNOWN"
+        ]
+      ]
+    }
+  ],
+  "invariants": "不得把流程完成、星级、协商、自报解决、支付按钮或邀请解释成已付款、已退款、已结算或存在提成。UNKNOWN 不能视为未付款、未退款或安全。",
+  "remaining": "R8.2b 未做全量回归及独立同题盲测。下一轮先验同一设备同一截图的整图及切带机器输出，不再重复已用公开题。"
+}
