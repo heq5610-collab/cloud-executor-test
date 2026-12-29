@@ -1,0 +1,11 @@
+{
+  "code": "af6a64918e410dbd2f8babed230e9b9293569405",
+  "codeSHA256": "0d9ce3445cbee1f11ae39829ec4af6f67ac1cae0fef9fe340d1cffb56b95a751",
+  "baseline": "b7cc1f1d4512e215f33a5da3f9c2407dcc9ee171",
+  "baselineSHA256": "2c944abf23fd7bb4407957891cb939076d7b296c6f1023642bfe4c35478a2103",
+  "itemsSHA256": "d569ef684205604bccdb6287d58d1a69f80a25baae5c166370f5ddfd9330f7f2",
+  "commitment": "342f5ccc99742fab4893edad56f4eefc6ab8cc495e527300d5668b05482b1de4",
+  "n": 6,
+  "format": "SHA256(UTF8(JSON.stringify(items))) and SHA256(UTF8(JSON.stringify({salt,answers})))",
+  "protocol": "R9 route9 vs R9.1 review9 on new public passages. Preserve first outputs for PAUSE / TERMS as before. Include REVIEW in denominators. Not a visual benchmark."
+}
