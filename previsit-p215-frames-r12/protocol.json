@@ -1,0 +1,46 @@
+{
+  "phase": "P21.5 R12",
+  "parent": "8fe6de30229e49e6ca98030f6484a4a0f747961c",
+  "selection": "Two existing phone videos. Exploratory times selected after thumbnail review. No payments assumed. Same decoded upright PNG for full and each of five crops. No aggregation across videos or time.",
+  "frames": [
+    "A8",
+    "A16",
+    "A24",
+    "A40",
+    "A64",
+    "B0",
+    "B10"
+  ],
+  "seconds": "Relative seconds after the letter, one frame each at the given offset, resolution setting 512.",
+  "zones": {
+    "top": [
+      0,
+      42
+    ],
+    "center": [
+      28,
+      76
+    ],
+    "bottom": [
+      56,
+      100
+    ],
+    "fineTop": [
+      12,
+      29
+    ],
+    "fineMid": [
+      54,
+      72
+    ]
+  },
+  "geometry": "Whole width, floor low, ceil high; original RGB, no resize after decoding.",
+  "readout": "Two reviewers. Whole frame independently, region views separately without using whole-frame readings. UI labels only. No private text. Record payment, named rate, personal exchange, invitations and prompts. No device Vision or latency claims. Discrepancies remain visible. Same-video frames correlated.",
+  "corrections": [
+    "incomplete full rate versus cropped suffix",
+    "pressure cue lost in fee fusion",
+    "no full text but nonempty regions",
+    "partial OCR failure isolation"
+  ],
+  "outcomes": "payment, refund credit, merchant, share and payment ordinal require external evidence. Never infer from a button or complaint state."
+}
