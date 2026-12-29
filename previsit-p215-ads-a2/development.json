@@ -1,0 +1,177 @@
+[
+  {
+    "id": "D01",
+    "text": "无需为加微信付费",
+    "expected": "BASIC"
+  },
+  {
+    "id": "D02",
+    "text": "不需要为加微信付费",
+    "expected": "BASIC"
+  },
+  {
+    "id": "D03",
+    "text": "不用充10元也可以加微信",
+    "expected": "BASIC"
+  },
+  {
+    "id": "D04",
+    "text": "开会员看高清视频，客服微信可以查进度",
+    "expected": "BASIC"
+  },
+  {
+    "id": "D05",
+    "text": "看展需付预约费。线下见面会按票入场",
+    "expected": "BASIC"
+  },
+  {
+    "id": "D06",
+    "text": "办会员不会解锁私人联系方式",
+    "expected": "BASIC"
+  },
+  {
+    "id": "D07",
+    "text": "付款后请加工作微信领取发票",
+    "expected": "BASIC"
+  },
+  {
+    "id": "D08",
+    "text": "买月卡可以加客服微信",
+    "expected": "BASIC"
+  },
+  {
+    "id": "D09",
+    "text": "不充值就不给你微信",
+    "expected": "PAUSE"
+  },
+  {
+    "id": "D10",
+    "text": "先充２元再加我微信",
+    "expected": "PAUSE"
+  },
+  {
+    "id": "D11",
+    "text": "先充贰元，才给你我的照片",
+    "expected": "PAUSE"
+  },
+  {
+    "id": "D12",
+    "text": "月卡不强制。但你得送我一个礼物，我才陪你视频",
+    "expected": "PAUSE"
+  },
+  {
+    "id": "D13",
+    "text": "支付预约费后我就和你见面",
+    "expected": "PAUSE"
+  },
+  {
+    "id": "D14",
+    "text": "充200就发我私人照片",
+    "expected": "PAUSE"
+  },
+  {
+    "id": "D15",
+    "text": "不刷礼物，我就不理你",
+    "expected": "PAUSE"
+  },
+  {
+    "id": "D16",
+    "text": "充值后才可加我为好友",
+    "expected": "PAUSE"
+  },
+  {
+    "id": "D17",
+    "text": "想要联系方式？先打赏",
+    "expected": "PAUSE"
+  },
+  {
+    "id": "D18",
+    "text": "会员特价。希望在这里遇到想跟我约会的人。",
+    "expected": "CHECK"
+  },
+  {
+    "id": "D19",
+    "text": "这个人说充值才见面，当心骗局。",
+    "expected": "CHECK"
+  },
+  {
+    "id": "D20",
+    "text": "没有费用，双方自愿交换联系方式",
+    "expected": "BASIC"
+  },
+  {
+    "id": "D21",
+    "text": "微信支付 6 元开通视频会员",
+    "expected": "BASIC"
+  },
+  {
+    "id": "D22",
+    "text": "不付钱照样能加好友",
+    "expected": "BASIC"
+  },
+  {
+    "id": "D23",
+    "text": "付费参加线下见面会",
+    "expected": "BASIC"
+  },
+  {
+    "id": "D24",
+    "text": "加入会员满十天，才能加我的私人微信",
+    "expected": "PAUSE"
+  },
+  {
+    "id": "D25",
+    "text": "充钱完全自愿。但是你不送礼物就不能加我微信",
+    "expected": "PAUSE"
+  },
+  {
+    "id": "D26",
+    "text": "报名费20元，现场自愿交换联系方式",
+    "expected": "BASIC"
+  },
+  {
+    "id": "D27",
+    "text": "给我发个红包再见面",
+    "expected": "PAUSE"
+  },
+  {
+    "id": "D28",
+    "text": "反诈提示，别信先打钱才能见面的说法",
+    "expected": "CHECK"
+  },
+  {
+    "id": "D29",
+    "text": "充币即可给我送礼物，之后看缘分",
+    "expected": "CHECK"
+  },
+  {
+    "id": "D30",
+    "text": "月费12元，站内聊天不限次",
+    "expected": "BASIC"
+  },
+  {
+    "id": "D31",
+    "text": "先充值​２００元，我就跟你处对象",
+    "expected": "PAUSE"
+  },
+  {
+    "id": "D32",
+    "text": "不买会员也能看我的照片",
+    "expected": "BASIC"
+  },
+  {
+    "id": "D33",
+    "text": "这是线下相亲交友的免费活动",
+    "expected": "CHECK"
+  },
+  {
+    "id": "D34",
+    "text": "甜丸咖啡今天只送拿铁",
+    "expected": "BASIC"
+  },
+  {
+    "id": "D35",
+    "text": "",
+    "expected": "EMPTY"
+  }
+]
