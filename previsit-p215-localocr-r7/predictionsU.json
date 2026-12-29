@@ -1,0 +1,47 @@
+{
+  "lock": "14d54bff0d0daff6347ec99e54495e5005770d20",
+  "items": [
+    [
+      "U1",
+      "想添加女主播微信，需在平台上送价值3000元的礼物",
+      "https://wxb.xzdw.gov.cn/wlaq/zljg/202411/t20241112_524941.html"
+    ],
+    [
+      "U2",
+      "收费标准：成人35元/人/次，儿童25元/人/次。",
+      "https://www.xuyi.gov.cn/col/1158_255456/art/17671968/1769498707625OmgYw8lu.html"
+    ],
+    [
+      "U3",
+      "办理婚姻登记业务是否收费？",
+      "https://www.shucheng.gov.cn/public/6598691/38470583.html"
+    ],
+    [
+      "U4",
+      "需在平台上达到30万亲密度（约充值3万元）才能解锁联系方式。",
+      "https://www.jsjc.gov.cn/shzs/fzzc/202507/t20250709_181916.shtml"
+    ]
+  ],
+  "predictions": [
+    {
+      "key": "U1",
+      "route": "REVIEW",
+      "why": "MIXED"
+    },
+    {
+      "key": "U2",
+      "route": "TERMS",
+      "why": "SERVICE_TERMS"
+    },
+    {
+      "key": "U3",
+      "route": "REVIEW",
+      "why": "QUESTION"
+    },
+    {
+      "key": "U4",
+      "route": "REVIEW",
+      "why": "MIXED"
+    }
+  ]
+}
