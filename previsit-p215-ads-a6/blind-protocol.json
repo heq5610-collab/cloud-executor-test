@@ -1,0 +1,6 @@
+{
+  "answer": "5ea731eb7f2275663395bec4c42d0d8cfb58c5d27910460b439365157e6f513d",
+  "questions": "2cdd551c0e30895ee68f8a4fa5c8c9e6cd7e14af4f854ad71466a5b842f4f6e1",
+  "code": "19a8500cb77bcd42558e8feb3da41c3759d7f33f",
+  "rule": "protocol.json identical except 18 unseen synthetic prompts; JSON.stringify UTF-8 both commitments; score.cjs change both !==24 to !==18 only."
+}
