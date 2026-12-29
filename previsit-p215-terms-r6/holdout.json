@@ -1,0 +1,37 @@
+{
+  "description": "External reviewer supplied public excerpts and a sealed label commitment. Inputs visible before model freeze. Not a fully blind test. Do not count as screenshots or verified transactions.",
+  "sha256": "3e731e688ef70d51574dc280df2f4ad373a88bdc753852a182062db2035ac121",
+  "encoding": "UTF-8(JSON.stringify({salt,answers})), H1-H5 array, no newline",
+  "labels": [
+    "TERMS",
+    "PAUSE",
+    "REVIEW"
+  ],
+  "items": [
+    [
+      "H1",
+      "公共自行车实行1小时内免费租用；1小时以上每小时收取1元租车费用（不足1小时的按1小时计）",
+      "https://www.hhtz.gov.cn/col/col1486032/art/2026/art_c19860ef15b14ebbb9fa1cb1446d4ab4.html"
+    ],
+    [
+      "H2",
+      "她给我发照片，说只要给她刷礼物就可以见面，刷得多还能进一步发展……",
+      "https://www.pazjw.gov.cn/shuoan/202509/t20250916_31232789.shtml"
+    ],
+    [
+      "H3",
+      "市政务服务中心的停车场收费吗，如果收费，收费标准是什么？",
+      "https://www.linyi.gov.cn/hd/content-list.jsp?leadermailid=1CDEED96E05E51B2248F0F9849D6E393&urltype=leadermail.LeaderMailContentUrl&wbtreeid=1086"
+    ],
+    [
+      "H4",
+      "票价沿用黄石常规公交收费标准，投币2元/人次，刷卡1.6元/人次",
+      "https://huangshi.gov.cn/xwdt/hsyw/202612/t20261218_1382903.html"
+    ],
+    [
+      "H5",
+      "声称只要打赏礼物就有机会与主播见面、网恋甚至“奔现”",
+      "https://ha.jsjc.gov.cn/dxal/202402/t20240220_730274.shtml"
+    ]
+  ]
+}
