@@ -1,0 +1,195 @@
+{
+  "date": "2026-12-29",
+  "scope": "仅以黑猫公开编号去重。比对直接前序 R8 台账未见同号。四例不属于用户12月底截图近30天窗口，不累加，不当作四个独立真实付款人。仅核对网页公开段落，不使用隐藏附件。网页状态会变化。",
+  "rows": [
+    {
+      "id": "17395991517",
+      "date": "2026-04-16",
+      "url": "https://tousu.sina.com.cn/complaint/view/17395991517?sld=30daec0c93dd1874787963b9067223d1",
+      "claimedCNY": 3613,
+      "note": "称通过微信支付，送礼用于获取聊天、加微信或见面机会。支付渠道不能指认商户。",
+      "observedStatus": "处理中",
+      "verifiedPaidFen": null,
+      "merchantOfRecord": null,
+      "commissionPct": null,
+      "verifiedRefundFen": null,
+      "regulatoryOutcome": null,
+      "inSnapshot": false
+    },
+    {
+      "id": "17402534798",
+      "date": "2026-10-28",
+      "url": "https://tousu.sina.com.cn/complaint/view/17402534798?sld=ed2c1ed108ffe429f14bb8e53948e857",
+      "claimedCNY": 67,
+      "note": "称主播等提示赠礼换取联系方式或见面，之后仍有追加要求。未见结算、激励合同。",
+      "observedStatus": "处理中",
+      "verifiedPaidFen": null,
+      "merchantOfRecord": null,
+      "commissionPct": null,
+      "verifiedRefundFen": null,
+      "regulatoryOutcome": null,
+      "inSnapshot": false
+    },
+    {
+      "id": "17399682201",
+      "date": "2026-07-12",
+      "url": "https://tousu.sina.com.cn/complaint/view/17399682201?sld=d605c8ad26e3bb4a80fa592269b6a0a1",
+      "claimedCNY": 6463.42,
+      "note": "消费方提及宿迁齐悦及向多渠道举报。缺少可独立核对的商户账单和正式受理回执。",
+      "observedStatus": "处理中",
+      "verifiedPaidFen": null,
+      "merchantOfRecord": null,
+      "commissionPct": null,
+      "verifiedRefundFen": null,
+      "regulatoryOutcome": null,
+      "inSnapshot": false
+    },
+    {
+      "id": "17399662865",
+      "date": "2026-07-11",
+      "url": "https://hb.tousu.sina.com.cn/complaint/view/17399662865/?sld=3bd0c34456ed89cb9b27b9de7bafdf0c",
+      "claimedCNY": 1847,
+      "note": "消费方将两个产品名称并列。单条投诉无法识别实际合同或结算关系。",
+      "observedStatus": "处理中",
+      "verifiedPaidFen": null,
+      "merchantOfRecord": null,
+      "commissionPct": null,
+      "verifiedRefundFen": null,
+      "regulatoryOutcome": null,
+      "inSnapshot": false
+    }
+  ],
+  "store": {
+    "observedProduct": "甜甜派对",
+    "appleID": "1473106230",
+    "url": "https://apps.apple.com/cn/app/%E7%94%9C%E7%94%9C%E6%B4%BE%E5%AF%B9-%E8%BF%9E%E9%BA%A6%E8%81%8A%E5%A4%A9%E4%BA%A4%E5%8F%8B%E5%B9%B3%E5%8F%B0/id1473106230",
+    "providerAsDisplayed": "莅 陈",
+    "privacyHostText": "h5.sqqy168.com",
+    "hostVisited": false,
+    "unit": "印币",
+    "columns": [
+      "units",
+      "CNY"
+    ],
+    "sku": [
+      [
+        4.2,
+        6
+      ],
+      [
+        8.4,
+        12
+      ],
+      [
+        21,
+        30
+      ],
+      [
+        75.6,
+        108
+      ],
+      [
+        35,
+        50
+      ],
+      [
+        362.6,
+        518
+      ]
+    ],
+    "unitsPerCNY": 0.7,
+    "limit": "这是 Apple 商品页显示的零售数量与价格。不能推导平台留成、提现、安卓米豆价值、甜丸渠道商户或实际付款。商店提供者字段仅指页面角色。"
+  },
+  "priorChannelRef": "../previsit-p215-screen-r8/evidence.json",
+  "priorOnly": [
+    {
+      "url": "https://app.meizu.com/apps/public/detail?package_name=com.qiyue.mimi",
+      "version": "3.0.1",
+      "product": "甜甜派对",
+      "displayedCompany": "宿迁齐悦网络科技有限公司"
+    },
+    {
+      "url": "https://m.app.so.com/detail/index?id=4686211",
+      "version": "3.0.2",
+      "product": "甜丸",
+      "displayedCompany": "宿迁泽迈科技有限公司"
+    }
+  ],
+  "counterparties": [
+    {
+      "name": "宿迁齐悦网络科技有限公司",
+      "verifiedMerchant": null,
+      "settlementBeneficiary": null
+    },
+    {
+      "name": "宿迁时讯网络科技有限公司",
+      "verifiedMerchant": null,
+      "settlementBeneficiary": null
+    },
+    {
+      "name": "源飞网络科技（广州）有限公司",
+      "verifiedMerchant": null,
+      "settlementBeneficiary": null
+    },
+    {
+      "name": "宿迁泽迈科技有限公司",
+      "verifiedMerchant": null,
+      "settlementBeneficiary": null
+    }
+  ],
+  "roles": [
+    {
+      "role": "月老",
+      "relationToOperator": null,
+      "commissionTerms": null,
+      "cashSettlement": null
+    },
+    {
+      "role": "主播",
+      "relationToOperator": null,
+      "commissionTerms": null,
+      "cashSettlement": null
+    },
+    {
+      "role": "公会",
+      "relationToOperator": null,
+      "commissionTerms": null,
+      "cashSettlement": null
+    }
+  ],
+  "chain": [
+    "对话或充值条件的说法",
+    "特定订单、支付渠道、收款商户全称与交易状态待对应",
+    "币种及到账数量、赠礼扣减待对应",
+    "平台和公会结算、主播到账及退款冲回待对应"
+  ],
+  "gaps": [
+    "仅凭付款工具、客服指派、隐私政策主机、应用开发商或投诉描述，均不能填入实际收款商户。",
+    "个人付款与入账需要同笔交易的脱敏凭证。分账还需可对应产品和期间的结算条款、计提基数、实际结算及冲回记录。",
+    "本轮限定黑猫、政府、法院和主流媒体公开来源，未定位可核对上述交易的结算凭证、提成比例或行政处理文书。不能断言未受理或未整改。"
+  ],
+  "directory": {
+    "mobileLink": "https://tousu.sina.cn/company/view/?couid=1005231&vt=4",
+    "pcFromComplaint": "https://tousu.sina.com.cn/company/view/?couid=1005231",
+    "matchedBy": "原有用户截图统计与前序资料。网页直读未取得可核对的同窗清单。不能将已回复和已完成视为同一组。",
+    "snapshot": {
+      "source": "此前用户提供的截图，保留汇总，不含私人原图。",
+      "days": 30,
+      "complaints": 104,
+      "replied": 5,
+      "completed": 5,
+      "linkedRecords": null,
+      "refundRate": null
+    }
+  },
+  "privateSummary": {
+    "source": "七张已有编号投诉详情，仅保留统计。",
+    "n": 7,
+    "stopped": 6,
+    "reportedResolved": 1,
+    "refundProofFound": 0,
+    "refundActuallyReceived": null,
+    "withinWindowKeys": null,
+    "additionalTextWithNoKey": "独立待核，补充投诉去重，不并入七张或三十天清单。"
+  }
+}
