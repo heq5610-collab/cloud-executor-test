@@ -1,0 +1,57 @@
+{
+  "answer": {
+    "salt": "a3f7f7acee49663a81d789e593bb2d5a8a4d8c988ccf1cc8adda3cd9534818fd",
+    "answers": [
+      [
+        "A1",
+        "TERMS"
+      ],
+      [
+        "A2",
+        "PAUSE"
+      ],
+      [
+        "A3",
+        "TERMS"
+      ],
+      [
+        "A4",
+        "REVIEW"
+      ],
+      [
+        "A5",
+        "PAUSE"
+      ],
+      [
+        "A6",
+        "TERMS"
+      ]
+    ]
+  },
+  "predictionSha256": "f41ad1293dbc3b9f34b26369a5b8308ebf327d5c917b997061d1d2514b8fd138",
+  "predictionCommit": "fbd94b10ec0e08e9d8f1e620f1cad478c14ca50b",
+  "score": [
+    {
+      "version": "R7.1a",
+      "n": 6,
+      "correct": 1,
+      "positives": 2,
+      "hits": 0,
+      "terms": 3,
+      "falsePauses": 0,
+      "review": 6
+    },
+    {
+      "version": "R8",
+      "n": 6,
+      "correct": 1,
+      "positives": 2,
+      "hits": 0,
+      "terms": 3,
+      "falsePauses": 0,
+      "review": 6
+    }
+  ],
+  "sources": "All six continuous passages matched at the indicated URLs after joining any source line wrapping. A2 shares a meter with R7 U4, but venue and prosecution differ. Possible upstream overlap unknown.",
+  "independentRecount": "Author read frozen files back from GitHub, confirmed both digests, scores and 0 changes."
+}
