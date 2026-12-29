@@ -1,0 +1,10 @@
+{
+  "cases": [
+    "A14",
+    "A28",
+    "A52",
+    "B1",
+    "B12"
+  ],
+  "test": "Five new offsets not used to fit. Same two videos, related scenes, not independent users. Existing threshold >=0.55, original templates, no model changes after scoring. Full and five overlapping bands. Record whole-frame manual references independently, do not run a second pass on any earlier passing case."
+}
