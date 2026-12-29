@@ -1,0 +1,29 @@
+{
+  "base": "c132b2c038cc7d06f5e31e86c551cb50f80d5ae0",
+  "sha256": {
+    "REPORT.md": "6376deab8b99e6f8daa349ac32acb0ed31b5b3ad1262479a2570c76d1254f25d",
+    "RESUME.md": "5f5b555931c6b6d125608f59ef9201f5d58fd5d494d12a68517f17afd7c0f740",
+    "TRACE.md": "b34bb8a433c86e4e99802e1073ea50163053da8a4e8998f9e50348a03d50b62b",
+    "audit.json": "b8181df808e6d05512353e85c63c9c0847f33d8da21dd095d5258a90032ced74",
+    "centers.cjs": "ec18ff4d09e8ff2bbcee211e758b83a02c03bd44e1c7e2e3e90cd60752cda072",
+    "counterexamples.json": "a136435751216d8c4ab0cd8f4b5b358da7235442c38f81cf0298022259c43359",
+    "dom-check.cjs": "d9ce7aa1a8ec4d08d91c85878acc8a29767d444f9133da7adc3d503b26cae768",
+    "engineering.json": "4b08f3a82b5b359e195d66845e38e13506001fd9d2f7fd009a4c04fdbfa95ea5",
+    "evidence.json": "6c4cbd7fa8435219b02ec1be224d2cc64a28f61f3fe30b4e09185b3007df8e8e",
+    "labels.cjs": "71cff4c1959baf767773ef87b2f6cdcf2932fff7ad5462d261feca71660bd680",
+    "metrics.json": "4d35891630cd37587de204d1d583648c4a0b6af1de5b6e6f6dc95848d6384ff7",
+    "paired.cjs": "96121e0cb24b921013ee418e520167196221fc82baca628e38b8ab05bc3d0564",
+    "phone.html": "b0be36c07cf7ae0edcb90689a4f8d2371d49f5d880d56e7a18dbbe09997e722b",
+    "predictions.json": "739180b75762964bbc62d14a4cc25485f564f3748f0232b3a6229539fd808e99",
+    "protocol.json": "ce819b5a1d14889d3827c7d262f557cb3176fd1ba1911d13503e44801e89a731",
+    "reveal.json": "53f03d2b6bcb696cc715fda653e8951171a527138138546fb627606aec4a81ad",
+    "review.cjs": "675840b65e38c799cfdf3199babc2af2aa83968131e626558fb9aa262fb1d7b4",
+    "score.cjs": "8e948099b1f8e147fdc1503394bfc71da68854bcc7ad3cbf7c8ac1f6d548e4f8",
+    "terms-local.cjs": "ef6134254af7671c75e65837c2605aa49bfb5c132164877f69f1896cfe1ab02f",
+    "terms-plan.json": "81dfb28c9e1d3fde6426c8ed820e8de25aeccf3311da43f97fa833229c71bb34",
+    "terms-results.json": "329f41c7a219dff02dcaf33d66ede7faca9aeead5555ede8276addcb41590187",
+    "terms.cjs": "16eea77bb512ac9efe626b56bc3bc0161c46d04afdb23dfc6189cc676fcb5f92",
+    "verify.cjs": "5b9dc00649f19018a6e8794130a788671b987c7788aba092879c0a8e5629d163",
+    "w4-dev.json": "dfbc0475f81347c32dd9e613707075f002cccb51eb3acd8b5318ff1e1942ff65"
+  }
+}
