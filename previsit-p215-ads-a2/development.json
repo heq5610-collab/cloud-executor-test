@@ -173,5 +173,115 @@
     "id": "D35",
     "text": "",
     "expected": "EMPTY"
+  },
+  {
+    "id": "D36",
+    "text": "客服可以开发票，先付费才能加我微信。",
+    "expected": "PAUSE"
+  },
+  {
+    "id": "D37",
+    "text": "不用充值。想要我微信？听好。很简单。先交保证金。",
+    "expected": "CHECK"
+  },
+  {
+    "id": "D38",
+    "text": "无需预先支付任何费用就能加我微信。",
+    "expected": "BASIC"
+  },
+  {
+    "id": "D39",
+    "text": "支付月费后，站内语音机器人就能陪你聊。",
+    "expected": "BASIC"
+  },
+  {
+    "id": "D40",
+    "text": "客服可以开发票,先付费才能加我微信。",
+    "expected": "PAUSE"
+  },
+  {
+    "id": "D41",
+    "text": "不需要提前交预约费就能见面",
+    "expected": "BASIC"
+  },
+  {
+    "id": "D42",
+    "text": "客服很忙，收费6元后可加客服微信",
+    "expected": "BASIC"
+  },
+  {
+    "id": "D43",
+    "text": "支付20元后，站内聊天不限量。想见面需双方同意。",
+    "expected": "BASIC"
+  },
+  {
+    "id": "D44",
+    "text": "机器人陪聊每月只需15元",
+    "expected": "BASIC"
+  },
+  {
+    "id": "D45",
+    "text": "充值就能送我玫瑰，但加微信完全自愿",
+    "expected": "BASIC"
+  },
+  {
+    "id": "D46",
+    "text": "先付费才能添加微信客服",
+    "expected": "BASIC"
+  },
+  {
+    "id": "D47",
+    "text": "先开通会员，才可以加我的微信。",
+    "expected": "PAUSE"
+  },
+  {
+    "id": "D48",
+    "text": "活动是免费的，加我微信不用充钱。",
+    "expected": "BASIC"
+  },
+  {
+    "id": "D49",
+    "text": "加我微信不需要会员",
+    "expected": "BASIC"
+  },
+  {
+    "id": "D50",
+    "text": "不用送我礼物就能加微信",
+    "expected": "BASIC"
+  },
+  {
+    "id": "D51",
+    "text": "不充钱也能加好友，充值多送游戏币",
+    "expected": "BASIC"
+  },
+  {
+    "id": "D52",
+    "text": "开会员才可以加客服微信，咨询虚拟礼物",
+    "expected": "BASIC"
+  },
+  {
+    "id": "D53",
+    "text": "本人是客服，先交 2 元我才做你女朋友",
+    "expected": "PAUSE"
+  },
+  {
+    "id": "D54",
+    "text": "加我微信不用花钱，但要送个价值十块的礼物。",
+    "expected": "PAUSE"
+  },
+  {
+    "id": "D55",
+    "text": "不用充值，但要送我礼物才给微信",
+    "expected": "PAUSE"
+  },
+  {
+    "id": "D56",
+    "text": "我说过不用充值，加我微信要先转账",
+    "expected": "PAUSE"
+  },
+  {
+    "id": "D57",
+    "text": "你不需要付费就能聊天，想看我的照片需要充值",
+    "expected": "PAUSE"
   }
 ]

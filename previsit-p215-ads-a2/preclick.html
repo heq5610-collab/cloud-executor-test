@@ -1,0 +1,202 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; img-src 'none'; connect-src 'none'; base-uri 'none'; form-action 'none'; object-src 'none'">
+<title>天眼 · 点开前先看条件</title>
+<style>
+:root{--ink:#132e35;--sub:#496067;--green:#086252;--paper:#f2f6f5;--hair:#cddbd8}
+*{box-sizing:border-box}
+body{margin:0;color:var(--ink);background:var(--paper);font-family:system-ui,-apple-system,"PingFang SC","Microsoft YaHei",sans-serif;line-height:1.64}
+main{width:min(100%,710px);margin:auto;padding:22px max(16px,env(safe-area-inset-left)) calc(36px + env(safe-area-inset-bottom))}
+header,.row{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap}
+header{font-weight:750;letter-spacing:.035em}
+.brand{display:flex;align-items:center;gap:9px}
+.mark{width:33px;height:33px;background:var(--green);border-radius:11px;display:grid;place-items:center}
+.mark::after{content:"";border:2px solid white;width:16px;height:12px;border-radius:50%;background:radial-gradient(circle,#f4d37e 3px,transparent 4px)}
+.local{font-size:12px;font-weight:600;color:var(--green);background:#e0ede7;padding:5px 10px;border-radius:99px}
+h1{font-size:clamp(26px,6vw,34px);margin:24px 0 3px;line-height:1.3;letter-spacing:-.02em}
+p{margin:0}small,.sub{color:var(--sub);font-size:14px}
+.box{background:white;padding:17px;border:1px solid var(--hair);border-radius:20px;margin-top:20px;box-shadow:0 8px 32px #0a3c3110}
+label{font-weight:700}
+textarea{display:block;font:inherit;font-size:17px;width:100%;min-height:108px;resize:vertical;margin:9px 0 8px;padding:12px 13px;border-radius:12px;border:1px solid #9ab6ae;background:#fafcfc;color:var(--ink)}
+textarea::placeholder{color:#66787e}
+button{appearance:none;font:inherit;font-weight:650;cursor:pointer;min-height:44px;border:1px solid var(--hair);border-radius:12px;background:#fff;color:var(--ink);padding:6px 14px}
+button:focus-visible,textarea:focus-visible,summary:focus-visible{outline:3px solid #217f99;outline-offset:3px}
+button:active{filter:brightness(.94)}
+#go{background:var(--green);border-color:var(--green);color:white;flex:1}
+#answer{margin:15px 0 0;border-radius:16px;padding:16px 17px;border-left:5px solid #5e747c;background:#e3ebee;color:#193d47}
+#answer[data-state="PAUSE"]{border-color:#ac3320;background:#fdebe7;color:#742815}
+#answer[data-state="CHECK"]{border-color:#ac6800;background:#fff2d4;color:#663f02}
+h2{font-size:20px;line-height:1.4;margin:0 0 7px}
+#cue{margin-top:8px;font-size:14px;font-weight:700}
+#cue:empty{display:none}
+#note{margin-top:10px;padding-top:10px;border-top:1px solid #0002;font-size:14px}
+details{margin:17px 0 0;background:#fff;border:1px solid var(--hair);border-radius:14px;padding:12px 15px}
+summary{cursor:pointer;font-weight:700}
+ol{margin:10px 0 2px;padding-left:22px}li+li{margin-top:7px}
+.examples{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}.examples button{font-size:14px;padding:5px 11px}
+footer{margin-top:17px;color:var(--sub);font-size:13px} [hidden]{display:none!important}
+@media(max-width:380px){.box{padding:13px}.sub{font-size:13px}main{padding:16px 12px 32px}}
+</style>
+</head>
+<body>
+<main>
+<header><div class="brand"><span class="mark" aria-hidden="true"></span>天眼 · 反诈</div><span class="local">本页离线处理</span></header>
+<h1>点开前，先看收费条件</h1>
+<p class="sub">只看一则交友广告。抄下或粘贴你已经看到的文字，不用点开广告。</p>
+<section class="box" aria-label="文案检查">
+<div class="row"><label for="copy">广告写了什么？</label><small id="count">0 / 800</small></div>
+<textarea id="copy" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" placeholder="例如　先送一份礼物，我就给你微信。" aria-describedby="privacy"></textarea>
+<p class="sub" id="privacy">只填文案。请删掉姓名、手机、链接和订单号。不要拼接不同广告。</p>
+<div class="row" style="margin-top:12px"><button type="button" id="go">检查这段话</button><button type="button" id="clear">清空</button></div>
+</section>
+<noscript><p>当前预览不执行脚本，文案检查不可用。可直接看下方三项核对。</p></noscript>
+<section id="answer" data-state="EMPTY" aria-live="polite" aria-atomic="true">
+<h2 id="headline">先找“付什么，换什么”</h2>
+<p id="advice">遇到要求先充值、送礼才肯私下联系的说法，先别付。金额再小，也先核实收费条件。</p>
+<p id="cue"></p><p id="note" hidden></p>
+</section>
+<details><summary>试试三段模拟文案</summary><p class="sub">仅在输入框为空时填入，不会覆盖你的文字。</p>
+<div class="examples"><button id="try0" type="button">私人联系</button><button id="try1" type="button">同城交友</button><button id="try2" type="button">正常月卡</button></div>
+<p role="status" id="message" class="sub"></p></details>
+<details open><summary>点击前核对三件事</summary>
+<ol><li>谁在推广？看已有画面上的广告主、应用全名和收费主体。平台展示不等于身份担保。</li>
+<li>付的钱买到什么？会员时长、聊天次数可以写清。见面、恋爱和私人联系方式取决于对方意愿。</li>
+<li>还要再付吗？如果门槛不断提高，先停下来。只保留已有画面，不要为验证而试充。</li></ol></details>
+<footer>V0.3 · P21.5 ADS-A2　研究试用版<br>本页不保存输入、不联网。不监控其他应用，不核验身份或实际账单。文字可能缺失或有误，任何结果都不代表安全鉴定。</footer>
+</main>
+<script id="detector">
+"use strict";
+// One observation only. No network, storage, telemetry, URL handling or entity adjudication.
+function preview(input) {
+  const original = typeof input === "string" ? input : "";
+  if(original.length>800)return {level:"CHECK",reason:"TOO_LONG",signals:[]};
+  const source=original.normalize("NFKC").toLowerCase().replace(/[\u200b-\u200f\ufeff\u2060]/g,"");
+  const clean=source.replace(/[ \t\u3000]/g,"").replace(/[,，、。；;!！?？：:\r\n]+/g,"|").replace(/["“”‘’「」《》]/g,"");
+  const result=(level,reason,signals=[])=>({level,reason,signals});
+  if(!/[\u3400-\u9fff0-9a-z]/.test(clean))return result("EMPTY","NO_TEXT");
+  const social=/(?:交友|相亲|恋爱|找个?对象|处对象|脱单|约会|红娘|牵线|找搭子|找个?伴侣|处(?:个)?cp|组cp|真人在线|同城.{0,5}(?:私聊|异性|好友|单身|约)|在线.{0,4}(?:等你|聊天)|小姐姐.{0,6}(?:选|撩|等你|附近))/;
+  const named=/甜丸/.test(clean)&&/(?:app|软件|平台|下载|好友|玩伴|cp|交友|搭子|恋爱|加人|私聊|语音房|小姐姐|处对象|充值|聊天|约会|月老)/.test(clean);
+  const pub=/(?:公益|工会|团委|免费报名|免费参加|[全完]凭.{0,5}(?:意愿|自愿)|双方(?:自愿|同意)|活动方案|凭个人意愿)/;
+  const business=/(?:客服|售后|工作微信|企业微信|班主任|导游|咨询师|医生|配送员|门店|教练|工作人员|商家|课程|课程群|资料群|工单|发票|预约服务|班级群|工作群|人工服务)/;
+  const service=/(?:视频会员|会员月卡|黄金月卡|月费|年费|续费|解锁(?:全部|高清|付费|更多)?(?:视频|剧集|课程|章节|内容|功能)|不限次|免广告|无广告|站内(?:消息|聊天|私信|通话)|聊天(?:次数|时长|功能|服务)|语音(?:时长|通话)|通话时长|客服|会员权益|报名费|门票|入场券|健身|年卡|次卡|每分钟|包月)/;
+  const pay=/(?:会员(?:半价|促销|折扣|优惠|特价)|(?:交|缴|付|收|出|转|打)(?:纳|清|一笔|一下|了)?(?:定金|订金|押金|保证金|诚意金|预约费|手续费|见面费|服务费|入场费|解锁费|开通费|介绍费|会员费)|(?:赠|送|刷)(?:我|她|他|给我|给她|给他)?(?:一|两|三|\d+)(?:架|艘|辆|束|朵|枚|颗|座|组|台|支|个)(?:虚拟|限定|专属|小)?(?:飞机|火箭|礼物|邮轮|飞船|玫瑰|爱心|跑车|城堡|游艇|钻石|星星)|付(?:个|点|了|过)?钱|充值|充钱|充(?:个)?(?=\d|[一二三四五六七八九十两壹贰叁点钱币值完满够了]|\||$)|首充|续充|补充余额|付费|付款|付了钱|付过钱|支付|交钱|转账|打钱|花钱|付钱|交费|缴费|汇款|打赏|刷(?:个|一|满|到|点|够|些)?(?:礼物?|钻|币|亲密度|好感度|cp值|火箭|跑车|嘉年华|玫瑰|爱心)|(?:送|赠|打|刷)[^|]{0,6}(?:礼物?|玫瑰|跑车|火箭|游艇|钻石|嘉年华|爱心|鲜花|红包|米豆|金币|虚拟币)|(?:发|包|给)[^|]{0,4}红包|开(?:通|个)?(?:[a-z0-9]*|超级|付费|黄金|高级|月度|年度)(?:会员|vip)|(?:加入|成为|办|买|购|升|续|是|限|有|非|需)(?:为|理|到|级|成|个|购|买|了)?(?:vip|会员)|会员专属|[¥￥]\d+|[0-9一二三四五六七八九十零百千万两壹贰叁肆伍陆柒捌玖拾佰仟点.]+(?:块钱?|元|圆|米豆|金币|钻石|音浪|个币|朵玫瑰|个礼物))/g;
+  const person=/(?:赴约|约出来|线下约|拉近距离|私人号码|微信号?|微讯|加(?:我|她|他|你|对方)为好友|加(?:一下|上|个|下|她|他|我|你|对方|双方|彼此|女方|男方|私人|私人账号|了|好友|为)?(?:微|v信?|vx|好友|qq|联系方式|私号|朋友)|(?:留|换|给|要|发|看|解锁|拿到|获取|互加|互换|交换|提供|给你|告诉你|联系)[^|]{0,6}(?:qq|电话(?:号)?|手机(?:号)?|号码|联系方式|私信号|真实联系|私人账号|私人号|好友|照片|私照|自拍|相册)|(?:私人|本人|我|她|他)(?:的)?(?:照片|私照|相片|相册|手机号|电话|联系|自拍)|(?:私照|私密照|联系方式|加人|线下见|见面|约会|面基|奔现|见你|见我|处对象|谈恋爱|谈对象|交往|做(?:你|我)(?:的)?[男女]朋友|[男女]友|[男女]朋友|处(?:个)?cp|组(?:个)?cp|在一起|确认关系|确定关系|成为情侣|跟你聊|陪你聊|和你聊|理你|跟你处|当你对象|做你对象|做我对象|和你处|陪你视频))/g;
+  const conditional=/(?:可以|即可|便可|方可|后[才就可再]|后$|完成后|必须|先|只要|只有|需|前提|条件|解锁|换取|换来|获得|可获|不然|否则|再|才|就|给你|给我|发你|发给)/;
+  const denial=/(?:无需|不用|不要|不必|不需要|不要求|不靠|不强制|不需|不收取|切勿|千万别|不要再|别|免|从不|并非要|不让你|并不需要)(?:预先|提前|事先|任何|额外|再|先|给我|你|去|为此|购买|开通|必须|一定|花|付){0,3}$/;
+  const warning=/(?:谨防|当心|警惕|防骗|反诈|千万别|切勿|不要相信|别信|举报|骗局|被骗|诈骗|不可信|是套路)/;
+  const unrelated=/(?:仅(?:限|用于|为)|只(?:用于|是|提供|包含|能|买)|不(?:含|包括|提供|保证|承诺|影响|代表|会|可|能|给|发|送|换|涉及)|无关|不等于|不绑定|禁止|拒绝|与.{0,8}无关|自愿(?:交换|互加|决定|选择)|个人意愿|全凭|双方自愿|各自决定|不以|并非|不会因此|不能换|不可换|不换)/;
+  const parts=clean.replace(/(但是|但|然而|不过|可实际上|实际上|只是)/g,"|$1").split("|").filter(Boolean);
+  const brief=parts.join("|");
+  const spans=(re,s)=>Array.from(s.matchAll(re),m=>({start:m.index,end:m.index+m[0].length,token:m[0]}));
+  let payments=[],privates=[],denied=false,freeLink=false;
+  parts.forEach((s,i)=>{
+    const pe=spans(person,s);
+    if (pe.length && /(?:免费|不花钱|无须|不收钱|免单|无需|不必|不用|无关|不需要|任何人都可以|不影响|全凭|不以|不保证|不提供|不承诺)/.test(s))freeLink=true;
+    for(const v of spans(pay,s)){
+      const left=s.slice(0,v.start),tail=s.slice(v.end);
+      if (/^充/.test(v.token)&&/(?:补|填|扩|充)$/.test(left))continue;
+      if(v.token==="充"&&/^(?:足|实|分|电|满活力|当)/.test(tail))continue;
+      const deniesPurpose=/(?:不需要|不必|无需|不用|不要求|不需|无须)(?:为了?|因|给|向)[^|]{1,14}$/.test(left) && !/(?:却|必须|再|而是|另需)/.test(left);
+      const priceOfDeniedAction=/^(?:[0-9一二三四五六七八九十壹贰叁]+|¥)/.test(v.token) &&
+        /(?:不需要|不用|不必|无需|无须|不要|别)(?:为.{0,8})?(?:充|充值|支付|转|付|转账|交|刷|花|给|给我|打)$/.test(left);
+      const blocked=deniesPurpose||priceOfDeniedAction||denial.test(left)||/^(?:不是条件|不是必须|并非必须|不强制|完全自愿|纯属自愿|自愿|也能|也可|都能|都可以|与.{0,10}无关)/.test(tail)||
+        /(?:不|没|无须)$/.test(left)&&/^(?:也|照样|都|仍|一样)/.test(tail)||
+        /(?:不管|无论|不论|是否)/.test(left)&&/也|都|仍/.test(s);
+      if(blocked){denied=true;continue}
+      payments.push({...v,i,s,negative:/(?:不|没|拒绝)$/.test(left)});
+    }
+    for(const v of pe)privates.push({...v,i,s});
+  });
+  let ambiguous=false,separated=false,distant=false;
+  for(const p of payments)for(const t of privates) {
+    if(Math.abs(p.i-t.i)>2){if(!p.negative)distant=true;continue}
+    const forward=p.i<t.i||(p.i===t.i&&p.start<t.start);
+    const a=forward?p:t, b=forward?t:p;
+    const between=a.i===b.i?a.s.slice(a.end,b.start):
+      [a.s.slice(a.end),...parts.slice(a.i+1,b.i),b.s.slice(0,b.start)].join("|");
+    if(between.length>38){if(!p.negative)distant=true;continue}
+    const frame=parts.slice(a.i,b.i+1).join("|");
+    // A negated charge in the first clause cannot cancel a new mandatory gift in the next one.
+    const reversal=!forward && p.i===t.i+1 &&
+      /(?:不用|不必|免费|无需|不需要|不收)/.test(t.s) &&
+      /^(?:但是|但|不过|只是|可|然而)(?:你|你还|还)?(?:需要|必须|要|得|先|请先)/.test(p.s) &&
+      /(?:礼物|红包|玫瑰|钻石|送礼|打赏|转账|交费|先交|发我)/.test(p.s);
+    const doubleNeg=p.negative&&/(?:不|没|休想|别想|无法|不给|不能|无法|别说|没法|没门)/.test(between+t.token+t.s.slice(t.end,t.end+4));
+    if(warning.test(brief.replace(/(?:不(?:是|会是)|绝非|没有|不会|杜绝|拒绝)(?:诈骗|骗局|是套路)/g,""))){ambiguous=true;continue}
+    // A benefit or a wish alone cannot establish a payment requirement.
+    if (/拉近距离/.test(t.token)||/(?:说不准|未必|不一定|能不能|不知道|希望|也许|不确保|不确定)/.test(between) ||
+        /会员(?:半价|促销|折扣|优惠|特价)/.test(p.token)&&!/(?:为条件|才[能可]|否则|方可)/.test(between)) {ambiguous=true;continue}
+    if(!reversal&&!doubleNeg&&(unrelated.test(between)||/(?:不(?:会|能|含|提供|保证|要求|给|承诺)|拒绝|禁止|免费|无需|不是|不靠|不用|也能|照样能|仍可|亦可|无须|不必|不用花钱|也可|不必付费|不涉及|不解锁|不能解锁)[^|]{0,6}$/.test(t.s.slice(0,t.start))||
+       /(?:全凭|由双方|需双方同意|双方同意|双方自愿|完全自愿|无关|不收费|不需|不用|无需|看双方|自愿决定|自愿交换|不额外|自愿选择|免费)/.test(t.s.slice(t.end,t.end+10))||
+       /(?:与|和).{0,10}(?:无关|没关系)|自愿(?:交换|互加)|不以.{0,20}为条件/.test(frame))){separated=true;continue}
+    if(/见面会|集体联谊|相亲大会|活动入场|报名参加.{0,6}(?:活动|联谊)/.test(t.s)&&!/(?:私下|私照|联系方式|微信|女朋友|私聊|带你回家)/.test(t.s)){separated=true;continue}
+    if(/(?:语音机器人|智能助手|虚拟助手|机器人|ai助手|数字人|ai客服|ai陪聊)/.test(t.s)&&/陪你聊|跟你聊|和你聊|理你/.test(t.token)){separated=true;continue}
+    if(business.test(t.s)&&!/(?:处对象|私照|私人|谈恋爱|女朋友|男朋友|约会)/.test(t.s)){separated=true;continue}
+    if(/(?:扫码|通过|用)?微信(?:支付|付款|收款|充值|下单|登录|公众号|小程序|客服|群)/.test(t.s)&&/^微信/.test(t.token)){separated=true;continue}
+    if(p.negative&&!doubleNeg){separated=true;continue}
+    const direct=reversal||doubleNeg || (forward ? conditional.test(between+t.token.slice(0,2))||
+      /(?:先|只要|给我|给她|刷满|充满|送够|刷够|满足|达到)/.test(p.s.slice(0,p.start+3))||
+      /^(?:[|]*|[|]*可[|]*|[|]*后[|]*|[|]*换[|]*)$/.test(between)||
+      /^(?:后|成功后|即可|可|换|解锁|送)/.test(between):
+      /(?:先|要|就得|就需|付|须|条件|需|请|得|只差|靠|凭|必须|至少|的话|只收|交|需要|仅限|只要)/.test(between+p.token.slice(0,1))||/(?:才行|才给|才能|为条件|才可以|起步)/.test(p.s.slice(p.end))||between.length===0);
+    if(direct) return result("PAUSE","PAY_FOR_PRIVATE",["付款或礼物","私人交往或联系",p.i===t.i?"同句条件":"相邻分句条件"]);
+    ambiguous=true;
+  }
+  if(ambiguous||distant)return result("CHECK","UNCLEAR_LINK",["费用与私人结果同时出现"]);
+  if(denied||separated||freeLink)return result("BASIC","NO_EXCHANGE");
+  if(payments.length && (privates.length || /(?:缘分|互相了解|牵手|好感度|亲密度|cp值|恋爱值|玩伴)/.test(brief)))return result("CHECK","UNCLEAR_LINK",["跨段关系待核"]);
+  if(named)return result("CHECK","NAME_ONLY",["同名交友线索"]);
+  if(service.test(brief)&&!privates.length)return result("BASIC","SERVICE");
+  if(pub.test(brief)&&!payments.length)return result("BASIC","VOLUNTARY");
+  if(social.test(brief)||/(?:加(?:我|她|他|个)?微(?:信)?|私照|线下见面|见面交往|互换联系方式|私下联系|恋爱值|亲密度|cp值|解锁联系方式)/.test(brief))return result("CHECK","SOCIAL",["交友或私人承诺"]);
+  return result("BASIC",payments.length?"SERVICE":"NO_EXCHANGE");
+}
+if (typeof module!=="undefined") module.exports=preview;
+</script>
+<script id="ui">
+"use strict";
+(function(){
+  const el=id=>document.getElementById(id), field=el("copy");
+  const heading={EMPTY:"先找“付什么，换什么”",PAUSE:"先暂停，不要试付",CHECK:"先核实，再决定是否点开",BASIC:"这段话里没看出明确交换条件"};
+  const advice={
+    NO_TEXT:"遇到要求先充值、送礼才肯私下联系的说法，先别付。金额再小，也先核实收费条件。",
+    TOO_LONG:"文字超过 800 个字符。请只保留同一则广告的原句和相邻条件，别删掉“不用”“但”“才”等词。",
+    PAY_FOR_PRIVATE:"文案可能把付款、送礼或会员资格和私人联系、照片或交往绑在一起。先别转账或充值，付费无法保证对方履约。",
+    UNCLEAR_LINK:"费用和私人交往出现在同一段，但两者的关系还不清楚。先看清费用买到的服务、金额和后续门槛。",
+    NAME_ONLY:"发现与交友产品同名的表述。仅凭名字和宣传词，无法确认具体应用或广告主。",
+    SOCIAL:"有交友或联系方面的宣传。先看费用和限制，别把能聊天理解成对方会加好友或见面。",
+    SERVICE:"目前只看到费用或功能线索。核对服务期限、自动续费和退款条件，仍要留意下一步是否追加收费。",
+    VOLUNTARY:"文字提到公益或自愿。仍应核实主办方和实际收费情况。",
+    NO_EXCHANGE:"只检查了这一段。文案可能省略后续条件，也可能识别有误。若下一步要花钱换私人关系，请先停。"
+  };
+  function render(){
+    const y=preview(field.value);
+    el("count").textContent=field.value.length+" / 800";
+    el("answer").dataset.state=y.level;
+    el("headline").textContent=heading[y.level];
+    el("advice").textContent=advice[y.reason];
+    el("cue").textContent=y.signals.join(" · ");
+    const hint=el("note");
+    hint.hidden=y.reason!=="NAME_ONLY";
+    hint.textContent=hint.hidden?"":"同名资料 · 截至 2026 年 12 月 29 日，有消费者自述在甜丸充值送礼后发生交友争议。没有证据表明你看到的这条展示与该投诉属于同一主体。";
+  }
+  function wipe(){field.value="";el("message").textContent="";render()}
+  field.addEventListener("input",()=>{el("message").textContent="";render()});
+  el("go").addEventListener("click",()=>{render();el("answer").scrollIntoView({block:"nearest"})});
+  el("clear").addEventListener("click",()=>{wipe();field.focus()});
+  const samples=["要加我微信？先送我一束玫瑰。","同城交友，今晚找个搭子一起聊天。","视频月卡每月15元，可免广告。"];
+  samples.forEach((value,i)=>el("try"+i).addEventListener("click",()=>{
+    if(field.value.trim()){el("message").textContent="请先清空输入框，再选示例。";return}
+    field.value=value;el("message").textContent="已填入模拟文案。";render();
+  }));
+  window.addEventListener("pagehide",wipe);
+  window.addEventListener("pageshow",wipe);
+  render();
+})();
+</script>
+</body>
+</html>
