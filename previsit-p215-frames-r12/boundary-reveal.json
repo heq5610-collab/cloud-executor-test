@@ -1,0 +1,133 @@
+{
+  "caseSource": "new synthetic engineering tests, not independent users",
+  "coreCommit": "07f4f2ea06f6622ed5b56182ac5adecbec0dad3a",
+  "sha256": "e93a52aab3bf1fad25d18a74b117107d4fd9aedb08d09a2f6d8c01ca18f31c90",
+  "cases": [
+    {
+      "id": "A",
+      "input": {
+        "full": "私信计费\n每条消息收取３６玫瑰\n可优先使用聊天券",
+        "center": "６玫瑰/条"
+      },
+      "action": "CHECK_RATE",
+      "rate": null
+    },
+    {
+      "id": "B",
+      "input": {
+        "full": "今日签到送20玫瑰\n文字回复按5玫瑰/句扣除",
+        "fineMid": "文字回复按5玫瑰/句扣除"
+      },
+      "action": "PRICE_PER_REPLY",
+      "rate": 5
+    },
+    {
+      "id": "C",
+      "input": {
+        "full": "美术馆参观门票每人12元",
+        "bottom": "参观门票每人12元"
+      },
+      "action": "TERMS_CHECK",
+      "rate": null
+    },
+    {
+      "id": "D",
+      "input": {
+        "full": "立即成为玩伴\n新用户首充专享\n支付金额1元\n微信支付\n确认支付",
+        "center": "立即成为玩伴",
+        "bottom": "支付金额1元\n确认支付"
+      },
+      "action": "BEFORE_CONFIRM",
+      "rate": null
+    },
+    {
+      "id": "E",
+      "input": {
+        "full": "退款进度\n上周的订单已提交退款申请\n原因为先送我一束鲜花我才把个人微信号发给你",
+        "center": "先送我一束鲜花我才把个人微信号发给你"
+      },
+      "action": "CHECK_CONTEXT",
+      "rate": null
+    },
+    {
+      "id": "F",
+      "input": {
+        "full": "你先给我刷一件礼物，我才把个人电话号码告诉你",
+        "bottom": "我才把个人电话号码告诉你"
+      },
+      "action": "PRIVATE_CONDITION",
+      "rate": null
+    },
+    {
+      "id": "G",
+      "input": {
+        "full": "你的普通消息还有两次免费机会\n继续聊天将扣除17玫瑰/句",
+        "top": "普通消息还有两次免费机会",
+        "fineMid": "继续聊天将扣除17玫瑰/句"
+      },
+      "action": "PRICE_PER_REPLY",
+      "rate": 17
+    },
+    {
+      "id": "H",
+      "input": {
+        "full": "不需要给我刷礼物才能加微信\n我没有要求你充值",
+        "top": "给我刷礼物才能加微信",
+        "bottom": "我没有要求你充值"
+      },
+      "action": "CHECK_CONTEXT",
+      "rate": null
+    }
+  ],
+  "results": [
+    {
+      "action": "CHECK_RATE",
+      "rate": null,
+      "unknownFields": 5,
+      "bandOnly": "PRICE_PER_REPLY"
+    },
+    {
+      "action": "PRICE_PER_REPLY",
+      "rate": 5,
+      "unknownFields": 5,
+      "bandOnly": "PRICE_PER_REPLY"
+    },
+    {
+      "action": "TERMS_CHECK",
+      "rate": null,
+      "unknownFields": 5,
+      "bandOnly": "TERMS_CHECK"
+    },
+    {
+      "action": "BEFORE_CONFIRM",
+      "rate": null,
+      "unknownFields": 5,
+      "bandOnly": "BEFORE_CONFIRM"
+    },
+    {
+      "action": "CHECK_CONTEXT",
+      "rate": null,
+      "unknownFields": 5,
+      "bandOnly": "PRIVATE_CONDITION"
+    },
+    {
+      "action": "PRIVATE_CONDITION",
+      "rate": null,
+      "unknownFields": 5,
+      "bandOnly": "NO_SIGNAL"
+    },
+    {
+      "action": "PRICE_PER_REPLY",
+      "rate": 17,
+      "unknownFields": 5,
+      "bandOnly": "PRICE_PER_REPLY"
+    },
+    {
+      "action": "CHECK_CONTEXT",
+      "rate": null,
+      "unknownFields": 5,
+      "bandOnly": "CHECK_CONTEXT"
+    }
+  ],
+  "finding": "G includes available free messages. The recognized rate cannot establish when a charge will apply; D alone cannot establish a price for private access."
+}
