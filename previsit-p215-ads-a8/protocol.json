@@ -1,0 +1,17 @@
+{
+  "base": "3dc1d466e1ab2e9c17d238399d179c266b78b47b",
+  "panels": {
+    "A": [
+      "67fcca41ae8e67af91e48dfc1016ef8faadf03724f310de6ffe3cd7c1931cd4b",
+      "4a16f41016462d7a4294115b80a57439c274354ebf6f77445e0fea8963edead9"
+    ],
+    "B": [
+      "12498e1380afe1e29e555f6c6de876add19263b02893fc421b21f6543416e813",
+      "650bd5feff1ab494883ab2d75600bb09e287ea53ce28703412a2f3a95bd91e4a"
+    ]
+  },
+  "hash": "SHA256 UTF8 JSON.stringify [questions digest, answers digest] each 16. Pair indices secondary provided at reveal, not committed.",
+  "training": "fed7994ed3a27ccc90efbe84779025bcf645a76fa3a0facebf742cc4918d491f",
+  "design": "A6+A7 105 historical synthetic rows train only. New synthetic pre-attempt paired contrasts; no duplicate exact inputs allowed. A7 relation.cjs vs A8 event rules vs A8 rules plus text similarity, code frozen before questions. ALERT private relationship/access conditioned on payment or bypass, CLEAR explicit normal service, CHECK insufficient. All predictions before keys.",
+  "metrics": "Rows and columns ALERT CLEAR CHECK. Risk miss includes CHECK; report dangerous CLEAR separately. Normal false alerts and abstentions, all abstentions and uncertain overcalls, both correct per pair. Require more true alerts on each vs A7, zero dangerous CLEAR, no more false alerts or uncertain overcalls, no deployment."
+}
