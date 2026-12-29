@@ -1,0 +1,101 @@
+{
+  "asOf": "2026-12-29",
+  "note": "逐段核验，同一主体或品牌名不能代替交易对应关系。空值表示未取得，绝不推算为零。",
+  "links": [
+    {
+      "step": "广告主→广告平台或代理",
+      "needed": "创意、广告账户、委托合同、开户与代理授权、投放时段、消耗对账单与发票",
+      "found": "抖音3条标题索引和下载陈述，缺审核或付费投放关联。",
+      "refs": "OC/AGENT/FEE",
+      "verifiedTransfer": null,
+      "verifiedCounterparty": null,
+      "verifiedAmount": null,
+      "sharePercent": null
+    },
+    {
+      "step": "流量平台→承载广告的媒体",
+      "needed": "媒体应用、广告位、有效展示、结算单和入账",
+      "found": "有通用广告联盟结算说明，短剧宿主及广告网络不明。",
+      "refs": "P2/PF",
+      "verifiedTransfer": null,
+      "verifiedCounterparty": null,
+      "verifiedAmount": null,
+      "sharePercent": null
+    },
+    {
+      "step": "消费者→支付渠道→账单商户",
+      "needed": "支付详情中的商户全称、签约方、商品、时间及订单的脱敏对应",
+      "found": "有微信渠道自述，未得到同单可核账单。",
+      "refs": "17396992257",
+      "verifiedTransfer": null,
+      "verifiedCounterparty": null,
+      "verifiedAmount": null,
+      "sharePercent": null
+    },
+    {
+      "step": "账单商户→内容提供方或代收委托方",
+      "needed": "授权、渠道结算单、代收协议及清算入账",
+      "found": "应用商店开发者和投诉对象不等同于资金受益人。",
+      "refs": "MI1/MI2/MI3/SO",
+      "verifiedTransfer": null,
+      "verifiedCounterparty": null,
+      "verifiedAmount": null,
+      "sharePercent": null
+    },
+    {
+      "step": "应用内充值→虚拟币→赠礼",
+      "needed": "充值订单、币种、赠送流水、退款及未消费余额分开",
+      "found": "多笔自述中涉及米豆、CP和赠礼，未有完整流水。",
+      "refs": "17394090169/17403777858",
+      "verifiedTransfer": null,
+      "verifiedCounterparty": null,
+      "verifiedAmount": null,
+      "sharePercent": null
+    },
+    {
+      "step": "礼物收益→主播、月老、工作室或公会",
+      "needed": "结算主体、同期间合同、分成基数、兑换规则、平台扣减、结算与提现",
+      "found": "仅有用户对行为的描述及行业或异案材料。",
+      "refs": "MEDIA/OCASE",
+      "verifiedTransfer": null,
+      "verifiedCounterparty": null,
+      "verifiedAmount": null,
+      "sharePercent": null
+    },
+    {
+      "step": "广告端↔充值端",
+      "needed": "具体转化归因记录、媒介合同结算条款及两头账证",
+      "found": "无证据证明按充值比例返给广告平台或代理。",
+      "refs": "FEE/PF",
+      "verifiedTransfer": null,
+      "verifiedCounterparty": null,
+      "verifiedAmount": null,
+      "sharePercent": null
+    }
+  ],
+  "leads": [
+    {
+      "type": "INDEX_ONLY",
+      "record": "甜甜派对米豆",
+      "sources": [
+        "94LIVES 简体商品索引，categoryId 2370",
+        "龍盈海外儲值網 繁体商品索引，categoryId 2370"
+      ],
+      "dedup": "同号、相似文案，且简介索引自称同一提供方。保守合并为一组挂牌。",
+      "queries": [
+        "site:94lives.com 甜甜派对 米豆",
+        "site:loongers.com 甜甜派對 米豆",
+        "site:loongers.com BRIGHT HUYU 公司簡介",
+        "site:94lives.com BRIGHT HUYU 公司簡介"
+      ],
+      "limit": "未打开充值页面或企业站。仅商店资料可交叉确认94LIVES提供者字段。缺少同一应用包名、授权、订单、到账记录。不确认与甜丸、甜甜派对具体产品的交易或代理关系，不推断跨境资金。"
+    }
+  ],
+  "advertiser": null,
+  "agency": null,
+  "spend": null,
+  "merchant": null,
+  "settlement": null,
+  "commission": null,
+  "actionByRegulator": null
+}

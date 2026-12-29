@@ -1,0 +1,63 @@
+{
+  "asOf": "2026-12-29",
+  "method": "平台公开搜索索引。按视频ID去重。标题去首尾空白并移除站点后缀后取UTF-8 SHA-256。复搜同一索引只确认可重复定位，不增加独立证人。未下载视频或访问外链。页面无可读正文，原视频画面、发布者、广告标、在投状况及主体均待查。时间按索引原样，不转换时区。",
+  "queries": [
+    "“甜丸” “刷抖音”",
+    "site:douyin.com 来甜丸 游戏开黑",
+    "site:douyin.com 甜丸 处个CP 本地找搭子",
+    "site:douyin.com 甜丸 小丸子"
+  ],
+  "records": [
+    {
+      "platform": "抖音",
+      "videoId": "7649538902411185449",
+      "url": "https://www.douyin.com/video/7649538902411185449",
+      "indexPublished": "2026-06-10 07:17",
+      "theme": "游戏开黑及交友",
+      "titleSHA256": "f707c7497e6e220a3c35f6aae99e045396b0fe3924080b8bbf5bb6b4fa40f222",
+      "directTextReadable": false,
+      "indexedTwice": true,
+      "adId": null,
+      "advertiser": null,
+      "agency": null,
+      "packageConfirmed": null,
+      "impressionTime": null,
+      "afterReport": null,
+      "spend": null
+    },
+    {
+      "platform": "抖音",
+      "videoId": "7684905143719955718",
+      "url": "https://www.douyin.com/video/7684905143719955718",
+      "indexPublished": "2026-09-13 14:36",
+      "theme": "本地搭子及组CP",
+      "titleSHA256": "959a2e7649b6e4eec1c898f9eed3bd110d6e4d84d763d957efc6223e51f5aaf9",
+      "directTextReadable": false,
+      "indexedTwice": true,
+      "adId": null,
+      "advertiser": null,
+      "agency": null,
+      "packageConfirmed": null,
+      "impressionTime": null,
+      "afterReport": null,
+      "spend": null
+    },
+    {
+      "platform": "抖音",
+      "videoId": "7703688008226180379",
+      "url": "https://www.douyin.com/video/7703688008226180379",
+      "indexPublished": "2026-11-03 05:24",
+      "theme": "以可选交友对象多作宣传",
+      "titleSHA256": "db81322a5e60575de490e9f6a1df5b7bae2de4c815a6e490781f1ec49eaa18bf",
+      "directTextReadable": false,
+      "indexedTwice": true,
+      "adId": null,
+      "advertiser": null,
+      "agency": null,
+      "packageConfirmed": null,
+      "impressionTime": null,
+      "afterReport": null,
+      "spend": null
+    }
+  ]
+}

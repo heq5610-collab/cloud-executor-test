@@ -1,0 +1,223 @@
+{
+  "date": "2026-12-29",
+  "note": "正文可读与搜索索引可见分开。链接供定位，未存原始截图或完整网页。黑猫详情见 cases.json，视频见 video-index.json。",
+  "sources": [
+    {
+      "id": "AD",
+      "title": "中华人民共和国广告法",
+      "url": "https://www.samr.gov.cn/zw/zfxxgk/fdzdgknr/fgs/art/2023/art_5474cf75173c45d6a0379730fb4e8d97.html",
+      "limit": "第34、45、53条。审核与明知或应知时制止，部门处理告知与平台服务时限分开。",
+      "read": "PUBLIC_TEXT"
+    },
+    {
+      "id": "LAW",
+      "title": "互联网广告管理办法",
+      "url": "https://www.samr.gov.cn/zw/zfxxgk/fdzdgknr/fgs/art/2023/art_d93a579afd45413e8576e4623fab348f.html",
+      "limit": "第13至16、18、21条。查验、投放档案、监测、举报和下一级链接。执法调查可依法查阅相关资料。",
+      "read": "PUBLIC_TEXT"
+    },
+    {
+      "id": "AGUIDE",
+      "title": "广告法适用问题执法指南（一）",
+      "url": "https://www.samr.gov.cn/zw/zfxxgk/fdzdgknr/ggjgs/art/2026/art_75bdff5f79d047d287f795c205c78d3b.html",
+      "limit": "第三、四、六、八项。核对营销、委托和面向的受众，区分个人分享。",
+      "read": "PUBLIC_TEXT"
+    },
+    {
+      "id": "ID",
+      "title": "互联网广告可识别性执法指南",
+      "url": "https://www.samr.gov.cn/zw/zfxxgk/fdzdgknr/ggjgs/art/2024/art_89824524f2804c5594e95408fbdf8602.html",
+      "limit": "第三、五、八、十项。是否标识与是否广告分开，先区分平台角色。",
+      "read": "PUBLIC_TEXT"
+    },
+    {
+      "id": "CAC",
+      "title": "网络信息内容生态治理规定",
+      "url": "https://www.cac.gov.cn/2019-12/20/c_1578375159509309.htm",
+      "limit": "第14、16条。广告位与内容巡查、举报处置反馈。",
+      "read": "PUBLIC_TEXT"
+    },
+    {
+      "id": "ALG",
+      "title": "互联网信息服务算法推荐管理规定",
+      "url": "https://www.cac.gov.cn/2022-01/04/c_1642894606364259.htm",
+      "limit": "第22条。申诉、投诉及举报渠道，明确流程和反馈时限。",
+      "read": "PUBLIC_TEXT"
+    },
+    {
+      "id": "COMP",
+      "title": "市场监督管理投诉举报处理办法",
+      "url": "https://www.samr.gov.cn/zw/zfxxgk/fdzdgknr/fgs/art/2026/art_e4d03a20c0fd49769e408c7bf3791ff5.html",
+      "limit": "2026-04-15施行。第3、8、9、28、32、34至37条。消费争议、举报与处理权限。",
+      "read": "PUBLIC_TEXT"
+    },
+    {
+      "id": "NRTA",
+      "title": "微短剧发展管理办法",
+      "url": "https://www.nrta.gov.cn/art/2026/7/31/art_3525_73828.html",
+      "limit": "2026-09-01施行。第32、37、38、40条。区分微短剧内容和第三方软件广告。",
+      "read": "PUBLIC_TEXT"
+    },
+    {
+      "id": "REG26",
+      "title": "市场监管总局关于深化互联网广告生态治理工作的通知",
+      "url": "https://www.samr.gov.cn/ggjgs/tzgg/art/2026/art_cf9803c8f145496d99c5ac9b0ac0bc4b.html",
+      "limit": "第二项。平台投流、精准投放及广告审核规则和多种处置手段，属于工作部署。",
+      "read": "PUBLIC_TEXT"
+    },
+    {
+      "id": "REGAPP",
+      "title": "移动互联网应用程序信息服务管理规定",
+      "url": "https://www.cac.gov.cn/2022-06/14/c_1656821626455324.htm",
+      "limit": "第19、20条。分发平台核验与上架审核。",
+      "read": "PUBLIC_TEXT"
+    },
+    {
+      "id": "DY",
+      "title": "抖音常见问题",
+      "url": "https://www.douyin.com/help?tab=login_registration",
+      "limit": "举报记录路径、普通视频和账号类的时间说明。",
+      "read": "PUBLIC_TEXT"
+    },
+    {
+      "id": "DPDF",
+      "title": "抖音广告侵权指引",
+      "url": "https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_lmhz_upfbvk/ljhwZthlaukjlkulzlp/infringement_pc/%E5%B9%BF%E5%91%8A%E4%BE%B5%E6%9D%83%E4%B8%BE%E6%8A%A5%E6%8C%87%E5%BC%95.pdf",
+      "limit": "第一页长按举报。具体权利侵害分支仅供相应权利人或代理人。",
+      "read": "PUBLIC_TEXT"
+    },
+    {
+      "id": "AGENT",
+      "title": "巨量引擎代理商管理规范 V3.3",
+      "url": "https://www.oceanengine.com/insight/707",
+      "limit": "2022年1月历史版。第2、4.1.3、5.2、6及7.1节。合作伙伴审核、二跳与投后核实。",
+      "read": "PUBLIC_TEXT"
+    },
+    {
+      "id": "OCEAN",
+      "title": "巨量引擎停止与违规广告主合作公示第3期",
+      "url": "https://www.oceanengine.com/publicity/894",
+      "limit": "2023-06-30历史公示，不作为甜丸个案处置。",
+      "read": "PUBLIC_TEXT"
+    },
+    {
+      "id": "OPEN",
+      "title": "巨量引擎开户流程",
+      "url": "https://www.oceanengine.com/news/related/kaihu-liucheng",
+      "limit": "历史开户说明，未见个案过审材料。",
+      "read": "PUBLIC_TEXT"
+    },
+    {
+      "id": "P1",
+      "title": "穿山甲投诉举报入口",
+      "url": "https://www.csjplatform.com/supportcenter/5469",
+      "limit": "区分发现来源、对象、时间和证据。",
+      "read": "PUBLIC_TEXT"
+    },
+    {
+      "id": "P2",
+      "title": "穿山甲定向屏蔽说明",
+      "url": "https://www.csjplatform.com/supportcenter/27457",
+      "limit": "开发者端关键词及图片定位、视频转工单。常见问题第三项解释相似素材再现。",
+      "read": "PUBLIC_TEXT"
+    },
+    {
+      "id": "P3",
+      "title": "穿山甲屏蔽规则",
+      "url": "https://www.csjplatform.com/supportcenter/26308",
+      "limit": "开发者对广告展示体验与变现收入的权衡。",
+      "read": "PUBLIC_TEXT"
+    },
+    {
+      "id": "PF",
+      "title": "穿山甲财务结算",
+      "url": "https://www.csjplatform.com/supportcenter/28735",
+      "limit": "媒体收益与结算单。广告收益与语音房礼物收益是不同账目。",
+      "read": "PUBLIC_TEXT"
+    },
+    {
+      "id": "OCASE",
+      "title": "晋城市政府转载的攀枝花警方异案",
+      "url": "https://www.jcgov.gov.cn/dtxx/ztzl/2021nzt/FFDYWLZPJZGJXCY_43471/aqxzs_43477/202608/t20260811_2379891.shtml",
+      "limit": "信息流推广、另设工作室及分成的案例对照。对象并非甜丸。",
+      "read": "PUBLIC_TEXT"
+    },
+    {
+      "id": "MEDIA",
+      "title": "济南时报采访，舜网转载",
+      "url": "https://news.e23.cn/guonei/2026-03-15/2026031500015.html",
+      "limit": "2026-03-15，手机广告为受访者陈述。另有业内代理材料，不套用。",
+      "read": "PUBLIC_TEXT"
+    },
+    {
+      "id": "MI1",
+      "title": "小米商店·甜甜派对",
+      "url": "https://app.mi.com/details?id=com.qiyue.mimi",
+      "limit": "列宿迁齐悦网络科技有限公司，包名 com.qiyue.mimi。",
+      "read": "PUBLIC_TEXT"
+    },
+    {
+      "id": "MI2",
+      "title": "小米商店·甜丸",
+      "url": "https://app.mi.com/details?id=com.shihao.sweet",
+      "limit": "列源飞网络科技（广州）有限公司，包名 com.shihao.sweet。",
+      "read": "PUBLIC_TEXT"
+    },
+    {
+      "id": "MI3",
+      "title": "小米商店·初恋星球",
+      "url": "https://app.mi.com/details?id=com.chuangsheng.tianu",
+      "limit": "列宿迁创盛网络科技有限公司，包名 com.chuangsheng.tianu。",
+      "read": "PUBLIC_TEXT"
+    },
+    {
+      "id": "SO",
+      "title": "360应用·甜丸",
+      "url": "https://m.app.so.com/detail/index?id=4686211",
+      "limit": "列宿迁泽迈科技有限公司，不能代替广告主登记。",
+      "read": "PUBLIC_TEXT"
+    },
+    {
+      "id": "PLAY",
+      "title": "Google Play·94LIVES",
+      "url": "https://play.google.com/store/apps/details?hl=zh&id=com.ninetyfour.app",
+      "limit": "开发者栏显示 BRIGHT HUYU (HK) LIMITED。",
+      "read": "PUBLIC_TEXT"
+    },
+    {
+      "id": "APP94",
+      "title": "苹果商店·94LIVES",
+      "url": "https://apps.apple.com/cn/app/94lives/id6739838354",
+      "limit": "开发者及提供者分列，提供者为 BRIGHT HUYU (HK) LIMITED。",
+      "read": "PUBLIC_TEXT"
+    },
+    {
+      "id": "OC",
+      "title": "开户总则",
+      "url": "https://support.oceanengine.com/support/content/128059?spaceId=171",
+      "limit": "巨量广告规则中心，2026-01-14。主体、行业及特殊资质与入口、下载链接、落地页。",
+      "read": "INDEX_ONLY"
+    },
+    {
+      "id": "OE",
+      "title": "用户体验类风险规则",
+      "url": "https://support.oceanengine.com/support/content/137617?spaceId=171",
+      "limit": "巨量广告规则中心，2026-01-15。对人群、地域的夸大描述为核对点。",
+      "read": "INDEX_ONLY"
+    },
+    {
+      "id": "FEE",
+      "title": "巨量认证竞价策略与计费方式",
+      "url": "https://support.oceanengine.com/support/content/130526?spaceId=187",
+      "limit": "历史说明。按点击、千次展示等机制，不能反推个案投放金额。",
+      "read": "INDEX_ONLY"
+    },
+    {
+      "id": "KS",
+      "title": "快手磁力智投协议",
+      "url": "https://ad.e.kuaishou.com/user-agreement",
+      "limit": "附件五区分通过合作伙伴开拓和直接签约的广告主，未查到本案投放。",
+      "read": "INDEX_ONLY"
+    }
+  ]
+}
