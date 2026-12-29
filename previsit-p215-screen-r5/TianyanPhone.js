@@ -138,8 +138,22 @@ function scanScreen(input, secondPass) {
 }
 
 
+// Rejoin at most two lines only when they form an entire, known closure label.
+// Do not merge messages, arbitrary numbers, dates or table cells.
+function foldLabel(x){
+  if(typeof x!=="string"||x.length>32000)return "";
+  const label=/^消费者已自主确认完成,?原因为(?:终止继续投诉|投诉已得到解决)[。.]?$/;
+  const lines=x.normalize("NFKC").split(/\r?\n/),out=[];
+  for(let i=0;i<lines.length;i++){
+    const a=lines[i].replace(/[ \t]/g,""),b=(lines[i+1]||"").replace(/[ \t]/g,"");
+    if(a.startsWith("消费者已")&&b&&!label.test(a)&&label.test(a+b)){
+      out.push(a+b);i++;
+    }else out.push(lines[i]);
+  }
+  return out.join("\n");
+}
 function showLocal(t) {
-  const v=scanScreen(t);
+  const v=scanScreen(foldLabel(t));
   const has=f=>v.flags.indexOf(f)>=0;
   const money=x=>(x/100).toFixed(2).replace(/\.00$/,"")+"元";
   const units={ROSE:"玫瑰",DIAMOND:"钻石",YIN:"印币",MI:"米豆"};
