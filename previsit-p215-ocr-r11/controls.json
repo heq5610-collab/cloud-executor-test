@@ -1,0 +1,60 @@
+{
+  "lock": "e6cc92addb5482d7a6ac669814d696c42dcbe3e0",
+  "candidate": "c13e6b22cce9985b5601ce6c4fb01a73ef71e73c",
+  "cases": [
+    {
+      "source": "https://library.fudan.edu.cn/e8/ba/c42808a518330/page.htm",
+      "full": "A4纸黑白打印复印，0.15元/页"
+    },
+    {
+      "source": "https://lib.njit.edu.cn/index.php/service/4",
+      "full": "彩色A3打印/复印：2元/页"
+    },
+    {
+      "source": "https://library.suda.edu.cn/wxcdwgjhj/listm.htm",
+      "full": "扫描费： 0.30元/页，不加其他费用。"
+    }
+  ],
+  "results": [
+    {
+      "previous": "TERMS_CHECK",
+      "actual": "TERMS_CHECK",
+      "financeUnknown": true
+    },
+    {
+      "previous": "TERMS_CHECK",
+      "actual": "TERMS_CHECK",
+      "financeUnknown": true
+    },
+    {
+      "previous": "TERMS_CHECK",
+      "actual": "TERMS_CHECK",
+      "financeUnknown": true
+    }
+  ],
+  "scope": "3 snippets from public university search indexes, no bill or checkout. Both analysts agreed on all candidate codes. Earlier baseline is an exploratory comparison only.",
+  "secondary": "Post-disclosure engineering only. Replace 元/页 with 元/ LF 页 once per source. Order is R10.1 then R11.1.",
+  "interrupted": [
+    {
+      "test": 1,
+      "out": [
+        "NO_SIGNAL",
+        "TERMS_CHECK"
+      ]
+    },
+    {
+      "test": 2,
+      "out": [
+        "NO_SIGNAL",
+        "TERMS_CHECK"
+      ]
+    },
+    {
+      "test": 3,
+      "out": [
+        "NO_SIGNAL",
+        "TERMS_CHECK"
+      ]
+    }
+  ]
+}
