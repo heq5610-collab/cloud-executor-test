@@ -1,0 +1,140 @@
+[
+  {
+    "id": "P4",
+    "w": 760,
+    "h": 760,
+    "legacy": {
+      "full": [
+        {
+          "candidate": "100.00",
+          "x": 389,
+          "y": 535,
+          "kind": "ink"
+        }
+      ],
+      "bands": {
+        "top": [],
+        "center": [
+          {
+            "candidate": "100.00",
+            "x": 389,
+            "y": 535,
+            "kind": "ink"
+          }
+        ],
+        "bottom": [
+          {
+            "candidate": "100.00",
+            "x": 389,
+            "y": 535,
+            "kind": "ink"
+          }
+        ],
+        "fineTop": [],
+        "fineMid": []
+      }
+    },
+    "candidate": {
+      "full": [
+        {
+          "candidate": "144.00",
+          "x": 389,
+          "y": 535,
+          "kind": "ink"
+        }
+      ],
+      "bands": {
+        "top": [],
+        "center": [
+          {
+            "candidate": "144.00",
+            "x": 389,
+            "y": 535,
+            "kind": "ink"
+          }
+        ],
+        "bottom": [
+          {
+            "candidate": "144.00",
+            "x": 389,
+            "y": 535,
+            "kind": "ink"
+          }
+        ],
+        "fineTop": [],
+        "fineMid": []
+      }
+    }
+  },
+  {
+    "id": "P5",
+    "w": 485,
+    "h": 1000,
+    "legacy": {
+      "full": [
+        {
+          "candidate": "6050.00",
+          "x": 239,
+          "y": 374,
+          "kind": "ink"
+        }
+      ],
+      "bands": {
+        "top": [
+          {
+            "candidate": "6050.00",
+            "x": 239,
+            "y": 374,
+            "kind": "ink"
+          }
+        ],
+        "center": [
+          {
+            "candidate": "6050.00",
+            "x": 239,
+            "y": 374,
+            "kind": "ink"
+          }
+        ],
+        "bottom": [],
+        "fineTop": [],
+        "fineMid": []
+      }
+    },
+    "candidate": {
+      "full": [],
+      "bands": {
+        "top": [],
+        "center": [],
+        "bottom": [],
+        "fineTop": [],
+        "fineMid": []
+      }
+    }
+  },
+  {
+    "id": "P6",
+    "w": 760,
+    "h": 760,
+    "legacy": {
+      "full": [],
+      "bands": {
+        "top": [],
+        "center": [],
+        "bottom": [],
+        "fineTop": [],
+        "fineMid": []
+      }
+    },
+    "candidate": {
+      "full": [],
+      "bands": {
+        "top": [],
+        "center": [],
+        "bottom": [],
+        "fineTop": [],
+        "fineMid": []
+      }
+    }
+  }
+]
