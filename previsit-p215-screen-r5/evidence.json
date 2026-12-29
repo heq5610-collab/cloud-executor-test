@@ -1,0 +1,28 @@
+{
+  "date": "2026-12-29",
+  "deltaScope": "15 targeted third-party searches reported by independent reviewer; focused primary and complaint source checks by maintainer. No target access, no payments, no account registration, no new legal determination. Re-encountered leads not counted as new.",
+  "facts": [
+    {
+      "role": "third party storefront listing, already known",
+      "url": "https://apps.apple.com/cn/app/甜甜派对-连麦聊天交友平台/id1473106230?platform=tv",
+      "details": "Visible six in-app offers denominated in 印币, including 4.2 for CNY 6 and 362.6 for CNY 518. Version notes mention gifting. Cannot assume equivalence to 米豆 or infer commission from the retail ratio. The storefront does not establish the target order merchant."
+    },
+    {
+      "role": "prior complaint, consumer claim",
+      "url": "https://tousu.sina.cn/complaint/view/17396992257?sld=89e8953034ef94a40bc0cfeea767e6e2",
+      "details": "The account of operating entity and requested refund counterparty differ. Claimed amount 487 CNY by WeChat. Posting date precedes claimed end date. The platform's initial unmatched merchant and later brand assignment are handling states. No direct receipt. Exclude from recent window."
+    }
+  ],
+  "newVerifiedMerchantDocuments": 0,
+  "newVerifiedSettlementSchedules": 0,
+  "newRefundReceipts": 0,
+  "unknown": [
+    "actual merchant",
+    "beneficiary",
+    "monthly settlement",
+    "agency or guild",
+    "commission rate",
+    "complete corpus of 104 and membership of the five completions",
+    "target-specific regulatory outcome"
+  ]
+}
