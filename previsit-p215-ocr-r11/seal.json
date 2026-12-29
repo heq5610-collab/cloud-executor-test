@@ -1,0 +1,32 @@
+{
+  "name": "天眼·反诈 V0.3 P21.5 R11.3",
+  "date": "2026-12-29",
+  "repo": "heq5610-collab/cloud-executor-test",
+  "base": "b178fa476da712f7d584fb20ba023597fc233b3b",
+  "prev": "previsit-p215-mobile-r10/",
+  "home": "previsit-p215-ocr-r11/",
+  "branch": "research/previsit-p215-ocr-r11-b178fa47-20261229",
+  "status": "PARTIAL_SEALED",
+  "contentCommit": "92174861ca081eb262ed705a960e4b9c37eccf0b",
+  "entry": "Phone11_3.js",
+  "ios": "VisionCompare11_3.swift",
+  "guide": "RESUME.md",
+  "scope": "Raw UTF-8 files except seal.json. No images or private OCR. No device runtime, actual paired pixel results, confirmed payment merchant or commission evidence.",
+  "sha256": {
+    "Phone11.js": "983426fb7b37bacfa59ff537de9848bc9b0ffd835eab8d44a23c9a08423cd3f9",
+    "Phone11_1.js": "fd4bce4818cf0a95ca975c600a4f0d7e38fcfaec3347d9cdea09b953aadb2d90",
+    "Phone11_2.js": "de9d02eda0211e959278cadc6b215a1cdfedbe76b46a7ee72033fc26cf3b2ff3",
+    "Phone11_3.js": "6b36f98ca3b80ea195bd8e93df03f02d0b54263a882dba09f443b3f5780f1273",
+    "REPORT.md": "1f032c58d439ee70df313d7e257463e11ce5d75006a375ace315be066d90ccc4",
+    "RESUME.md": "b2ba201a1fe1276255e7a0d0aa136cae194761d31b2ba941db8156743d4952b8",
+    "VisionCompare11.swift": "47c496ef99535a148440cc27536271da9b8d87cf622d4c941a69be0561ad80d3",
+    "VisionCompare11_3.swift": "e33c319e6feda66ee298e71d795f8f1e94eaa7f52b79e2936530b59453391988",
+    "audit.json": "65677906919bdece7c49cf554a62993c0389d9d320ff282d2fbe8966b32f18f1",
+    "boundary-lock.json": "5252407cb670e811750ac8a2672b46dd3fc733abb64310c576fc3b0a1be16e10",
+    "boundary.json": "7fe7df6605d8f86444f63cb06495616ce70b6dff94e11cbb9d322aefa1e72193",
+    "controls-lock.json": "d16bc7944d830411479b5c254203614efc044dbf0c6ae3ebfd9efd31e945f463",
+    "controls.json": "d69c5ab77113060ffcda4a3c79b2f653e1a190400334310ee109b791e2c580dc",
+    "evidence.json": "4927f1fdfa9d71c6340767e4f7189a59705c0514e2ed3a4d171a9a1b9f3fd862",
+    "verify.cjs": "f040e7c303dc5d3e4d2e7c721a2b14d590336bdcfa5602f51f969a9040443d78"
+  }
+}
