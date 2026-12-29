@@ -1,0 +1,94 @@
+{
+  "asOf": "2026-12-29 Asia/Shanghai",
+  "method": "仅检索应用商店、新闻、公共机构及投诉公开资料，不跟随被调查平台链接。未查阅隐藏附件，没做交易。",
+  "sources": [
+    {
+      "id": "S360",
+      "url": "https://m.app.so.com/detail/index?id=4686211",
+      "type": "商店列示",
+      "listed": "宿迁泽迈科技有限公司",
+      "version": "3.0.2",
+      "listingDate": "2026-11-30",
+      "asset": "https://p0.qhimg.com/t11a4d74fff04835176e1da9717.png",
+      "observation": "第二张宣传图同屏出现小月老、加玩伴、组CP、首充奖励及送礼效果。上架信息无法核实审核细节。"
+    },
+    {
+      "id": "SMI",
+      "url": "https://app.mi.com/details?id=com.shihao.sweet",
+      "type": "商店列示",
+      "listed": "源飞网络科技（广州）有限公司",
+      "app": "com.shihao.sweet",
+      "version": "3.0.1",
+      "listingDate": "2026-11-20",
+      "asset": "https://file.market.xiaomi.com/thumbnail/jpeg/l395/AppStore/081f6b96d712a47e6ae31f556fa70ff5c927d2576",
+      "observation": "读取时显示维护中。版式与360同一套宣传素材，分辨率不同。两个商店均列出同一隐私政策主机，未访问该主机。"
+    },
+    {
+      "id": "HM487",
+      "url": "https://tousu.sina.com.cn/complaint/view/17396992257?sld=89e8953034ef94a40bc0cfeea767e6e2",
+      "type": "历史公开投诉，单号去重",
+      "filed": "2026-05-08",
+      "claimedChannel": "微信",
+      "claimedYuan": 487,
+      "observation": "消费者自述中的运营方为宿迁时讯网络科技有限公司，退款请求指向源飞网络科技（广州）有限公司。5月8日商家匹配未成功，5月9日分配甜丸APP。回读显示处理中。发帖日期早于正文所提区间末日，交易时序待凭证核实。补充发言未另计。",
+      "merchant": "UNKNOWN",
+      "refundCredit": "UNKNOWN",
+      "incrementRecent": 0
+    },
+    {
+      "id": "MEDIA",
+      "url": "https://news.e23.cn/guonei/2026-03-15/2026031500015.html",
+      "type": "既有三月报道的转载，仅复核归属",
+      "observation": "报道中甜丸个案涉及月老引导升级礼物。行业代理部分不具备甜丸产品、相应期间、结算主体及结算单的逐项对应，不提取比例。未新增个案。"
+    },
+    {
+      "id": "QY",
+      "type": "既有线索",
+      "url": "../previsit-p215-ocr-r11/evidence.json",
+      "observation": "宿迁齐悦网络科技有限公司只保留为先前投诉线索，未确认账单商户。"
+    },
+    {
+      "id": "CL",
+      "type": "前序用户材料判读边界",
+      "observation": "已完成是流程状态。消费者自述已解决、终止投诉、商家表态与款项到账分别记录。既有截图中既有自述解决，也有终止后评价未解决。无可匹配退款入账材料。旧日期样本与滚动30天页面不可混用，本轮不增加104或5的分子。"
+    },
+    {
+      "id": "BJ",
+      "type": "公开票务流程，仅正常服务界面对照",
+      "url": "https://www.beijing.gov.cn/fuwu/bmfw/bmjy/202401/t20240111_3533046.html",
+      "assets": {
+        "G10": "https://www.beijing.gov.cn/fuwu/bmfw/bmjy/202401/W020260520555799886273.png",
+        "G11": "https://www.beijing.gov.cn/fuwu/bmfw/bmjy/202401/W020260520555799975519.png"
+      }
+    },
+    {
+      "id": "MTR",
+      "type": "公开票务流程，仅正常服务界面对照",
+      "url": "https://www.mtr.com.hk/mtrmobile/ch/transport/monthlypass/purchase-airport-express-ticket-or-tourist-ticket/",
+      "assetBase": "https://www.mtr.com.hk/mtrmobile/lib/images/transport/monthly-pass/purchase-airport-express-ticket-or-tourist-ticket/",
+      "assets": {
+        "M": "img-screen-03.jpg",
+        "X23": "img-screen-05.jpg",
+        "N": "img-screen-06.jpg"
+      },
+      "excluded": "X22 第四步图未成功读取，未参加测试。"
+    }
+  ],
+  "limits": {
+    "merchant": "UNKNOWN",
+    "payment": "UNKNOWN",
+    "refundCredit": "UNKNOWN",
+    "isFirstPayment": "UNKNOWN",
+    "paymentAgency": "UNKNOWN",
+    "settlementBeneficiary": "UNKNOWN",
+    "commission": {
+      "matchmaker": "UNKNOWN",
+      "host": "UNKNOWN",
+      "guild": "UNKNOWN"
+    },
+    "companyChange": "UNKNOWN",
+    "disciplinaryAction": "UNKNOWN",
+    "dedup": "同一宣传创意只计一次。投诉对象、被要求退款的人、应用开发者、支付渠道和订单商户分别归档。",
+    "needed": "仅凭已有脱敏同笔订单和账单的商户全称、商品、时间和金额交叉核对商户。结算归属需对应合同及结算单，提成还要核对收益基数、期间、角色、冲退规则和到账记录。无需试付。"
+  }
+}
