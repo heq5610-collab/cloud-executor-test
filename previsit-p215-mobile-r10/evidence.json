@@ -1,0 +1,22 @@
+{
+  "date": "2026-12-29",
+  "sampleFrame": "仅历史增量。与 R6 至 R9 evidence.json 按公开编号比对，四份中未见同号。未声称全项目历史首次。不得加入12月底30日截图的104起，也不纳入已完成5件。",
+  "record": {
+    "id": "17396750519",
+    "source": "https://tousu.sina.cn/complaint/view/17396750519?sld=8448b2178cbb8b43fa062594043f28d2",
+    "posted": "2026-05-03",
+    "status": "处理中",
+    "claimedCNY": 66,
+    "observed": "标题列宿迁齐悦网络科技有限公司，黑猫指派甜丸APP。投诉人称消费后失联，自述有充值订单和截图。",
+    "limit": "公开可读正文未给出可验证商户全称、有效订单与到账记录。标题和投诉指派不能代替支付账单。",
+    "receiptVerified": false,
+    "merchant": null,
+    "settledFen": null,
+    "refundCreditedFen": null,
+    "commission": null
+  },
+  "unlinked": "支付宝相关检索摘要未能匹配单案和凭证，不计入样本，不作归因。",
+  "sourceScope": "黑猫公开详情、政府和司法公开信息、新闻报道。本轮未取得针对本案的分账结算、月老或主播及公会提成、退款入账或行政处理文书。未访问目标官网、隐私政策主机或下载隐藏附件。",
+  "prior": "../previsit-p215-vision-r9/evidence.json",
+  "refundPolicy": "投诉终止、主观解决、商户承诺、退款发起、退款到账分别记录。没有凭证时到账未知。"
+}
