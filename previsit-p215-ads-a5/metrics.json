@@ -1,0 +1,114 @@
+{
+  "frozen": [
+    {
+      "view": "full",
+      "model": "a4",
+      "gold": 5,
+      "candidates": 4,
+      "position": 4,
+      "exact": 4,
+      "spurious": 0,
+      "missIndexes": [
+        3
+      ],
+      "withRole": 0,
+      "unknown": 4
+    },
+    {
+      "view": "full",
+      "model": "a5",
+      "gold": 5,
+      "candidates": 4,
+      "position": 4,
+      "exact": 4,
+      "spurious": 0,
+      "missIndexes": [
+        3
+      ],
+      "withRole": 0,
+      "unknown": 4
+    },
+    {
+      "view": "union",
+      "model": "a4",
+      "gold": 5,
+      "candidates": 4,
+      "position": 4,
+      "exact": 4,
+      "spurious": 0,
+      "missIndexes": [
+        3
+      ],
+      "withRole": 0,
+      "unknown": 4
+    },
+    {
+      "view": "union",
+      "model": "a5",
+      "gold": 5,
+      "candidates": 4,
+      "position": 4,
+      "exact": 4,
+      "spurious": 0,
+      "missIndexes": [
+        3
+      ],
+      "withRole": 0,
+      "unknown": 4
+    }
+  ],
+  "posthocW4": [
+    {
+      "view": "full",
+      "model": "a4",
+      "gold": 2,
+      "candidates": 1,
+      "position": 1,
+      "exact": 1,
+      "spurious": 0,
+      "missIndexes": [
+        0
+      ],
+      "withRole": 0,
+      "unknown": 1
+    },
+    {
+      "view": "full",
+      "model": "a5",
+      "gold": 2,
+      "candidates": 2,
+      "position": 2,
+      "exact": 2,
+      "spurious": 0,
+      "missIndexes": [],
+      "withRole": 0,
+      "unknown": 2
+    },
+    {
+      "view": "union",
+      "model": "a4",
+      "gold": 2,
+      "candidates": 1,
+      "position": 1,
+      "exact": 1,
+      "spurious": 0,
+      "missIndexes": [
+        0
+      ],
+      "withRole": 0,
+      "unknown": 1
+    },
+    {
+      "view": "union",
+      "model": "a5",
+      "gold": 2,
+      "candidates": 2,
+      "position": 2,
+      "exact": 2,
+      "spurious": 0,
+      "missIndexes": [],
+      "withRole": 0,
+      "unknown": 2
+    }
+  ]
+}
