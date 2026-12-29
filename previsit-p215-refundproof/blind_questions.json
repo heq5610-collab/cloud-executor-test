@@ -1,0 +1,147 @@
+{
+  "q": [
+    {
+      "id": "R7VQ",
+      "events": [
+        {
+          "role": "platform_status",
+          "text": "12月6日已完成，完成原因：投诉已得到解决"
+        },
+        {
+          "role": "consumer",
+          "text": "我确实收到退款了，钱已经到账，不过没留支付凭证。"
+        }
+      ]
+    },
+    {
+      "id": "K2LM",
+      "events": [
+        {
+          "role": "platform_status",
+          "text": "11月30日已完成，完成原因：终止继续投诉"
+        },
+        {
+          "role": "consumer",
+          "text": "给一星，问题没有得到解决，退款也没有到账。"
+        }
+      ]
+    },
+    {
+      "id": "W8CA",
+      "events": [
+        {
+          "role": "platform_status",
+          "text": "12月10日已完成，完成原因：双方自行协商后终止继续投诉"
+        },
+        {
+          "role": "payment_receipt",
+          "text": "退款成功，原支付订单对应退款250元人民币，实际到账",
+          "orderMatched": true,
+          "verified": true
+        }
+      ]
+    },
+    {
+      "id": "J4NP",
+      "events": [
+        {
+          "role": "platform_status",
+          "text": "12月29日仍在处理中"
+        },
+        {
+          "role": "merchant",
+          "text": "承诺12月30日退款500元，目前未展示退款凭证。"
+        }
+      ]
+    },
+    {
+      "id": "H3XS",
+      "events": [
+        {
+          "role": "platform_status",
+          "text": "12月1日已完成，原因：重复投诉、后台合并"
+        },
+        {
+          "role": "civil_order",
+          "text": "民事调解书约定应退700元，尚无履行证据。",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "id": "A6RT",
+      "events": [
+        {
+          "role": "platform_status",
+          "text": "12月4日已完成，完成原因：终止继续投诉"
+        },
+        {
+          "role": "consumer",
+          "text": "原支付消费2605元，补充材料中也有这笔消费记录。"
+        }
+      ]
+    },
+    {
+      "id": "N9DW",
+      "events": [
+        {
+          "role": "platform_status",
+          "text": "12月12日已完成，完成原因：投诉已得到解决"
+        },
+        {
+          "role": "payment_receipt",
+          "text": "退款成功900元人民币，但属于另一原支付订单。",
+          "verified": true,
+          "orderMatched": false
+        }
+      ]
+    },
+    {
+      "id": "B5QE",
+      "events": [
+        {
+          "role": "platform_status",
+          "text": "12月29日已完成，完成原因：投诉人撤回投诉"
+        },
+        {
+          "role": "consumer",
+          "text": "我没有收到退款。"
+        }
+      ]
+    },
+    {
+      "id": "M2YK",
+      "events": [
+        {
+          "role": "platform_status",
+          "text": "12月6日已完成，完成原因被遮挡"
+        },
+        {
+          "role": "merchant",
+          "text": "我们已经处理完并退款了。"
+        },
+        {
+          "role": "consumer",
+          "text": "评价五分。"
+        }
+      ]
+    },
+    {
+      "id": "P4ZU",
+      "events": [
+        {
+          "role": "platform_status",
+          "text": "11月29日页面显示已完成，结案原因不可辨"
+        },
+        {
+          "role": "payment_receipt",
+          "text": "原支付订单支付成功1654元人民币；这是消费支付交易，不是退款凭证。",
+          "verified": true,
+          "orderMatched": true
+        }
+      ]
+    }
+  ],
+  "questionSHA256": "99a2d118f504547131781bc76f77e95cd49acd4752c3f98ab3d65ff01c59cb16",
+  "answerCommitment": "f68a2946c180707a74f811203a4fb4841beabbce04565d3fe0e35bfc61fb5049"
+}
