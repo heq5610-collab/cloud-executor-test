@@ -1,0 +1,35 @@
+{
+  "stage": "P21.5-ACQUISITION",
+  "base_commit": "83d858f156e249b96b36e4a318c22a87f538d94d",
+  "preseal_commit": "4e75b444977e2e57ce21a831dd7075a729afda1f",
+  "files": [
+    {
+      "path": "previsit-p215-acquisition/evidence.json",
+      "bytes": 5541,
+      "sha256": "efcd7fc3c892693e7769835c4717793783f8dcd82d858791c776baf45d82296e",
+      "git_blob": "12ef7a33e0209f99546e8a941f886cde3af156fe"
+    },
+    {
+      "path": "previsit-p215-acquisition/role_gate.cjs",
+      "bytes": 1985,
+      "sha256": "3af05084ff3afe6e904f2855bc99c36259bf89383ef27de147aab3c3005ed200",
+      "git_blob": "397b88709086e95d6d2d1bb882de12cea55a62e3"
+    },
+    {
+      "path": "previsit-p215-acquisition/audit.json",
+      "bytes": 1129,
+      "sha256": "3f3118ca1789c8aeab3970fad49973a3a77706d00abc1d72d3abf5c11d1f1971",
+      "git_blob": "cdb51153b239b8aaaf7bea5ef48ae58fc0f9dbc0"
+    },
+    {
+      "path": "previsit-p215-acquisition/REPORT.md",
+      "bytes": 1851,
+      "sha256": "bb804235414f585b7eb676f5c252cdbd33bfe5025d6b01e5a33865c6ab45cd27",
+      "git_blob": "8271737e8dc4eedaa8a6256bf7c9c7d05ab92f38"
+    }
+  ],
+  "status": "PARTIAL_SEALED_ACQUISITION",
+  "mother": "unchanged",
+  "private_media_uploaded": false,
+  "model_promotion": "NO"
+}
