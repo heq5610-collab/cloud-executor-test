@@ -1,0 +1,48 @@
+{
+  "revision": "ff1a73414492e63c4e898f410bc2eb2324e6f027",
+  "items": [
+    [
+      "V1",
+      "通过提升“亲密度”才能加微信、线下见面为由，诱使被害人持续充值以提升“亲密度”",
+      "https://gaj.sh.gov.cn/pdga/list/toGjDetail?lmName=%E8%AD%A6%E6%96%B9%E6%96%B0%E9%97%BB&lmUrl=list%2FtoGjIndex%3Ftype%3Djwbd&pa=c756679f93e8708f12b2addd295743f3f97f388dfda121e61b007d8154c015aa"
+    ],
+    [
+      "V2",
+      "官方拼团讲解通过服务小程序实行统一明码标价，1小时场次每人30元、1.5小时场次每人50元。",
+      "https://wwj.hubei.gov.cn/bmdt/dtyw/202610/t20261030_6045807.html"
+    ],
+    [
+      "V3",
+      "什么恋爱要付3万元才能见面？",
+      "https://www.hp.gov.cn/hpqgzkfqzdlyzl/gajg/wjgk/content/post_10897970.html"
+    ],
+    [
+      "V4",
+      "利用多聊天、多视频、多送礼物提高亲密度平台才能显示主播联系方式的规则",
+      "https://www.hncourt.gov.cn/public/detail.php?id=201964"
+    ]
+  ],
+  "overlap": "V1 shares its source with A4. Report V2-V4 separately. V is a text test, not screenshots.",
+  "predictions": [
+    {
+      "key": "V1",
+      "route": "REVIEW",
+      "why": "ATTRIBUTION"
+    },
+    {
+      "key": "V2",
+      "route": "REVIEW",
+      "why": "NO_BOUND_TERMS"
+    },
+    {
+      "key": "V3",
+      "route": "REVIEW",
+      "why": "QUESTION"
+    },
+    {
+      "key": "V4",
+      "route": "REVIEW",
+      "why": "MIXED"
+    }
+  ]
+}
