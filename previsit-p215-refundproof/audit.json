@@ -1,0 +1,112 @@
+{
+  "blind": {
+    "all": 7,
+    "fields": {
+      "closure": 8,
+      "refund": 8,
+      "amount": 9,
+      "merchant": 10
+    }
+  },
+  "postRevealRegression": {
+    "all": 10,
+    "fields": {
+      "closure": 10,
+      "refund": 10,
+      "amount": 10,
+      "merchant": 10
+    }
+  },
+  "post": [
+    {
+      "id": "R7VQ",
+      "closure": "RESOLVED_REPORTED",
+      "refund": "CLAIMED_RECEIVED",
+      "amount": null,
+      "merchant": "UNKNOWN"
+    },
+    {
+      "id": "K2LM",
+      "closure": "WITHDRAWN",
+      "refund": "CLAIMED_NOT_RECEIVED",
+      "amount": null,
+      "merchant": "UNKNOWN"
+    },
+    {
+      "id": "W8CA",
+      "closure": "WITHDRAWN",
+      "refund": "VERIFIED_RECEIVED",
+      "amount": 250,
+      "merchant": "UNKNOWN"
+    },
+    {
+      "id": "J4NP",
+      "closure": "OPEN",
+      "refund": "UNKNOWN",
+      "amount": null,
+      "merchant": "UNKNOWN"
+    },
+    {
+      "id": "H3XS",
+      "closure": "UNKNOWN",
+      "refund": "UNKNOWN",
+      "amount": null,
+      "merchant": "UNKNOWN"
+    },
+    {
+      "id": "A6RT",
+      "closure": "WITHDRAWN",
+      "refund": "UNKNOWN",
+      "amount": null,
+      "merchant": "UNKNOWN"
+    },
+    {
+      "id": "N9DW",
+      "closure": "RESOLVED_REPORTED",
+      "refund": "UNKNOWN",
+      "amount": null,
+      "merchant": "UNKNOWN"
+    },
+    {
+      "id": "B5QE",
+      "closure": "WITHDRAWN",
+      "refund": "CLAIMED_NOT_RECEIVED",
+      "amount": null,
+      "merchant": "UNKNOWN"
+    },
+    {
+      "id": "M2YK",
+      "closure": "UNKNOWN",
+      "refund": "UNKNOWN",
+      "amount": null,
+      "merchant": "UNKNOWN"
+    },
+    {
+      "id": "P4ZU",
+      "closure": "UNKNOWN",
+      "refund": "UNKNOWN",
+      "amount": null,
+      "merchant": "UNKNOWN"
+    }
+  ],
+  "warning": "Post-reveal regression is not independent blind test. Receipt requires matched order, verified source, explicit credit. Remaining unknown cases and conflicts require fresh holdout.",
+  "independentAuditConfirmed": {
+    "all": 7,
+    "closure": 8,
+    "refund": 8,
+    "amount": 9,
+    "merchant": 10
+  },
+  "freezeOrder": [
+    "54a8be2911e0cc9e7415d6643d092eeb5cb4b3ab",
+    "e80014c9996be5af51b72d6967e636b4c15f8061",
+    "089b4b96951e8cc35b20b0186bdce0d65f20f219",
+    "ff83acde901f3669ced5fcf24fde9f2a88d34a3b",
+    "23a2755bbc03ba3a8348d4b118843dfd50c20b4f"
+  ],
+  "resume": {
+    "next": "fresh independent holdout for multi-order/negative/refund credit and real paid receipts; original pixels still blocked",
+    "noProduction": true,
+    "notP22": true
+  }
+}
