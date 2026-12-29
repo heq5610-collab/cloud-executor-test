@@ -1,0 +1,30 @@
+{
+  "predictions": "1c46038bcd3dc6f6b5c2eb41f69daba0967abecd",
+  "predictionSha256": "f18d3cc218b06b68040b0f7379d5f332721d496be6c103b38228a16e90d10d6a",
+  "answer": {
+    "salt": "b894f77ab4c927acc380de258cda71f0422808a4f26176d534c01e6e",
+    "answers": [
+      "PAUSE",
+      "TERMS",
+      "REVIEW",
+      "PAUSE"
+    ]
+  },
+  "verified": true,
+  "correct": [
+    false,
+    true,
+    true,
+    false
+  ],
+  "score": 2,
+  "total": 4,
+  "root_index_only": [
+    "U3"
+  ],
+  "excludeU3": [
+    1,
+    3
+  ],
+  "independentRecount": "verified by label author against same pinned files"
+}
