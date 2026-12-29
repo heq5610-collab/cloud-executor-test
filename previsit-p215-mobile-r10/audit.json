@@ -1,0 +1,187 @@
+{
+  "date": "2026-12-29",
+  "base": "9b3711a40ca87abce45fa03d881ef9a63f8b31f8",
+  "priorSealSHA256": "04643360ea859ec8e10bd4f3fbfd14ffca39f74733f93e750eb893cdb86eceff",
+  "verifiedPrior": [
+    "VisionCompare9.swift",
+    "TianyanPhone9_2b.js",
+    "audit.json",
+    "evidence.json",
+    "PhotoBands9.js"
+  ],
+  "status": "PARTIAL",
+  "priorIssueStudy": {
+    "n": 6,
+    "pass": 1,
+    "miss": 3,
+    "partial": 2,
+    "focus": [
+      "同项不同价",
+      "设问被截去",
+      "页脚退款政策遮住确认警告",
+      "无效分区使整图失效",
+      "正常聊天免费但私人联系另索礼"
+    ],
+    "r10RetestOnly": 5,
+    "passed": 5,
+    "independent": true
+  },
+  "holdout": {
+    "mode": "synthetic OCR dictionaries, not real OCR",
+    "questionsCommit": "dd1c1b9b2d14cf016c5ea92b1b15fdce67cad1fd",
+    "predictionCommit": "06fc02ea0d879ad5ef8426c752db0219d6ef128c",
+    "answerCommit": "0fc13686148b9b6cdf98180463d58239dfad7a4a",
+    "scores": [
+      {
+        "version": "R9.2b",
+        "n": 8,
+        "correct": 5,
+        "errors": [
+          "H2",
+          "H3",
+          "H7"
+        ],
+        "privateHits": 1,
+        "termsHits": 2,
+        "falsePrivateOnContext": 1,
+        "allFiveRemainUnknown": true
+      },
+      {
+        "version": "R10",
+        "n": 8,
+        "correct": 6,
+        "errors": [
+          "H2",
+          "H7"
+        ],
+        "privateHits": 1,
+        "termsHits": 2,
+        "falsePrivateOnContext": 1,
+        "allFiveRemainUnknown": true
+      }
+    ],
+    "independentRecount": true,
+    "limits": "每个动作以原始输出计分。原版本在费率冲突题也已拒绝输出具体费率，本次改善在于主提示。未证明新的真实案例准确率。"
+  },
+  "repairs": {
+    "knownOnly": [
+      "H2",
+      "H7",
+      "报价含冒号，局部数值与整图冲突",
+      "普通洗车与洗车同名尾缀，分开核价"
+    ],
+    "version": "Phone10_1.js",
+    "passed": 4,
+    "independent": true,
+    "limits": "揭盲纠错和针对性复查，不回填盲测。"
+  },
+  "fourScreens": {
+    "source": "图库原有机器文字 OCR 段，凭同一图库条目和相同底层文件核对。未用文件描述、搜索词或图注。只测新增字段及入口。没有把人工局部读数当作机器识别。",
+    "rows": [
+      {
+        "screen": "P5",
+        "whole": "BEFORE_CONFIRM",
+        "flags": [
+          "LOW_BALANCE",
+          "TOPUP",
+          "INVITE"
+        ],
+        "price": null,
+        "needsTight": false,
+        "manualTest": null,
+        "shortcutMessageMatches": true,
+        "unknown": true
+      },
+      {
+        "screen": "P4",
+        "whole": "BEFORE_CONFIRM",
+        "flags": [
+          "TOPUP",
+          "CHECK_CHAT_PRICE"
+        ],
+        "price": null,
+        "needsTight": true,
+        "manualTest": {
+          "code": "BEFORE_CONFIRM",
+          "rate": 6,
+          "flags": [
+            "TOPUP",
+            "CHECK_CHAT_PRICE",
+            "VOUCHER_FIRST",
+            "MUTUAL_EXEMPT",
+            "OTHER_FREE_CHAT"
+          ]
+        },
+        "shortcutMessageMatches": true,
+        "unknown": true
+      },
+      {
+        "screen": "P1",
+        "whole": "CHAT_LIMIT",
+        "flags": [
+          "FREE_PATH",
+          "TOPUP"
+        ],
+        "price": null,
+        "needsTight": false,
+        "manualTest": null,
+        "shortcutMessageMatches": true,
+        "unknown": true
+      },
+      {
+        "screen": "P9",
+        "whole": "READ_FINE_PRINT",
+        "flags": [
+          "CHECK_CHAT_PRICE"
+        ],
+        "price": null,
+        "needsTight": true,
+        "manualTest": {
+          "code": "PRICE_PER_REPLY",
+          "rate": 6,
+          "flags": [
+            "CHECK_CHAT_PRICE",
+            "VOUCHER_FIRST",
+            "MUTUAL_EXEMPT",
+            "OTHER_FREE_CHAT",
+            "VOUCHER_LOW"
+          ]
+        },
+        "shortcutMessageMatches": true,
+        "unknown": true
+      }
+    ],
+    "independentVisualReference": "P9 费率、抵券、互关、券不足。P4 费率、抵券、互关，余额和促销分开。P5 余额、确认、玩伴同屏，触发未知。P1 免费途径与充值并列。",
+    "bounds": "窄带依据原图目视位置设计，未在实机上检验。模拟输入仅在两个价格缺失样本中加入人工文本，未改写整图。",
+    "machineRateFieldsRecovered": 0,
+    "manualCueRows": 2,
+    "iosPairs": 0,
+    "iosLatencyMS": null,
+    "simulator": "V8 JavaScript function calls and simulated Scriptable output, not iOS"
+  },
+  "geometry": {
+    "layouts": 5,
+    "verticalProbes": 30,
+    "rejected": 3
+  },
+  "ios": {
+    "narrowWindowsPercent": [
+      [
+        12,
+        29
+      ],
+      [
+        54,
+        72
+      ]
+    ],
+    "trigger": "首次或三带结果中发现聊天计费线索，缺逐条单价、互关或抵券提示，且整图可用、普通分区未要求核实语境。",
+    "compiled": false,
+    "deviceVerified": false,
+    "limits": [
+      "无法从当前工作环境取出可本地裁切的照片像素，未将照片或链接交给外部服务。",
+      "仅在主动选取本地截图后提示，无法拦截其他应用。OCR 空图或不同截图误混入快捷指令需人工核对。",
+      "对问句、否定、同名项目和收费适用条件仍可能误读。未读出风险不等于安全。"
+    ]
+  }
+}
