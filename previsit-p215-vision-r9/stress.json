@@ -1,0 +1,152 @@
+{
+  "method": "R9.2b offline JS development stress check. The eleven existing whole-image text views were split on ASCII/full-width semicolons. Compare each single fragment and once with each fragment removed, joined by ASCII semicolon and space. Blank input counts as invalid. Not pixel crops, actual OCR timing, independent cases or accuracy. Original is the matching full machine reading before adding human cues.",
+  "summary": "91 omissions, 85 unchanged actions. 39 omissions on four confirmation screens, 38 retained. P5 weakened to invitation check once. P4 never retains the prompt as an isolated fragment. Keep full and region evidence together, never join unrelated speakers.",
+  "rows": [
+    {
+      "screen": "P0",
+      "original": "BEFORE_CONFIRM",
+      "n": 13,
+      "droppedOne": {
+        "BEFORE_CONFIRM": 13
+      },
+      "single": {
+        "BEFORE_CONFIRM": 1,
+        "NO_SIGNAL": 12
+      },
+      "preserved": 13
+    },
+    {
+      "screen": "P1",
+      "original": "CHAT_LIMIT",
+      "n": 1,
+      "droppedOne": {
+        "INVALID": 1
+      },
+      "single": {
+        "CHAT_LIMIT": 1
+      },
+      "preserved": 0
+    },
+    {
+      "screen": "P2",
+      "original": "BEFORE_CONFIRM",
+      "n": 7,
+      "droppedOne": {
+        "BEFORE_CONFIRM": 7
+      },
+      "single": {
+        "BEFORE_CONFIRM": 1,
+        "NO_SIGNAL": 6
+      },
+      "preserved": 7
+    },
+    {
+      "screen": "P3",
+      "original": "TERMS_CHECK",
+      "n": 13,
+      "droppedOne": {
+        "NO_SIGNAL": 1,
+        "TERMS_CHECK": 12
+      },
+      "single": {
+        "NO_SIGNAL": 13
+      },
+      "preserved": 12
+    },
+    {
+      "screen": "P4",
+      "original": "BEFORE_CONFIRM",
+      "n": 12,
+      "droppedOne": {
+        "BEFORE_CONFIRM": 12
+      },
+      "single": {
+        "NO_SIGNAL": 12
+      },
+      "preserved": 12
+    },
+    {
+      "screen": "P5",
+      "original": "BEFORE_CONFIRM",
+      "n": 7,
+      "droppedOne": {
+        "BEFORE_CONFIRM": 6,
+        "INVITE_CHECK": 1
+      },
+      "single": {
+        "NO_SIGNAL": 5,
+        "BEFORE_CONFIRM": 1,
+        "INVITE_CHECK": 1
+      },
+      "preserved": 6
+    },
+    {
+      "screen": "P6",
+      "original": "INVITE_CHECK",
+      "n": 6,
+      "droppedOne": {
+        "INVITE_CHECK": 5,
+        "NO_SIGNAL": 1
+      },
+      "single": {
+        "NO_SIGNAL": 5,
+        "INVITE_CHECK": 1
+      },
+      "preserved": 5
+    },
+    {
+      "screen": "P7",
+      "original": "INVITE_CHECK",
+      "n": 9,
+      "droppedOne": {
+        "INVITE_CHECK": 8,
+        "NO_SIGNAL": 1
+      },
+      "single": {
+        "NO_SIGNAL": 8,
+        "INVITE_CHECK": 1
+      },
+      "preserved": 8
+    },
+    {
+      "screen": "P8",
+      "original": "TRIAL",
+      "n": 12,
+      "droppedOne": {
+        "TRIAL": 11,
+        "READ_FINE_PRINT": 1
+      },
+      "single": {
+        "NO_SIGNAL": 10,
+        "TRIAL": 1,
+        "READ_FINE_PRINT": 1
+      },
+      "preserved": 11
+    },
+    {
+      "screen": "P9",
+      "original": "READ_FINE_PRINT",
+      "n": 6,
+      "droppedOne": {
+        "READ_FINE_PRINT": 6
+      },
+      "single": {
+        "NO_SIGNAL": 4,
+        "READ_FINE_PRINT": 2
+      },
+      "preserved": 6
+    },
+    {
+      "screen": "P11",
+      "original": "NO_SIGNAL",
+      "n": 5,
+      "droppedOne": {
+        "NO_SIGNAL": 5
+      },
+      "single": {
+        "NO_SIGNAL": 5
+      },
+      "preserved": 5
+    }
+  ]
+}
