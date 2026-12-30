@@ -1,0 +1,56 @@
+{
+  "branch": "research/previsit-p215-ads-a8-1-r22-695f6afc-20261230",
+  "head": "088a61838ba047845654254627d272f5707adef7",
+  "base": "695f6afcb7a94f296695f9bb9f7992e5e4c943c1",
+  "parent": "c6e26e7f2e7ec100b1157d5f934bd9a833d8f0c2",
+  "files": 28,
+  "hashed": 27,
+  "sealSHA256": "8797970d78ad1f94297ea5e1f4752b37feb4009c693a47b0975b2242f39acf7e",
+  "ahead": 13,
+  "behind": 0,
+  "scope": "all additions in R22 only",
+  "correction": "First seal omitted 4 pixel files. Restored byte-for-byte in final commit. Use final head only.",
+  "audit": "independent main and supplement scores match. No production deployment.",
+  "chain": [
+    {
+      "tag": "07-extra-protocol",
+      "sha": "dddb631add237bf44ddd78f829ff676ffb5ce4a9",
+      "parent_sha": "cd2cc0ac8956d61f695bf327ac953689cf8a168d",
+      "branch_name": "research/previsit-p215-ads-a8-1-r22-695f6afc-20261230-07-extra-protocol"
+    },
+    {
+      "tag": "08-extra-code",
+      "sha": "05a131736cb4c3d12cd6aa325dc259f954f93dec",
+      "parent_sha": "dddb631add237bf44ddd78f829ff676ffb5ce4a9",
+      "branch_name": "research/previsit-p215-ads-a8-1-r22-695f6afc-20261230-08-extra-code"
+    },
+    {
+      "tag": "09-extra-input",
+      "sha": "89b2cd695bb9cb73ce7249477d58eee25b3f939d",
+      "parent_sha": "05a131736cb4c3d12cd6aa325dc259f954f93dec"
+    },
+    {
+      "tag": "10-extra-predict",
+      "sha": "d295620eb97737287bef1c395376fd7bcb429854",
+      "parent_sha": "89b2cd695bb9cb73ce7249477d58eee25b3f939d",
+      "branch_name": "research/previsit-p215-ads-a8-1-r22-695f6afc-20261230-10-extra-predict"
+    },
+    {
+      "tag": "11-extra-reveal",
+      "sha": "14994a4d92a15f6283223a44e5b7d7cc1c0a46a7",
+      "parent_sha": "d295620eb97737287bef1c395376fd7bcb429854"
+    },
+    {
+      "tag": "seal",
+      "sha": "c6e26e7f2e7ec100b1157d5f934bd9a833d8f0c2",
+      "parent_sha": "14994a4d92a15f6283223a44e5b7d7cc1c0a46a7",
+      "branch_name": "research/previsit-p215-ads-a8-1-r22-695f6afc-20261230"
+    },
+    {
+      "tag": "complete",
+      "sha": "088a61838ba047845654254627d272f5707adef7",
+      "parent_sha": "c6e26e7f2e7ec100b1157d5f934bd9a833d8f0c2",
+      "branch_name": "research/previsit-p215-ads-a8-1-r22-695f6afc-20261230-complete"
+    }
+  ]
+}
