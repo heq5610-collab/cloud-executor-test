@@ -1,0 +1,13 @@
+{
+  "branch": "research/previsit-p215-ads-a8-1-r5-c6e463f5-20261230",
+  "head": "b021b886d02681aefc15a5ab624ffdb579139032",
+  "parent": "c6e463f5d2ca6b070e2e40f5c800b2a0e448d357",
+  "files": 8,
+  "hashed": 7,
+  "sealSHA256": "958fee6e553394389bf7f2f8ff37bb09da3fdfaedcde9b0ac1765be38f6820ed",
+  "ahead": 1,
+  "behind": 0,
+  "status": "PARTIAL_SEALED",
+  "independent": "8 added only, 7/7 SHA256 verified, control 3794 vs 37994, gap 34200; target 0 verified",
+  "test": "V8 with injected JSON and assertion shim, no Node runtime"
+}
