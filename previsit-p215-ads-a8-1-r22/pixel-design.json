@@ -1,0 +1,133 @@
+{
+  "base": "695f6afcb7a94f296695f9bb9f7992e5e4c943c1",
+  "scope": "Development task: locate selected visible text rows only from whole public image pixels (web image_query fullsize). No OCR classification, no inference of transaction state. First 4 new, last 4 reused. Full line boxes exclude icons. Initial refund state and inactive/progress labels scored separately. Unmatched candidates may be valid other text. Greedy one-to-one IoU >= 0.5. x0 y0 x1 y1 exclusive. No ground truth box provided to locator.",
+  "sources": [
+    {
+      "page": "https://www.3835.com/news/19553.html",
+      "image": "https://imgs.3835.com/uploadfile/2025/0428/20250428044344277.jpg"
+    },
+    {
+      "page": "https://mall.fkw.com/blog/1154177",
+      "image": "https://d1.faiusr.com/4/AAEIABAEGAAguvTkkgYo3bGVLw.png"
+    },
+    {
+      "page": "https://cloud.tencent.com/document/product/555/7425",
+      "image": "https://qcloudimg.tencent-cloud.cn/image/document/fc25dcb4fba3a999ced9f13d47ff333d.png"
+    },
+    {
+      "page": "https://subservices.post.gov.tw/post/internet/B_saving/index.jsp?ID=1555306799661",
+      "image": "https://subservices.post.gov.tw/post/internet/B_saving/images/oto/oto28-1.jpg"
+    },
+    {
+      "page": "https://docs.alipayplus.com/alipayplus/alipayplus/product_intro_mpp/product_mpm_mpp?product=Payment1&role=MPP&version=1.3.0",
+      "image": "https://idocs-assets.marmot-cloud.com/storage/idocs87c36dc8dac653c1/1663750313776-0448b37e-ab77-41db-b68c-749b252e9e0f.png"
+    },
+    {
+      "page": "https://opendocs.alipay.com/b/03iesq",
+      "image": "https://cdn.nlark.com/yuque/0/2022/png/12857429/1667890893551-b6b12611-a951-4ffe-aa86-4d333a354742.png"
+    },
+    {
+      "page": "https://blog.aibaocloud.com/article/267.html",
+      "image": "https://blog.aibaocloud.com/attachment/20230131/95c84aff64f540919fd8a72e606b70ef.png"
+    },
+    {
+      "page": "https://cschannel.alipay.com/mobile/helpDetail.htm?help_id=255026&keyword=%EF%BF%BD%EF%BF%BD%EF%BF%BD%EF%BF%BD%EF%BF%BD%EF%BF%BD%EF%BF%BD%EF%BF%BD%EF%BF%BD%EF%BF%BD%EF%BF%BD%EF%BF%BD",
+      "image": "https://tfsimg.alipay.com/images/kbmng/T19FReXnJAXXXXXXXX"
+    }
+  ],
+  "labels": [
+    [
+      [
+        175,
+        27,
+        251,
+        54,
+        "退款中"
+      ],
+      [
+        100,
+        134,
+        150,
+        154,
+        "处理中"
+      ]
+    ],
+    [
+      [
+        301,
+        438,
+        414,
+        461,
+        "校验支付失败"
+      ]
+    ],
+    [
+      [
+        185,
+        626,
+        535,
+        665,
+        "支付失败，请稍后重试"
+      ]
+    ],
+    [
+      [
+        120,
+        138,
+        216,
+        164,
+        "交易失敗"
+      ]
+    ],
+    [
+      [
+        657,
+        272,
+        782,
+        293,
+        "Payment failed"
+      ]
+    ],
+    [
+      [
+        195,
+        117,
+        276,
+        141,
+        "支付成功"
+      ],
+      [
+        726,
+        117,
+        807,
+        141,
+        "支付成功"
+      ],
+      [
+        1260,
+        117,
+        1341,
+        141,
+        "支付成功"
+      ]
+    ],
+    [
+      [
+        190,
+        220,
+        260,
+        241,
+        "退款成功"
+      ]
+    ],
+    [
+      [
+        0,
+        14,
+        74,
+        40,
+        "退款详情"
+      ]
+    ]
+  ]
+}
