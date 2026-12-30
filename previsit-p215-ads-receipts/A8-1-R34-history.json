@@ -1,0 +1,40 @@
+{
+  "branch": "research/previsit-p215-ads-a8-1-r34-history-fcbc9984-20261230",
+  "base": "fcbc99841ac6678f60af4dfd80c18586ca3fe40d",
+  "head": "52371cfffefc858b3da2d09ff417e22550539c49",
+  "sealSHA256": "f1d0a895f1bab7acd24ee539f26a88e727fff8bda6a110e037f8ec27541f82a8",
+  "log": [
+    [
+      "protocol.json",
+      "ee55c5291db0656d6ef6ed625042069a90b5574b"
+    ],
+    [
+      "evidence.json",
+      "f7316441a4af332b21cbf654dde06c1f5e5c6f68"
+    ],
+    [
+      "audit.json",
+      "6e29ec94a9657360cf49aecab1f13ccd3f988133"
+    ],
+    [
+      "REPORT.md",
+      "829467f14cc9ec163db62a4156830ee2360076ab"
+    ],
+    [
+      "RESUME.md",
+      "d32a9e458a4efe3ca19b672fd11564b43e98bcd4"
+    ],
+    [
+      "seal.json",
+      "52371cfffefc858b3da2d09ff417e22550539c49"
+    ]
+  ],
+  "ok": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+  ]
+}
