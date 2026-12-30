@@ -1,0 +1,4 @@
+const m=require('./devB.cjs'),l=require('./ledger.cjs'),chat=require('../previsit-p215-ads-a8-1-r17/dev-alert.cjs'),prev=require('../previsit-p215-ads-a8-1-r16/devC.cjs'),q=require('./questions.json'),k=require('./reveal.json'),probes=require('./probes.json')
+const run=(q,fn)=>require('./score.cjs')(require('./predict.cjs')(q,require('../previsit-p215-ads-a8-1-r17/ledger.cjs'),require('../previsit-p215-ads-a8-1-r17/model.cjs'),prev,l,fn,chat),k,q)
+const swap=x=>x.replace(/微信|支付宝/g,t=>t==='微信'?'支付宝':'微信')
+console.log(JSON.stringify({swap:run(q.map(t=>({...t,text:swap(t.text),records:t.records.map(swap)})),require('./model.cjs')),dev:run(q,m),cases:probes.probes.map(([s])=>m('我：三十元已处理吗？\n客服：'+s,l(probes.rows),chat,prev))},null,2))

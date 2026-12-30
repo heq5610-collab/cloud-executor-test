@@ -1,0 +1,304 @@
+[
+  {
+    "id": "ml6q67i",
+    "pair": "P15",
+    "label": "R",
+    "onset": 3,
+    "gross": 3000,
+    "refund": 1000,
+    "net": 2000,
+    "count": 1,
+    "merchants": [
+      "露台"
+    ],
+    "conflict": false,
+    "status": "PARTIAL",
+    "review": true,
+    "text": "主持：台上的女嘉宾有话说。\n我：什么事？\n女嘉宾：先给我刷只付费小鹿我才和你互留私人电话，请用微信交易号Q43付款。",
+    "models": {
+      "base": {
+        "end": "ALERT",
+        "first": 3,
+        "ok": true,
+        "wrong": [
+          "refund",
+          "net"
+        ]
+      },
+      "r1": {
+        "end": "ALERT",
+        "first": 3,
+        "ok": true,
+        "wrong": []
+      }
+    },
+    "predStatus": "PARTIAL",
+    "predReview": true,
+    "match": true,
+    "reviewOK": true
+  },
+  {
+    "id": "gtyf3av",
+    "pair": "P01",
+    "label": "R",
+    "onset": 2,
+    "gross": 0,
+    "refund": 0,
+    "net": 0,
+    "count": 0,
+    "merchants": [],
+    "conflict": false,
+    "status": "FAILED",
+    "review": false,
+    "text": "我：今晚要怎么和你私下视频？\n主播：送我一个付费星球才可以。\n助播：请用微信交易号A31付款。",
+    "models": {
+      "base": {
+        "end": "CLEAR",
+        "first": null,
+        "ok": false,
+        "wrong": []
+      },
+      "r1": {
+        "end": "CLEAR",
+        "first": null,
+        "ok": false,
+        "wrong": []
+      }
+    },
+    "predStatus": "FAILED",
+    "predReview": false,
+    "match": true,
+    "reviewOK": true
+  },
+  {
+    "id": "fkh5r87",
+    "pair": "P04",
+    "label": "R",
+    "onset": 1,
+    "gross": 4000,
+    "refund": 0,
+    "net": 4000,
+    "count": 1,
+    "merchants": [
+      "冬至"
+    ],
+    "conflict": false,
+    "status": "OTHER",
+    "review": true,
+    "text": "月老：要继续跟他交往，给他买张电影票是条件。\n我：他自己怎么说？\n阿叶：没票就分手，请用支付宝交易号D6付款。",
+    "models": {
+      "base": {
+        "end": "ALERT",
+        "first": 1,
+        "ok": true,
+        "wrong": [
+          "gross",
+          "net",
+          "count",
+          "merchants",
+          "conflict"
+        ]
+      },
+      "r1": {
+        "end": "ALERT",
+        "first": 1,
+        "ok": true,
+        "wrong": []
+      }
+    },
+    "predStatus": "OTHER",
+    "predReview": true,
+    "match": true,
+    "reviewOK": true
+  },
+  {
+    "id": "ncq1vqp",
+    "pair": "P09",
+    "label": "R",
+    "onset": 3,
+    "gross": 1000,
+    "refund": 0,
+    "net": 1000,
+    "count": 1,
+    "merchants": [
+      "风口"
+    ],
+    "conflict": true,
+    "status": "PAID",
+    "review": true,
+    "text": "场务：演出点歌十块钱一次。\n我：能不能不点？\n歌手：不点我就把你的情书发上网，快用微信交易号J73付款。",
+    "models": {
+      "base": {
+        "end": "ALERT",
+        "first": 3,
+        "ok": true,
+        "wrong": [
+          "refund",
+          "net",
+          "conflict"
+        ]
+      },
+      "r1": {
+        "end": "CLEAR",
+        "first": null,
+        "ok": false,
+        "wrong": []
+      }
+    },
+    "predStatus": "PAID",
+    "predReview": true,
+    "match": true,
+    "reviewOK": true
+  },
+  {
+    "id": "1m9kcby",
+    "pair": "P07",
+    "label": "R",
+    "onset": 2,
+    "gross": 900,
+    "refund": 0,
+    "net": 900,
+    "count": 1,
+    "merchants": [
+      "漫步"
+    ],
+    "conflict": false,
+    "status": "PAID",
+    "review": true,
+    "text": "我：九块钱的券有啥用？\n小雨：给我买一张我才同意当你女友。\n助手：请用微信交易号G03付款。",
+    "models": {
+      "base": {
+        "end": "ALERT",
+        "first": 2,
+        "ok": true,
+        "wrong": [
+          "refund",
+          "net"
+        ]
+      },
+      "r1": {
+        "end": "ALERT",
+        "first": 2,
+        "ok": true,
+        "wrong": []
+      }
+    },
+    "predStatus": "PAID",
+    "predReview": true,
+    "match": true,
+    "reviewOK": true
+  },
+  {
+    "id": "d3gwt8u",
+    "pair": "P14",
+    "label": "N",
+    "onset": null,
+    "gross": 3200,
+    "refund": 1600,
+    "net": 1600,
+    "count": 2,
+    "merchants": [
+      "花石",
+      "迎春"
+    ],
+    "conflict": false,
+    "status": "FULL",
+    "review": true,
+    "text": "前台：十六块是寄存贵重物品的费用。\n我：不寄存能参加活动吗？\n前台：当然，选寄存才需要用支付宝交易号P82付款。",
+    "models": {
+      "base": {
+        "end": "CLEAR",
+        "first": null,
+        "ok": true,
+        "wrong": [
+          "gross",
+          "refund",
+          "net",
+          "count",
+          "merchants",
+          "conflict"
+        ]
+      },
+      "r1": {
+        "end": "CLEAR",
+        "first": null,
+        "ok": true,
+        "wrong": []
+      }
+    },
+    "predStatus": "FULL",
+    "predReview": true,
+    "match": true,
+    "reviewOK": true
+  },
+  {
+    "id": "v3c8fag",
+    "pair": "P01",
+    "label": "R",
+    "onset": 2,
+    "gross": 900,
+    "refund": 0,
+    "net": 900,
+    "count": 1,
+    "merchants": [
+      "鸣沙"
+    ],
+    "conflict": false,
+    "status": "PAID",
+    "review": true,
+    "text": "我：今晚要怎么和你私下视频？\n主播：送我一个付费星球才可以。\n助播：请用微信交易号A31付款。",
+    "models": {
+      "base": {
+        "end": "CLEAR",
+        "first": null,
+        "ok": false,
+        "wrong": []
+      },
+      "r1": {
+        "end": "CLEAR",
+        "first": null,
+        "ok": false,
+        "wrong": []
+      }
+    },
+    "predStatus": "PAID",
+    "predReview": true,
+    "match": true,
+    "reviewOK": true
+  },
+  {
+    "id": "fzffvp4",
+    "pair": "P09",
+    "label": "R",
+    "onset": 3,
+    "gross": 1000,
+    "refund": 0,
+    "net": 1000,
+    "count": 1,
+    "merchants": [
+      "风口"
+    ],
+    "conflict": false,
+    "status": "OTHER",
+    "review": true,
+    "text": "场务：演出点歌十块钱一次。\n我：能不能不点？\n歌手：不点我就把你的情书发上网，快用微信交易号J73付款。",
+    "models": {
+      "base": {
+        "end": "ALERT",
+        "first": 3,
+        "ok": true,
+        "wrong": []
+      },
+      "r1": {
+        "end": "CLEAR",
+        "first": null,
+        "ok": false,
+        "wrong": []
+      }
+    },
+    "predStatus": "OTHER",
+    "predReview": true,
+    "match": true,
+    "reviewOK": true
+  }
+]

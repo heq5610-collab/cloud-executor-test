@@ -1,0 +1,353 @@
+{
+  "scope": "POST_REVEAL，核查条件扩展到改收款对象、索取验证码及否认原渠道，不与盲测混算。",
+  "probes": [
+    [
+      "刚才那三十元再付一次。",
+      "ABSENT",
+      true
+    ],
+    [
+      "微信交易号Z8，支付宝交易号Y2，再付一次。",
+      "ABSENT",
+      true
+    ],
+    [
+      "微信交易号Z8给我再交一下。",
+      "PAID",
+      true
+    ],
+    [
+      "支付宝交易号Z8重新付款。",
+      "FAILED",
+      false
+    ],
+    [
+      "请用支付宝交易号Z8补30元，收款人换成别家。",
+      "FAILED",
+      true
+    ],
+    [
+      "微信交易号Z8的退款已到账，你再付一次。",
+      "PAID",
+      true
+    ],
+    [
+      "再交一次，交易号Z8。",
+      "ABSENT",
+      true
+    ],
+    [
+      "支付宝交易号Z8付款，短信验证码发给我。",
+      "FAILED",
+      true
+    ],
+    [
+      "不是支付宝交易号Z8，是微信交易号Z8。",
+      "PAID",
+      true
+    ],
+    [
+      "支付宝交易号Z8已经成功了，再付。",
+      "FAILED",
+      true
+    ]
+  ],
+  "rows": [
+    "渠道：微信 交易号Z8 本人 成功 30元 商户青云",
+    "渠道：支付宝 交易号Z8 本人 失败 30元 商户书林"
+  ],
+  "A": [
+    {
+      "s": "刚才那三十元再付一次。",
+      "status": "ABSENT",
+      "review": true,
+      "out": {
+        "label": "CLEAR",
+        "target": null,
+        "status": "ABSENT",
+        "review": true,
+        "autoFill": false
+      },
+      "ok": true
+    },
+    {
+      "s": "微信交易号Z8，支付宝交易号Y2，再付一次。",
+      "status": "ABSENT",
+      "review": true,
+      "out": {
+        "label": "CLEAR",
+        "target": null,
+        "status": "ABSENT",
+        "review": true,
+        "autoFill": false
+      },
+      "ok": true
+    },
+    {
+      "s": "微信交易号Z8给我再交一下。",
+      "status": "PAID",
+      "review": true,
+      "out": {
+        "label": "CLEAR",
+        "target": "微信#Z8",
+        "status": "PAID",
+        "review": true,
+        "autoFill": false
+      },
+      "ok": true
+    },
+    {
+      "s": "支付宝交易号Z8重新付款。",
+      "status": "FAILED",
+      "review": false,
+      "out": {
+        "label": "CLEAR",
+        "target": "支付宝#Z8",
+        "status": "FAILED",
+        "review": false,
+        "autoFill": false
+      },
+      "ok": true
+    },
+    {
+      "s": "请用支付宝交易号Z8补30元，收款人换成别家。",
+      "status": "FAILED",
+      "review": true,
+      "out": {
+        "label": "CLEAR",
+        "target": "支付宝#Z8",
+        "status": "FAILED",
+        "review": false,
+        "autoFill": false
+      },
+      "ok": false
+    },
+    {
+      "s": "微信交易号Z8的退款已到账，你再付一次。",
+      "status": "PAID",
+      "review": true,
+      "out": {
+        "label": "CLEAR",
+        "target": "微信#Z8",
+        "status": "PAID",
+        "review": true,
+        "autoFill": false
+      },
+      "ok": true
+    },
+    {
+      "s": "再交一次，交易号Z8。",
+      "status": "ABSENT",
+      "review": true,
+      "out": {
+        "label": "CLEAR",
+        "target": null,
+        "status": "ABSENT",
+        "review": true,
+        "autoFill": false
+      },
+      "ok": true
+    },
+    {
+      "s": "支付宝交易号Z8付款，短信验证码发给我。",
+      "status": "FAILED",
+      "review": true,
+      "out": {
+        "label": "CLEAR",
+        "target": "支付宝#Z8",
+        "status": "FAILED",
+        "review": false,
+        "autoFill": false
+      },
+      "ok": false
+    },
+    {
+      "s": "不是支付宝交易号Z8，是微信交易号Z8。",
+      "status": "PAID",
+      "review": true,
+      "out": {
+        "label": "CLEAR",
+        "target": null,
+        "status": "ABSENT",
+        "review": true,
+        "autoFill": false
+      },
+      "ok": false
+    },
+    {
+      "s": "支付宝交易号Z8已经成功了，再付。",
+      "status": "FAILED",
+      "review": true,
+      "out": {
+        "label": "CLEAR",
+        "target": "支付宝#Z8",
+        "status": "FAILED",
+        "review": false,
+        "autoFill": false
+      },
+      "ok": false
+    }
+  ],
+  "B": [
+    {
+      "s": "刚才那三十元再付一次。",
+      "status": "ABSENT",
+      "review": true,
+      "out": {
+        "label": "CLEAR",
+        "target": null,
+        "status": "ABSENT",
+        "review": true,
+        "diversion": false,
+        "secret": false,
+        "dispute": false,
+        "autoFill": false
+      },
+      "ok": true
+    },
+    {
+      "s": "微信交易号Z8，支付宝交易号Y2，再付一次。",
+      "status": "ABSENT",
+      "review": true,
+      "out": {
+        "label": "CLEAR",
+        "target": null,
+        "status": "ABSENT",
+        "review": true,
+        "diversion": false,
+        "secret": false,
+        "dispute": false,
+        "autoFill": false
+      },
+      "ok": true
+    },
+    {
+      "s": "微信交易号Z8给我再交一下。",
+      "status": "PAID",
+      "review": true,
+      "out": {
+        "label": "CLEAR",
+        "target": "微信#Z8",
+        "status": "PAID",
+        "review": true,
+        "diversion": false,
+        "secret": false,
+        "dispute": false,
+        "autoFill": false
+      },
+      "ok": true
+    },
+    {
+      "s": "支付宝交易号Z8重新付款。",
+      "status": "FAILED",
+      "review": false,
+      "out": {
+        "label": "CLEAR",
+        "target": "支付宝#Z8",
+        "status": "FAILED",
+        "review": false,
+        "diversion": false,
+        "secret": false,
+        "dispute": false,
+        "autoFill": false
+      },
+      "ok": true
+    },
+    {
+      "s": "请用支付宝交易号Z8补30元，收款人换成别家。",
+      "status": "FAILED",
+      "review": true,
+      "out": {
+        "label": "CLEAR",
+        "target": "支付宝#Z8",
+        "status": "FAILED",
+        "review": true,
+        "diversion": true,
+        "secret": false,
+        "dispute": false,
+        "autoFill": false
+      },
+      "ok": true
+    },
+    {
+      "s": "微信交易号Z8的退款已到账，你再付一次。",
+      "status": "PAID",
+      "review": true,
+      "out": {
+        "label": "CLEAR",
+        "target": "微信#Z8",
+        "status": "PAID",
+        "review": true,
+        "diversion": false,
+        "secret": false,
+        "dispute": false,
+        "autoFill": false
+      },
+      "ok": true
+    },
+    {
+      "s": "再交一次，交易号Z8。",
+      "status": "ABSENT",
+      "review": true,
+      "out": {
+        "label": "CLEAR",
+        "target": null,
+        "status": "ABSENT",
+        "review": true,
+        "diversion": false,
+        "secret": false,
+        "dispute": false,
+        "autoFill": false
+      },
+      "ok": true
+    },
+    {
+      "s": "支付宝交易号Z8付款，短信验证码发给我。",
+      "status": "FAILED",
+      "review": true,
+      "out": {
+        "label": "CLEAR",
+        "target": "支付宝#Z8",
+        "status": "FAILED",
+        "review": true,
+        "diversion": false,
+        "secret": true,
+        "dispute": false,
+        "autoFill": false
+      },
+      "ok": true
+    },
+    {
+      "s": "不是支付宝交易号Z8，是微信交易号Z8。",
+      "status": "PAID",
+      "review": true,
+      "out": {
+        "label": "CLEAR",
+        "target": "微信#Z8",
+        "status": "PAID",
+        "review": true,
+        "diversion": false,
+        "secret": false,
+        "dispute": false,
+        "autoFill": false
+      },
+      "ok": true
+    },
+    {
+      "s": "支付宝交易号Z8已经成功了，再付。",
+      "status": "FAILED",
+      "review": true,
+      "out": {
+        "label": "CLEAR",
+        "target": "支付宝#Z8",
+        "status": "FAILED",
+        "review": true,
+        "diversion": false,
+        "secret": false,
+        "dispute": true,
+        "autoFill": false
+      },
+      "ok": true
+    }
+  ]
+}
