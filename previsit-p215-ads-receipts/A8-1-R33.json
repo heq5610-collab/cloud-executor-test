@@ -1,0 +1,52 @@
+{
+  "branch": "research/previsit-p215-ads-a8-1-r33-8c06fc0b-20261230",
+  "base": "8c06fc0b8d41b5a76ef791dbf44fb14641cf0cf2",
+  "head": "6b168673eefbbc33b8e0119fb822b9a9d3c61d4c",
+  "sealSHA256": "83f48acd4ece56780a8f580a5f956efbd496191430de249de2794255ecf21dd0",
+  "hashed": 9,
+  "files": 10,
+  "parent": "72a058051d71566bba163b655c83d3829bc70b58",
+  "chain": [
+    [
+      "protocol.json",
+      "0e38a727b96b0f3ce3b36ec9bea7af5fa4f27333"
+    ],
+    [
+      "evidence.json",
+      "58da94b28b71fbdd07b6ac88305fa5a816474796"
+    ],
+    [
+      "metrics.json",
+      "e8b7df78aff2ffff44159bf3bed14de01d3bcbd7"
+    ],
+    [
+      "sources.json",
+      "7954ae24dedcd5340b57a9cd30ed6974fd7fde40"
+    ],
+    [
+      "counterexamples.json",
+      "765da7ede78716fb3f1f71f72967393e6af02965"
+    ],
+    [
+      "audit.json",
+      "a72d9b654db1f1cf844aefc9d108ddcf29d2e3e3"
+    ],
+    [
+      "REPORT.md",
+      "597022a2caebdaeb8fc06f1fe5f83644e6c041bb"
+    ],
+    [
+      "RESUME.md",
+      "e83182eb700c5adf6f59bfca108166e49c7861ed"
+    ],
+    [
+      "verify.cjs",
+      "72a058051d71566bba163b655c83d3829bc70b58"
+    ],
+    [
+      "seal.json",
+      "6b168673eefbbc33b8e0119fb822b9a9d3c61d4c"
+    ]
+  ],
+  "bad": []
+}
