@@ -1,0 +1,1625 @@
+[
+  {
+    "id": "aattn3j5",
+    "gross": 800,
+    "refund": 0,
+    "net": 800,
+    "count": 2,
+    "merchants": [
+      "光",
+      "天"
+    ],
+    "conflict": false,
+    "status": {
+      "支付宝#B4": "PAID",
+      "微信#B4": "PAID"
+    },
+    "accepted": [
+      {
+        "tx": "支付宝#B4",
+        "paid": 500,
+        "credit": 0,
+        "merchant": "光"
+      },
+      {
+        "tx": "微信#B4",
+        "paid": 300,
+        "credit": 0,
+        "merchant": "天"
+      }
+    ],
+    "warnings": [],
+    "review": [],
+    "trace": [
+      {
+        "row": 1,
+        "t": "支付宝#B4",
+        "r": null,
+        "o": null,
+        "n": 500,
+        "party": "self"
+      },
+      {
+        "row": 2,
+        "t": "微信#B4",
+        "r": null,
+        "o": null,
+        "n": 300,
+        "party": "self"
+      }
+    ]
+  },
+  {
+    "id": "opd4jxcu",
+    "gross": 798,
+    "refund": 0,
+    "net": 798,
+    "count": 2,
+    "merchants": [
+      "暮"
+    ],
+    "conflict": true,
+    "status": {
+      "微信#N3": "PAID",
+      "微信#N4": "PAID"
+    },
+    "accepted": [
+      {
+        "tx": "微信#N3",
+        "paid": 399,
+        "credit": 0,
+        "merchant": "暮"
+      },
+      {
+        "tx": "微信#N4",
+        "paid": 399,
+        "credit": 0,
+        "merchant": "暮"
+      }
+    ],
+    "warnings": [
+      {
+        "key": 399,
+        "why": "gross mismatch"
+      }
+    ],
+    "review": [],
+    "trace": [
+      {
+        "row": 1,
+        "t": "微信#N3",
+        "r": null,
+        "o": null,
+        "n": 399,
+        "party": "self"
+      },
+      {
+        "row": 2,
+        "t": "微信#N4",
+        "r": null,
+        "o": null,
+        "n": 399,
+        "party": "self"
+      }
+    ]
+  },
+  {
+    "id": "2vm4h8c3",
+    "gross": 700,
+    "refund": 0,
+    "net": 700,
+    "count": 1,
+    "merchants": [
+      "竹"
+    ],
+    "conflict": false,
+    "status": {
+      "微信#K3": "PAID"
+    },
+    "accepted": [
+      {
+        "tx": "微信#K3",
+        "paid": 700,
+        "credit": 0,
+        "merchant": "竹"
+      }
+    ],
+    "warnings": [],
+    "review": [],
+    "trace": [
+      {
+        "row": 1,
+        "t": "微信#K3",
+        "r": null,
+        "o": null,
+        "n": 700,
+        "party": "self"
+      },
+      {
+        "row": 2,
+        "t": "微信#K3",
+        "r": null,
+        "o": null,
+        "n": 700,
+        "party": "self"
+      },
+      {
+        "row": 3,
+        "t": "支付宝#K4",
+        "r": null,
+        "o": null,
+        "n": 800,
+        "party": "self"
+      },
+      {
+        "row": 4,
+        "t": "支付宝#K4",
+        "r": null,
+        "o": null,
+        "n": 800,
+        "party": "self"
+      }
+    ]
+  },
+  {
+    "id": "vffs9iao",
+    "gross": 1700,
+    "refund": 0,
+    "net": 1700,
+    "count": 1,
+    "merchants": [
+      "岛"
+    ],
+    "conflict": false,
+    "status": {
+      "支付宝#R7": "PAID"
+    },
+    "accepted": [
+      {
+        "tx": "支付宝#R7",
+        "paid": 1700,
+        "credit": 0,
+        "merchant": "岛"
+      }
+    ],
+    "warnings": [],
+    "review": [],
+    "trace": [
+      {
+        "row": 1,
+        "t": "支付宝#R7",
+        "r": null,
+        "o": null,
+        "n": 1700,
+        "party": "self"
+      },
+      {
+        "row": 2,
+        "t": "支付宝#R7",
+        "r": null,
+        "o": null,
+        "n": 1700,
+        "party": "self"
+      }
+    ]
+  },
+  {
+    "id": "z9llldor",
+    "gross": 2000,
+    "refund": 0,
+    "net": 2000,
+    "count": 2,
+    "merchants": [
+      "月",
+      "林"
+    ],
+    "conflict": false,
+    "status": {
+      "微信#C7": "PAID",
+      "支付宝#C7": "PAID"
+    },
+    "accepted": [
+      {
+        "tx": "微信#C7",
+        "paid": 1200,
+        "credit": 0,
+        "merchant": "林"
+      },
+      {
+        "tx": "支付宝#C7",
+        "paid": 800,
+        "credit": 0,
+        "merchant": "月"
+      }
+    ],
+    "warnings": [],
+    "review": [],
+    "trace": [
+      {
+        "row": 1,
+        "t": "微信#C7",
+        "r": null,
+        "o": null,
+        "n": 1200,
+        "party": "self"
+      },
+      {
+        "row": 2,
+        "t": "支付宝#C7",
+        "r": null,
+        "o": null,
+        "n": 800,
+        "party": "self"
+      },
+      {
+        "row": 3,
+        "t": "微信#C7",
+        "r": null,
+        "o": null,
+        "n": 1200,
+        "party": "self"
+      }
+    ]
+  },
+  {
+    "id": "5o5ec25n",
+    "gross": 2000,
+    "refund": 0,
+    "net": 2000,
+    "count": 2,
+    "merchants": [
+      "月",
+      "林"
+    ],
+    "conflict": false,
+    "status": {
+      "微信#C7": "PAID",
+      "支付宝#C7": "PAID"
+    },
+    "accepted": [
+      {
+        "tx": "微信#C7",
+        "paid": 1200,
+        "credit": 0,
+        "merchant": "林"
+      },
+      {
+        "tx": "支付宝#C7",
+        "paid": 800,
+        "credit": 0,
+        "merchant": "月"
+      }
+    ],
+    "warnings": [],
+    "review": [],
+    "trace": [
+      {
+        "row": 1,
+        "t": "微信#C7",
+        "r": null,
+        "o": null,
+        "n": 1200,
+        "party": "self"
+      },
+      {
+        "row": 2,
+        "t": "支付宝#C7",
+        "r": null,
+        "o": null,
+        "n": 800,
+        "party": "self"
+      },
+      {
+        "row": 3,
+        "t": "微信#C7",
+        "r": null,
+        "o": null,
+        "n": 1200,
+        "party": "self"
+      }
+    ]
+  },
+  {
+    "id": "9qwcw88x",
+    "gross": 4500,
+    "refund": 0,
+    "net": 4500,
+    "count": 1,
+    "merchants": [
+      "湖"
+    ],
+    "conflict": true,
+    "status": {
+      "支付宝#P3": "CONFLICT",
+      "支付宝#P4": "PAID"
+    },
+    "accepted": [
+      {
+        "tx": "支付宝#P4",
+        "paid": 4500,
+        "credit": 0,
+        "merchant": "湖"
+      }
+    ],
+    "warnings": [
+      {
+        "key": "支付宝#P3",
+        "why": "successful payment mismatch"
+      }
+    ],
+    "review": [],
+    "trace": [
+      {
+        "row": 1,
+        "t": "支付宝#P3",
+        "r": null,
+        "o": null,
+        "n": 7000,
+        "party": "self"
+      },
+      {
+        "row": 2,
+        "t": "支付宝#P4",
+        "r": null,
+        "o": null,
+        "n": 4500,
+        "party": "self"
+      },
+      {
+        "row": 3,
+        "t": "支付宝#P3",
+        "r": null,
+        "o": null,
+        "n": 7100,
+        "party": "self"
+      }
+    ]
+  },
+  {
+    "id": "44jeuc72",
+    "gross": 0,
+    "refund": 0,
+    "net": 0,
+    "count": 0,
+    "merchants": [],
+    "conflict": false,
+    "status": {},
+    "accepted": [],
+    "warnings": [],
+    "review": [],
+    "trace": [
+      {
+        "row": 1,
+        "t": "微信#F1",
+        "r": null,
+        "o": null,
+        "n": 1500,
+        "party": "self"
+      },
+      {
+        "row": 2,
+        "t": "微信#F1",
+        "r": null,
+        "o": null,
+        "n": 1500,
+        "party": "self"
+      },
+      {
+        "row": 3,
+        "t": "微信#F1",
+        "r": null,
+        "o": null,
+        "n": 1500,
+        "party": "self"
+      }
+    ]
+  },
+  {
+    "id": "wlrluv38",
+    "gross": 700,
+    "refund": 0,
+    "net": 700,
+    "count": 1,
+    "merchants": [
+      "竹"
+    ],
+    "conflict": false,
+    "status": {
+      "微信#K3": "PAID"
+    },
+    "accepted": [
+      {
+        "tx": "微信#K3",
+        "paid": 700,
+        "credit": 0,
+        "merchant": "竹"
+      }
+    ],
+    "warnings": [],
+    "review": [],
+    "trace": [
+      {
+        "row": 1,
+        "t": "微信#K3",
+        "r": null,
+        "o": null,
+        "n": 700,
+        "party": "self"
+      },
+      {
+        "row": 2,
+        "t": "微信#K3",
+        "r": null,
+        "o": null,
+        "n": 700,
+        "party": "self"
+      },
+      {
+        "row": 3,
+        "t": "支付宝#K4",
+        "r": null,
+        "o": null,
+        "n": 800,
+        "party": "self"
+      },
+      {
+        "row": 4,
+        "t": "支付宝#K4",
+        "r": null,
+        "o": null,
+        "n": 800,
+        "party": "self"
+      }
+    ]
+  },
+  {
+    "id": "pay58fhd",
+    "gross": 4201,
+    "refund": 0,
+    "net": 4201,
+    "count": 2,
+    "merchants": [
+      "声",
+      "音"
+    ],
+    "conflict": false,
+    "status": {
+      "微信#L3": "PAID",
+      "微信#L4": "PAID"
+    },
+    "accepted": [
+      {
+        "tx": "微信#L3",
+        "paid": 4100,
+        "credit": 0,
+        "merchant": "音"
+      },
+      {
+        "tx": "微信#L4",
+        "paid": 101,
+        "credit": 0,
+        "merchant": "声"
+      }
+    ],
+    "warnings": [],
+    "review": [],
+    "trace": [
+      {
+        "row": 1,
+        "t": "微信#L3",
+        "r": null,
+        "o": null,
+        "n": 4100,
+        "party": "self"
+      },
+      {
+        "row": 2,
+        "t": "微信#L3",
+        "r": null,
+        "o": null,
+        "n": 4100,
+        "party": "self"
+      },
+      {
+        "row": 3,
+        "t": "微信#L4",
+        "r": null,
+        "o": null,
+        "n": 101,
+        "party": "self"
+      }
+    ]
+  },
+  {
+    "id": "wzfxxgnv",
+    "gross": 250,
+    "refund": 0,
+    "net": 250,
+    "count": 1,
+    "merchants": [
+      "乙"
+    ],
+    "conflict": false,
+    "status": {
+      "支付宝#D2": "PAID"
+    },
+    "accepted": [
+      {
+        "tx": "支付宝#D2",
+        "paid": 250,
+        "credit": 0,
+        "merchant": "乙"
+      }
+    ],
+    "warnings": [],
+    "review": [],
+    "trace": [
+      {
+        "row": 1,
+        "t": "微信#D2",
+        "r": null,
+        "o": null,
+        "n": 250,
+        "party": "self"
+      },
+      {
+        "row": 2,
+        "t": "支付宝#D2",
+        "r": null,
+        "o": null,
+        "n": 250,
+        "party": "self"
+      },
+      {
+        "row": 3,
+        "t": "微信#D2",
+        "r": null,
+        "o": null,
+        "n": 250,
+        "party": "self"
+      }
+    ]
+  },
+  {
+    "id": "pgl98wlk",
+    "gross": 0,
+    "refund": 0,
+    "net": 0,
+    "count": 0,
+    "merchants": [],
+    "conflict": false,
+    "status": {},
+    "accepted": [],
+    "warnings": [],
+    "review": [],
+    "trace": [
+      {
+        "row": 1,
+        "t": "微信#S2",
+        "r": null,
+        "o": null,
+        "n": 2900,
+        "party": "self"
+      },
+      {
+        "row": 2,
+        "t": "支付宝#S2",
+        "r": null,
+        "o": null,
+        "n": 2900,
+        "party": "self"
+      },
+      {
+        "row": 3,
+        "t": "支付宝#S2",
+        "r": null,
+        "o": null,
+        "n": 2900,
+        "party": "self"
+      },
+      {
+        "row": 4,
+        "t": "微信#S2",
+        "r": null,
+        "o": null,
+        "n": 2900,
+        "party": "self"
+      }
+    ]
+  },
+  {
+    "id": "b7i5cctt",
+    "gross": 601,
+    "refund": 0,
+    "net": 601,
+    "count": 1,
+    "merchants": [
+      "星"
+    ],
+    "conflict": false,
+    "status": {
+      "微信#T5": "FAILED",
+      "支付宝#T4": "PAID"
+    },
+    "accepted": [
+      {
+        "tx": "支付宝#T4",
+        "paid": 601,
+        "credit": 0,
+        "merchant": "星"
+      }
+    ],
+    "warnings": [],
+    "review": [],
+    "trace": [
+      {
+        "row": 1,
+        "t": "支付宝#T4",
+        "r": null,
+        "o": null,
+        "n": 601,
+        "party": "self"
+      },
+      {
+        "row": 2,
+        "t": "微信#T5",
+        "r": null,
+        "o": null,
+        "n": 601,
+        "party": "self"
+      }
+    ]
+  },
+  {
+    "id": "gaw4c7ha",
+    "gross": 601,
+    "refund": 0,
+    "net": 601,
+    "count": 1,
+    "merchants": [
+      "星"
+    ],
+    "conflict": false,
+    "status": {
+      "微信#T5": "FAILED",
+      "支付宝#T4": "PAID"
+    },
+    "accepted": [
+      {
+        "tx": "支付宝#T4",
+        "paid": 601,
+        "credit": 0,
+        "merchant": "星"
+      }
+    ],
+    "warnings": [],
+    "review": [],
+    "trace": [
+      {
+        "row": 1,
+        "t": "支付宝#T4",
+        "r": null,
+        "o": null,
+        "n": 601,
+        "party": "self"
+      },
+      {
+        "row": 2,
+        "t": "微信#T5",
+        "r": null,
+        "o": null,
+        "n": 601,
+        "party": "self"
+      }
+    ]
+  },
+  {
+    "id": "ve4riwme",
+    "gross": 1900,
+    "refund": 0,
+    "net": 1900,
+    "count": 1,
+    "merchants": [
+      "西"
+    ],
+    "conflict": false,
+    "status": {
+      "微信#J6": "PAID"
+    },
+    "accepted": [
+      {
+        "tx": "微信#J6",
+        "paid": 1900,
+        "credit": 0,
+        "merchant": "西"
+      }
+    ],
+    "warnings": [],
+    "review": [],
+    "trace": [
+      {
+        "row": 1,
+        "t": "支付宝#J5",
+        "r": null,
+        "o": null,
+        "n": 3160,
+        "party": "self"
+      },
+      {
+        "row": 2,
+        "t": "支付宝#J5",
+        "r": null,
+        "o": null,
+        "n": 3160,
+        "party": "self"
+      },
+      {
+        "row": 3,
+        "t": "微信#J6",
+        "r": null,
+        "o": null,
+        "n": 1900,
+        "party": "self"
+      }
+    ]
+  },
+  {
+    "id": "7rl4o5c4",
+    "gross": 1100,
+    "refund": 0,
+    "net": 1100,
+    "count": 2,
+    "merchants": [
+      "棋"
+    ],
+    "conflict": false,
+    "status": {
+      "支付宝#M1": "PAID",
+      "支付宝#M2": "PAID"
+    },
+    "accepted": [
+      {
+        "tx": "支付宝#M1",
+        "paid": 500,
+        "credit": 0,
+        "merchant": "棋"
+      },
+      {
+        "tx": "支付宝#M2",
+        "paid": 600,
+        "credit": 0,
+        "merchant": "棋"
+      }
+    ],
+    "warnings": [],
+    "review": [],
+    "trace": [
+      {
+        "row": 1,
+        "t": "支付宝#M1",
+        "r": null,
+        "o": null,
+        "n": 500,
+        "party": "self"
+      },
+      {
+        "row": 2,
+        "t": "支付宝#M1",
+        "r": null,
+        "o": null,
+        "n": 500,
+        "party": "self"
+      },
+      {
+        "row": 3,
+        "t": "支付宝#M2",
+        "r": null,
+        "o": null,
+        "n": 600,
+        "party": "self"
+      }
+    ]
+  },
+  {
+    "id": "5jrmhex5",
+    "gross": 1800,
+    "refund": 0,
+    "net": 1800,
+    "count": 2,
+    "merchants": [
+      "柿",
+      "栗"
+    ],
+    "conflict": false,
+    "status": {
+      "微信#A1": "PAID",
+      "支付宝#A1": "PAID"
+    },
+    "accepted": [
+      {
+        "tx": "微信#A1",
+        "paid": 900,
+        "credit": 0,
+        "merchant": "栗"
+      },
+      {
+        "tx": "支付宝#A1",
+        "paid": 900,
+        "credit": 0,
+        "merchant": "柿"
+      }
+    ],
+    "warnings": [],
+    "review": [],
+    "trace": [
+      {
+        "row": 1,
+        "t": "微信#A1",
+        "r": null,
+        "o": null,
+        "n": 900,
+        "party": "self"
+      },
+      {
+        "row": 2,
+        "t": "支付宝#A1",
+        "r": null,
+        "o": null,
+        "n": 900,
+        "party": "self"
+      }
+    ]
+  },
+  {
+    "id": "d6ppj2dz",
+    "gross": 950,
+    "refund": 0,
+    "net": 950,
+    "count": 2,
+    "merchants": [
+      "沙",
+      "海"
+    ],
+    "conflict": false,
+    "status": {
+      "微信#Q4": "PAID",
+      "支付宝#Q4": "PAID"
+    },
+    "accepted": [
+      {
+        "tx": "微信#Q4",
+        "paid": 900,
+        "credit": 0,
+        "merchant": "沙"
+      },
+      {
+        "tx": "支付宝#Q4",
+        "paid": 50,
+        "credit": 0,
+        "merchant": "海"
+      }
+    ],
+    "warnings": [],
+    "review": [],
+    "trace": [
+      {
+        "row": 1,
+        "t": "微信#Q4",
+        "r": null,
+        "o": null,
+        "n": 900,
+        "party": "self"
+      },
+      {
+        "row": 2,
+        "t": "支付宝#Q4",
+        "r": null,
+        "o": null,
+        "n": 50,
+        "party": "self"
+      }
+    ]
+  },
+  {
+    "id": "vwqyuwgw",
+    "gross": 1100,
+    "refund": 0,
+    "net": 1100,
+    "count": 2,
+    "merchants": [
+      "棋"
+    ],
+    "conflict": false,
+    "status": {
+      "支付宝#M1": "PAID",
+      "支付宝#M2": "PAID"
+    },
+    "accepted": [
+      {
+        "tx": "支付宝#M1",
+        "paid": 500,
+        "credit": 0,
+        "merchant": "棋"
+      },
+      {
+        "tx": "支付宝#M2",
+        "paid": 600,
+        "credit": 0,
+        "merchant": "棋"
+      }
+    ],
+    "warnings": [],
+    "review": [],
+    "trace": [
+      {
+        "row": 1,
+        "t": "支付宝#M1",
+        "r": null,
+        "o": null,
+        "n": 500,
+        "party": "self"
+      },
+      {
+        "row": 2,
+        "t": "支付宝#M1",
+        "r": null,
+        "o": null,
+        "n": 500,
+        "party": "self"
+      },
+      {
+        "row": 3,
+        "t": "支付宝#M2",
+        "r": null,
+        "o": null,
+        "n": 600,
+        "party": "self"
+      }
+    ]
+  },
+  {
+    "id": "gpswv4wd",
+    "gross": 4201,
+    "refund": 0,
+    "net": 4201,
+    "count": 2,
+    "merchants": [
+      "声",
+      "音"
+    ],
+    "conflict": false,
+    "status": {
+      "微信#L3": "PAID",
+      "微信#L4": "PAID"
+    },
+    "accepted": [
+      {
+        "tx": "微信#L3",
+        "paid": 4100,
+        "credit": 0,
+        "merchant": "音"
+      },
+      {
+        "tx": "微信#L4",
+        "paid": 101,
+        "credit": 0,
+        "merchant": "声"
+      }
+    ],
+    "warnings": [],
+    "review": [],
+    "trace": [
+      {
+        "row": 1,
+        "t": "微信#L3",
+        "r": null,
+        "o": null,
+        "n": 4100,
+        "party": "self"
+      },
+      {
+        "row": 2,
+        "t": "微信#L3",
+        "r": null,
+        "o": null,
+        "n": 4100,
+        "party": "self"
+      },
+      {
+        "row": 3,
+        "t": "微信#L4",
+        "r": null,
+        "o": null,
+        "n": 101,
+        "party": "self"
+      }
+    ]
+  },
+  {
+    "id": "wj1z9ctn",
+    "gross": 11500,
+    "refund": 0,
+    "net": 11500,
+    "count": 2,
+    "merchants": [
+      "江",
+      "湖"
+    ],
+    "conflict": false,
+    "status": {
+      "支付宝#P3": "PAID",
+      "支付宝#P4": "PAID"
+    },
+    "accepted": [
+      {
+        "tx": "支付宝#P3",
+        "paid": 7000,
+        "credit": 0,
+        "merchant": "江"
+      },
+      {
+        "tx": "支付宝#P4",
+        "paid": 4500,
+        "credit": 0,
+        "merchant": "湖"
+      }
+    ],
+    "warnings": [],
+    "review": [],
+    "trace": [
+      {
+        "row": 1,
+        "t": "支付宝#P3",
+        "r": null,
+        "o": null,
+        "n": 7000,
+        "party": "self"
+      },
+      {
+        "row": 2,
+        "t": "支付宝#P4",
+        "r": null,
+        "o": null,
+        "n": 4500,
+        "party": "self"
+      }
+    ]
+  },
+  {
+    "id": "qytlbvru",
+    "gross": 950,
+    "refund": 0,
+    "net": 950,
+    "count": 2,
+    "merchants": [
+      "沙",
+      "海"
+    ],
+    "conflict": true,
+    "status": {
+      "微信#Q4": "PAID",
+      "支付宝#Q4": "PAID"
+    },
+    "accepted": [
+      {
+        "tx": "微信#Q4",
+        "paid": 900,
+        "credit": 0,
+        "merchant": "沙"
+      },
+      {
+        "tx": "支付宝#Q4",
+        "paid": 50,
+        "credit": 0,
+        "merchant": "海"
+      }
+    ],
+    "warnings": [],
+    "review": [
+      3
+    ],
+    "trace": [
+      {
+        "row": 1,
+        "t": "微信#Q4",
+        "r": null,
+        "o": null,
+        "n": 900,
+        "party": "self"
+      },
+      {
+        "row": 2,
+        "t": "支付宝#Q4",
+        "r": null,
+        "o": null,
+        "n": 50,
+        "party": "self"
+      },
+      {
+        "row": 3,
+        "t": null,
+        "r": null,
+        "o": null,
+        "n": 200,
+        "party": "self"
+      }
+    ]
+  },
+  {
+    "id": "ax9k190v",
+    "gross": 798,
+    "refund": 0,
+    "net": 798,
+    "count": 2,
+    "merchants": [
+      "暮"
+    ],
+    "conflict": false,
+    "status": {
+      "微信#N3": "PAID",
+      "微信#N4": "PAID"
+    },
+    "accepted": [
+      {
+        "tx": "微信#N3",
+        "paid": 399,
+        "credit": 0,
+        "merchant": "暮"
+      },
+      {
+        "tx": "微信#N4",
+        "paid": 399,
+        "credit": 0,
+        "merchant": "暮"
+      }
+    ],
+    "warnings": [],
+    "review": [],
+    "trace": [
+      {
+        "row": 1,
+        "t": "微信#N3",
+        "r": null,
+        "o": null,
+        "n": 399,
+        "party": "self"
+      },
+      {
+        "row": 2,
+        "t": "微信#N4",
+        "r": null,
+        "o": null,
+        "n": 399,
+        "party": "self"
+      }
+    ]
+  },
+  {
+    "id": "cbb3gth5",
+    "gross": 2000,
+    "refund": 0,
+    "net": 2000,
+    "count": 1,
+    "merchants": [
+      "舟"
+    ],
+    "conflict": false,
+    "status": {
+      "支付宝#H2": "PAID"
+    },
+    "accepted": [
+      {
+        "tx": "支付宝#H2",
+        "paid": 2000,
+        "credit": 0,
+        "merchant": "舟"
+      }
+    ],
+    "warnings": [],
+    "review": [],
+    "trace": [
+      {
+        "row": 1,
+        "t": "支付宝#H1",
+        "r": null,
+        "o": null,
+        "n": 2800,
+        "party": "self"
+      },
+      {
+        "row": 2,
+        "t": "支付宝#H1",
+        "r": null,
+        "o": null,
+        "n": 2800,
+        "party": "other"
+      },
+      {
+        "row": 3,
+        "t": "支付宝#H2",
+        "r": null,
+        "o": null,
+        "n": 2000,
+        "party": "self"
+      }
+    ]
+  },
+  {
+    "id": "c5pgwdt9",
+    "gross": 0,
+    "refund": 0,
+    "net": 0,
+    "count": 0,
+    "merchants": [],
+    "conflict": false,
+    "status": {},
+    "accepted": [],
+    "warnings": [],
+    "review": [],
+    "trace": [
+      {
+        "row": 1,
+        "t": "微信#F1",
+        "r": null,
+        "o": null,
+        "n": 1500,
+        "party": "self"
+      },
+      {
+        "row": 2,
+        "t": "微信#F1",
+        "r": null,
+        "o": null,
+        "n": 1500,
+        "party": "self"
+      },
+      {
+        "row": 3,
+        "t": "微信#F1",
+        "r": null,
+        "o": null,
+        "n": 1500,
+        "party": "self"
+      }
+    ]
+  },
+  {
+    "id": "a0edh5de",
+    "gross": 800,
+    "refund": 0,
+    "net": 800,
+    "count": 2,
+    "merchants": [
+      "光",
+      "天"
+    ],
+    "conflict": false,
+    "status": {
+      "支付宝#B4": "PAID",
+      "微信#B4": "PAID"
+    },
+    "accepted": [
+      {
+        "tx": "支付宝#B4",
+        "paid": 500,
+        "credit": 0,
+        "merchant": "光"
+      },
+      {
+        "tx": "微信#B4",
+        "paid": 300,
+        "credit": 0,
+        "merchant": "天"
+      }
+    ],
+    "warnings": [],
+    "review": [],
+    "trace": [
+      {
+        "row": 1,
+        "t": "支付宝#B4",
+        "r": null,
+        "o": null,
+        "n": 500,
+        "party": "self"
+      },
+      {
+        "row": 2,
+        "t": "微信#B4",
+        "r": null,
+        "o": null,
+        "n": 300,
+        "party": "self"
+      }
+    ]
+  },
+  {
+    "id": "gm9n1h2k",
+    "gross": 0,
+    "refund": 0,
+    "net": 0,
+    "count": 0,
+    "merchants": [],
+    "conflict": false,
+    "status": {},
+    "accepted": [],
+    "warnings": [],
+    "review": [],
+    "trace": [
+      {
+        "row": 1,
+        "t": "微信#S2",
+        "r": null,
+        "o": null,
+        "n": 2900,
+        "party": "self"
+      },
+      {
+        "row": 2,
+        "t": "支付宝#S2",
+        "r": null,
+        "o": null,
+        "n": 2900,
+        "party": "self"
+      },
+      {
+        "row": 3,
+        "t": "支付宝#S2",
+        "r": null,
+        "o": null,
+        "n": 2900,
+        "party": "self"
+      },
+      {
+        "row": 4,
+        "t": "微信#S2",
+        "r": null,
+        "o": null,
+        "n": 2900,
+        "party": "self"
+      }
+    ]
+  },
+  {
+    "id": "kjsb0o3w",
+    "gross": 2000,
+    "refund": 0,
+    "net": 2000,
+    "count": 1,
+    "merchants": [
+      "舟"
+    ],
+    "conflict": false,
+    "status": {
+      "支付宝#H2": "PAID"
+    },
+    "accepted": [
+      {
+        "tx": "支付宝#H2",
+        "paid": 2000,
+        "credit": 0,
+        "merchant": "舟"
+      }
+    ],
+    "warnings": [],
+    "review": [],
+    "trace": [
+      {
+        "row": 1,
+        "t": "支付宝#H1",
+        "r": null,
+        "o": null,
+        "n": 2800,
+        "party": "self"
+      },
+      {
+        "row": 2,
+        "t": "支付宝#H1",
+        "r": null,
+        "o": null,
+        "n": 2800,
+        "party": "other"
+      },
+      {
+        "row": 3,
+        "t": "支付宝#H2",
+        "r": null,
+        "o": null,
+        "n": 2000,
+        "party": "self"
+      }
+    ]
+  },
+  {
+    "id": "xsivp75l",
+    "gross": 250,
+    "refund": 0,
+    "net": 250,
+    "count": 1,
+    "merchants": [
+      "乙"
+    ],
+    "conflict": false,
+    "status": {
+      "支付宝#D2": "PAID"
+    },
+    "accepted": [
+      {
+        "tx": "支付宝#D2",
+        "paid": 250,
+        "credit": 0,
+        "merchant": "乙"
+      }
+    ],
+    "warnings": [],
+    "review": [],
+    "trace": [
+      {
+        "row": 1,
+        "t": "微信#D2",
+        "r": null,
+        "o": null,
+        "n": 250,
+        "party": "self"
+      },
+      {
+        "row": 2,
+        "t": "支付宝#D2",
+        "r": null,
+        "o": null,
+        "n": 250,
+        "party": "self"
+      },
+      {
+        "row": 3,
+        "t": "微信#D2",
+        "r": null,
+        "o": null,
+        "n": 250,
+        "party": "self"
+      }
+    ]
+  },
+  {
+    "id": "p4f3kiop",
+    "gross": 1800,
+    "refund": 0,
+    "net": 1800,
+    "count": 2,
+    "merchants": [
+      "柿",
+      "栗"
+    ],
+    "conflict": false,
+    "status": {
+      "微信#A1": "PAID",
+      "支付宝#A1": "PAID"
+    },
+    "accepted": [
+      {
+        "tx": "微信#A1",
+        "paid": 900,
+        "credit": 0,
+        "merchant": "栗"
+      },
+      {
+        "tx": "支付宝#A1",
+        "paid": 900,
+        "credit": 0,
+        "merchant": "柿"
+      }
+    ],
+    "warnings": [],
+    "review": [],
+    "trace": [
+      {
+        "row": 1,
+        "t": "微信#A1",
+        "r": null,
+        "o": null,
+        "n": 900,
+        "party": "self"
+      },
+      {
+        "row": 2,
+        "t": "支付宝#A1",
+        "r": null,
+        "o": null,
+        "n": 900,
+        "party": "self"
+      }
+    ]
+  },
+  {
+    "id": "mh5le2vp",
+    "gross": 1700,
+    "refund": 0,
+    "net": 1700,
+    "count": 1,
+    "merchants": [
+      "岛"
+    ],
+    "conflict": false,
+    "status": {
+      "支付宝#R7": "PAID"
+    },
+    "accepted": [
+      {
+        "tx": "支付宝#R7",
+        "paid": 1700,
+        "credit": 0,
+        "merchant": "岛"
+      }
+    ],
+    "warnings": [],
+    "review": [],
+    "trace": [
+      {
+        "row": 1,
+        "t": "支付宝#R7",
+        "r": null,
+        "o": null,
+        "n": 1700,
+        "party": "self"
+      },
+      {
+        "row": 2,
+        "t": "支付宝#R7",
+        "r": null,
+        "o": null,
+        "n": 1700,
+        "party": "self"
+      }
+    ]
+  },
+  {
+    "id": "26xmr3yr",
+    "gross": 1900,
+    "refund": 0,
+    "net": 1900,
+    "count": 1,
+    "merchants": [
+      "西"
+    ],
+    "conflict": false,
+    "status": {
+      "微信#J6": "PAID"
+    },
+    "accepted": [
+      {
+        "tx": "微信#J6",
+        "paid": 1900,
+        "credit": 0,
+        "merchant": "西"
+      }
+    ],
+    "warnings": [],
+    "review": [],
+    "trace": [
+      {
+        "row": 1,
+        "t": "支付宝#J5",
+        "r": null,
+        "o": null,
+        "n": 3160,
+        "party": "self"
+      },
+      {
+        "row": 2,
+        "t": "支付宝#J5",
+        "r": null,
+        "o": null,
+        "n": 3160,
+        "party": "self"
+      },
+      {
+        "row": 3,
+        "t": "微信#J6",
+        "r": null,
+        "o": null,
+        "n": 1900,
+        "party": "self"
+      }
+    ]
+  }
+]
