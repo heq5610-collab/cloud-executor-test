@@ -1,0 +1,78 @@
+{
+  "permits": [
+    [
+      "宿迁泽迈科技有限公司",
+      "苏B2-20261720",
+      "https://jsca.miit.gov.cn/ztzl/xzzfhxzcfdxyxxgs/shgs/xzxkgs/art/2026/art_98e8945d02f24df1900e6969e0bdbf27.html"
+    ],
+    [
+      "宿迁创盛网络科技有限公司",
+      "苏B2-20250390",
+      "https://jsca.miit.gov.cn/ztzl/xzzfhxzcfdxyxxgs/shgs/xzxkgs/art/2025/art_020afbf2a3e34af48e4df12c6b8c184f.html"
+    ]
+  ],
+  "stores": [
+    [
+      "甜丸",
+      "应用宝",
+      "2026-12-04",
+      "3.0.2",
+      "开发商、运营商、主办者",
+      "宿迁泽迈科技有限公司",
+      "苏ICP备2026018280号-3A",
+      "https://sj.qq.com/appdetail/com.shihao.sweet"
+    ],
+    [
+      "甜丸",
+      "小米",
+      "2026-12-29",
+      "3.0.2",
+      "开发者",
+      "源飞网络科技（广州）有限公司",
+      null,
+      "https://app.mi.com/details?id=com.shihao.sweet"
+    ],
+    [
+      "初恋星球",
+      "应用宝",
+      "2026-11-20",
+      null,
+      "开发商、运营商、主办者",
+      "宿迁创盛网络科技有限公司",
+      "苏ICP备2024142044号-4A",
+      "https://sj.qq.com/appdetail/com.chuangsheng.tianu"
+    ],
+    [
+      "初恋星球",
+      "小米",
+      "2026-11-18",
+      null,
+      "开发者",
+      "宿迁创盛网络科技有限公司",
+      null,
+      "https://app.mi.com/details?id=com.chuangsheng.tianu"
+    ]
+  ],
+  "honorOperator": "UNKNOWN",
+  "control": "UNKNOWN",
+  "complaint": "17403824034",
+  "entry": [
+    "https://tousu.sina.com.cn/complaint/view/17403824034",
+    "https://tousu.sina.cn/complaint/view/17403824034/"
+  ],
+  "source": "R2 lead.json + visible complaint detail, truncated, processing, refund requested",
+  "target": "宿迁泽迈科技有限公司",
+  "allegedOperator": "宿迁创盛网络科技有限公司",
+  "ad": "UNKNOWN",
+  "userRecharge": {
+    "claimedFen": 1068180,
+    "claimedCount": 20,
+    "verifiedRows": [],
+    "first": "UNKNOWN",
+    "merchant": "UNKNOWN",
+    "settlement": "UNKNOWN",
+    "refundCredit": "UNKNOWN"
+  },
+  "guild": "UNKNOWN",
+  "company": "https://tousu.sina.com.cn/company/view/?couid=7891254225"
+}

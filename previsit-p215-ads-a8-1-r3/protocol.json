@@ -1,0 +1,7 @@
+{
+  "scope": "公开证据复核，已见材料，非盲测",
+  "base": "previsit-p215-ads-a8-1/public.json",
+  "key": "投诉编号",
+  "fields": "before=base.object, now=本次投诉对象, borrow=可见正文含借, closeness=含亲密度, both=两种分配文字共现。仅检查页面可读文字，不含附件。",
+  "payment": "同单订单、时间、成功金额与商户字段对应后方可确认，退款另核渠道入账"
+}
