@@ -1,0 +1,80 @@
+{
+  "Z": 8,
+  "T": 10,
+  "decemberZ": 5,
+  "decemberT": 0,
+  "scenarios": {
+    "today": [
+      {
+        "time": "2026-12-29 00:54",
+        "boundaryClosed": true,
+        "boundaryFiled": false,
+        "numberedCandidates": 4
+      },
+      {
+        "time": "2026-12-30 00:21",
+        "boundaryClosed": false,
+        "boundaryFiled": false,
+        "numberedCandidates": 4
+      },
+      {
+        "time": "2026-12-30 10:25",
+        "boundaryClosed": false,
+        "boundaryFiled": false,
+        "numberedCandidates": 4
+      }
+    ],
+    "previous": [
+      {
+        "time": "2026-12-29 00:54",
+        "boundaryClosed": true,
+        "boundaryFiled": false,
+        "numberedCandidates": 4
+      },
+      {
+        "time": "2026-12-30 00:21",
+        "boundaryClosed": true,
+        "boundaryFiled": false,
+        "numberedCandidates": 4
+      },
+      {
+        "time": "2026-12-30 10:25",
+        "boundaryClosed": true,
+        "boundaryFiled": false,
+        "numberedCandidates": 4
+      }
+    ],
+    "elapsed": [
+      {
+        "time": "2026-12-29 00:54",
+        "boundaryClosed": true,
+        "boundaryFiled": false,
+        "numberedCandidates": 4
+      },
+      {
+        "time": "2026-12-30 00:21",
+        "boundaryClosed": true,
+        "boundaryFiled": false,
+        "numberedCandidates": 4
+      },
+      {
+        "time": "2026-12-30 10:25",
+        "boundaryClosed": true,
+        "boundaryFiled": false,
+        "numberedCandidates": 4
+      }
+    ]
+  },
+  "diffAll": [
+    -3,
+    -1,
+    -1
+  ],
+  "diffSameDay": [
+    100,
+    4,
+    4
+  ],
+  "verifiedCredits": 0,
+  "refundCount": null
+}
