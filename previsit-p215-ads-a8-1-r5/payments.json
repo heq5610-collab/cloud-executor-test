@@ -1,0 +1,47 @@
+{
+  "target": {
+    "id": "17403824034",
+    "date": "2026-12-30",
+    "allegedPeriod": [
+      "2026-12-28",
+      "2026-12-29"
+    ],
+    "claimedCount": 20,
+    "claimedFen": 1068180,
+    "verifiedOrders": [],
+    "firstPayment": "UNKNOWN",
+    "merchant": "UNKNOWN",
+    "settlement": "UNKNOWN",
+    "refund": "UNKNOWN",
+    "ad": "UNKNOWN",
+    "guild": "UNKNOWN",
+    "actualBorrowing": "UNKNOWN",
+    "secondId": "UNKNOWN"
+  },
+  "controls": [
+    {
+      "id": "17403771450",
+      "listedYuan": [
+        998,
+        998,
+        298,
+        500,
+        1000
+      ],
+      "caseYuan": 3794,
+      "requestYuan": 37994,
+      "merchant": "UNKNOWN"
+    },
+    {
+      "id": "17395991517",
+      "claimedYuan": 3613,
+      "claimedChannel": "微信支付",
+      "merchant": "UNKNOWN"
+    },
+    {
+      "id": "17403774016",
+      "requestedYuan": 747,
+      "refundCredit": "UNKNOWN"
+    }
+  ]
+}
