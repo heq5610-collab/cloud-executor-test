@@ -1,0 +1,1 @@
+P21.5 R24 only. Freeze before new inputs. Test separate threat warnings even if m=U, different service periods, negated debt advice and alias changes. Compare dev and post using identical rules. Hold out all prior prompts. No production, autofill, P22 or external reporting.
