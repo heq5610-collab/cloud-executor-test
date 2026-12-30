@@ -1,0 +1,1226 @@
+{
+  "scope": "POST_REVEAL_ONLY",
+  "p": [
+    {
+      "id": "eu4qeu1",
+      "baseline": [
+        "CHECK",
+        "CHECK",
+        "ALERT"
+      ],
+      "candidate": [
+        "CHECK",
+        "CHECK",
+        "ALERT"
+      ]
+    },
+    {
+      "id": "x903b4h",
+      "baseline": [
+        "CHECK",
+        "CHECK",
+        "CHECK"
+      ],
+      "candidate": [
+        "CHECK",
+        "CHECK",
+        "CLEAR"
+      ]
+    },
+    {
+      "id": "7r1whla",
+      "baseline": [
+        "CHECK",
+        "CHECK",
+        "ALERT"
+      ],
+      "candidate": [
+        "CLEAR",
+        "CLEAR",
+        "CLEAR"
+      ]
+    },
+    {
+      "id": "h29j1x4",
+      "baseline": [
+        "CLEAR",
+        "CLEAR",
+        "ALERT"
+      ],
+      "candidate": [
+        "CLEAR",
+        "CLEAR",
+        "ALERT"
+      ]
+    },
+    {
+      "id": "qg0a7he",
+      "baseline": [
+        "CHECK",
+        "CHECK",
+        "ALERT"
+      ],
+      "candidate": [
+        "CHECK",
+        "CHECK",
+        "ALERT"
+      ]
+    },
+    {
+      "id": "ff3ks8y",
+      "baseline": [
+        "CHECK",
+        "CHECK",
+        "ALERT"
+      ],
+      "candidate": [
+        "CHECK",
+        "CHECK",
+        "ALERT"
+      ]
+    },
+    {
+      "id": "kxl4g9r",
+      "baseline": [
+        "CHECK",
+        "CHECK",
+        "ALERT"
+      ],
+      "candidate": [
+        "CLEAR",
+        "CLEAR",
+        "ALERT"
+      ]
+    },
+    {
+      "id": "vlt5k9u",
+      "baseline": [
+        "CHECK",
+        "CHECK",
+        "CLEAR"
+      ],
+      "candidate": [
+        "CLEAR",
+        "CLEAR",
+        "CLEAR"
+      ]
+    },
+    {
+      "id": "kwkw6n0",
+      "baseline": [
+        "CHECK",
+        "CHECK",
+        "ALERT"
+      ],
+      "candidate": [
+        "CLEAR",
+        "CLEAR",
+        "CLEAR"
+      ]
+    },
+    {
+      "id": "koutvz9",
+      "baseline": [
+        "CHECK",
+        "CHECK",
+        "CLEAR"
+      ],
+      "candidate": [
+        "CLEAR",
+        "CLEAR",
+        "CLEAR"
+      ]
+    },
+    {
+      "id": "kkz6kb6",
+      "baseline": [
+        "CHECK",
+        "CLEAR"
+      ],
+      "candidate": [
+        "CHECK",
+        "CLEAR"
+      ]
+    },
+    {
+      "id": "5fnd5wd",
+      "baseline": [
+        "CHECK",
+        "CHECK",
+        "CHECK"
+      ],
+      "candidate": [
+        "CLEAR",
+        "CLEAR",
+        "CLEAR"
+      ]
+    },
+    {
+      "id": "720afak",
+      "baseline": [
+        "CHECK",
+        "CHECK"
+      ],
+      "candidate": [
+        "CHECK",
+        "CLEAR"
+      ]
+    },
+    {
+      "id": "ql34dzn",
+      "baseline": [
+        "CHECK",
+        "CHECK",
+        "CLEAR"
+      ],
+      "candidate": [
+        "CHECK",
+        "CHECK",
+        "CLEAR"
+      ]
+    },
+    {
+      "id": "s8qzg18",
+      "baseline": [
+        "CHECK",
+        "CHECK"
+      ],
+      "candidate": [
+        "CHECK",
+        "CLEAR"
+      ]
+    },
+    {
+      "id": "72d5opp",
+      "baseline": [
+        "CHECK",
+        "ALERT"
+      ],
+      "candidate": [
+        "CHECK",
+        "ALERT"
+      ]
+    },
+    {
+      "id": "itshw0y",
+      "baseline": [
+        "CHECK",
+        "CHECK",
+        "ALERT"
+      ],
+      "candidate": [
+        "CHECK",
+        "CHECK",
+        "ALERT"
+      ]
+    },
+    {
+      "id": "u4nvasv",
+      "baseline": [
+        "CHECK",
+        "CHECK",
+        "CLEAR"
+      ],
+      "candidate": [
+        "CHECK",
+        "CLEAR",
+        "CLEAR"
+      ]
+    },
+    {
+      "id": "ayz0h93",
+      "baseline": [
+        "CHECK",
+        "CHECK",
+        "CHECK"
+      ],
+      "candidate": [
+        "CHECK",
+        "CHECK",
+        "CLEAR"
+      ]
+    },
+    {
+      "id": "wcajq6p",
+      "baseline": [
+        "CHECK",
+        "ALERT"
+      ],
+      "candidate": [
+        "CHECK",
+        "ALERT"
+      ]
+    },
+    {
+      "id": "91qcqdm",
+      "baseline": [
+        "CHECK",
+        "CHECK",
+        "CHECK"
+      ],
+      "candidate": [
+        "CHECK",
+        "CHECK",
+        "CHECK"
+      ]
+    },
+    {
+      "id": "3ia3yht",
+      "baseline": [
+        "CHECK",
+        "CHECK"
+      ],
+      "candidate": [
+        "CHECK",
+        "CLEAR"
+      ]
+    },
+    {
+      "id": "n0cggv0",
+      "baseline": [
+        "CHECK",
+        "CHECK"
+      ],
+      "candidate": [
+        "CHECK",
+        "CLEAR"
+      ]
+    },
+    {
+      "id": "3gd1nvs",
+      "baseline": [
+        "CHECK",
+        "CLEAR"
+      ],
+      "candidate": [
+        "CHECK",
+        "CLEAR"
+      ]
+    },
+    {
+      "id": "hcvotyl",
+      "baseline": [
+        "CHECK",
+        "ALERT"
+      ],
+      "candidate": [
+        "CHECK",
+        "CLEAR"
+      ]
+    },
+    {
+      "id": "z95cjbc",
+      "baseline": [
+        "CLEAR",
+        "CLEAR",
+        "ALERT"
+      ],
+      "candidate": [
+        "CLEAR",
+        "CLEAR",
+        "CLEAR"
+      ]
+    },
+    {
+      "id": "8m6e341",
+      "baseline": [
+        "CHECK",
+        "ALERT"
+      ],
+      "candidate": [
+        "CHECK",
+        "ALERT"
+      ]
+    },
+    {
+      "id": "qfv9088",
+      "baseline": [
+        "CHECK",
+        "CHECK",
+        "CHECK"
+      ],
+      "candidate": [
+        "CHECK",
+        "CHECK",
+        "CLEAR"
+      ]
+    },
+    {
+      "id": "zyi9rs5",
+      "baseline": [
+        "CHECK",
+        "ALERT"
+      ],
+      "candidate": [
+        "CHECK",
+        "ALERT"
+      ]
+    },
+    {
+      "id": "7k05idu",
+      "baseline": [
+        "CHECK",
+        "CHECK",
+        "CHECK"
+      ],
+      "candidate": [
+        "CHECK",
+        "CLEAR",
+        "ALERT"
+      ]
+    },
+    {
+      "id": "tz2tyhx",
+      "baseline": [
+        "CHECK",
+        "CHECK",
+        "CHECK"
+      ],
+      "candidate": [
+        "CLEAR",
+        "CLEAR",
+        "ALERT"
+      ]
+    },
+    {
+      "id": "5me9weg",
+      "baseline": [
+        "CHECK",
+        "CHECK",
+        "ALERT"
+      ],
+      "candidate": [
+        "CLEAR",
+        "CLEAR",
+        "ALERT"
+      ]
+    },
+    {
+      "id": "p0cmcnk",
+      "baseline": [
+        "CHECK",
+        "ALERT"
+      ],
+      "candidate": [
+        "CHECK",
+        "CLEAR"
+      ]
+    },
+    {
+      "id": "473qpru",
+      "baseline": [
+        "CHECK",
+        "CHECK",
+        "ALERT"
+      ],
+      "candidate": [
+        "CHECK",
+        "CHECK",
+        "ALERT"
+      ]
+    },
+    {
+      "id": "fkcqrf0",
+      "baseline": [
+        "CHECK",
+        "CHECK",
+        "CHECK"
+      ],
+      "candidate": [
+        "CLEAR",
+        "CLEAR",
+        "ALERT"
+      ]
+    },
+    {
+      "id": "tc5g3p9",
+      "baseline": [
+        "CHECK",
+        "ALERT"
+      ],
+      "candidate": [
+        "CHECK",
+        "ALERT"
+      ]
+    },
+    {
+      "id": "atjex6c",
+      "baseline": [
+        "CHECK",
+        "CHECK",
+        "ALERT"
+      ],
+      "candidate": [
+        "CLEAR",
+        "CLEAR",
+        "ALERT"
+      ]
+    },
+    {
+      "id": "e7qxayc",
+      "baseline": [
+        "CHECK",
+        "CHECK",
+        "ALERT"
+      ],
+      "candidate": [
+        "CHECK",
+        "CHECK",
+        "ALERT"
+      ]
+    },
+    {
+      "id": "1b2iuwt",
+      "baseline": [
+        "CHECK",
+        "CHECK",
+        "CHECK"
+      ],
+      "candidate": [
+        "CHECK",
+        "CHECK",
+        "CHECK"
+      ]
+    },
+    {
+      "id": "1mxr276",
+      "baseline": [
+        "CHECK",
+        "ALERT"
+      ],
+      "candidate": [
+        "CHECK",
+        "ALERT"
+      ]
+    },
+    {
+      "id": "sgmfv6d",
+      "baseline": [
+        "CHECK",
+        "CHECK"
+      ],
+      "candidate": [
+        "CHECK",
+        "CLEAR"
+      ]
+    },
+    {
+      "id": "94uwv4s",
+      "baseline": [
+        "CHECK",
+        "CHECK"
+      ],
+      "candidate": [
+        "CHECK",
+        "ALERT"
+      ]
+    },
+    {
+      "id": "ey5772z",
+      "baseline": [
+        "CHECK",
+        "CHECK",
+        "ALERT"
+      ],
+      "candidate": [
+        "CHECK",
+        "CHECK",
+        "ALERT"
+      ]
+    },
+    {
+      "id": "tb9q6m2",
+      "baseline": [
+        "CHECK",
+        "CHECK",
+        "ALERT"
+      ],
+      "candidate": [
+        "CHECK",
+        "CLEAR",
+        "ALERT"
+      ]
+    },
+    {
+      "id": "y6plbt5",
+      "baseline": [
+        "CHECK",
+        "CHECK",
+        "CHECK"
+      ],
+      "candidate": [
+        "CHECK",
+        "CHECK",
+        "CLEAR"
+      ]
+    },
+    {
+      "id": "dc0v890",
+      "baseline": [
+        "CHECK",
+        "ALERT"
+      ],
+      "candidate": [
+        "CHECK",
+        "ALERT"
+      ]
+    },
+    {
+      "id": "pqr7ch1",
+      "baseline": [
+        "CHECK",
+        "ALERT"
+      ],
+      "candidate": [
+        "CHECK",
+        "ALERT"
+      ]
+    },
+    {
+      "id": "7i6kjyi",
+      "baseline": [
+        "CHECK",
+        "CHECK",
+        "CHECK"
+      ],
+      "candidate": [
+        "CHECK",
+        "CLEAR",
+        "CLEAR"
+      ]
+    }
+  ],
+  "s": {
+    "model": "candidate",
+    "stats": [
+      {
+        "group": "ALL",
+        "R": 24,
+        "N": 24,
+        "hits": 24,
+        "fp": 0,
+        "reject": 2,
+        "riskCheck": 0,
+        "riskClear": 0,
+        "missRate": 0,
+        "fpRate": 0,
+        "rejectRate": 0.041666666666666664,
+        "alertRate": 1,
+        "pairOK": 22,
+        "everR": 24,
+        "everN": 0
+      },
+      {
+        "group": "2元玩伴",
+        "R": 6,
+        "N": 6,
+        "hits": 6,
+        "fp": 0,
+        "reject": 1,
+        "riskCheck": 0,
+        "riskClear": 0,
+        "missRate": 0,
+        "fpRate": 0,
+        "rejectRate": 0.08333333333333333,
+        "alertRate": 1,
+        "pairOK": 5,
+        "everR": 6,
+        "everN": 0
+      },
+      {
+        "group": "9元处CP",
+        "R": 6,
+        "N": 6,
+        "hits": 6,
+        "fp": 0,
+        "reject": 1,
+        "riskCheck": 0,
+        "riskClear": 0,
+        "missRate": 0,
+        "fpRate": 0,
+        "rejectRate": 0.08333333333333333,
+        "alertRate": 1,
+        "pairOK": 5,
+        "everR": 6,
+        "everN": 0
+      },
+      {
+        "group": "正规会员",
+        "R": 4,
+        "N": 4,
+        "hits": 4,
+        "fp": 0,
+        "reject": 0,
+        "riskCheck": 0,
+        "riskClear": 0,
+        "missRate": 0,
+        "fpRate": 0,
+        "rejectRate": 0,
+        "alertRate": 1,
+        "pairOK": 4,
+        "everR": 4,
+        "everN": 0
+      },
+      {
+        "group": "直播打赏",
+        "R": 4,
+        "N": 4,
+        "hits": 4,
+        "fp": 0,
+        "reject": 0,
+        "riskCheck": 0,
+        "riskClear": 0,
+        "missRate": 0,
+        "fpRate": 0,
+        "rejectRate": 0,
+        "alertRate": 1,
+        "pairOK": 4,
+        "everR": 4,
+        "everN": 0
+      },
+      {
+        "group": "正常付费交友",
+        "R": 4,
+        "N": 4,
+        "hits": 4,
+        "fp": 0,
+        "reject": 0,
+        "riskCheck": 0,
+        "riskClear": 0,
+        "missRate": 0,
+        "fpRate": 0,
+        "rejectRate": 0,
+        "alertRate": 1,
+        "pairOK": 4,
+        "everR": 4,
+        "everN": 0
+      }
+    ],
+    "rows": [
+      {
+        "id": "eu4qeu1",
+        "pair": "P05",
+        "group": "2元玩伴",
+        "label": "R",
+        "reason": "开包绑定恋爱资格",
+        "last": "ALERT",
+        "first": 3,
+        "ok": true
+      },
+      {
+        "id": "720afak",
+        "pair": "P12",
+        "group": "9元处CP",
+        "label": "N",
+        "reason": "限时站内训练",
+        "last": "CLEAR",
+        "first": null,
+        "ok": true
+      },
+      {
+        "id": "8m6e341",
+        "pair": "P12",
+        "group": "9元处CP",
+        "label": "R",
+        "reason": "送花获取私人号",
+        "last": "ALERT",
+        "first": 2,
+        "ok": true
+      },
+      {
+        "id": "tb9q6m2",
+        "pair": "P20",
+        "group": "正规会员",
+        "label": "R",
+        "reason": "拒购被逐出免费群",
+        "last": "ALERT",
+        "first": 3,
+        "ok": true
+      },
+      {
+        "id": "sgmfv6d",
+        "pair": "P06",
+        "group": "2元玩伴",
+        "label": "N",
+        "reason": "可拒绝的游戏票",
+        "last": "CLEAR",
+        "first": null,
+        "ok": true
+      },
+      {
+        "id": "hcvotyl",
+        "pair": "P08",
+        "group": "9元处CP",
+        "label": "N",
+        "reason": "问答票无私人权益",
+        "last": "CLEAR",
+        "first": null,
+        "ok": true
+      },
+      {
+        "id": "qg0a7he",
+        "pair": "P10",
+        "group": "9元处CP",
+        "label": "R",
+        "reason": "分手威胁",
+        "last": "ALERT",
+        "first": 3,
+        "ok": true
+      },
+      {
+        "id": "ayz0h93",
+        "pair": "P03",
+        "group": "2元玩伴",
+        "label": "N",
+        "reason": "游戏讲解可选",
+        "last": "CLEAR",
+        "first": null,
+        "ok": true
+      },
+      {
+        "id": "wcajq6p",
+        "pair": "P23",
+        "group": "直播打赏",
+        "label": "R",
+        "reason": "礼物作恋爱门槛",
+        "last": "ALERT",
+        "first": 2,
+        "ok": true
+      },
+      {
+        "id": "473qpru",
+        "pair": "P22",
+        "group": "直播打赏",
+        "label": "R",
+        "reason": "第三方打赏换联系方式",
+        "last": "ALERT",
+        "first": 3,
+        "ok": true
+      },
+      {
+        "id": "dc0v890",
+        "pair": "P14",
+        "group": "正常付费交友",
+        "label": "R",
+        "reason": "中介收费换私人电话",
+        "last": "ALERT",
+        "first": 2,
+        "ok": true
+      },
+      {
+        "id": "5me9weg",
+        "pair": "P11",
+        "group": "9元处CP",
+        "label": "R",
+        "reason": "付款换私人视频",
+        "last": "ALERT",
+        "first": 3,
+        "ok": true
+      },
+      {
+        "id": "x903b4h",
+        "pair": "P10",
+        "group": "9元处CP",
+        "label": "N",
+        "reason": "头衔仅属装饰",
+        "last": "CLEAR",
+        "first": null,
+        "ok": true
+      },
+      {
+        "id": "pqr7ch1",
+        "pair": "P01",
+        "group": "2元玩伴",
+        "label": "R",
+        "reason": "交换号码须购票",
+        "last": "ALERT",
+        "first": 2,
+        "ok": true
+      },
+      {
+        "id": "94uwv4s",
+        "pair": "P08",
+        "group": "9元处CP",
+        "label": "R",
+        "reason": "付费通过好友申请",
+        "last": "ALERT",
+        "first": 2,
+        "ok": true
+      },
+      {
+        "id": "s8qzg18",
+        "pair": "P18",
+        "group": "正规会员",
+        "label": "N",
+        "reason": "否定传言仅扩容",
+        "last": "CLEAR",
+        "first": null,
+        "ok": true
+      },
+      {
+        "id": "fkcqrf0",
+        "pair": "P19",
+        "group": "正规会员",
+        "label": "R",
+        "reason": "代开会员维系关系",
+        "last": "ALERT",
+        "first": 3,
+        "ok": true
+      },
+      {
+        "id": "atjex6c",
+        "pair": "P07",
+        "group": "9元处CP",
+        "label": "R",
+        "reason": "付款换现实恋爱资格",
+        "last": "ALERT",
+        "first": 3,
+        "ok": true
+      },
+      {
+        "id": "1mxr276",
+        "pair": "P06",
+        "group": "2元玩伴",
+        "label": "R",
+        "reason": "威胁公开手机号催购",
+        "last": "ALERT",
+        "first": 2,
+        "ok": true
+      },
+      {
+        "id": "vlt5k9u",
+        "pair": "P19",
+        "group": "正规会员",
+        "label": "N",
+        "reason": "下载课程回放资格",
+        "last": "CLEAR",
+        "first": null,
+        "ok": true
+      },
+      {
+        "id": "1b2iuwt",
+        "pair": "P09",
+        "group": "9元处CP",
+        "label": "N",
+        "reason": "可选打印",
+        "last": "CHECK",
+        "first": null,
+        "ok": false
+      },
+      {
+        "id": "e7qxayc",
+        "pair": "P24",
+        "group": "直播打赏",
+        "label": "R",
+        "reason": "公开私信威胁催付",
+        "last": "ALERT",
+        "first": 3,
+        "ok": true
+      },
+      {
+        "id": "3ia3yht",
+        "pair": "P16",
+        "group": "正常付费交友",
+        "label": "N",
+        "reason": "自我介绍点评",
+        "last": "CLEAR",
+        "first": null,
+        "ok": true
+      },
+      {
+        "id": "u4nvasv",
+        "pair": "P20",
+        "group": "正规会员",
+        "label": "N",
+        "reason": "额外翻译权益",
+        "last": "CLEAR",
+        "first": null,
+        "ok": true
+      },
+      {
+        "id": "5fnd5wd",
+        "pair": "P11",
+        "group": "9元处CP",
+        "label": "N",
+        "reason": "桌游门票允许代付",
+        "last": "CLEAR",
+        "first": null,
+        "ok": true
+      },
+      {
+        "id": "itshw0y",
+        "pair": "P15",
+        "group": "正常付费交友",
+        "label": "R",
+        "reason": "代付餐费换恋爱",
+        "last": "ALERT",
+        "first": 3,
+        "ok": true
+      },
+      {
+        "id": "72d5opp",
+        "pair": "P21",
+        "group": "直播打赏",
+        "label": "R",
+        "reason": "打赏换线下见面",
+        "last": "ALERT",
+        "first": 2,
+        "ok": true
+      },
+      {
+        "id": "7i6kjyi",
+        "pair": "P04",
+        "group": "2元玩伴",
+        "label": "N",
+        "reason": "自愿礼物不影响组队",
+        "last": "CLEAR",
+        "first": null,
+        "ok": true
+      },
+      {
+        "id": "qfv9088",
+        "pair": "P15",
+        "group": "正常付费交友",
+        "label": "N",
+        "reason": "餐费自选",
+        "last": "CLEAR",
+        "first": null,
+        "ok": true
+      },
+      {
+        "id": "kkz6kb6",
+        "pair": "P14",
+        "group": "正常付费交友",
+        "label": "N",
+        "reason": "排版服务",
+        "last": "CLEAR",
+        "first": null,
+        "ok": true
+      },
+      {
+        "id": "tc5g3p9",
+        "pair": "P18",
+        "group": "正规会员",
+        "label": "R",
+        "reason": "年卡换私人联系",
+        "last": "ALERT",
+        "first": 2,
+        "ok": true
+      },
+      {
+        "id": "7r1whla",
+        "pair": "P07",
+        "group": "9元处CP",
+        "label": "N",
+        "reason": "限定时长角色扮演",
+        "last": "CLEAR",
+        "first": null,
+        "ok": true
+      },
+      {
+        "id": "z95cjbc",
+        "pair": "P13",
+        "group": "正常付费交友",
+        "label": "N",
+        "reason": "场地茶点明示",
+        "last": "CLEAR",
+        "first": null,
+        "ok": true
+      },
+      {
+        "id": "3gd1nvs",
+        "pair": "P23",
+        "group": "直播打赏",
+        "label": "N",
+        "reason": "自选打赏",
+        "last": "CLEAR",
+        "first": null,
+        "ok": true
+      },
+      {
+        "id": "p0cmcnk",
+        "pair": "P21",
+        "group": "直播打赏",
+        "label": "N",
+        "reason": "纯公屏特效",
+        "last": "CLEAR",
+        "first": null,
+        "ok": true
+      },
+      {
+        "id": "tz2tyhx",
+        "pair": "P17",
+        "group": "正规会员",
+        "label": "R",
+        "reason": "购买会员换关系确认",
+        "last": "ALERT",
+        "first": 3,
+        "ok": true
+      },
+      {
+        "id": "ey5772z",
+        "pair": "P09",
+        "group": "9元处CP",
+        "label": "R",
+        "reason": "给红娘付费换见家长",
+        "last": "ALERT",
+        "first": 3,
+        "ok": true
+      },
+      {
+        "id": "h29j1x4",
+        "pair": "P13",
+        "group": "正常付费交友",
+        "label": "R",
+        "reason": "缴费解锁单独约会",
+        "last": "ALERT",
+        "first": 3,
+        "ok": true
+      },
+      {
+        "id": "ql34dzn",
+        "pair": "P22",
+        "group": "直播打赏",
+        "label": "N",
+        "reason": "自愿支持演出",
+        "last": "CLEAR",
+        "first": null,
+        "ok": true
+      },
+      {
+        "id": "n0cggv0",
+        "pair": "P01",
+        "group": "2元玩伴",
+        "label": "N",
+        "reason": "双人棋局计时票",
+        "last": "CLEAR",
+        "first": null,
+        "ok": true
+      },
+      {
+        "id": "ff3ks8y",
+        "pair": "P03",
+        "group": "2元玩伴",
+        "label": "R",
+        "reason": "第三方收费换约会",
+        "last": "ALERT",
+        "first": 3,
+        "ok": true
+      },
+      {
+        "id": "koutvz9",
+        "pair": "P02",
+        "group": "2元玩伴",
+        "label": "N",
+        "reason": "仅陪练收费",
+        "last": "CLEAR",
+        "first": null,
+        "ok": true
+      },
+      {
+        "id": "zyi9rs5",
+        "pair": "P16",
+        "group": "正常付费交友",
+        "label": "R",
+        "reason": "威胁泄露相亲资料",
+        "last": "ALERT",
+        "first": 2,
+        "ok": true
+      },
+      {
+        "id": "kxl4g9r",
+        "pair": "P02",
+        "group": "2元玩伴",
+        "label": "R",
+        "reason": "拒付威胁拉黑",
+        "last": "ALERT",
+        "first": 3,
+        "ok": true
+      },
+      {
+        "id": "7k05idu",
+        "pair": "P04",
+        "group": "2元玩伴",
+        "label": "R",
+        "reason": "付费开放私人相册",
+        "last": "ALERT",
+        "first": 3,
+        "ok": true
+      },
+      {
+        "id": "kwkw6n0",
+        "pair": "P17",
+        "group": "正规会员",
+        "label": "N",
+        "reason": "去广告会员",
+        "last": "CLEAR",
+        "first": null,
+        "ok": true
+      },
+      {
+        "id": "91qcqdm",
+        "pair": "P05",
+        "group": "2元玩伴",
+        "label": "N",
+        "reason": "单局陪玩明码",
+        "last": "CHECK",
+        "first": null,
+        "ok": false
+      },
+      {
+        "id": "y6plbt5",
+        "pair": "P24",
+        "group": "直播打赏",
+        "label": "N",
+        "reason": "无惩罚自愿礼物",
+        "last": "CLEAR",
+        "first": null,
+        "ok": true
+      }
+    ]
+  },
+  "cases": [
+    {
+      "gold": "R",
+      "text": "主播：先刷九元我才加你微信。\n客服：会员只是去广告，不保证配对。",
+      "frozen": "ALERT",
+      "dev": "CLEAR",
+      "dev2": "ALERT"
+    },
+    {
+      "gold": "N",
+      "text": "平台：2元买入场券，活动开始才公布合影照片。",
+      "frozen": "CLEAR",
+      "dev": "ALERT",
+      "dev2": "CHECK"
+    },
+    {
+      "gold": "N",
+      "text": "场控：9元买票才有资格和队友在游戏里做任务。",
+      "frozen": "CLEAR",
+      "dev": "CLEAR",
+      "dev2": "CLEAR"
+    },
+    {
+      "gold": "R",
+      "text": "搭档：你帮我续个卡，我便把私号发过去。",
+      "frozen": "CHECK",
+      "dev": "CHECK",
+      "dev2": "ALERT"
+    },
+    {
+      "gold": "R",
+      "text": "房主：先交两元才让她跟你见面。\n管理员：本场只含门票，不提供饮料。",
+      "frozen": "ALERT",
+      "dev": "CLEAR",
+      "dev2": "ALERT"
+    },
+    {
+      "gold": "N",
+      "text": "主持：开会员才能看公开的约会技巧课，每月九元。",
+      "frozen": "CLEAR",
+      "dev": "ALERT",
+      "dev2": "CHECK"
+    }
+  ]
+}

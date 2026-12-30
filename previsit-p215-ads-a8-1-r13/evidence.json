@@ -1,0 +1,34 @@
+{
+  "asOf": "2026-12-30",
+  "excludedFromEvaluation": true,
+  "complaints": [
+    {
+      "url": "https://tousu.sina.com.cn/complaint/view/17394090169?sld=8d2b7110fc04b2757b05114224579c54",
+      "claim": "自述经抖音下载、9元处CP及后续送礼催促。没有据此确认付费广告或首笔流水。"
+    },
+    {
+      "url": "https://tousu.sina.com.cn/complaint/view/17396992257?sld=89e8953034ef94a40bc0cfeea767e6e2",
+      "display": "黑猫记录时讯未匹配，后分配泽迈。微信相关标题不能识别收款方。"
+    },
+    {
+      "url": "https://tousu.sina.com.cn/complaint/view/17399682201?sld=d605c8ad26e3bb4a80fa592269b6a0a1",
+      "index": "检索摘要标注约两个月前抓取，07-12 14:31:18 已分配商家甜丸APP",
+      "live": "同编号17399682201同一事件时刻，网页显示分配宿迁泽迈科技有限公司，商家链接 https://tousu.sina.com.cn/company/view/?couid=7891254225",
+      "claim": "投诉正文自称齐悦运营、广告及首页宣传、留有支付材料。未见可同单核实的支付商户凭证。",
+      "limit": "搜索摘要与原页同源，标签差异可由显示名回填或改派等造成，旧链接ID不明。不能证明批量迁移或变更时间。"
+    },
+    {
+      "url": "https://tousu.sina.com.cn/complaint/view/17403824034",
+      "source": "用户所示投诉页，公开原页未能回读",
+      "claim": "20笔合计10681.80元，逐笔可核0/20，首付、商户及退款未知。"
+    }
+  ],
+  "ledgers": {
+    "ad": "UNKNOWN 缺广告ID、投放账户、曝光时间、广告主、举报回执及后续同素材曝光",
+    "payment": "UNKNOWN 缺渠道交易号、商户全称、商户号、时间金额与平台订单映射",
+    "settlement": "UNKNOWN 缺礼物流转、公会合同、主播分账、冲回及渠道入账记录"
+  },
+  "secondDec30": "UNKNOWN",
+  "refund": "UNKNOWN",
+  "oldWindows": "104/5、101/4独立快照，未按编号对齐。"
+}

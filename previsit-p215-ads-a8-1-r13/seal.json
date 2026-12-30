@@ -1,0 +1,28 @@
+{
+  "base": "91493228dbf15c5601f9e39658487ae0f22ba714",
+  "sha256": {
+    "protocol.json": "8522a47369cbc7d6516f99c2725372d1a53bf9d10a7929d591cac533fda0cc2c",
+    "commitment.json": "4837d406ccdf8cd8a2e95d8625d60b3ad00a195fba3e67bc67e2fbd329cfcea7",
+    "baseline.cjs": "aa0091622a31c5871f001c30b822c987586c0af9bba6ef81e522141fda470f4b",
+    "model.cjs": "ea89b6bd46cc733e2fa518161856e2a08b2878ccfbe7064c7b728e07ba0443ba",
+    "predict.cjs": "562212929078627bd6fdf220cda59b401346bef6e26f2935e23045c904dde00a",
+    "score.cjs": "57b22c5b2525ebded67541ec3f06892c9c357f393c4c9ae3dbb70d03b7cee65c",
+    "run.cjs": "088c83b80be0bd9d5346bd216ebb428e46ea20bd8f4265403ae99d97802c935d",
+    "questions.json": "01d8285707b4ed276d48fed238239e2f136e023050354a13bbc54816a3c31401",
+    "predictions.json": "b35fbb8ea341f6f43a4c6a22044a7b896a321cbe0560aa850f07c4d4caa658c6",
+    "reveal.json": "0d4d9cc5c5c3a9bcabcb75eb048880d0e877072b0bcf99419ccd947232aa53d5",
+    "metrics.json": "5e7b293a735364b4516bb42962d2ea2fceb8ef2d543be845b1e80585d748c7e9",
+    "chain.json": "a1b448769e905721c35a1c6175dd89d0ed448844ba92f4361da33957b5b154f0",
+    "controls.json": "3ad50365a48b7cd05e74fbd748e40287a467e1dba314db05f49d20c520771fb5",
+    "dev1.cjs": "e7b8c87e3585d6341464b922d820a0641dd11b0f372163f64603573bf942b348",
+    "dev2.cjs": "5a0af97b83e419f7f6f4ef3ac7dfab3c84253ec866e7eb52f964deca236ab39c",
+    "regression1.json": "ada5e411b7860ca6d6bb19c12e844836bba0b9c28ced860d52f94ba4664ae57b",
+    "regression2.json": "ec2dbf515ff897708257558f098a8f1e0f1b4278cb417bd4fadae1b92f248b18",
+    "errors.json": "89d8f31587c9ee653dd526888ae851c593415bee1f3dcbb8dae15bb64c4b4063",
+    "evidence.json": "02bc51c0dbe7de465ea90d44048a7a1b294903aba611539ed12119085454c5de",
+    "audit.json": "b3648fbb46dd40218b11bcac89d24bd66a907e6bddfddb300fa437f01371feb5",
+    "CORRECTIONS.md": "e4eb3a71b97d9c186904e87b02d67b160c6d71b38e1e6f088164fa6db3478e6e",
+    "REPORT.md": "98d560304615a586fb3a15feeb5f53c7afa5e21c5fee3ad28c27fbfbc8ca3b1a",
+    "RESUME.md": "a050e3b594066fafd7fb46a91667bd8064443ad7d4d494b6f8ab4121475b6e76"
+  }
+}
