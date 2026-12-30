@@ -1,0 +1,71 @@
+{
+  "events": {
+    "id": "17399002824",
+    "type": "display only",
+    "displayed": [
+      [
+        "06-25 16:10:28",
+        "甜丸APP"
+      ],
+      [
+        "06-25 16:10:47",
+        "宿迁泽迈科技有限公司"
+      ]
+    ],
+    "titleMention": "宿迁齐悦",
+    "paidMerchant": null
+  },
+  "target": {
+    "claim": 10681.8,
+    "id": null,
+    "source": "list only",
+    "ad": null,
+    "first": null,
+    "sequence": null,
+    "merchant": null,
+    "credited": null,
+    "search": "Exact amount with decimal variants and title; 荣耀应用市场、泽迈、收款方、商户全称、微信、支付宝。No matching original or same-order payment."
+  },
+  "completion": {
+    "ids": null,
+    "matchCount": null,
+    "verifiedReceipts": 0,
+    "actualRefundCount": null,
+    "candidates": [
+      {
+        "id": "17403300779",
+        "previousReason": "terminated",
+        "desktop": "NOT_FOUND",
+        "matches": null,
+        "credit": null
+      },
+      {
+        "id": "17403345098",
+        "previousReason": "terminated",
+        "desktop": "UNAVAILABLE",
+        "matches": null,
+        "credit": null
+      },
+      {
+        "id": "17403446972",
+        "previousReason": "terminated",
+        "desktop": "UNAVAILABLE",
+        "matches": null,
+        "credit": null
+      },
+      {
+        "id": "17403467161",
+        "previousReason": "terminated",
+        "desktop": "UNAVAILABLE",
+        "matches": null,
+        "credit": null
+      }
+    ],
+    "rules": [
+      "https://tousu.sina.com.cn/articles/view/11692",
+      "https://tousu.sina.com.cn/top_rank/",
+      "https://tousu.sina.com.cn/company/view/?couid=7891254225"
+    ]
+  },
+  "nullMeaning": "UNKNOWN"
+}
