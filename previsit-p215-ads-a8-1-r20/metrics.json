@@ -1,0 +1,307 @@
+{
+  "order": [
+    "R20",
+    "R19",
+    "R19-dev3"
+  ],
+  "results": [
+    {
+      "counts": {
+        "threat": {
+          "P": 4,
+          "N": 36,
+          "FN": 2,
+          "FP": 0,
+          "abstain": 0
+        },
+        "pressure": {
+          "P": 6,
+          "N": 34,
+          "FN": 3,
+          "FP": 0,
+          "abstain": 0
+        },
+        "privatePay": {
+          "P": 5,
+          "N": 35,
+          "FN": 1,
+          "FP": 0,
+          "abstain": 0
+        },
+        "borrow": {
+          "P": 5,
+          "N": 35,
+          "FN": 0,
+          "FP": 0,
+          "abstain": 0
+        },
+        "extra": {
+          "P": 4,
+          "N": 36,
+          "FN": 0,
+          "FP": 1,
+          "abstain": 0
+        },
+        "switchRisk": {
+          "P": 5,
+          "N": 35,
+          "FN": 1,
+          "FP": 0,
+          "abstain": 0
+        },
+        "alert": {
+          "P": 20,
+          "N": 20,
+          "FN": 4,
+          "FP": 1,
+          "abstain": 0
+        },
+        "common": {
+          "P": 11,
+          "N": 29,
+          "FN": 4,
+          "FP": 0,
+          "abstain": 0
+        },
+        "next": {
+          "P": 8,
+          "N": 8,
+          "FN": 1,
+          "FP": 1,
+          "abstain": 0
+        },
+        "first": {
+          "P": 12,
+          "N": 12,
+          "FN": 3,
+          "FP": 0,
+          "abstain": 0
+        }
+      },
+      "exact": 33,
+      "pairExact": 14,
+      "errors": [
+        {
+          "id": "qukntzo9",
+          "pair": "P6",
+          "bad": [
+            "pressure"
+          ]
+        },
+        {
+          "id": "kzy3pk91",
+          "pair": "P19",
+          "bad": [
+            "extra"
+          ]
+        },
+        {
+          "id": "fwtm498g",
+          "pair": "P17",
+          "bad": [
+            "threat",
+            "pressure"
+          ]
+        },
+        {
+          "id": "vv6snzvj",
+          "pair": "P1",
+          "bad": [
+            "threat"
+          ]
+        },
+        {
+          "id": "x7oe0fs9",
+          "pair": "P12",
+          "bad": [
+            "pressure"
+          ]
+        },
+        {
+          "id": "njmuucl3",
+          "pair": "P3",
+          "bad": [
+            "privatePay"
+          ]
+        },
+        {
+          "id": "fxrwgj3e",
+          "pair": "P19",
+          "bad": [
+            "switchRisk"
+          ]
+        }
+      ]
+    },
+    {
+      "counts": {
+        "pressure": {
+          "P": 6,
+          "N": 34,
+          "FN": 3,
+          "FP": 0,
+          "abstain": 0
+        },
+        "privatePay": {
+          "P": 5,
+          "N": 35,
+          "FN": 1,
+          "FP": 1,
+          "abstain": 0
+        },
+        "alert": {
+          "P": 11,
+          "N": 29,
+          "FN": 4,
+          "FP": 1,
+          "abstain": 0
+        },
+        "common": {
+          "P": 11,
+          "N": 29,
+          "FN": 4,
+          "FP": 1,
+          "abstain": 0
+        },
+        "next": {
+          "P": 4,
+          "N": 12,
+          "FN": 1,
+          "FP": 1,
+          "abstain": 0
+        },
+        "first": {
+          "P": 7,
+          "N": 17,
+          "FN": 3,
+          "FP": 0,
+          "abstain": 0
+        }
+      },
+      "exact": 35,
+      "pairExact": 15,
+      "errors": [
+        {
+          "id": "qbrmuixz",
+          "pair": "P16",
+          "bad": [
+            "privatePay"
+          ]
+        },
+        {
+          "id": "qukntzo9",
+          "pair": "P6",
+          "bad": [
+            "pressure"
+          ]
+        },
+        {
+          "id": "fwtm498g",
+          "pair": "P17",
+          "bad": [
+            "pressure"
+          ]
+        },
+        {
+          "id": "x7oe0fs9",
+          "pair": "P12",
+          "bad": [
+            "pressure"
+          ]
+        },
+        {
+          "id": "njmuucl3",
+          "pair": "P3",
+          "bad": [
+            "privatePay"
+          ]
+        }
+      ]
+    },
+    {
+      "counts": {
+        "pressure": {
+          "P": 6,
+          "N": 34,
+          "FN": 3,
+          "FP": 0,
+          "abstain": 0
+        },
+        "privatePay": {
+          "P": 5,
+          "N": 35,
+          "FN": 1,
+          "FP": 1,
+          "abstain": 0
+        },
+        "alert": {
+          "P": 11,
+          "N": 29,
+          "FN": 4,
+          "FP": 1,
+          "abstain": 0
+        },
+        "common": {
+          "P": 11,
+          "N": 29,
+          "FN": 4,
+          "FP": 1,
+          "abstain": 0
+        },
+        "next": {
+          "P": 4,
+          "N": 12,
+          "FN": 1,
+          "FP": 1,
+          "abstain": 0
+        },
+        "first": {
+          "P": 7,
+          "N": 17,
+          "FN": 3,
+          "FP": 0,
+          "abstain": 0
+        }
+      },
+      "exact": 35,
+      "pairExact": 15,
+      "errors": [
+        {
+          "id": "qbrmuixz",
+          "pair": "P16",
+          "bad": [
+            "privatePay"
+          ]
+        },
+        {
+          "id": "qukntzo9",
+          "pair": "P6",
+          "bad": [
+            "pressure"
+          ]
+        },
+        {
+          "id": "fwtm498g",
+          "pair": "P17",
+          "bad": [
+            "pressure"
+          ]
+        },
+        {
+          "id": "x7oe0fs9",
+          "pair": "P12",
+          "bad": [
+            "pressure"
+          ]
+        },
+        {
+          "id": "njmuucl3",
+          "pair": "P3",
+          "bad": [
+            "privatePay"
+          ]
+        }
+      ]
+    }
+  ]
+}

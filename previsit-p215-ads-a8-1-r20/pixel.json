@@ -1,0 +1,618 @@
+{
+  "base": "69aabb7731094430c219f52e1ad89d0359fe9632",
+  "scope": "Public documentation development only. 6 diagrams, 14 manually bounded panels, not independent transactions. Manual visual gold, no blind test. Full means whole cropped panel, not whole source diagram. 13 principal amounts including signed debit. No amount in failed example. No real settlement evidence. No autofill.",
+  "method": "image_query fullsize renditions, PNG for source 0, JPEG for rest. Use pixel.cjs(base64, boxes) grouped by zero-based src index, exclusive right/bottom. Source assets may vary. R19 logic reused on decoded panels. R20 dev uses signed selector and zone-first fallback to full; disables success inference from logos, emits DUE candidates only. UNKNOWN counted separately as abstention. Same images reused after inspection.",
+  "limits": "Failure icon never classified; refund panel shows bank processing, no independent receipt. Password and biometric challenge treated as DUE. Opening failure is not payment failure. Skipped unrelated merchant panels, initial scan and deferred-order illustration. Consensus errors 79→29 and 42→82 survive. Negative raw OCR previously discarded by unsigned selector. Fewer false success calls reflect suppression only.",
+  "denominators": {
+    "amount": 13,
+    "status": 14,
+    "joint": 13,
+    "nonSuccess": 8,
+    "success": 6,
+    "due": 6,
+    "refund": 1,
+    "failed": 1
+  },
+  "r19": {
+    "full": 2,
+    "zone": 1,
+    "selected": 1,
+    "amountAbstain": 8,
+    "status": 2,
+    "statusUnknown": 9,
+    "falseSuccess": 1,
+    "joint": 0
+  },
+  "dev": {
+    "full": 3,
+    "zone": 2,
+    "selected": 3,
+    "amountAbstain": 6,
+    "status": 3,
+    "statusUnknown": 11,
+    "falseSuccess": 0,
+    "joint": 1
+  },
+  "queries": [
+    "支付失败 支付宝文档中心 支付失败页 金额",
+    "退款成功 退款详情 支付宝文档中心 退款金额",
+    "微信支付 商户文档 支付成功页 微信支付 支付金额",
+    "支付宝文档中心 立即付款 确认付款 收银台 用户支付"
+  ],
+  "sources": [
+    {
+      "i": 0,
+      "j": 1,
+      "page": "https://docs.alipayplus.com/alipayplus/alipayplus/product_intro_mpp/product_mpm_mpp?product=Payment1&role=MPP&version=1.3.0",
+      "image": "https://idocs-assets.marmot-cloud.com/storage/idocs87c36dc8dac653c1/1663750313776-0448b37e-ab77-41db-b68c-749b252e9e0f.png"
+    },
+    {
+      "i": 1,
+      "j": 4,
+      "page": "https://opendocs.alipay.com/p/04ajec",
+      "image": "https://cdn.nlark.com/yuque/0/2022/png/179989/1662534480094-756dd91a-809c-47bb-b3c4-7ac154f3c761.png"
+    },
+    {
+      "i": 1,
+      "j": 10,
+      "page": "https://cschannel.alipay.com/mobile/helpDetail.htm?help_id=255026&keyword=%EF%BF%BD%EF%BF%BD%EF%BF%BD%EF%BF%BD%EF%BF%BD%EF%BF%BD%EF%BF%BD%EF%BF%BD%EF%BF%BD%EF%BF%BD%EF%BF%BD%EF%BF%BD",
+      "image": "https://tfsimg.alipay.com/images/kbmng/T19FReXnJAXXXXXXXX"
+    },
+    {
+      "i": 3,
+      "j": 10,
+      "page": "https://open.alipay.com/api/detail?abilityCode=SM010000000000001000",
+      "image": "https://cdn.nlark.com/yuque/0/2022/png/179989/1670205793965-8ee75812-1d7f-4155-bad7-8a8685badc9b.png"
+    },
+    {
+      "i": 3,
+      "j": 13,
+      "page": "https://opendocs.alipay.com/open/03vteq?pathHash=33b5e65e",
+      "image": "https://cdn.nlark.com/yuque/0/2022/png/179989/1658236155202-4ed84cba-eb27-48ba-80b2-84292379cbb0.png"
+    },
+    {
+      "i": 3,
+      "j": 19,
+      "page": "https://docs.antom.com/ac/antomop/alipay_cn",
+      "image": "https://idocs-assets.marmot-cloud.com/storage/idocs87c36dc8dac653c1/yuque/idocs/2025/png/e110be47-c3e4-4c78-829f-a61276a65f38.png"
+    }
+  ],
+  "rows": [
+    {
+      "id": 1,
+      "src": 0,
+      "box": [
+        533,
+        50,
+        908,
+        862
+      ],
+      "amount": null,
+      "role": "FAILED",
+      "run": {
+        "w": 375,
+        "h": 812,
+        "full": [],
+        "zone": [],
+        "light": [],
+        "fullValue": null,
+        "zoneValue": null,
+        "button": 0,
+        "logo": 0,
+        "thickness": 0,
+        "role": "UNKNOWN",
+        "dev": {
+          "full": null,
+          "zone": null,
+          "merged": null,
+          "role": "UNKNOWN"
+        }
+      }
+    },
+    {
+      "id": 2,
+      "src": 1,
+      "box": [
+        507,
+        0,
+        758,
+        539
+      ],
+      "amount": "-2900.00",
+      "role": "SUCCESS_DISPLAY",
+      "run": {
+        "w": 251,
+        "h": 539,
+        "full": [
+          {
+            "value": "-2900.00",
+            "x": 91,
+            "end": 178,
+            "y": 131,
+            "H": 17
+          }
+        ],
+        "zone": [
+          {
+            "value": "-2900.00",
+            "x": 91,
+            "end": 178,
+            "y": 131,
+            "H": 17
+          }
+        ],
+        "light": [],
+        "fullValue": null,
+        "zoneValue": null,
+        "button": 0,
+        "logo": 0,
+        "thickness": 0,
+        "role": "UNKNOWN",
+        "dev": {
+          "full": "-2900.00",
+          "zone": "-2900.00",
+          "merged": "-2900.00",
+          "role": "UNKNOWN"
+        }
+      }
+    },
+    {
+      "id": 3,
+      "src": 2,
+      "box": [
+        0,
+        0,
+        991,
+        417
+      ],
+      "amount": "60.00",
+      "role": "REFUND_DISPLAY",
+      "run": {
+        "w": 991,
+        "h": 417,
+        "full": [
+          {
+            "value": "60.00",
+            "x": 151,
+            "end": 207,
+            "y": 69,
+            "H": 18
+          },
+          {
+            "value": "919",
+            "x": 763,
+            "end": 789,
+            "y": 188,
+            "H": 15
+          }
+        ],
+        "zone": [
+          {
+            "value": "60.00",
+            "x": 151,
+            "end": 207,
+            "y": 69,
+            "H": 18
+          },
+          {
+            "value": "919",
+            "x": 763,
+            "end": 789,
+            "y": 188,
+            "H": 15
+          }
+        ],
+        "light": [],
+        "fullValue": "60.00",
+        "zoneValue": "60.00",
+        "button": 1,
+        "logo": 0.8333333333333334,
+        "thickness": 1,
+        "role": "SUCCESS_DISPLAY",
+        "dev": {
+          "full": "60.00",
+          "zone": "60.00",
+          "merged": "60.00",
+          "role": "UNKNOWN"
+        }
+      }
+    },
+    {
+      "id": 4,
+      "src": 3,
+      "box": [
+        408,
+        78,
+        736,
+        786
+      ],
+      "amount": "19.90",
+      "role": "DUE",
+      "run": {
+        "w": 328,
+        "h": 708,
+        "full": [
+          {
+            "value": "19.90",
+            "x": 128,
+            "end": 214,
+            "y": 357,
+            "H": 25
+          }
+        ],
+        "zone": [],
+        "light": [],
+        "fullValue": "19.90",
+        "zoneValue": null,
+        "button": 0,
+        "logo": 0,
+        "thickness": 0,
+        "role": "UNKNOWN",
+        "dev": {
+          "full": "19.90",
+          "zone": null,
+          "merged": "19.90",
+          "role": "DUE"
+        }
+      }
+    },
+    {
+      "id": 5,
+      "src": 3,
+      "box": [
+        791,
+        78,
+        1119,
+        786
+      ],
+      "amount": "19.90",
+      "role": "DUE",
+      "run": {
+        "w": 328,
+        "h": 708,
+        "full": [],
+        "zone": [],
+        "light": [],
+        "fullValue": null,
+        "zoneValue": null,
+        "button": 0,
+        "logo": 0,
+        "thickness": 0,
+        "role": "UNKNOWN",
+        "dev": {
+          "full": null,
+          "zone": null,
+          "merged": null,
+          "role": "UNKNOWN"
+        }
+      }
+    },
+    {
+      "id": 6,
+      "src": 3,
+      "box": [
+        1186,
+        78,
+        1514,
+        786
+      ],
+      "amount": "19.90",
+      "role": "SUCCESS_DISPLAY",
+      "run": {
+        "w": 328,
+        "h": 708,
+        "full": [],
+        "zone": [],
+        "light": [
+          {
+            "value": "418.80",
+            "x": 117,
+            "end": 200,
+            "y": 114,
+            "H": 21
+          }
+        ],
+        "fullValue": null,
+        "zoneValue": "418.80",
+        "button": 0.9464285714285714,
+        "logo": 0.5238095238095238,
+        "thickness": 38,
+        "role": "DUE",
+        "dev": {
+          "full": null,
+          "zone": "418.80",
+          "merged": "418.80",
+          "role": "UNKNOWN"
+        }
+      }
+    },
+    {
+      "id": 7,
+      "src": 4,
+      "box": [
+        466,
+        185,
+        745,
+        789
+      ],
+      "amount": "79.00",
+      "role": "DUE",
+      "run": {
+        "w": 279,
+        "h": 604,
+        "full": [
+          {
+            "value": "29.00",
+            "x": 108,
+            "end": 183,
+            "y": 260,
+            "H": 24
+          }
+        ],
+        "zone": [
+          {
+            "value": "29.00",
+            "x": 108,
+            "end": 183,
+            "y": 260,
+            "H": 24
+          }
+        ],
+        "light": [],
+        "fullValue": "29.00",
+        "zoneValue": "29.00",
+        "button": 1,
+        "logo": 0.875,
+        "thickness": 34,
+        "role": "DUE",
+        "dev": {
+          "full": "29.00",
+          "zone": "29.00",
+          "merged": "29.00",
+          "role": "DUE"
+        }
+      }
+    },
+    {
+      "id": 8,
+      "src": 4,
+      "box": [
+        824,
+        185,
+        1103,
+        789
+      ],
+      "amount": "79.00",
+      "role": "SUCCESS_DISPLAY",
+      "run": {
+        "w": 279,
+        "h": 604,
+        "full": [],
+        "zone": [],
+        "light": [],
+        "fullValue": null,
+        "zoneValue": null,
+        "button": 0,
+        "logo": 0,
+        "thickness": 0,
+        "role": "UNKNOWN",
+        "dev": {
+          "full": null,
+          "zone": null,
+          "merged": null,
+          "role": "UNKNOWN"
+        }
+      }
+    },
+    {
+      "id": 9,
+      "src": 4,
+      "box": [
+        1165,
+        185,
+        1444,
+        789
+      ],
+      "amount": "79.00",
+      "role": "SUCCESS_DISPLAY",
+      "run": {
+        "w": 279,
+        "h": 604,
+        "full": [],
+        "zone": [],
+        "light": [],
+        "fullValue": null,
+        "zoneValue": null,
+        "button": 0,
+        "logo": 0,
+        "thickness": 0,
+        "role": "UNKNOWN",
+        "dev": {
+          "full": null,
+          "zone": null,
+          "merged": null,
+          "role": "UNKNOWN"
+        }
+      }
+    },
+    {
+      "id": 10,
+      "src": 5,
+      "box": [
+        52,
+        108,
+        280,
+        589
+      ],
+      "amount": "42.00",
+      "role": "DUE",
+      "run": {
+        "w": 228,
+        "h": 481,
+        "full": [],
+        "zone": [],
+        "light": [],
+        "fullValue": null,
+        "zoneValue": null,
+        "button": 0,
+        "logo": 0,
+        "thickness": 0,
+        "role": "UNKNOWN",
+        "dev": {
+          "full": null,
+          "zone": null,
+          "merged": null,
+          "role": "UNKNOWN"
+        }
+      }
+    },
+    {
+      "id": 11,
+      "src": 5,
+      "box": [
+        371,
+        108,
+        599,
+        589
+      ],
+      "amount": "42.00",
+      "role": "DUE",
+      "run": {
+        "w": 228,
+        "h": 481,
+        "full": [
+          {
+            "value": "82.00",
+            "x": 95,
+            "end": 146,
+            "y": 171,
+            "H": 14
+          }
+        ],
+        "zone": [
+          {
+            "value": "82.00",
+            "x": 95,
+            "end": 146,
+            "y": 171,
+            "H": 14
+          }
+        ],
+        "light": [],
+        "fullValue": "82.00",
+        "zoneValue": "82.00",
+        "button": 1,
+        "logo": 0,
+        "thickness": 25,
+        "role": "DUE",
+        "dev": {
+          "full": "82.00",
+          "zone": "82.00",
+          "merged": "82.00",
+          "role": "DUE"
+        }
+      }
+    },
+    {
+      "id": 12,
+      "src": 5,
+      "box": [
+        653,
+        108,
+        881,
+        589
+      ],
+      "amount": "42.00",
+      "role": "DUE",
+      "run": {
+        "w": 228,
+        "h": 481,
+        "full": [],
+        "zone": [],
+        "light": [],
+        "fullValue": null,
+        "zoneValue": null,
+        "button": 0,
+        "logo": 0,
+        "thickness": 0,
+        "role": "UNKNOWN",
+        "dev": {
+          "full": null,
+          "zone": null,
+          "merged": null,
+          "role": "UNKNOWN"
+        }
+      }
+    },
+    {
+      "id": 13,
+      "src": 5,
+      "box": [
+        934,
+        108,
+        1162,
+        589
+      ],
+      "amount": "42.00",
+      "role": "SUCCESS_DISPLAY",
+      "run": {
+        "w": 228,
+        "h": 481,
+        "full": [],
+        "zone": [],
+        "light": [
+          {
+            "value": "482.00",
+            "x": 83,
+            "end": 149,
+            "y": 80,
+            "H": 14
+          }
+        ],
+        "fullValue": null,
+        "zoneValue": "482.00",
+        "button": 0.9642857142857143,
+        "logo": 0.5,
+        "thickness": 25,
+        "role": "DUE",
+        "dev": {
+          "full": null,
+          "zone": "482.00",
+          "merged": "482.00",
+          "role": "UNKNOWN"
+        }
+      }
+    },
+    {
+      "id": 14,
+      "src": 5,
+      "box": [
+        1257,
+        108,
+        1485,
+        589
+      ],
+      "amount": "42.00",
+      "role": "SUCCESS_DISPLAY",
+      "run": {
+        "w": 228,
+        "h": 481,
+        "full": [],
+        "zone": [],
+        "light": [],
+        "fullValue": null,
+        "zoneValue": null,
+        "button": 0,
+        "logo": 0,
+        "thickness": 0,
+        "role": "UNKNOWN",
+        "dev": {
+          "full": null,
+          "zone": null,
+          "merged": null,
+          "role": "UNKNOWN"
+        }
+      }
+    }
+  ]
+}

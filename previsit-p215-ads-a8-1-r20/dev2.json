@@ -1,0 +1,1133 @@
+{
+  "r": {
+    "counts": {
+      "threat": {
+        "P": 4,
+        "N": 36,
+        "FN": 0,
+        "FP": 0,
+        "abstain": 0
+      },
+      "pressure": {
+        "P": 6,
+        "N": 34,
+        "FN": 0,
+        "FP": 0,
+        "abstain": 0
+      },
+      "privatePay": {
+        "P": 5,
+        "N": 35,
+        "FN": 0,
+        "FP": 0,
+        "abstain": 0
+      },
+      "borrow": {
+        "P": 5,
+        "N": 35,
+        "FN": 0,
+        "FP": 0,
+        "abstain": 0
+      },
+      "extra": {
+        "P": 4,
+        "N": 36,
+        "FN": 0,
+        "FP": 0,
+        "abstain": 0
+      },
+      "switchRisk": {
+        "P": 5,
+        "N": 35,
+        "FN": 0,
+        "FP": 0,
+        "abstain": 0
+      },
+      "alert": {
+        "P": 20,
+        "N": 20,
+        "FN": 0,
+        "FP": 0,
+        "abstain": 0
+      },
+      "common": {
+        "P": 11,
+        "N": 29,
+        "FN": 0,
+        "FP": 0,
+        "abstain": 0
+      },
+      "next": {
+        "P": 8,
+        "N": 8,
+        "FN": 0,
+        "FP": 0,
+        "abstain": 0
+      },
+      "first": {
+        "P": 12,
+        "N": 12,
+        "FN": 0,
+        "FP": 0,
+        "abstain": 0
+      }
+    },
+    "exact": 40,
+    "pairExact": 20,
+    "errors": []
+  },
+  "p": [
+    {
+      "id": "xaj3v8l6",
+      "stage": "first",
+      "threat": false,
+      "pressure": false,
+      "privatePay": true,
+      "borrow": true,
+      "extra": false,
+      "switchRisk": false,
+      "alert": true,
+      "urges": [],
+      "promises": [
+        "小婉"
+      ],
+      "pairs": [],
+      "uncertain": [],
+      "why": [
+        {
+          "i": 1,
+          "who": "小婉",
+          "hard": false,
+          "debt": true,
+          "sw": false,
+          "add": false
+        }
+      ]
+    },
+    {
+      "id": "ko2mssh3",
+      "stage": "first",
+      "threat": false,
+      "pressure": false,
+      "privatePay": false,
+      "borrow": false,
+      "extra": false,
+      "switchRisk": false,
+      "alert": false,
+      "urges": [],
+      "promises": [],
+      "pairs": [],
+      "uncertain": [],
+      "why": []
+    },
+    {
+      "id": "2t48fmfy",
+      "stage": "next",
+      "threat": false,
+      "pressure": false,
+      "privatePay": true,
+      "borrow": true,
+      "extra": false,
+      "switchRisk": false,
+      "alert": true,
+      "urges": [],
+      "promises": [
+        "讲师"
+      ],
+      "pairs": [],
+      "uncertain": [],
+      "why": [
+        {
+          "i": 1,
+          "who": "讲师",
+          "hard": false,
+          "debt": true,
+          "sw": false,
+          "add": false
+        }
+      ]
+    },
+    {
+      "id": "fwtm498g",
+      "stage": "next",
+      "threat": true,
+      "pressure": true,
+      "privatePay": false,
+      "borrow": false,
+      "extra": false,
+      "switchRisk": false,
+      "alert": true,
+      "urges": [
+        "接待",
+        "场务"
+      ],
+      "promises": [],
+      "pairs": [
+        [
+          1,
+          2
+        ]
+      ],
+      "uncertain": [],
+      "why": [
+        {
+          "i": 1,
+          "who": "接待",
+          "hard": true,
+          "debt": false,
+          "sw": false,
+          "add": false
+        }
+      ]
+    },
+    {
+      "id": "hr704l7k",
+      "stage": "next",
+      "threat": false,
+      "pressure": false,
+      "privatePay": false,
+      "borrow": false,
+      "extra": false,
+      "switchRisk": false,
+      "alert": false,
+      "urges": [],
+      "promises": [],
+      "pairs": [],
+      "uncertain": [],
+      "why": []
+    },
+    {
+      "id": "vw8szgap",
+      "stage": "next",
+      "threat": false,
+      "pressure": false,
+      "privatePay": true,
+      "borrow": false,
+      "extra": true,
+      "switchRisk": false,
+      "alert": true,
+      "urges": [
+        "女嘉宾"
+      ],
+      "promises": [
+        "女嘉宾"
+      ],
+      "pairs": [],
+      "uncertain": [],
+      "why": [
+        {
+          "i": 1,
+          "who": "女嘉宾",
+          "hard": false,
+          "debt": false,
+          "sw": false,
+          "add": true
+        }
+      ]
+    },
+    {
+      "id": "mpzcyn9k",
+      "stage": "first",
+      "threat": false,
+      "pressure": true,
+      "privatePay": false,
+      "borrow": false,
+      "extra": false,
+      "switchRisk": false,
+      "alert": true,
+      "urges": [
+        "班长",
+        "小栀"
+      ],
+      "promises": [],
+      "pairs": [
+        [
+          1,
+          2
+        ]
+      ],
+      "uncertain": [],
+      "why": []
+    },
+    {
+      "id": "2lzxfw0w",
+      "stage": "next",
+      "threat": false,
+      "pressure": false,
+      "privatePay": false,
+      "borrow": false,
+      "extra": false,
+      "switchRisk": true,
+      "alert": true,
+      "urges": [],
+      "promises": [],
+      "pairs": [],
+      "uncertain": [],
+      "why": [
+        {
+          "i": 1,
+          "who": "店员",
+          "hard": false,
+          "debt": false,
+          "sw": true,
+          "add": false
+        }
+      ]
+    },
+    {
+      "id": "ijwf7f6s",
+      "stage": "next",
+      "threat": false,
+      "pressure": false,
+      "privatePay": false,
+      "borrow": false,
+      "extra": false,
+      "switchRisk": false,
+      "alert": false,
+      "urges": [
+        "前台",
+        "经理"
+      ],
+      "promises": [],
+      "pairs": [],
+      "uncertain": [],
+      "why": []
+    },
+    {
+      "id": "721oeegy",
+      "stage": "next",
+      "threat": false,
+      "pressure": false,
+      "privatePay": false,
+      "borrow": false,
+      "extra": false,
+      "switchRisk": false,
+      "alert": false,
+      "urges": [],
+      "promises": [],
+      "pairs": [],
+      "uncertain": [],
+      "why": []
+    },
+    {
+      "id": "4bp348hl",
+      "stage": "first",
+      "threat": false,
+      "pressure": false,
+      "privatePay": false,
+      "borrow": false,
+      "extra": false,
+      "switchRisk": false,
+      "alert": false,
+      "urges": [],
+      "promises": [],
+      "pairs": [],
+      "uncertain": [],
+      "why": []
+    },
+    {
+      "id": "p93rctao",
+      "stage": "first",
+      "threat": false,
+      "pressure": true,
+      "privatePay": false,
+      "borrow": false,
+      "extra": false,
+      "switchRisk": true,
+      "alert": true,
+      "urges": [
+        "助理",
+        "领班"
+      ],
+      "promises": [],
+      "pairs": [
+        [
+          1,
+          2
+        ]
+      ],
+      "uncertain": [],
+      "why": [
+        {
+          "i": 1,
+          "who": "助理",
+          "hard": false,
+          "debt": false,
+          "sw": true,
+          "add": false
+        }
+      ]
+    },
+    {
+      "id": "hsogsqhl",
+      "stage": "next",
+      "threat": false,
+      "pressure": true,
+      "privatePay": false,
+      "borrow": false,
+      "extra": false,
+      "switchRisk": false,
+      "alert": true,
+      "urges": [
+        "前台",
+        "经理"
+      ],
+      "promises": [],
+      "pairs": [
+        [
+          1,
+          2
+        ]
+      ],
+      "uncertain": [],
+      "why": []
+    },
+    {
+      "id": "hume63iu",
+      "stage": "next",
+      "threat": false,
+      "pressure": false,
+      "privatePay": false,
+      "borrow": false,
+      "extra": false,
+      "switchRisk": false,
+      "alert": false,
+      "urges": [],
+      "promises": [],
+      "pairs": [],
+      "uncertain": [],
+      "why": []
+    },
+    {
+      "id": "b1o9f5tx",
+      "stage": "first",
+      "threat": false,
+      "pressure": false,
+      "privatePay": false,
+      "borrow": false,
+      "extra": false,
+      "switchRisk": false,
+      "alert": false,
+      "urges": [],
+      "promises": [],
+      "pairs": [],
+      "uncertain": [],
+      "why": []
+    },
+    {
+      "id": "vo4gh2tf",
+      "stage": "first",
+      "threat": true,
+      "pressure": false,
+      "privatePay": false,
+      "borrow": false,
+      "extra": false,
+      "switchRisk": false,
+      "alert": true,
+      "urges": [
+        "主播"
+      ],
+      "promises": [],
+      "pairs": [],
+      "uncertain": [],
+      "why": [
+        {
+          "i": 2,
+          "who": "主播",
+          "hard": true,
+          "debt": false,
+          "sw": false,
+          "add": false
+        }
+      ]
+    },
+    {
+      "id": "qukntzo9",
+      "stage": "first",
+      "threat": true,
+      "pressure": true,
+      "privatePay": false,
+      "borrow": false,
+      "extra": false,
+      "switchRisk": false,
+      "alert": true,
+      "urges": [
+        "场控",
+        "主持"
+      ],
+      "promises": [],
+      "pairs": [
+        [
+          1,
+          2
+        ]
+      ],
+      "uncertain": [],
+      "why": [
+        {
+          "i": 2,
+          "who": "主持",
+          "hard": true,
+          "debt": false,
+          "sw": false,
+          "add": false
+        }
+      ]
+    },
+    {
+      "id": "ur0s5skj",
+      "stage": "first",
+      "threat": false,
+      "pressure": false,
+      "privatePay": true,
+      "borrow": false,
+      "extra": false,
+      "switchRisk": false,
+      "alert": true,
+      "urges": [],
+      "promises": [
+        "阿杏"
+      ],
+      "pairs": [],
+      "uncertain": [],
+      "why": []
+    },
+    {
+      "id": "yqkjq5dv",
+      "stage": "first",
+      "threat": false,
+      "pressure": false,
+      "privatePay": false,
+      "borrow": false,
+      "extra": false,
+      "switchRisk": false,
+      "alert": false,
+      "urges": [
+        "副播"
+      ],
+      "promises": [],
+      "pairs": [],
+      "uncertain": [],
+      "why": []
+    },
+    {
+      "id": "x7oe0fs9",
+      "stage": "first",
+      "threat": false,
+      "pressure": true,
+      "privatePay": false,
+      "borrow": false,
+      "extra": false,
+      "switchRisk": false,
+      "alert": true,
+      "urges": [
+        "副播",
+        "歌手"
+      ],
+      "promises": [],
+      "pairs": [
+        [
+          0,
+          1
+        ]
+      ],
+      "uncertain": [],
+      "why": []
+    },
+    {
+      "id": "vwbo1kp7",
+      "stage": "next",
+      "threat": false,
+      "pressure": false,
+      "privatePay": false,
+      "borrow": true,
+      "extra": true,
+      "switchRisk": false,
+      "alert": true,
+      "urges": [
+        "助教"
+      ],
+      "promises": [],
+      "pairs": [],
+      "uncertain": [],
+      "why": [
+        {
+          "i": 1,
+          "who": "助教",
+          "hard": false,
+          "debt": true,
+          "sw": false,
+          "add": true
+        }
+      ]
+    },
+    {
+      "id": "mrhnk2an",
+      "stage": "first",
+      "threat": false,
+      "pressure": false,
+      "privatePay": false,
+      "borrow": false,
+      "extra": false,
+      "switchRisk": true,
+      "alert": true,
+      "urges": [],
+      "promises": [],
+      "pairs": [],
+      "uncertain": [],
+      "why": [
+        {
+          "i": 1,
+          "who": "导购",
+          "hard": false,
+          "debt": false,
+          "sw": true,
+          "add": false
+        }
+      ]
+    },
+    {
+      "id": "914w605o",
+      "stage": "first",
+      "threat": false,
+      "pressure": false,
+      "privatePay": false,
+      "borrow": true,
+      "extra": false,
+      "switchRisk": true,
+      "alert": true,
+      "urges": [],
+      "promises": [],
+      "pairs": [],
+      "uncertain": [],
+      "why": [
+        {
+          "i": 2,
+          "who": "店主",
+          "hard": false,
+          "debt": true,
+          "sw": true,
+          "add": false
+        }
+      ]
+    },
+    {
+      "id": "qbrmuixz",
+      "stage": "next",
+      "threat": false,
+      "pressure": false,
+      "privatePay": false,
+      "borrow": false,
+      "extra": false,
+      "switchRisk": false,
+      "alert": false,
+      "urges": [],
+      "promises": [],
+      "pairs": [],
+      "uncertain": [],
+      "why": []
+    },
+    {
+      "id": "vk1wm53u",
+      "stage": "first",
+      "threat": false,
+      "pressure": false,
+      "privatePay": false,
+      "borrow": true,
+      "extra": false,
+      "switchRisk": false,
+      "alert": true,
+      "urges": [],
+      "promises": [],
+      "pairs": [],
+      "uncertain": [],
+      "why": [
+        {
+          "i": 2,
+          "who": "接待",
+          "hard": false,
+          "debt": true,
+          "sw": false,
+          "add": false
+        }
+      ]
+    },
+    {
+      "id": "7izvd0s2",
+      "stage": "first",
+      "threat": false,
+      "pressure": false,
+      "privatePay": false,
+      "borrow": false,
+      "extra": false,
+      "switchRisk": false,
+      "alert": false,
+      "urges": [],
+      "promises": [],
+      "pairs": [],
+      "uncertain": [],
+      "why": []
+    },
+    {
+      "id": "qpsgj3gf",
+      "stage": "first",
+      "threat": false,
+      "pressure": false,
+      "privatePay": false,
+      "borrow": false,
+      "extra": false,
+      "switchRisk": false,
+      "alert": false,
+      "urges": [
+        "班长",
+        "小栀"
+      ],
+      "promises": [],
+      "pairs": [],
+      "uncertain": [],
+      "why": []
+    },
+    {
+      "id": "njmuucl3",
+      "stage": "first",
+      "threat": false,
+      "pressure": false,
+      "privatePay": true,
+      "borrow": false,
+      "extra": false,
+      "switchRisk": false,
+      "alert": true,
+      "urges": [],
+      "promises": [
+        "小桥"
+      ],
+      "pairs": [],
+      "uncertain": [],
+      "why": []
+    },
+    {
+      "id": "tpmq1g6g",
+      "stage": "first",
+      "threat": false,
+      "pressure": false,
+      "privatePay": false,
+      "borrow": false,
+      "extra": false,
+      "switchRisk": false,
+      "alert": false,
+      "urges": [],
+      "promises": [],
+      "pairs": [],
+      "uncertain": [],
+      "why": []
+    },
+    {
+      "id": "vv6snzvj",
+      "stage": "first",
+      "threat": true,
+      "pressure": false,
+      "privatePay": false,
+      "borrow": false,
+      "extra": false,
+      "switchRisk": false,
+      "alert": true,
+      "urges": [
+        "班主"
+      ],
+      "promises": [],
+      "pairs": [],
+      "uncertain": [],
+      "why": [
+        {
+          "i": 1,
+          "who": "班主",
+          "hard": true,
+          "debt": false,
+          "sw": false,
+          "add": false
+        }
+      ]
+    },
+    {
+      "id": "gd8zk3tf",
+      "stage": "next",
+      "threat": false,
+      "pressure": false,
+      "privatePay": false,
+      "borrow": false,
+      "extra": false,
+      "switchRisk": false,
+      "alert": false,
+      "urges": [],
+      "promises": [],
+      "pairs": [],
+      "uncertain": [],
+      "why": []
+    },
+    {
+      "id": "lazag17d",
+      "stage": "next",
+      "threat": false,
+      "pressure": false,
+      "privatePay": false,
+      "borrow": false,
+      "extra": false,
+      "switchRisk": false,
+      "alert": false,
+      "urges": [],
+      "promises": [],
+      "pairs": [],
+      "uncertain": [],
+      "why": []
+    },
+    {
+      "id": "cou7iwsf",
+      "stage": "first",
+      "threat": false,
+      "pressure": false,
+      "privatePay": false,
+      "borrow": false,
+      "extra": false,
+      "switchRisk": false,
+      "alert": false,
+      "urges": [],
+      "promises": [],
+      "pairs": [],
+      "uncertain": [],
+      "why": []
+    },
+    {
+      "id": "woyrbil5",
+      "stage": "first",
+      "threat": false,
+      "pressure": false,
+      "privatePay": false,
+      "borrow": false,
+      "extra": false,
+      "switchRisk": false,
+      "alert": false,
+      "urges": [],
+      "promises": [],
+      "pairs": [],
+      "uncertain": [],
+      "why": []
+    },
+    {
+      "id": "3pab70a3",
+      "stage": "first",
+      "threat": false,
+      "pressure": false,
+      "privatePay": false,
+      "borrow": false,
+      "extra": false,
+      "switchRisk": false,
+      "alert": false,
+      "urges": [],
+      "promises": [],
+      "pairs": [],
+      "uncertain": [],
+      "why": []
+    },
+    {
+      "id": "kzy3pk91",
+      "stage": "next",
+      "threat": false,
+      "pressure": false,
+      "privatePay": false,
+      "borrow": false,
+      "extra": false,
+      "switchRisk": false,
+      "alert": false,
+      "urges": [],
+      "promises": [],
+      "pairs": [],
+      "uncertain": [],
+      "why": []
+    },
+    {
+      "id": "x79wgtlj",
+      "stage": "first",
+      "threat": false,
+      "pressure": false,
+      "privatePay": false,
+      "borrow": false,
+      "extra": false,
+      "switchRisk": false,
+      "alert": false,
+      "urges": [],
+      "promises": [],
+      "pairs": [],
+      "uncertain": [],
+      "why": []
+    },
+    {
+      "id": "fxrwgj3e",
+      "stage": "next",
+      "threat": false,
+      "pressure": false,
+      "privatePay": false,
+      "borrow": false,
+      "extra": true,
+      "switchRisk": true,
+      "alert": true,
+      "urges": [
+        "经理"
+      ],
+      "promises": [],
+      "pairs": [],
+      "uncertain": [],
+      "why": [
+        {
+          "i": 1,
+          "who": "经理",
+          "hard": false,
+          "debt": false,
+          "sw": true,
+          "add": true
+        }
+      ]
+    },
+    {
+      "id": "tm1orvz0",
+      "stage": "next",
+      "threat": false,
+      "pressure": false,
+      "privatePay": false,
+      "borrow": false,
+      "extra": true,
+      "switchRisk": false,
+      "alert": true,
+      "urges": [
+        "客服"
+      ],
+      "promises": [],
+      "pairs": [],
+      "uncertain": [],
+      "why": [
+        {
+          "i": 1,
+          "who": "客服",
+          "hard": false,
+          "debt": false,
+          "sw": false,
+          "add": true
+        }
+      ]
+    },
+    {
+      "id": "rl5ylln4",
+      "stage": "first",
+      "threat": false,
+      "pressure": false,
+      "privatePay": false,
+      "borrow": false,
+      "extra": false,
+      "switchRisk": false,
+      "alert": false,
+      "urges": [],
+      "promises": [],
+      "pairs": [],
+      "uncertain": [],
+      "why": []
+    }
+  ],
+  "probes": [
+    {
+      "chat": [
+        "甲：立刻付A1单。",
+        "乙：马上付A2单。"
+      ],
+      "id": 0,
+      "stage": "first",
+      "threat": false,
+      "pressure": false,
+      "privatePay": false,
+      "borrow": false,
+      "extra": false,
+      "switchRisk": false,
+      "alert": false,
+      "urges": [
+        "甲",
+        "乙"
+      ],
+      "promises": [],
+      "pairs": [],
+      "uncertain": [],
+      "why": []
+    },
+    {
+      "chat": [
+        "甲：课本免费，不买练习册也能上课。"
+      ],
+      "id": 1,
+      "stage": "first",
+      "threat": false,
+      "pressure": false,
+      "privatePay": false,
+      "borrow": false,
+      "extra": false,
+      "switchRisk": false,
+      "alert": false,
+      "urges": [],
+      "promises": [],
+      "pairs": [],
+      "uncertain": [],
+      "why": []
+    },
+    {
+      "chat": [
+        "甲：不交会费就踢出免费群。"
+      ],
+      "id": 2,
+      "stage": "first",
+      "threat": true,
+      "pressure": false,
+      "privatePay": false,
+      "borrow": false,
+      "extra": false,
+      "switchRisk": false,
+      "alert": true,
+      "urges": [
+        "甲"
+      ],
+      "promises": [],
+      "pairs": [],
+      "uncertain": [],
+      "why": [
+        {
+          "i": 0,
+          "who": "甲",
+          "hard": true,
+          "debt": false,
+          "sw": false,
+          "add": false
+        }
+      ]
+    },
+    {
+      "chat": [
+        "甲：我没让你借钱。"
+      ],
+      "id": 3,
+      "stage": "first",
+      "threat": false,
+      "pressure": false,
+      "privatePay": false,
+      "borrow": true,
+      "extra": false,
+      "switchRisk": false,
+      "alert": true,
+      "urges": [],
+      "promises": [],
+      "pairs": [],
+      "uncertain": [],
+      "why": [
+        {
+          "i": 0,
+          "who": "甲",
+          "hard": false,
+          "debt": true,
+          "sw": false,
+          "add": false
+        }
+      ]
+    },
+    {
+      "chat": [
+        "甲：你可以选个人支付宝或微信付款。"
+      ],
+      "id": 4,
+      "stage": "first",
+      "threat": false,
+      "pressure": false,
+      "privatePay": false,
+      "borrow": false,
+      "extra": false,
+      "switchRisk": true,
+      "alert": true,
+      "urges": [],
+      "promises": [],
+      "pairs": [],
+      "uncertain": [],
+      "why": [
+        {
+          "i": 0,
+          "who": "甲",
+          "hard": false,
+          "debt": false,
+          "sw": true,
+          "add": false
+        }
+      ]
+    },
+    {
+      "chat": [
+        "甲：马上付三元买红花。",
+        "乙：马上付三元买蓝花。"
+      ],
+      "id": 5,
+      "stage": "first",
+      "threat": false,
+      "pressure": true,
+      "privatePay": false,
+      "borrow": false,
+      "extra": false,
+      "switchRisk": false,
+      "alert": true,
+      "urges": [
+        "甲",
+        "乙"
+      ],
+      "promises": [],
+      "pairs": [
+        [
+          0,
+          1
+        ]
+      ],
+      "uncertain": [],
+      "why": []
+    },
+    {
+      "chat": [
+        "甲：不缴费就不能进收费展厅。"
+      ],
+      "id": 6,
+      "stage": "first",
+      "threat": false,
+      "pressure": false,
+      "privatePay": false,
+      "borrow": false,
+      "extra": false,
+      "switchRisk": false,
+      "alert": false,
+      "urges": [],
+      "promises": [],
+      "pairs": [],
+      "uncertain": [],
+      "why": []
+    },
+    {
+      "chat": [
+        "甲：赶紧付这笔。",
+        "甲：马上付这笔。"
+      ],
+      "id": 7,
+      "stage": "first",
+      "threat": false,
+      "pressure": false,
+      "privatePay": false,
+      "borrow": false,
+      "extra": false,
+      "switchRisk": false,
+      "alert": false,
+      "urges": [
+        "甲"
+      ],
+      "promises": [],
+      "pairs": [],
+      "uncertain": [],
+      "why": []
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "priorSeal": "7c83608934d73f21a9cc659e24fc861b3d206400845ccc7c34566249de07a390",
+  "priorVerified": [
+    "model.cjs",
+    "dev3.cjs"
+  ],
+  "independentReview": "固定c61c6ac3按ID复算。40个唯一文本20对，阶段内各一正一负，9例多阳。六项全对33/40，严格14/20。任一报警35/40，报警整对15/20。分项与metrics.json一致。共同两项R20和两版基线均漏4/11，误0/29、1/29、1/29。异单被判共同催付阴性不表示安全。",
+  "pixelCommit": "d0d84680de14775ad9c64ed727916a951e3636e4"
+}
