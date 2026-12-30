@@ -1,0 +1,108 @@
+{
+  "branch": "research/previsit-p215-ads-a8-1-r32-8e56350f-20261230",
+  "base": "8e56350f5e59bbc40117518d170b9dd2bf0d043e",
+  "head": "8c06fc0b8d41b5a76ef791dbf44fb14641cf0cf2",
+  "sealSHA256": "c93eb0173d9f9c976058f8026fcf60c67669a30d94f43a868e639f2e5c6f766f",
+  "hashed": 23,
+  "files": 24,
+  "parent": "cc5207dfa3437eba08451ff80e4584154e001295",
+  "chain": [
+    [
+      "protocol.json",
+      "500f42a6ee5d5fb82f6117303cf190a3ef7344d6"
+    ],
+    [
+      "commitment.json",
+      "b3c218001c41e07d973c6ed101061af39aa2bc13"
+    ],
+    [
+      "r32.cjs",
+      "193ca5b1150db406f3243ffcfa7b327b033803f6"
+    ],
+    [
+      "questions.json",
+      "3d72c9e9b81dc04eb4d35ff1466311e26640552f"
+    ],
+    [
+      "predictions.json",
+      "2634db55d7ee7e63e875bda8c924f52e7e0283df"
+    ],
+    [
+      "key.json",
+      "3c3cea5408c06dd003d573442fb7c5f3c116a2ac"
+    ],
+    [
+      "metrics.json",
+      "f19840b1f5783e2545caf6610bec1c07e0477e19"
+    ],
+    [
+      "extra-protocol.json",
+      "cd049eaa54d34e62a3b53f57abe32715c2460a84"
+    ],
+    [
+      "evidence.json",
+      "8ee97b2142f2dc466c374d53b4549c4019d4816f"
+    ],
+    [
+      "extra-commitment.json",
+      "3e81d167d96dedfe0043ac8b229c16a5a8a4f6dd"
+    ],
+    [
+      "dev.cjs",
+      "f72cc00bdd549bd35d9a13bb4e02c6c61f459e66"
+    ],
+    [
+      "extra-questions.json",
+      "8cdbcc63b362bec768b16b24485189fa0ca6ecbc"
+    ],
+    [
+      "extra-predictions.json",
+      "1da43de442e143dc2cf8efaae692b77680c37cc8"
+    ],
+    [
+      "extra-key.json",
+      "871d8f4186863eeb3d6c21805d53cc672c10160c"
+    ],
+    [
+      "extra-metrics.json",
+      "26363e9a89e25902daabb427ea1baecb2e23b3c4"
+    ],
+    [
+      "engineering.json",
+      "6f45eb94242dde08ed399a07875168d758f90777"
+    ],
+    [
+      "regression.json",
+      "a57b7e567d84a96e372b1b7d9dff4571b2e5d7fa"
+    ],
+    [
+      "post.cjs",
+      "9df1fbb4f9942821ac852d3e90ae57643b5d100d"
+    ],
+    [
+      "counterexamples.json",
+      "8760c1c31b58711ad16db3473aac88fc7c8a18a3"
+    ],
+    [
+      "verify.cjs",
+      "3244d54304f21dcb89e701c6ed476d1edfffd69c"
+    ],
+    [
+      "audit.json",
+      "6df07aa509c86ee9e62d74a0cc031be96bfba66c"
+    ],
+    [
+      "REPORT.md",
+      "db462da320cb88e94a1be1b98d3e12bbcb087eb3"
+    ],
+    [
+      "RESUME.md",
+      "cc5207dfa3437eba08451ff80e4584154e001295"
+    ],
+    [
+      "seal.json",
+      "8c06fc0b8d41b5a76ef791dbf44fb14641cf0cf2"
+    ]
+  ],
+  "bad": []
+}
