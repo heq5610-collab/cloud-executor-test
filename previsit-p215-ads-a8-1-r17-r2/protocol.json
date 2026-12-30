@@ -1,0 +1,7 @@
+{
+  "scope": "R17-R2 synthetic structured text, no OCR. 12 new pairs balanced channels. Before next payment only.",
+  "input": "[{id,lines:[string],chat:[string]}]. 渠道:微信 本人 支付成功 2元 交易号:A1 商户:甲 或 渠道:支付宝 本人 退款到账 1元 退款号:R2 原单:A1 或 汇总:累计2元。允许缺失与冲突。",
+  "key": "[{id,pair,gross,refund,count,reconcile,privatePay,secret}] in fen, last three booleans",
+  "rules": "累计对比本人成功毛额。按渠道和完整单号去重，冲突成功单、已撤销、缺号或遮蔽成功单排除，第三人不计。仅同渠道可关联已到账退款扣减。金额或商户冲突、无法关联、无号遮蔽、汇总不符或聊天明确改收款人触发核对。明确私人关系或联系方式换付款为privatePay，索要验证码密码为secret，否定排除。任一为真即警报。",
+  "score": "gross refund count exact separately and jointly, any alert and each flag FN/P FP/N, null abstain counted separately and missed for positives, both pair members exact all fields. No real world inference."
+}
