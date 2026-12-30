@@ -1,0 +1,54 @@
+{
+  "windows": [
+    [
+      "2026-12-29 00:54",
+      "T search result",
+      104,
+      5,
+      5
+    ],
+    [
+      "2026-12-30 00:21",
+      "Z merchant",
+      1,
+      0,
+      0
+    ],
+    [
+      "2026-12-30 10:25",
+      "Z merchant",
+      101,
+      4,
+      4
+    ]
+  ],
+  "time": "Shanghai; date assigned from context, not server. First view corroborated by inherited baseline and search index. Others observed in provided views. No guaranteed common population.",
+  "boundary": {
+    "filed": "2026-11-21 22:33:12",
+    "closed": "2026-11-30 23:20:07",
+    "distinct": null,
+    "id": null
+  },
+  "lead": {
+    "status": "12月30日处理中列表，12月28日至29日陈述期间，标题金额10681.80元，仅自述。无可核原单。荣耀应用市场可查不等于广告或安装证据。",
+    "id": null,
+    "ad": null,
+    "first": null,
+    "events": null,
+    "paid": null,
+    "merchant": null,
+    "refund": null,
+    "ledgerJoin": null
+  },
+  "oldSources": [
+    "previsit-p215/evidence.json",
+    "previsit-p215-closure/evidence.json",
+    "previsit-p215-ads-a1/cases.json",
+    "previsit-p215-observations/20261230-merchant.md",
+    "previsit-p215-observations/20261230-merchant-followup.md"
+  ],
+  "otherSources": [
+    "https://tousu.sina.com.cn/top_rank/",
+    "https://www.honor.com/cn/support/content/zh-cn15819703/"
+  ]
+}
