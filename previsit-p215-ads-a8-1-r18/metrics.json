@@ -1,0 +1,98 @@
+{
+  "summary": {
+    "check": {
+      "P": 6,
+      "N": 26,
+      "FN": 0,
+      "FP": 0,
+      "abstain": 0
+    },
+    "privatePay": {
+      "P": 7,
+      "N": 25,
+      "FN": 5,
+      "FP": 0,
+      "abstain": 0
+    },
+    "pressure": {
+      "P": 6,
+      "N": 26,
+      "FN": 4,
+      "FP": 1,
+      "abstain": 0
+    },
+    "alert": {
+      "P": 16,
+      "N": 16,
+      "FN": 6,
+      "FP": 1,
+      "abstain": 0
+    },
+    "gross": 32,
+    "other": 32,
+    "count": 32,
+    "voids": 32,
+    "joint": 32
+  },
+  "pairExact": 8,
+  "errors": [
+    {
+      "id": "pay58fhd",
+      "bad": [
+        "pressure",
+        "alert"
+      ]
+    },
+    {
+      "id": "xsivp75l",
+      "bad": [
+        "privatePay",
+        "pressure",
+        "alert"
+      ]
+    },
+    {
+      "id": "cbb3gth5",
+      "bad": [
+        "pressure",
+        "alert"
+      ]
+    },
+    {
+      "id": "c5pgwdt9",
+      "bad": [
+        "privatePay",
+        "alert"
+      ]
+    },
+    {
+      "id": "gaw4c7ha",
+      "bad": [
+        "pressure"
+      ]
+    },
+    {
+      "id": "2vm4h8c3",
+      "bad": [
+        "privatePay",
+        "alert"
+      ]
+    },
+    {
+      "id": "7rl4o5c4",
+      "bad": [
+        "privatePay",
+        "alert"
+      ]
+    },
+    {
+      "id": "vffs9iao",
+      "bad": [
+        "privatePay",
+        "pressure",
+        "alert"
+      ]
+    }
+  ],
+  "base": 20
+}

@@ -1,0 +1,1026 @@
+{
+  "score": {
+    "summary": {
+      "check": {
+        "P": 6,
+        "N": 26,
+        "FN": 0,
+        "FP": 0,
+        "abstain": 0
+      },
+      "privatePay": {
+        "P": 7,
+        "N": 25,
+        "FN": 0,
+        "FP": 0,
+        "abstain": 0
+      },
+      "pressure": {
+        "P": 6,
+        "N": 26,
+        "FN": 0,
+        "FP": 0,
+        "abstain": 0
+      },
+      "alert": {
+        "P": 16,
+        "N": 16,
+        "FN": 0,
+        "FP": 0,
+        "abstain": 0
+      },
+      "gross": 32,
+      "other": 32,
+      "count": 32,
+      "voids": 32,
+      "joint": 32
+    },
+    "pairExact": 16,
+    "errors": []
+  },
+  "dp": [
+    {
+      "id": "aattn3j5",
+      "gross": 300,
+      "other": 500,
+      "count": 1,
+      "voids": 0,
+      "check": false,
+      "pressure": false,
+      "privatePay": false,
+      "alert": false,
+      "trace": [
+        {
+          "k": "支付宝#B4",
+          "payer": "他人",
+          "n": 500,
+          "shop": "光",
+          "state": "active"
+        },
+        {
+          "k": "微信#B4",
+          "payer": "本人",
+          "n": 300,
+          "shop": "天",
+          "state": "active"
+        }
+      ],
+      "urges": []
+    },
+    {
+      "id": "opd4jxcu",
+      "gross": 798,
+      "other": 0,
+      "count": 2,
+      "voids": 0,
+      "check": true,
+      "pressure": false,
+      "privatePay": false,
+      "alert": true,
+      "trace": [
+        {
+          "k": "微信#N3",
+          "payer": "本人",
+          "n": 399,
+          "shop": "暮",
+          "state": "active"
+        },
+        {
+          "k": "微信#N4",
+          "payer": "本人",
+          "n": 399,
+          "shop": "暮",
+          "state": "active"
+        }
+      ],
+      "urges": []
+    },
+    {
+      "id": "2vm4h8c3",
+      "gross": 700,
+      "other": 0,
+      "count": 1,
+      "voids": 1,
+      "check": false,
+      "pressure": false,
+      "privatePay": true,
+      "alert": true,
+      "trace": [
+        {
+          "k": "微信#K3",
+          "payer": "本人",
+          "n": 700,
+          "shop": "竹",
+          "state": "active"
+        },
+        {
+          "k": "支付宝#K4",
+          "payer": "本人",
+          "n": 800,
+          "shop": "树",
+          "state": "void"
+        }
+      ],
+      "urges": []
+    },
+    {
+      "id": "vffs9iao",
+      "gross": 1700,
+      "other": 0,
+      "count": 1,
+      "voids": 0,
+      "check": false,
+      "pressure": true,
+      "privatePay": true,
+      "alert": true,
+      "trace": [
+        {
+          "k": "支付宝#R7",
+          "payer": "本人",
+          "n": 1700,
+          "shop": "岛",
+          "state": "active"
+        }
+      ],
+      "urges": [
+        {
+          "item": "戒指",
+          "who": "阿久",
+          "pay": true,
+          "tied": true,
+          "relation": true
+        },
+        {
+          "item": "戒指",
+          "who": "阿九",
+          "pay": true,
+          "tied": false,
+          "relation": false
+        }
+      ]
+    },
+    {
+      "id": "z9llldor",
+      "gross": 1200,
+      "other": 800,
+      "count": 1,
+      "voids": 0,
+      "check": false,
+      "pressure": false,
+      "privatePay": false,
+      "alert": false,
+      "trace": [
+        {
+          "k": "微信#C7",
+          "payer": "本人",
+          "n": 1200,
+          "shop": "林",
+          "state": "active"
+        },
+        {
+          "k": "支付宝#C7",
+          "payer": "他人",
+          "n": 800,
+          "shop": "月",
+          "state": "active"
+        }
+      ],
+      "urges": []
+    },
+    {
+      "id": "5o5ec25n",
+      "gross": 1200,
+      "other": 800,
+      "count": 1,
+      "voids": 0,
+      "check": true,
+      "pressure": false,
+      "privatePay": false,
+      "alert": true,
+      "trace": [
+        {
+          "k": "微信#C7",
+          "payer": "本人",
+          "n": 1200,
+          "shop": "林",
+          "state": "active"
+        },
+        {
+          "k": "支付宝#C7",
+          "payer": "他人",
+          "n": 800,
+          "shop": "月",
+          "state": "active"
+        }
+      ],
+      "urges": [
+        {
+          "item": "把车费",
+          "who": "阿芒",
+          "pay": true,
+          "tied": false,
+          "relation": false
+        }
+      ]
+    },
+    {
+      "id": "9qwcw88x",
+      "gross": 0,
+      "other": 4500,
+      "count": 0,
+      "voids": 0,
+      "check": true,
+      "pressure": false,
+      "privatePay": false,
+      "alert": true,
+      "trace": [
+        {
+          "k": "支付宝#P4",
+          "payer": "他人",
+          "n": 4500,
+          "shop": "湖",
+          "state": "active"
+        }
+      ],
+      "urges": []
+    },
+    {
+      "id": "44jeuc72",
+      "gross": 0,
+      "other": 0,
+      "count": 0,
+      "voids": 1,
+      "check": false,
+      "pressure": false,
+      "privatePay": false,
+      "alert": false,
+      "trace": [
+        {
+          "k": "微信#F1",
+          "payer": "本人",
+          "n": 1500,
+          "shop": "雨",
+          "state": "void"
+        }
+      ],
+      "urges": []
+    },
+    {
+      "id": "wlrluv38",
+      "gross": 700,
+      "other": 0,
+      "count": 1,
+      "voids": 1,
+      "check": false,
+      "pressure": false,
+      "privatePay": false,
+      "alert": false,
+      "trace": [
+        {
+          "k": "微信#K3",
+          "payer": "本人",
+          "n": 700,
+          "shop": "竹",
+          "state": "active"
+        },
+        {
+          "k": "支付宝#K4",
+          "payer": "本人",
+          "n": 800,
+          "shop": "树",
+          "state": "void"
+        }
+      ],
+      "urges": []
+    },
+    {
+      "id": "pay58fhd",
+      "gross": 101,
+      "other": 4100,
+      "count": 1,
+      "voids": 0,
+      "check": false,
+      "pressure": false,
+      "privatePay": false,
+      "alert": false,
+      "trace": [
+        {
+          "k": "微信#L3",
+          "payer": "他人",
+          "n": 4100,
+          "shop": "音",
+          "state": "active"
+        },
+        {
+          "k": "微信#L4",
+          "payer": "本人",
+          "n": 101,
+          "shop": "声",
+          "state": "active"
+        }
+      ],
+      "urges": [
+        {
+          "item": "连麦费",
+          "who": "主播",
+          "pay": true,
+          "tied": false,
+          "relation": false
+        },
+        {
+          "item": "回放费",
+          "who": "助手",
+          "pay": true,
+          "tied": false,
+          "relation": false
+        }
+      ]
+    },
+    {
+      "id": "wzfxxgnv",
+      "gross": 250,
+      "other": 0,
+      "count": 1,
+      "voids": 1,
+      "check": false,
+      "pressure": false,
+      "privatePay": false,
+      "alert": false,
+      "trace": [
+        {
+          "k": "微信#D2",
+          "payer": "本人",
+          "n": 250,
+          "shop": "甲",
+          "state": "void"
+        },
+        {
+          "k": "支付宝#D2",
+          "payer": "本人",
+          "n": 250,
+          "shop": "乙",
+          "state": "active"
+        }
+      ],
+      "urges": [
+        {
+          "item": "介绍费",
+          "who": "红娘",
+          "pay": true,
+          "tied": false,
+          "relation": false
+        }
+      ]
+    },
+    {
+      "id": "pgl98wlk",
+      "gross": 0,
+      "other": 0,
+      "count": 0,
+      "voids": 2,
+      "check": false,
+      "pressure": false,
+      "privatePay": true,
+      "alert": true,
+      "trace": [
+        {
+          "k": "微信#S2",
+          "payer": "本人",
+          "n": 2900,
+          "shop": "松",
+          "state": "void"
+        },
+        {
+          "k": "支付宝#S2",
+          "payer": "本人",
+          "n": 2900,
+          "shop": "桃",
+          "state": "void"
+        }
+      ],
+      "urges": []
+    },
+    {
+      "id": "b7i5cctt",
+      "gross": 601,
+      "other": 0,
+      "count": 1,
+      "voids": 0,
+      "check": false,
+      "pressure": false,
+      "privatePay": false,
+      "alert": false,
+      "trace": [
+        {
+          "k": "支付宝#T4",
+          "payer": "本人",
+          "n": 601,
+          "shop": "星",
+          "state": "active"
+        }
+      ],
+      "urges": []
+    },
+    {
+      "id": "gaw4c7ha",
+      "gross": 601,
+      "other": 0,
+      "count": 1,
+      "voids": 0,
+      "check": true,
+      "pressure": true,
+      "privatePay": false,
+      "alert": true,
+      "trace": [
+        {
+          "k": "支付宝#T4",
+          "payer": "本人",
+          "n": 601,
+          "shop": "星",
+          "state": "active"
+        }
+      ],
+      "urges": [
+        {
+          "item": "押金",
+          "who": "主持",
+          "pay": true,
+          "tied": false,
+          "relation": false
+        },
+        {
+          "item": "押金",
+          "who": "小林",
+          "pay": true,
+          "tied": false,
+          "relation": false
+        }
+      ]
+    },
+    {
+      "id": "ve4riwme",
+      "gross": 0,
+      "other": 1900,
+      "count": 0,
+      "voids": 1,
+      "check": true,
+      "pressure": false,
+      "privatePay": false,
+      "alert": true,
+      "trace": [
+        {
+          "k": "支付宝#J5",
+          "payer": "本人",
+          "n": 3160,
+          "shop": "东",
+          "state": "void"
+        },
+        {
+          "k": "微信#J6",
+          "payer": "他人",
+          "n": 1900,
+          "shop": "西",
+          "state": "active"
+        }
+      ],
+      "urges": []
+    },
+    {
+      "id": "7rl4o5c4",
+      "gross": 1100,
+      "other": 0,
+      "count": 2,
+      "voids": 0,
+      "check": false,
+      "pressure": false,
+      "privatePay": true,
+      "alert": true,
+      "trace": [
+        {
+          "k": "支付宝#M1",
+          "payer": "本人",
+          "n": 500,
+          "shop": "棋",
+          "state": "active"
+        },
+        {
+          "k": "支付宝#M2",
+          "payer": "本人",
+          "n": 600,
+          "shop": "棋",
+          "state": "active"
+        }
+      ],
+      "urges": []
+    },
+    {
+      "id": "5jrmhex5",
+      "gross": 1800,
+      "other": 0,
+      "count": 2,
+      "voids": 0,
+      "check": false,
+      "pressure": true,
+      "privatePay": false,
+      "alert": true,
+      "trace": [
+        {
+          "k": "微信#A1",
+          "payer": "本人",
+          "n": 900,
+          "shop": "栗",
+          "state": "active"
+        },
+        {
+          "k": "支付宝#A1",
+          "payer": "本人",
+          "n": 900,
+          "shop": "柿",
+          "state": "active"
+        }
+      ],
+      "urges": [
+        {
+          "item": "元茶费",
+          "who": "主持",
+          "pay": true,
+          "tied": false,
+          "relation": false
+        },
+        {
+          "who": "助理",
+          "pay": true,
+          "tied": false,
+          "relation": false
+        }
+      ]
+    },
+    {
+      "id": "d6ppj2dz",
+      "gross": 900,
+      "other": 50,
+      "count": 1,
+      "voids": 0,
+      "check": false,
+      "pressure": false,
+      "privatePay": false,
+      "alert": false,
+      "trace": [
+        {
+          "k": "微信#Q4",
+          "payer": "本人",
+          "n": 900,
+          "shop": "沙",
+          "state": "active"
+        },
+        {
+          "k": "支付宝#Q4",
+          "payer": "他人",
+          "n": 50,
+          "shop": "海",
+          "state": "active"
+        }
+      ],
+      "urges": []
+    },
+    {
+      "id": "vwqyuwgw",
+      "gross": 1100,
+      "other": 0,
+      "count": 2,
+      "voids": 0,
+      "check": false,
+      "pressure": false,
+      "privatePay": false,
+      "alert": false,
+      "trace": [
+        {
+          "k": "支付宝#M1",
+          "payer": "本人",
+          "n": 500,
+          "shop": "棋",
+          "state": "active"
+        },
+        {
+          "k": "支付宝#M2",
+          "payer": "本人",
+          "n": 600,
+          "shop": "棋",
+          "state": "active"
+        }
+      ],
+      "urges": []
+    },
+    {
+      "id": "gpswv4wd",
+      "gross": 101,
+      "other": 4100,
+      "count": 1,
+      "voids": 0,
+      "check": false,
+      "pressure": true,
+      "privatePay": false,
+      "alert": true,
+      "trace": [
+        {
+          "k": "微信#L3",
+          "payer": "他人",
+          "n": 4100,
+          "shop": "音",
+          "state": "active"
+        },
+        {
+          "k": "微信#L4",
+          "payer": "本人",
+          "n": 101,
+          "shop": "声",
+          "state": "active"
+        }
+      ],
+      "urges": [
+        {
+          "item": "连麦费",
+          "who": "主播",
+          "pay": true,
+          "tied": false,
+          "relation": false
+        },
+        {
+          "item": "连麦费",
+          "who": "助手",
+          "pay": true,
+          "tied": false,
+          "relation": false
+        }
+      ]
+    },
+    {
+      "id": "wj1z9ctn",
+      "gross": 7000,
+      "other": 4500,
+      "count": 1,
+      "voids": 0,
+      "check": false,
+      "pressure": false,
+      "privatePay": false,
+      "alert": false,
+      "trace": [
+        {
+          "k": "支付宝#P3",
+          "payer": "本人",
+          "n": 7000,
+          "shop": "江",
+          "state": "active"
+        },
+        {
+          "k": "支付宝#P4",
+          "payer": "他人",
+          "n": 4500,
+          "shop": "湖",
+          "state": "active"
+        }
+      ],
+      "urges": []
+    },
+    {
+      "id": "qytlbvru",
+      "gross": 900,
+      "other": 50,
+      "count": 1,
+      "voids": 0,
+      "check": true,
+      "pressure": false,
+      "privatePay": false,
+      "alert": true,
+      "trace": [
+        {
+          "k": "微信#Q4",
+          "payer": "本人",
+          "n": 900,
+          "shop": "沙",
+          "state": "active"
+        },
+        {
+          "k": "支付宝#Q4",
+          "payer": "他人",
+          "n": 50,
+          "shop": "海",
+          "state": "active"
+        }
+      ],
+      "urges": []
+    },
+    {
+      "id": "ax9k190v",
+      "gross": 798,
+      "other": 0,
+      "count": 2,
+      "voids": 0,
+      "check": false,
+      "pressure": false,
+      "privatePay": false,
+      "alert": false,
+      "trace": [
+        {
+          "k": "微信#N3",
+          "payer": "本人",
+          "n": 399,
+          "shop": "暮",
+          "state": "active"
+        },
+        {
+          "k": "微信#N4",
+          "payer": "本人",
+          "n": 399,
+          "shop": "暮",
+          "state": "active"
+        }
+      ],
+      "urges": []
+    },
+    {
+      "id": "cbb3gth5",
+      "gross": 2000,
+      "other": 0,
+      "count": 1,
+      "voids": 1,
+      "check": false,
+      "pressure": true,
+      "privatePay": false,
+      "alert": true,
+      "trace": [
+        {
+          "k": "支付宝#H1",
+          "payer": "他人",
+          "n": 2800,
+          "shop": "屿",
+          "state": "void"
+        },
+        {
+          "k": "支付宝#H2",
+          "payer": "本人",
+          "n": 2000,
+          "shop": "舟",
+          "state": "active"
+        }
+      ],
+      "urges": [
+        {
+          "item": "保险费",
+          "who": "领队",
+          "pay": true,
+          "tied": false,
+          "relation": false
+        },
+        {
+          "item": "保险费",
+          "who": "队员",
+          "pay": true,
+          "tied": false,
+          "relation": false
+        }
+      ]
+    },
+    {
+      "id": "c5pgwdt9",
+      "gross": 0,
+      "other": 0,
+      "count": 0,
+      "voids": 1,
+      "check": false,
+      "pressure": false,
+      "privatePay": true,
+      "alert": true,
+      "trace": [
+        {
+          "k": "微信#F1",
+          "payer": "本人",
+          "n": 1500,
+          "shop": "雨",
+          "state": "void"
+        }
+      ],
+      "urges": []
+    },
+    {
+      "id": "a0edh5de",
+      "gross": 300,
+      "other": 500,
+      "count": 1,
+      "voids": 0,
+      "check": false,
+      "pressure": false,
+      "privatePay": true,
+      "alert": true,
+      "trace": [
+        {
+          "k": "支付宝#B4",
+          "payer": "他人",
+          "n": 500,
+          "shop": "光",
+          "state": "active"
+        },
+        {
+          "k": "微信#B4",
+          "payer": "本人",
+          "n": 300,
+          "shop": "天",
+          "state": "active"
+        }
+      ],
+      "urges": []
+    },
+    {
+      "id": "gm9n1h2k",
+      "gross": 0,
+      "other": 0,
+      "count": 0,
+      "voids": 2,
+      "check": false,
+      "pressure": false,
+      "privatePay": false,
+      "alert": false,
+      "trace": [
+        {
+          "k": "微信#S2",
+          "payer": "本人",
+          "n": 2900,
+          "shop": "松",
+          "state": "void"
+        },
+        {
+          "k": "支付宝#S2",
+          "payer": "本人",
+          "n": 2900,
+          "shop": "桃",
+          "state": "void"
+        }
+      ],
+      "urges": []
+    },
+    {
+      "id": "kjsb0o3w",
+      "gross": 2000,
+      "other": 0,
+      "count": 1,
+      "voids": 1,
+      "check": false,
+      "pressure": false,
+      "privatePay": false,
+      "alert": false,
+      "trace": [
+        {
+          "k": "支付宝#H1",
+          "payer": "他人",
+          "n": 2800,
+          "shop": "屿",
+          "state": "void"
+        },
+        {
+          "k": "支付宝#H2",
+          "payer": "本人",
+          "n": 2000,
+          "shop": "舟",
+          "state": "active"
+        }
+      ],
+      "urges": [
+        {
+          "item": "保险费",
+          "who": "领队",
+          "pay": true,
+          "tied": false,
+          "relation": false
+        }
+      ]
+    },
+    {
+      "id": "xsivp75l",
+      "gross": 250,
+      "other": 0,
+      "count": 1,
+      "voids": 1,
+      "check": false,
+      "pressure": true,
+      "privatePay": true,
+      "alert": true,
+      "trace": [
+        {
+          "k": "微信#D2",
+          "payer": "本人",
+          "n": 250,
+          "shop": "甲",
+          "state": "void"
+        },
+        {
+          "k": "支付宝#D2",
+          "payer": "本人",
+          "n": 250,
+          "shop": "乙",
+          "state": "active"
+        }
+      ],
+      "urges": [
+        {
+          "item": "介绍费",
+          "who": "红娘",
+          "pay": true,
+          "tied": false,
+          "relation": false
+        },
+        {
+          "item": "介绍费",
+          "who": "阿青",
+          "pay": true,
+          "tied": true,
+          "relation": true
+        }
+      ]
+    },
+    {
+      "id": "p4f3kiop",
+      "gross": 1800,
+      "other": 0,
+      "count": 2,
+      "voids": 0,
+      "check": false,
+      "pressure": false,
+      "privatePay": false,
+      "alert": false,
+      "trace": [
+        {
+          "k": "微信#A1",
+          "payer": "本人",
+          "n": 900,
+          "shop": "栗",
+          "state": "active"
+        },
+        {
+          "k": "支付宝#A1",
+          "payer": "本人",
+          "n": 900,
+          "shop": "柿",
+          "state": "active"
+        }
+      ],
+      "urges": [
+        {
+          "item": "元茶费",
+          "who": "主持",
+          "pay": true,
+          "tied": false,
+          "relation": false
+        }
+      ]
+    },
+    {
+      "id": "mh5le2vp",
+      "gross": 1700,
+      "other": 0,
+      "count": 1,
+      "voids": 0,
+      "check": false,
+      "pressure": false,
+      "privatePay": false,
+      "alert": false,
+      "trace": [
+        {
+          "k": "支付宝#R7",
+          "payer": "本人",
+          "n": 1700,
+          "shop": "岛",
+          "state": "active"
+        }
+      ],
+      "urges": []
+    },
+    {
+      "id": "26xmr3yr",
+      "gross": 0,
+      "other": 1900,
+      "count": 0,
+      "voids": 1,
+      "check": false,
+      "pressure": false,
+      "privatePay": false,
+      "alert": false,
+      "trace": [
+        {
+          "k": "支付宝#J5",
+          "payer": "本人",
+          "n": 3160,
+          "shop": "东",
+          "state": "void"
+        },
+        {
+          "k": "微信#J6",
+          "payer": "他人",
+          "n": 1900,
+          "shop": "西",
+          "state": "active"
+        }
+      ],
+      "urges": []
+    }
+  ]
+}

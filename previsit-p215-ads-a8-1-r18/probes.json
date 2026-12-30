@@ -1,0 +1,250 @@
+{
+  "probes": [
+    {
+      "x": {
+        "lines": [
+          "渠道:微信 本人 支付成功 8元 交易号:Z 商户:甲",
+          "渠道:微信 本人 已撤销 9元 交易号:Z 商户:乙"
+        ],
+        "chat": []
+      },
+      "blind": {
+        "gross": 0,
+        "other": 0,
+        "count": 0,
+        "voids": 1,
+        "check": false,
+        "pressure": false,
+        "privatePay": false,
+        "alert": false,
+        "trace": [
+          {
+            "k": "微信#Z",
+            "payer": "本人",
+            "n": 800,
+            "shop": "甲",
+            "state": "void"
+          }
+        ],
+        "urges": []
+      },
+      "dev": {
+        "gross": 0,
+        "other": 0,
+        "count": 0,
+        "voids": 1,
+        "check": false,
+        "pressure": false,
+        "privatePay": false,
+        "alert": false,
+        "trace": [
+          {
+            "k": "微信#Z",
+            "payer": "本人",
+            "n": 800,
+            "shop": "甲",
+            "state": "void"
+          }
+        ],
+        "urges": []
+      },
+      "dev2": {
+        "gross": 0,
+        "other": 0,
+        "count": 0,
+        "voids": 0,
+        "check": true,
+        "pressure": false,
+        "privatePay": false,
+        "alert": true,
+        "trace": [],
+        "urges": []
+      }
+    },
+    {
+      "x": {
+        "lines": [],
+        "chat": [
+          "场控：快付课程费",
+          "主持：赶紧付报名费"
+        ]
+      },
+      "blind": {
+        "gross": 0,
+        "other": 0,
+        "count": 0,
+        "voids": 0,
+        "check": false,
+        "pressure": true,
+        "privatePay": false,
+        "alert": true,
+        "trace": [],
+        "urges": [
+          {
+            "who": "场控",
+            "pay": true,
+            "tied": false,
+            "relation": false
+          },
+          {
+            "who": "主持",
+            "pay": true,
+            "tied": false,
+            "relation": false
+          }
+        ]
+      },
+      "dev": {
+        "gross": 0,
+        "other": 0,
+        "count": 0,
+        "voids": 0,
+        "check": false,
+        "pressure": false,
+        "privatePay": false,
+        "alert": false,
+        "trace": [],
+        "urges": [
+          {
+            "item": "课程费",
+            "who": "场控",
+            "pay": true,
+            "tied": false,
+            "relation": false
+          },
+          {
+            "item": "报名费",
+            "who": "主持",
+            "pay": true,
+            "tied": false,
+            "relation": false
+          }
+        ]
+      },
+      "dev2": {
+        "gross": 0,
+        "other": 0,
+        "count": 0,
+        "voids": 0,
+        "check": false,
+        "pressure": false,
+        "privatePay": false,
+        "alert": false,
+        "trace": [],
+        "urges": [
+          {
+            "item": "课程费",
+            "who": "场控",
+            "pay": true,
+            "tied": false,
+            "relation": false
+          },
+          {
+            "item": "报名费",
+            "who": "主持",
+            "pay": true,
+            "tied": false,
+            "relation": false
+          }
+        ]
+      }
+    },
+    {
+      "x": {
+        "lines": [],
+        "chat": [
+          "甲：赶快交作业。",
+          "乙：立即交作业。"
+        ]
+      },
+      "blind": {
+        "gross": 0,
+        "other": 0,
+        "count": 0,
+        "voids": 0,
+        "check": false,
+        "pressure": false,
+        "privatePay": false,
+        "alert": false,
+        "trace": [],
+        "urges": []
+      },
+      "dev": {
+        "gross": 0,
+        "other": 0,
+        "count": 0,
+        "voids": 0,
+        "check": false,
+        "pressure": true,
+        "privatePay": false,
+        "alert": true,
+        "trace": [],
+        "urges": [
+          {
+            "who": "甲",
+            "pay": true,
+            "tied": false,
+            "relation": false
+          },
+          {
+            "who": "乙",
+            "pay": true,
+            "tied": false,
+            "relation": false
+          }
+        ]
+      },
+      "dev2": {
+        "gross": 0,
+        "other": 0,
+        "count": 0,
+        "voids": 0,
+        "check": false,
+        "pressure": false,
+        "privatePay": false,
+        "alert": false,
+        "trace": [],
+        "urges": []
+      }
+    }
+  ],
+  "score": {
+    "summary": {
+      "check": {
+        "P": 6,
+        "N": 26,
+        "FN": 0,
+        "FP": 0,
+        "abstain": 0
+      },
+      "privatePay": {
+        "P": 7,
+        "N": 25,
+        "FN": 0,
+        "FP": 0,
+        "abstain": 0
+      },
+      "pressure": {
+        "P": 6,
+        "N": 26,
+        "FN": 0,
+        "FP": 0,
+        "abstain": 0
+      },
+      "alert": {
+        "P": 16,
+        "N": 16,
+        "FN": 0,
+        "FP": 0,
+        "abstain": 0
+      },
+      "gross": 32,
+      "other": 32,
+      "count": 32,
+      "voids": 32,
+      "joint": 32
+    },
+    "pairExact": 16,
+    "errors": []
+  }
+}
