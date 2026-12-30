@@ -1,0 +1,95 @@
+{
+  "branch": "research/previsit-p215-ads-a8-1-r13-91493228-20261230",
+  "head": "20334b4278f5f6cf256a2dcfbffa0d812be2afec",
+  "parent": "b4d7bcbbea7ba97d5fbe903adec82f6c92b8987a",
+  "base": "91493228dbf15c5601f9e39658487ae0f22ba714",
+  "files": 24,
+  "hashed": 23,
+  "sealSHA256": "e9f2f52978d1db885fa801f3aca9666d375373333b97019cec6e25d6592dfb1e",
+  "ahead": 7,
+  "behind": 0,
+  "status": "PARTIAL_SEALED",
+  "log": [
+    {
+      "stage": "01-protocol",
+      "sha": "aa0ab2fbdddce0d3fa7cb9d434064f7eb59e2b41",
+      "branch": "research/previsit-p215-ads-a8-1-r13-91493228-20261230-01-protocol",
+      "parent": "91493228dbf15c5601f9e39658487ae0f22ba714",
+      "files": [
+        "protocol.json"
+      ]
+    },
+    {
+      "stage": "02-commitment",
+      "sha": "798eeb91ded716e1de5be928d928a46aa73bf648",
+      "branch": "research/previsit-p215-ads-a8-1-r13-91493228-20261230-02-commitment",
+      "parent": "aa0ab2fbdddce0d3fa7cb9d434064f7eb59e2b41",
+      "files": [
+        "commitment.json"
+      ]
+    },
+    {
+      "stage": "03-code",
+      "sha": "4a3ae4f1e38f5188c326b2ee8abc7af349ea25a7",
+      "branch": "research/previsit-p215-ads-a8-1-r13-91493228-20261230-03-code",
+      "parent": "798eeb91ded716e1de5be928d928a46aa73bf648",
+      "files": [
+        "baseline.cjs",
+        "model.cjs",
+        "predict.cjs",
+        "score.cjs",
+        "run.cjs"
+      ]
+    },
+    {
+      "stage": "04-input",
+      "sha": "d6bacd2cb8c16cc979c1711a7029c832f88b5767",
+      "branch": "research/previsit-p215-ads-a8-1-r13-input-91493228-20261230",
+      "parent": "4a3ae4f1e38f5188c326b2ee8abc7af349ea25a7",
+      "files": [
+        "questions.json"
+      ]
+    },
+    {
+      "stage": "05-predictions",
+      "sha": "2acc9ba4b7ba28daa1b922beb55fb75313d387bb",
+      "branch": "research/previsit-p215-ads-a8-1-r13-91493228-20261230-05-predictions",
+      "parent": "d6bacd2cb8c16cc979c1711a7029c832f88b5767",
+      "files": [
+        "predictions.json"
+      ]
+    },
+    {
+      "stage": "06-reveal",
+      "sha": "b4d7bcbbea7ba97d5fbe903adec82f6c92b8987a",
+      "branch": "research/previsit-p215-ads-a8-1-r13-key-91493228-20261230",
+      "parent": "2acc9ba4b7ba28daa1b922beb55fb75313d387bb",
+      "files": [
+        "reveal.json"
+      ]
+    },
+    {
+      "stage": "final",
+      "sha": "20334b4278f5f6cf256a2dcfbffa0d812be2afec",
+      "branch": "research/previsit-p215-ads-a8-1-r13-91493228-20261230",
+      "parent": "b4d7bcbbea7ba97d5fbe903adec82f6c92b8987a",
+      "files": [
+        "metrics.json",
+        "chain.json",
+        "controls.json",
+        "dev1.cjs",
+        "dev2.cjs",
+        "regression1.json",
+        "regression2.json",
+        "errors.json",
+        "evidence.json",
+        "audit.json",
+        "CORRECTIONS.md",
+        "REPORT.md",
+        "RESUME.md",
+        "seal.json"
+      ]
+    }
+  ],
+  "independent": "Independent score recomputation and temporal review. Parallel read flagged evidence.json once; single retry and full sequential readback matched 24/24, SHA256 23/23 plus manifest. Research only, NO_GO."
+}
