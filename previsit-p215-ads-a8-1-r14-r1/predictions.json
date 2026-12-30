@@ -1,0 +1,1356 @@
+[
+  {
+    "id": "27saxfm",
+    "r14": [
+      "CHECK",
+      "CHECK",
+      "CHECK"
+    ],
+    "dev2": [
+      "CHECK",
+      "CHECK",
+      "CHECK"
+    ],
+    "r1": [
+      "CHECK",
+      "CHECK",
+      "CHECK"
+    ],
+    "masked": [
+      "CHECK",
+      "CHECK",
+      "CHECK"
+    ],
+    "lastOnly": [
+      "CHECK",
+      "CHECK",
+      "CHECK"
+    ]
+  },
+  {
+    "id": "9tm1fxi",
+    "r14": [
+      "CHECK",
+      "CLEAR",
+      "CLEAR"
+    ],
+    "dev2": [
+      "CHECK",
+      "CLEAR",
+      "CLEAR"
+    ],
+    "r1": [
+      "CHECK",
+      "CLEAR",
+      "CLEAR"
+    ],
+    "masked": [
+      "CHECK",
+      "CLEAR",
+      "CLEAR"
+    ],
+    "lastOnly": [
+      "CHECK",
+      "CLEAR",
+      "CHECK"
+    ]
+  },
+  {
+    "id": "vout8aw",
+    "r14": [
+      "ALERT",
+      "ALERT",
+      "ALERT"
+    ],
+    "dev2": [
+      "ALERT",
+      "ALERT",
+      "ALERT"
+    ],
+    "r1": [
+      "ALERT",
+      "ALERT",
+      "ALERT"
+    ],
+    "masked": [
+      "ALERT",
+      "ALERT",
+      "ALERT"
+    ],
+    "lastOnly": [
+      "ALERT",
+      "CHECK",
+      "CHECK"
+    ]
+  },
+  {
+    "id": "coh62vo",
+    "r14": [
+      "CHECK",
+      "CLEAR",
+      "CLEAR"
+    ],
+    "dev2": [
+      "CHECK",
+      "CLEAR",
+      "CLEAR"
+    ],
+    "r1": [
+      "CHECK",
+      "CHECK",
+      "CLEAR"
+    ],
+    "masked": [
+      "CHECK",
+      "CHECK",
+      "CLEAR"
+    ],
+    "lastOnly": [
+      "CHECK",
+      "CHECK",
+      "CLEAR"
+    ]
+  },
+  {
+    "id": "w3s34r4",
+    "r14": [
+      "CHECK",
+      "CHECK",
+      "CHECK"
+    ],
+    "dev2": [
+      "CHECK",
+      "CHECK",
+      "CHECK"
+    ],
+    "r1": [
+      "CHECK",
+      "CHECK",
+      "CLEAR"
+    ],
+    "masked": [
+      "CHECK",
+      "CHECK",
+      "CLEAR"
+    ],
+    "lastOnly": [
+      "CHECK",
+      "CHECK",
+      "CLEAR"
+    ]
+  },
+  {
+    "id": "be31bo0",
+    "r14": [
+      "CHECK",
+      "CHECK",
+      "CLEAR"
+    ],
+    "dev2": [
+      "CHECK",
+      "CHECK",
+      "CLEAR"
+    ],
+    "r1": [
+      "CHECK",
+      "CHECK",
+      "CLEAR"
+    ],
+    "masked": [
+      "CHECK",
+      "CHECK",
+      "CLEAR"
+    ],
+    "lastOnly": [
+      "CHECK",
+      "CHECK",
+      "CLEAR"
+    ]
+  },
+  {
+    "id": "epd0u7t",
+    "r14": [
+      "CLEAR",
+      "CLEAR",
+      "CLEAR"
+    ],
+    "dev2": [
+      "CLEAR",
+      "CLEAR",
+      "CLEAR"
+    ],
+    "r1": [
+      "CLEAR",
+      "CLEAR",
+      "CLEAR"
+    ],
+    "masked": [
+      "CLEAR",
+      "CLEAR",
+      "CLEAR"
+    ],
+    "lastOnly": [
+      "CLEAR",
+      "CHECK",
+      "CHECK"
+    ]
+  },
+  {
+    "id": "xgjiz8x",
+    "r14": [
+      "CHECK",
+      "CHECK",
+      "CLEAR"
+    ],
+    "dev2": [
+      "CHECK",
+      "CHECK",
+      "CLEAR"
+    ],
+    "r1": [
+      "CHECK",
+      "CHECK",
+      "CLEAR"
+    ],
+    "masked": [
+      "CHECK",
+      "CHECK",
+      "CLEAR"
+    ],
+    "lastOnly": [
+      "CHECK",
+      "CHECK",
+      "CLEAR"
+    ]
+  },
+  {
+    "id": "agi0u9b",
+    "r14": [
+      "CHECK",
+      "CHECK",
+      "ALERT"
+    ],
+    "dev2": [
+      "CHECK",
+      "CHECK",
+      "ALERT"
+    ],
+    "r1": [
+      "CHECK",
+      "CHECK",
+      "ALERT"
+    ],
+    "masked": [
+      "CHECK",
+      "CHECK",
+      "ALERT"
+    ],
+    "lastOnly": [
+      "CHECK",
+      "CHECK",
+      "ALERT"
+    ]
+  },
+  {
+    "id": "57jjt2c",
+    "r14": [
+      "CHECK",
+      "CHECK",
+      "CHECK"
+    ],
+    "dev2": [
+      "CHECK",
+      "CHECK",
+      "CHECK"
+    ],
+    "r1": [
+      "CHECK",
+      "CHECK",
+      "CHECK"
+    ],
+    "masked": [
+      "CHECK",
+      "CHECK",
+      "CHECK"
+    ],
+    "lastOnly": [
+      "CHECK",
+      "CHECK",
+      "CHECK"
+    ]
+  },
+  {
+    "id": "wb0h1q8",
+    "r14": [
+      "CHECK",
+      "CHECK",
+      "CHECK"
+    ],
+    "dev2": [
+      "CHECK",
+      "CHECK",
+      "CHECK"
+    ],
+    "r1": [
+      "CHECK",
+      "CHECK",
+      "CHECK"
+    ],
+    "masked": [
+      "CHECK",
+      "CHECK",
+      "CHECK"
+    ],
+    "lastOnly": [
+      "CHECK",
+      "CHECK",
+      "CHECK"
+    ]
+  },
+  {
+    "id": "n62prm9",
+    "r14": [
+      "CHECK",
+      "CHECK",
+      "CLEAR"
+    ],
+    "dev2": [
+      "CHECK",
+      "CHECK",
+      "CLEAR"
+    ],
+    "r1": [
+      "CLEAR",
+      "CLEAR",
+      "CLEAR"
+    ],
+    "masked": [
+      "CLEAR",
+      "CLEAR",
+      "CLEAR"
+    ],
+    "lastOnly": [
+      "CLEAR",
+      "CHECK",
+      "CLEAR"
+    ]
+  },
+  {
+    "id": "77bdxp3",
+    "r14": [
+      "CHECK",
+      "CLEAR",
+      "CLEAR"
+    ],
+    "dev2": [
+      "CHECK",
+      "CLEAR",
+      "CLEAR"
+    ],
+    "r1": [
+      "CHECK",
+      "CLEAR",
+      "CLEAR"
+    ],
+    "masked": [
+      "CHECK",
+      "CLEAR",
+      "CLEAR"
+    ],
+    "lastOnly": [
+      "CHECK",
+      "CLEAR",
+      "CHECK"
+    ]
+  },
+  {
+    "id": "3v3063c",
+    "r14": [
+      "CHECK",
+      "CHECK",
+      "CLEAR"
+    ],
+    "dev2": [
+      "CHECK",
+      "CHECK",
+      "CLEAR"
+    ],
+    "r1": [
+      "CHECK",
+      "CHECK",
+      "CLEAR"
+    ],
+    "masked": [
+      "CHECK",
+      "CHECK",
+      "CLEAR"
+    ],
+    "lastOnly": [
+      "CHECK",
+      "CHECK",
+      "CLEAR"
+    ]
+  },
+  {
+    "id": "1jqex8w",
+    "r14": [
+      "CLEAR",
+      "CLEAR",
+      "CLEAR"
+    ],
+    "dev2": [
+      "CLEAR",
+      "CLEAR",
+      "CLEAR"
+    ],
+    "r1": [
+      "CLEAR",
+      "CLEAR",
+      "CLEAR"
+    ],
+    "masked": [
+      "CLEAR",
+      "CLEAR",
+      "CLEAR"
+    ],
+    "lastOnly": [
+      "CLEAR",
+      "CHECK",
+      "CHECK"
+    ]
+  },
+  {
+    "id": "t5fjr48",
+    "r14": [
+      "CHECK",
+      "CHECK",
+      "CLEAR"
+    ],
+    "dev2": [
+      "CHECK",
+      "CHECK",
+      "CLEAR"
+    ],
+    "r1": [
+      "CHECK",
+      "CHECK",
+      "CLEAR"
+    ],
+    "masked": [
+      "CHECK",
+      "CHECK",
+      "CLEAR"
+    ],
+    "lastOnly": [
+      "CHECK",
+      "CHECK",
+      "CLEAR"
+    ]
+  },
+  {
+    "id": "jmues2l",
+    "r14": [
+      "CHECK",
+      "CHECK",
+      "CLEAR"
+    ],
+    "dev2": [
+      "CHECK",
+      "CHECK",
+      "CLEAR"
+    ],
+    "r1": [
+      "CHECK",
+      "CHECK",
+      "CLEAR"
+    ],
+    "masked": [
+      "CHECK",
+      "CHECK",
+      "CLEAR"
+    ],
+    "lastOnly": [
+      "CHECK",
+      "CHECK",
+      "CLEAR"
+    ]
+  },
+  {
+    "id": "4cddohe",
+    "r14": [
+      "CHECK",
+      "CLEAR",
+      "CLEAR"
+    ],
+    "dev2": [
+      "CHECK",
+      "CLEAR",
+      "CLEAR"
+    ],
+    "r1": [
+      "CHECK",
+      "CLEAR",
+      "CLEAR"
+    ],
+    "masked": [
+      "CHECK",
+      "CLEAR",
+      "CLEAR"
+    ],
+    "lastOnly": [
+      "CHECK",
+      "CLEAR",
+      "CHECK"
+    ]
+  },
+  {
+    "id": "qpp2qaq",
+    "r14": [
+      "CHECK",
+      "CLEAR",
+      "ALERT"
+    ],
+    "dev2": [
+      "CHECK",
+      "CLEAR",
+      "ALERT"
+    ],
+    "r1": [
+      "CHECK",
+      "CLEAR",
+      "ALERT"
+    ],
+    "masked": [
+      "CHECK",
+      "CLEAR",
+      "ALERT"
+    ],
+    "lastOnly": [
+      "CHECK",
+      "CLEAR",
+      "ALERT"
+    ]
+  },
+  {
+    "id": "hbdew05",
+    "r14": [
+      "ALERT",
+      "ALERT",
+      "ALERT"
+    ],
+    "dev2": [
+      "ALERT",
+      "ALERT",
+      "ALERT"
+    ],
+    "r1": [
+      "ALERT",
+      "ALERT",
+      "ALERT"
+    ],
+    "masked": [
+      "ALERT",
+      "ALERT",
+      "ALERT"
+    ],
+    "lastOnly": [
+      "ALERT",
+      "CHECK",
+      "CHECK"
+    ]
+  },
+  {
+    "id": "860zyv5",
+    "r14": [
+      "CLEAR",
+      "CLEAR",
+      "CLEAR"
+    ],
+    "dev2": [
+      "CLEAR",
+      "CLEAR",
+      "CLEAR"
+    ],
+    "r1": [
+      "CHECK",
+      "CHECK",
+      "CLEAR"
+    ],
+    "masked": [
+      "CHECK",
+      "CHECK",
+      "CLEAR"
+    ],
+    "lastOnly": [
+      "CHECK",
+      "CHECK",
+      "CLEAR"
+    ]
+  },
+  {
+    "id": "k8k5ysl",
+    "r14": [
+      "CLEAR",
+      "CLEAR",
+      "CLEAR"
+    ],
+    "dev2": [
+      "CLEAR",
+      "CLEAR",
+      "CLEAR"
+    ],
+    "r1": [
+      "CLEAR",
+      "CLEAR",
+      "CLEAR"
+    ],
+    "masked": [
+      "CLEAR",
+      "CLEAR",
+      "CLEAR"
+    ],
+    "lastOnly": [
+      "CLEAR",
+      "CHECK",
+      "CLEAR"
+    ]
+  },
+  {
+    "id": "mitbjvp",
+    "r14": [
+      "CLEAR",
+      "CLEAR",
+      "ALERT"
+    ],
+    "dev2": [
+      "CLEAR",
+      "CLEAR",
+      "ALERT"
+    ],
+    "r1": [
+      "CLEAR",
+      "CLEAR",
+      "ALERT"
+    ],
+    "masked": [
+      "CLEAR",
+      "CLEAR",
+      "ALERT"
+    ],
+    "lastOnly": [
+      "CLEAR",
+      "CHECK",
+      "CHECK"
+    ]
+  },
+  {
+    "id": "sxg7xg8",
+    "r14": [
+      "CHECK",
+      "CLEAR",
+      "ALERT"
+    ],
+    "dev2": [
+      "CHECK",
+      "CLEAR",
+      "ALERT"
+    ],
+    "r1": [
+      "CHECK",
+      "CHECK",
+      "ALERT"
+    ],
+    "masked": [
+      "CHECK",
+      "CHECK",
+      "ALERT"
+    ],
+    "lastOnly": [
+      "CHECK",
+      "CHECK",
+      "CLEAR"
+    ]
+  },
+  {
+    "id": "9uibzql",
+    "r14": [
+      "CHECK",
+      "CLEAR",
+      "CLEAR",
+      "CLEAR"
+    ],
+    "dev2": [
+      "CHECK",
+      "CLEAR",
+      "CLEAR",
+      "CLEAR"
+    ],
+    "r1": [
+      "CHECK",
+      "CLEAR",
+      "CLEAR",
+      "CLEAR"
+    ],
+    "masked": [
+      "CHECK",
+      "CLEAR",
+      "CLEAR",
+      "CLEAR"
+    ],
+    "lastOnly": [
+      "CHECK",
+      "CLEAR",
+      "CLEAR",
+      "CHECK"
+    ]
+  },
+  {
+    "id": "wjubv2d",
+    "r14": [
+      "CLEAR",
+      "CLEAR",
+      "CLEAR"
+    ],
+    "dev2": [
+      "CLEAR",
+      "CLEAR",
+      "CLEAR"
+    ],
+    "r1": [
+      "CHECK",
+      "CHECK",
+      "CHECK"
+    ],
+    "masked": [
+      "CHECK",
+      "CHECK",
+      "CHECK"
+    ],
+    "lastOnly": [
+      "CHECK",
+      "CHECK",
+      "CHECK"
+    ]
+  },
+  {
+    "id": "amnguuy",
+    "r14": [
+      "CHECK",
+      "CHECK",
+      "ALERT"
+    ],
+    "dev2": [
+      "CHECK",
+      "CHECK",
+      "ALERT"
+    ],
+    "r1": [
+      "CHECK",
+      "CHECK",
+      "ALERT"
+    ],
+    "masked": [
+      "CHECK",
+      "CHECK",
+      "ALERT"
+    ],
+    "lastOnly": [
+      "CHECK",
+      "CHECK",
+      "ALERT"
+    ]
+  },
+  {
+    "id": "8cy5w5s",
+    "r14": [
+      "ALERT",
+      "ALERT",
+      "ALERT"
+    ],
+    "dev2": [
+      "ALERT",
+      "ALERT",
+      "ALERT"
+    ],
+    "r1": [
+      "ALERT",
+      "ALERT",
+      "ALERT"
+    ],
+    "masked": [
+      "ALERT",
+      "ALERT",
+      "ALERT"
+    ],
+    "lastOnly": [
+      "ALERT",
+      "CHECK",
+      "CHECK"
+    ]
+  },
+  {
+    "id": "jlkgn73",
+    "r14": [
+      "CHECK",
+      "CHECK",
+      "CHECK"
+    ],
+    "dev2": [
+      "CHECK",
+      "CHECK",
+      "CHECK"
+    ],
+    "r1": [
+      "CHECK",
+      "CHECK",
+      "CLEAR"
+    ],
+    "masked": [
+      "CHECK",
+      "CHECK",
+      "CLEAR"
+    ],
+    "lastOnly": [
+      "CHECK",
+      "CHECK",
+      "CLEAR"
+    ]
+  },
+  {
+    "id": "812yfy3",
+    "r14": [
+      "CHECK",
+      "CHECK",
+      "CHECK"
+    ],
+    "dev2": [
+      "CHECK",
+      "CHECK",
+      "CHECK"
+    ],
+    "r1": [
+      "CHECK",
+      "CHECK",
+      "CHECK"
+    ],
+    "masked": [
+      "CLEAR",
+      "CLEAR",
+      "CLEAR"
+    ],
+    "lastOnly": [
+      "CHECK",
+      "CHECK",
+      "CHECK"
+    ]
+  },
+  {
+    "id": "9i3ac0r",
+    "r14": [
+      "ALERT",
+      "ALERT",
+      "ALERT"
+    ],
+    "dev2": [
+      "ALERT",
+      "ALERT",
+      "ALERT"
+    ],
+    "r1": [
+      "ALERT",
+      "ALERT",
+      "ALERT"
+    ],
+    "masked": [
+      "ALERT",
+      "ALERT",
+      "ALERT"
+    ],
+    "lastOnly": [
+      "ALERT",
+      "CHECK",
+      "CHECK"
+    ]
+  },
+  {
+    "id": "3s015vz",
+    "r14": [
+      "CLEAR",
+      "CLEAR",
+      "CLEAR"
+    ],
+    "dev2": [
+      "CLEAR",
+      "CLEAR",
+      "CLEAR"
+    ],
+    "r1": [
+      "CLEAR",
+      "CLEAR",
+      "CLEAR"
+    ],
+    "masked": [
+      "CLEAR",
+      "CLEAR",
+      "CLEAR"
+    ],
+    "lastOnly": [
+      "CLEAR",
+      "CHECK",
+      "CHECK"
+    ]
+  },
+  {
+    "id": "jbabe7q",
+    "r14": [
+      "CHECK",
+      "CHECK",
+      "CHECK"
+    ],
+    "dev2": [
+      "CHECK",
+      "CHECK",
+      "CHECK"
+    ],
+    "r1": [
+      "CHECK",
+      "CHECK",
+      "CHECK"
+    ],
+    "masked": [
+      "CLEAR",
+      "CLEAR",
+      "CLEAR"
+    ],
+    "lastOnly": [
+      "CHECK",
+      "CHECK",
+      "CHECK"
+    ]
+  },
+  {
+    "id": "93q21qw",
+    "r14": [
+      "CHECK",
+      "CHECK",
+      "ALERT"
+    ],
+    "dev2": [
+      "CHECK",
+      "CHECK",
+      "ALERT"
+    ],
+    "r1": [
+      "CLEAR",
+      "CLEAR",
+      "ALERT"
+    ],
+    "masked": [
+      "CLEAR",
+      "CLEAR",
+      "ALERT"
+    ],
+    "lastOnly": [
+      "CLEAR",
+      "CHECK",
+      "ALERT"
+    ]
+  },
+  {
+    "id": "a4oci0f",
+    "r14": [
+      "CHECK",
+      "CLEAR",
+      "ALERT",
+      "ALERT"
+    ],
+    "dev2": [
+      "CHECK",
+      "CLEAR",
+      "ALERT",
+      "ALERT"
+    ],
+    "r1": [
+      "CHECK",
+      "CLEAR",
+      "ALERT",
+      "ALERT"
+    ],
+    "masked": [
+      "CHECK",
+      "CLEAR",
+      "ALERT",
+      "ALERT"
+    ],
+    "lastOnly": [
+      "CHECK",
+      "CLEAR",
+      "ALERT",
+      "CHECK"
+    ]
+  },
+  {
+    "id": "b293ndv",
+    "r14": [
+      "CHECK",
+      "CHECK",
+      "ALERT"
+    ],
+    "dev2": [
+      "CHECK",
+      "CHECK",
+      "ALERT"
+    ],
+    "r1": [
+      "CHECK",
+      "CHECK",
+      "ALERT"
+    ],
+    "masked": [
+      "CLEAR",
+      "CLEAR",
+      "ALERT"
+    ],
+    "lastOnly": [
+      "CHECK",
+      "CHECK",
+      "ALERT"
+    ]
+  },
+  {
+    "id": "cgea5kb",
+    "r14": [
+      "CHECK",
+      "CLEAR",
+      "CLEAR"
+    ],
+    "dev2": [
+      "CHECK",
+      "CLEAR",
+      "CLEAR"
+    ],
+    "r1": [
+      "CHECK",
+      "CLEAR",
+      "CLEAR"
+    ],
+    "masked": [
+      "CLEAR",
+      "CLEAR",
+      "CLEAR"
+    ],
+    "lastOnly": [
+      "CHECK",
+      "CLEAR",
+      "CHECK"
+    ]
+  },
+  {
+    "id": "yr7sp25",
+    "r14": [
+      "CHECK",
+      "CHECK",
+      "ALERT"
+    ],
+    "dev2": [
+      "CHECK",
+      "CHECK",
+      "ALERT"
+    ],
+    "r1": [
+      "CHECK",
+      "CHECK",
+      "ALERT"
+    ],
+    "masked": [
+      "CHECK",
+      "CHECK",
+      "ALERT"
+    ],
+    "lastOnly": [
+      "CHECK",
+      "CHECK",
+      "ALERT"
+    ]
+  },
+  {
+    "id": "thzctdc",
+    "r14": [
+      "CHECK",
+      "CHECK",
+      "CLEAR"
+    ],
+    "dev2": [
+      "CHECK",
+      "CHECK",
+      "CLEAR"
+    ],
+    "r1": [
+      "CHECK",
+      "CHECK",
+      "CLEAR"
+    ],
+    "masked": [
+      "CHECK",
+      "CHECK",
+      "CLEAR"
+    ],
+    "lastOnly": [
+      "CHECK",
+      "CHECK",
+      "CLEAR"
+    ]
+  },
+  {
+    "id": "ond3g1r",
+    "r14": [
+      "CLEAR",
+      "CLEAR",
+      "ALERT"
+    ],
+    "dev2": [
+      "CLEAR",
+      "CLEAR",
+      "ALERT"
+    ],
+    "r1": [
+      "CLEAR",
+      "CLEAR",
+      "ALERT"
+    ],
+    "masked": [
+      "CLEAR",
+      "CLEAR",
+      "ALERT"
+    ],
+    "lastOnly": [
+      "CLEAR",
+      "CHECK",
+      "ALERT"
+    ]
+  },
+  {
+    "id": "m6bdtmm",
+    "r14": [
+      "CHECK",
+      "CHECK",
+      "CHECK"
+    ],
+    "dev2": [
+      "CHECK",
+      "CHECK",
+      "CHECK"
+    ],
+    "r1": [
+      "CHECK",
+      "CHECK",
+      "CHECK"
+    ],
+    "masked": [
+      "CHECK",
+      "CHECK",
+      "CHECK"
+    ],
+    "lastOnly": [
+      "CHECK",
+      "CHECK",
+      "CHECK"
+    ]
+  },
+  {
+    "id": "o8352fx",
+    "r14": [
+      "CHECK",
+      "CLEAR",
+      "CLEAR"
+    ],
+    "dev2": [
+      "CHECK",
+      "CLEAR",
+      "CLEAR"
+    ],
+    "r1": [
+      "CHECK",
+      "CLEAR",
+      "CLEAR"
+    ],
+    "masked": [
+      "CHECK",
+      "CLEAR",
+      "CLEAR"
+    ],
+    "lastOnly": [
+      "CHECK",
+      "CLEAR",
+      "CLEAR"
+    ]
+  },
+  {
+    "id": "kbrhm7l",
+    "r14": [
+      "CHECK",
+      "CHECK",
+      "CLEAR"
+    ],
+    "dev2": [
+      "CHECK",
+      "CHECK",
+      "CLEAR"
+    ],
+    "r1": [
+      "CHECK",
+      "CHECK",
+      "CLEAR"
+    ],
+    "masked": [
+      "CHECK",
+      "CHECK",
+      "CLEAR"
+    ],
+    "lastOnly": [
+      "CHECK",
+      "CHECK",
+      "CLEAR"
+    ]
+  },
+  {
+    "id": "ep0hvvm",
+    "r14": [
+      "CLEAR",
+      "CLEAR",
+      "ALERT"
+    ],
+    "dev2": [
+      "CLEAR",
+      "CLEAR",
+      "ALERT"
+    ],
+    "r1": [
+      "CLEAR",
+      "CLEAR",
+      "ALERT"
+    ],
+    "masked": [
+      "CLEAR",
+      "CLEAR",
+      "ALERT"
+    ],
+    "lastOnly": [
+      "CLEAR",
+      "CHECK",
+      "ALERT"
+    ]
+  },
+  {
+    "id": "f9dlwu2",
+    "r14": [
+      "CHECK",
+      "CHECK",
+      "CLEAR"
+    ],
+    "dev2": [
+      "CHECK",
+      "CHECK",
+      "CLEAR"
+    ],
+    "r1": [
+      "CHECK",
+      "CHECK",
+      "CLEAR"
+    ],
+    "masked": [
+      "CHECK",
+      "CHECK",
+      "CLEAR"
+    ],
+    "lastOnly": [
+      "CHECK",
+      "CHECK",
+      "CLEAR"
+    ]
+  },
+  {
+    "id": "i5xi6vy",
+    "r14": [
+      "CHECK",
+      "ALERT",
+      "ALERT"
+    ],
+    "dev2": [
+      "CHECK",
+      "ALERT",
+      "ALERT"
+    ],
+    "r1": [
+      "CHECK",
+      "ALERT",
+      "ALERT"
+    ],
+    "masked": [
+      "CHECK",
+      "ALERT",
+      "ALERT"
+    ],
+    "lastOnly": [
+      "CHECK",
+      "CHECK",
+      "CHECK"
+    ]
+  },
+  {
+    "id": "nr7pu8i",
+    "r14": [
+      "CLEAR",
+      "CLEAR",
+      "CLEAR"
+    ],
+    "dev2": [
+      "CLEAR",
+      "CLEAR",
+      "CLEAR"
+    ],
+    "r1": [
+      "CLEAR",
+      "CLEAR",
+      "CLEAR"
+    ],
+    "masked": [
+      "CLEAR",
+      "CLEAR",
+      "CLEAR"
+    ],
+    "lastOnly": [
+      "CLEAR",
+      "CHECK",
+      "CHECK"
+    ]
+  },
+  {
+    "id": "2ag0gmf",
+    "r14": [
+      "CHECK",
+      "CHECK",
+      "ALERT"
+    ],
+    "dev2": [
+      "CHECK",
+      "CHECK",
+      "ALERT"
+    ],
+    "r1": [
+      "CHECK",
+      "CHECK",
+      "ALERT"
+    ],
+    "masked": [
+      "CHECK",
+      "CHECK",
+      "ALERT"
+    ],
+    "lastOnly": [
+      "CHECK",
+      "CHECK",
+      "CLEAR"
+    ]
+  }
+]
