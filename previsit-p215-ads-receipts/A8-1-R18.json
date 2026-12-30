@@ -1,0 +1,101 @@
+{
+  "branch": "research/previsit-p215-ads-a8-1-r18-b03c409d-20261230",
+  "head": "8302bef6ace05d57c4f2e750b62a90d2d2a398ea",
+  "parent": "d1723e0cbcb911af82eb98765a7164387cb4fb96",
+  "base": "b03c409da7244a47cf923ad9ca8795704eb1bb23",
+  "files": 31,
+  "hashed": 30,
+  "sealSHA256": "4c6a7edf039f27cfe7b694a0d8fe3922f1b95bcb39c85976a5beccaec7ca2543",
+  "ahead": 7,
+  "behind": 0,
+  "log": [
+    {
+      "stage": "01-protocol",
+      "sha": "d5181f73120878645e39730a048b3ec473f5ddaa",
+      "branch": "research/previsit-p215-ads-a8-1-r18-b03c409d-20261230-01-protocol",
+      "parent": "b03c409da7244a47cf923ad9ca8795704eb1bb23",
+      "files": [
+        "protocol.json"
+      ]
+    },
+    {
+      "stage": "02-commitment",
+      "sha": "ac015e72e4e4e4bf355115048c40b35b3fe58929",
+      "branch": "research/previsit-p215-ads-a8-1-r18-b03c409d-20261230-02-commitment",
+      "parent": "d5181f73120878645e39730a048b3ec473f5ddaa",
+      "files": [
+        "commitment.json"
+      ]
+    },
+    {
+      "stage": "03-code",
+      "sha": "92eec17a768cd5a2756e117b0c845a8f8e3e2464",
+      "branch": "research/previsit-p215-ads-a8-1-r18-b03c409d-20261230-03-code",
+      "parent": "ac015e72e4e4e4bf355115048c40b35b3fe58929",
+      "files": [
+        "model.cjs",
+        "score.cjs",
+        "run.cjs"
+      ]
+    },
+    {
+      "stage": "04-input",
+      "sha": "e1ce0de6ad9193d26abea41b4c07cf4ddfc1c761",
+      "branch": "research/previsit-p215-ads-a8-1-r18-b03c409d-20261230-04-input",
+      "parent": "92eec17a768cd5a2756e117b0c845a8f8e3e2464",
+      "files": [
+        "questions.json"
+      ]
+    },
+    {
+      "stage": "05-predict",
+      "sha": "15a18a61d1cfcfc09bbe853ce88766d57149cd47",
+      "branch": "research/previsit-p215-ads-a8-1-r18-b03c409d-20261230-05-predict",
+      "parent": "e1ce0de6ad9193d26abea41b4c07cf4ddfc1c761",
+      "files": [
+        "predictions.json",
+        "baseline.json"
+      ]
+    },
+    {
+      "stage": "06-reveal",
+      "sha": "d1723e0cbcb911af82eb98765a7164387cb4fb96",
+      "branch": "research/previsit-p215-ads-a8-1-r18-b03c409d-20261230-06-reveal",
+      "parent": "15a18a61d1cfcfc09bbe853ce88766d57149cd47",
+      "files": [
+        "reveal.json"
+      ]
+    },
+    {
+      "stage": "final",
+      "sha": "8302bef6ace05d57c4f2e750b62a90d2d2a398ea",
+      "branch": "research/previsit-p215-ads-a8-1-r18-b03c409d-20261230",
+      "parent": "d1723e0cbcb911af82eb98765a7164387cb4fb96",
+      "files": [
+        "dev-model.cjs",
+        "dev.json",
+        "dev2.cjs",
+        "probes.json",
+        "scaled.cjs",
+        "small.cjs",
+        "scaled.json",
+        "currency.cjs",
+        "currency.json",
+        "jpeg.cjs",
+        "ocr.cjs",
+        "ocr2.cjs",
+        "pixels.json",
+        "pixels-run.cjs",
+        "metrics.json",
+        "chain.json",
+        "audit.json",
+        "evidence.json",
+        "REPORT.md",
+        "CORRECTIONS.md",
+        "RESUME.md",
+        "seal.json"
+      ]
+    }
+  ],
+  "status": "PARTIAL_SEALED / NO_GO"
+}
