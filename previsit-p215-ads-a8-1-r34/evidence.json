@@ -1,0 +1,136 @@
+{
+  "package": "com.shihao.sweet",
+  "markets": [
+    {
+      "market": "应用宝",
+      "url": "https://sj.qq.com/appdetail/com.shihao.sweet",
+      "version": "3.0.2",
+      "updated": "2026-12-04",
+      "fields": "开发者、运营者、主办者均宿迁泽迈科技有限公司",
+      "icp": "苏ICP备2026018280号-3A",
+      "display": "下载入口，2.1分，2.5万下载，23条评论"
+    },
+    {
+      "market": "小米",
+      "url": "https://app.mi.com/details?id=com.shihao.sweet",
+      "version": "3.0.2",
+      "updated": "2026-12-29",
+      "fields": "开发者源飞网络科技（广州）有限公司，未核运营者",
+      "id": "1620019",
+      "display": "157次评分，网页提示部分下载维护。举报入口显示12321。",
+      "priorIndex": {
+        "query": "\"com.shihao.sweet\" 甜丸 包名 历史版本 开发者 齐悦 泽迈 备案",
+        "version": "2.9.5",
+        "updated": "2026-09-22",
+        "id": "1620019",
+        "developer": "源飞网络科技（广州）有限公司",
+        "ratings": 144,
+        "limit": "同网址历史搜索摘要，未保存原始历史网页。"
+      }
+    },
+    {
+      "market": "荣耀",
+      "url": null,
+      "status": "UNKNOWN",
+      "lead": "R8 evidence.json 17403824034 消费者提及荣耀及创盛，缺渠道原页和授权记录。"
+    },
+    {
+      "market": "华为",
+      "url": null,
+      "status": "UNKNOWN",
+      "lead": null
+    },
+    {
+      "market": "OPPO",
+      "url": null,
+      "status": "UNKNOWN",
+      "lead": null
+    },
+    {
+      "market": "vivo",
+      "url": null,
+      "status": "UNKNOWN",
+      "lead": null
+    },
+    {
+      "market": "Apple App Store",
+      "url": null,
+      "status": "UNKNOWN",
+      "lead": null
+    }
+  ],
+  "reviewUrl": "https://sj.qq.com/appdetail/com.shihao.sweet/review",
+  "reviewCount": 23,
+  "reviews": [
+    [
+      "2026-06-25",
+      "负面",
+      "自述充78及遭嘲讽"
+    ],
+    [
+      "2025-09-20",
+      "负面",
+      "质疑交友真实性"
+    ],
+    [
+      "2025-11-03",
+      "负面",
+      "称红娘要求刷礼物"
+    ],
+    [
+      "2025-10-10",
+      "正面",
+      "认可附近交友体验"
+    ],
+    [
+      "2026-09-14",
+      "负面",
+      "先赞后批，称联系、处CP和见面需充值刷礼物，条件追加"
+    ],
+    [
+      "2026-06-12",
+      "警示",
+      "劝勿充值"
+    ],
+    [
+      "2026-10-17",
+      "求助",
+      "询问能否追回"
+    ],
+    [
+      "2026-07-03",
+      "负面",
+      "猜测多人串通"
+    ],
+    [
+      "2026-04-09",
+      "负面",
+      "称拒充受施压，提议微信直接给对方被拒"
+    ],
+    [
+      "2026-01-03",
+      "负面",
+      "指称欺骗"
+    ]
+  ],
+  "sources": [
+    {
+      "id": "17394090169",
+      "url": "https://tousu.sina.com.cn/complaint/view/17394090169?sld=8d2b7110fc04b2757b05114224579c54",
+      "claim": "3月1日经抖音下载，9元处CP及催礼。付费广告未知。"
+    },
+    {
+      "id": "17399682201",
+      "url": "https://tousu.sina.com.cn/complaint/view/17399682201?sld=d605c8ad26e3bb4a80fa592269b6a0a1",
+      "claim": "7月11日下载，称广告及首页宣传交友。投放平台未知。"
+    }
+  ],
+  "unknown": [
+    "举报工单",
+    "市场复核及处罚",
+    "主体转让及授权",
+    "付费广告主及代理",
+    "举报后同广告新增曝光",
+    "实际收款与退款"
+  ]
+}
