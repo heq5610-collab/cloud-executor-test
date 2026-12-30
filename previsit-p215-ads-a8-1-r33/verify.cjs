@@ -1,0 +1,8 @@
+const read=f=>require('fs').readFileSync(require('path').join(__dirname,f),'utf8'),assert=require('assert').strict;
+for(const [f,h] of Object.entries(JSON.parse(read('seal.json')).sha256))assert.equal(require('crypto').createHash('sha256').update(read(f)).digest('hex'),h);
+const calc=rows=>{
+const count=k=>rows.reduce((o,r)=>(o[r[k]]=(o[r[k]]||0)+1,o),{}),times=rows.flatMap(r=>r.replies.filter(t=>t.startsWith('12-30')).map(t=>[t,r.id])).sort(),sec=t=>t.slice(-8).split(':').reduce((a,b)=>a*60+Number(b),0),summary=a=>({ids:new Set(a.map(x=>x[1])).size,nodes:a.length,first:a[0][0],last:a.at(-1)[0],seconds:sec(a.at(-1)[0])-sec(a[0][0])}),early=times.filter(([t])=>t.startsWith('12-30 15'));
+return {unique:new Set(rows.map(r=>r.id)).size,status:count('status'),prior:count('priorCouid'),credit:count('channelCredit'),earliestAudit:rows.flatMap(r=>r.audit).sort()[0],march:summary(rows.filter(r=>r.unmatched.length).flatMap(r=>r.assigned.filter(([t])=>t.startsWith('03-18')).map(([t])=>[t,r.id])).sort()),june:summary(rows.find(r=>r.id=='17399002824').assigned.map(([t])=>[t,'17399002824'])),day:summary(times),early:summary(early),excludingMixedTitle:summary(early.filter(x=>x[1]!='17403771450')),groupPersonal:summary(times.filter(x=>x[1]=='17403544812')),last:times.at(-1),actualRefundRate:null}
+};
+assert.equal(JSON.stringify(calc(JSON.parse(read('evidence.json')))),read('metrics.json'));
+console.log('OK');
