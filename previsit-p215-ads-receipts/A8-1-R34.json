@@ -1,0 +1,53 @@
+{
+  "branch": "research/previsit-p215-ads-a8-1-r34-6b168673-20261230",
+  "base": "6b168673eefbbc33b8e0119fb822b9a9d3c61d4c",
+  "head": "fcbc99841ac6678f60af4dfd80c18586ca3fe40d",
+  "sealSHA256": "fc30ed897c0a4976ae172faf28773ee8765a25e244ca4368aa301b176b0ec44f",
+  "hashed": 9,
+  "files": 10,
+  "parent": "6eb3a7256d999106bb8a16320bb82fb961c50d13",
+  "chain": [
+    [
+      "protocol.json",
+      "d13f5008625ea49729bd7971ca465ec5356b7ea3"
+    ],
+    [
+      "evidence.json",
+      "6a044ed6a8d20c9a519c5e4bb44752da8b40ce1a"
+    ],
+    [
+      "metrics.json",
+      "8ea515e4ed033fdb25655ea114448c63cd356828"
+    ],
+    [
+      "policy.json",
+      "4e0373b514d957e738dc6a922ca35055fb0472c5"
+    ],
+    [
+      "counterexamples.json",
+      "3d1bb09175c43d4c8a2ee098e19a5b902b919ba3"
+    ],
+    [
+      "audit.json",
+      "184e5b1ffa68f85203a0b58651f87b922eef2304"
+    ],
+    [
+      "REPORT.md",
+      "496a08b8fe2c64cdce1002b9884421d2e23533ee"
+    ],
+    [
+      "RESUME.md",
+      "8c992778d5e31709ca52ff1b2985811e49d897e7"
+    ],
+    [
+      "verify.cjs",
+      "6eb3a7256d999106bb8a16320bb82fb961c50d13"
+    ],
+    [
+      "seal.json",
+      "fcbc99841ac6678f60af4dfd80c18586ca3fe40d"
+    ]
+  ],
+  "verification": "V8 SHA256 + metrics recompute, fixed commit content and adjacent GitHub comparisons. No native Node execution.",
+  "bad": []
+}
