@@ -1,0 +1,3 @@
+const q=require('./questions.json'),l=require('./dev-ledger-B.cjs'),f=require('./dev-alert.cjs'),d=require('../previsit-p215-ads-a8-1-r16/devC.cjs')
+const p=require('./predict.cjs')(q,require('../previsit-p215-ads-a8-1-r16/model.cjs'),d,l,f)
+console.log(JSON.stringify({regression:require('./score.cjs')(p,require('./reveal.json'),q),probes:require('./probe-runner.cjs')(require('./probes.cjs'),require('./reconcile.cjs'),l,f,d),edges:require('./edge.json').map(x=>l(x.records))},null,2))

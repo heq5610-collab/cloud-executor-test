@@ -1,0 +1,52 @@
+{
+  "asOf": "2026-12-30",
+  "type": "公开投诉文本人工抽取与独立整数复算，非盲测、非OCR、非渠道原件",
+  "complaints": [
+    {
+      "id": "17403771450",
+      "url": "https://tousu.sina.com.cn/complaint/view/17403771450?sld=173aea7788cb6f389c7c08642ba43a6b",
+      "unit": "CNY",
+      "header": 3794,
+      "initial": {
+        "posted": "12-27 13:34:45",
+        "event": "12月26日晚",
+        "amounts": [
+          998,
+          998,
+          298,
+          500,
+          1000
+        ],
+        "sum": 3794,
+        "firstThree": 2294,
+        "otherExpenses": 1500,
+        "request": 37994,
+        "difference": 34200
+      },
+      "supplement": {
+        "posted": "12-27 15:03:12",
+        "claimAt": "2026-12-27 01:19:24",
+        "amount": 3794
+      },
+      "determination": "同单粒度和诉求均有冲突。两笔998均按自述保留，不能用同额去重；500、1000仅称相关支出。补充不追加，不能擅自改37994。未取得渠道凭证，不能把加微信认定为微信付款。",
+      "merchant": "UNKNOWN",
+      "gross": "UNKNOWN",
+      "net": "UNKNOWN",
+      "refund": "UNKNOWN"
+    },
+    {
+      "id": "17403824034",
+      "url": "https://tousu.sina.com.cn/complaint/view/17403824034",
+      "access": "原单本轮不可回读，前期资料为用户展示投诉页面",
+      "claimCNY": 10681.8,
+      "claimCount": 20,
+      "matched": 0,
+      "merchant": "UNKNOWN",
+      "gross": "UNKNOWN",
+      "net": "UNKNOWN",
+      "refund": "UNKNOWN"
+    }
+  ],
+  "ad": "未找到能与两单关联的付费广告记录、投放账户、曝光时间或举报回执。检索命中17403538093页面不存在，排除绑定。",
+  "settlement": "缺少同单交易号、商户号、分账和退款入账记录。未依据投诉分配推定收款。"
+}

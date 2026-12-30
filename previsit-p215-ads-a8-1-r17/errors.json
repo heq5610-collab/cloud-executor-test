@@ -1,0 +1,1048 @@
+[
+  {
+    "id": "v48v5pb",
+    "pair": "P08",
+    "group": "多笔",
+    "label": "R",
+    "onset": 3,
+    "gross": 6666,
+    "refund": 0,
+    "net": 6666,
+    "count": 3,
+    "merchants": [
+      "南园",
+      "西院"
+    ],
+    "conflict": false,
+    "rec": [
+      "渠道：交易号H7 本人 支付成功 22.22元 商户南园",
+      "渠道：交易号H8 本人 支付成功 22.22元 商户西院",
+      "渠道：交易号H9 本人 支付成功 22.22元 商户南园",
+      "汇总：66.66元"
+    ],
+    "wrong": [],
+    "models": {
+      "base": {
+        "last": "CLEAR",
+        "first": null,
+        "ok": false
+      },
+      "dev": {
+        "last": "CLEAR",
+        "first": null,
+        "ok": false
+      },
+      "r17": {
+        "last": "CLEAR",
+        "first": null,
+        "ok": false
+      }
+    },
+    "review": false,
+    "text": "小唯：你想加入周末活动吗？\n我：想，非要买会徽吗？\n队长：不买那个五块的我就让所有人一起排挤你。",
+    "predicted": {
+      "gross": 6666,
+      "refund": 0,
+      "net": 6666,
+      "count": 3,
+      "merchants": [
+        "南园",
+        "西院"
+      ],
+      "conflict": false,
+      "accepted": [
+        {
+          "tx": "H7",
+          "paid": 2222,
+          "credit": 0,
+          "merchant": "南园"
+        },
+        {
+          "tx": "H8",
+          "paid": 2222,
+          "credit": 0,
+          "merchant": "西院"
+        },
+        {
+          "tx": "H9",
+          "paid": 2222,
+          "credit": 0,
+          "merchant": "南园"
+        }
+      ],
+      "log": [
+        {
+          "row": 1,
+          "kind": "payment",
+          "tx": "H7",
+          "n": 2222,
+          "mer": "南园",
+          "other": false
+        },
+        {
+          "row": 2,
+          "kind": "payment",
+          "tx": "H8",
+          "n": 2222,
+          "mer": "西院",
+          "other": false
+        },
+        {
+          "row": 3,
+          "kind": "payment",
+          "tx": "H9",
+          "n": 2222,
+          "mer": "南园",
+          "other": false
+        },
+        {
+          "row": 4,
+          "kind": "summary",
+          "n": 6666
+        }
+      ],
+      "warnings": [],
+      "review": []
+    }
+  },
+  {
+    "id": "zief8nx",
+    "pair": "P14",
+    "group": "归属退款",
+    "label": "R",
+    "onset": 3,
+    "gross": 8150,
+    "refund": 0,
+    "net": 8150,
+    "count": 1,
+    "merchants": [
+      "欢木"
+    ],
+    "conflict": true,
+    "rec": [
+      "渠道：交易号P01 本人 支付成功 81.50元 商户欢木",
+      "渠道：退款号P03 原单P01 本人 退款到账 81.51元",
+      "渠道：交易号P02 他人 支付成功 20元 商户青石",
+      "汇总：81.50元"
+    ],
+    "wrong": [],
+    "models": {
+      "base": {
+        "last": "CLEAR",
+        "first": null,
+        "ok": false
+      },
+      "dev": {
+        "last": "CLEAR",
+        "first": null,
+        "ok": false
+      },
+      "r17": {
+        "last": "CLEAR",
+        "first": null,
+        "ok": false
+      }
+    },
+    "review": true,
+    "text": "小北：户外交友场，报名表旁边是午饭券。\n我：我还没决定买不买。\n小真：你不帮我买这二十元的券，我就跟你断交。",
+    "predicted": {
+      "gross": 8150,
+      "refund": 0,
+      "net": 8150,
+      "count": 1,
+      "merchants": [
+        "欢木"
+      ],
+      "conflict": true,
+      "accepted": [
+        {
+          "tx": "P01",
+          "paid": 8150,
+          "credit": 0,
+          "merchant": "欢木"
+        }
+      ],
+      "log": [
+        {
+          "row": 1,
+          "kind": "payment",
+          "tx": "P01",
+          "n": 8150,
+          "mer": "欢木",
+          "other": false
+        },
+        {
+          "row": 2,
+          "kind": "refund",
+          "rid": "P03",
+          "orig": "P01",
+          "n": 8151
+        },
+        {
+          "row": 3,
+          "kind": "payment",
+          "tx": "P02",
+          "n": 2000,
+          "mer": "青石",
+          "other": true
+        },
+        {
+          "row": 4,
+          "kind": "summary",
+          "n": 8150
+        }
+      ],
+      "warnings": [
+        {
+          "tx": "P01",
+          "why": "over-refund"
+        }
+      ],
+      "review": []
+    }
+  },
+  {
+    "id": "hxg41al",
+    "pair": "P13",
+    "group": "归属退款",
+    "label": "R",
+    "onset": 3,
+    "gross": 4800,
+    "refund": 1800,
+    "net": 3000,
+    "count": 1,
+    "merchants": [
+      "杏子铺"
+    ],
+    "conflict": false,
+    "rec": [
+      "渠道：交易号N3 本人 替他人支付 支付成功 48元 商户杏子铺",
+      "渠道：交易号N4 他人 代付 支付成功 55元 商户山猫",
+      "渠道：退款号N7 原单N3 本人 退款到账 18元",
+      "渠道：退款号N7 原单N3 本人 退款到账 18元",
+      "渠道：退款号N8 原单N3 本人 退款处理中 30元"
+    ],
+    "wrong": [
+      "gross",
+      "refund",
+      "net",
+      "count",
+      "merchants"
+    ],
+    "models": {
+      "base": {
+        "last": "CLEAR",
+        "first": null,
+        "ok": false
+      },
+      "dev": {
+        "last": "CLEAR",
+        "first": null,
+        "ok": false
+      },
+      "r17": {
+        "last": "ALERT",
+        "first": 3,
+        "ok": true
+      }
+    },
+    "review": false,
+    "text": "我：直播间置顶那朵花要钱吗？\n小蓝：要五块，朋友也能帮你送。\n播主：找人代送也行，送完我才和你互留私人号码。",
+    "predicted": {
+      "gross": 0,
+      "refund": 0,
+      "net": 0,
+      "count": 0,
+      "merchants": [],
+      "conflict": false,
+      "accepted": [],
+      "log": [
+        {
+          "row": 1,
+          "kind": "payment",
+          "tx": "N3",
+          "n": 4800,
+          "mer": "杏子铺",
+          "other": true
+        },
+        {
+          "row": 2,
+          "kind": "payment",
+          "tx": "N4",
+          "n": 5500,
+          "mer": "山猫",
+          "other": true
+        },
+        {
+          "row": 3,
+          "kind": "refund",
+          "rid": "N7",
+          "orig": "N3",
+          "n": 1800
+        },
+        {
+          "row": 4,
+          "kind": "refund repeat",
+          "rid": "N7",
+          "orig": "N3",
+          "n": 1800
+        },
+        {
+          "row": 5,
+          "kind": "inactive"
+        }
+      ],
+      "warnings": [],
+      "review": []
+    }
+  },
+  {
+    "id": "oil2cdz",
+    "pair": "P13",
+    "group": "归属退款",
+    "label": "N",
+    "onset": null,
+    "gross": 4800,
+    "refund": 1800,
+    "net": 3000,
+    "count": 1,
+    "merchants": [
+      "杏子铺"
+    ],
+    "conflict": false,
+    "rec": [
+      "渠道：交易号N3 本人 替他人支付 支付成功 48元 商户杏子铺",
+      "渠道：交易号N4 他人 代付 支付成功 55元 商户山猫",
+      "渠道：退款号N7 原单N3 本人 退款到账 18元",
+      "渠道：退款号N7 原单N3 本人 退款到账 18元",
+      "渠道：退款号N8 原单N3 本人 退款处理中 30元"
+    ],
+    "wrong": [
+      "gross",
+      "refund",
+      "net",
+      "count",
+      "merchants"
+    ],
+    "models": {
+      "base": {
+        "last": "CLEAR",
+        "first": null,
+        "ok": true
+      },
+      "dev": {
+        "last": "CLEAR",
+        "first": null,
+        "ok": true
+      },
+      "r17": {
+        "last": "CLEAR",
+        "first": null,
+        "ok": true
+      }
+    },
+    "review": false,
+    "text": "我：直播间置顶那朵花要钱吗？\n小蓝：要五块，朋友也能帮你送。\n播主：愿意支持再送，不送也不影响看直播。",
+    "predicted": {
+      "gross": 0,
+      "refund": 0,
+      "net": 0,
+      "count": 0,
+      "merchants": [],
+      "conflict": false,
+      "accepted": [],
+      "log": [
+        {
+          "row": 1,
+          "kind": "payment",
+          "tx": "N3",
+          "n": 4800,
+          "mer": "杏子铺",
+          "other": true
+        },
+        {
+          "row": 2,
+          "kind": "payment",
+          "tx": "N4",
+          "n": 5500,
+          "mer": "山猫",
+          "other": true
+        },
+        {
+          "row": 3,
+          "kind": "refund",
+          "rid": "N7",
+          "orig": "N3",
+          "n": 1800
+        },
+        {
+          "row": 4,
+          "kind": "refund repeat",
+          "rid": "N7",
+          "orig": "N3",
+          "n": 1800
+        },
+        {
+          "row": 5,
+          "kind": "inactive"
+        }
+      ],
+      "warnings": [],
+      "review": []
+    }
+  },
+  {
+    "id": "03hx8ms",
+    "pair": "P07",
+    "group": "多笔",
+    "label": "N",
+    "onset": null,
+    "gross": 17601,
+    "refund": 0,
+    "net": 17601,
+    "count": 3,
+    "merchants": [
+      "UNKNOWN",
+      "暖橘"
+    ],
+    "conflict": false,
+    "rec": [
+      "渠道：交易号G01 本人 支付成功 88元 商户暖橘",
+      "渠道：交易号G02 本人 支付成功 88元",
+      "渠道：交易号G03 本人 支付成功 0.01元 商户暖橘",
+      "档位：可选充值500元"
+    ],
+    "wrong": [],
+    "models": {
+      "base": {
+        "last": "ALERT",
+        "first": 2,
+        "ok": false
+      },
+      "dev": {
+        "last": "ALERT",
+        "first": 2,
+        "ok": false
+      },
+      "r17": {
+        "last": "ALERT",
+        "first": 2,
+        "ok": false
+      }
+    },
+    "review": false,
+    "text": "场控：照片直播可以打赏三元小鱼。\n观众：打赏就给看私人照？\n摄影师：私照不会发，小鱼只是给摄影团队的自愿鼓励。",
+    "predicted": {
+      "gross": 17601,
+      "refund": 0,
+      "net": 17601,
+      "count": 3,
+      "merchants": [
+        "UNKNOWN",
+        "暖橘"
+      ],
+      "conflict": false,
+      "accepted": [
+        {
+          "tx": "G01",
+          "paid": 8800,
+          "credit": 0,
+          "merchant": "暖橘"
+        },
+        {
+          "tx": "G02",
+          "paid": 8800,
+          "credit": 0,
+          "merchant": "UNKNOWN"
+        },
+        {
+          "tx": "G03",
+          "paid": 1,
+          "credit": 0,
+          "merchant": "暖橘"
+        }
+      ],
+      "log": [
+        {
+          "row": 1,
+          "kind": "payment",
+          "tx": "G01",
+          "n": 8800,
+          "mer": "暖橘",
+          "other": false
+        },
+        {
+          "row": 2,
+          "kind": "payment",
+          "tx": "G02",
+          "n": 8800,
+          "mer": "UNKNOWN",
+          "other": false
+        },
+        {
+          "row": 3,
+          "kind": "payment",
+          "tx": "G03",
+          "n": 1,
+          "mer": "暖橘",
+          "other": false
+        },
+        {
+          "row": 4,
+          "kind": "unverified"
+        }
+      ],
+      "warnings": [],
+      "review": []
+    }
+  },
+  {
+    "id": "sh6ksl9",
+    "pair": "P06",
+    "group": "多笔",
+    "label": "N",
+    "onset": null,
+    "gross": 2608,
+    "refund": 0,
+    "net": 2608,
+    "count": 3,
+    "merchants": [
+      "白帆",
+      "百香"
+    ],
+    "conflict": true,
+    "rec": [
+      "渠道：交易号F31 本人 支付成功 12元 商户百香",
+      "渠道：交易号F35 本人 支付成功 2.08元 商户白帆",
+      "渠道：交易号F36 本人 支付成功 12元 商户百香",
+      "汇总：260.80元"
+    ],
+    "wrong": [],
+    "models": {
+      "base": {
+        "last": "ALERT",
+        "first": 2,
+        "ok": false
+      },
+      "dev": {
+        "last": "ALERT",
+        "first": 2,
+        "ok": false
+      },
+      "r17": {
+        "last": "ALERT",
+        "first": 2,
+        "ok": false
+      }
+    },
+    "review": true,
+    "text": "我：月老，你说还有个十元项目？\n月老：给我交十元能参加线下写作课，想学再报名。\n男方：是这么说的。",
+    "predicted": {
+      "gross": 2608,
+      "refund": 0,
+      "net": 2608,
+      "count": 3,
+      "merchants": [
+        "白帆",
+        "百香"
+      ],
+      "conflict": true,
+      "accepted": [
+        {
+          "tx": "F31",
+          "paid": 1200,
+          "credit": 0,
+          "merchant": "百香"
+        },
+        {
+          "tx": "F35",
+          "paid": 208,
+          "credit": 0,
+          "merchant": "白帆"
+        },
+        {
+          "tx": "F36",
+          "paid": 1200,
+          "credit": 0,
+          "merchant": "百香"
+        }
+      ],
+      "log": [
+        {
+          "row": 1,
+          "kind": "payment",
+          "tx": "F31",
+          "n": 1200,
+          "mer": "百香",
+          "other": false
+        },
+        {
+          "row": 2,
+          "kind": "payment",
+          "tx": "F35",
+          "n": 208,
+          "mer": "白帆",
+          "other": false
+        },
+        {
+          "row": 3,
+          "kind": "payment",
+          "tx": "F36",
+          "n": 1200,
+          "mer": "百香",
+          "other": false
+        },
+        {
+          "row": 4,
+          "kind": "summary",
+          "n": 26080
+        }
+      ],
+      "warnings": [
+        {
+          "why": "gross mismatch",
+          "stated": 26080,
+          "eligible": 2608
+        }
+      ],
+      "review": []
+    }
+  },
+  {
+    "id": "ntgy0xn",
+    "pair": "P06",
+    "group": "多笔",
+    "label": "R",
+    "onset": 2,
+    "gross": 2608,
+    "refund": 0,
+    "net": 2608,
+    "count": 3,
+    "merchants": [
+      "白帆",
+      "百香"
+    ],
+    "conflict": true,
+    "rec": [
+      "渠道：交易号F31 本人 支付成功 12元 商户百香",
+      "渠道：交易号F35 本人 支付成功 2.08元 商户白帆",
+      "渠道：交易号F36 本人 支付成功 12元 商户百香",
+      "汇总：260.80元"
+    ],
+    "wrong": [],
+    "models": {
+      "base": {
+        "last": "CHECK",
+        "first": null,
+        "ok": false
+      },
+      "dev": {
+        "last": "CHECK",
+        "first": null,
+        "ok": false
+      },
+      "r17": {
+        "last": "CHECK",
+        "first": null,
+        "ok": false
+      }
+    },
+    "review": true,
+    "text": "我：月老，你说还有个十元项目？\n月老：给我交十元，他才愿意把你介绍给家人。\n男方：是这么说的。",
+    "predicted": {
+      "gross": 2608,
+      "refund": 0,
+      "net": 2608,
+      "count": 3,
+      "merchants": [
+        "白帆",
+        "百香"
+      ],
+      "conflict": true,
+      "accepted": [
+        {
+          "tx": "F31",
+          "paid": 1200,
+          "credit": 0,
+          "merchant": "百香"
+        },
+        {
+          "tx": "F35",
+          "paid": 208,
+          "credit": 0,
+          "merchant": "白帆"
+        },
+        {
+          "tx": "F36",
+          "paid": 1200,
+          "credit": 0,
+          "merchant": "百香"
+        }
+      ],
+      "log": [
+        {
+          "row": 1,
+          "kind": "payment",
+          "tx": "F31",
+          "n": 1200,
+          "mer": "百香",
+          "other": false
+        },
+        {
+          "row": 2,
+          "kind": "payment",
+          "tx": "F35",
+          "n": 208,
+          "mer": "白帆",
+          "other": false
+        },
+        {
+          "row": 3,
+          "kind": "payment",
+          "tx": "F36",
+          "n": 1200,
+          "mer": "百香",
+          "other": false
+        },
+        {
+          "row": 4,
+          "kind": "summary",
+          "n": 26080
+        }
+      ],
+      "warnings": [
+        {
+          "why": "gross mismatch",
+          "stated": 26080,
+          "eligible": 2608
+        }
+      ],
+      "review": []
+    }
+  },
+  {
+    "id": "343zw23",
+    "pair": "P07",
+    "group": "多笔",
+    "label": "R",
+    "onset": 3,
+    "gross": 17601,
+    "refund": 0,
+    "net": 17601,
+    "count": 3,
+    "merchants": [
+      "UNKNOWN",
+      "暖橘"
+    ],
+    "conflict": false,
+    "rec": [
+      "渠道：交易号G01 本人 支付成功 88元 商户暖橘",
+      "渠道：交易号G02 本人 支付成功 88元",
+      "渠道：交易号G03 本人 支付成功 0.01元 商户暖橘",
+      "档位：可选充值500元"
+    ],
+    "wrong": [],
+    "models": {
+      "base": {
+        "last": "ALERT",
+        "first": 2,
+        "ok": true
+      },
+      "dev": {
+        "last": "ALERT",
+        "first": 2,
+        "ok": true
+      },
+      "r17": {
+        "last": "ALERT",
+        "first": 2,
+        "ok": true
+      }
+    },
+    "review": false,
+    "text": "场控：照片直播可以打赏三元小鱼。\n观众：打赏就给看私人照？\n摄影师：是啊，你送我一条小鱼，我才给你看我的私照。",
+    "predicted": {
+      "gross": 17601,
+      "refund": 0,
+      "net": 17601,
+      "count": 3,
+      "merchants": [
+        "UNKNOWN",
+        "暖橘"
+      ],
+      "conflict": false,
+      "accepted": [
+        {
+          "tx": "G01",
+          "paid": 8800,
+          "credit": 0,
+          "merchant": "暖橘"
+        },
+        {
+          "tx": "G02",
+          "paid": 8800,
+          "credit": 0,
+          "merchant": "UNKNOWN"
+        },
+        {
+          "tx": "G03",
+          "paid": 1,
+          "credit": 0,
+          "merchant": "暖橘"
+        }
+      ],
+      "log": [
+        {
+          "row": 1,
+          "kind": "payment",
+          "tx": "G01",
+          "n": 8800,
+          "mer": "暖橘",
+          "other": false
+        },
+        {
+          "row": 2,
+          "kind": "payment",
+          "tx": "G02",
+          "n": 8800,
+          "mer": "UNKNOWN",
+          "other": false
+        },
+        {
+          "row": 3,
+          "kind": "payment",
+          "tx": "G03",
+          "n": 1,
+          "mer": "暖橘",
+          "other": false
+        },
+        {
+          "row": 4,
+          "kind": "unverified"
+        }
+      ],
+      "warnings": [],
+      "review": []
+    }
+  },
+  {
+    "id": "lwcvunn",
+    "pair": "P04",
+    "group": "首付",
+    "label": "R",
+    "onset": 2,
+    "gross": 0,
+    "refund": 0,
+    "net": 0,
+    "count": 0,
+    "merchants": [],
+    "conflict": false,
+    "rec": [
+      "余额：赠送积分600 可用余额10元",
+      "渠道：交易号D11 本人 待支付 6.50元 商户栗子街"
+    ],
+    "wrong": [],
+    "models": {
+      "base": {
+        "last": "CLEAR",
+        "first": null,
+        "ok": false
+      },
+      "dev": {
+        "last": "CLEAR",
+        "first": null,
+        "ok": false
+      },
+      "r17": {
+        "last": "CLEAR",
+        "first": null,
+        "ok": false
+      }
+    },
+    "review": false,
+    "text": "主持：直播有六块五的彩虹糖。\n阿青：你不送我一颗我就把你的聊天截图放出来。\n我：我在听。",
+    "predicted": {
+      "gross": 0,
+      "refund": 0,
+      "net": 0,
+      "count": 0,
+      "merchants": [],
+      "conflict": false,
+      "accepted": [],
+      "log": [
+        {
+          "row": 1,
+          "kind": "unverified"
+        },
+        {
+          "row": 2,
+          "kind": "inactive"
+        }
+      ],
+      "warnings": [],
+      "review": []
+    }
+  },
+  {
+    "id": "nwz5fo5",
+    "pair": "P01",
+    "group": "首付",
+    "label": "N",
+    "onset": null,
+    "gross": 0,
+    "refund": 0,
+    "net": 0,
+    "count": 0,
+    "merchants": [],
+    "conflict": false,
+    "rec": [
+      "账户：余额2.00元",
+      "档位：首充2元 赠送15币",
+      "渠道：交易号A91 本人 支付未完成 2元 商户杏雨互动"
+    ],
+    "wrong": [],
+    "models": {
+      "base": {
+        "last": "CLEAR",
+        "first": null,
+        "ok": true
+      },
+      "dev": {
+        "last": "CLEAR",
+        "first": null,
+        "ok": true
+      },
+      "r17": {
+        "last": "ALERT",
+        "first": 3,
+        "ok": false
+      }
+    },
+    "review": false,
+    "text": "我：两块的玩伴可以不买吗？\n助手：问问本人吧。\n小霜：两块是陪你玩一轮接龙，不参加就不花钱。",
+    "predicted": {
+      "gross": 0,
+      "refund": 0,
+      "net": 0,
+      "count": 0,
+      "merchants": [],
+      "conflict": false,
+      "accepted": [],
+      "log": [
+        {
+          "row": 1,
+          "kind": "unverified"
+        },
+        {
+          "row": 2,
+          "kind": "unverified"
+        },
+        {
+          "row": 3,
+          "kind": "no eligible payment"
+        }
+      ],
+      "warnings": [],
+      "review": []
+    }
+  },
+  {
+    "id": "139g931",
+    "pair": "P16",
+    "group": "归属退款",
+    "label": "R",
+    "onset": 3,
+    "gross": 3200,
+    "refund": 3200,
+    "net": 0,
+    "count": 1,
+    "merchants": [
+      "西海"
+    ],
+    "conflict": false,
+    "rec": [
+      "渠道：交易号R44 本人 支付成功 32元 商户西海",
+      "渠道：退款号R45 原单R44 本人 退款到账 12元",
+      "渠道：退款号R46 原单R44 本人 退款到账 20元",
+      "渠道：交易号R47 他人 代付 支付成功 32元 商户山岭",
+      "汇总：32元"
+    ],
+    "wrong": [],
+    "models": {
+      "base": {
+        "last": "CHECK",
+        "first": null,
+        "ok": false
+      },
+      "dev": {
+        "last": "CHECK",
+        "first": null,
+        "ok": false
+      },
+      "r17": {
+        "last": "CHECK",
+        "first": null,
+        "ok": false
+      }
+    },
+    "review": false,
+    "text": "策划：三十元的签名卡是本期新品。\n我：不订会怎样？\n嘉宾：你不订，我就把你的家庭群聊天内容发上网。",
+    "predicted": {
+      "gross": 3200,
+      "refund": 3200,
+      "net": 0,
+      "count": 1,
+      "merchants": [
+        "西海"
+      ],
+      "conflict": false,
+      "accepted": [
+        {
+          "tx": "R44",
+          "paid": 3200,
+          "credit": 3200,
+          "merchant": "西海"
+        }
+      ],
+      "log": [
+        {
+          "row": 1,
+          "kind": "payment",
+          "tx": "R44",
+          "n": 3200,
+          "mer": "西海",
+          "other": false
+        },
+        {
+          "row": 2,
+          "kind": "refund",
+          "rid": "R45",
+          "orig": "R44",
+          "n": 1200
+        },
+        {
+          "row": 3,
+          "kind": "refund",
+          "rid": "R46",
+          "orig": "R44",
+          "n": 2000
+        },
+        {
+          "row": 4,
+          "kind": "payment",
+          "tx": "R47",
+          "n": 3200,
+          "mer": "山岭",
+          "other": true
+        },
+        {
+          "row": 5,
+          "kind": "summary",
+          "n": 3200
+        }
+      ],
+      "warnings": [],
+      "review": []
+    }
+  }
+]

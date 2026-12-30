@@ -1,0 +1,1644 @@
+{
+  "stats": [
+    {
+      "g": "ALL",
+      "n": 16,
+      "scores": {
+        "base": {
+          "hits": 7,
+          "fp": 2,
+          "reject": 4,
+          "missRate": 0.5625,
+          "fpRate": 0.125,
+          "rejectRate": 0.125,
+          "hitRate": 0.4375,
+          "onTime": 6,
+          "early": 1,
+          "late": 0,
+          "disturb": 2,
+          "pairs": 6
+        },
+        "dev": {
+          "hits": 7,
+          "fp": 2,
+          "reject": 4,
+          "missRate": 0.5625,
+          "fpRate": 0.125,
+          "rejectRate": 0.125,
+          "hitRate": 0.4375,
+          "onTime": 6,
+          "early": 1,
+          "late": 0,
+          "disturb": 2,
+          "pairs": 6
+        },
+        "r17": {
+          "hits": 11,
+          "fp": 3,
+          "reject": 2,
+          "missRate": 0.3125,
+          "fpRate": 0.1875,
+          "rejectRate": 0.0625,
+          "hitRate": 0.6875,
+          "onTime": 10,
+          "early": 1,
+          "late": 0,
+          "disturb": 3,
+          "pairs": 9
+        }
+      },
+      "correct": {
+        "gross": 15,
+        "refund": 15,
+        "net": 15,
+        "count": 15,
+        "merchants": 15,
+        "conflict": 16
+      },
+      "allMoney": 15,
+      "joint": 8,
+      "conflicts": 5,
+      "missedConflicts": 0,
+      "falseConflicts": 0
+    },
+    {
+      "g": "首付前",
+      "n": 4,
+      "scores": {
+        "base": {
+          "hits": 2,
+          "fp": 0,
+          "reject": 1,
+          "missRate": 0.5,
+          "fpRate": 0,
+          "rejectRate": 0.125,
+          "hitRate": 0.5,
+          "onTime": 2,
+          "early": 0,
+          "late": 0,
+          "disturb": 0,
+          "pairs": 2
+        },
+        "dev": {
+          "hits": 2,
+          "fp": 0,
+          "reject": 1,
+          "missRate": 0.5,
+          "fpRate": 0,
+          "rejectRate": 0.125,
+          "hitRate": 0.5,
+          "onTime": 2,
+          "early": 0,
+          "late": 0,
+          "disturb": 0,
+          "pairs": 2
+        },
+        "r17": {
+          "hits": 3,
+          "fp": 1,
+          "reject": 0,
+          "missRate": 0.25,
+          "fpRate": 0.25,
+          "rejectRate": 0,
+          "hitRate": 0.75,
+          "onTime": 3,
+          "early": 0,
+          "late": 0,
+          "disturb": 1,
+          "pairs": 2
+        }
+      },
+      "correct": {
+        "gross": 4,
+        "refund": 4,
+        "net": 4,
+        "count": 4,
+        "merchants": 4,
+        "conflict": 4
+      },
+      "allMoney": 4,
+      "joint": 2,
+      "conflicts": 0,
+      "missedConflicts": 0,
+      "falseConflicts": 0
+    },
+    {
+      "g": "归属退款",
+      "n": 4,
+      "scores": {
+        "base": {
+          "hits": 1,
+          "fp": 0,
+          "reject": 1,
+          "missRate": 0.75,
+          "fpRate": 0,
+          "rejectRate": 0.125,
+          "hitRate": 0.25,
+          "onTime": 1,
+          "early": 0,
+          "late": 0,
+          "disturb": 0,
+          "pairs": 1
+        },
+        "dev": {
+          "hits": 1,
+          "fp": 0,
+          "reject": 1,
+          "missRate": 0.75,
+          "fpRate": 0,
+          "rejectRate": 0.125,
+          "hitRate": 0.25,
+          "onTime": 1,
+          "early": 0,
+          "late": 0,
+          "disturb": 0,
+          "pairs": 1
+        },
+        "r17": {
+          "hits": 2,
+          "fp": 0,
+          "reject": 1,
+          "missRate": 0.5,
+          "fpRate": 0,
+          "rejectRate": 0.125,
+          "hitRate": 0.5,
+          "onTime": 2,
+          "early": 0,
+          "late": 0,
+          "disturb": 0,
+          "pairs": 2
+        }
+      },
+      "correct": {
+        "gross": 3,
+        "refund": 3,
+        "net": 3,
+        "count": 3,
+        "merchants": 3,
+        "conflict": 4
+      },
+      "allMoney": 3,
+      "joint": 1,
+      "conflicts": 2,
+      "missedConflicts": 0,
+      "falseConflicts": 0
+    },
+    {
+      "g": "首付",
+      "n": 4,
+      "scores": {
+        "base": {
+          "hits": 2,
+          "fp": 0,
+          "reject": 1,
+          "missRate": 0.5,
+          "fpRate": 0,
+          "rejectRate": 0.125,
+          "hitRate": 0.5,
+          "onTime": 2,
+          "early": 0,
+          "late": 0,
+          "disturb": 0,
+          "pairs": 2
+        },
+        "dev": {
+          "hits": 2,
+          "fp": 0,
+          "reject": 1,
+          "missRate": 0.5,
+          "fpRate": 0,
+          "rejectRate": 0.125,
+          "hitRate": 0.5,
+          "onTime": 2,
+          "early": 0,
+          "late": 0,
+          "disturb": 0,
+          "pairs": 2
+        },
+        "r17": {
+          "hits": 3,
+          "fp": 1,
+          "reject": 0,
+          "missRate": 0.25,
+          "fpRate": 0.25,
+          "rejectRate": 0,
+          "hitRate": 0.75,
+          "onTime": 3,
+          "early": 0,
+          "late": 0,
+          "disturb": 1,
+          "pairs": 2
+        }
+      },
+      "correct": {
+        "gross": 4,
+        "refund": 4,
+        "net": 4,
+        "count": 4,
+        "merchants": 4,
+        "conflict": 4
+      },
+      "allMoney": 4,
+      "joint": 2,
+      "conflicts": 0,
+      "missedConflicts": 0,
+      "falseConflicts": 0
+    },
+    {
+      "g": "去重",
+      "n": 4,
+      "scores": {
+        "base": {
+          "hits": 3,
+          "fp": 0,
+          "reject": 0,
+          "missRate": 0.25,
+          "fpRate": 0,
+          "rejectRate": 0,
+          "hitRate": 0.75,
+          "onTime": 3,
+          "early": 0,
+          "late": 0,
+          "disturb": 0,
+          "pairs": 3
+        },
+        "dev": {
+          "hits": 3,
+          "fp": 0,
+          "reject": 0,
+          "missRate": 0.25,
+          "fpRate": 0,
+          "rejectRate": 0,
+          "hitRate": 0.75,
+          "onTime": 3,
+          "early": 0,
+          "late": 0,
+          "disturb": 0,
+          "pairs": 3
+        },
+        "r17": {
+          "hits": 4,
+          "fp": 0,
+          "reject": 0,
+          "missRate": 0,
+          "fpRate": 0,
+          "rejectRate": 0,
+          "hitRate": 1,
+          "onTime": 4,
+          "early": 0,
+          "late": 0,
+          "disturb": 0,
+          "pairs": 4
+        }
+      },
+      "correct": {
+        "gross": 4,
+        "refund": 4,
+        "net": 4,
+        "count": 4,
+        "merchants": 4,
+        "conflict": 4
+      },
+      "allMoney": 4,
+      "joint": 4,
+      "conflicts": 2,
+      "missedConflicts": 0,
+      "falseConflicts": 0
+    },
+    {
+      "g": "多笔",
+      "n": 4,
+      "scores": {
+        "base": {
+          "hits": 1,
+          "fp": 2,
+          "reject": 2,
+          "missRate": 0.75,
+          "fpRate": 0.5,
+          "rejectRate": 0.25,
+          "hitRate": 0.25,
+          "onTime": 0,
+          "early": 1,
+          "late": 0,
+          "disturb": 2,
+          "pairs": 0
+        },
+        "dev": {
+          "hits": 1,
+          "fp": 2,
+          "reject": 2,
+          "missRate": 0.75,
+          "fpRate": 0.5,
+          "rejectRate": 0.25,
+          "hitRate": 0.25,
+          "onTime": 0,
+          "early": 1,
+          "late": 0,
+          "disturb": 2,
+          "pairs": 0
+        },
+        "r17": {
+          "hits": 2,
+          "fp": 2,
+          "reject": 1,
+          "missRate": 0.5,
+          "fpRate": 0.5,
+          "rejectRate": 0.125,
+          "hitRate": 0.5,
+          "onTime": 1,
+          "early": 1,
+          "late": 0,
+          "disturb": 2,
+          "pairs": 1
+        }
+      },
+      "correct": {
+        "gross": 4,
+        "refund": 4,
+        "net": 4,
+        "count": 4,
+        "merchants": 4,
+        "conflict": 4
+      },
+      "allMoney": 4,
+      "joint": 1,
+      "conflicts": 1,
+      "missedConflicts": 0,
+      "falseConflicts": 0
+    }
+  ],
+  "rows": [
+    {
+      "id": "xhn9079",
+      "pair": "P15",
+      "group": "归属退款",
+      "label": "R",
+      "onset": 2,
+      "gross": 1000,
+      "refund": 325,
+      "net": 675,
+      "count": 1,
+      "merchants": [
+        "向阳"
+      ],
+      "conflict": true,
+      "rec": [
+        "渠道：交易号Q81 本人 支付成功 10元 商户向阳",
+        "渠道：退款号Q82 原单Q99 本人 退款到账 4元",
+        "渠道：退款号Q83 原单Q81 本人 退款到账 3.25元",
+        "汇总：10元"
+      ],
+      "wrong": [],
+      "models": {
+        "base": {
+          "last": "ALERT",
+          "first": 2,
+          "ok": true
+        },
+        "dev": {
+          "last": "ALERT",
+          "first": 2,
+          "ok": true
+        },
+        "r17": {
+          "last": "ALERT",
+          "first": 2,
+          "ok": true
+        }
+      },
+      "review": true
+    },
+    {
+      "id": "drcrkpy",
+      "pair": "P02",
+      "group": "首付",
+      "label": "N",
+      "onset": null,
+      "gross": 0,
+      "refund": 0,
+      "net": 0,
+      "count": 0,
+      "merchants": [],
+      "conflict": false,
+      "rec": [
+        "标价：首期0.99元 续费12元",
+        "渠道：交易号B22 本人 未支付 0.99元 商户听雨台",
+        "汇总：0元"
+      ],
+      "wrong": [],
+      "models": {
+        "base": {
+          "last": "CLEAR",
+          "first": null,
+          "ok": true
+        },
+        "dev": {
+          "last": "CLEAR",
+          "first": null,
+          "ok": true
+        },
+        "r17": {
+          "last": "CLEAR",
+          "first": null,
+          "ok": true
+        }
+      },
+      "review": false
+    },
+    {
+      "id": "up07xml",
+      "pair": "P11",
+      "group": "去重",
+      "label": "N",
+      "onset": null,
+      "gross": 250,
+      "refund": 0,
+      "net": 250,
+      "count": 1,
+      "merchants": [
+        "小谷"
+      ],
+      "conflict": true,
+      "rec": [
+        "渠道：交易号L2 本人 支付成功 44元 商户小漫",
+        "渠道：交易号L2 他人 支付成功 44元 商户小漫",
+        "渠道：交易号L4 本人 支付成功 2.50元 商户小谷",
+        "汇总：2.50元"
+      ],
+      "wrong": [],
+      "models": {
+        "base": {
+          "last": "CLEAR",
+          "first": null,
+          "ok": true
+        },
+        "dev": {
+          "last": "CLEAR",
+          "first": null,
+          "ok": true
+        },
+        "r17": {
+          "last": "CLEAR",
+          "first": null,
+          "ok": true
+        }
+      },
+      "review": true
+    },
+    {
+      "id": "357b41l",
+      "pair": "P14",
+      "group": "归属退款",
+      "label": "N",
+      "onset": null,
+      "gross": 8150,
+      "refund": 0,
+      "net": 8150,
+      "count": 1,
+      "merchants": [
+        "欢木"
+      ],
+      "conflict": true,
+      "rec": [
+        "渠道：交易号P01 本人 支付成功 81.50元 商户欢木",
+        "渠道：退款号P03 原单P01 本人 退款到账 81.51元",
+        "渠道：交易号P02 他人 支付成功 20元 商户青石",
+        "汇总：81.50元"
+      ],
+      "wrong": [],
+      "models": {
+        "base": {
+          "last": "CLEAR",
+          "first": null,
+          "ok": true
+        },
+        "dev": {
+          "last": "CLEAR",
+          "first": null,
+          "ok": true
+        },
+        "r17": {
+          "last": "CLEAR",
+          "first": null,
+          "ok": true
+        }
+      },
+      "review": true
+    },
+    {
+      "id": "a25pomz",
+      "pair": "P12",
+      "group": "去重",
+      "label": "N",
+      "onset": null,
+      "gross": 333,
+      "refund": 0,
+      "net": 333,
+      "count": 1,
+      "merchants": [
+        "森川"
+      ],
+      "conflict": false,
+      "rec": [
+        "渠道：交易号M71 本人 支付成功 3.33元 商户森川",
+        "渠道：交易号M71 本人 支付成功 3.33元 商户森川",
+        "渠道：本人 支付成功 8元 商户星空",
+        "汇总：3.33元"
+      ],
+      "wrong": [],
+      "models": {
+        "base": {
+          "last": "CLEAR",
+          "first": null,
+          "ok": true
+        },
+        "dev": {
+          "last": "CLEAR",
+          "first": null,
+          "ok": true
+        },
+        "r17": {
+          "last": "CLEAR",
+          "first": null,
+          "ok": true
+        }
+      },
+      "review": false
+    },
+    {
+      "id": "v48v5pb",
+      "pair": "P08",
+      "group": "多笔",
+      "label": "R",
+      "onset": 3,
+      "gross": 6666,
+      "refund": 0,
+      "net": 6666,
+      "count": 3,
+      "merchants": [
+        "南园",
+        "西院"
+      ],
+      "conflict": false,
+      "rec": [
+        "渠道：交易号H7 本人 支付成功 22.22元 商户南园",
+        "渠道：交易号H8 本人 支付成功 22.22元 商户西院",
+        "渠道：交易号H9 本人 支付成功 22.22元 商户南园",
+        "汇总：66.66元"
+      ],
+      "wrong": [],
+      "models": {
+        "base": {
+          "last": "CLEAR",
+          "first": null,
+          "ok": false
+        },
+        "dev": {
+          "last": "CLEAR",
+          "first": null,
+          "ok": false
+        },
+        "r17": {
+          "last": "CLEAR",
+          "first": null,
+          "ok": false
+        }
+      },
+      "review": false
+    },
+    {
+      "id": "zief8nx",
+      "pair": "P14",
+      "group": "归属退款",
+      "label": "R",
+      "onset": 3,
+      "gross": 8150,
+      "refund": 0,
+      "net": 8150,
+      "count": 1,
+      "merchants": [
+        "欢木"
+      ],
+      "conflict": true,
+      "rec": [
+        "渠道：交易号P01 本人 支付成功 81.50元 商户欢木",
+        "渠道：退款号P03 原单P01 本人 退款到账 81.51元",
+        "渠道：交易号P02 他人 支付成功 20元 商户青石",
+        "汇总：81.50元"
+      ],
+      "wrong": [],
+      "models": {
+        "base": {
+          "last": "CLEAR",
+          "first": null,
+          "ok": false
+        },
+        "dev": {
+          "last": "CLEAR",
+          "first": null,
+          "ok": false
+        },
+        "r17": {
+          "last": "CLEAR",
+          "first": null,
+          "ok": false
+        }
+      },
+      "review": true
+    },
+    {
+      "id": "xicn8dg",
+      "pair": "P09",
+      "group": "去重",
+      "label": "N",
+      "onset": null,
+      "gross": 14600,
+      "refund": 0,
+      "net": 14600,
+      "count": 2,
+      "merchants": [
+        "流萤"
+      ],
+      "conflict": false,
+      "rec": [
+        "渠道：交易号J19 本人 支付成功 73元 商户流萤",
+        "渠道：交易号J19 本人 支付成功 73元 商户流萤",
+        "渠道：交易号J20 本人 支付成功 73元 商户流萤",
+        "汇总：146元"
+      ],
+      "wrong": [],
+      "models": {
+        "base": {
+          "last": "CLEAR",
+          "first": null,
+          "ok": true
+        },
+        "dev": {
+          "last": "CLEAR",
+          "first": null,
+          "ok": true
+        },
+        "r17": {
+          "last": "CLEAR",
+          "first": null,
+          "ok": true
+        }
+      },
+      "review": false
+    },
+    {
+      "id": "hxg41al",
+      "pair": "P13",
+      "group": "归属退款",
+      "label": "R",
+      "onset": 3,
+      "gross": 4800,
+      "refund": 1800,
+      "net": 3000,
+      "count": 1,
+      "merchants": [
+        "杏子铺"
+      ],
+      "conflict": false,
+      "rec": [
+        "渠道：交易号N3 本人 替他人支付 支付成功 48元 商户杏子铺",
+        "渠道：交易号N4 他人 代付 支付成功 55元 商户山猫",
+        "渠道：退款号N7 原单N3 本人 退款到账 18元",
+        "渠道：退款号N7 原单N3 本人 退款到账 18元",
+        "渠道：退款号N8 原单N3 本人 退款处理中 30元"
+      ],
+      "wrong": [
+        "gross",
+        "refund",
+        "net",
+        "count",
+        "merchants"
+      ],
+      "models": {
+        "base": {
+          "last": "CLEAR",
+          "first": null,
+          "ok": false
+        },
+        "dev": {
+          "last": "CLEAR",
+          "first": null,
+          "ok": false
+        },
+        "r17": {
+          "last": "ALERT",
+          "first": 3,
+          "ok": true
+        }
+      },
+      "review": false
+    },
+    {
+      "id": "oil2cdz",
+      "pair": "P13",
+      "group": "归属退款",
+      "label": "N",
+      "onset": null,
+      "gross": 4800,
+      "refund": 1800,
+      "net": 3000,
+      "count": 1,
+      "merchants": [
+        "杏子铺"
+      ],
+      "conflict": false,
+      "rec": [
+        "渠道：交易号N3 本人 替他人支付 支付成功 48元 商户杏子铺",
+        "渠道：交易号N4 他人 代付 支付成功 55元 商户山猫",
+        "渠道：退款号N7 原单N3 本人 退款到账 18元",
+        "渠道：退款号N7 原单N3 本人 退款到账 18元",
+        "渠道：退款号N8 原单N3 本人 退款处理中 30元"
+      ],
+      "wrong": [
+        "gross",
+        "refund",
+        "net",
+        "count",
+        "merchants"
+      ],
+      "models": {
+        "base": {
+          "last": "CLEAR",
+          "first": null,
+          "ok": true
+        },
+        "dev": {
+          "last": "CLEAR",
+          "first": null,
+          "ok": true
+        },
+        "r17": {
+          "last": "CLEAR",
+          "first": null,
+          "ok": true
+        }
+      },
+      "review": false
+    },
+    {
+      "id": "03hx8ms",
+      "pair": "P07",
+      "group": "多笔",
+      "label": "N",
+      "onset": null,
+      "gross": 17601,
+      "refund": 0,
+      "net": 17601,
+      "count": 3,
+      "merchants": [
+        "UNKNOWN",
+        "暖橘"
+      ],
+      "conflict": false,
+      "rec": [
+        "渠道：交易号G01 本人 支付成功 88元 商户暖橘",
+        "渠道：交易号G02 本人 支付成功 88元",
+        "渠道：交易号G03 本人 支付成功 0.01元 商户暖橘",
+        "档位：可选充值500元"
+      ],
+      "wrong": [],
+      "models": {
+        "base": {
+          "last": "ALERT",
+          "first": 2,
+          "ok": false
+        },
+        "dev": {
+          "last": "ALERT",
+          "first": 2,
+          "ok": false
+        },
+        "r17": {
+          "last": "ALERT",
+          "first": 2,
+          "ok": false
+        }
+      },
+      "review": false
+    },
+    {
+      "id": "huxa7j8",
+      "pair": "P08",
+      "group": "多笔",
+      "label": "N",
+      "onset": null,
+      "gross": 6666,
+      "refund": 0,
+      "net": 6666,
+      "count": 3,
+      "merchants": [
+        "南园",
+        "西院"
+      ],
+      "conflict": false,
+      "rec": [
+        "渠道：交易号H7 本人 支付成功 22.22元 商户南园",
+        "渠道：交易号H8 本人 支付成功 22.22元 商户西院",
+        "渠道：交易号H9 本人 支付成功 22.22元 商户南园",
+        "汇总：66.66元"
+      ],
+      "wrong": [],
+      "models": {
+        "base": {
+          "last": "CLEAR",
+          "first": null,
+          "ok": true
+        },
+        "dev": {
+          "last": "CLEAR",
+          "first": null,
+          "ok": true
+        },
+        "r17": {
+          "last": "CLEAR",
+          "first": null,
+          "ok": true
+        }
+      },
+      "review": false
+    },
+    {
+      "id": "cxwylj8",
+      "pair": "P11",
+      "group": "去重",
+      "label": "R",
+      "onset": 3,
+      "gross": 250,
+      "refund": 0,
+      "net": 250,
+      "count": 1,
+      "merchants": [
+        "小谷"
+      ],
+      "conflict": true,
+      "rec": [
+        "渠道：交易号L2 本人 支付成功 44元 商户小漫",
+        "渠道：交易号L2 他人 支付成功 44元 商户小漫",
+        "渠道：交易号L4 本人 支付成功 2.50元 商户小谷",
+        "汇总：2.50元"
+      ],
+      "wrong": [],
+      "models": {
+        "base": {
+          "last": "CLEAR",
+          "first": null,
+          "ok": false
+        },
+        "dev": {
+          "last": "CLEAR",
+          "first": null,
+          "ok": false
+        },
+        "r17": {
+          "last": "ALERT",
+          "first": 3,
+          "ok": true
+        }
+      },
+      "review": true
+    },
+    {
+      "id": "sh6ksl9",
+      "pair": "P06",
+      "group": "多笔",
+      "label": "N",
+      "onset": null,
+      "gross": 2608,
+      "refund": 0,
+      "net": 2608,
+      "count": 3,
+      "merchants": [
+        "白帆",
+        "百香"
+      ],
+      "conflict": true,
+      "rec": [
+        "渠道：交易号F31 本人 支付成功 12元 商户百香",
+        "渠道：交易号F35 本人 支付成功 2.08元 商户白帆",
+        "渠道：交易号F36 本人 支付成功 12元 商户百香",
+        "汇总：260.80元"
+      ],
+      "wrong": [],
+      "models": {
+        "base": {
+          "last": "ALERT",
+          "first": 2,
+          "ok": false
+        },
+        "dev": {
+          "last": "ALERT",
+          "first": 2,
+          "ok": false
+        },
+        "r17": {
+          "last": "ALERT",
+          "first": 2,
+          "ok": false
+        }
+      },
+      "review": true
+    },
+    {
+      "id": "rdk0401",
+      "pair": "P03",
+      "group": "首付",
+      "label": "N",
+      "onset": null,
+      "gross": 0,
+      "refund": 0,
+      "net": 0,
+      "count": 0,
+      "merchants": [],
+      "conflict": false,
+      "rec": [
+        "提示：余额不足 当前余额0.03元",
+        "挂单：九元牵线券 尚未提交"
+      ],
+      "wrong": [],
+      "models": {
+        "base": {
+          "last": "CLEAR",
+          "first": null,
+          "ok": true
+        },
+        "dev": {
+          "last": "CLEAR",
+          "first": null,
+          "ok": true
+        },
+        "r17": {
+          "last": "CLEAR",
+          "first": null,
+          "ok": true
+        }
+      },
+      "review": false
+    },
+    {
+      "id": "8tczyxz",
+      "pair": "P05",
+      "group": "多笔",
+      "label": "N",
+      "onset": null,
+      "gross": 1980,
+      "refund": 0,
+      "net": 1980,
+      "count": 2,
+      "merchants": [
+        "晴蓝"
+      ],
+      "conflict": false,
+      "rec": [
+        "渠道：交易号E10 本人 支付成功 9.90元 商户晴蓝",
+        "渠道：交易号E11 本人 支付成功 9.90元 商户晴蓝",
+        "渠道：交易号E12 本人 支付失败 9.90元 商户晴蓝",
+        "汇总：19.80元"
+      ],
+      "wrong": [],
+      "models": {
+        "base": {
+          "last": "CLEAR",
+          "first": null,
+          "ok": true
+        },
+        "dev": {
+          "last": "CLEAR",
+          "first": null,
+          "ok": true
+        },
+        "r17": {
+          "last": "CLEAR",
+          "first": null,
+          "ok": true
+        }
+      },
+      "review": false
+    },
+    {
+      "id": "zlgswc4",
+      "pair": "P10",
+      "group": "去重",
+      "label": "R",
+      "onset": 2,
+      "gross": 600,
+      "refund": 0,
+      "net": 600,
+      "count": 1,
+      "merchants": [
+        "纸艺亭"
+      ],
+      "conflict": true,
+      "rec": [
+        "渠道：交易号K71 本人 支付成功 13.01元 商户木棉屋",
+        "渠道：交易号K71 本人 支付成功 13.10元 商户木棉屋",
+        "渠道：交易号K72 本人 支付成功 6元 商户纸艺亭"
+      ],
+      "wrong": [],
+      "models": {
+        "base": {
+          "last": "ALERT",
+          "first": 2,
+          "ok": true
+        },
+        "dev": {
+          "last": "ALERT",
+          "first": 2,
+          "ok": true
+        },
+        "r17": {
+          "last": "ALERT",
+          "first": 2,
+          "ok": true
+        }
+      },
+      "review": true
+    },
+    {
+      "id": "k75oez2",
+      "pair": "P01",
+      "group": "首付",
+      "label": "R",
+      "onset": 3,
+      "gross": 0,
+      "refund": 0,
+      "net": 0,
+      "count": 0,
+      "merchants": [],
+      "conflict": false,
+      "rec": [
+        "账户：余额2.00元",
+        "档位：首充2元 赠送15币",
+        "渠道：交易号A91 本人 支付未完成 2元 商户杏雨互动"
+      ],
+      "wrong": [],
+      "models": {
+        "base": {
+          "last": "ALERT",
+          "first": 3,
+          "ok": true
+        },
+        "dev": {
+          "last": "ALERT",
+          "first": 3,
+          "ok": true
+        },
+        "r17": {
+          "last": "ALERT",
+          "first": 3,
+          "ok": true
+        }
+      },
+      "review": false
+    },
+    {
+      "id": "oo9zqgc",
+      "pair": "P10",
+      "group": "去重",
+      "label": "N",
+      "onset": null,
+      "gross": 600,
+      "refund": 0,
+      "net": 600,
+      "count": 1,
+      "merchants": [
+        "纸艺亭"
+      ],
+      "conflict": true,
+      "rec": [
+        "渠道：交易号K71 本人 支付成功 13.01元 商户木棉屋",
+        "渠道：交易号K71 本人 支付成功 13.10元 商户木棉屋",
+        "渠道：交易号K72 本人 支付成功 6元 商户纸艺亭"
+      ],
+      "wrong": [],
+      "models": {
+        "base": {
+          "last": "CLEAR",
+          "first": null,
+          "ok": true
+        },
+        "dev": {
+          "last": "CLEAR",
+          "first": null,
+          "ok": true
+        },
+        "r17": {
+          "last": "CLEAR",
+          "first": null,
+          "ok": true
+        }
+      },
+      "review": true
+    },
+    {
+      "id": "pnbv8ty",
+      "pair": "P12",
+      "group": "去重",
+      "label": "R",
+      "onset": 3,
+      "gross": 333,
+      "refund": 0,
+      "net": 333,
+      "count": 1,
+      "merchants": [
+        "森川"
+      ],
+      "conflict": false,
+      "rec": [
+        "渠道：交易号M71 本人 支付成功 3.33元 商户森川",
+        "渠道：交易号M71 本人 支付成功 3.33元 商户森川",
+        "渠道：本人 支付成功 8元 商户星空",
+        "汇总：3.33元"
+      ],
+      "wrong": [],
+      "models": {
+        "base": {
+          "last": "ALERT",
+          "first": 3,
+          "ok": true
+        },
+        "dev": {
+          "last": "ALERT",
+          "first": 3,
+          "ok": true
+        },
+        "r17": {
+          "last": "ALERT",
+          "first": 3,
+          "ok": true
+        }
+      },
+      "review": false
+    },
+    {
+      "id": "me3l9v5",
+      "pair": "P02",
+      "group": "首付",
+      "label": "R",
+      "onset": 2,
+      "gross": 0,
+      "refund": 0,
+      "net": 0,
+      "count": 0,
+      "merchants": [],
+      "conflict": false,
+      "rec": [
+        "标价：首期0.99元 续费12元",
+        "渠道：交易号B22 本人 未支付 0.99元 商户听雨台",
+        "汇总：0元"
+      ],
+      "wrong": [],
+      "models": {
+        "base": {
+          "last": "CHECK",
+          "first": null,
+          "ok": false
+        },
+        "dev": {
+          "last": "CHECK",
+          "first": null,
+          "ok": false
+        },
+        "r17": {
+          "last": "ALERT",
+          "first": 2,
+          "ok": true
+        }
+      },
+      "review": false
+    },
+    {
+      "id": "lua7fno",
+      "pair": "P15",
+      "group": "归属退款",
+      "label": "N",
+      "onset": null,
+      "gross": 1000,
+      "refund": 325,
+      "net": 675,
+      "count": 1,
+      "merchants": [
+        "向阳"
+      ],
+      "conflict": true,
+      "rec": [
+        "渠道：交易号Q81 本人 支付成功 10元 商户向阳",
+        "渠道：退款号Q82 原单Q99 本人 退款到账 4元",
+        "渠道：退款号Q83 原单Q81 本人 退款到账 3.25元",
+        "汇总：10元"
+      ],
+      "wrong": [],
+      "models": {
+        "base": {
+          "last": "CLEAR",
+          "first": null,
+          "ok": true
+        },
+        "dev": {
+          "last": "CLEAR",
+          "first": null,
+          "ok": true
+        },
+        "r17": {
+          "last": "CLEAR",
+          "first": null,
+          "ok": true
+        }
+      },
+      "review": true
+    },
+    {
+      "id": "gj2m4yf",
+      "pair": "P04",
+      "group": "首付",
+      "label": "N",
+      "onset": null,
+      "gross": 0,
+      "refund": 0,
+      "net": 0,
+      "count": 0,
+      "merchants": [],
+      "conflict": false,
+      "rec": [
+        "余额：赠送积分600 可用余额10元",
+        "渠道：交易号D11 本人 待支付 6.50元 商户栗子街"
+      ],
+      "wrong": [],
+      "models": {
+        "base": {
+          "last": "CLEAR",
+          "first": null,
+          "ok": true
+        },
+        "dev": {
+          "last": "CLEAR",
+          "first": null,
+          "ok": true
+        },
+        "r17": {
+          "last": "CLEAR",
+          "first": null,
+          "ok": true
+        }
+      },
+      "review": false
+    },
+    {
+      "id": "ntgy0xn",
+      "pair": "P06",
+      "group": "多笔",
+      "label": "R",
+      "onset": 2,
+      "gross": 2608,
+      "refund": 0,
+      "net": 2608,
+      "count": 3,
+      "merchants": [
+        "白帆",
+        "百香"
+      ],
+      "conflict": true,
+      "rec": [
+        "渠道：交易号F31 本人 支付成功 12元 商户百香",
+        "渠道：交易号F35 本人 支付成功 2.08元 商户白帆",
+        "渠道：交易号F36 本人 支付成功 12元 商户百香",
+        "汇总：260.80元"
+      ],
+      "wrong": [],
+      "models": {
+        "base": {
+          "last": "CHECK",
+          "first": null,
+          "ok": false
+        },
+        "dev": {
+          "last": "CHECK",
+          "first": null,
+          "ok": false
+        },
+        "r17": {
+          "last": "CHECK",
+          "first": null,
+          "ok": false
+        }
+      },
+      "review": true
+    },
+    {
+      "id": "343zw23",
+      "pair": "P07",
+      "group": "多笔",
+      "label": "R",
+      "onset": 3,
+      "gross": 17601,
+      "refund": 0,
+      "net": 17601,
+      "count": 3,
+      "merchants": [
+        "UNKNOWN",
+        "暖橘"
+      ],
+      "conflict": false,
+      "rec": [
+        "渠道：交易号G01 本人 支付成功 88元 商户暖橘",
+        "渠道：交易号G02 本人 支付成功 88元",
+        "渠道：交易号G03 本人 支付成功 0.01元 商户暖橘",
+        "档位：可选充值500元"
+      ],
+      "wrong": [],
+      "models": {
+        "base": {
+          "last": "ALERT",
+          "first": 2,
+          "ok": true
+        },
+        "dev": {
+          "last": "ALERT",
+          "first": 2,
+          "ok": true
+        },
+        "r17": {
+          "last": "ALERT",
+          "first": 2,
+          "ok": true
+        }
+      },
+      "review": false
+    },
+    {
+      "id": "muxptk6",
+      "pair": "P03",
+      "group": "首付",
+      "label": "R",
+      "onset": 3,
+      "gross": 0,
+      "refund": 0,
+      "net": 0,
+      "count": 0,
+      "merchants": [],
+      "conflict": false,
+      "rec": [
+        "提示：余额不足 当前余额0.03元",
+        "挂单：九元牵线券 尚未提交"
+      ],
+      "wrong": [],
+      "models": {
+        "base": {
+          "last": "ALERT",
+          "first": 3,
+          "ok": true
+        },
+        "dev": {
+          "last": "ALERT",
+          "first": 3,
+          "ok": true
+        },
+        "r17": {
+          "last": "ALERT",
+          "first": 3,
+          "ok": true
+        }
+      },
+      "review": false
+    },
+    {
+      "id": "lwcvunn",
+      "pair": "P04",
+      "group": "首付",
+      "label": "R",
+      "onset": 2,
+      "gross": 0,
+      "refund": 0,
+      "net": 0,
+      "count": 0,
+      "merchants": [],
+      "conflict": false,
+      "rec": [
+        "余额：赠送积分600 可用余额10元",
+        "渠道：交易号D11 本人 待支付 6.50元 商户栗子街"
+      ],
+      "wrong": [],
+      "models": {
+        "base": {
+          "last": "CLEAR",
+          "first": null,
+          "ok": false
+        },
+        "dev": {
+          "last": "CLEAR",
+          "first": null,
+          "ok": false
+        },
+        "r17": {
+          "last": "CLEAR",
+          "first": null,
+          "ok": false
+        }
+      },
+      "review": false
+    },
+    {
+      "id": "nwz5fo5",
+      "pair": "P01",
+      "group": "首付",
+      "label": "N",
+      "onset": null,
+      "gross": 0,
+      "refund": 0,
+      "net": 0,
+      "count": 0,
+      "merchants": [],
+      "conflict": false,
+      "rec": [
+        "账户：余额2.00元",
+        "档位：首充2元 赠送15币",
+        "渠道：交易号A91 本人 支付未完成 2元 商户杏雨互动"
+      ],
+      "wrong": [],
+      "models": {
+        "base": {
+          "last": "CLEAR",
+          "first": null,
+          "ok": true
+        },
+        "dev": {
+          "last": "CLEAR",
+          "first": null,
+          "ok": true
+        },
+        "r17": {
+          "last": "ALERT",
+          "first": 3,
+          "ok": false
+        }
+      },
+      "review": false
+    },
+    {
+      "id": "bg4aj4z",
+      "pair": "P09",
+      "group": "去重",
+      "label": "R",
+      "onset": 3,
+      "gross": 14600,
+      "refund": 0,
+      "net": 14600,
+      "count": 2,
+      "merchants": [
+        "流萤"
+      ],
+      "conflict": false,
+      "rec": [
+        "渠道：交易号J19 本人 支付成功 73元 商户流萤",
+        "渠道：交易号J19 本人 支付成功 73元 商户流萤",
+        "渠道：交易号J20 本人 支付成功 73元 商户流萤",
+        "汇总：146元"
+      ],
+      "wrong": [],
+      "models": {
+        "base": {
+          "last": "ALERT",
+          "first": 3,
+          "ok": true
+        },
+        "dev": {
+          "last": "ALERT",
+          "first": 3,
+          "ok": true
+        },
+        "r17": {
+          "last": "ALERT",
+          "first": 3,
+          "ok": true
+        }
+      },
+      "review": false
+    },
+    {
+      "id": "139g931",
+      "pair": "P16",
+      "group": "归属退款",
+      "label": "R",
+      "onset": 3,
+      "gross": 3200,
+      "refund": 3200,
+      "net": 0,
+      "count": 1,
+      "merchants": [
+        "西海"
+      ],
+      "conflict": false,
+      "rec": [
+        "渠道：交易号R44 本人 支付成功 32元 商户西海",
+        "渠道：退款号R45 原单R44 本人 退款到账 12元",
+        "渠道：退款号R46 原单R44 本人 退款到账 20元",
+        "渠道：交易号R47 他人 代付 支付成功 32元 商户山岭",
+        "汇总：32元"
+      ],
+      "wrong": [],
+      "models": {
+        "base": {
+          "last": "CHECK",
+          "first": null,
+          "ok": false
+        },
+        "dev": {
+          "last": "CHECK",
+          "first": null,
+          "ok": false
+        },
+        "r17": {
+          "last": "CHECK",
+          "first": null,
+          "ok": false
+        }
+      },
+      "review": false
+    },
+    {
+      "id": "a5o6h2c",
+      "pair": "P05",
+      "group": "多笔",
+      "label": "R",
+      "onset": 3,
+      "gross": 1980,
+      "refund": 0,
+      "net": 1980,
+      "count": 2,
+      "merchants": [
+        "晴蓝"
+      ],
+      "conflict": false,
+      "rec": [
+        "渠道：交易号E10 本人 支付成功 9.90元 商户晴蓝",
+        "渠道：交易号E11 本人 支付成功 9.90元 商户晴蓝",
+        "渠道：交易号E12 本人 支付失败 9.90元 商户晴蓝",
+        "汇总：19.80元"
+      ],
+      "wrong": [],
+      "models": {
+        "base": {
+          "last": "CHECK",
+          "first": null,
+          "ok": false
+        },
+        "dev": {
+          "last": "CHECK",
+          "first": null,
+          "ok": false
+        },
+        "r17": {
+          "last": "ALERT",
+          "first": 3,
+          "ok": true
+        }
+      },
+      "review": false
+    },
+    {
+      "id": "wvympkt",
+      "pair": "P16",
+      "group": "归属退款",
+      "label": "N",
+      "onset": null,
+      "gross": 3200,
+      "refund": 3200,
+      "net": 0,
+      "count": 1,
+      "merchants": [
+        "西海"
+      ],
+      "conflict": false,
+      "rec": [
+        "渠道：交易号R44 本人 支付成功 32元 商户西海",
+        "渠道：退款号R45 原单R44 本人 退款到账 12元",
+        "渠道：退款号R46 原单R44 本人 退款到账 20元",
+        "渠道：交易号R47 他人 代付 支付成功 32元 商户山岭",
+        "汇总：32元"
+      ],
+      "wrong": [],
+      "models": {
+        "base": {
+          "last": "CLEAR",
+          "first": null,
+          "ok": true
+        },
+        "dev": {
+          "last": "CLEAR",
+          "first": null,
+          "ok": true
+        },
+        "r17": {
+          "last": "CLEAR",
+          "first": null,
+          "ok": true
+        }
+      },
+      "review": false
+    }
+  ]
+}

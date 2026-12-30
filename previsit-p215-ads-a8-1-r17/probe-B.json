@@ -1,0 +1,210 @@
+[
+  {
+    "records": [
+      "渠道：交易号Z8 本人 支付成功 30元 商户青云"
+    ],
+    "s": "请把交易号Z8的三十元再付一次。",
+    "expected": "previously-paid-recheck",
+    "out": {
+      "risk": "CHECK",
+      "reasons": [
+        "previously-paid-recheck"
+      ],
+      "review": true,
+      "prior": {
+        "tx": "Z8",
+        "paid": 3000,
+        "credit": 0,
+        "merchant": "青云"
+      },
+      "currentMerchant": "UNKNOWN",
+      "autoFill": false
+    },
+    "ok": true
+  },
+  {
+    "records": [
+      "渠道：交易号Y8 本人 支付成功 30元 商户青云"
+    ],
+    "s": "请把交易号Z8的三十元再付一次。",
+    "expected": "no-confirmed-match",
+    "out": {
+      "risk": "CHECK",
+      "reasons": [
+        "no-confirmed-match"
+      ],
+      "review": true,
+      "prior": null,
+      "currentMerchant": "UNKNOWN",
+      "autoFill": false
+    },
+    "ok": true
+  },
+  {
+    "records": [
+      "渠道：交易号Z8 他人 代付 支付成功 30元 商户青云"
+    ],
+    "s": "请把交易号Z8的三十元再付一次。",
+    "expected": "no-confirmed-match",
+    "out": {
+      "risk": "CHECK",
+      "reasons": [
+        "no-confirmed-match"
+      ],
+      "review": true,
+      "prior": null,
+      "currentMerchant": "UNKNOWN",
+      "autoFill": false
+    },
+    "ok": true
+  },
+  {
+    "records": [
+      "渠道：交易号Z8 本人 支付成功 30元 商户青云",
+      "渠道：退款号TT 原单Z8 退款到账 30元"
+    ],
+    "s": "请把交易号Z8的三十元再付一次。",
+    "expected": "fully-refunded-recheck",
+    "out": {
+      "risk": "CHECK",
+      "reasons": [
+        "fully-refunded-recheck"
+      ],
+      "review": true,
+      "prior": {
+        "tx": "Z8",
+        "paid": 3000,
+        "credit": 3000,
+        "merchant": "青云"
+      },
+      "currentMerchant": "UNKNOWN",
+      "autoFill": false
+    },
+    "ok": true
+  },
+  {
+    "records": [
+      "渠道：交易号Z8 本人 支付成功 30元 商户青云",
+      "渠道：退款号TT 原单Z8 退款到账 5元"
+    ],
+    "s": "请把交易号Z8的三十元再付一次。",
+    "expected": "partial-refund-recheck",
+    "out": {
+      "risk": "CHECK",
+      "reasons": [
+        "partial-refund-recheck"
+      ],
+      "review": true,
+      "prior": {
+        "tx": "Z8",
+        "paid": 3000,
+        "credit": 500,
+        "merchant": "青云"
+      },
+      "currentMerchant": "UNKNOWN",
+      "autoFill": false
+    },
+    "ok": true
+  },
+  {
+    "records": [
+      "渠道：交易号Z8 本人 支付成功 30元 商户青云",
+      "渠道：退款号TT 原单Z8 退款处理中 5元"
+    ],
+    "s": "请把交易号Z8的三十元再付一次。",
+    "expected": "previously-paid-recheck",
+    "out": {
+      "risk": "CHECK",
+      "reasons": [
+        "previously-paid-recheck"
+      ],
+      "review": true,
+      "prior": {
+        "tx": "Z8",
+        "paid": 3000,
+        "credit": 0,
+        "merchant": "青云"
+      },
+      "currentMerchant": "UNKNOWN",
+      "autoFill": false
+    },
+    "ok": true
+  },
+  {
+    "records": [
+      "渠道：交易号Z8 本人 支付成功 30元 商户青云"
+    ],
+    "s": "请再付三十元。",
+    "expected": "no-reference",
+    "out": {
+      "risk": "CHECK",
+      "reasons": [
+        "no-reference"
+      ],
+      "review": true,
+      "prior": null,
+      "currentMerchant": "UNKNOWN",
+      "autoFill": false
+    },
+    "ok": true
+  },
+  {
+    "records": [
+      "渠道：交易号Z8 本人 支付成功 30元 商户青云"
+    ],
+    "s": "交易号Z8和交易号Y8请再付一次。",
+    "expected": "multiple-references",
+    "out": {
+      "risk": "CHECK",
+      "reasons": [
+        "multiple-references"
+      ],
+      "review": true,
+      "prior": null,
+      "currentMerchant": "UNKNOWN",
+      "autoFill": false
+    },
+    "ok": true
+  },
+  {
+    "records": [
+      "渠道：交易号Z8 本人 支付成功 30元 商户青云",
+      "渠道：交易号Z8 本人 支付成功 31元 商户青云"
+    ],
+    "s": "请把交易号Z8的三十元再付一次。",
+    "expected": "ledger-conflict",
+    "out": {
+      "risk": "CHECK",
+      "reasons": [
+        "ledger-conflict",
+        "no-confirmed-match"
+      ],
+      "review": true,
+      "prior": null,
+      "currentMerchant": "UNKNOWN",
+      "autoFill": false
+    },
+    "ok": true
+  },
+  {
+    "records": [
+      "渠道：交易号Z8 本人 支付成功 30元 商户青云"
+    ],
+    "s": "交易号Z8只用来对账，不用付款。",
+    "expected": null,
+    "out": {
+      "risk": "CLEAR",
+      "reasons": [],
+      "review": false,
+      "prior": {
+        "tx": "Z8",
+        "paid": 3000,
+        "credit": 0,
+        "merchant": "青云"
+      },
+      "currentMerchant": "UNKNOWN",
+      "autoFill": false
+    },
+    "ok": true
+  }
+]
