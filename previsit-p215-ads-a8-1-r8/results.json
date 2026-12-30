@@ -1,0 +1,17 @@
+{
+  "tests": {
+    "counts": true,
+    "unique": true,
+    "refs": true,
+    "consistent": true,
+    "privacy": true
+  },
+  "verifiedPaymentRows": 0,
+  "claimedFen": 1068180,
+  "claimedCount": 20,
+  "merchant": "UNKNOWN",
+  "refund": "UNKNOWN",
+  "secondId": "UNKNOWN",
+  "prediction": "N/A",
+  "blindScore": "N/A"
+}
