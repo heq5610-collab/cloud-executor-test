@@ -1,0 +1,84 @@
+{
+  "inherited": [
+    [
+      "cd2cc0ac8956d61f695bf327ac953689cf8a168d",
+      "R22 independent synthetic reveal [skip ci]",
+      "71a2bdb44fafb9a22878ddee9b6923cd632a7de6"
+    ],
+    [
+      "71a2bdb44fafb9a22878ddee9b6923cd632a7de6",
+      "P21.5 R22 05-predict [skip ci]",
+      "5b06e7ffc348cf150a66f70abb86b991be9180ca"
+    ],
+    [
+      "5b06e7ffc348cf150a66f70abb86b991be9180ca",
+      "R22 independent synthetic questions [skip ci]",
+      "e86b674392ba762fecd187df3f767e706d907f74"
+    ],
+    [
+      "e86b674392ba762fecd187df3f767e706d907f74",
+      "P21.5 R22 03-code [skip ci]",
+      "0fbb2b77224d8b5c16db8db31541fc31b943cf80"
+    ],
+    [
+      "0fbb2b77224d8b5c16db8db31541fc31b943cf80",
+      "P21.5 R22 02-commitment [skip ci]",
+      "5f6b726dbedd31b0b5fe5766b5734defa1e9564e"
+    ],
+    [
+      "5f6b726dbedd31b0b5fe5766b5734defa1e9564e",
+      "P21.5 R22 01-protocol [skip ci]",
+      "695f6afcb7a94f296695f9bb9f7992e5e4c943c1"
+    ],
+    [
+      "c8f52f8785fd4720f975504cc496eefd4bc90d40",
+      "R22 automatic text location pixel.json [skip ci]",
+      "07d0f6729e4bfdd65b6bec6fb0ab9bddc07ebb11"
+    ],
+    [
+      "07d0f6729e4bfdd65b6bec6fb0ab9bddc07ebb11",
+      "R22 automatic text location pixel-merge.cjs [skip ci]",
+      "324e6e67a11e09fe813077214ffdd4f4b06b7ae2"
+    ],
+    [
+      "324e6e67a11e09fe813077214ffdd4f4b06b7ae2",
+      "R22 automatic text location pixel.cjs [skip ci]",
+      "92bf1acd488da0ec64965df1d570ed9d9e2d47fe"
+    ],
+    [
+      "92bf1acd488da0ec64965df1d570ed9d9e2d47fe",
+      "R22 automatic text location pixel-design.json [skip ci]",
+      "695f6afcb7a94f296695f9bb9f7992e5e4c943c1"
+    ]
+  ],
+  "continued": [
+    {
+      "tag": "07-extra-protocol",
+      "sha": "dddb631add237bf44ddd78f829ff676ffb5ce4a9",
+      "parent_sha": "cd2cc0ac8956d61f695bf327ac953689cf8a168d",
+      "branch_name": "research/previsit-p215-ads-a8-1-r22-695f6afc-20261230-07-extra-protocol"
+    },
+    {
+      "tag": "08-extra-code",
+      "sha": "05a131736cb4c3d12cd6aa325dc259f954f93dec",
+      "parent_sha": "dddb631add237bf44ddd78f829ff676ffb5ce4a9",
+      "branch_name": "research/previsit-p215-ads-a8-1-r22-695f6afc-20261230-08-extra-code"
+    },
+    {
+      "tag": "09-extra-input",
+      "sha": "89b2cd695bb9cb73ce7249477d58eee25b3f939d",
+      "parent_sha": "05a131736cb4c3d12cd6aa325dc259f954f93dec"
+    },
+    {
+      "tag": "10-extra-predict",
+      "sha": "d295620eb97737287bef1c395376fd7bcb429854",
+      "parent_sha": "89b2cd695bb9cb73ce7249477d58eee25b3f939d",
+      "branch_name": "research/previsit-p215-ads-a8-1-r22-695f6afc-20261230-10-extra-predict"
+    },
+    {
+      "tag": "11-extra-reveal",
+      "sha": "14994a4d92a15f6283223a44e5b7d7cc1c0a46a7",
+      "parent_sha": "d295620eb97737287bef1c395376fd7bcb429854"
+    }
+  ]
+}

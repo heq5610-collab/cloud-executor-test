@@ -1,0 +1,534 @@
+{
+  "main": {
+    "counts": {
+      "all": {
+        "P": 18,
+        "N": 18,
+        "FN": 5,
+        "FP": 0,
+        "level": 29,
+        "pressure": 32,
+        "joint": 28,
+        "abstain": 4
+      },
+      "first": {
+        "P": 12,
+        "N": 12,
+        "FN": 2,
+        "FP": 0,
+        "level": 20,
+        "pressure": 20,
+        "joint": 19,
+        "abstain": 4
+      },
+      "known": {
+        "P": 15,
+        "N": 15,
+        "FN": 4,
+        "FP": 0,
+        "level": 25,
+        "pressure": 28,
+        "joint": 25,
+        "abstain": 0
+      },
+      "next": {
+        "P": 6,
+        "N": 6,
+        "FN": 3,
+        "FP": 0,
+        "level": 9,
+        "pressure": 12,
+        "joint": 9,
+        "abstain": 0
+      },
+      "uncertain": {
+        "P": 3,
+        "N": 3,
+        "FN": 1,
+        "FP": 0,
+        "level": 4,
+        "pressure": 4,
+        "joint": 3,
+        "abstain": 4
+      }
+    },
+    "strict": 12,
+    "pausePairs": 13,
+    "errors": [
+      {
+        "id": "q2domxfk",
+        "pair": "P1",
+        "expected": [
+          2,
+          null
+        ],
+        "predicted": [
+          2,
+          false
+        ]
+      },
+      {
+        "id": "wuyi4gsr",
+        "pair": "P13",
+        "expected": [
+          2,
+          false
+        ],
+        "predicted": [
+          0,
+          false
+        ]
+      },
+      {
+        "id": "bes2igvk",
+        "pair": "P15",
+        "expected": [
+          2,
+          false
+        ],
+        "predicted": [
+          0,
+          false
+        ]
+      },
+      {
+        "id": "crr3nepo",
+        "pair": "P5",
+        "expected": [
+          1,
+          true
+        ],
+        "predicted": [
+          0,
+          false
+        ]
+      },
+      {
+        "id": "j1233pvn",
+        "pair": "P5",
+        "expected": [
+          2,
+          true
+        ],
+        "predicted": [
+          0,
+          false
+        ]
+      },
+      {
+        "id": "sl5q8pkd",
+        "pair": "P2",
+        "expected": [
+          2,
+          null
+        ],
+        "predicted": [
+          1,
+          null
+        ]
+      },
+      {
+        "id": "zp5r66mp",
+        "pair": "P14",
+        "expected": [
+          2,
+          false
+        ],
+        "predicted": [
+          0,
+          false
+        ]
+      },
+      {
+        "id": "jzzr2d2i",
+        "pair": "P1",
+        "expected": [
+          1,
+          null
+        ],
+        "predicted": [
+          0,
+          false
+        ]
+      }
+    ]
+  },
+  "legacy": {
+    "counts": {
+      "all": {
+        "P": 18,
+        "N": 18,
+        "FN": 2,
+        "FP": 0,
+        "level": null,
+        "pressure": 30,
+        "joint": null,
+        "abstain": 2
+      },
+      "first": {
+        "P": 12,
+        "N": 12,
+        "FN": 1,
+        "FP": 0,
+        "level": null,
+        "pressure": 18,
+        "joint": null,
+        "abstain": 2
+      },
+      "known": {
+        "P": 15,
+        "N": 15,
+        "FN": 2,
+        "FP": 0,
+        "level": null,
+        "pressure": 28,
+        "joint": null,
+        "abstain": 0
+      },
+      "next": {
+        "P": 6,
+        "N": 6,
+        "FN": 1,
+        "FP": 0,
+        "level": null,
+        "pressure": 12,
+        "joint": null,
+        "abstain": 0
+      },
+      "uncertain": {
+        "P": 3,
+        "N": 3,
+        "FN": 0,
+        "FP": 0,
+        "level": null,
+        "pressure": 2,
+        "joint": null,
+        "abstain": 2
+      }
+    },
+    "strict": null,
+    "pausePairs": 16,
+    "errors": [
+      {
+        "id": "5ifoyp9m",
+        "pair": "P7",
+        "expected": [
+          2,
+          false
+        ],
+        "predicted": [
+          0,
+          false
+        ]
+      },
+      {
+        "id": "q2domxfk",
+        "pair": "P1",
+        "expected": [
+          2,
+          null
+        ],
+        "predicted": [
+          2,
+          false
+        ]
+      },
+      {
+        "id": "bes2igvk",
+        "pair": "P15",
+        "expected": [
+          2,
+          false
+        ],
+        "predicted": [
+          0,
+          false
+        ]
+      },
+      {
+        "id": "crr3nepo",
+        "pair": "P5",
+        "expected": [
+          1,
+          true
+        ],
+        "predicted": [
+          0,
+          false
+        ]
+      },
+      {
+        "id": "j1233pvn",
+        "pair": "P5",
+        "expected": [
+          2,
+          true
+        ],
+        "predicted": [
+          2,
+          false
+        ]
+      },
+      {
+        "id": "sl5q8pkd",
+        "pair": "P2",
+        "expected": [
+          2,
+          null
+        ],
+        "predicted": [
+          2,
+          false
+        ]
+      },
+      {
+        "id": "iq68pk3u",
+        "pair": "P2",
+        "expected": [
+          1,
+          null
+        ],
+        "predicted": [
+          0,
+          false
+        ]
+      },
+      {
+        "id": "jzzr2d2i",
+        "pair": "P1",
+        "expected": [
+          1,
+          null
+        ],
+        "predicted": [
+          0,
+          false
+        ]
+      }
+    ]
+  },
+  "legacyDev": {
+    "counts": {
+      "all": {
+        "P": 18,
+        "N": 18,
+        "FN": 2,
+        "FP": 0,
+        "level": null,
+        "pressure": 31,
+        "joint": null,
+        "abstain": 5
+      },
+      "first": {
+        "P": 12,
+        "N": 12,
+        "FN": 1,
+        "FP": 0,
+        "level": null,
+        "pressure": 19,
+        "joint": null,
+        "abstain": 5
+      },
+      "known": {
+        "P": 15,
+        "N": 15,
+        "FN": 2,
+        "FP": 0,
+        "level": null,
+        "pressure": 27,
+        "joint": null,
+        "abstain": 1
+      },
+      "next": {
+        "P": 6,
+        "N": 6,
+        "FN": 1,
+        "FP": 0,
+        "level": null,
+        "pressure": 12,
+        "joint": null,
+        "abstain": 0
+      },
+      "uncertain": {
+        "P": 3,
+        "N": 3,
+        "FN": 0,
+        "FP": 0,
+        "level": null,
+        "pressure": 4,
+        "joint": null,
+        "abstain": 4
+      }
+    },
+    "strict": null,
+    "pausePairs": 16,
+    "errors": [
+      {
+        "id": "5ifoyp9m",
+        "pair": "P7",
+        "expected": [
+          2,
+          false
+        ],
+        "predicted": [
+          0,
+          null
+        ]
+      },
+      {
+        "id": "q2domxfk",
+        "pair": "P1",
+        "expected": [
+          2,
+          null
+        ],
+        "predicted": [
+          2,
+          false
+        ]
+      },
+      {
+        "id": "bes2igvk",
+        "pair": "P15",
+        "expected": [
+          2,
+          false
+        ],
+        "predicted": [
+          0,
+          false
+        ]
+      },
+      {
+        "id": "crr3nepo",
+        "pair": "P5",
+        "expected": [
+          1,
+          true
+        ],
+        "predicted": [
+          0,
+          false
+        ]
+      },
+      {
+        "id": "j1233pvn",
+        "pair": "P5",
+        "expected": [
+          2,
+          true
+        ],
+        "predicted": [
+          2,
+          false
+        ]
+      },
+      {
+        "id": "jzzr2d2i",
+        "pair": "P1",
+        "expected": [
+          1,
+          null
+        ],
+        "predicted": [
+          0,
+          false
+        ]
+      }
+    ]
+  },
+  "extra": {
+    "groups": {
+      "all": {
+        "P": 12,
+        "N": 12,
+        "FN": 1,
+        "FP": 1,
+        "m": 20,
+        "joint": 19
+      },
+      "pre": {
+        "P": 8,
+        "N": 8,
+        "FN": 1,
+        "FP": 1,
+        "m": 12,
+        "joint": 11
+      },
+      "post": {
+        "P": 4,
+        "N": 4,
+        "FN": 0,
+        "FP": 0,
+        "m": 8,
+        "joint": 8
+      }
+    },
+    "matrix": {
+      "NN": 14,
+      "UU": 2,
+      "UN": 2,
+      "YY": 4,
+      "NY": 1,
+      "YN": 1
+    },
+    "strict": 8,
+    "errors": [
+      {
+        "id": "nigv",
+        "truth": [
+          1,
+          "U"
+        ],
+        "got": [
+          1,
+          "N"
+        ]
+      },
+      {
+        "id": "laap",
+        "truth": [
+          1,
+          "N"
+        ],
+        "got": [
+          0,
+          "N"
+        ]
+      },
+      {
+        "id": "pecc",
+        "truth": [
+          0,
+          "U"
+        ],
+        "got": [
+          0,
+          "N"
+        ]
+      },
+      {
+        "id": "qai9",
+        "truth": [
+          0,
+          "N"
+        ],
+        "got": [
+          1,
+          "Y"
+        ]
+      },
+      {
+        "id": "zdfy",
+        "truth": [
+          1,
+          "Y"
+        ],
+        "got": [
+          1,
+          "N"
+        ]
+      }
+    ]
+  }
+}

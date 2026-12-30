@@ -1,0 +1,57 @@
+{
+  "independent": "Separate read-only recalculation by ID, primary and supplement. Counts agree.",
+  "mainLevel": [
+    [
+      9,
+      0,
+      0
+    ],
+    [
+      2,
+      7,
+      0
+    ],
+    [
+      4,
+      1,
+      13
+    ]
+  ],
+  "mainPressureYNUnknown": [
+    [
+      4,
+      2,
+      0
+    ],
+    [
+      0,
+      24,
+      0
+    ],
+    [
+      0,
+      2,
+      4
+    ]
+  ],
+  "extraYNUnknown": [
+    [
+      4,
+      1,
+      0
+    ],
+    [
+      1,
+      14,
+      0
+    ],
+    [
+      0,
+      2,
+      2
+    ]
+  ],
+  "uniqueDialogues": 60,
+  "main": "Inherit frozen forecasts. Recomputed scores only. No proof of author isolation beyond commit order and hash correspondence.",
+  "extra": "Blind synthetic holdout. Separate code and target. Not a deployment test. Post-reveal fixes do not replace predictions."
+}
