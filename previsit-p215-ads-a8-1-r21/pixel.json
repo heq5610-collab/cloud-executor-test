@@ -1,0 +1,389 @@
+{
+  "design": "f128a78da968b67d16008cb1b655a3d7d4a32b7c",
+  "code": "618ef1b09cb018218c9b2503db6231a93d07edca",
+  "scope": "Manual word localization with image_query fullsize renderings; labels visible during ROI selection. No automated text detection, no blind claim. 7 new illustrations with 2 template sources and 5 disjoint sources, plus 2 R20 controls. The two held-out payment illustrations may reuse Alipay layouts. First two sources and remaining five are disjoint by image URL only. Threshold revision below is post hoc regression.",
+  "summary": {
+    "template": "2/2 self matches excluded",
+    "same": "2 target hits, 1 false refund success on 退款状态, 1 expected reject on 申请退款",
+    "hold": "7 words across 5 images. Payment 1/2 and refund success 1/1. 4 non-targets rejected, 5 total abstentions incl one payment miss. Refund-related text→payment 0/4. Exact routing including expected rejection 6/7. Not 6 recognized words.",
+    "prior": "2/2 rejected as expected including refund details. Does not establish actual refund."
+  },
+  "rows": [
+    {
+      "prediction": "支付成功",
+      "scores": [
+        {
+          "label": "支付成功",
+          "halves": [
+            1.0000000000000002,
+            0.9999999999999997
+          ],
+          "mean": 1
+        },
+        {
+          "label": "退款成功",
+          "halves": [
+            0.5245090038731237,
+            0.7577321697190759
+          ],
+          "mean": 0.6411205867960998
+        }
+      ],
+      "id": 1,
+      "group": "template",
+      "visible": "支付成功",
+      "postHocMean072": "支付成功"
+    },
+    {
+      "prediction": "退款成功",
+      "scores": [
+        {
+          "label": "退款成功",
+          "halves": [
+            1.0000000000000016,
+            0.9999999999999989
+          ],
+          "mean": 1.0000000000000002
+        },
+        {
+          "label": "支付成功",
+          "halves": [
+            0.5245090038731237,
+            0.7577321697190759
+          ],
+          "mean": 0.6411205867960998
+        }
+      ],
+      "id": 2,
+      "group": "template",
+      "visible": "退款成功",
+      "postHocMean072": "退款成功"
+    },
+    {
+      "prediction": "支付成功",
+      "scores": [
+        {
+          "label": "支付成功",
+          "halves": [
+            0.9916527139085398,
+            0.9881413339940689
+          ],
+          "mean": 0.9898970239513043
+        },
+        {
+          "label": "退款成功",
+          "halves": [
+            0.526412945807638,
+            0.7805743294516756
+          ],
+          "mean": 0.6534936376296567
+        }
+      ],
+      "id": 3,
+      "group": "same",
+      "visible": "支付成功",
+      "postHocMean072": "支付成功"
+    },
+    {
+      "prediction": "支付成功",
+      "scores": [
+        {
+          "label": "支付成功",
+          "halves": [
+            0.991561441807063,
+            0.9885924581843558
+          ],
+          "mean": 0.9900769499957094
+        },
+        {
+          "label": "退款成功",
+          "halves": [
+            0.5313886101997243,
+            0.7867467870701822
+          ],
+          "mean": 0.6590676986349533
+        }
+      ],
+      "id": 4,
+      "group": "same",
+      "visible": "支付成功",
+      "postHocMean072": "支付成功"
+    },
+    {
+      "prediction": "退款成功",
+      "scores": [
+        {
+          "label": "退款成功",
+          "halves": [
+            0.787636595372949,
+            0.4647230340028256
+          ],
+          "mean": 0.6261798146878873
+        },
+        {
+          "label": "支付成功",
+          "halves": [
+            0.4713166009042679,
+            0.4777872968296327
+          ],
+          "mean": 0.4745519488669503
+        }
+      ],
+      "id": 5,
+      "group": "same",
+      "visible": "退款状态",
+      "postHocMean072": "UNKNOWN"
+    },
+    {
+      "prediction": "UNKNOWN",
+      "scores": [
+        {
+          "label": "支付成功",
+          "halves": [
+            0.5107064646374974,
+            0.6262680280138161
+          ],
+          "mean": 0.5684872463256567
+        },
+        {
+          "label": "退款成功",
+          "halves": [
+            0.49899641309115705,
+            0.5020853308128486
+          ],
+          "mean": 0.5005408719520028
+        }
+      ],
+      "id": 6,
+      "group": "same",
+      "visible": "申请退款",
+      "postHocMean072": "UNKNOWN"
+    },
+    {
+      "prediction": "支付成功",
+      "scores": [
+        {
+          "label": "支付成功",
+          "halves": [
+            0.8830993167668997,
+            0.805291928288212
+          ],
+          "mean": 0.8441956225275558
+        },
+        {
+          "label": "退款成功",
+          "halves": [
+            0.609065776774639,
+            0.8094683168135097
+          ],
+          "mean": 0.7092670467940744
+        }
+      ],
+      "id": 7,
+      "group": "hold",
+      "visible": "支付成功",
+      "postHocMean072": "支付成功"
+    },
+    {
+      "prediction": "UNKNOWN",
+      "scores": [
+        {
+          "label": "支付成功",
+          "halves": [
+            0.7795924136367967,
+            0.5797817677746656
+          ],
+          "mean": 0.6796870907057311
+        },
+        {
+          "label": "退款成功",
+          "halves": [
+            0.5605253999155496,
+            0.6820289424274996
+          ],
+          "mean": 0.6212771711715246
+        }
+      ],
+      "id": 8,
+      "group": "hold",
+      "visible": "支付成功",
+      "postHocMean072": "UNKNOWN"
+    },
+    {
+      "prediction": "退款成功",
+      "scores": [
+        {
+          "label": "退款成功",
+          "halves": [
+            0.8246785726086159,
+            0.8096041878848645
+          ],
+          "mean": 0.8171413802467402
+        },
+        {
+          "label": "支付成功",
+          "halves": [
+            0.5551275466510862,
+            0.7264136934581794
+          ],
+          "mean": 0.6407706200546328
+        }
+      ],
+      "id": 9,
+      "group": "hold",
+      "visible": "退款成功",
+      "postHocMean072": "退款成功"
+    },
+    {
+      "prediction": "UNKNOWN",
+      "scores": [
+        {
+          "label": "退款成功",
+          "halves": [
+            0.6434843639453371,
+            0.3834402301378121
+          ],
+          "mean": 0.5134622970415746
+        },
+        {
+          "label": "支付成功",
+          "halves": [
+            0.42171715422639944,
+            0.46037210936811845
+          ],
+          "mean": 0.44104463179725895
+        }
+      ],
+      "id": 10,
+      "group": "hold",
+      "visible": "付款金额",
+      "postHocMean072": "UNKNOWN"
+    },
+    {
+      "prediction": "UNKNOWN",
+      "scores": [
+        {
+          "label": "退款成功",
+          "halves": [
+            0.8553661013632967,
+            0.4196445778401057
+          ],
+          "mean": 0.6375053396017012
+        },
+        {
+          "label": "支付成功",
+          "halves": [
+            0.6120937106238221,
+            0.4743004552419303
+          ],
+          "mean": 0.5431970829328763
+        }
+      ],
+      "id": 11,
+      "group": "hold",
+      "visible": "退款金额",
+      "postHocMean072": "UNKNOWN"
+    },
+    {
+      "prediction": "UNKNOWN",
+      "scores": [
+        {
+          "label": "退款成功",
+          "halves": [
+            0.8207698909324113,
+            0.3698950346982415
+          ],
+          "mean": 0.5953324628153264
+        },
+        {
+          "label": "支付成功",
+          "halves": [
+            0.5501248850624063,
+            0.45004920574882107
+          ],
+          "mean": 0.5000870454056137
+        }
+      ],
+      "id": 12,
+      "group": "hold",
+      "visible": "退款到账",
+      "postHocMean072": "UNKNOWN"
+    },
+    {
+      "prediction": "UNKNOWN",
+      "scores": [
+        {
+          "label": "支付成功",
+          "halves": [
+            0.4309967243687798,
+            0.46932444997659606
+          ],
+          "mean": 0.4501605871726879
+        },
+        {
+          "label": "退款成功",
+          "halves": [
+            0.3903832727482933,
+            0.4922046120859083
+          ],
+          "mean": 0.44129394241710085
+        }
+      ],
+      "id": 13,
+      "group": "prior",
+      "visible": "退款详情",
+      "postHocMean072": "UNKNOWN"
+    },
+    {
+      "prediction": "UNKNOWN",
+      "scores": [
+        {
+          "label": "支付成功",
+          "halves": [
+            0.3062427179817901,
+            0.24636364256515092
+          ],
+          "mean": 0.2763031802734705
+        },
+        {
+          "label": "退款成功",
+          "halves": [
+            0.28250889678835867,
+            0.21285806719871347
+          ],
+          "mean": 0.24768348199353607
+        }
+      ],
+      "id": 14,
+      "group": "prior",
+      "visible": "确认付款",
+      "postHocMean072": "UNKNOWN"
+    },
+    {
+      "prediction": "UNKNOWN",
+      "scores": [
+        {
+          "label": "退款成功",
+          "halves": [
+            0.437800136616683,
+            0.40611508396586365
+          ],
+          "mean": 0.4219576102912733
+        },
+        {
+          "label": "支付成功",
+          "halves": [
+            0.2994030537987811,
+            0.451971776327105
+          ],
+          "mean": 0.37568741506294306
+        }
+      ],
+      "id": 15,
+      "group": "hold",
+      "visible": "退款",
+      "postHocMean072": "UNKNOWN"
+    }
+  ],
+  "correction": "Same data regression adding winner mean >= 0.72 suppresses 退款状态 false refund success, no other predictions change. Does not resolve the small payment text. No safe basis to confirm transactions."
+}

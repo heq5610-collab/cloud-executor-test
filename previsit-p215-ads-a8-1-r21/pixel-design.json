@@ -1,0 +1,210 @@
+{
+  "base": "29f915a018fd2ff7f442c2d16e5fd86ecbde1825",
+  "scope": "Development only. Manual boxes, visible four-character words, not page classification, no money inference. Two templates, same-source reruns, cross-source held-out patches with labels seen during selection (not blind), separate old R20 stress controls. No icons. No claim of actual refund. One two-character refund heading is an out-of-vocabulary control. 退款到账 is the first four characters of a notification.",
+  "decision": "Foreground-vs-border absolute luma contrast. 48x12 normalized grid, Pearson correlation by half. Pick strongest mean only if mean >= .42, each half >= .28 and lead >= .10. Otherwise UNKNOWN. Outside classes expect rejection.",
+  "sources": [
+    {
+      "page": "https://opendocs.alipay.com/b/03iesq",
+      "image": "https://cdn.nlark.com/yuque/0/2022/png/12857429/1667890893551-b6b12611-a951-4ffe-aa86-4d333a354742.png"
+    },
+    {
+      "page": "https://pay.wechatpay.cn/doc/v3/partner/4013080632",
+      "image": "https://gtimg.wechatpay.cn/resource/xres/mmpaydoc/static/img/5ba2384535de2c99940329bb41c89667.png"
+    },
+    {
+      "page": "https://opendocs.alipay.com/p/062t5a",
+      "image": "https://cdn.nlark.com/yuque/0/2022/png/233338/1670224949906-7eb71103-94ab-48b5-9b6e-67ca9b7fc96f.png"
+    },
+    {
+      "page": "https://opendocs.alipay.com/p/04aw9c",
+      "image": "https://cdn.nlark.com/yuque/0/2022/png/179989/1660891505765-0ab8e530-d8ce-4b42-8a5c-fbfc447c11b5.png"
+    },
+    {
+      "page": "https://blog.aibaocloud.com/article/267.html",
+      "image": "https://blog.aibaocloud.com/attachment/20230131/95c84aff64f540919fd8a72e606b70ef.png"
+    },
+    {
+      "page": "https://bbs.youzan.com/thread-694858-1-1.html",
+      "image": "https://bbs-img.yzcdn.cn/forum/202404/16/154231eyz6fdns116h6anu.jpg"
+    },
+    {
+      "page": "https://shouyou.3dmgame.com/gl/281660.html",
+      "image": "https://syimg.3dmgame.com/uploadimg/xiaz/2021/0518/1621323446586.jpg"
+    },
+    {
+      "image": "https://tfsimg.alipay.com/images/kbmng/T19FReXnJAXXXXXXXX",
+      "page": "https://cschannel.alipay.com/mobile/helpDetail.htm?help_id=255026&keyword=%EF%BF%BD%EF%BF%BD%EF%BF%BD%EF%BF%BD%EF%BF%BD%EF%BF%BD%EF%BF%BD%EF%BF%BD%EF%BF%BD%EF%BF%BD%EF%BF%BD%EF%BF%BD"
+    },
+    {
+      "image": "https://cdn.nlark.com/yuque/0/2022/png/179989/1670205793965-8ee75812-1d7f-4155-bad7-8a8685badc9b.png",
+      "page": "https://open.alipay.com/api/detail?abilityCode=SM010000000000001000"
+    }
+  ],
+  "rows": [
+    [
+      0,
+      [
+        195,
+        117,
+        276,
+        141
+      ],
+      "支付成功",
+      "template"
+    ],
+    [
+      1,
+      [
+        1029,
+        975,
+        1117,
+        1003
+      ],
+      "退款成功",
+      "template"
+    ],
+    [
+      0,
+      [
+        726,
+        117,
+        807,
+        141
+      ],
+      "支付成功",
+      "same"
+    ],
+    [
+      0,
+      [
+        1260,
+        117,
+        1341,
+        141
+      ],
+      "支付成功",
+      "same"
+    ],
+    [
+      1,
+      [
+        1028,
+        820,
+        1118,
+        849
+      ],
+      "退款状态",
+      "same"
+    ],
+    [
+      1,
+      [
+        579,
+        115,
+        669,
+        144
+      ],
+      "申请退款",
+      "same"
+    ],
+    [
+      2,
+      [
+        213,
+        78,
+        292,
+        103
+      ],
+      "支付成功",
+      "hold"
+    ],
+    [
+      3,
+      [
+        489,
+        86,
+        547,
+        102
+      ],
+      "支付成功",
+      "hold"
+    ],
+    [
+      4,
+      [
+        190,
+        220,
+        260,
+        241
+      ],
+      "退款成功",
+      "hold"
+    ],
+    [
+      5,
+      [
+        224,
+        195,
+        314,
+        222
+      ],
+      "付款金额",
+      "hold"
+    ],
+    [
+      5,
+      [
+        224,
+        649,
+        314,
+        676
+      ],
+      "退款金额",
+      "hold"
+    ],
+    [
+      5,
+      [
+        50,
+        588,
+        149,
+        617
+      ],
+      "退款到账",
+      "hold"
+    ],
+    [
+      7,
+      [
+        0,
+        14,
+        74,
+        40
+      ],
+      "退款详情",
+      "prior"
+    ],
+    [
+      8,
+      [
+        540,
+        694,
+        606,
+        716
+      ],
+      "确认付款",
+      "prior"
+    ],
+    [
+      6,
+      [
+        188,
+        14,
+        229,
+        36
+      ],
+      "退款",
+      "hold"
+    ]
+  ]
+}

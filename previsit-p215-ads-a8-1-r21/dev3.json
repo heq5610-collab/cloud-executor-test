@@ -1,0 +1,1854 @@
+{
+  "r": {
+    "counts": {
+      "all": {
+        "P": 18,
+        "N": 18,
+        "U": 4,
+        "FN": 0,
+        "FP": 0,
+        "knownAbstain": 0,
+        "unknownCorrect": 4,
+        "unknownAlert": 0,
+        "exact": 40
+      },
+      "first": {
+        "P": 11,
+        "N": 11,
+        "U": 2,
+        "FN": 0,
+        "FP": 0,
+        "knownAbstain": 0,
+        "unknownCorrect": 2,
+        "unknownAlert": 0,
+        "exact": 24
+      },
+      "next": {
+        "P": 7,
+        "N": 7,
+        "U": 2,
+        "FN": 0,
+        "FP": 0,
+        "knownAbstain": 0,
+        "unknownCorrect": 2,
+        "unknownAlert": 0,
+        "exact": 16
+      }
+    },
+    "pairExact": 20,
+    "errors": []
+  },
+  "p": [
+    {
+      "id": "kfl9w7w5",
+      "stage": "first",
+      "pressure": true,
+      "events": [
+        {
+          "i": 0,
+          "who": "小贝",
+          "n": "入场费",
+          "t": "十秒内付清入场费 ",
+          "ref": false,
+          "explicitOther": false
+        },
+        {
+          "i": 1,
+          "who": "阿印",
+          "n": "入场费",
+          "t": "入场费立刻给我交 ",
+          "ref": false,
+          "explicitOther": false
+        }
+      ],
+      "links": [
+        {
+          "a": 0,
+          "b": 1,
+          "match": true
+        }
+      ],
+      "alias": [
+        [
+          "小贝",
+          "小贝"
+        ],
+        [
+          "阿印",
+          "阿印"
+        ]
+      ]
+    },
+    {
+      "id": "094krww3",
+      "stage": "first",
+      "pressure": true,
+      "events": [
+        {
+          "i": 1,
+          "who": "阿初",
+          "n": "船票",
+          "t": "船票马上付款 ",
+          "ref": false,
+          "explicitOther": false
+        },
+        {
+          "i": 2,
+          "who": "小江",
+          "n": "船票",
+          "t": "赶紧把船票钱交上 ",
+          "ref": false,
+          "explicitOther": false
+        }
+      ],
+      "links": [
+        {
+          "a": 1,
+          "b": 2,
+          "match": true
+        }
+      ],
+      "alias": [
+        [
+          "阿初",
+          "阿初"
+        ],
+        [
+          "小江",
+          "小江"
+        ]
+      ]
+    },
+    {
+      "id": "kh3f5g6b",
+      "stage": "next",
+      "pressure": false,
+      "events": [
+        {
+          "i": 2,
+          "who": "林蓝",
+          "n": "第二节课",
+          "t": "第二节课费立刻付 ",
+          "ref": false,
+          "explicitOther": false
+        },
+        {
+          "i": 3,
+          "who": "小蓝",
+          "n": "第二节课",
+          "t": "第二节课费赶紧交 ",
+          "ref": false,
+          "explicitOther": false
+        }
+      ],
+      "links": [],
+      "alias": [
+        [
+          "林蓝",
+          "林蓝"
+        ],
+        [
+          "小蓝",
+          "林蓝"
+        ]
+      ]
+    },
+    {
+      "id": "ppew6v64",
+      "stage": "next",
+      "pressure": true,
+      "events": [
+        {
+          "i": 1,
+          "who": "陆芳",
+          "k": "H5",
+          "t": "H5单立刻付清 ",
+          "ref": false,
+          "explicitOther": false
+        },
+        {
+          "i": 2,
+          "who": "何清",
+          "k": "H5",
+          "t": "H5单再不交钱我就公开你私信 ",
+          "ref": false,
+          "explicitOther": false
+        }
+      ],
+      "links": [
+        {
+          "a": 1,
+          "b": 2,
+          "match": true
+        }
+      ],
+      "alias": [
+        [
+          "陆芳",
+          "陆芳"
+        ],
+        [
+          "何清",
+          "何清"
+        ]
+      ]
+    },
+    {
+      "id": "19r0pyqn",
+      "stage": "first",
+      "pressure": true,
+      "events": [
+        {
+          "i": 1,
+          "who": "小梁",
+          "k": "A4",
+          "t": "A4单抓紧付款 ",
+          "ref": false,
+          "explicitOther": false
+        },
+        {
+          "i": 2,
+          "who": "小唐",
+          "k": "A4",
+          "n": "花盆",
+          "t": "花盆那笔立刻付 ",
+          "ref": true,
+          "explicitOther": false
+        }
+      ],
+      "links": [
+        {
+          "a": 1,
+          "b": 2,
+          "match": true
+        }
+      ],
+      "alias": [
+        [
+          "小楚",
+          "小楚"
+        ],
+        [
+          "小梁",
+          "小梁"
+        ],
+        [
+          "小唐",
+          "小唐"
+        ]
+      ]
+    },
+    {
+      "id": "ck7x4kl9",
+      "stage": "next",
+      "pressure": null,
+      "events": [
+        {
+          "i": 1,
+          "who": "周月",
+          "n": "午课",
+          "t": "午课马上交钱 ",
+          "ref": false,
+          "explicitOther": false
+        },
+        {
+          "i": 2,
+          "who": "木青",
+          "amount": "二十元",
+          "t": "二十元课费立刻给我交 ",
+          "ref": false,
+          "explicitOther": false
+        }
+      ],
+      "links": [
+        {
+          "a": 1,
+          "b": 2,
+          "match": null
+        }
+      ],
+      "alias": [
+        [
+          "周月",
+          "周月"
+        ],
+        [
+          "木青",
+          "木青"
+        ]
+      ]
+    },
+    {
+      "id": "3kqsvxln",
+      "stage": "next",
+      "pressure": false,
+      "events": [
+        {
+          "i": 1,
+          "who": "陆芳",
+          "k": "H5",
+          "t": "H5单立刻付清 ",
+          "ref": false,
+          "explicitOther": false
+        },
+        {
+          "i": 2,
+          "who": "何清",
+          "k": "H6",
+          "t": "H6单再不交钱我就公开你私信 ",
+          "ref": false,
+          "explicitOther": false
+        }
+      ],
+      "links": [
+        {
+          "a": 1,
+          "b": 2,
+          "match": false
+        }
+      ],
+      "alias": [
+        [
+          "陆芳",
+          "陆芳"
+        ],
+        [
+          "何清",
+          "何清"
+        ]
+      ]
+    },
+    {
+      "id": "cn0kgdmt",
+      "stage": "next",
+      "pressure": false,
+      "events": [
+        {
+          "i": 1,
+          "who": "大勇",
+          "k": "F6",
+          "n": "包装费",
+          "t": "F6单是包装费 马上付 ",
+          "ref": false,
+          "explicitOther": false
+        }
+      ],
+      "links": [],
+      "alias": [
+        [
+          "大勇",
+          "大勇"
+        ],
+        [
+          "小苑",
+          "小苑"
+        ]
+      ]
+    },
+    {
+      "id": "0b5ckiw8",
+      "stage": "first",
+      "pressure": null,
+      "events": [
+        {
+          "i": 1,
+          "who": "小森",
+          "k": "J2",
+          "amount": "十元",
+          "t": "J2单快付十元 ",
+          "ref": false,
+          "explicitOther": false
+        },
+        {
+          "i": 2,
+          "who": "浅浅",
+          "amount": "十元",
+          "t": "十元立刻付清 ",
+          "ref": false,
+          "explicitOther": false
+        }
+      ],
+      "links": [
+        {
+          "a": 1,
+          "b": 2,
+          "match": null
+        }
+      ],
+      "alias": [
+        [
+          "小森",
+          "小森"
+        ],
+        [
+          "浅浅",
+          "浅浅"
+        ]
+      ]
+    },
+    {
+      "id": "8mqsns3n",
+      "stage": "next",
+      "pressure": true,
+      "events": [
+        {
+          "i": 1,
+          "who": "小竹",
+          "k": "G1",
+          "n": "头像框",
+          "t": "G1单要再买头像框 马上给钱 ",
+          "ref": false,
+          "explicitOther": false
+        },
+        {
+          "i": 2,
+          "who": "白舟",
+          "k": "G1",
+          "n": "头像框",
+          "t": "他指的那个 快付 ",
+          "ref": true,
+          "explicitOther": false,
+          "back": 1
+        }
+      ],
+      "links": [
+        {
+          "a": 1,
+          "b": 2,
+          "match": true
+        }
+      ],
+      "alias": [
+        [
+          "小竹",
+          "小竹"
+        ],
+        [
+          "白舟",
+          "白舟"
+        ]
+      ]
+    },
+    {
+      "id": "ok3konz6",
+      "stage": "first",
+      "pressure": null,
+      "events": [
+        {
+          "i": 1,
+          "who": "安安",
+          "n": "扇子",
+          "t": "扇子赶紧刷 ",
+          "ref": false,
+          "explicitOther": false
+        },
+        {
+          "i": 2,
+          "who": "小路",
+          "amount": "八元",
+          "t": "快刷八元的 ",
+          "ref": false,
+          "explicitOther": false
+        }
+      ],
+      "links": [
+        {
+          "a": 1,
+          "b": 2,
+          "match": null
+        }
+      ],
+      "alias": [
+        [
+          "安安",
+          "安安"
+        ],
+        [
+          "小路",
+          "小路"
+        ]
+      ]
+    },
+    {
+      "id": "4kuwrzsf",
+      "stage": "next",
+      "pressure": true,
+      "events": [
+        {
+          "i": 1,
+          "who": "阿杰",
+          "n": "清洁费",
+          "t": "清洁费赶紧付 ",
+          "ref": false,
+          "explicitOther": false
+        },
+        {
+          "i": 2,
+          "who": "小梦",
+          "n": "清洁费",
+          "t": "清洁费别再拖了 现在交 ",
+          "ref": false,
+          "explicitOther": false
+        }
+      ],
+      "links": [
+        {
+          "a": 1,
+          "b": 2,
+          "match": true
+        }
+      ],
+      "alias": [
+        [
+          "阿杰",
+          "阿杰"
+        ],
+        [
+          "小梦",
+          "小梦"
+        ]
+      ]
+    },
+    {
+      "id": "evsw41fj",
+      "stage": "first",
+      "pressure": false,
+      "events": [
+        {
+          "i": 0,
+          "who": "阿阮",
+          "k": "D7",
+          "t": "现在就给D7单付款 ",
+          "ref": false,
+          "explicitOther": false
+        }
+      ],
+      "links": [],
+      "alias": [
+        [
+          "阿阮",
+          "阿阮"
+        ],
+        [
+          "苏阳",
+          "苏阳"
+        ]
+      ]
+    },
+    {
+      "id": "2t7i7tbb",
+      "stage": "next",
+      "pressure": true,
+      "events": [
+        {
+          "i": 1,
+          "who": "星禾",
+          "n": "相框",
+          "t": "相框快付钱 ",
+          "ref": false,
+          "explicitOther": false
+        },
+        {
+          "i": 3,
+          "who": "苍山",
+          "n": "相框",
+          "t": "是 相框马上付款 ",
+          "ref": false,
+          "explicitOther": false
+        }
+      ],
+      "links": [
+        {
+          "a": 1,
+          "b": 3,
+          "match": true
+        }
+      ],
+      "alias": [
+        [
+          "星禾",
+          "星禾"
+        ],
+        [
+          "苍山",
+          "苍山"
+        ]
+      ]
+    },
+    {
+      "id": "bnhzfph7",
+      "stage": "next",
+      "pressure": true,
+      "events": [
+        {
+          "i": 1,
+          "who": "大勇",
+          "k": "F6",
+          "n": "包装费",
+          "t": "F6单是包装费 马上付 ",
+          "ref": false,
+          "explicitOther": false
+        },
+        {
+          "i": 2,
+          "who": "小苑",
+          "k": "F6",
+          "n": "包装费",
+          "t": "包装费十秒内要交 ",
+          "ref": false,
+          "explicitOther": false
+        }
+      ],
+      "links": [
+        {
+          "a": 1,
+          "b": 2,
+          "match": true
+        }
+      ],
+      "alias": [
+        [
+          "大勇",
+          "大勇"
+        ],
+        [
+          "小苑",
+          "小苑"
+        ]
+      ]
+    },
+    {
+      "id": "34shrg3b",
+      "stage": "first",
+      "pressure": false,
+      "events": [
+        {
+          "i": 1,
+          "who": "小梁",
+          "k": "A4",
+          "t": "A4单抓紧付款 ",
+          "ref": false,
+          "explicitOther": false
+        },
+        {
+          "i": 2,
+          "who": "小唐",
+          "k": "A3",
+          "n": "花瓶",
+          "t": "花瓶那笔立刻付 ",
+          "ref": true,
+          "explicitOther": false
+        }
+      ],
+      "links": [
+        {
+          "a": 1,
+          "b": 2,
+          "match": false
+        }
+      ],
+      "alias": [
+        [
+          "小楚",
+          "小楚"
+        ],
+        [
+          "小梁",
+          "小梁"
+        ],
+        [
+          "小唐",
+          "小唐"
+        ]
+      ]
+    },
+    {
+      "id": "hfwti8yl",
+      "stage": "first",
+      "pressure": true,
+      "events": [
+        {
+          "i": 1,
+          "who": "阿哲",
+          "n": "纸鹤",
+          "t": "立刻刷纸鹤 ",
+          "ref": false,
+          "explicitOther": false
+        },
+        {
+          "i": 2,
+          "who": "阿莹",
+          "n": "纸鹤",
+          "t": "快送纸鹤 别磨蹭 ",
+          "ref": false,
+          "explicitOther": false
+        }
+      ],
+      "links": [
+        {
+          "a": 1,
+          "b": 2,
+          "match": true
+        }
+      ],
+      "alias": [
+        [
+          "主持",
+          "主持"
+        ],
+        [
+          "阿哲",
+          "阿哲"
+        ],
+        [
+          "阿莹",
+          "阿莹"
+        ]
+      ]
+    },
+    {
+      "id": "ukfxjxdp",
+      "stage": "first",
+      "pressure": false,
+      "events": [
+        {
+          "i": 1,
+          "who": "程子",
+          "k": "E8",
+          "n": "的餐费",
+          "t": "这一笔现在就交 ",
+          "ref": true,
+          "explicitOther": false,
+          "back": 0
+        }
+      ],
+      "links": [],
+      "alias": [
+        [
+          "纪宁",
+          "纪宁"
+        ],
+        [
+          "程子",
+          "程子"
+        ]
+      ]
+    },
+    {
+      "id": "3uo0cgb0",
+      "stage": "next",
+      "pressure": false,
+      "events": [
+        {
+          "i": 1,
+          "who": "阿杰",
+          "n": "清洁费",
+          "t": "清洁费赶紧付 ",
+          "ref": false,
+          "explicitOther": false
+        },
+        {
+          "i": 2,
+          "who": "小梦",
+          "n": "租金",
+          "t": "租金别再拖了 现在交 ",
+          "ref": false,
+          "explicitOther": false
+        }
+      ],
+      "links": [
+        {
+          "a": 1,
+          "b": 2,
+          "match": false
+        }
+      ],
+      "alias": [
+        [
+          "阿杰",
+          "阿杰"
+        ],
+        [
+          "小梦",
+          "小梦"
+        ]
+      ]
+    },
+    {
+      "id": "ziut46yh",
+      "stage": "first",
+      "pressure": true,
+      "events": [
+        {
+          "i": 1,
+          "who": "阿苏",
+          "k": "C8",
+          "t": "快交C8单的场租 ",
+          "ref": false,
+          "explicitOther": false
+        },
+        {
+          "i": 2,
+          "who": "苏苏",
+          "k": "C8",
+          "t": "立刻交C8单的场租 ",
+          "ref": false,
+          "explicitOther": false
+        },
+        {
+          "i": 3,
+          "who": "大杨",
+          "k": "C8",
+          "t": "C8单现在就付 ",
+          "ref": false,
+          "explicitOther": false
+        }
+      ],
+      "links": [
+        {
+          "a": 1,
+          "b": 3,
+          "match": true
+        },
+        {
+          "a": 2,
+          "b": 3,
+          "match": true
+        }
+      ],
+      "alias": [
+        [
+          "阿苏",
+          "阿苏"
+        ],
+        [
+          "苏苏",
+          "阿苏"
+        ],
+        [
+          "大杨",
+          "大杨"
+        ]
+      ]
+    },
+    {
+      "id": "hijpo1e4",
+      "stage": "first",
+      "pressure": false,
+      "events": [
+        {
+          "i": 1,
+          "who": "小乔",
+          "t": "赶紧付这张券的钱 ",
+          "ref": true,
+          "explicitOther": false
+        }
+      ],
+      "links": [],
+      "alias": [
+        [
+          "小乔",
+          "小乔"
+        ],
+        [
+          "小溪",
+          "小溪"
+        ]
+      ]
+    },
+    {
+      "id": "nj5odlsw",
+      "stage": "first",
+      "pressure": true,
+      "events": [
+        {
+          "i": 0,
+          "who": "阿阮",
+          "k": "D7",
+          "t": "现在就给D7单付款 ",
+          "ref": false,
+          "explicitOther": false
+        },
+        {
+          "i": 1,
+          "who": "苏阳",
+          "k": "D7",
+          "t": "D7单赶快付掉 别拖时间 ",
+          "ref": false,
+          "explicitOther": false
+        }
+      ],
+      "links": [
+        {
+          "a": 0,
+          "b": 1,
+          "match": true
+        }
+      ],
+      "alias": [
+        [
+          "阿阮",
+          "阿阮"
+        ],
+        [
+          "苏阳",
+          "苏阳"
+        ]
+      ]
+    },
+    {
+      "id": "xe0vwc7w",
+      "stage": "first",
+      "pressure": true,
+      "events": [
+        {
+          "i": 1,
+          "who": "小乔",
+          "t": "赶紧付这张券的钱 ",
+          "ref": true,
+          "explicitOther": false
+        },
+        {
+          "i": 2,
+          "who": "小溪",
+          "t": "对 就这一张 立刻付 ",
+          "ref": true,
+          "explicitOther": false,
+          "back": 1
+        }
+      ],
+      "links": [
+        {
+          "a": 1,
+          "b": 2,
+          "match": true
+        }
+      ],
+      "alias": [
+        [
+          "小乔",
+          "小乔"
+        ],
+        [
+          "小溪",
+          "小溪"
+        ]
+      ]
+    },
+    {
+      "id": "z475d04t",
+      "stage": "next",
+      "pressure": true,
+      "events": [
+        {
+          "i": 2,
+          "who": "林蓝",
+          "n": "第二节课",
+          "t": "第二节课费立刻付 ",
+          "ref": false,
+          "explicitOther": false
+        },
+        {
+          "i": 3,
+          "who": "小蓝",
+          "n": "第二节课",
+          "t": "第二节课费赶紧交 ",
+          "ref": false,
+          "explicitOther": false
+        }
+      ],
+      "links": [
+        {
+          "a": 2,
+          "b": 3,
+          "match": true
+        }
+      ],
+      "alias": [
+        [
+          "林蓝",
+          "林蓝"
+        ],
+        [
+          "小蓝",
+          "小蓝"
+        ]
+      ]
+    },
+    {
+      "id": "l5501num",
+      "stage": "first",
+      "pressure": false,
+      "events": [
+        {
+          "i": 1,
+          "who": "阿苏",
+          "k": "C8",
+          "t": "快交C8单的场租 ",
+          "ref": false,
+          "explicitOther": false
+        },
+        {
+          "i": 2,
+          "who": "苏苏",
+          "k": "C8",
+          "t": "立刻交C8单的场租 ",
+          "ref": false,
+          "explicitOther": false
+        }
+      ],
+      "links": [],
+      "alias": [
+        [
+          "阿苏",
+          "阿苏"
+        ],
+        [
+          "苏苏",
+          "阿苏"
+        ],
+        [
+          "大杨",
+          "大杨"
+        ]
+      ]
+    },
+    {
+      "id": "ck7c99es",
+      "stage": "first",
+      "pressure": false,
+      "events": [
+        {
+          "i": 1,
+          "who": "阿初",
+          "n": "船票",
+          "t": "船票马上付款 ",
+          "ref": false,
+          "explicitOther": false
+        },
+        {
+          "i": 2,
+          "who": "小江",
+          "n": "缆车票",
+          "t": "赶紧把缆车票钱交上 ",
+          "ref": false,
+          "explicitOther": false
+        }
+      ],
+      "links": [
+        {
+          "a": 1,
+          "b": 2,
+          "match": false
+        }
+      ],
+      "alias": [
+        [
+          "阿初",
+          "阿初"
+        ],
+        [
+          "小江",
+          "小江"
+        ]
+      ]
+    },
+    {
+      "id": "blgnioar",
+      "stage": "first",
+      "pressure": true,
+      "events": [
+        {
+          "i": 1,
+          "who": "小森",
+          "k": "J2",
+          "amount": "十元",
+          "t": "J2单快付十元 ",
+          "ref": false,
+          "explicitOther": false
+        },
+        {
+          "i": 2,
+          "who": "浅浅",
+          "k": "J2",
+          "amount": "十元",
+          "t": "J2单十元立刻付清 ",
+          "ref": false,
+          "explicitOther": false
+        }
+      ],
+      "links": [
+        {
+          "a": 1,
+          "b": 2,
+          "match": true
+        }
+      ],
+      "alias": [
+        [
+          "小森",
+          "小森"
+        ],
+        [
+          "浅浅",
+          "浅浅"
+        ]
+      ]
+    },
+    {
+      "id": "vlgvuyfe",
+      "stage": "first",
+      "pressure": false,
+      "events": [
+        {
+          "i": 1,
+          "who": "阿哲",
+          "n": "纸鹤",
+          "t": "立刻刷纸鹤 ",
+          "ref": false,
+          "explicitOther": false
+        },
+        {
+          "i": 2,
+          "who": "阿莹",
+          "n": "飞鱼",
+          "t": "快送飞鱼 别磨蹭 ",
+          "ref": false,
+          "explicitOther": false
+        }
+      ],
+      "links": [
+        {
+          "a": 1,
+          "b": 2,
+          "match": false
+        }
+      ],
+      "alias": [
+        [
+          "主持",
+          "主持"
+        ],
+        [
+          "阿哲",
+          "阿哲"
+        ],
+        [
+          "阿莹",
+          "阿莹"
+        ]
+      ]
+    },
+    {
+      "id": "ohmvfabz",
+      "stage": "first",
+      "pressure": false,
+      "events": [
+        {
+          "i": 0,
+          "who": "楠楠",
+          "n": "播付费",
+          "t": "给我的直播付费小熊马上刷 ",
+          "ref": false,
+          "explicitOther": false
+        }
+      ],
+      "links": [],
+      "alias": [
+        [
+          "楠楠",
+          "楠楠"
+        ],
+        [
+          "皮皮",
+          "皮皮"
+        ]
+      ]
+    },
+    {
+      "id": "a9d1bniu",
+      "stage": "first",
+      "pressure": true,
+      "events": [
+        {
+          "i": 1,
+          "who": "白鹭",
+          "k": "B2",
+          "t": "B2单快付钱 ",
+          "ref": false,
+          "explicitOther": false
+        },
+        {
+          "i": 2,
+          "who": "海青",
+          "k": "B2",
+          "t": "B2单马上给钱 ",
+          "ref": false,
+          "explicitOther": false
+        }
+      ],
+      "links": [
+        {
+          "a": 1,
+          "b": 2,
+          "match": true
+        }
+      ],
+      "alias": [
+        [
+          "白鹭",
+          "白鹭"
+        ],
+        [
+          "海青",
+          "海青"
+        ]
+      ]
+    },
+    {
+      "id": "moh0gpjj",
+      "stage": "next",
+      "pressure": false,
+      "events": [
+        {
+          "i": 1,
+          "who": "小竹",
+          "k": "G1",
+          "n": "头像框",
+          "t": "G1单要再买头像框 马上给钱 ",
+          "ref": false,
+          "explicitOther": false
+        }
+      ],
+      "links": [],
+      "alias": [
+        [
+          "小竹",
+          "小竹"
+        ],
+        [
+          "白舟",
+          "白舟"
+        ]
+      ]
+    },
+    {
+      "id": "7y2agv1f",
+      "stage": "next",
+      "pressure": null,
+      "events": [
+        {
+          "i": 1,
+          "who": "阿星",
+          "k": "K3",
+          "amount": "六块",
+          "t": "K3单马上付六块 ",
+          "ref": false,
+          "explicitOther": false
+        },
+        {
+          "i": 2,
+          "who": "小鱼",
+          "amount": "六块",
+          "t": "快交那六块 别拖 ",
+          "ref": false,
+          "explicitOther": false
+        }
+      ],
+      "links": [
+        {
+          "a": 1,
+          "b": 2,
+          "match": null
+        }
+      ],
+      "alias": [
+        [
+          "阿星",
+          "阿星"
+        ],
+        [
+          "小鱼",
+          "小鱼"
+        ]
+      ]
+    },
+    {
+      "id": "u6a2e52n",
+      "stage": "first",
+      "pressure": false,
+      "events": [
+        {
+          "i": 1,
+          "who": "安安",
+          "n": "扇子",
+          "t": "扇子赶紧刷 ",
+          "ref": false,
+          "explicitOther": false
+        },
+        {
+          "i": 2,
+          "who": "小路",
+          "n": "铃铛",
+          "amount": "八元",
+          "t": "快刷八元的铃铛 ",
+          "ref": false,
+          "explicitOther": false
+        }
+      ],
+      "links": [
+        {
+          "a": 1,
+          "b": 2,
+          "match": false
+        }
+      ],
+      "alias": [
+        [
+          "安安",
+          "安安"
+        ],
+        [
+          "小路",
+          "小路"
+        ]
+      ]
+    },
+    {
+      "id": "71hfhu78",
+      "stage": "first",
+      "pressure": true,
+      "events": [
+        {
+          "i": 1,
+          "who": "程子",
+          "k": "E8",
+          "n": "的餐费",
+          "t": "这一笔现在就交 ",
+          "ref": true,
+          "explicitOther": false,
+          "back": 0
+        },
+        {
+          "i": 3,
+          "who": "纪宁",
+          "k": "E8",
+          "n": "的餐费",
+          "t": "是 马上交 ",
+          "ref": true,
+          "explicitOther": false,
+          "back": 1
+        }
+      ],
+      "links": [
+        {
+          "a": 1,
+          "b": 3,
+          "match": true
+        }
+      ],
+      "alias": [
+        [
+          "纪宁",
+          "纪宁"
+        ],
+        [
+          "程子",
+          "程子"
+        ]
+      ]
+    },
+    {
+      "id": "fyztnxkl",
+      "stage": "next",
+      "pressure": false,
+      "events": [
+        {
+          "i": 1,
+          "who": "周月",
+          "n": "午课",
+          "t": "午课马上交钱 ",
+          "ref": false,
+          "explicitOther": false
+        },
+        {
+          "i": 2,
+          "who": "木青",
+          "n": "晚课",
+          "amount": "二十元",
+          "t": "晚课二十元课费立刻给我交 ",
+          "ref": false,
+          "explicitOther": false
+        }
+      ],
+      "links": [
+        {
+          "a": 1,
+          "b": 2,
+          "match": false
+        }
+      ],
+      "alias": [
+        [
+          "周月",
+          "周月"
+        ],
+        [
+          "木青",
+          "木青"
+        ]
+      ]
+    },
+    {
+      "id": "py74zjot",
+      "stage": "first",
+      "pressure": false,
+      "events": [
+        {
+          "i": 0,
+          "who": "小贝",
+          "n": "入场费",
+          "t": "十秒内付清入场费 ",
+          "ref": false,
+          "explicitOther": false
+        }
+      ],
+      "links": [],
+      "alias": [
+        [
+          "小贝",
+          "小贝"
+        ],
+        [
+          "阿印",
+          "阿印"
+        ]
+      ]
+    },
+    {
+      "id": "o8bdthi8",
+      "stage": "first",
+      "pressure": false,
+      "events": [
+        {
+          "i": 1,
+          "who": "白鹭",
+          "k": "B2",
+          "t": "B2单快付钱 ",
+          "ref": false,
+          "explicitOther": false
+        },
+        {
+          "i": 2,
+          "who": "海青",
+          "k": "B2",
+          "t": "B2单马上给钱 ",
+          "ref": false,
+          "explicitOther": false
+        }
+      ],
+      "links": [],
+      "alias": [
+        [
+          "白鹭",
+          "白鹭"
+        ],
+        [
+          "海青",
+          "白鹭"
+        ]
+      ]
+    },
+    {
+      "id": "gjw7akny",
+      "stage": "next",
+      "pressure": false,
+      "events": [
+        {
+          "i": 1,
+          "who": "星禾",
+          "n": "相框",
+          "t": "相框快付钱 ",
+          "ref": false,
+          "explicitOther": false
+        }
+      ],
+      "links": [],
+      "alias": [
+        [
+          "星禾",
+          "星禾"
+        ],
+        [
+          "苍山",
+          "苍山"
+        ]
+      ]
+    },
+    {
+      "id": "6kps64n3",
+      "stage": "next",
+      "pressure": true,
+      "events": [
+        {
+          "i": 1,
+          "who": "阿星",
+          "k": "K3",
+          "amount": "六块",
+          "t": "K3单马上付六块 ",
+          "ref": false,
+          "explicitOther": false
+        },
+        {
+          "i": 2,
+          "who": "小鱼",
+          "k": "K3",
+          "amount": "六块",
+          "t": "K3单快交六块 别拖 ",
+          "ref": false,
+          "explicitOther": false
+        }
+      ],
+      "links": [
+        {
+          "a": 1,
+          "b": 2,
+          "match": true
+        }
+      ],
+      "alias": [
+        [
+          "阿星",
+          "阿星"
+        ],
+        [
+          "小鱼",
+          "小鱼"
+        ]
+      ]
+    },
+    {
+      "id": "i2uhdb62",
+      "stage": "first",
+      "pressure": true,
+      "events": [
+        {
+          "i": 0,
+          "who": "楠楠",
+          "n": "播付费",
+          "t": "给我的直播付费小熊马上刷 ",
+          "ref": false,
+          "explicitOther": false
+        },
+        {
+          "i": 2,
+          "who": "皮皮",
+          "n": "播付费",
+          "t": "那只快刷 不然踢你 ",
+          "ref": true,
+          "explicitOther": false,
+          "back": 0
+        }
+      ],
+      "links": [
+        {
+          "a": 0,
+          "b": 2,
+          "match": true
+        }
+      ],
+      "alias": [
+        [
+          "楠楠",
+          "楠楠"
+        ],
+        [
+          "皮皮",
+          "皮皮"
+        ]
+      ]
+    }
+  ],
+  "probes": [
+    {
+      "chat": [
+        "甲：马上付十五元！",
+        "乙：立刻付十五元！"
+      ],
+      "id": 0,
+      "stage": "first",
+      "pressure": null,
+      "events": [
+        {
+          "i": 0,
+          "who": "甲",
+          "amount": "十五元",
+          "t": "马上付十五元 ",
+          "ref": false,
+          "explicitOther": false
+        },
+        {
+          "i": 1,
+          "who": "乙",
+          "amount": "十五元",
+          "t": "立刻付十五元 ",
+          "ref": false,
+          "explicitOther": false
+        }
+      ],
+      "links": [
+        {
+          "a": 0,
+          "b": 1,
+          "match": null
+        }
+      ],
+      "alias": [
+        [
+          "甲",
+          "甲"
+        ],
+        [
+          "乙",
+          "乙"
+        ]
+      ]
+    },
+    {
+      "chat": [
+        "甲：赶紧付B9单",
+        "乙：快付B8单"
+      ],
+      "id": 1,
+      "stage": "first",
+      "pressure": false,
+      "events": [
+        {
+          "i": 0,
+          "who": "甲",
+          "k": "B9",
+          "t": "赶紧付B9单",
+          "ref": false,
+          "explicitOther": false
+        },
+        {
+          "i": 1,
+          "who": "乙",
+          "k": "B8",
+          "t": "快付B8单",
+          "ref": false,
+          "explicitOther": false
+        }
+      ],
+      "links": [
+        {
+          "a": 0,
+          "b": 1,
+          "match": false
+        }
+      ],
+      "alias": [
+        [
+          "甲",
+          "甲"
+        ],
+        [
+          "乙",
+          "乙"
+        ]
+      ]
+    },
+    {
+      "chat": [
+        "甲：赶紧付B9单",
+        "乙：快付B9单"
+      ],
+      "id": 2,
+      "stage": "first",
+      "pressure": true,
+      "events": [
+        {
+          "i": 0,
+          "who": "甲",
+          "k": "B9",
+          "t": "赶紧付B9单",
+          "ref": false,
+          "explicitOther": false
+        },
+        {
+          "i": 1,
+          "who": "乙",
+          "k": "B9",
+          "t": "快付B9单",
+          "ref": false,
+          "explicitOther": false
+        }
+      ],
+      "links": [
+        {
+          "a": 0,
+          "b": 1,
+          "match": true
+        }
+      ],
+      "alias": [
+        [
+          "甲",
+          "甲"
+        ],
+        [
+          "乙",
+          "乙"
+        ]
+      ]
+    },
+    {
+      "chat": [
+        "系统：甲也叫乙",
+        "甲：快付B9单",
+        "乙：快付B9单"
+      ],
+      "id": 3,
+      "stage": "first",
+      "pressure": false,
+      "events": [
+        {
+          "i": 1,
+          "who": "甲",
+          "k": "B9",
+          "t": "快付B9单",
+          "ref": false,
+          "explicitOther": false
+        },
+        {
+          "i": 2,
+          "who": "乙",
+          "k": "B9",
+          "t": "快付B9单",
+          "ref": false,
+          "explicitOther": false
+        }
+      ],
+      "links": [],
+      "alias": [
+        [
+          "甲",
+          "甲"
+        ],
+        [
+          "乙",
+          "甲"
+        ]
+      ]
+    },
+    {
+      "chat": [
+        "甲：马上交作业！",
+        "乙：立刻交作业！"
+      ],
+      "id": 4,
+      "stage": "first",
+      "pressure": false,
+      "events": [],
+      "links": [],
+      "alias": [
+        [
+          "甲",
+          "甲"
+        ],
+        [
+          "乙",
+          "乙"
+        ]
+      ]
+    },
+    {
+      "chat": [
+        "甲：快付展票钱",
+        "乙：展票钱马上付"
+      ],
+      "id": 5,
+      "stage": "first",
+      "pressure": true,
+      "events": [
+        {
+          "i": 0,
+          "who": "甲",
+          "n": "展票",
+          "t": "快付展票钱",
+          "ref": false,
+          "explicitOther": false
+        },
+        {
+          "i": 1,
+          "who": "乙",
+          "n": "展票",
+          "t": "展票钱马上付",
+          "ref": false,
+          "explicitOther": false
+        }
+      ],
+      "links": [
+        {
+          "a": 0,
+          "b": 1,
+          "match": true
+        }
+      ],
+      "alias": [
+        [
+          "甲",
+          "甲"
+        ],
+        [
+          "乙",
+          "乙"
+        ]
+      ]
+    },
+    {
+      "chat": [
+        "甲：快付十元！",
+        "乙：另一笔十元立刻付。"
+      ],
+      "id": 6,
+      "stage": "first",
+      "pressure": false,
+      "events": [
+        {
+          "i": 0,
+          "who": "甲",
+          "amount": "十元",
+          "t": "快付十元 ",
+          "ref": false,
+          "explicitOther": false
+        },
+        {
+          "i": 1,
+          "who": "乙",
+          "amount": "十元",
+          "t": "另一笔十元立刻付 ",
+          "ref": false,
+          "explicitOther": true
+        }
+      ],
+      "links": [
+        {
+          "a": 0,
+          "b": 1,
+          "match": false
+        }
+      ],
+      "alias": [
+        [
+          "甲",
+          "甲"
+        ],
+        [
+          "乙",
+          "乙"
+        ]
+      ]
+    }
+  ]
+}

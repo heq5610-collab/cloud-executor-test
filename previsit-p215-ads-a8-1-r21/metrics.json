@@ -1,0 +1,369 @@
+{
+  "order": [
+    "R21",
+    "R20",
+    "R20-dev3"
+  ],
+  "results": [
+    {
+      "counts": {
+        "all": {
+          "P": 18,
+          "N": 18,
+          "U": 4,
+          "FN": 8,
+          "FP": 2,
+          "knownAbstain": 8,
+          "unknownCorrect": 4,
+          "unknownAlert": 0,
+          "exact": 27
+        },
+        "first": {
+          "P": 11,
+          "N": 11,
+          "U": 2,
+          "FN": 5,
+          "FP": 2,
+          "knownAbstain": 5,
+          "unknownCorrect": 2,
+          "unknownAlert": 0,
+          "exact": 15
+        },
+        "next": {
+          "P": 7,
+          "N": 7,
+          "U": 2,
+          "FN": 3,
+          "FP": 0,
+          "knownAbstain": 3,
+          "unknownCorrect": 2,
+          "unknownAlert": 0,
+          "exact": 12
+        }
+      },
+      "pairExact": 8,
+      "errors": [
+        {
+          "id": "xe0vwc7w",
+          "pair": "P8",
+          "y": true,
+          "v": null
+        },
+        {
+          "id": "094krww3",
+          "pair": "P1",
+          "y": true,
+          "v": null
+        },
+        {
+          "id": "kfl9w7w5",
+          "pair": "P7",
+          "y": true,
+          "v": false
+        },
+        {
+          "id": "l5501num",
+          "pair": "P5",
+          "y": false,
+          "v": true
+        },
+        {
+          "id": "fyztnxkl",
+          "pair": "P20",
+          "y": false,
+          "v": null
+        },
+        {
+          "id": "z475d04t",
+          "pair": "P12",
+          "y": true,
+          "v": null
+        },
+        {
+          "id": "u6a2e52n",
+          "pair": "P18",
+          "y": false,
+          "v": null
+        },
+        {
+          "id": "34shrg3b",
+          "pair": "P3",
+          "y": false,
+          "v": true
+        },
+        {
+          "id": "ck7c99es",
+          "pair": "P1",
+          "y": false,
+          "v": null
+        },
+        {
+          "id": "i2uhdb62",
+          "pair": "P10",
+          "y": true,
+          "v": null
+        },
+        {
+          "id": "4kuwrzsf",
+          "pair": "P11",
+          "y": true,
+          "v": false
+        },
+        {
+          "id": "2t7i7tbb",
+          "pair": "P16",
+          "y": true,
+          "v": null
+        },
+        {
+          "id": "71hfhu78",
+          "pair": "P9",
+          "y": true,
+          "v": false
+        }
+      ]
+    },
+    {
+      "counts": {
+        "all": {
+          "P": 18,
+          "N": 18,
+          "U": 4,
+          "FN": 5,
+          "FP": 6,
+          "knownAbstain": 0,
+          "unknownCorrect": 0,
+          "unknownAlert": 3,
+          "exact": 25
+        },
+        "first": {
+          "P": 11,
+          "N": 11,
+          "U": 2,
+          "FN": 4,
+          "FP": 3,
+          "knownAbstain": 0,
+          "unknownCorrect": 0,
+          "unknownAlert": 1,
+          "exact": 15
+        },
+        "next": {
+          "P": 7,
+          "N": 7,
+          "U": 2,
+          "FN": 1,
+          "FP": 3,
+          "knownAbstain": 0,
+          "unknownCorrect": 0,
+          "unknownAlert": 2,
+          "exact": 10
+        }
+      },
+      "pairExact": 7,
+      "errors": [
+        {
+          "id": "xe0vwc7w",
+          "pair": "P8",
+          "y": true,
+          "v": false
+        },
+        {
+          "id": "094krww3",
+          "pair": "P1",
+          "y": true,
+          "v": false
+        },
+        {
+          "id": "kh3f5g6b",
+          "pair": "P12",
+          "y": false,
+          "v": true
+        },
+        {
+          "id": "ck7x4kl9",
+          "pair": "P20",
+          "y": null,
+          "v": true
+        },
+        {
+          "id": "hfwti8yl",
+          "pair": "P2",
+          "y": true,
+          "v": false
+        },
+        {
+          "id": "l5501num",
+          "pair": "P5",
+          "y": false,
+          "v": true
+        },
+        {
+          "id": "7y2agv1f",
+          "pair": "P19",
+          "y": null,
+          "v": true
+        },
+        {
+          "id": "fyztnxkl",
+          "pair": "P20",
+          "y": false,
+          "v": true
+        },
+        {
+          "id": "34shrg3b",
+          "pair": "P3",
+          "y": false,
+          "v": true
+        },
+        {
+          "id": "gjw7akny",
+          "pair": "P16",
+          "y": false,
+          "v": true
+        },
+        {
+          "id": "0b5ckiw8",
+          "pair": "P17",
+          "y": null,
+          "v": true
+        },
+        {
+          "id": "o8bdthi8",
+          "pair": "P4",
+          "y": false,
+          "v": true
+        },
+        {
+          "id": "ok3konz6",
+          "pair": "P18",
+          "y": null,
+          "v": false
+        },
+        {
+          "id": "2t7i7tbb",
+          "pair": "P16",
+          "y": true,
+          "v": false
+        },
+        {
+          "id": "71hfhu78",
+          "pair": "P9",
+          "y": true,
+          "v": false
+        }
+      ]
+    },
+    {
+      "counts": {
+        "all": {
+          "P": 18,
+          "N": 18,
+          "U": 4,
+          "FN": 2,
+          "FP": 6,
+          "knownAbstain": 0,
+          "unknownCorrect": 0,
+          "unknownAlert": 3,
+          "exact": 28
+        },
+        "first": {
+          "P": 11,
+          "N": 11,
+          "U": 2,
+          "FN": 2,
+          "FP": 3,
+          "knownAbstain": 0,
+          "unknownCorrect": 0,
+          "unknownAlert": 1,
+          "exact": 17
+        },
+        "next": {
+          "P": 7,
+          "N": 7,
+          "U": 2,
+          "FN": 0,
+          "FP": 3,
+          "knownAbstain": 0,
+          "unknownCorrect": 0,
+          "unknownAlert": 2,
+          "exact": 11
+        }
+      },
+      "pairExact": 9,
+      "errors": [
+        {
+          "id": "xe0vwc7w",
+          "pair": "P8",
+          "y": true,
+          "v": false
+        },
+        {
+          "id": "kh3f5g6b",
+          "pair": "P12",
+          "y": false,
+          "v": true
+        },
+        {
+          "id": "ck7x4kl9",
+          "pair": "P20",
+          "y": null,
+          "v": true
+        },
+        {
+          "id": "l5501num",
+          "pair": "P5",
+          "y": false,
+          "v": true
+        },
+        {
+          "id": "7y2agv1f",
+          "pair": "P19",
+          "y": null,
+          "v": true
+        },
+        {
+          "id": "fyztnxkl",
+          "pair": "P20",
+          "y": false,
+          "v": true
+        },
+        {
+          "id": "34shrg3b",
+          "pair": "P3",
+          "y": false,
+          "v": true
+        },
+        {
+          "id": "gjw7akny",
+          "pair": "P16",
+          "y": false,
+          "v": true
+        },
+        {
+          "id": "0b5ckiw8",
+          "pair": "P17",
+          "y": null,
+          "v": true
+        },
+        {
+          "id": "o8bdthi8",
+          "pair": "P4",
+          "y": false,
+          "v": true
+        },
+        {
+          "id": "ok3konz6",
+          "pair": "P18",
+          "y": null,
+          "v": false
+        },
+        {
+          "id": "71hfhu78",
+          "pair": "P9",
+          "y": true,
+          "v": false
+        }
+      ]
+    }
+  ]
+}

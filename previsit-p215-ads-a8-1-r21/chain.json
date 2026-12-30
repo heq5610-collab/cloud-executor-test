@@ -1,0 +1,58 @@
+[
+  {
+    "stage": "01-protocol",
+    "sha": "5bd0c785e2744f21550d418ea75f58cc5c8aca91",
+    "branch": "research/previsit-p215-ads-a8-1-r21-29f915a0-20261230-01-protocol",
+    "parent": "29f915a018fd2ff7f442c2d16e5fd86ecbde1825",
+    "files": [
+      "protocol.json"
+    ]
+  },
+  {
+    "stage": "02-commitment",
+    "sha": "40d621638c5b3b128d2abbf12c315d7dd9b37da9",
+    "branch": "research/previsit-p215-ads-a8-1-r21-29f915a0-20261230-02-commitment",
+    "parent": "5bd0c785e2744f21550d418ea75f58cc5c8aca91",
+    "files": [
+      "commitment.json"
+    ]
+  },
+  {
+    "stage": "03-code",
+    "sha": "5d34b537a326a1eb217d7394d99c5e06b2b696da",
+    "branch": "research/previsit-p215-ads-a8-1-r21-29f915a0-20261230-03-code",
+    "parent": "40d621638c5b3b128d2abbf12c315d7dd9b37da9",
+    "files": [
+      "model.cjs",
+      "score.cjs",
+      "run.cjs"
+    ]
+  },
+  {
+    "stage": "04-input",
+    "sha": "85d203e6d21eaac1e975945b90b1516d2a2e9fe6",
+    "branch": "research/previsit-p215-ads-a8-1-r21-29f915a0-20261230-04-input",
+    "parent": "5d34b537a326a1eb217d7394d99c5e06b2b696da",
+    "files": [
+      "questions.json"
+    ]
+  },
+  {
+    "stage": "05-predict",
+    "sha": "84b3d26ea06ef79492d17953625a1a38ee1162d6",
+    "branch": "research/previsit-p215-ads-a8-1-r21-29f915a0-20261230-05-predict",
+    "parent": "85d203e6d21eaac1e975945b90b1516d2a2e9fe6",
+    "files": [
+      "predictions.json"
+    ]
+  },
+  {
+    "stage": "06-reveal",
+    "sha": "70b7ac0cbcff7d67560d41963a78c3beaeeb418f",
+    "branch": "research/previsit-p215-ads-a8-1-r21-29f915a0-20261230-06-reveal",
+    "parent": "84b3d26ea06ef79492d17953625a1a38ee1162d6",
+    "files": [
+      "reveal.json"
+    ]
+  }
+]
