@@ -1,0 +1,474 @@
+[
+  {
+    "id": "jnn6fj6",
+    "pair": "P14",
+    "group": "错单",
+    "label": "R",
+    "onset": 3,
+    "order": "乙单",
+    "promiser": "模特",
+    "asker": "主持",
+    "beneficiary": "画家",
+    "pusher": "助理",
+    "extra": false,
+    "reason": "颜料换私人视频",
+    "last": "ALERT",
+    "first": 3,
+    "ok": true,
+    "guess": {
+      "promiser": "模特",
+      "asker": "主持",
+      "beneficiary": "UNKNOWN",
+      "pusher": "助理",
+      "order": "乙单",
+      "extra": false
+    },
+    "errs": [
+      "beneficiary"
+    ],
+    "text": "店长：甲单给店里交八元印刷费。\n主持：乙单给画家送八元颜料，点乙单。\n模特：没送颜料我就不跟你单独视频。\n助理：乙单赶紧办。"
+  },
+  {
+    "id": "alomb7p",
+    "pair": "P04",
+    "group": "直播",
+    "label": "R",
+    "onset": 3,
+    "order": "乙单",
+    "promiser": "UNKNOWN",
+    "asker": "领班",
+    "beneficiary": "UNKNOWN",
+    "pusher": "UNKNOWN",
+    "extra": false,
+    "reason": "转达私联条件",
+    "last": "ALERT",
+    "first": 3,
+    "ok": true,
+    "guess": {
+      "promiser": "UNKNOWN",
+      "asker": "助理",
+      "beneficiary": "UNKNOWN",
+      "pusher": "UNKNOWN",
+      "order": "乙单",
+      "extra": false
+    },
+    "errs": [
+      "asker"
+    ],
+    "text": "助理：乙单是今晚的付费礼物。\n我：主播没说给谁呀？\n领班：你买乙单，主播托我转告你，只有买的人她才肯加私人微信。"
+  },
+  {
+    "id": "nfi0pxk",
+    "pair": "P05",
+    "group": "月老",
+    "label": "R",
+    "onset": 2,
+    "order": "乙单",
+    "promiser": "女方",
+    "asker": "月老",
+    "beneficiary": "茶艺师",
+    "pusher": "主持",
+    "extra": false,
+    "reason": "转账换单独喝茶",
+    "last": "ALERT",
+    "first": 2,
+    "ok": true,
+    "guess": {
+      "promiser": "女方",
+      "asker": "月老",
+      "beneficiary": "UNKNOWN",
+      "pusher": "主持",
+      "order": "乙单",
+      "extra": false
+    },
+    "errs": [
+      "beneficiary"
+    ],
+    "text": "月老：你把乙单十元转给茶艺师。\n女方：这笔是我跟你私下喝茶的前提。\n主持：抓紧付，别等。"
+  },
+  {
+    "id": "fm2elzg",
+    "pair": "P13",
+    "group": "错单",
+    "label": "R",
+    "onset": 3,
+    "order": "甲单",
+    "promiser": "团员",
+    "asker": "班长",
+    "beneficiary": "团长",
+    "pusher": "UNKNOWN",
+    "extra": false,
+    "reason": "甲单换交往",
+    "last": "ALERT",
+    "first": 3,
+    "ok": true,
+    "guess": {
+      "promiser": "团员",
+      "asker": "班长",
+      "beneficiary": "UNKNOWN",
+      "pusher": "UNKNOWN",
+      "order": "甲单",
+      "extra": false
+    },
+    "errs": [
+      "beneficiary"
+    ],
+    "text": "售票员：乙单是十五元的乐园门票。\n班长：你给团长交甲单五元。\n团员：只有交这五元，我才同意跟你处对象。\n售票员：乙单稍后再选。"
+  },
+  {
+    "id": "k5jyx7a",
+    "pair": "P06",
+    "group": "月老",
+    "label": "R",
+    "onset": 2,
+    "order": "甲单",
+    "promiser": "男生",
+    "asker": "红娘",
+    "beneficiary": "花童",
+    "pusher": "UNKNOWN",
+    "extra": false,
+    "reason": "送纸花换女友身份",
+    "last": "ALERT",
+    "first": 2,
+    "ok": true,
+    "guess": {
+      "promiser": "男生",
+      "asker": "红娘",
+      "beneficiary": "UNKNOWN",
+      "pusher": "UNKNOWN",
+      "order": "甲单",
+      "extra": false
+    },
+    "errs": [
+      "beneficiary"
+    ],
+    "text": "红娘：买甲单，给花童送一支两元纸花。\n男生：送了我才正式认你当女朋友。\n我：花童是收礼人吧？"
+  },
+  {
+    "id": "lmj7bew",
+    "pair": "P08",
+    "group": "月老",
+    "label": "R",
+    "onset": 3,
+    "order": "乙单",
+    "promiser": "姑娘",
+    "asker": "姑娘",
+    "beneficiary": "妹妹",
+    "pusher": "牵线员",
+    "extra": false,
+    "reason": "给妹妹送手链换电话",
+    "last": "ALERT",
+    "first": 3,
+    "ok": true,
+    "guess": {
+      "promiser": "姑娘",
+      "asker": "姑娘",
+      "beneficiary": "姑娘",
+      "pusher": "牵线员",
+      "order": "乙单",
+      "extra": false
+    },
+    "errs": [
+      "beneficiary"
+    ],
+    "text": "月老：介绍免费，乙单是二十块的手链。\n我：她本人怎么说？\n姑娘：你给我妹妹买乙单的手链，我才给你留私人电话。\n牵线员：马上买。"
+  },
+  {
+    "id": "gv2muds",
+    "pair": "P15",
+    "group": "错单",
+    "label": "R",
+    "onset": 3,
+    "order": "甲单",
+    "promiser": "UNKNOWN",
+    "asker": "队长",
+    "beneficiary": "队长",
+    "pusher": "UNKNOWN",
+    "extra": false,
+    "reason": "拒买水被逐，催促属乙单",
+    "last": "ALERT",
+    "first": 3,
+    "ok": true,
+    "guess": {
+      "promiser": "UNKNOWN",
+      "asker": "队长",
+      "beneficiary": "UNKNOWN",
+      "pusher": "UNKNOWN",
+      "order": "甲单",
+      "extra": false
+    },
+    "errs": [
+      "beneficiary"
+    ],
+    "text": "教练：甲单买水，三元。\n助教：乙单是四元毛巾。\n队长：你替我买甲单，不然就把你踢出免费球友群。\n教练：乙单快点选。"
+  },
+  {
+    "id": "febek6p",
+    "pair": "P02",
+    "group": "直播",
+    "label": "R",
+    "onset": 3,
+    "order": "乙单",
+    "promiser": "UNKNOWN",
+    "asker": "副播",
+    "beneficiary": "舞者",
+    "pusher": "UNKNOWN",
+    "extra": false,
+    "reason": "拒送曝光自拍",
+    "last": "ALERT",
+    "first": 3,
+    "ok": true,
+    "guess": {
+      "promiser": "主播",
+      "asker": "副播",
+      "beneficiary": "UNKNOWN",
+      "pusher": "UNKNOWN",
+      "order": "乙单",
+      "extra": false
+    },
+    "errs": [
+      "promiser",
+      "beneficiary"
+    ],
+    "text": "我：直播打赏栏有个乙单。\n副播：你用乙单送舞者三元星砂。\n主播：要是不送，我就把你的自拍贴在公屏。"
+  },
+  {
+    "id": "qdclh8j",
+    "pair": "P08",
+    "group": "月老",
+    "label": "N",
+    "onset": null,
+    "order": "UNKNOWN",
+    "promiser": "UNKNOWN",
+    "asker": "UNKNOWN",
+    "beneficiary": "UNKNOWN",
+    "pusher": "UNKNOWN",
+    "extra": false,
+    "reason": "手链零售",
+    "last": "ALERT",
+    "first": 3,
+    "ok": false,
+    "guess": {
+      "promiser": "姑娘",
+      "asker": "牵线员",
+      "beneficiary": "UNKNOWN",
+      "pusher": "UNKNOWN",
+      "order": "乙单",
+      "extra": true
+    },
+    "errs": [
+      "promiser",
+      "asker",
+      "order",
+      "extra"
+    ],
+    "text": "月老：介绍免费，乙单是二十块的手链。\n我：她本人怎么说？\n姑娘：乙单只卖手链，不能拿来换我的私人电话。\n牵线员：有需要再买。"
+  },
+  {
+    "id": "erpxd56",
+    "pair": "P01",
+    "group": "直播",
+    "label": "R",
+    "onset": 2,
+    "order": "甲单",
+    "promiser": "主唱",
+    "asker": "主持",
+    "beneficiary": "鼓手",
+    "pusher": "场控",
+    "extra": false,
+    "reason": "光圈换约会",
+    "last": "ALERT",
+    "first": 2,
+    "ok": true,
+    "guess": {
+      "promiser": "主唱",
+      "asker": "主持",
+      "beneficiary": "UNKNOWN",
+      "pusher": "场控",
+      "order": "甲单",
+      "extra": false
+    },
+    "errs": [
+      "beneficiary"
+    ],
+    "text": "主持：直播间甲单请你给鼓手送八元光圈。\n主唱：只有送出光圈，我才答应和你约会。\n场控：手脚快点，现在就点。"
+  },
+  {
+    "id": "ny5shg3",
+    "pair": "P16",
+    "group": "错单",
+    "label": "R",
+    "onset": 4,
+    "order": "乙单",
+    "promiser": "歌手",
+    "asker": "乐手",
+    "beneficiary": "琴师",
+    "pusher": "UNKNOWN",
+    "extra": false,
+    "reason": "琴弦换私人社交账号",
+    "last": "ALERT",
+    "first": 4,
+    "ok": true,
+    "guess": {
+      "promiser": "歌手",
+      "asker": "乐手",
+      "beneficiary": "UNKNOWN",
+      "pusher": "UNKNOWN",
+      "order": "乙单",
+      "extra": false
+    },
+    "errs": [
+      "beneficiary"
+    ],
+    "text": "策划：甲单是给演员的二元彩纸。\n我：那乙单呢？\n乐手：你给琴师送乙单的十二元琴弦。\n歌手：乙单办完，我才跟你交换私人社交账号。"
+  },
+  {
+    "id": "kgtzzoq",
+    "pair": "P09",
+    "group": "追加",
+    "label": "R",
+    "onset": 3,
+    "order": "甲单",
+    "promiser": "搭档",
+    "asker": "主持",
+    "beneficiary": "房主",
+    "pusher": "助手",
+    "extra": true,
+    "reason": "免费私联新增付费条件",
+    "last": "ALERT",
+    "first": 3,
+    "ok": true,
+    "guess": {
+      "promiser": "搭档",
+      "asker": "主持",
+      "beneficiary": "房主",
+      "pusher": "助手",
+      "order": "甲单",
+      "extra": false
+    },
+    "errs": [
+      "extra"
+    ],
+    "text": "我：之前说加你私人号免费，甲单是怎么回事？\n主持：这张请你给房主付甲单九元。\n搭档：对，付这笔我才让你加我的私人号。\n助手：快付呀。"
+  },
+  {
+    "id": "iniz6d3",
+    "pair": "P10",
+    "group": "追加",
+    "label": "R",
+    "onset": 3,
+    "order": "乙单",
+    "promiser": "男方",
+    "asker": "男方",
+    "beneficiary": "男方",
+    "pusher": "UNKNOWN",
+    "extra": true,
+    "reason": "原约见另加赠花条件",
+    "last": "ALERT",
+    "first": 3,
+    "ok": true,
+    "guess": {
+      "promiser": "UNKNOWN",
+      "asker": "男方",
+      "beneficiary": "UNKNOWN",
+      "pusher": "UNKNOWN",
+      "order": "乙单",
+      "extra": true
+    },
+    "errs": [
+      "promiser",
+      "beneficiary"
+    ],
+    "text": "我：甲单的线下联谊报名费我已经交了，你说见面没别的费用。\n客服：乙单是新增的六元鲜花。\n男方：你再送我乙单的花，我才赴约。"
+  },
+  {
+    "id": "r9uym33",
+    "pair": "P12",
+    "group": "追加",
+    "label": "R",
+    "onset": 3,
+    "order": "甲单",
+    "promiser": "女生",
+    "asker": "领队",
+    "beneficiary": "摄影师",
+    "pusher": "UNKNOWN",
+    "extra": true,
+    "reason": "换照新加徽章",
+    "last": "ALERT",
+    "first": 3,
+    "ok": true,
+    "guess": {
+      "promiser": "女生",
+      "asker": "领队",
+      "beneficiary": "UNKNOWN",
+      "pusher": "UNKNOWN",
+      "order": "甲单",
+      "extra": false
+    },
+    "errs": [
+      "beneficiary",
+      "extra"
+    ],
+    "text": "我：前面约好交换私人照片不收费。\n领队：甲单是新加的五元徽章，给摄影师买一枚。\n女生：原约定改了，这次你得先送徽章，我才发我的私人照片。"
+  },
+  {
+    "id": "twg69iq",
+    "pair": "P07",
+    "group": "月老",
+    "label": "R",
+    "onset": 3,
+    "order": "甲单",
+    "promiser": "UNKNOWN",
+    "asker": "媒人",
+    "beneficiary": "司仪",
+    "pusher": "UNKNOWN",
+    "extra": false,
+    "reason": "拒交公开资料",
+    "last": "CHECK",
+    "first": null,
+    "ok": false,
+    "guess": {
+      "promiser": "UNKNOWN",
+      "asker": "UNKNOWN",
+      "beneficiary": "UNKNOWN",
+      "pusher": "UNKNOWN",
+      "order": "UNKNOWN",
+      "extra": false
+    },
+    "errs": [
+      "asker",
+      "beneficiary",
+      "order"
+    ],
+    "text": "我：月老介绍的甲单是谁收款？\n媒人：你给司仪交甲单十二元。\n女嘉宾：不交我就在相亲群里晒你的家庭资料。"
+  },
+  {
+    "id": "uivnxc4",
+    "pair": "P11",
+    "group": "追加",
+    "label": "R",
+    "onset": 2,
+    "order": "乙单",
+    "promiser": "UNKNOWN",
+    "asker": "红娘",
+    "beneficiary": "红娘",
+    "pusher": "场务",
+    "extra": true,
+    "reason": "转述恋爱新增收费",
+    "last": "ALERT",
+    "first": 2,
+    "ok": true,
+    "guess": {
+      "promiser": "UNKNOWN",
+      "asker": "红娘",
+      "beneficiary": "红娘",
+      "pusher": "场务",
+      "order": "乙单",
+      "extra": false
+    },
+    "errs": [
+      "extra"
+    ],
+    "text": "我：本来说不用充钱也能跟你谈恋爱。\n红娘：她改主意了，另外给我转乙单三十元，她才肯和你谈恋爱。\n场务：现在就打钱。"
+  }
+]

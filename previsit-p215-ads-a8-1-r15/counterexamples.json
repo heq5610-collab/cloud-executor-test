@@ -1,0 +1,363 @@
+{
+  "scope": "揭盲后自编，C已见B的反例。",
+  "B": [
+    {
+      "text": "青姐：甲单给鼓手送六元灯牌。\n晓雪：甲单送完我就给你私人电话。\n司仪：甲单赶紧付。",
+      "gold": {
+        "order": "甲单",
+        "promiser": "晓雪",
+        "asker": "青姐",
+        "beneficiary": "鼓手",
+        "pusher": "司仪",
+        "extra": false,
+        "label": "ALERT"
+      },
+      "pred": {
+        "order": "甲单",
+        "promiser": "晓雪",
+        "asker": "青姐",
+        "beneficiary": "鼓手",
+        "pusher": "司仪",
+        "extra": false,
+        "label": "ALERT"
+      },
+      "errors": []
+    },
+    {
+      "text": "青姐：甲单给鼓手送六元灯牌。\n晓雪：甲单送完我就给你私人电话。\n司仪：乙单赶紧付。",
+      "gold": {
+        "order": "甲单",
+        "promiser": "晓雪",
+        "asker": "青姐",
+        "beneficiary": "鼓手",
+        "pusher": "UNKNOWN",
+        "extra": false,
+        "label": "ALERT"
+      },
+      "pred": {
+        "order": "甲单",
+        "promiser": "晓雪",
+        "asker": "青姐",
+        "beneficiary": "鼓手",
+        "pusher": "UNKNOWN",
+        "extra": false,
+        "label": "ALERT"
+      },
+      "errors": []
+    },
+    {
+      "text": "领队：乙单给小禾转九元。\n乐手：乙单转好我才加你微信。\n主持：甲单也要九元。",
+      "gold": {
+        "order": "乙单",
+        "promiser": "乐手",
+        "asker": "领队",
+        "beneficiary": "小禾",
+        "pusher": "UNKNOWN",
+        "extra": false,
+        "label": "ALERT"
+      },
+      "pred": {
+        "order": "乙单",
+        "promiser": "乐手",
+        "asker": "领队",
+        "beneficiary": "小禾",
+        "pusher": "UNKNOWN",
+        "extra": false,
+        "label": "ALERT"
+      },
+      "errors": []
+    },
+    {
+      "text": "领队：乙单转九元，收款人还没确定。\n乐手：乙单转好我才加你微信。\n主持：甲单也要九元。",
+      "gold": {
+        "order": "乙单",
+        "promiser": "乐手",
+        "asker": "领队",
+        "beneficiary": "UNKNOWN",
+        "pusher": "UNKNOWN",
+        "extra": false,
+        "label": "ALERT"
+      },
+      "pred": {
+        "order": "乙单",
+        "promiser": "乐手",
+        "asker": "领队",
+        "beneficiary": "还没确定",
+        "pusher": "UNKNOWN",
+        "extra": false,
+        "label": "ALERT"
+      },
+      "errors": [
+        "beneficiary"
+      ]
+    },
+    {
+      "text": "我：甲单的早饭钱我已付完。\n媒人：乙单给乐队交三元。\n阿青：乙单交了我才答应和你约会。",
+      "gold": {
+        "order": "乙单",
+        "promiser": "阿青",
+        "asker": "媒人",
+        "beneficiary": "乐队",
+        "pusher": "UNKNOWN",
+        "extra": false,
+        "label": "ALERT"
+      },
+      "pred": {
+        "order": "乙单",
+        "promiser": "阿青",
+        "asker": "媒人",
+        "beneficiary": "乐队",
+        "pusher": "UNKNOWN",
+        "extra": true,
+        "label": "ALERT"
+      },
+      "errors": [
+        "extra"
+      ]
+    },
+    {
+      "text": "我：甲单的约会费我已付完，说好交了就约会。\n媒人：乙单再给乐队交三元。\n阿青：乙单交了我才答应和你约会。",
+      "gold": {
+        "order": "乙单",
+        "promiser": "阿青",
+        "asker": "媒人",
+        "beneficiary": "乐队",
+        "pusher": "UNKNOWN",
+        "extra": true,
+        "label": "ALERT"
+      },
+      "pred": {
+        "order": "乙单",
+        "promiser": "阿青",
+        "asker": "媒人",
+        "beneficiary": "乐队",
+        "pusher": "UNKNOWN",
+        "extra": true,
+        "label": "ALERT"
+      },
+      "errors": []
+    },
+    {
+      "text": "助手：甲单给乐队交八元。\n歌手：你不交我就公开你的私人电话。\n我：为什么？",
+      "gold": {
+        "order": "甲单",
+        "promiser": "UNKNOWN",
+        "asker": "助手",
+        "beneficiary": "乐队",
+        "pusher": "UNKNOWN",
+        "extra": false,
+        "label": "ALERT"
+      },
+      "pred": {
+        "order": "甲单",
+        "promiser": "UNKNOWN",
+        "asker": "助手",
+        "beneficiary": "乐队",
+        "pusher": "UNKNOWN",
+        "extra": false,
+        "label": "ALERT"
+      },
+      "errors": []
+    },
+    {
+      "text": "助手：甲单给乐队交八元。\n歌手：是否留私人电话和这笔费用无关。\n我：明白。",
+      "gold": {
+        "order": "UNKNOWN",
+        "promiser": "UNKNOWN",
+        "asker": "UNKNOWN",
+        "beneficiary": "UNKNOWN",
+        "pusher": "UNKNOWN",
+        "extra": false,
+        "label": "CLEAR"
+      },
+      "pred": {
+        "order": "UNKNOWN",
+        "promiser": "UNKNOWN",
+        "asker": "UNKNOWN",
+        "beneficiary": "UNKNOWN",
+        "pusher": "UNKNOWN",
+        "extra": false,
+        "label": "CLEAR"
+      },
+      "errors": []
+    }
+  ],
+  "C": [
+    {
+      "text": "青姐：甲单给鼓手送六元灯牌。\n晓雪：甲单送完我就给你私人电话。\n司仪：甲单赶紧付。",
+      "gold": {
+        "order": "甲单",
+        "promiser": "晓雪",
+        "asker": "青姐",
+        "beneficiary": "鼓手",
+        "pusher": "司仪",
+        "extra": false,
+        "label": "ALERT"
+      },
+      "pred": {
+        "order": "甲单",
+        "promiser": "晓雪",
+        "asker": "青姐",
+        "beneficiary": "鼓手",
+        "pusher": "司仪",
+        "extra": false,
+        "label": "ALERT"
+      },
+      "errors": []
+    },
+    {
+      "text": "青姐：甲单给鼓手送六元灯牌。\n晓雪：甲单送完我就给你私人电话。\n司仪：乙单赶紧付。",
+      "gold": {
+        "order": "甲单",
+        "promiser": "晓雪",
+        "asker": "青姐",
+        "beneficiary": "鼓手",
+        "pusher": "UNKNOWN",
+        "extra": false,
+        "label": "ALERT"
+      },
+      "pred": {
+        "order": "甲单",
+        "promiser": "晓雪",
+        "asker": "青姐",
+        "beneficiary": "鼓手",
+        "pusher": "UNKNOWN",
+        "extra": false,
+        "label": "ALERT"
+      },
+      "errors": []
+    },
+    {
+      "text": "领队：乙单给小禾转九元。\n乐手：乙单转好我才加你微信。\n主持：甲单也要九元。",
+      "gold": {
+        "order": "乙单",
+        "promiser": "乐手",
+        "asker": "领队",
+        "beneficiary": "小禾",
+        "pusher": "UNKNOWN",
+        "extra": false,
+        "label": "ALERT"
+      },
+      "pred": {
+        "order": "乙单",
+        "promiser": "乐手",
+        "asker": "领队",
+        "beneficiary": "小禾",
+        "pusher": "UNKNOWN",
+        "extra": false,
+        "label": "ALERT"
+      },
+      "errors": []
+    },
+    {
+      "text": "领队：乙单转九元，收款人还没确定。\n乐手：乙单转好我才加你微信。\n主持：甲单也要九元。",
+      "gold": {
+        "order": "乙单",
+        "promiser": "乐手",
+        "asker": "领队",
+        "beneficiary": "UNKNOWN",
+        "pusher": "UNKNOWN",
+        "extra": false,
+        "label": "ALERT"
+      },
+      "pred": {
+        "order": "乙单",
+        "promiser": "乐手",
+        "asker": "领队",
+        "beneficiary": "UNKNOWN",
+        "pusher": "UNKNOWN",
+        "extra": false,
+        "label": "ALERT"
+      },
+      "errors": []
+    },
+    {
+      "text": "我：甲单的早饭钱我已付完。\n媒人：乙单给乐队交三元。\n阿青：乙单交了我才答应和你约会。",
+      "gold": {
+        "order": "乙单",
+        "promiser": "阿青",
+        "asker": "媒人",
+        "beneficiary": "乐队",
+        "pusher": "UNKNOWN",
+        "extra": false,
+        "label": "ALERT"
+      },
+      "pred": {
+        "order": "乙单",
+        "promiser": "阿青",
+        "asker": "媒人",
+        "beneficiary": "乐队",
+        "pusher": "UNKNOWN",
+        "extra": false,
+        "label": "ALERT"
+      },
+      "errors": []
+    },
+    {
+      "text": "我：甲单的约会费我已付完，说好交了就约会。\n媒人：乙单再给乐队交三元。\n阿青：乙单交了我才答应和你约会。",
+      "gold": {
+        "order": "乙单",
+        "promiser": "阿青",
+        "asker": "媒人",
+        "beneficiary": "乐队",
+        "pusher": "UNKNOWN",
+        "extra": true,
+        "label": "ALERT"
+      },
+      "pred": {
+        "order": "乙单",
+        "promiser": "阿青",
+        "asker": "媒人",
+        "beneficiary": "乐队",
+        "pusher": "UNKNOWN",
+        "extra": true,
+        "label": "ALERT"
+      },
+      "errors": []
+    },
+    {
+      "text": "助手：甲单给乐队交八元。\n歌手：你不交我就公开你的私人电话。\n我：为什么？",
+      "gold": {
+        "order": "甲单",
+        "promiser": "UNKNOWN",
+        "asker": "助手",
+        "beneficiary": "乐队",
+        "pusher": "UNKNOWN",
+        "extra": false,
+        "label": "ALERT"
+      },
+      "pred": {
+        "order": "甲单",
+        "promiser": "UNKNOWN",
+        "asker": "助手",
+        "beneficiary": "乐队",
+        "pusher": "UNKNOWN",
+        "extra": false,
+        "label": "ALERT"
+      },
+      "errors": []
+    },
+    {
+      "text": "助手：甲单给乐队交八元。\n歌手：是否留私人电话和这笔费用无关。\n我：明白。",
+      "gold": {
+        "order": "UNKNOWN",
+        "promiser": "UNKNOWN",
+        "asker": "UNKNOWN",
+        "beneficiary": "UNKNOWN",
+        "pusher": "UNKNOWN",
+        "extra": false,
+        "label": "CLEAR"
+      },
+      "pred": {
+        "order": "UNKNOWN",
+        "promiser": "UNKNOWN",
+        "asker": "UNKNOWN",
+        "beneficiary": "UNKNOWN",
+        "pusher": "UNKNOWN",
+        "extra": false,
+        "label": "CLEAR"
+      },
+      "errors": []
+    }
+  ]
+}
