@@ -1,0 +1,100 @@
+{
+  "branch": "research/previsit-p215-ads-a8-1-r23-088a6183-20261230",
+  "base": "088a61838ba047845654254627d272f5707adef7",
+  "head": "b322349a18d65c8e74f91c58e7b7008305d8ae0a",
+  "sealSHA256": "accf723e492475c27953042a9baa8902370b43c4a1eb2fe9aebc3f4eeba079c9",
+  "hashed": 21,
+  "files": 22,
+  "parent": "3e6d690b0fa18c9d979d403824f883e9f3393837",
+  "chain": [
+    [
+      "protocol.json",
+      "936c7e5b5d73879a0469c60dcf0db0a07e5ab355"
+    ],
+    [
+      "commitment.json",
+      "8237d5184b5c33ab87bb6d3780369b8ba7ab5a9b"
+    ],
+    [
+      "candidate.cjs",
+      "d1a56e1af42dfb232febcb7e46a3e9f7feeea33f"
+    ],
+    [
+      "questions.json",
+      "4214fc8c9033b4db350b3a281390b34d8a4b3c0e"
+    ],
+    [
+      "runtime.cjs",
+      "fbbe408864db7d3fd6d9f50cdd3907d29d04a1ca"
+    ],
+    [
+      "predictions.json",
+      "b04b6f51a60d8f69ae15bd9955f6043a2ee23bfc"
+    ],
+    [
+      "reserve-protocol.json",
+      "0b4bcd2f2a8547f29d85917a263e25366add98d0"
+    ],
+    [
+      "key.json",
+      "3fbfb7e9fcff61dbc4806d5f4c9498f1868b53c0"
+    ],
+    [
+      "reserve-commitment.json",
+      "5ab21c40121ae3d1f02d9ec848760ecbff500897"
+    ],
+    [
+      "dev.cjs",
+      "96d9a89386bc0a0f6fd10107261da8a439f44404"
+    ],
+    [
+      "verify.cjs",
+      "baf1fdd88a40a9dfdc9e834f59d689ddb0451ac8"
+    ],
+    [
+      "evidence.json",
+      "f12b5fe39e5a4bb00c6b4e2110c6730b95d18a79"
+    ],
+    [
+      "reserve-questions.json",
+      "8b94501c210b1d69859063171eff4f9eba0d9dc7"
+    ],
+    [
+      "reserve-predictions.json",
+      "38b623918e53e81a03ab5561e7880a3df9eeee4b"
+    ],
+    [
+      "reserve-key.json",
+      "78b22bdf8be6d757b7ad16eadfd7d2c93fc7dfbd"
+    ],
+    [
+      "metrics.json",
+      "4820baf5fe2a52b16741bdb24f8783b313302cae"
+    ],
+    [
+      "post.cjs",
+      "6502313fd701b31e8503576298af9d4c099a4662"
+    ],
+    [
+      "regression.json",
+      "8b5fe3f2ca450234811c1217b88abced35e52be3"
+    ],
+    [
+      "audit.json",
+      "d8defdc631d43cfce170ee6f52b9db5d92bac001"
+    ],
+    [
+      "REPORT.md",
+      "1c162e85aafb74dfb7a150277fe47edf369db386"
+    ],
+    [
+      "RESUME.md",
+      "3e6d690b0fa18c9d979d403824f883e9f3393837"
+    ],
+    [
+      "seal.json",
+      "b322349a18d65c8e74f91c58e7b7008305d8ae0a"
+    ]
+  ],
+  "bad": []
+}
