@@ -1,0 +1,2 @@
+const p=require('./predict.cjs')(require('./questions.json'),require('../previsit-p215-ads-a8-1-r14-r1/model.cjs'),require('./model.cjs'))
+console.log(JSON.stringify(process.argv.includes('--score')?require('./score.cjs')(p,require('./reveal.json')):p,null,2))
