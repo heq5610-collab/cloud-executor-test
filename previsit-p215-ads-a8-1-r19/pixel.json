@@ -1,0 +1,214 @@
+{
+  "scope": "Development only. Three Alipay documentation illustrations, one principal visible amount per image. Manual visual labels; no real receipt, no transaction proof. Web image_query fullsize JPEG renditions; origin assets may differ. Fixed upper band with both polarities and largest two-decimal candidate. Does not evaluate secondary amounts or all fields. Role uses layout only and cannot read status text. No autofill.",
+  "limitations": "Thin coupon outline mistaken for payment button. Second pass requires consecutive rows > 0.25 glyph height on same images. A thick ad or failed payment logo could still be misclassified. Repeated 19.00 misread as 419.00, extra 918. Same wrong 185.00 for 145.00 in both modes remains. DUE for cashier mockup with active payment button despite label 实付金额.",
+  "initialCondition": "In pixel.cjs replace thick>H*.25 with button>.8 to recover initial role decision. run = initial, corrected = developer rerun.",
+  "fullCorrect": 1,
+  "bandCorrect": 2,
+  "initialRoleCorrect": 2,
+  "initialJointCorrect": 1,
+  "correctedRoleCorrect": 3,
+  "correctedJointCorrect": 2,
+  "rows": [
+    {
+      "page": "https://opendocs.alipay.com/b/03htan",
+      "source": "https://cdn.nlark.com/yuque/0/2023/png/2450396/1691980203554-2ecb9836-f1e5-45ca-bf7f-35b0ebea9e4b.png",
+      "gold": "19.00",
+      "role": "SUCCESS_DISPLAY",
+      "run": {
+        "w": 490,
+        "h": 645,
+        "full": [],
+        "zone": [],
+        "light": [
+          {
+            "value": "918",
+            "x": 78,
+            "end": 107,
+            "y": 273,
+            "H": 14
+          },
+          {
+            "value": "19.00",
+            "x": 194,
+            "end": 331,
+            "y": 174,
+            "H": 44
+          },
+          {
+            "value": "419.00",
+            "x": 391,
+            "end": 452,
+            "y": 275,
+            "H": 14
+          }
+        ],
+        "fullValue": null,
+        "zoneValue": "19.00",
+        "button": 1,
+        "logo": 0.375,
+        "role": "DUE"
+      },
+      "corrected": {
+        "w": 490,
+        "h": 645,
+        "full": [],
+        "zone": [],
+        "light": [
+          {
+            "value": "918",
+            "x": 78,
+            "end": 107,
+            "y": 273,
+            "H": 14
+          },
+          {
+            "value": "19.00",
+            "x": 194,
+            "end": 331,
+            "y": 174,
+            "H": 44
+          },
+          {
+            "value": "419.00",
+            "x": 391,
+            "end": 452,
+            "y": 275,
+            "H": 14
+          }
+        ],
+        "fullValue": null,
+        "zoneValue": "19.00",
+        "button": 1,
+        "logo": 0.375,
+        "thickness": 2,
+        "role": "SUCCESS_DISPLAY"
+      }
+    },
+    {
+      "page": "https://opendocs.alipay.com/open/140/104600?pathHash=dc743561",
+      "source": "https://cdn.nlark.com/yuque/0/2022/png/179989/1652776024473-d3ced605-81fe-4a1e-bd2d-ffffad808b36.png",
+      "gold": "145.00",
+      "role": "SUCCESS_DISPLAY",
+      "run": {
+        "w": 540,
+        "h": 960,
+        "full": [
+          {
+            "value": "185.00",
+            "x": 192,
+            "end": 313,
+            "y": 300,
+            "H": 31
+          }
+        ],
+        "zone": [
+          {
+            "value": "185.00",
+            "x": 192,
+            "end": 313,
+            "y": 300,
+            "H": 31
+          }
+        ],
+        "light": [],
+        "fullValue": "185.00",
+        "zoneValue": "185.00",
+        "button": 0.3588709677419355,
+        "logo": 0.9193548387096774,
+        "role": "SUCCESS_DISPLAY"
+      },
+      "corrected": {
+        "w": 540,
+        "h": 960,
+        "full": [
+          {
+            "value": "185.00",
+            "x": 192,
+            "end": 313,
+            "y": 300,
+            "H": 31
+          }
+        ],
+        "zone": [
+          {
+            "value": "185.00",
+            "x": 192,
+            "end": 313,
+            "y": 300,
+            "H": 31
+          }
+        ],
+        "light": [],
+        "fullValue": "185.00",
+        "zoneValue": "185.00",
+        "button": 0.3588709677419355,
+        "logo": 0.9193548387096774,
+        "thickness": 0,
+        "role": "SUCCESS_DISPLAY"
+      }
+    },
+    {
+      "page": "https://opendocs.alipay.com/open/204/0191v1?pathHash=d80d9069",
+      "source": "https://cdn.nlark.com/yuque/0/2021/jpeg/179989/1637133543040-9c16fcbf-46bf-4917-947e-da4e9493911f.jpeg",
+      "gold": "2088.00",
+      "role": "DUE",
+      "run": {
+        "w": 1536,
+        "h": 1321,
+        "full": [
+          {
+            "value": "2088.00",
+            "x": 266,
+            "end": 443,
+            "y": 509,
+            "H": 38
+          }
+        ],
+        "zone": [
+          {
+            "value": "2088.00",
+            "x": 266,
+            "end": 443,
+            "y": 509,
+            "H": 38
+          }
+        ],
+        "light": [],
+        "fullValue": "2088.00",
+        "zoneValue": "2088.00",
+        "button": 1,
+        "logo": 0.5,
+        "role": "DUE"
+      },
+      "corrected": {
+        "w": 1536,
+        "h": 1321,
+        "full": [
+          {
+            "value": "2088.00",
+            "x": 266,
+            "end": 443,
+            "y": 509,
+            "H": 38
+          }
+        ],
+        "zone": [
+          {
+            "value": "2088.00",
+            "x": 266,
+            "end": 443,
+            "y": 509,
+            "H": 38
+          }
+        ],
+        "light": [],
+        "fullValue": "2088.00",
+        "zoneValue": "2088.00",
+        "button": 1,
+        "logo": 0.5,
+        "thickness": 20,
+        "role": "DUE"
+      }
+    }
+  ]
+}
