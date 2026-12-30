@@ -1,0 +1,14 @@
+{
+  "base": "fa71a1f4c02216a40393e6d8ebfbb4875b5140a0",
+  "sha256": {
+    "REPORT.md": "d40fb5de659f53bc4ca6f01e9780ed4b84fce46fb06e03f7b70e8e994fe6e19b",
+    "coverage.csv": "e8da4bdfea69aa87a829a4f5dd7c9dd929dabf78f9a55d46486eb81dafd3e431",
+    "ads.csv": "f7feb0f2b1c4c5b39786aa7c1e1da02601fb98d21aab55e38e85edb9fe070480",
+    "evidence.json": "e67bde637fd58a3f38bde495ab7c0d32b3f377a5b73a9d73606c08848e46b389",
+    "protocol.json": "3935c9768d42af8f35f9332f633fb8ab694a234805f96bb5ff2d771aca5d5088",
+    "verify.cjs": "428c9b8fad282498d595bcb57873a283dd54a30fa4c0c5d3c43f97f241d3c4a0",
+    "results.json": "bff00bec018b8375067e5775c0615f78ba29422d53cbb39154d2cf6538bd216a",
+    "audit.json": "f9899a2c1deca601a061facae8120a0c6017ffbf8d86cc273851979798d90336",
+    "RESUME.md": "102a937a609c4a46ece0e38d7c256c88a3e6b101f5c91ce1b774ba98d88dded4"
+  }
+}
