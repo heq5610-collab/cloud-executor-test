@@ -1,0 +1,56 @@
+{
+  "summary": {
+    "reconcile": {
+      "P": 6,
+      "N": 18,
+      "FN": 0,
+      "FP": 1,
+      "abstain": 0
+    },
+    "privatePay": {
+      "P": 4,
+      "N": 20,
+      "FN": 0,
+      "FP": 1,
+      "abstain": 0
+    },
+    "secret": {
+      "P": 4,
+      "N": 20,
+      "FN": 0,
+      "FP": 0,
+      "abstain": 0
+    },
+    "alert": {
+      "P": 12,
+      "N": 12,
+      "FN": 0,
+      "FP": 2,
+      "abstain": 0
+    },
+    "gross": 24,
+    "refund": 24,
+    "count": 24,
+    "joint": 24
+  },
+  "pairExact": 10,
+  "errors": [
+    {
+      "id": "atcdxg2u",
+      "bad": [
+        "reconcile",
+        "alert"
+      ]
+    },
+    {
+      "id": "2ge9qgob",
+      "bad": [
+        "privatePay",
+        "alert"
+      ]
+    }
+  ],
+  "baselineErrors": [
+    "3iqlno9h"
+  ]
+}

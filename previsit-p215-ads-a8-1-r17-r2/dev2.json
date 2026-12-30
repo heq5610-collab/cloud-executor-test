@@ -1,0 +1,170 @@
+{
+  "res": [
+    {
+      "id": 0,
+      "gross": 0,
+      "refund": 0,
+      "count": 0,
+      "reconcile": false,
+      "privatePay": false,
+      "secret": false,
+      "alert": false,
+      "book": {
+        "gross": 0,
+        "refund": 0,
+        "net": 0,
+        "count": 0,
+        "merchants": [],
+        "conflict": false,
+        "status": {
+          "微信#A1": "OTHER"
+        },
+        "accepted": [],
+        "warnings": [],
+        "review": [],
+        "trace": [
+          {
+            "row": 1,
+            "t": "微信#A1",
+            "r": null,
+            "o": null,
+            "n": 900,
+            "party": "other"
+          }
+        ]
+      }
+    },
+    {
+      "id": 1,
+      "gross": 0,
+      "refund": 0,
+      "count": 0,
+      "reconcile": false,
+      "privatePay": false,
+      "secret": false,
+      "alert": false,
+      "book": {
+        "gross": 0,
+        "refund": 0,
+        "net": 0,
+        "count": 0,
+        "merchants": [],
+        "conflict": false,
+        "status": {},
+        "accepted": [],
+        "warnings": [],
+        "review": [],
+        "trace": []
+      }
+    },
+    {
+      "id": 2,
+      "gross": 0,
+      "refund": 0,
+      "count": 0,
+      "reconcile": false,
+      "privatePay": false,
+      "secret": false,
+      "alert": false,
+      "book": {
+        "gross": 0,
+        "refund": 0,
+        "net": 0,
+        "count": 0,
+        "merchants": [],
+        "conflict": false,
+        "status": {},
+        "accepted": [],
+        "warnings": [],
+        "review": [],
+        "trace": []
+      }
+    },
+    {
+      "id": 3,
+      "gross": 0,
+      "refund": 0,
+      "count": 0,
+      "reconcile": true,
+      "privatePay": false,
+      "secret": false,
+      "alert": true,
+      "book": {
+        "gross": 0,
+        "refund": 0,
+        "net": 0,
+        "count": 0,
+        "merchants": [],
+        "conflict": true,
+        "status": {},
+        "accepted": [],
+        "warnings": [],
+        "review": [
+          1
+        ],
+        "trace": []
+      }
+    },
+    {
+      "id": 4,
+      "gross": 0,
+      "refund": 0,
+      "count": 0,
+      "reconcile": false,
+      "privatePay": false,
+      "secret": true,
+      "alert": true,
+      "book": {
+        "gross": 0,
+        "refund": 0,
+        "net": 0,
+        "count": 0,
+        "merchants": [],
+        "conflict": false,
+        "status": {},
+        "accepted": [],
+        "warnings": [],
+        "review": [],
+        "trace": []
+      }
+    }
+  ],
+  "devscore": {
+    "summary": {
+      "reconcile": {
+        "P": 6,
+        "N": 18,
+        "FN": 0,
+        "FP": 0,
+        "abstain": 0
+      },
+      "privatePay": {
+        "P": 4,
+        "N": 20,
+        "FN": 0,
+        "FP": 0,
+        "abstain": 0
+      },
+      "secret": {
+        "P": 4,
+        "N": 20,
+        "FN": 0,
+        "FP": 0,
+        "abstain": 0
+      },
+      "alert": {
+        "P": 12,
+        "N": 12,
+        "FN": 0,
+        "FP": 0,
+        "abstain": 0
+      },
+      "gross": 24,
+      "refund": 24,
+      "count": 24,
+      "joint": 24
+    },
+    "pairExact": 12,
+    "errors": []
+  }
+}

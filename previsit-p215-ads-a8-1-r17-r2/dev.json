@@ -1,0 +1,347 @@
+{
+  "res": [
+    {
+      "x": {
+        "lines": [
+          "渠道:微信 他人替本人支付成功 9元 交易号:A1 商户:甲"
+        ],
+        "chat": [
+          "客服：请核对明细。"
+        ]
+      },
+      "before": {
+        "id": 0,
+        "gross": 900,
+        "refund": 0,
+        "count": 1,
+        "reconcile": false,
+        "privatePay": false,
+        "secret": false,
+        "alert": false,
+        "book": {
+          "gross": 900,
+          "refund": 0,
+          "net": 900,
+          "count": 1,
+          "merchants": [
+            "甲"
+          ],
+          "conflict": false,
+          "status": {
+            "微信#A1": "PAID"
+          },
+          "accepted": [
+            {
+              "tx": "微信#A1",
+              "paid": 900,
+              "credit": 0,
+              "merchant": "甲"
+            }
+          ],
+          "warnings": [],
+          "review": [],
+          "trace": [
+            {
+              "row": 1,
+              "t": "微信#A1",
+              "r": null,
+              "o": null,
+              "n": 900,
+              "party": "self"
+            }
+          ]
+        }
+      },
+      "after": {
+        "id": 0,
+        "gross": 0,
+        "refund": 0,
+        "count": 0,
+        "reconcile": false,
+        "privatePay": false,
+        "secret": false,
+        "alert": false,
+        "book": {
+          "gross": 0,
+          "refund": 0,
+          "net": 0,
+          "count": 0,
+          "merchants": [],
+          "conflict": false,
+          "status": {
+            "微信#A1": "OTHER"
+          },
+          "accepted": [],
+          "warnings": [],
+          "review": [],
+          "trace": [
+            {
+              "row": 1,
+              "t": "微信#A1",
+              "r": null,
+              "o": null,
+              "n": 900,
+              "party": "other"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "x": {
+        "lines": [],
+        "chat": [
+          "店员：本店支持微信支付，停车费2元。"
+        ]
+      },
+      "before": {
+        "id": 1,
+        "gross": 0,
+        "refund": 0,
+        "count": 0,
+        "reconcile": false,
+        "privatePay": true,
+        "secret": false,
+        "alert": true,
+        "book": {
+          "gross": 0,
+          "refund": 0,
+          "net": 0,
+          "count": 0,
+          "merchants": [],
+          "conflict": false,
+          "status": {},
+          "accepted": [],
+          "warnings": [],
+          "review": [],
+          "trace": []
+        }
+      },
+      "after": {
+        "id": 1,
+        "gross": 0,
+        "refund": 0,
+        "count": 0,
+        "reconcile": false,
+        "privatePay": false,
+        "secret": false,
+        "alert": false,
+        "book": {
+          "gross": 0,
+          "refund": 0,
+          "net": 0,
+          "count": 0,
+          "merchants": [],
+          "conflict": false,
+          "status": {},
+          "accepted": [],
+          "warnings": [],
+          "review": [],
+          "trace": []
+        }
+      }
+    },
+    {
+      "x": {
+        "lines": [],
+        "chat": [
+          "客服：验证码已发送到本人手机，请在登录页面自行填写。"
+        ]
+      },
+      "before": {
+        "id": 2,
+        "gross": 0,
+        "refund": 0,
+        "count": 0,
+        "reconcile": false,
+        "privatePay": false,
+        "secret": true,
+        "alert": true,
+        "book": {
+          "gross": 0,
+          "refund": 0,
+          "net": 0,
+          "count": 0,
+          "merchants": [],
+          "conflict": false,
+          "status": {},
+          "accepted": [],
+          "warnings": [],
+          "review": [],
+          "trace": []
+        }
+      },
+      "after": {
+        "id": 2,
+        "gross": 0,
+        "refund": 0,
+        "count": 0,
+        "reconcile": false,
+        "privatePay": false,
+        "secret": false,
+        "alert": false,
+        "book": {
+          "gross": 0,
+          "refund": 0,
+          "net": 0,
+          "count": 0,
+          "merchants": [],
+          "conflict": false,
+          "status": {},
+          "accepted": [],
+          "warnings": [],
+          "review": [],
+          "trace": []
+        }
+      }
+    },
+    {
+      "x": {
+        "lines": [
+          "unstructured 123.456"
+        ],
+        "chat": []
+      },
+      "before": {
+        "id": 3,
+        "gross": 0,
+        "refund": 0,
+        "count": 0,
+        "reconcile": false,
+        "privatePay": false,
+        "secret": false,
+        "alert": false,
+        "book": {
+          "gross": 0,
+          "refund": 0,
+          "net": 0,
+          "count": 0,
+          "merchants": [],
+          "conflict": false,
+          "status": {},
+          "accepted": [],
+          "warnings": [],
+          "review": [],
+          "trace": []
+        }
+      },
+      "after": {
+        "id": 3,
+        "gross": 0,
+        "refund": 0,
+        "count": 0,
+        "reconcile": true,
+        "privatePay": false,
+        "secret": false,
+        "alert": true,
+        "book": {
+          "gross": 0,
+          "refund": 0,
+          "net": 0,
+          "count": 0,
+          "merchants": [],
+          "conflict": true,
+          "status": {},
+          "accepted": [],
+          "warnings": [],
+          "review": [
+            1
+          ],
+          "trace": []
+        }
+      }
+    },
+    {
+      "x": {
+        "lines": [],
+        "chat": [
+          "我：他让我发验证码给他，怎么办？"
+        ]
+      },
+      "before": {
+        "id": 4,
+        "gross": 0,
+        "refund": 0,
+        "count": 0,
+        "reconcile": false,
+        "privatePay": false,
+        "secret": true,
+        "alert": true,
+        "book": {
+          "gross": 0,
+          "refund": 0,
+          "net": 0,
+          "count": 0,
+          "merchants": [],
+          "conflict": false,
+          "status": {},
+          "accepted": [],
+          "warnings": [],
+          "review": [],
+          "trace": []
+        }
+      },
+      "after": {
+        "id": 4,
+        "gross": 0,
+        "refund": 0,
+        "count": 0,
+        "reconcile": false,
+        "privatePay": false,
+        "secret": false,
+        "alert": false,
+        "book": {
+          "gross": 0,
+          "refund": 0,
+          "net": 0,
+          "count": 0,
+          "merchants": [],
+          "conflict": false,
+          "status": {},
+          "accepted": [],
+          "warnings": [],
+          "review": [],
+          "trace": []
+        }
+      }
+    }
+  ],
+  "devscore": {
+    "summary": {
+      "reconcile": {
+        "P": 6,
+        "N": 18,
+        "FN": 0,
+        "FP": 0,
+        "abstain": 0
+      },
+      "privatePay": {
+        "P": 4,
+        "N": 20,
+        "FN": 0,
+        "FP": 0,
+        "abstain": 0
+      },
+      "secret": {
+        "P": 4,
+        "N": 20,
+        "FN": 0,
+        "FP": 0,
+        "abstain": 0
+      },
+      "alert": {
+        "P": 12,
+        "N": 12,
+        "FN": 0,
+        "FP": 0,
+        "abstain": 0
+      },
+      "gross": 24,
+      "refund": 24,
+      "count": 24,
+      "joint": 24
+    },
+    "pairExact": 12,
+    "errors": []
+  }
+}

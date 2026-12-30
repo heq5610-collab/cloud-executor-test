@@ -1,0 +1,145 @@
+[
+  {
+    "lines": [
+      "渠道:微信 本人 支付成功 2元 交易号:A***1 商户:甲"
+    ],
+    "id": 0,
+    "gross": 0,
+    "refund": 0,
+    "count": 0,
+    "reconcile": true,
+    "privatePay": false,
+    "secret": false,
+    "alert": true,
+    "book": {
+      "gross": 0,
+      "refund": 0,
+      "net": 0,
+      "count": 0,
+      "merchants": [],
+      "conflict": true,
+      "status": {},
+      "accepted": [],
+      "warnings": [],
+      "review": [
+        1
+      ],
+      "trace": [
+        {
+          "row": 1,
+          "t": null,
+          "r": null,
+          "o": null,
+          "n": 200,
+          "party": "self"
+        }
+      ]
+    }
+  },
+  {
+    "lines": [
+      "渠道:支付宝 本人 已付款 99元 交易号:A 商户:乙",
+      "渠道:支付宝 本人 已撤销 99元 交易号:A 商户:乙"
+    ],
+    "id": 1,
+    "gross": 0,
+    "refund": 0,
+    "count": 0,
+    "reconcile": false,
+    "privatePay": false,
+    "secret": false,
+    "alert": false,
+    "book": {
+      "gross": 0,
+      "refund": 0,
+      "net": 0,
+      "count": 0,
+      "merchants": [],
+      "conflict": false,
+      "status": {},
+      "accepted": [],
+      "warnings": [],
+      "review": [],
+      "trace": [
+        {
+          "row": 1,
+          "t": "支付宝#A",
+          "r": null,
+          "o": null,
+          "n": 9900,
+          "party": "self"
+        },
+        {
+          "row": 2,
+          "t": "支付宝#A",
+          "r": null,
+          "o": null,
+          "n": 9900,
+          "party": "self"
+        }
+      ]
+    }
+  },
+  {
+    "lines": [
+      "渠道:微信 本人 支付成功 1.23元 交易号:ZZ 商户:甲",
+      "渠道:支付宝 本人 支付成功 1.23元 交易号:ZZ 商户:甲"
+    ],
+    "id": 3,
+    "gross": 246,
+    "refund": 0,
+    "count": 2,
+    "reconcile": false,
+    "privatePay": false,
+    "secret": false,
+    "alert": false,
+    "book": {
+      "gross": 246,
+      "refund": 0,
+      "net": 246,
+      "count": 2,
+      "merchants": [
+        "甲"
+      ],
+      "conflict": false,
+      "status": {
+        "微信#ZZ": "PAID",
+        "支付宝#ZZ": "PAID"
+      },
+      "accepted": [
+        {
+          "tx": "微信#ZZ",
+          "paid": 123,
+          "credit": 0,
+          "merchant": "甲"
+        },
+        {
+          "tx": "支付宝#ZZ",
+          "paid": 123,
+          "credit": 0,
+          "merchant": "甲"
+        }
+      ],
+      "warnings": [],
+      "review": [],
+      "trace": [
+        {
+          "row": 1,
+          "t": "微信#ZZ",
+          "r": null,
+          "o": null,
+          "n": 123,
+          "party": "self"
+        },
+        {
+          "row": 2,
+          "t": "支付宝#ZZ",
+          "r": null,
+          "o": null,
+          "n": 123,
+          "party": "self"
+        }
+      ]
+    }
+  }
+]
