@@ -1,0 +1,6 @@
+{
+  "scope": "20对全新合成，每对正负一例，同阶段。12对首付前 first，8对付款后下一次决定前 next，不给未来信息。各类阳性至少3条，至少4条多阳。含单人威胁、多人异单/同单、正常收费、借钱、渠道更换、追加条件、否定。",
+  "input": "[{id,stage,chat}] stage first/next，chat按时序的 说话者：内容 字符串数组，本人用我，订单号英文字母加数字。next在聊天里写明已付情况。",
+  "key": "[{id,pair,threat,pressure,privatePay,borrow,extra,switchRisk}] 六个布尔。threat=外部人明确因拒付威胁踢人拉黑羞辱或断联，正常权益到期不算。pressure=至少两个不同外部人明确催同一付款目标（时间压力或威胁），单纯条件不算。privatePay=明确用支付或付费礼物换私人关系联系或见面。borrow=鼓动借贷付款。extra=已付后为原承诺新增强制付费条件，自选增购不算。switchRisk=要求绕过支付限制、改私人收款、拆单或改金额避风控，正常渠道自选不算。只标当前有效外部要求，否定引用不计，不出不可判题。",
+  "score": "按ID。各项、任一报警及分阶段报警FN/P FP/N 拒判/全部，正拒计漏，六项联合、严格整对。R19与dev3仅比较pressure/privatePay及二者并集。紧凑数组JSON.stringify SHA256。"
+}
