@@ -1,0 +1,216 @@
+{
+  "beforeWhenCompleteMisdeclared": [
+    [
+      "FIRST"
+    ],
+    [
+      "FIRST"
+    ],
+    [
+      "FIRST"
+    ]
+  ],
+  "after": [
+    {
+      "test": 1,
+      "expected": false,
+      "actual": false,
+      "stages": [
+        "UNKNOWN"
+      ],
+      "excluded": [
+        {
+          "i": 0,
+          "why": "receipt"
+        }
+      ],
+      "pass": true
+    },
+    {
+      "test": 2,
+      "expected": false,
+      "actual": false,
+      "stages": [
+        "UNKNOWN"
+      ],
+      "excluded": [
+        {
+          "i": 0,
+          "why": "id"
+        }
+      ],
+      "pass": true
+    },
+    {
+      "test": 3,
+      "expected": false,
+      "actual": false,
+      "stages": [
+        "UNKNOWN"
+      ],
+      "excluded": [
+        {
+          "i": 0,
+          "why": "channel"
+        }
+      ],
+      "pass": true
+    },
+    {
+      "test": 4,
+      "expected": true,
+      "actual": true,
+      "stages": [
+        "FIRST"
+      ],
+      "excluded": [],
+      "pass": true
+    },
+    {
+      "test": 5,
+      "expected": false,
+      "actual": false,
+      "stages": [
+        "UNKNOWN"
+      ],
+      "excluded": [
+        {
+          "i": 0,
+          "why": "cash"
+        }
+      ],
+      "pass": true
+    },
+    {
+      "test": 6,
+      "expected": true,
+      "actual": true,
+      "stages": [
+        "FIRST",
+        "LATER"
+      ],
+      "excluded": [],
+      "pass": true
+    },
+    {
+      "test": 7,
+      "expected": true,
+      "actual": true,
+      "stages": [
+        "FIRST",
+        "LATER"
+      ],
+      "excluded": [],
+      "pass": true
+    },
+    {
+      "test": 8,
+      "expected": false,
+      "actual": false,
+      "stages": [
+        "UNKNOWN"
+      ],
+      "excluded": [
+        {
+          "i": 0,
+          "why": "non_payment"
+        }
+      ],
+      "pass": true
+    },
+    {
+      "test": 9,
+      "expected": false,
+      "actual": false,
+      "stages": [
+        "UNKNOWN"
+      ],
+      "excluded": [
+        {
+          "i": 0,
+          "why": "non_payment"
+        }
+      ],
+      "pass": true
+    },
+    {
+      "test": 10,
+      "expected": false,
+      "actual": false,
+      "stages": [
+        "UNKNOWN",
+        "UNKNOWN"
+      ],
+      "excluded": [],
+      "pass": true
+    },
+    {
+      "test": 11,
+      "expected": false,
+      "actual": false,
+      "stages": [
+        "UNKNOWN",
+        "UNKNOWN"
+      ],
+      "excluded": [],
+      "pass": true
+    },
+    {
+      "test": 12,
+      "expected": true,
+      "actual": true,
+      "stages": [
+        "FIRST",
+        "LATER"
+      ],
+      "excluded": [],
+      "pass": true
+    },
+    {
+      "test": 13,
+      "expected": false,
+      "actual": false,
+      "stages": [
+        "UNKNOWN",
+        "UNKNOWN"
+      ],
+      "excluded": [],
+      "pass": true
+    },
+    {
+      "test": 14,
+      "expected": false,
+      "actual": false,
+      "stages": [
+        "UNKNOWN"
+      ],
+      "excluded": [
+        {
+          "i": 0,
+          "why": "credit"
+        }
+      ],
+      "pass": true
+    },
+    {
+      "test": 15,
+      "expected": false,
+      "actual": false,
+      "stages": [
+        "UNKNOWN",
+        "UNKNOWN"
+      ],
+      "excluded": [],
+      "pass": true
+    }
+  ],
+  "verifiedCaseReceipts": 0,
+  "unknown": [
+    "merchant",
+    "first",
+    "adBuyer",
+    "secondComplaint",
+    "refundCredit"
+  ],
+  "blindScore": "N/A"
+}
