@@ -1,0 +1,9 @@
+{
+  "priorSeal": "4c6a7edf039f27cfe7b694a0d8fe3922f1b95bcb39c85976a5beccaec7ca2543",
+  "priorSourcesVerified": [
+    "model.cjs",
+    "dev2.cjs"
+  ],
+  "independent": "72556998按ID复算三组各32条。R19、R18、R18-dev2综合FN/FP分别2/3、7/3、3/5。R19两标记全对27，催付集合29，承诺集合30，联合全对26，严格整对11。仅一例双阳。P3异单单人威胁被协议排除，阴性不等同安全；P4正常运费也可能构成多人催付，不能推定诈骗。",
+  "pixelSource": "4b4a88c22b7615a36c018f95284b330b3dfa1966"
+}

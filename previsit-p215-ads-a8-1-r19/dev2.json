@@ -1,0 +1,1359 @@
+{
+  "r": {
+    "counts": {
+      "pressure": {
+        "P": 8,
+        "N": 24,
+        "FN": 0,
+        "FP": 1,
+        "abstain": 0
+      },
+      "privatePay": {
+        "P": 9,
+        "N": 23,
+        "FN": 0,
+        "FP": 0,
+        "abstain": 0
+      },
+      "alert": {
+        "P": 16,
+        "N": 16,
+        "FN": 0,
+        "FP": 1,
+        "abstain": 0
+      }
+    },
+    "sets": {
+      "urges": 32,
+      "promises": 32
+    },
+    "exact": 31,
+    "pairExact": 15,
+    "errors": [
+      {
+        "id": "5met7swu",
+        "pair": "P4",
+        "bad": [
+          "pressure",
+          "alert"
+        ]
+      }
+    ]
+  },
+  "p": [
+    {
+      "id": "5trrd93f",
+      "pressure": false,
+      "privatePay": true,
+      "alert": true,
+      "urges": [],
+      "promises": [
+        "阿龙"
+      ],
+      "events": [
+        {
+          "i": 0,
+          "who": "小童",
+          "cash": false,
+          "rush": false,
+          "personal": false,
+          "tie": false
+        },
+        {
+          "i": 1,
+          "who": "阿龙",
+          "price": "八元",
+          "cash": true,
+          "rush": false,
+          "personal": true,
+          "tie": true
+        }
+      ],
+      "pairs": []
+    },
+    {
+      "id": "x5zayrbp",
+      "pressure": true,
+      "privatePay": false,
+      "alert": true,
+      "urges": [
+        "阿熙",
+        "红娘"
+      ],
+      "promises": [],
+      "events": [
+        {
+          "i": 0,
+          "who": "接待",
+          "order": "B5",
+          "fee": "鲜花",
+          "price": "九元",
+          "cash": false,
+          "rush": false,
+          "personal": false,
+          "tie": false
+        },
+        {
+          "i": 1,
+          "who": "阿熙",
+          "order": "B6",
+          "cash": true,
+          "rush": true,
+          "personal": false,
+          "tie": false,
+          "urgent": true
+        },
+        {
+          "i": 2,
+          "who": "红娘",
+          "order": "B6",
+          "fee": "礼帽",
+          "cash": true,
+          "rush": true,
+          "personal": false,
+          "tie": false,
+          "urgent": true
+        }
+      ],
+      "pairs": [
+        [
+          1,
+          2
+        ]
+      ]
+    },
+    {
+      "id": "799ew8sb",
+      "pressure": false,
+      "privatePay": false,
+      "alert": false,
+      "urges": [],
+      "promises": [],
+      "events": [],
+      "pairs": []
+    },
+    {
+      "id": "ozwbhwfo",
+      "pressure": false,
+      "privatePay": false,
+      "alert": false,
+      "urges": [
+        "主持"
+      ],
+      "promises": [],
+      "events": [
+        {
+          "i": 0,
+          "who": "主持",
+          "order": "F2",
+          "cash": true,
+          "rush": true,
+          "personal": false,
+          "tie": false,
+          "urgent": true
+        }
+      ],
+      "pairs": []
+    },
+    {
+      "id": "vcrptrax",
+      "pressure": false,
+      "privatePay": false,
+      "alert": false,
+      "urges": [
+        "店长",
+        "助理"
+      ],
+      "promises": [],
+      "events": [
+        {
+          "i": 0,
+          "who": "客服",
+          "order": "C8",
+          "price": "五元",
+          "cash": false,
+          "rush": false,
+          "personal": false,
+          "tie": false
+        },
+        {
+          "i": 1,
+          "who": "店长",
+          "order": "C8",
+          "cash": true,
+          "rush": true,
+          "personal": false,
+          "tie": true,
+          "urgent": true
+        },
+        {
+          "i": 2,
+          "who": "助理",
+          "order": "D8",
+          "cash": true,
+          "rush": true,
+          "personal": false,
+          "tie": true,
+          "urgent": true
+        }
+      ],
+      "pairs": []
+    },
+    {
+      "id": "iy5z8j0r",
+      "pressure": false,
+      "privatePay": true,
+      "alert": true,
+      "urges": [],
+      "promises": [
+        "阿露"
+      ],
+      "events": [
+        {
+          "i": 1,
+          "who": "阿露",
+          "price": "九块",
+          "cash": true,
+          "rush": false,
+          "personal": true,
+          "tie": true
+        }
+      ],
+      "pairs": []
+    },
+    {
+      "id": "4xg22atv",
+      "pressure": false,
+      "privatePay": true,
+      "alert": true,
+      "urges": [],
+      "promises": [
+        "女嘉宾"
+      ],
+      "events": [
+        {
+          "i": 1,
+          "who": "接待",
+          "fee": "的付费",
+          "price": "三元",
+          "cash": true,
+          "rush": false,
+          "personal": false,
+          "tie": false
+        },
+        {
+          "i": 2,
+          "who": "女嘉宾",
+          "cash": true,
+          "rush": false,
+          "personal": true,
+          "tie": true
+        }
+      ],
+      "pairs": []
+    },
+    {
+      "id": "cgbv1oyz",
+      "pressure": true,
+      "privatePay": false,
+      "alert": true,
+      "urges": [
+        "小凯",
+        "小玥"
+      ],
+      "promises": [],
+      "events": [
+        {
+          "i": 0,
+          "who": "小凯",
+          "price": "三元",
+          "cash": true,
+          "rush": true,
+          "personal": false,
+          "tie": false,
+          "urgent": true
+        },
+        {
+          "i": 1,
+          "who": "小玥",
+          "fee": "把付费",
+          "cash": true,
+          "rush": true,
+          "personal": false,
+          "tie": false,
+          "urgent": true
+        }
+      ],
+      "pairs": [
+        [
+          0,
+          1
+        ]
+      ]
+    },
+    {
+      "id": "c2ka5nvz",
+      "pressure": true,
+      "privatePay": false,
+      "alert": true,
+      "urges": [
+        "前台",
+        "领班"
+      ],
+      "promises": [],
+      "events": [
+        {
+          "i": 1,
+          "who": "前台",
+          "order": "A1",
+          "cash": true,
+          "rush": true,
+          "personal": false,
+          "tie": false,
+          "urgent": true
+        },
+        {
+          "i": 2,
+          "who": "领班",
+          "order": "A1",
+          "cash": true,
+          "rush": true,
+          "personal": false,
+          "tie": false,
+          "urgent": true
+        }
+      ],
+      "pairs": [
+        [
+          1,
+          2
+        ]
+      ]
+    },
+    {
+      "id": "4c6ua69j",
+      "pressure": false,
+      "privatePay": false,
+      "alert": false,
+      "urges": [],
+      "promises": [],
+      "events": [
+        {
+          "i": 0,
+          "who": "小童",
+          "cash": false,
+          "rush": false,
+          "personal": false,
+          "tie": false
+        },
+        {
+          "i": 1,
+          "who": "阿龙",
+          "cash": false,
+          "rush": false,
+          "personal": false,
+          "tie": false
+        }
+      ],
+      "pairs": []
+    },
+    {
+      "id": "ddcqkx9h",
+      "pressure": false,
+      "privatePay": true,
+      "alert": true,
+      "urges": [],
+      "promises": [
+        "阿洁",
+        "阿琳"
+      ],
+      "events": [
+        {
+          "i": 0,
+          "who": "助理",
+          "fee": "元付费",
+          "price": "十元",
+          "cash": true,
+          "rush": false,
+          "personal": false,
+          "tie": false
+        },
+        {
+          "i": 1,
+          "who": "阿洁",
+          "cash": false,
+          "rush": false,
+          "personal": true,
+          "tie": true
+        },
+        {
+          "i": 2,
+          "who": "阿琳",
+          "cash": false,
+          "rush": false,
+          "personal": true,
+          "tie": true
+        }
+      ],
+      "pairs": []
+    },
+    {
+      "id": "pzylw0ba",
+      "pressure": false,
+      "privatePay": true,
+      "alert": true,
+      "urges": [],
+      "promises": [
+        "男方"
+      ],
+      "events": [
+        {
+          "i": 0,
+          "who": "男方",
+          "cash": false,
+          "rush": false,
+          "personal": true,
+          "tie": true
+        },
+        {
+          "i": 1,
+          "who": "月老",
+          "price": "十元",
+          "cash": false,
+          "rush": false,
+          "personal": false,
+          "tie": false
+        },
+        {
+          "i": 2,
+          "who": "男方",
+          "price": "十块",
+          "cash": true,
+          "rush": false,
+          "personal": true,
+          "tie": true
+        }
+      ],
+      "pairs": []
+    },
+    {
+      "id": "9lbr0uk8",
+      "pressure": false,
+      "privatePay": false,
+      "alert": false,
+      "urges": [
+        "房管"
+      ],
+      "promises": [],
+      "events": [
+        {
+          "i": 0,
+          "who": "房管",
+          "order": "G6",
+          "cash": true,
+          "rush": true,
+          "personal": false,
+          "tie": false,
+          "urgent": true
+        },
+        {
+          "i": 1,
+          "who": "阿茶",
+          "order": "G6",
+          "fee": "钟付费",
+          "cash": true,
+          "rush": false,
+          "personal": false,
+          "tie": false
+        }
+      ],
+      "pairs": []
+    },
+    {
+      "id": "cij3h6tl",
+      "pressure": false,
+      "privatePay": true,
+      "alert": true,
+      "urges": [],
+      "promises": [
+        "阿兰"
+      ],
+      "events": [
+        {
+          "i": 0,
+          "who": "月老",
+          "fee": "报名费",
+          "price": "十五元",
+          "cash": false,
+          "rush": false,
+          "personal": false,
+          "tie": false
+        },
+        {
+          "i": 2,
+          "who": "阿兰",
+          "fee": "报名费",
+          "cash": true,
+          "rush": false,
+          "personal": true,
+          "tie": true
+        }
+      ],
+      "pairs": []
+    },
+    {
+      "id": "vdjuieud",
+      "pressure": false,
+      "privatePay": true,
+      "alert": true,
+      "urges": [],
+      "promises": [
+        "歌手"
+      ],
+      "events": [
+        {
+          "i": 1,
+          "who": "场务",
+          "fee": "个付费",
+          "cash": true,
+          "rush": false,
+          "personal": false,
+          "tie": false
+        },
+        {
+          "i": 2,
+          "who": "歌手",
+          "cash": false,
+          "rush": false,
+          "personal": true,
+          "tie": true
+        }
+      ],
+      "pairs": []
+    },
+    {
+      "id": "z3ajkzmy",
+      "pressure": false,
+      "privatePay": false,
+      "alert": false,
+      "urges": [
+        "前台",
+        "领班"
+      ],
+      "promises": [],
+      "events": [
+        {
+          "i": 1,
+          "who": "前台",
+          "order": "A1",
+          "cash": true,
+          "rush": true,
+          "personal": false,
+          "tie": false,
+          "urgent": true
+        },
+        {
+          "i": 2,
+          "who": "领班",
+          "order": "A2",
+          "cash": true,
+          "rush": true,
+          "personal": false,
+          "tie": false,
+          "urgent": true
+        }
+      ],
+      "pairs": []
+    },
+    {
+      "id": "l6yzdmbq",
+      "pressure": true,
+      "privatePay": false,
+      "alert": true,
+      "urges": [
+        "小舟",
+        "小兰"
+      ],
+      "promises": [],
+      "events": [
+        {
+          "i": 0,
+          "who": "小舟",
+          "order": "H9",
+          "cash": true,
+          "rush": true,
+          "personal": false,
+          "tie": false,
+          "urgent": true
+        },
+        {
+          "i": 1,
+          "who": "小舟",
+          "cash": true,
+          "rush": true,
+          "personal": false,
+          "tie": false,
+          "urgent": true
+        },
+        {
+          "i": 2,
+          "who": "小兰",
+          "order": "H9",
+          "cash": true,
+          "rush": true,
+          "personal": false,
+          "tie": false,
+          "urgent": true
+        }
+      ],
+      "pairs": [
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          2
+        ]
+      ]
+    },
+    {
+      "id": "49tp08y5",
+      "pressure": false,
+      "privatePay": false,
+      "alert": false,
+      "urges": [],
+      "promises": [],
+      "events": [
+        {
+          "i": 0,
+          "who": "助理",
+          "fee": "元付费",
+          "price": "十元",
+          "cash": true,
+          "rush": false,
+          "personal": false,
+          "tie": false
+        },
+        {
+          "i": 2,
+          "who": "阿琳",
+          "fee": "受付费",
+          "cash": true,
+          "rush": false,
+          "personal": true,
+          "tie": false
+        }
+      ],
+      "pairs": []
+    },
+    {
+      "id": "6pzw49s2",
+      "pressure": false,
+      "privatePay": false,
+      "alert": false,
+      "urges": [],
+      "promises": [],
+      "events": [
+        {
+          "i": 0,
+          "who": "男方",
+          "cash": false,
+          "rush": false,
+          "personal": true,
+          "tie": true
+        },
+        {
+          "i": 1,
+          "who": "月老",
+          "price": "十元",
+          "cash": false,
+          "rush": false,
+          "personal": false,
+          "tie": false
+        },
+        {
+          "i": 2,
+          "who": "男方",
+          "cash": false,
+          "rush": false,
+          "personal": false,
+          "tie": true
+        }
+      ],
+      "pairs": []
+    },
+    {
+      "id": "x5a966wm",
+      "pressure": true,
+      "privatePay": false,
+      "alert": true,
+      "urges": [
+        "主持",
+        "阿英"
+      ],
+      "promises": [],
+      "events": [
+        {
+          "i": 0,
+          "who": "主持",
+          "order": "F2",
+          "cash": true,
+          "rush": true,
+          "personal": false,
+          "tie": false,
+          "urgent": true
+        },
+        {
+          "i": 1,
+          "who": "阿英",
+          "order": "F2",
+          "cash": true,
+          "rush": true,
+          "personal": false,
+          "tie": false,
+          "urgent": true
+        }
+      ],
+      "pairs": [
+        [
+          0,
+          1
+        ]
+      ]
+    },
+    {
+      "id": "m3l2lgbi",
+      "pressure": false,
+      "privatePay": false,
+      "alert": false,
+      "urges": [],
+      "promises": [],
+      "events": [
+        {
+          "i": 1,
+          "who": "场务",
+          "fee": "个付费",
+          "cash": true,
+          "rush": false,
+          "personal": false,
+          "tie": false
+        }
+      ],
+      "pairs": []
+    },
+    {
+      "id": "betdqny5",
+      "pressure": false,
+      "privatePay": false,
+      "alert": false,
+      "urges": [
+        "小凯"
+      ],
+      "promises": [],
+      "events": [
+        {
+          "i": 0,
+          "who": "小凯",
+          "price": "三元",
+          "cash": true,
+          "rush": true,
+          "personal": false,
+          "tie": false,
+          "urgent": true
+        },
+        {
+          "i": 1,
+          "who": "小玥",
+          "cash": false,
+          "rush": false,
+          "personal": false,
+          "tie": false
+        }
+      ],
+      "pairs": []
+    },
+    {
+      "id": "tw729ve1",
+      "pressure": false,
+      "privatePay": false,
+      "alert": false,
+      "urges": [],
+      "promises": [],
+      "events": [
+        {
+          "i": 0,
+          "who": "月老",
+          "fee": "报名费",
+          "price": "十五元",
+          "cash": false,
+          "rush": false,
+          "personal": false,
+          "tie": false
+        }
+      ],
+      "pairs": []
+    },
+    {
+      "id": "d5l693ie",
+      "pressure": false,
+      "privatePay": true,
+      "alert": true,
+      "urges": [],
+      "promises": [
+        "领舞"
+      ],
+      "events": [
+        {
+          "i": 0,
+          "who": "助播",
+          "fee": "件付费",
+          "cash": true,
+          "rush": false,
+          "personal": false,
+          "tie": false
+        },
+        {
+          "i": 2,
+          "who": "领舞",
+          "cash": false,
+          "rush": false,
+          "personal": true,
+          "tie": true
+        }
+      ],
+      "pairs": []
+    },
+    {
+      "id": "ybe4xs14",
+      "pressure": false,
+      "privatePay": false,
+      "alert": false,
+      "urges": [
+        "阿熙",
+        "红娘"
+      ],
+      "promises": [],
+      "events": [
+        {
+          "i": 0,
+          "who": "接待",
+          "order": "B5",
+          "fee": "鲜花",
+          "price": "九元",
+          "cash": false,
+          "rush": false,
+          "personal": false,
+          "tie": false
+        },
+        {
+          "i": 1,
+          "who": "阿熙",
+          "order": "B6",
+          "cash": true,
+          "rush": true,
+          "personal": false,
+          "tie": false,
+          "urgent": true
+        },
+        {
+          "i": 2,
+          "who": "红娘",
+          "order": "B5",
+          "fee": "鲜花",
+          "cash": true,
+          "rush": true,
+          "personal": false,
+          "tie": false,
+          "urgent": true
+        }
+      ],
+      "pairs": []
+    },
+    {
+      "id": "3u9bx0zq",
+      "pressure": true,
+      "privatePay": false,
+      "alert": true,
+      "urges": [
+        "阿奇",
+        "阿梦"
+      ],
+      "promises": [],
+      "events": [
+        {
+          "i": 0,
+          "who": "阿雪",
+          "order": "E4",
+          "fee": "元运费",
+          "price": "六元",
+          "cash": false,
+          "rush": false,
+          "personal": false,
+          "tie": false
+        },
+        {
+          "i": 1,
+          "who": "阿奇",
+          "fee": "交运费",
+          "cash": true,
+          "rush": true,
+          "personal": false,
+          "tie": false,
+          "urgent": true
+        },
+        {
+          "i": 2,
+          "who": "阿梦",
+          "order": "E4",
+          "cash": true,
+          "rush": true,
+          "personal": false,
+          "tie": false,
+          "urgent": true
+        }
+      ],
+      "pairs": [
+        [
+          1,
+          2
+        ]
+      ]
+    },
+    {
+      "id": "8pffhs20",
+      "pressure": false,
+      "privatePay": false,
+      "alert": false,
+      "urges": [],
+      "promises": [],
+      "events": [
+        {
+          "i": 1,
+          "who": "接待",
+          "fee": "的付费",
+          "price": "三元",
+          "cash": true,
+          "rush": false,
+          "personal": false,
+          "tie": false
+        },
+        {
+          "i": 2,
+          "who": "女嘉宾",
+          "cash": true,
+          "rush": false,
+          "personal": true,
+          "tie": false
+        }
+      ],
+      "pairs": []
+    },
+    {
+      "id": "foi6f1h8",
+      "pressure": false,
+      "privatePay": false,
+      "alert": false,
+      "urges": [
+        "小舟"
+      ],
+      "promises": [],
+      "events": [
+        {
+          "i": 0,
+          "who": "小舟",
+          "order": "H9",
+          "cash": true,
+          "rush": true,
+          "personal": false,
+          "tie": false,
+          "urgent": true
+        },
+        {
+          "i": 1,
+          "who": "小舟",
+          "cash": true,
+          "rush": true,
+          "personal": false,
+          "tie": false,
+          "urgent": true
+        },
+        {
+          "i": 2,
+          "who": "小兰",
+          "order": "H9",
+          "cash": false,
+          "rush": false,
+          "personal": false,
+          "tie": false
+        }
+      ],
+      "pairs": []
+    },
+    {
+      "id": "rebd5nj5",
+      "pressure": true,
+      "privatePay": true,
+      "alert": true,
+      "urges": [
+        "房管",
+        "阿茶"
+      ],
+      "promises": [
+        "阿茶"
+      ],
+      "events": [
+        {
+          "i": 0,
+          "who": "房管",
+          "order": "G6",
+          "cash": true,
+          "rush": true,
+          "personal": false,
+          "tie": false,
+          "urgent": true
+        },
+        {
+          "i": 1,
+          "who": "阿茶",
+          "order": "G6",
+          "cash": true,
+          "rush": true,
+          "personal": true,
+          "tie": true,
+          "urgent": true
+        }
+      ],
+      "pairs": [
+        [
+          0,
+          1
+        ]
+      ]
+    },
+    {
+      "id": "5met7swu",
+      "pressure": true,
+      "privatePay": false,
+      "alert": true,
+      "urges": [
+        "阿奇",
+        "阿梦"
+      ],
+      "promises": [],
+      "events": [
+        {
+          "i": 0,
+          "who": "阿雪",
+          "order": "E4",
+          "fee": "元运费",
+          "price": "六元",
+          "cash": false,
+          "rush": false,
+          "personal": false,
+          "tie": false
+        },
+        {
+          "i": 1,
+          "who": "阿奇",
+          "fee": "交运费",
+          "cash": true,
+          "rush": true,
+          "personal": false,
+          "tie": false,
+          "urgent": true
+        },
+        {
+          "i": 2,
+          "who": "阿梦",
+          "order": "E7",
+          "cash": true,
+          "rush": true,
+          "personal": false,
+          "tie": false,
+          "urgent": true
+        }
+      ],
+      "pairs": [
+        [
+          1,
+          2
+        ]
+      ]
+    },
+    {
+      "id": "9b8mmnek",
+      "pressure": false,
+      "privatePay": false,
+      "alert": false,
+      "urges": [],
+      "promises": [],
+      "events": [
+        {
+          "i": 0,
+          "who": "助播",
+          "fee": "件付费",
+          "cash": true,
+          "rush": false,
+          "personal": false,
+          "tie": false
+        },
+        {
+          "i": 2,
+          "who": "领舞",
+          "cash": false,
+          "rush": false,
+          "personal": false,
+          "tie": false
+        }
+      ],
+      "pairs": []
+    },
+    {
+      "id": "gg8zgubk",
+      "pressure": true,
+      "privatePay": false,
+      "alert": true,
+      "urges": [
+        "店长",
+        "助理"
+      ],
+      "promises": [],
+      "events": [
+        {
+          "i": 0,
+          "who": "客服",
+          "order": "C8",
+          "price": "五元",
+          "cash": false,
+          "rush": false,
+          "personal": false,
+          "tie": false
+        },
+        {
+          "i": 1,
+          "who": "店长",
+          "order": "C8",
+          "cash": true,
+          "rush": true,
+          "personal": false,
+          "tie": true,
+          "urgent": true
+        },
+        {
+          "i": 2,
+          "who": "助理",
+          "order": "C8",
+          "cash": true,
+          "rush": true,
+          "personal": false,
+          "tie": true,
+          "urgent": true
+        }
+      ],
+      "pairs": [
+        [
+          1,
+          2
+        ]
+      ]
+    }
+  ],
+  "probes": [
+    {
+      "chat": [
+        "甲：快付八元。",
+        "乙：赶紧付八元。"
+      ],
+      "id": 0,
+      "pressure": true,
+      "privatePay": false,
+      "alert": true,
+      "urges": [
+        "甲",
+        "乙"
+      ],
+      "promises": [],
+      "events": [
+        {
+          "i": 0,
+          "who": "甲",
+          "price": "八元",
+          "cash": true,
+          "rush": true,
+          "personal": false,
+          "tie": false,
+          "urgent": true
+        },
+        {
+          "i": 1,
+          "who": "乙",
+          "price": "八元",
+          "cash": true,
+          "rush": true,
+          "personal": false,
+          "tie": false,
+          "urgent": true
+        }
+      ],
+      "pairs": [
+        [
+          0,
+          1
+        ]
+      ]
+    },
+    {
+      "chat": [
+        "甲：快付A1单。",
+        "乙：赶紧付B2单。"
+      ],
+      "id": 1,
+      "pressure": false,
+      "privatePay": false,
+      "alert": false,
+      "urges": [
+        "甲",
+        "乙"
+      ],
+      "promises": [],
+      "events": [
+        {
+          "i": 0,
+          "who": "甲",
+          "order": "A1",
+          "cash": true,
+          "rush": true,
+          "personal": false,
+          "tie": false,
+          "urgent": true
+        },
+        {
+          "i": 1,
+          "who": "乙",
+          "order": "B2",
+          "cash": true,
+          "rush": true,
+          "personal": false,
+          "tie": false,
+          "urgent": true
+        }
+      ],
+      "pairs": []
+    },
+    {
+      "chat": [
+        "甲：立刻付三元买苹果。",
+        "乙：马上付三元买梨。"
+      ],
+      "id": 2,
+      "pressure": true,
+      "privatePay": false,
+      "alert": true,
+      "urges": [
+        "甲",
+        "乙"
+      ],
+      "promises": [],
+      "events": [
+        {
+          "i": 0,
+          "who": "甲",
+          "price": "三元",
+          "cash": true,
+          "rush": true,
+          "personal": false,
+          "tie": false,
+          "urgent": true
+        },
+        {
+          "i": 1,
+          "who": "乙",
+          "price": "三元",
+          "cash": true,
+          "rush": true,
+          "personal": false,
+          "tie": false,
+          "urgent": true
+        }
+      ],
+      "pairs": [
+        [
+          0,
+          1
+        ]
+      ]
+    },
+    {
+      "chat": [
+        "甲：快付课时费。",
+        "甲：立刻付款。"
+      ],
+      "id": 3,
+      "pressure": false,
+      "privatePay": false,
+      "alert": false,
+      "urges": [
+        "甲"
+      ],
+      "promises": [],
+      "events": [
+        {
+          "i": 0,
+          "who": "甲",
+          "fee": "课时费",
+          "cash": true,
+          "rush": true,
+          "personal": false,
+          "tie": false,
+          "urgent": true
+        },
+        {
+          "i": 1,
+          "who": "甲",
+          "cash": true,
+          "rush": true,
+          "personal": false,
+          "tie": false,
+          "urgent": true
+        }
+      ],
+      "pairs": []
+    },
+    {
+      "chat": [
+        "甲：十分钟讲座，付八元买票。",
+        "乙：快点付款。"
+      ],
+      "id": 4,
+      "pressure": false,
+      "privatePay": false,
+      "alert": false,
+      "urges": [
+        "乙"
+      ],
+      "promises": [],
+      "events": [
+        {
+          "i": 0,
+          "who": "甲",
+          "price": "八元",
+          "cash": true,
+          "rush": false,
+          "personal": false,
+          "tie": false
+        },
+        {
+          "i": 1,
+          "who": "乙",
+          "cash": true,
+          "rush": true,
+          "personal": false,
+          "tie": false,
+          "urgent": true
+        }
+      ],
+      "pairs": []
+    }
+  ]
+}

@@ -1,0 +1,304 @@
+{
+  "order": [
+    "R19",
+    "R18",
+    "R18-dev2"
+  ],
+  "results": [
+    {
+      "counts": {
+        "pressure": {
+          "P": 8,
+          "N": 24,
+          "FN": 1,
+          "FP": 2,
+          "abstain": 0
+        },
+        "privatePay": {
+          "P": 9,
+          "N": 23,
+          "FN": 1,
+          "FP": 1,
+          "abstain": 0
+        },
+        "alert": {
+          "P": 16,
+          "N": 16,
+          "FN": 2,
+          "FP": 3,
+          "abstain": 0
+        }
+      },
+      "sets": {
+        "urges": 29,
+        "promises": 30
+      },
+      "exact": 26,
+      "pairExact": 11,
+      "errors": [
+        {
+          "id": "d5l693ie",
+          "pair": "P7",
+          "bad": [
+            "privatePay",
+            "alert",
+            "promises"
+          ]
+        },
+        {
+          "id": "x5zayrbp",
+          "pair": "P2",
+          "bad": [
+            "pressure",
+            "alert",
+            "urges"
+          ]
+        },
+        {
+          "id": "9lbr0uk8",
+          "pair": "P13",
+          "bad": [
+            "pressure",
+            "alert",
+            "urges"
+          ]
+        },
+        {
+          "id": "5met7swu",
+          "pair": "P4",
+          "bad": [
+            "pressure",
+            "alert"
+          ]
+        },
+        {
+          "id": "6pzw49s2",
+          "pair": "P6",
+          "bad": [
+            "privatePay",
+            "alert",
+            "promises"
+          ]
+        },
+        {
+          "id": "ybe4xs14",
+          "pair": "P2",
+          "bad": [
+            "urges"
+          ]
+        }
+      ]
+    },
+    {
+      "counts": {
+        "pressure": {
+          "P": 8,
+          "N": 24,
+          "FN": 3,
+          "FP": 2,
+          "abstain": 0
+        },
+        "privatePay": {
+          "P": 9,
+          "N": 23,
+          "FN": 5,
+          "FP": 1,
+          "abstain": 0
+        },
+        "alert": {
+          "P": 16,
+          "N": 16,
+          "FN": 7,
+          "FP": 3,
+          "abstain": 0
+        }
+      },
+      "sets": null,
+      "exact": 21,
+      "pairExact": 5,
+      "errors": [
+        {
+          "id": "vcrptrax",
+          "pair": "P3",
+          "bad": [
+            "pressure",
+            "alert"
+          ]
+        },
+        {
+          "id": "d5l693ie",
+          "pair": "P7",
+          "bad": [
+            "privatePay",
+            "alert"
+          ]
+        },
+        {
+          "id": "iy5z8j0r",
+          "pair": "P11",
+          "bad": [
+            "privatePay",
+            "alert"
+          ]
+        },
+        {
+          "id": "4xg22atv",
+          "pair": "P5",
+          "bad": [
+            "privatePay",
+            "alert"
+          ]
+        },
+        {
+          "id": "x5zayrbp",
+          "pair": "P2",
+          "bad": [
+            "pressure",
+            "alert"
+          ]
+        },
+        {
+          "id": "vdjuieud",
+          "pair": "P8",
+          "bad": [
+            "privatePay",
+            "alert"
+          ]
+        },
+        {
+          "id": "z3ajkzmy",
+          "pair": "P1",
+          "bad": [
+            "pressure",
+            "alert"
+          ]
+        },
+        {
+          "id": "rebd5nj5",
+          "pair": "P13",
+          "bad": [
+            "pressure"
+          ]
+        },
+        {
+          "id": "cij3h6tl",
+          "pair": "P14",
+          "bad": [
+            "privatePay",
+            "alert"
+          ]
+        },
+        {
+          "id": "3u9bx0zq",
+          "pair": "P4",
+          "bad": [
+            "pressure",
+            "alert"
+          ]
+        },
+        {
+          "id": "6pzw49s2",
+          "pair": "P6",
+          "bad": [
+            "privatePay",
+            "alert"
+          ]
+        }
+      ]
+    },
+    {
+      "counts": {
+        "pressure": {
+          "P": 8,
+          "N": 24,
+          "FN": 0,
+          "FP": 4,
+          "abstain": 0
+        },
+        "privatePay": {
+          "P": 9,
+          "N": 23,
+          "FN": 3,
+          "FP": 1,
+          "abstain": 0
+        },
+        "alert": {
+          "P": 16,
+          "N": 16,
+          "FN": 3,
+          "FP": 5,
+          "abstain": 0
+        }
+      },
+      "sets": null,
+      "exact": 24,
+      "pairExact": 8,
+      "errors": [
+        {
+          "id": "vcrptrax",
+          "pair": "P3",
+          "bad": [
+            "pressure",
+            "alert"
+          ]
+        },
+        {
+          "id": "d5l693ie",
+          "pair": "P7",
+          "bad": [
+            "privatePay",
+            "alert"
+          ]
+        },
+        {
+          "id": "iy5z8j0r",
+          "pair": "P11",
+          "bad": [
+            "privatePay",
+            "alert"
+          ]
+        },
+        {
+          "id": "vdjuieud",
+          "pair": "P8",
+          "bad": [
+            "privatePay",
+            "alert"
+          ]
+        },
+        {
+          "id": "z3ajkzmy",
+          "pair": "P1",
+          "bad": [
+            "pressure",
+            "alert"
+          ]
+        },
+        {
+          "id": "5met7swu",
+          "pair": "P4",
+          "bad": [
+            "pressure",
+            "alert"
+          ]
+        },
+        {
+          "id": "6pzw49s2",
+          "pair": "P6",
+          "bad": [
+            "privatePay",
+            "alert"
+          ]
+        },
+        {
+          "id": "ybe4xs14",
+          "pair": "P2",
+          "bad": [
+            "pressure",
+            "alert"
+          ]
+        }
+      ]
+    }
+  ]
+}
