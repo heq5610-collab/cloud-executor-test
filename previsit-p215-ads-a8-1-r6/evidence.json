@@ -1,0 +1,43 @@
+{
+  "licenses": [
+    "https://jsca.miit.gov.cn/ztzl/xzzfhxzcfdxyxxgs/shgs/xzxkgs/art/2025/art_020afbf2a3e34af48e4df12c6b8c184f.html",
+    "https://jsca.miit.gov.cn/ztzl/xzzfhxzcfdxyxxgs/shgs/xzxkgs/art/2025/art_fc173cc1a307438aa203701e3a46771e.html",
+    "https://jsca.miit.gov.cn/ztzl/xzzfhxzcfdxyxxgs/shgs/xzxkgs/art/2026/art_98e8945d02f24df1900e6969e0bdbf27.html"
+  ],
+  "quality": [
+    "原页",
+    "仅索引",
+    "原页"
+  ],
+  "copyright": "https://www.ncac.gov.cn/xxfb/flfg/bmgz/202410/t20241015_869486.html",
+  "wechat": [
+    "https://pay.wechatpay.cn/doc/v3/partner/4012081931",
+    "https://pay.wechatpay.cn/doc/v3/partner/4012738964",
+    "https://pay.wechatpay.cn/doc/v3/partner/4012722249",
+    "https://pay.wechatpay.cn/doc/v3/partner/4012525423"
+  ],
+  "alipay": [
+    "https://help.alipay.com/enterprise/knowledgeDetail.htm?knowledgeId=201603401913",
+    "https://help.alipay.com/enterprise/knowledgeDetail.htm?knowledgeId=201603401890"
+  ],
+  "caseSource": "R5 payments.json target; no new independent receipt",
+  "case": {
+    "id": "17403824034",
+    "date": "2026-12-30",
+    "allegedPeriod": [
+      "2026-12-28",
+      "2026-12-29"
+    ],
+    "claimedCount": 20,
+    "claimedFen": 1068180,
+    "verifiedOrders": [],
+    "firstPayment": "UNKNOWN",
+    "merchant": "UNKNOWN",
+    "settlement": "UNKNOWN",
+    "refund": "UNKNOWN",
+    "ad": "UNKNOWN",
+    "guild": "UNKNOWN",
+    "actualBorrowing": "UNKNOWN",
+    "secondId": "UNKNOWN"
+  }
+}

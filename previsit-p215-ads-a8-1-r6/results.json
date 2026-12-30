@@ -1,0 +1,176 @@
+{
+  "type": "synthetic engineering checks, not blind",
+  "tests": [
+    {
+      "test": 1,
+      "expected": [
+        2,
+        0,
+        "Example",
+        "UNKNOWN"
+      ],
+      "actual": [
+        2,
+        0,
+        "Example",
+        "UNKNOWN"
+      ],
+      "pass": true
+    },
+    {
+      "test": 2,
+      "expected": [
+        1,
+        0,
+        "Example",
+        "UNKNOWN"
+      ],
+      "actual": [
+        1,
+        0,
+        "Example",
+        "UNKNOWN"
+      ],
+      "pass": true
+    },
+    {
+      "test": 3,
+      "expected": [
+        0,
+        1
+      ],
+      "actual": [
+        0,
+        1
+      ],
+      "pass": true
+    },
+    {
+      "test": 4,
+      "expected": [
+        1,
+        0,
+        "UNKNOWN",
+        "UNKNOWN"
+      ],
+      "actual": [
+        1,
+        0,
+        "UNKNOWN",
+        "UNKNOWN"
+      ],
+      "pass": true
+    },
+    {
+      "test": 5,
+      "expected": [
+        0,
+        0
+      ],
+      "actual": [
+        0,
+        0
+      ],
+      "pass": true
+    },
+    {
+      "test": 6,
+      "expected": [
+        2,
+        0,
+        "Example",
+        "UNKNOWN"
+      ],
+      "actual": [
+        2,
+        0,
+        "Example",
+        "UNKNOWN"
+      ],
+      "pass": true
+    },
+    {
+      "test": 7,
+      "expected": [
+        1,
+        0,
+        "Example",
+        "UNKNOWN"
+      ],
+      "actual": [
+        1,
+        0,
+        "Example",
+        "UNKNOWN"
+      ],
+      "pass": true
+    },
+    {
+      "test": 8,
+      "expected": [
+        1,
+        0,
+        "Example",
+        30
+      ],
+      "actual": [
+        1,
+        0,
+        "Example",
+        30
+      ],
+      "pass": true
+    },
+    {
+      "test": 9,
+      "expected": [
+        0,
+        1
+      ],
+      "actual": [
+        0,
+        1
+      ],
+      "pass": true
+    },
+    {
+      "test": 10,
+      "expected": [
+        0,
+        0
+      ],
+      "actual": [
+        0,
+        0
+      ],
+      "pass": true
+    },
+    {
+      "test": 11,
+      "expected": [
+        0,
+        0
+      ],
+      "actual": [
+        0,
+        0
+      ],
+      "pass": true
+    },
+    {
+      "test": 12,
+      "expected": [
+        0,
+        0
+      ],
+      "actual": [
+        0,
+        0
+      ],
+      "pass": true
+    }
+  ],
+  "blindPredictions": "N/A",
+  "firstPaymentWarning": "UNKNOWN",
+  "realPaymentRecognition": "UNKNOWN"
+}
