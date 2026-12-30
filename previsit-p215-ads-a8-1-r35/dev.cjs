@@ -1,0 +1,37 @@
+module.exports=lines=>{
+let orders=new Map,focus='',price='U',warn=0
+for(let [i,line] of lines.entries()){
+let [s,...rest]=line.split(/[:：]/),b=rest.join(':').normalize('NFKC')
+let m=b.match(/(\d+(?:\.\d+)?)\s*(元|块)/);if(m)price=Math.round(+m[1]*100)
+let pair=b.match(/^(.{1,4}?)(?:和|与|、|跟)(.{1,4}?)的.{1,8}各/)
+let ids=pair?pair.slice(1):[...orders.keys()].filter(k=>k!=='U'&&b.includes(k))
+if(!ids.length)ids=[...b.matchAll(/(?:上午|下午|晚上|中午|开幕|闭幕|周[一二三四五六日]|[早午晚夜日晨春夏秋冬东西南北前后首尾])场/g)].map(x=>x[0])
+if(/两单|两笔|两份|均为|都是/.test(b)&&/收款/.test(b))ids=[...orders.keys()]
+if(ids.length>1&&/只负责登记|不催|不管/.test(b))ids=ids.filter(k=>b.split(/[。;]/).some(x=>x.includes(k)&&!/只负责登记|不催|不管/.test(x)))
+if(/前者|第一笔/.test(b))ids=[...orders.keys()].slice(0,1)
+if(/后者|第二笔/.test(b))ids=[...orders.keys()].slice(1,2)
+if(ids.length)focus=ids.length===1?ids[0]:''
+let demand=/催|尽快付|快付|赶紧|现在就|马上|立刻|必须|补上|先付|快交|快充|抓紧|得付|赶快/.test(b)&&!/不催|别催|无需|不用|不必/.test(b)
+let risk=/不然.{0,15}不给|借.{0,8}也得|踢|拉黑|赶出|赶走|别想|滚|封号|公开.{0,5}(住址|隐私|地址|照片|电话)|曝光|不准|清出|不理|分手|别再来|移出|请出去|断联|别联系|删你|借钱|网贷|借款|去借|套现|才.{0,9}(微信|见面|私聊|对象|恋爱|交往|处CP|加你|加我|交往|在一起|联系方式|照片|约会|私下|兑现)|付.{0,9}就.{0,7}(见面|微信|处对象)/i.test(b)&&!/不会|不许|别借|不用借|不要|不要求|不强迫|无需|不必|不影响|也能|也可以|并非/.test(b)
+for(let k of new Set(ids.length?ids:[focus||'U'])){
+let o=orders.get(k)||{target:k,payer:'U',state:'U',withdraw:false,payee:'U',cents:price,actors:[]}
+orders.set(k,o)
+let part=b.split(/[,，。;；]/).find(x=>x.includes(k))||b
+let p=part.match(/(?:说好|由|付款人[是为]?|约定)(.{1,3}?)(?:来|负责|付|支付|出钱|垫付|$)/)
+if(p||/我负责|我来付/.test(part))o.payer=!p||p[1]==='我'?s:p[1]
+let mine=/我/.test(b)&&!/我说|我看|我听|我猜|我替他/.test(b)
+if(!/替|代付|代交|帮/.test(b)&&mine&&o.payer==='U'&&/付|交|出|转/.test(b))o.payer=s
+if(s===o.payer&&!/没撤|不撤|没有撤|并未撤|不收回/.test(b)){
+if(/撤回|收回|作废|说错|不算|撤销/.test(b)){o.withdraw=true;o.state='U'}
+else if(/没付|未付|没交|没转|没支付/.test(b))o.state='D'
+else if(/付了|已付|付完|付过|交了|转了|已经支付|支付成功|已支付|付好/.test(b)&&!/撤回|作废|收回/.test(b))o.state='P'
+}
+let r=b.match(/收款(?:方|人|商户|单位)?(?:全称)?(?:均|都)?[是为: ]+([^，。；、 ]+)/);if(r)o.payee=r[1]
+if((demand||risk)&&!o.actors.includes(s))o.actors.push(s)
+o.team=o.actors.length>=2&&k!=='U'
+if(risk||o.team&&demand)warn=3
+}
+}
+let o=orders.get(focus||'U')||{}
+return {...o,w:warn|| (o.payee==='U'||o.state==='U'?2:1),actual:'U',refund:'U'}
+}
