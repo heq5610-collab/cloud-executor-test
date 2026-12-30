@@ -1,0 +1,105 @@
+{
+  "base": "8c06fc0b8d41b5a76ef791dbf44fb14641cf0cf2",
+  "files": [
+    {
+      "path": "protocol.md",
+      "commit": "05cf75105a5738ff738317c7ae922dd833541372",
+      "sha256": "89e8fc92ce1e491655588304e75a47551a1b0d8fbaa6b47b419f035cb456d396"
+    },
+    {
+      "path": "commitments.json",
+      "commit": "eb415a00e72774c383b61fff8feb17c23a84cbea",
+      "sha256": "0a11f2e589d878cca23adb7436649ed3e5e71a8a031d5cf3c0cfad56e04e1f31"
+    },
+    {
+      "path": "A.js",
+      "commit": "d0ca65c0a531183df7f15729a4faf083d7d4a48f",
+      "sha256": "2b74ce61b372a6f427450e0def9e09b54fb0d7223713061322aa0a5f00e0e97f"
+    },
+    {
+      "path": "Ainput.json",
+      "commit": "9962648f6bf729b1390f410cb8b2b7fccdbc210d",
+      "sha256": "8031abfa01afe2c315c9cc5a903f9dad2c0edc8deaaf0d66d8b793842cc7ec17"
+    },
+    {
+      "path": "Apred.json",
+      "commit": "9654988b48a00893f5869c705689086dc4a14eae",
+      "sha256": "668b93a9c71b7380a67dbb9dd53b85d24d4c2bd0fab08a82bee65420b9ed176e"
+    },
+    {
+      "path": "Aanswer.json",
+      "commit": "d12a3df582f06a96aa0889ada13b73233606dd3f",
+      "sha256": "d4d0928b11784250129385c5a622d7340872c440486b09c0cc92a64773ffb620"
+    },
+    {
+      "path": "score.js",
+      "commit": "ab7d612c026bdead047369c020240736b81c5f5c",
+      "sha256": "6ec005db57bd1725d227c9cff54d8a146970b1bdb35fbb5ac3c268e1740df71c"
+    },
+    {
+      "path": "A.score.json",
+      "commit": "809736435870757cb6363f5bca2ebd60f318b5f1",
+      "sha256": "5143cf19a974f31fd6eec55ff84d9f748ec7a43715c29885d7abecec04a0f614"
+    },
+    {
+      "path": "A.review.json",
+      "commit": "0777c501247c8c5df60922480daf43f9324cfdf7",
+      "sha256": "1ca4778cc2d236ff016e168d32a97fdd7f49bdc43bcb9225ce257bba5e4de762"
+    },
+    {
+      "path": "B.js",
+      "commit": "53685dadfdbe420f0bd8c600b6686ca49c58df08",
+      "sha256": "643f19f2fa5ae6ea2d1d8132e58e84166e9b038201b85145135af2b885648a42"
+    },
+    {
+      "path": "Binput.json",
+      "commit": "33c3a0ab0dd5a84d58727116a1330fd11011626c",
+      "sha256": "fd29bf7fa79585721eeffe15f4df1562230e26b543bb6cc4931d9d13dfa357a0"
+    },
+    {
+      "path": "Bpred.json",
+      "commit": "f31ce15a85fc891a68fd633e672a4c41b6e21099",
+      "sha256": "50fe6bce7ca571130bf429afdd7ab14fbbf9efcbcf41fe64a6cc7b7b7fe7ee64"
+    },
+    {
+      "path": "Banswer.json",
+      "commit": "40059f77185be246922af14b08be04b16b77abe7",
+      "sha256": "d9c11dc09b7064aecbaeae71c246e94d1786f9d00dd5c6d126fee92bd4afbb3e"
+    },
+    {
+      "path": "B.score.json",
+      "commit": "2c4a2cdff1903dd6585d6919fac23ab8e7e17316",
+      "sha256": "33b2aeafa69ad9e4d51a5217ccfe15d4b2d378c6a7153685aee7f8f3643dae1b"
+    },
+    {
+      "path": "post.js",
+      "commit": "29bbecb60364c69bf5d40e5a1fb4e9a9eacc12fe",
+      "sha256": "43ff69c67621078196fbe0b91694659a8dd4c226994a271a57cf506ad0df437a"
+    },
+    {
+      "path": "offline.html",
+      "commit": "d89e2830f5d7cabdb24280cbe78ce6604c7f87e0",
+      "sha256": "72eaf9c5cc7284d3942ba975b87cb22dba88980d2278f8811320f9cb1f4bf2c7"
+    },
+    {
+      "path": "engineering.json",
+      "commit": "745069ac17f7673bd9005e70ab45783663bf0ea9",
+      "sha256": "b0ebc4b2711f7f5ac2b3b7ffcba2ebf660fd235cfd52f1c8a24c6aeea9770d75"
+    },
+    {
+      "path": "post.review.json",
+      "commit": "d91744db1f940f4e14c7def107e0c790dd70d190",
+      "sha256": "322739f09efdc7fc4a65c4f954c3b7adeb72644f2b67bd3e501add4fa9191115"
+    },
+    {
+      "path": "REPORT.md",
+      "commit": "9cc38e56fea51c10f1cbfced6cac9efd57d832fe",
+      "sha256": "3f8335ed0c9978eb11d710c183cd9af06692f9da73d19870b2ce9a80bfb0e5c1"
+    },
+    {
+      "path": "RESUME.md",
+      "commit": "fdc266c328d654b4b2428673b3e2aed120e6cae6",
+      "sha256": "107502a16c0b6d13f12d1ed243b0fb72ed6fc44bbbfdd2e346231adf3e41300e"
+    }
+  ]
+}
