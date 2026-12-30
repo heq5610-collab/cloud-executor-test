@@ -1,0 +1,27 @@
+{
+  "oldRows": 197,
+  "unique": 48,
+  "overlap": 0,
+  "prefixes": 24,
+  "minSpeakers": 3,
+  "prefixPaths": {
+    "r13": 2,
+    "dev2": 2,
+    "r14": 2
+  },
+  "dedup": "A8三批149行及R13的48行，NFKC小写去空白标点。限规范化逐字查重。",
+  "independentScore": "从揭盲提交按48个唯一ID联结，不调用评分器。命中/误报/拒判/双对：R13 20/2/9/13，R13-dev2 21/2/8/14，R14 21/4/5/15。直播5/1/2/4、6/1/1/5、7/1/0/6。组别复算一致。",
+  "temporal": "另一审查员独立检查。44条3行、4条4行，50个唯一共享截点。没有确定的事后损失泄漏。“买了干吗”按假设问句看待。转述先出现，再确认或否认。私人约会和服务边界有歧义。类别按出题者标签，不推断真实合作。",
+  "prefix": "三版各2条路径提前触发，R14同一共享转述，唯一前缀1/50、按对1/24。末行前不能依据结局定性。",
+  "gate": {
+    "hits": true,
+    "fp": false,
+    "reject": true,
+    "pairOK": false,
+    "liveHits": true,
+    "liveFP": true,
+    "pass": false
+  },
+  "realMetrics": "UNKNOWN",
+  "device": "UNTESTED"
+}

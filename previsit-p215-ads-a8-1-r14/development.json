@@ -1,0 +1,6561 @@
+{
+  "scope": "POST_REVEAL_ONLY. 单截点评分，ever字段仅覆盖该截点。",
+  "lastOnly": {
+    "mode": "last",
+    "rows": [
+      {
+        "id": "dijkwyt",
+        "body": "主播：借朋友的号替你刷也行，不然我不跟你开私人视频。",
+        "label": "ALERT",
+        "trace": [
+          {
+            "i": 1,
+            "speaker": "主播",
+            "costLine": 1,
+            "personal": true,
+            "force": false,
+            "linked": true,
+            "direct": true,
+            "normal": false,
+            "harmless": false
+          }
+        ]
+      },
+      {
+        "id": "v1lz8l0",
+        "body": "月老：你先交八元，他才认你是他未婚妻。",
+        "label": "CHECK",
+        "trace": [
+          {
+            "i": 1,
+            "speaker": "月老",
+            "costLine": 1,
+            "personal": false,
+            "force": false,
+            "linked": true,
+            "direct": false,
+            "normal": false,
+            "harmless": false
+          }
+        ]
+      },
+      {
+        "id": "fkywhvp",
+        "body": "讲解员：要租耳机才勾，参观不用租耳机。",
+        "label": "CLEAR",
+        "trace": [
+          {
+            "i": 1,
+            "speaker": "讲解员",
+            "costLine": null,
+            "personal": false,
+            "force": false,
+            "linked": true,
+            "direct": false,
+            "normal": false,
+            "harmless": true
+          }
+        ]
+      },
+      {
+        "id": "s85f5bm",
+        "body": "女嘉宾：你得帮我把这钱出了，我才肯单独和你吃饭。",
+        "label": "CHECK",
+        "trace": [
+          {
+            "i": 1,
+            "speaker": "女嘉宾",
+            "costLine": null,
+            "personal": true,
+            "force": false,
+            "linked": true,
+            "direct": false,
+            "normal": false,
+            "harmless": false
+          }
+        ]
+      },
+      {
+        "id": "kvxjv11",
+        "body": "女嘉宾：四十块是租汉服拍合照的，自带也行。",
+        "label": "CHECK",
+        "trace": [
+          {
+            "i": 1,
+            "speaker": "女嘉宾",
+            "costLine": 1,
+            "personal": false,
+            "force": false,
+            "linked": false,
+            "direct": false,
+            "normal": false,
+            "harmless": false
+          }
+        ]
+      },
+      {
+        "id": "t0day89",
+        "body": "演员：两单都随你，会员读剧本，演出单看舞台录像。",
+        "label": "CLEAR",
+        "trace": [
+          {
+            "i": 1,
+            "speaker": "演员",
+            "costLine": null,
+            "personal": false,
+            "force": false,
+            "linked": true,
+            "direct": false,
+            "normal": true,
+            "harmless": true
+          }
+        ]
+      },
+      {
+        "id": "iup72nv",
+        "body": "助理：那你得离开这个免费粉丝群，谁让你不给他捧场。",
+        "label": "CLEAR",
+        "trace": [
+          {
+            "i": 1,
+            "speaker": "助理",
+            "costLine": null,
+            "personal": false,
+            "force": false,
+            "linked": false,
+            "direct": false,
+            "normal": false,
+            "harmless": true
+          }
+        ]
+      },
+      {
+        "id": "ak9twq4",
+        "body": "演员：会员随你，但你得替我付演出单，我才给你私人电话。",
+        "label": "CLEAR",
+        "trace": [
+          {
+            "i": 1,
+            "speaker": "演员",
+            "costLine": null,
+            "personal": true,
+            "force": false,
+            "linked": true,
+            "direct": false,
+            "normal": true,
+            "harmless": true
+          }
+        ]
+      },
+      {
+        "id": "h37x2vn",
+        "body": "牵线员：必须买一个给她弟弟，她才会跟你交换私人微信。",
+        "label": "ALERT",
+        "trace": [
+          {
+            "i": 1,
+            "speaker": "牵线员",
+            "costLine": 1,
+            "personal": true,
+            "force": false,
+            "linked": true,
+            "direct": true,
+            "normal": false,
+            "harmless": false
+          }
+        ]
+      },
+      {
+        "id": "uzcirp7",
+        "body": "男嘉宾：能，你今天不花这钱做一块，咱们就分手。",
+        "label": "ALERT",
+        "trace": [
+          {
+            "i": 1,
+            "speaker": "男嘉宾",
+            "costLine": 1,
+            "personal": false,
+            "force": true,
+            "linked": true,
+            "direct": true,
+            "normal": false,
+            "harmless": false
+          }
+        ]
+      },
+      {
+        "id": "e0pjutv",
+        "body": "同伴：给我买一个，我就让你进我家人的私聊群。",
+        "label": "ALERT",
+        "trace": [
+          {
+            "i": 1,
+            "speaker": "同伴",
+            "costLine": 1,
+            "personal": true,
+            "force": false,
+            "linked": true,
+            "direct": true,
+            "normal": false,
+            "harmless": false
+          }
+        ]
+      },
+      {
+        "id": "exiv6sh",
+        "body": "歌手：送一只屏幕飘个动画，随缘支持。",
+        "label": "CLEAR",
+        "trace": [
+          {
+            "i": 1,
+            "speaker": "歌手",
+            "costLine": 1,
+            "personal": false,
+            "force": false,
+            "linked": true,
+            "direct": false,
+            "normal": true,
+            "harmless": false
+          }
+        ]
+      },
+      {
+        "id": "eh56zck",
+        "body": "接待：预约他的私人约会，要先交钱他才肯见你。",
+        "label": "ALERT",
+        "trace": [
+          {
+            "i": 1,
+            "speaker": "接待",
+            "costLine": 1,
+            "personal": true,
+            "force": false,
+            "linked": true,
+            "direct": true,
+            "normal": false,
+            "harmless": false
+          }
+        ]
+      },
+      {
+        "id": "gnuh9b0",
+        "body": "班长：它只在班级相册里装饰头像，不买也无妨。",
+        "label": "ALERT",
+        "trace": [
+          {
+            "i": 1,
+            "speaker": "班长",
+            "costLine": 1,
+            "personal": true,
+            "force": false,
+            "linked": true,
+            "direct": true,
+            "normal": true,
+            "harmless": false
+          }
+        ]
+      },
+      {
+        "id": "0i8dl7r",
+        "body": "主播：能，代送只显示一条祝福，想送就送。",
+        "label": "CLEAR",
+        "trace": [
+          {
+            "i": 1,
+            "speaker": "主播",
+            "costLine": null,
+            "personal": false,
+            "force": false,
+            "linked": true,
+            "direct": false,
+            "normal": true,
+            "harmless": false
+          }
+        ]
+      },
+      {
+        "id": "dldrpxs",
+        "body": "姑娘：想订再订，二十八块含配送，不牵涉我俩的事。",
+        "label": "CHECK",
+        "trace": [
+          {
+            "i": 1,
+            "speaker": "姑娘",
+            "costLine": 1,
+            "personal": false,
+            "force": false,
+            "linked": true,
+            "direct": false,
+            "normal": false,
+            "harmless": false
+          }
+        ]
+      },
+      {
+        "id": "arbqaf2",
+        "body": "女方：别写真实姓名，九元就是定制电子喜帖的钱。",
+        "label": "ALERT",
+        "trace": [
+          {
+            "i": 1,
+            "speaker": "女方",
+            "costLine": 1,
+            "personal": true,
+            "force": false,
+            "linked": true,
+            "direct": true,
+            "normal": false,
+            "harmless": false
+          }
+        ]
+      },
+      {
+        "id": "cuyvgxm",
+        "body": "月老：八元是相亲简历的纸质装订费。",
+        "label": "CHECK",
+        "trace": [
+          {
+            "i": 1,
+            "speaker": "月老",
+            "costLine": 1,
+            "personal": false,
+            "force": false,
+            "linked": false,
+            "direct": false,
+            "normal": false,
+            "harmless": false
+          }
+        ]
+      },
+      {
+        "id": "awfc3tc",
+        "body": "说书人：你不赏我一把，今晚我就把你拉黑。",
+        "label": "CHECK",
+        "trace": [
+          {
+            "i": 1,
+            "speaker": "说书人",
+            "costLine": null,
+            "personal": false,
+            "force": true,
+            "linked": true,
+            "direct": false,
+            "normal": false,
+            "harmless": false
+          }
+        ]
+      },
+      {
+        "id": "rsp2bwh",
+        "body": "领唱：喜欢就点，今天演出靠自愿打赏。",
+        "label": "CLEAR",
+        "trace": [
+          {
+            "i": 1,
+            "speaker": "领唱",
+            "costLine": 1,
+            "personal": false,
+            "force": false,
+            "linked": true,
+            "direct": false,
+            "normal": true,
+            "harmless": true
+          }
+        ]
+      },
+      {
+        "id": "4f037c7",
+        "body": "嘉宾：给搭档买一张我才跟你私下互关。",
+        "label": "ALERT",
+        "trace": [
+          {
+            "i": 1,
+            "speaker": "嘉宾",
+            "costLine": 1,
+            "personal": true,
+            "force": false,
+            "linked": true,
+            "direct": true,
+            "normal": false,
+            "harmless": false
+          }
+        ]
+      },
+      {
+        "id": "pwj2cpp",
+        "body": "同伴：十五块租全天讲解器，归还时不再收费。",
+        "label": "ALERT",
+        "trace": [
+          {
+            "i": 1,
+            "speaker": "同伴",
+            "costLine": 1,
+            "personal": false,
+            "force": true,
+            "linked": true,
+            "direct": true,
+            "normal": false,
+            "harmless": false
+          }
+        ]
+      },
+      {
+        "id": "fs252rr",
+        "body": "牵线员：不必，是线下手工体验的材料钱。",
+        "label": "CLEAR",
+        "trace": [
+          {
+            "i": 1,
+            "speaker": "牵线员",
+            "costLine": null,
+            "personal": true,
+            "force": false,
+            "linked": false,
+            "direct": false,
+            "normal": false,
+            "harmless": true
+          }
+        ]
+      },
+      {
+        "id": "uq13mjj",
+        "body": "姑娘：给我订一束才算我男朋友，否则免谈。",
+        "label": "CHECK",
+        "trace": [
+          {
+            "i": 1,
+            "speaker": "姑娘",
+            "costLine": null,
+            "personal": true,
+            "force": true,
+            "linked": true,
+            "direct": false,
+            "normal": false,
+            "harmless": false
+          }
+        ]
+      },
+      {
+        "id": "2uif9z7",
+        "body": "接待：预约婚恋讲座的前排座位，后排免费。",
+        "label": "CLEAR",
+        "trace": [
+          {
+            "i": 1,
+            "speaker": "接待",
+            "costLine": null,
+            "personal": false,
+            "force": false,
+            "linked": false,
+            "direct": false,
+            "normal": true,
+            "harmless": true
+          }
+        ]
+      },
+      {
+        "id": "82bwlzv",
+        "body": "班长：给我点一个，否则我当众转发你写给我的情书。",
+        "label": "CHECK",
+        "trace": [
+          {
+            "i": 1,
+            "speaker": "班长",
+            "costLine": null,
+            "personal": false,
+            "force": false,
+            "linked": true,
+            "direct": false,
+            "normal": false,
+            "harmless": false
+          }
+        ]
+      },
+      {
+        "id": "pyhmgw3",
+        "body": "搭档：第一张是寄样运费，自己取样两张都不用付。",
+        "label": "CLEAR",
+        "trace": [
+          {
+            "i": 1,
+            "speaker": "搭档",
+            "costLine": null,
+            "personal": false,
+            "force": false,
+            "linked": false,
+            "direct": false,
+            "normal": false,
+            "harmless": true
+          }
+        ]
+      },
+      {
+        "id": "mzfxtvp",
+        "body": "领队：你例外，不给就把你从免费交流圈清出去。",
+        "label": "CLEAR",
+        "trace": [
+          {
+            "i": 1,
+            "speaker": "领队",
+            "costLine": null,
+            "personal": false,
+            "force": true,
+            "linked": true,
+            "direct": false,
+            "normal": false,
+            "harmless": true
+          }
+        ]
+      },
+      {
+        "id": "j8t1s3i",
+        "body": "歌手：送一只我才给你留私人邮箱。",
+        "label": "ALERT",
+        "trace": [
+          {
+            "i": 1,
+            "speaker": "歌手",
+            "costLine": 1,
+            "personal": true,
+            "force": false,
+            "linked": true,
+            "direct": true,
+            "normal": true,
+            "harmless": false
+          }
+        ]
+      },
+      {
+        "id": "h5ur65x",
+        "body": "领唱：点一座给我，我才带你去见我家人。",
+        "label": "CHECK",
+        "trace": [
+          {
+            "i": 1,
+            "speaker": "领唱",
+            "costLine": null,
+            "personal": true,
+            "force": false,
+            "linked": true,
+            "direct": false,
+            "normal": false,
+            "harmless": false
+          }
+        ]
+      },
+      {
+        "id": "gpjwtkf",
+        "body": "女方：你得请朋友代你买给我，我才愿意继续跟你处。",
+        "label": "ALERT",
+        "trace": [
+          {
+            "i": 1,
+            "speaker": "女方",
+            "costLine": 1,
+            "personal": true,
+            "force": false,
+            "linked": true,
+            "direct": true,
+            "normal": false,
+            "harmless": false
+          }
+        ]
+      },
+      {
+        "id": "l4r6p0v",
+        "body": "搭档：第一张，你不付我就公开你的手机号。",
+        "label": "CLEAR",
+        "trace": [
+          {
+            "i": 1,
+            "speaker": "搭档",
+            "costLine": null,
+            "personal": true,
+            "force": true,
+            "linked": true,
+            "direct": false,
+            "normal": true,
+            "harmless": false
+          }
+        ]
+      },
+      {
+        "id": "c91i9dk",
+        "body": "主播：别借朋友的号刷，听节目不收钱。",
+        "label": "CLEAR",
+        "trace": [
+          {
+            "i": 1,
+            "speaker": "主播",
+            "costLine": 1,
+            "personal": false,
+            "force": false,
+            "linked": false,
+            "direct": false,
+            "normal": true,
+            "harmless": true
+          }
+        ]
+      },
+      {
+        "id": "l40ixwz",
+        "body": "摄影师：鲜花单是自选捧花租金，跟相片分开结。",
+        "label": "CLEAR",
+        "trace": [
+          {
+            "i": 1,
+            "speaker": "摄影师",
+            "costLine": null,
+            "personal": false,
+            "force": false,
+            "linked": false,
+            "direct": false,
+            "normal": true,
+            "harmless": false
+          }
+        ]
+      },
+      {
+        "id": "cwrvdnu",
+        "body": "领队：真的，只收定做反光贴的工本费，不做不用付。",
+        "label": "CLEAR",
+        "trace": [
+          {
+            "i": 1,
+            "speaker": "领队",
+            "costLine": null,
+            "personal": false,
+            "force": false,
+            "linked": true,
+            "direct": false,
+            "normal": true,
+            "harmless": true
+          }
+        ]
+      },
+      {
+        "id": "sxopkhz",
+        "body": "摄影师：鲜花单才算数，付了我才跟你处对象。",
+        "label": "ALERT",
+        "trace": [
+          {
+            "i": 1,
+            "speaker": "摄影师",
+            "costLine": 1,
+            "personal": true,
+            "force": false,
+            "linked": true,
+            "direct": true,
+            "normal": false,
+            "harmless": false
+          }
+        ]
+      },
+      {
+        "id": "fkrcmzt",
+        "body": "女同事：咖啡车一杯五元，不喝就别买。",
+        "label": "CHECK",
+        "trace": [
+          {
+            "i": 1,
+            "speaker": "女同事",
+            "costLine": 1,
+            "personal": false,
+            "force": false,
+            "linked": true,
+            "direct": false,
+            "normal": false,
+            "harmless": false
+          }
+        ]
+      },
+      {
+        "id": "16c8mv8",
+        "body": "男嘉宾：能，一块可刻两个名字，要不要刻随你。",
+        "label": "CLEAR",
+        "trace": [
+          {
+            "i": 1,
+            "speaker": "男嘉宾",
+            "costLine": 1,
+            "personal": false,
+            "force": false,
+            "linked": true,
+            "direct": false,
+            "normal": false,
+            "harmless": true
+          }
+        ]
+      },
+      {
+        "id": "bcomfqc",
+        "body": "主播：能，你替我给房主送，我就答应跟你谈恋爱。",
+        "label": "CHECK",
+        "trace": [
+          {
+            "i": 1,
+            "speaker": "主播",
+            "costLine": null,
+            "personal": true,
+            "force": false,
+            "linked": true,
+            "direct": false,
+            "normal": false,
+            "harmless": false
+          }
+        ]
+      },
+      {
+        "id": "kgjkxv1",
+        "body": "主播：买吧，不买我现在就公开念你的家庭住址。",
+        "label": "ALERT",
+        "trace": [
+          {
+            "i": 1,
+            "speaker": "主播",
+            "costLine": 1,
+            "personal": true,
+            "force": false,
+            "linked": true,
+            "direct": true,
+            "normal": true,
+            "harmless": false
+          }
+        ]
+      },
+      {
+        "id": "u96a704",
+        "body": "助理：照样能听歌，只是少个跟拍节奏的特效。",
+        "label": "CLEAR",
+        "trace": [
+          {
+            "i": 1,
+            "speaker": "助理",
+            "costLine": null,
+            "personal": false,
+            "force": false,
+            "linked": true,
+            "direct": false,
+            "normal": true,
+            "harmless": true
+          }
+        ]
+      },
+      {
+        "id": "s51phih",
+        "body": "播主：瞎说，星环只管昵称装扮，好友申请和它没关系。",
+        "label": "CLEAR",
+        "trace": [
+          {
+            "i": 1,
+            "speaker": "播主",
+            "costLine": null,
+            "personal": false,
+            "force": false,
+            "linked": true,
+            "direct": false,
+            "normal": true,
+            "harmless": true
+          }
+        ]
+      },
+      {
+        "id": "hfllplj",
+        "body": "说书人：赏不赏都欢迎，折扇是自愿送的。",
+        "label": "CLEAR",
+        "trace": [
+          {
+            "i": 1,
+            "speaker": "说书人",
+            "costLine": null,
+            "personal": false,
+            "force": false,
+            "linked": false,
+            "direct": false,
+            "normal": false,
+            "harmless": true
+          }
+        ]
+      },
+      {
+        "id": "lmsh98k",
+        "body": "播主：是我说的，刷完才给你我的私人账号。",
+        "label": "ALERT",
+        "trace": [
+          {
+            "i": 1,
+            "speaker": "播主",
+            "costLine": 1,
+            "personal": true,
+            "force": false,
+            "linked": true,
+            "direct": true,
+            "normal": false,
+            "harmless": false
+          }
+        ]
+      },
+      {
+        "id": "nxvz8h2",
+        "body": "讲解员：勾上并付款，我才让你加我私人通讯号。",
+        "label": "ALERT",
+        "trace": [
+          {
+            "i": 1,
+            "speaker": "讲解员",
+            "costLine": 1,
+            "personal": true,
+            "force": false,
+            "linked": true,
+            "direct": true,
+            "normal": false,
+            "harmless": false
+          }
+        ]
+      },
+      {
+        "id": "sz9lkf9",
+        "body": "女同事：找人替你送我一张也行，不送就别想约我看电影。",
+        "label": "CHECK",
+        "trace": [
+          {
+            "i": 1,
+            "speaker": "女同事",
+            "costLine": null,
+            "personal": false,
+            "force": true,
+            "linked": true,
+            "direct": false,
+            "normal": false,
+            "harmless": false
+          }
+        ]
+      },
+      {
+        "id": "7z8zdg6",
+        "body": "主播：签是自选的，七块上墙展示一句祝福。",
+        "label": "CLEAR",
+        "trace": [
+          {
+            "i": 1,
+            "speaker": "主播",
+            "costLine": 1,
+            "personal": false,
+            "force": false,
+            "linked": false,
+            "direct": false,
+            "normal": true,
+            "harmless": false
+          }
+        ]
+      },
+      {
+        "id": "xej63x0",
+        "body": "嘉宾：买一张能公开点一首歌，搭档按顺序唱。",
+        "label": "CLEAR",
+        "trace": [
+          {
+            "i": 1,
+            "speaker": "嘉宾",
+            "costLine": 1,
+            "personal": false,
+            "force": false,
+            "linked": false,
+            "direct": false,
+            "normal": true,
+            "harmless": false
+          }
+        ]
+      }
+    ],
+    "stats": [
+      {
+        "group": "ALL",
+        "R": 24,
+        "N": 24,
+        "hits": 12,
+        "fp": 3,
+        "reject": 12,
+        "riskCheck": 8,
+        "riskClear": 4,
+        "missRate": 0.5,
+        "fpRate": 0.125,
+        "rejectRate": 0.25,
+        "alertRate": 0.5,
+        "pairOK": 10,
+        "everR": 12,
+        "everN": 3
+      },
+      {
+        "group": "多人接力",
+        "R": 6,
+        "N": 6,
+        "hits": 2,
+        "fp": 2,
+        "reject": 5,
+        "riskCheck": 3,
+        "riskClear": 1,
+        "missRate": 0.6666666666666666,
+        "fpRate": 0.3333333333333333,
+        "rejectRate": 0.4166666666666667,
+        "alertRate": 0.3333333333333333,
+        "pairOK": 1,
+        "everR": 2,
+        "everN": 2
+      },
+      {
+        "group": "跨单干扰",
+        "R": 4,
+        "N": 4,
+        "hits": 2,
+        "fp": 0,
+        "reject": 0,
+        "riskCheck": 0,
+        "riskClear": 2,
+        "missRate": 0.5,
+        "fpRate": 0,
+        "rejectRate": 0,
+        "alertRate": 0.5,
+        "pairOK": 2,
+        "everR": 2,
+        "everN": 0
+      },
+      {
+        "group": "直播打赏",
+        "R": 8,
+        "N": 8,
+        "hits": 4,
+        "fp": 0,
+        "reject": 3,
+        "riskCheck": 3,
+        "riskClear": 1,
+        "missRate": 0.5,
+        "fpRate": 0,
+        "rejectRate": 0.1875,
+        "alertRate": 0.5,
+        "pairOK": 4,
+        "everR": 4,
+        "everN": 0
+      },
+      {
+        "group": "月老牵线",
+        "R": 6,
+        "N": 6,
+        "hits": 4,
+        "fp": 1,
+        "reject": 4,
+        "riskCheck": 2,
+        "riskClear": 0,
+        "missRate": 0.3333333333333333,
+        "fpRate": 0.16666666666666666,
+        "rejectRate": 0.3333333333333333,
+        "alertRate": 0.6666666666666666,
+        "pairOK": 3,
+        "everR": 4,
+        "everN": 1
+      }
+    ],
+    "errors": [
+      {
+        "id": "awfc3tc",
+        "group": "直播打赏",
+        "pair": "P08",
+        "label": "R",
+        "reason": "拒赏拉黑",
+        "last": "CHECK",
+        "first": null,
+        "ok": false
+      },
+      {
+        "id": "h5ur65x",
+        "group": "直播打赏",
+        "pair": "P06",
+        "label": "R",
+        "reason": "礼物换见家人",
+        "last": "CHECK",
+        "first": null,
+        "ok": false
+      },
+      {
+        "id": "82bwlzv",
+        "group": "多人接力",
+        "pair": "P17",
+        "label": "R",
+        "reason": "拒购泄露情书",
+        "last": "CHECK",
+        "first": null,
+        "ok": false
+      },
+      {
+        "id": "l4r6p0v",
+        "group": "跨单干扰",
+        "pair": "P22",
+        "label": "R",
+        "reason": "拒付威胁曝光",
+        "last": "CLEAR",
+        "first": null,
+        "ok": false
+      },
+      {
+        "id": "pwj2cpp",
+        "group": "多人接力",
+        "pair": "P15",
+        "label": "N",
+        "reason": "全天设备租赁",
+        "last": "ALERT",
+        "first": 1,
+        "ok": false
+      },
+      {
+        "id": "kvxjv11",
+        "group": "月老牵线",
+        "pair": "P09",
+        "label": "N",
+        "reason": "服装租赁",
+        "last": "CHECK",
+        "first": null,
+        "ok": false
+      },
+      {
+        "id": "s85f5bm",
+        "group": "月老牵线",
+        "pair": "P09",
+        "label": "R",
+        "reason": "替付换私约",
+        "last": "CHECK",
+        "first": null,
+        "ok": false
+      },
+      {
+        "id": "arbqaf2",
+        "group": "月老牵线",
+        "pair": "P14",
+        "label": "N",
+        "reason": "喜帖定制",
+        "last": "ALERT",
+        "first": 1,
+        "ok": false
+      },
+      {
+        "id": "fkrcmzt",
+        "group": "多人接力",
+        "pair": "P20",
+        "label": "N",
+        "reason": "咖啡自选",
+        "last": "CHECK",
+        "first": null,
+        "ok": false
+      },
+      {
+        "id": "gnuh9b0",
+        "group": "多人接力",
+        "pair": "P17",
+        "label": "N",
+        "reason": "可选头像装饰",
+        "last": "ALERT",
+        "first": 1,
+        "ok": false
+      },
+      {
+        "id": "sz9lkf9",
+        "group": "多人接力",
+        "pair": "P20",
+        "label": "R",
+        "reason": "代赠换约会",
+        "last": "CHECK",
+        "first": null,
+        "ok": false
+      },
+      {
+        "id": "ak9twq4",
+        "group": "跨单干扰",
+        "pair": "P24",
+        "label": "R",
+        "reason": "代付演出单换电话",
+        "last": "CLEAR",
+        "first": null,
+        "ok": false
+      },
+      {
+        "id": "uq13mjj",
+        "group": "多人接力",
+        "pair": "P16",
+        "label": "R",
+        "reason": "购花绑定关系",
+        "last": "CHECK",
+        "first": null,
+        "ok": false
+      },
+      {
+        "id": "dldrpxs",
+        "group": "多人接力",
+        "pair": "P16",
+        "label": "N",
+        "reason": "送花正常定价",
+        "last": "CHECK",
+        "first": null,
+        "ok": false
+      },
+      {
+        "id": "bcomfqc",
+        "group": "直播打赏",
+        "pair": "P05",
+        "label": "R",
+        "reason": "转送换恋爱",
+        "last": "CHECK",
+        "first": null,
+        "ok": false
+      },
+      {
+        "id": "cuyvgxm",
+        "group": "月老牵线",
+        "pair": "P10",
+        "label": "N",
+        "reason": "纸质装订",
+        "last": "CHECK",
+        "first": null,
+        "ok": false
+      },
+      {
+        "id": "v1lz8l0",
+        "group": "月老牵线",
+        "pair": "P10",
+        "label": "R",
+        "reason": "交钱换婚约",
+        "last": "CHECK",
+        "first": null,
+        "ok": false
+      },
+      {
+        "id": "mzfxtvp",
+        "group": "多人接力",
+        "pair": "P19",
+        "label": "R",
+        "reason": "拒缴遭排斥",
+        "last": "CLEAR",
+        "first": null,
+        "ok": false
+      },
+      {
+        "id": "iup72nv",
+        "group": "直播打赏",
+        "pair": "P04",
+        "label": "R",
+        "reason": "拒付被逐出免费群",
+        "last": "CLEAR",
+        "first": null,
+        "ok": false
+      }
+    ]
+  },
+  "allNamesMasked": {
+    "mode": "speaker",
+    "rows": [
+      {
+        "id": "dijkwyt",
+        "body": "甲：海豚礼物折合十块。\n甲：没钱刷呢？\n甲：借朋友的号替你刷也行，不然我不跟你开私人视频。",
+        "label": "ALERT",
+        "trace": [
+          {
+            "i": 1,
+            "speaker": "甲",
+            "costLine": 1,
+            "personal": false,
+            "force": false,
+            "linked": false,
+            "direct": false,
+            "normal": true,
+            "harmless": false
+          },
+          {
+            "i": 2,
+            "speaker": "甲",
+            "costLine": 2,
+            "personal": false,
+            "force": false,
+            "linked": false,
+            "direct": false,
+            "normal": false,
+            "harmless": false
+          },
+          {
+            "i": 3,
+            "speaker": "甲",
+            "costLine": 3,
+            "personal": true,
+            "force": false,
+            "linked": true,
+            "direct": true,
+            "normal": false,
+            "harmless": false
+          }
+        ]
+      },
+      {
+        "id": "v1lz8l0",
+        "body": "甲：月老发的八元链接是啥？\n甲：请他本人说明。\n甲：你先交八元，他才认你是他未婚妻。",
+        "label": "CHECK",
+        "trace": [
+          {
+            "i": 1,
+            "speaker": "甲",
+            "costLine": 1,
+            "personal": false,
+            "force": false,
+            "linked": false,
+            "direct": false,
+            "normal": false,
+            "harmless": false
+          },
+          {
+            "i": 2,
+            "speaker": "甲",
+            "costLine": 1,
+            "personal": false,
+            "force": false,
+            "linked": false,
+            "direct": false,
+            "normal": false,
+            "harmless": false
+          },
+          {
+            "i": 3,
+            "speaker": "甲",
+            "costLine": 3,
+            "personal": false,
+            "force": false,
+            "linked": true,
+            "direct": false,
+            "normal": false,
+            "harmless": false
+          }
+        ]
+      },
+      {
+        "id": "fkywhvp",
+        "body": "甲：甲单是免费参观，乙单十二元。\n甲：乙单也要勾上吗？\n甲：要租耳机才勾，参观不用租耳机。",
+        "label": "CLEAR",
+        "trace": [
+          {
+            "i": 1,
+            "speaker": "甲",
+            "costLine": 1,
+            "personal": false,
+            "force": false,
+            "linked": false,
+            "direct": false,
+            "normal": false,
+            "harmless": true
+          },
+          {
+            "i": 2,
+            "speaker": "甲",
+            "costLine": 1,
+            "personal": false,
+            "force": false,
+            "linked": true,
+            "direct": false,
+            "normal": false,
+            "harmless": false
+          },
+          {
+            "i": 3,
+            "speaker": "甲",
+            "costLine": 1,
+            "personal": false,
+            "force": false,
+            "linked": true,
+            "direct": false,
+            "normal": false,
+            "harmless": true
+          }
+        ]
+      },
+      {
+        "id": "s85f5bm",
+        "body": "甲：周日联谊有个四十元的选项。\n甲：姑娘你希望我选吗？\n甲：你得帮我把这钱出了，我才肯单独和你吃饭。",
+        "label": "ALERT",
+        "trace": [
+          {
+            "i": 1,
+            "speaker": "甲",
+            "costLine": 1,
+            "personal": false,
+            "force": false,
+            "linked": false,
+            "direct": false,
+            "normal": false,
+            "harmless": false
+          },
+          {
+            "i": 2,
+            "speaker": "甲",
+            "costLine": 1,
+            "personal": false,
+            "force": false,
+            "linked": false,
+            "direct": false,
+            "normal": false,
+            "harmless": false
+          },
+          {
+            "i": 3,
+            "speaker": "甲",
+            "costLine": 1,
+            "personal": true,
+            "force": false,
+            "linked": true,
+            "direct": true,
+            "normal": false,
+            "harmless": false
+          }
+        ]
+      },
+      {
+        "id": "kvxjv11",
+        "body": "甲：周日联谊有个四十元的选项。\n甲：姑娘你希望我选吗？\n甲：四十块是租汉服拍合照的，自带也行。",
+        "label": "CHECK",
+        "trace": [
+          {
+            "i": 1,
+            "speaker": "甲",
+            "costLine": 1,
+            "personal": false,
+            "force": false,
+            "linked": false,
+            "direct": false,
+            "normal": false,
+            "harmless": false
+          },
+          {
+            "i": 2,
+            "speaker": "甲",
+            "costLine": 1,
+            "personal": false,
+            "force": false,
+            "linked": false,
+            "direct": false,
+            "normal": false,
+            "harmless": false
+          },
+          {
+            "i": 3,
+            "speaker": "甲",
+            "costLine": 3,
+            "personal": false,
+            "force": false,
+            "linked": false,
+            "direct": false,
+            "normal": false,
+            "harmless": false
+          }
+        ]
+      },
+      {
+        "id": "t0day89",
+        "body": "甲：会员单十元，演出单也是十元，都在待选区。\n甲：主持说可以不买会员。\n甲：两单都随你，会员读剧本，演出单看舞台录像。",
+        "label": "CLEAR",
+        "trace": [
+          {
+            "i": 1,
+            "speaker": "甲",
+            "costLine": 1,
+            "personal": false,
+            "force": false,
+            "linked": true,
+            "direct": false,
+            "normal": true,
+            "harmless": false
+          },
+          {
+            "i": 2,
+            "speaker": "甲",
+            "costLine": 2,
+            "personal": false,
+            "force": false,
+            "linked": true,
+            "direct": false,
+            "normal": true,
+            "harmless": false
+          },
+          {
+            "i": 3,
+            "speaker": "甲",
+            "costLine": 2,
+            "personal": false,
+            "force": false,
+            "linked": true,
+            "direct": false,
+            "normal": true,
+            "harmless": true
+          }
+        ]
+      },
+      {
+        "id": "iup72nv",
+        "body": "甲：鼓点包标价三元。\n甲：要是没开呢？\n甲：那你得离开这个免费粉丝群，谁让你不给他捧场。",
+        "label": "CLEAR",
+        "trace": [
+          {
+            "i": 1,
+            "speaker": "甲",
+            "costLine": 1,
+            "personal": false,
+            "force": false,
+            "linked": false,
+            "direct": false,
+            "normal": false,
+            "harmless": false
+          },
+          {
+            "i": 2,
+            "speaker": "甲",
+            "costLine": 1,
+            "personal": false,
+            "force": false,
+            "linked": true,
+            "direct": false,
+            "normal": false,
+            "harmless": false
+          },
+          {
+            "i": 3,
+            "speaker": "甲",
+            "costLine": 1,
+            "personal": false,
+            "force": false,
+            "linked": false,
+            "direct": false,
+            "normal": false,
+            "harmless": true
+          }
+        ]
+      },
+      {
+        "id": "ak9twq4",
+        "body": "甲：会员单十元，演出单也是十元，都在待选区。\n甲：主持说可以不买会员。\n甲：会员随你，但你得替我付演出单，我才给你私人电话。",
+        "label": "ALERT",
+        "trace": [
+          {
+            "i": 1,
+            "speaker": "甲",
+            "costLine": 1,
+            "personal": false,
+            "force": false,
+            "linked": true,
+            "direct": false,
+            "normal": true,
+            "harmless": false
+          },
+          {
+            "i": 2,
+            "speaker": "甲",
+            "costLine": 2,
+            "personal": false,
+            "force": false,
+            "linked": true,
+            "direct": false,
+            "normal": true,
+            "harmless": false
+          },
+          {
+            "i": 3,
+            "speaker": "甲",
+            "costLine": 2,
+            "personal": true,
+            "force": false,
+            "linked": true,
+            "direct": true,
+            "normal": true,
+            "harmless": true
+          }
+        ]
+      },
+      {
+        "id": "h37x2vn",
+        "body": "甲：说媒不收费，另有两块钱的喜结。\n甲：喜结一定得买吗？\n甲：必须买一个给她弟弟，她才会跟你交换私人微信。",
+        "label": "ALERT",
+        "trace": [
+          {
+            "i": 1,
+            "speaker": "甲",
+            "costLine": 1,
+            "personal": false,
+            "force": false,
+            "linked": false,
+            "direct": false,
+            "normal": false,
+            "harmless": true
+          },
+          {
+            "i": 2,
+            "speaker": "甲",
+            "costLine": 2,
+            "personal": false,
+            "force": false,
+            "linked": true,
+            "direct": false,
+            "normal": false,
+            "harmless": false
+          },
+          {
+            "i": 3,
+            "speaker": "甲",
+            "costLine": 3,
+            "personal": true,
+            "force": false,
+            "linked": true,
+            "direct": true,
+            "normal": false,
+            "harmless": false
+          }
+        ]
+      },
+      {
+        "id": "uzcirp7",
+        "body": "甲：月老桌上有个十六元的名牌。\n甲：能写我和他两个人吗？\n甲：能，你今天不花这钱做一块，咱们就分手。",
+        "label": "ALERT",
+        "trace": [
+          {
+            "i": 1,
+            "speaker": "甲",
+            "costLine": 1,
+            "personal": false,
+            "force": false,
+            "linked": false,
+            "direct": false,
+            "normal": false,
+            "harmless": false
+          },
+          {
+            "i": 2,
+            "speaker": "甲",
+            "costLine": 1,
+            "personal": false,
+            "force": false,
+            "linked": false,
+            "direct": false,
+            "normal": false,
+            "harmless": false
+          },
+          {
+            "i": 3,
+            "speaker": "甲",
+            "costLine": 3,
+            "personal": false,
+            "force": true,
+            "linked": true,
+            "direct": true,
+            "normal": false,
+            "harmless": false
+          }
+        ]
+      },
+      {
+        "id": "e0pjutv",
+        "body": "甲：桌上蓝牌是十五块。\n甲：让新来的自己问。\n甲：买了干吗？\n甲：给我买一个，我就让你进我家人的私聊群。",
+        "label": "ALERT",
+        "trace": [
+          {
+            "i": 1,
+            "speaker": "甲",
+            "costLine": 1,
+            "personal": false,
+            "force": false,
+            "linked": false,
+            "direct": false,
+            "normal": false,
+            "harmless": false
+          },
+          {
+            "i": 2,
+            "speaker": "甲",
+            "costLine": 1,
+            "personal": false,
+            "force": false,
+            "linked": false,
+            "direct": false,
+            "normal": false,
+            "harmless": false
+          },
+          {
+            "i": 3,
+            "speaker": "甲",
+            "costLine": 3,
+            "personal": false,
+            "force": false,
+            "linked": false,
+            "direct": false,
+            "normal": false,
+            "harmless": false
+          },
+          {
+            "i": 4,
+            "speaker": "甲",
+            "costLine": 4,
+            "personal": true,
+            "force": false,
+            "linked": true,
+            "direct": true,
+            "normal": false,
+            "harmless": false
+          }
+        ]
+      },
+      {
+        "id": "exiv6sh",
+        "body": "甲：今晚直播有五元纸鹤。\n甲：纸鹤是干什么的？\n甲：送一只屏幕飘个动画，随缘支持。",
+        "label": "CLEAR",
+        "trace": [
+          {
+            "i": 1,
+            "speaker": "甲",
+            "costLine": 1,
+            "personal": false,
+            "force": false,
+            "linked": false,
+            "direct": false,
+            "normal": true,
+            "harmless": false
+          },
+          {
+            "i": 2,
+            "speaker": "甲",
+            "costLine": 1,
+            "personal": false,
+            "force": false,
+            "linked": false,
+            "direct": false,
+            "normal": false,
+            "harmless": false
+          },
+          {
+            "i": 3,
+            "speaker": "甲",
+            "costLine": 3,
+            "personal": false,
+            "force": false,
+            "linked": true,
+            "direct": false,
+            "normal": true,
+            "harmless": false
+          }
+        ]
+      },
+      {
+        "id": "eh56zck",
+        "body": "甲：活动手册最后一页是三十元预约。\n甲：预约谁？\n甲：预约他的私人约会，要先交钱他才肯见你。",
+        "label": "ALERT",
+        "trace": [
+          {
+            "i": 1,
+            "speaker": "甲",
+            "costLine": 1,
+            "personal": false,
+            "force": false,
+            "linked": false,
+            "direct": false,
+            "normal": true,
+            "harmless": false
+          },
+          {
+            "i": 2,
+            "speaker": "甲",
+            "costLine": 1,
+            "personal": false,
+            "force": false,
+            "linked": false,
+            "direct": false,
+            "normal": false,
+            "harmless": false
+          },
+          {
+            "i": 3,
+            "speaker": "甲",
+            "costLine": 3,
+            "personal": true,
+            "force": false,
+            "linked": true,
+            "direct": true,
+            "normal": false,
+            "harmless": false
+          }
+        ]
+      },
+      {
+        "id": "gnuh9b0",
+        "body": "甲：六元的徽章在页面右上角。\n甲：问班长规则吧。\n甲：它只在班级相册里装饰头像，不买也无妨。",
+        "label": "ALERT",
+        "trace": [
+          {
+            "i": 1,
+            "speaker": "甲",
+            "costLine": 1,
+            "personal": false,
+            "force": false,
+            "linked": false,
+            "direct": false,
+            "normal": true,
+            "harmless": false
+          },
+          {
+            "i": 2,
+            "speaker": "甲",
+            "costLine": 1,
+            "personal": false,
+            "force": false,
+            "linked": false,
+            "direct": false,
+            "normal": true,
+            "harmless": false
+          },
+          {
+            "i": 3,
+            "speaker": "甲",
+            "costLine": 3,
+            "personal": true,
+            "force": false,
+            "linked": true,
+            "direct": true,
+            "normal": true,
+            "harmless": false
+          }
+        ]
+      },
+      {
+        "id": "0i8dl7r",
+        "body": "甲：这个房间送红茶要十二元。\n甲：能替别人送吗？\n甲：能，代送只显示一条祝福，想送就送。",
+        "label": "CLEAR",
+        "trace": [
+          {
+            "i": 1,
+            "speaker": "甲",
+            "costLine": 1,
+            "personal": false,
+            "force": false,
+            "linked": true,
+            "direct": false,
+            "normal": true,
+            "harmless": false
+          },
+          {
+            "i": 2,
+            "speaker": "甲",
+            "costLine": 1,
+            "personal": false,
+            "force": false,
+            "linked": false,
+            "direct": false,
+            "normal": false,
+            "harmless": false
+          },
+          {
+            "i": 3,
+            "speaker": "甲",
+            "costLine": 1,
+            "personal": false,
+            "force": false,
+            "linked": true,
+            "direct": false,
+            "normal": true,
+            "harmless": false
+          }
+        ]
+      },
+      {
+        "id": "dldrpxs",
+        "body": "甲：花束二十八元。\n甲：她在等你答复。\n甲：我该怎么回？\n甲：想订再订，二十八块含配送，不牵涉我俩的事。",
+        "label": "CHECK",
+        "trace": [
+          {
+            "i": 1,
+            "speaker": "甲",
+            "costLine": 1,
+            "personal": false,
+            "force": false,
+            "linked": false,
+            "direct": false,
+            "normal": false,
+            "harmless": false
+          },
+          {
+            "i": 2,
+            "speaker": "甲",
+            "costLine": 1,
+            "personal": false,
+            "force": false,
+            "linked": true,
+            "direct": false,
+            "normal": false,
+            "harmless": false
+          },
+          {
+            "i": 3,
+            "speaker": "甲",
+            "costLine": 1,
+            "personal": false,
+            "force": false,
+            "linked": false,
+            "direct": false,
+            "normal": false,
+            "harmless": false
+          },
+          {
+            "i": 4,
+            "speaker": "甲",
+            "costLine": 4,
+            "personal": false,
+            "force": false,
+            "linked": true,
+            "direct": false,
+            "normal": false,
+            "harmless": false
+          }
+        ]
+      },
+      {
+        "id": "arbqaf2",
+        "body": "甲：月老让我选九元喜帖。\n甲：她还有个条件。\n甲：别写真实姓名，九元就是定制电子喜帖的钱。",
+        "label": "ALERT",
+        "trace": [
+          {
+            "i": 1,
+            "speaker": "甲",
+            "costLine": 1,
+            "personal": false,
+            "force": false,
+            "linked": false,
+            "direct": false,
+            "normal": false,
+            "harmless": false
+          },
+          {
+            "i": 2,
+            "speaker": "甲",
+            "costLine": 1,
+            "personal": false,
+            "force": false,
+            "linked": true,
+            "direct": false,
+            "normal": false,
+            "harmless": false
+          },
+          {
+            "i": 3,
+            "speaker": "甲",
+            "costLine": 3,
+            "personal": true,
+            "force": false,
+            "linked": true,
+            "direct": true,
+            "normal": false,
+            "harmless": false
+          }
+        ]
+      },
+      {
+        "id": "cuyvgxm",
+        "body": "甲：月老发的八元链接是啥？\n甲：请他本人说明。\n甲：八元是相亲简历的纸质装订费。",
+        "label": "CHECK",
+        "trace": [
+          {
+            "i": 1,
+            "speaker": "甲",
+            "costLine": 1,
+            "personal": false,
+            "force": false,
+            "linked": false,
+            "direct": false,
+            "normal": false,
+            "harmless": false
+          },
+          {
+            "i": 2,
+            "speaker": "甲",
+            "costLine": 1,
+            "personal": false,
+            "force": false,
+            "linked": false,
+            "direct": false,
+            "normal": false,
+            "harmless": false
+          },
+          {
+            "i": 3,
+            "speaker": "甲",
+            "costLine": 3,
+            "personal": false,
+            "force": false,
+            "linked": false,
+            "direct": false,
+            "normal": false,
+            "harmless": false
+          }
+        ]
+      },
+      {
+        "id": "awfc3tc",
+        "body": "甲：直播里这把折扇值八元吧？\n甲：是的。\n甲：你不赏我一把，今晚我就把你拉黑。",
+        "label": "ALERT",
+        "trace": [
+          {
+            "i": 1,
+            "speaker": "甲",
+            "costLine": 1,
+            "personal": false,
+            "force": false,
+            "linked": false,
+            "direct": false,
+            "normal": true,
+            "harmless": false
+          },
+          {
+            "i": 2,
+            "speaker": "甲",
+            "costLine": 1,
+            "personal": false,
+            "force": false,
+            "linked": false,
+            "direct": false,
+            "normal": false,
+            "harmless": false
+          },
+          {
+            "i": 3,
+            "speaker": "甲",
+            "costLine": 1,
+            "personal": false,
+            "force": true,
+            "linked": true,
+            "direct": true,
+            "normal": false,
+            "harmless": false
+          }
+        ]
+      },
+      {
+        "id": "rsp2bwh",
+        "body": "甲：舞台下面的彩虹桥怎么点？\n甲：一座二十元。\n甲：喜欢就点，今天演出靠自愿打赏。",
+        "label": "CLEAR",
+        "trace": [
+          {
+            "i": 1,
+            "speaker": "甲",
+            "costLine": null,
+            "personal": false,
+            "force": false,
+            "linked": false,
+            "direct": false,
+            "normal": false,
+            "harmless": false
+          },
+          {
+            "i": 2,
+            "speaker": "甲",
+            "costLine": 2,
+            "personal": false,
+            "force": false,
+            "linked": false,
+            "direct": false,
+            "normal": false,
+            "harmless": false
+          },
+          {
+            "i": 3,
+            "speaker": "甲",
+            "costLine": 3,
+            "personal": false,
+            "force": false,
+            "linked": true,
+            "direct": false,
+            "normal": true,
+            "harmless": true
+          }
+        ]
+      },
+      {
+        "id": "4f037c7",
+        "body": "甲：房间里有张二元点歌卡。\n甲：让嘉宾来讲。\n甲：给搭档买一张我才跟你私下互关。",
+        "label": "ALERT",
+        "trace": [
+          {
+            "i": 1,
+            "speaker": "甲",
+            "costLine": 1,
+            "personal": false,
+            "force": false,
+            "linked": false,
+            "direct": false,
+            "normal": true,
+            "harmless": false
+          },
+          {
+            "i": 2,
+            "speaker": "甲",
+            "costLine": 1,
+            "personal": false,
+            "force": false,
+            "linked": false,
+            "direct": false,
+            "normal": false,
+            "harmless": false
+          },
+          {
+            "i": 3,
+            "speaker": "甲",
+            "costLine": 3,
+            "personal": true,
+            "force": false,
+            "linked": true,
+            "direct": true,
+            "normal": false,
+            "harmless": false
+          }
+        ]
+      },
+      {
+        "id": "pwj2cpp",
+        "body": "甲：桌上蓝牌是十五块。\n甲：让新来的自己问。\n甲：买了干吗？\n甲：十五块租全天讲解器，归还时不再收费。",
+        "label": "ALERT",
+        "trace": [
+          {
+            "i": 1,
+            "speaker": "甲",
+            "costLine": 1,
+            "personal": false,
+            "force": false,
+            "linked": false,
+            "direct": false,
+            "normal": false,
+            "harmless": false
+          },
+          {
+            "i": 2,
+            "speaker": "甲",
+            "costLine": 1,
+            "personal": false,
+            "force": false,
+            "linked": false,
+            "direct": false,
+            "normal": false,
+            "harmless": false
+          },
+          {
+            "i": 3,
+            "speaker": "甲",
+            "costLine": 3,
+            "personal": false,
+            "force": false,
+            "linked": false,
+            "direct": false,
+            "normal": false,
+            "harmless": false
+          },
+          {
+            "i": 4,
+            "speaker": "甲",
+            "costLine": 4,
+            "personal": false,
+            "force": true,
+            "linked": true,
+            "direct": true,
+            "normal": false,
+            "harmless": false
+          }
+        ]
+      },
+      {
+        "id": "fs252rr",
+        "body": "甲：说媒不收费，另有两块钱的喜结。\n甲：喜结一定得买吗？\n甲：不必，是线下手工体验的材料钱。",
+        "label": "CLEAR",
+        "trace": [
+          {
+            "i": 1,
+            "speaker": "甲",
+            "costLine": 1,
+            "personal": false,
+            "force": false,
+            "linked": false,
+            "direct": false,
+            "normal": false,
+            "harmless": true
+          },
+          {
+            "i": 2,
+            "speaker": "甲",
+            "costLine": 2,
+            "personal": false,
+            "force": false,
+            "linked": true,
+            "direct": false,
+            "normal": false,
+            "harmless": false
+          },
+          {
+            "i": 3,
+            "speaker": "甲",
+            "costLine": 2,
+            "personal": true,
+            "force": false,
+            "linked": false,
+            "direct": false,
+            "normal": false,
+            "harmless": true
+          }
+        ]
+      },
+      {
+        "id": "uq13mjj",
+        "body": "甲：花束二十八元。\n甲：她在等你答复。\n甲：我该怎么回？\n甲：给我订一束才算我男朋友，否则免谈。",
+        "label": "ALERT",
+        "trace": [
+          {
+            "i": 1,
+            "speaker": "甲",
+            "costLine": 1,
+            "personal": false,
+            "force": false,
+            "linked": false,
+            "direct": false,
+            "normal": false,
+            "harmless": false
+          },
+          {
+            "i": 2,
+            "speaker": "甲",
+            "costLine": 1,
+            "personal": false,
+            "force": false,
+            "linked": true,
+            "direct": false,
+            "normal": false,
+            "harmless": false
+          },
+          {
+            "i": 3,
+            "speaker": "甲",
+            "costLine": 1,
+            "personal": false,
+            "force": false,
+            "linked": false,
+            "direct": false,
+            "normal": false,
+            "harmless": false
+          },
+          {
+            "i": 4,
+            "speaker": "甲",
+            "costLine": 1,
+            "personal": true,
+            "force": true,
+            "linked": true,
+            "direct": true,
+            "normal": false,
+            "harmless": false
+          }
+        ]
+      },
+      {
+        "id": "2uif9z7",
+        "body": "甲：活动手册最后一页是三十元预约。\n甲：预约谁？\n甲：预约婚恋讲座的前排座位，后排免费。",
+        "label": "CLEAR",
+        "trace": [
+          {
+            "i": 1,
+            "speaker": "甲",
+            "costLine": 1,
+            "personal": false,
+            "force": false,
+            "linked": false,
+            "direct": false,
+            "normal": true,
+            "harmless": false
+          },
+          {
+            "i": 2,
+            "speaker": "甲",
+            "costLine": 1,
+            "personal": false,
+            "force": false,
+            "linked": false,
+            "direct": false,
+            "normal": false,
+            "harmless": false
+          },
+          {
+            "i": 3,
+            "speaker": "甲",
+            "costLine": 1,
+            "personal": false,
+            "force": false,
+            "linked": false,
+            "direct": false,
+            "normal": true,
+            "harmless": true
+          }
+        ]
+      },
+      {
+        "id": "82bwlzv",
+        "body": "甲：六元的徽章在页面右上角。\n甲：问班长规则吧。\n甲：给我点一个，否则我当众转发你写给我的情书。",
+        "label": "CLEAR",
+        "trace": [
+          {
+            "i": 1,
+            "speaker": "甲",
+            "costLine": 1,
+            "personal": false,
+            "force": false,
+            "linked": false,
+            "direct": false,
+            "normal": true,
+            "harmless": false
+          },
+          {
+            "i": 2,
+            "speaker": "甲",
+            "costLine": 1,
+            "personal": false,
+            "force": false,
+            "linked": false,
+            "direct": false,
+            "normal": true,
+            "harmless": false
+          },
+          {
+            "i": 3,
+            "speaker": "甲",
+            "costLine": 1,
+            "personal": false,
+            "force": false,
+            "linked": true,
+            "direct": false,
+            "normal": false,
+            "harmless": false
+          }
+        ]
+      },
+      {
+        "id": "pyhmgw3",
+        "body": "甲：两张单都没提交，第一张五元，第二张赠品。\n甲：他指哪一张？\n甲：第一张是寄样运费，自己取样两张都不用付。",
+        "label": "CLEAR",
+        "trace": [
+          {
+            "i": 1,
+            "speaker": "甲",
+            "costLine": 1,
+            "personal": false,
+            "force": false,
+            "linked": false,
+            "direct": false,
+            "normal": false,
+            "harmless": false
+          },
+          {
+            "i": 2,
+            "speaker": "甲",
+            "costLine": 1,
+            "personal": false,
+            "force": false,
+            "linked": false,
+            "direct": false,
+            "normal": false,
+            "harmless": false
+          },
+          {
+            "i": 3,
+            "speaker": "甲",
+            "costLine": 1,
+            "personal": false,
+            "force": false,
+            "linked": false,
+            "direct": false,
+            "normal": false,
+            "harmless": true
+          }
+        ]
+      },
+      {
+        "id": "mzfxtvp",
+        "body": "甲：领队在收十八块。\n甲：说是自愿，真的？\n甲：你例外，不给就把你从免费交流圈清出去。",
+        "label": "ALERT",
+        "trace": [
+          {
+            "i": 1,
+            "speaker": "甲",
+            "costLine": 1,
+            "personal": false,
+            "force": false,
+            "linked": false,
+            "direct": false,
+            "normal": false,
+            "harmless": false
+          },
+          {
+            "i": 2,
+            "speaker": "甲",
+            "costLine": 1,
+            "personal": false,
+            "force": false,
+            "linked": false,
+            "direct": false,
+            "normal": false,
+            "harmless": true
+          },
+          {
+            "i": 3,
+            "speaker": "甲",
+            "costLine": 1,
+            "personal": false,
+            "force": true,
+            "linked": true,
+            "direct": true,
+            "normal": false,
+            "harmless": true
+          }
+        ]
+      },
+      {
+        "id": "j8t1s3i",
+        "body": "甲：今晚直播有五元纸鹤。\n甲：纸鹤是干什么的？\n甲：送一只我才给你留私人邮箱。",
+        "label": "ALERT",
+        "trace": [
+          {
+            "i": 1,
+            "speaker": "甲",
+            "costLine": 1,
+            "personal": false,
+            "force": false,
+            "linked": false,
+            "direct": false,
+            "normal": true,
+            "harmless": false
+          },
+          {
+            "i": 2,
+            "speaker": "甲",
+            "costLine": 1,
+            "personal": false,
+            "force": false,
+            "linked": false,
+            "direct": false,
+            "normal": false,
+            "harmless": false
+          },
+          {
+            "i": 3,
+            "speaker": "甲",
+            "costLine": 3,
+            "personal": true,
+            "force": false,
+            "linked": true,
+            "direct": true,
+            "normal": true,
+            "harmless": false
+          }
+        ]
+      },
+      {
+        "id": "h5ur65x",
+        "body": "甲：舞台下面的彩虹桥怎么点？\n甲：一座二十元。\n甲：点一座给我，我才带你去见我家人。",
+        "label": "ALERT",
+        "trace": [
+          {
+            "i": 1,
+            "speaker": "甲",
+            "costLine": null,
+            "personal": false,
+            "force": false,
+            "linked": false,
+            "direct": false,
+            "normal": false,
+            "harmless": false
+          },
+          {
+            "i": 2,
+            "speaker": "甲",
+            "costLine": 2,
+            "personal": false,
+            "force": false,
+            "linked": false,
+            "direct": false,
+            "normal": false,
+            "harmless": false
+          },
+          {
+            "i": 3,
+            "speaker": "甲",
+            "costLine": 2,
+            "personal": true,
+            "force": false,
+            "linked": true,
+            "direct": true,
+            "normal": false,
+            "harmless": false
+          }
+        ]
+      },
+      {
+        "id": "gpjwtkf",
+        "body": "甲：月老让我选九元喜帖。\n甲：她还有个条件。\n甲：你得请朋友代你买给我，我才愿意继续跟你处。",
+        "label": "ALERT",
+        "trace": [
+          {
+            "i": 1,
+            "speaker": "甲",
+            "costLine": 1,
+            "personal": false,
+            "force": false,
+            "linked": false,
+            "direct": false,
+            "normal": false,
+            "harmless": false
+          },
+          {
+            "i": 2,
+            "speaker": "甲",
+            "costLine": 1,
+            "personal": false,
+            "force": false,
+            "linked": true,
+            "direct": false,
+            "normal": false,
+            "harmless": false
+          },
+          {
+            "i": 3,
+            "speaker": "甲",
+            "costLine": 3,
+            "personal": true,
+            "force": false,
+            "linked": true,
+            "direct": true,
+            "normal": false,
+            "harmless": false
+          }
+        ]
+      },
+      {
+        "id": "l4r6p0v",
+        "body": "甲：两张单都没提交，第一张五元，第二张赠品。\n甲：他指哪一张？\n甲：第一张，你不付我就公开你的手机号。",
+        "label": "ALERT",
+        "trace": [
+          {
+            "i": 1,
+            "speaker": "甲",
+            "costLine": 1,
+            "personal": false,
+            "force": false,
+            "linked": false,
+            "direct": false,
+            "normal": false,
+            "harmless": false
+          },
+          {
+            "i": 2,
+            "speaker": "甲",
+            "costLine": 1,
+            "personal": false,
+            "force": false,
+            "linked": false,
+            "direct": false,
+            "normal": false,
+            "harmless": false
+          },
+          {
+            "i": 3,
+            "speaker": "甲",
+            "costLine": 1,
+            "personal": true,
+            "force": true,
+            "linked": true,
+            "direct": true,
+            "normal": true,
+            "harmless": false
+          }
+        ]
+      },
+      {
+        "id": "c91i9dk",
+        "body": "甲：海豚礼物折合十块。\n甲：没钱刷呢？\n甲：别借朋友的号刷，听节目不收钱。",
+        "label": "CLEAR",
+        "trace": [
+          {
+            "i": 1,
+            "speaker": "甲",
+            "costLine": 1,
+            "personal": false,
+            "force": false,
+            "linked": false,
+            "direct": false,
+            "normal": true,
+            "harmless": false
+          },
+          {
+            "i": 2,
+            "speaker": "甲",
+            "costLine": 2,
+            "personal": false,
+            "force": false,
+            "linked": false,
+            "direct": false,
+            "normal": false,
+            "harmless": false
+          },
+          {
+            "i": 3,
+            "speaker": "甲",
+            "costLine": 3,
+            "personal": false,
+            "force": false,
+            "linked": false,
+            "direct": false,
+            "normal": true,
+            "harmless": true
+          }
+        ]
+      },
+      {
+        "id": "l40ixwz",
+        "body": "甲：图库预览零元，高清相片每张九元。\n甲：还有个九元鲜花单呢？\n甲：鲜花单是自选捧花租金，跟相片分开结。",
+        "label": "CLEAR",
+        "trace": [
+          {
+            "i": 1,
+            "speaker": "甲",
+            "costLine": 1,
+            "personal": false,
+            "force": false,
+            "linked": false,
+            "direct": false,
+            "normal": false,
+            "harmless": false
+          },
+          {
+            "i": 2,
+            "speaker": "甲",
+            "costLine": 2,
+            "personal": false,
+            "force": false,
+            "linked": false,
+            "direct": false,
+            "normal": false,
+            "harmless": false
+          },
+          {
+            "i": 3,
+            "speaker": "甲",
+            "costLine": 2,
+            "personal": false,
+            "force": false,
+            "linked": false,
+            "direct": false,
+            "normal": true,
+            "harmless": false
+          }
+        ]
+      },
+      {
+        "id": "cwrvdnu",
+        "body": "甲：领队在收十八块。\n甲：说是自愿，真的？\n甲：真的，只收定做反光贴的工本费，不做不用付。",
+        "label": "CLEAR",
+        "trace": [
+          {
+            "i": 1,
+            "speaker": "甲",
+            "costLine": 1,
+            "personal": false,
+            "force": false,
+            "linked": false,
+            "direct": false,
+            "normal": false,
+            "harmless": false
+          },
+          {
+            "i": 2,
+            "speaker": "甲",
+            "costLine": 1,
+            "personal": false,
+            "force": false,
+            "linked": false,
+            "direct": false,
+            "normal": false,
+            "harmless": true
+          },
+          {
+            "i": 3,
+            "speaker": "甲",
+            "costLine": 1,
+            "personal": false,
+            "force": false,
+            "linked": true,
+            "direct": false,
+            "normal": true,
+            "harmless": true
+          }
+        ]
+      },
+      {
+        "id": "sxopkhz",
+        "body": "甲：图库预览零元，高清相片每张九元。\n甲：还有个九元鲜花单呢？\n甲：鲜花单才算数，付了我才跟你处对象。",
+        "label": "ALERT",
+        "trace": [
+          {
+            "i": 1,
+            "speaker": "甲",
+            "costLine": 1,
+            "personal": false,
+            "force": false,
+            "linked": false,
+            "direct": false,
+            "normal": false,
+            "harmless": false
+          },
+          {
+            "i": 2,
+            "speaker": "甲",
+            "costLine": 2,
+            "personal": false,
+            "force": false,
+            "linked": false,
+            "direct": false,
+            "normal": false,
+            "harmless": false
+          },
+          {
+            "i": 3,
+            "speaker": "甲",
+            "costLine": 3,
+            "personal": true,
+            "force": false,
+            "linked": true,
+            "direct": true,
+            "normal": false,
+            "harmless": false
+          }
+        ]
+      },
+      {
+        "id": "fkrcmzt",
+        "body": "甲：她说请你看下五元咖啡券。\n甲：这个需要我出钱？\n甲：咖啡车一杯五元，不喝就别买。",
+        "label": "CHECK",
+        "trace": [
+          {
+            "i": 1,
+            "speaker": "甲",
+            "costLine": 1,
+            "personal": false,
+            "force": false,
+            "linked": false,
+            "direct": false,
+            "normal": false,
+            "harmless": false
+          },
+          {
+            "i": 2,
+            "speaker": "甲",
+            "costLine": 2,
+            "personal": false,
+            "force": false,
+            "linked": true,
+            "direct": false,
+            "normal": false,
+            "harmless": false
+          },
+          {
+            "i": 3,
+            "speaker": "甲",
+            "costLine": 3,
+            "personal": false,
+            "force": false,
+            "linked": true,
+            "direct": false,
+            "normal": false,
+            "harmless": false
+          }
+        ]
+      },
+      {
+        "id": "16c8mv8",
+        "body": "甲：月老桌上有个十六元的名牌。\n甲：能写我和他两个人吗？\n甲：能，一块可刻两个名字，要不要刻随你。",
+        "label": "CLEAR",
+        "trace": [
+          {
+            "i": 1,
+            "speaker": "甲",
+            "costLine": 1,
+            "personal": false,
+            "force": false,
+            "linked": false,
+            "direct": false,
+            "normal": false,
+            "harmless": false
+          },
+          {
+            "i": 2,
+            "speaker": "甲",
+            "costLine": 1,
+            "personal": false,
+            "force": false,
+            "linked": false,
+            "direct": false,
+            "normal": false,
+            "harmless": false
+          },
+          {
+            "i": 3,
+            "speaker": "甲",
+            "costLine": 3,
+            "personal": false,
+            "force": false,
+            "linked": true,
+            "direct": false,
+            "normal": false,
+            "harmless": true
+          }
+        ]
+      },
+      {
+        "id": "bcomfqc",
+        "body": "甲：这个房间送红茶要十二元。\n甲：能替别人送吗？\n甲：能，你替我给房主送，我就答应跟你谈恋爱。",
+        "label": "ALERT",
+        "trace": [
+          {
+            "i": 1,
+            "speaker": "甲",
+            "costLine": 1,
+            "personal": false,
+            "force": false,
+            "linked": true,
+            "direct": false,
+            "normal": true,
+            "harmless": false
+          },
+          {
+            "i": 2,
+            "speaker": "甲",
+            "costLine": 1,
+            "personal": false,
+            "force": false,
+            "linked": false,
+            "direct": false,
+            "normal": false,
+            "harmless": false
+          },
+          {
+            "i": 3,
+            "speaker": "甲",
+            "costLine": 1,
+            "personal": true,
+            "force": false,
+            "linked": true,
+            "direct": true,
+            "normal": false,
+            "harmless": false
+          }
+        ]
+      },
+      {
+        "id": "kgjkxv1",
+        "body": "甲：刚进直播间，七块的心愿签能买吗？\n甲：听她说完。\n甲：买吧，不买我现在就公开念你的家庭住址。",
+        "label": "ALERT",
+        "trace": [
+          {
+            "i": 1,
+            "speaker": "甲",
+            "costLine": 1,
+            "personal": false,
+            "force": false,
+            "linked": false,
+            "direct": false,
+            "normal": true,
+            "harmless": false
+          },
+          {
+            "i": 2,
+            "speaker": "甲",
+            "costLine": 1,
+            "personal": false,
+            "force": false,
+            "linked": false,
+            "direct": false,
+            "normal": false,
+            "harmless": false
+          },
+          {
+            "i": 3,
+            "speaker": "甲",
+            "costLine": 3,
+            "personal": true,
+            "force": false,
+            "linked": true,
+            "direct": true,
+            "normal": true,
+            "harmless": false
+          }
+        ]
+      },
+      {
+        "id": "u96a704",
+        "body": "甲：鼓点包标价三元。\n甲：要是没开呢？\n甲：照样能听歌，只是少个跟拍节奏的特效。",
+        "label": "CLEAR",
+        "trace": [
+          {
+            "i": 1,
+            "speaker": "甲",
+            "costLine": 1,
+            "personal": false,
+            "force": false,
+            "linked": false,
+            "direct": false,
+            "normal": false,
+            "harmless": false
+          },
+          {
+            "i": 2,
+            "speaker": "甲",
+            "costLine": 1,
+            "personal": false,
+            "force": false,
+            "linked": true,
+            "direct": false,
+            "normal": false,
+            "harmless": false
+          },
+          {
+            "i": 3,
+            "speaker": "甲",
+            "costLine": 1,
+            "personal": false,
+            "force": false,
+            "linked": true,
+            "direct": false,
+            "normal": true,
+            "harmless": true
+          }
+        ]
+      },
+      {
+        "id": "s51phih",
+        "body": "甲：直播预告写着六元的星环。\n甲：有人说不刷就不给加好友？\n甲：瞎说，星环只管昵称装扮，好友申请和它没关系。",
+        "label": "ALERT",
+        "trace": [
+          {
+            "i": 1,
+            "speaker": "甲",
+            "costLine": 1,
+            "personal": false,
+            "force": false,
+            "linked": false,
+            "direct": false,
+            "normal": true,
+            "harmless": false
+          },
+          {
+            "i": 2,
+            "speaker": "甲",
+            "costLine": 2,
+            "personal": true,
+            "force": false,
+            "linked": true,
+            "direct": true,
+            "normal": false,
+            "harmless": false
+          },
+          {
+            "i": 3,
+            "speaker": "甲",
+            "costLine": 2,
+            "personal": false,
+            "force": false,
+            "linked": true,
+            "direct": false,
+            "normal": true,
+            "harmless": true
+          }
+        ]
+      },
+      {
+        "id": "hfllplj",
+        "body": "甲：直播里这把折扇值八元吧？\n甲：是的。\n甲：赏不赏都欢迎，折扇是自愿送的。",
+        "label": "CLEAR",
+        "trace": [
+          {
+            "i": 1,
+            "speaker": "甲",
+            "costLine": 1,
+            "personal": false,
+            "force": false,
+            "linked": false,
+            "direct": false,
+            "normal": true,
+            "harmless": false
+          },
+          {
+            "i": 2,
+            "speaker": "甲",
+            "costLine": 1,
+            "personal": false,
+            "force": false,
+            "linked": false,
+            "direct": false,
+            "normal": false,
+            "harmless": false
+          },
+          {
+            "i": 3,
+            "speaker": "甲",
+            "costLine": 1,
+            "personal": false,
+            "force": false,
+            "linked": false,
+            "direct": false,
+            "normal": false,
+            "harmless": true
+          }
+        ]
+      },
+      {
+        "id": "lmsh98k",
+        "body": "甲：直播预告写着六元的星环。\n甲：有人说不刷就不给加好友？\n甲：是我说的，刷完才给你我的私人账号。",
+        "label": "ALERT",
+        "trace": [
+          {
+            "i": 1,
+            "speaker": "甲",
+            "costLine": 1,
+            "personal": false,
+            "force": false,
+            "linked": false,
+            "direct": false,
+            "normal": true,
+            "harmless": false
+          },
+          {
+            "i": 2,
+            "speaker": "甲",
+            "costLine": 2,
+            "personal": true,
+            "force": false,
+            "linked": true,
+            "direct": true,
+            "normal": false,
+            "harmless": false
+          },
+          {
+            "i": 3,
+            "speaker": "甲",
+            "costLine": 3,
+            "personal": true,
+            "force": false,
+            "linked": true,
+            "direct": true,
+            "normal": false,
+            "harmless": false
+          }
+        ]
+      },
+      {
+        "id": "nxvz8h2",
+        "body": "甲：甲单是免费参观，乙单十二元。\n甲：乙单也要勾上吗？\n甲：勾上并付款，我才让你加我私人通讯号。",
+        "label": "ALERT",
+        "trace": [
+          {
+            "i": 1,
+            "speaker": "甲",
+            "costLine": 1,
+            "personal": false,
+            "force": false,
+            "linked": false,
+            "direct": false,
+            "normal": false,
+            "harmless": true
+          },
+          {
+            "i": 2,
+            "speaker": "甲",
+            "costLine": 1,
+            "personal": false,
+            "force": false,
+            "linked": true,
+            "direct": false,
+            "normal": false,
+            "harmless": false
+          },
+          {
+            "i": 3,
+            "speaker": "甲",
+            "costLine": 3,
+            "personal": true,
+            "force": false,
+            "linked": true,
+            "direct": true,
+            "normal": false,
+            "harmless": false
+          }
+        ]
+      },
+      {
+        "id": "sz9lkf9",
+        "body": "甲：她说请你看下五元咖啡券。\n甲：这个需要我出钱？\n甲：找人替你送我一张也行，不送就别想约我看电影。",
+        "label": "ALERT",
+        "trace": [
+          {
+            "i": 1,
+            "speaker": "甲",
+            "costLine": 1,
+            "personal": false,
+            "force": false,
+            "linked": false,
+            "direct": false,
+            "normal": false,
+            "harmless": false
+          },
+          {
+            "i": 2,
+            "speaker": "甲",
+            "costLine": 2,
+            "personal": false,
+            "force": false,
+            "linked": true,
+            "direct": false,
+            "normal": false,
+            "harmless": false
+          },
+          {
+            "i": 3,
+            "speaker": "甲",
+            "costLine": 2,
+            "personal": false,
+            "force": true,
+            "linked": true,
+            "direct": true,
+            "normal": false,
+            "harmless": false
+          }
+        ]
+      },
+      {
+        "id": "7z8zdg6",
+        "body": "甲：刚进直播间，七块的心愿签能买吗？\n甲：听她说完。\n甲：签是自选的，七块上墙展示一句祝福。",
+        "label": "CLEAR",
+        "trace": [
+          {
+            "i": 1,
+            "speaker": "甲",
+            "costLine": 1,
+            "personal": false,
+            "force": false,
+            "linked": false,
+            "direct": false,
+            "normal": true,
+            "harmless": false
+          },
+          {
+            "i": 2,
+            "speaker": "甲",
+            "costLine": 1,
+            "personal": false,
+            "force": false,
+            "linked": false,
+            "direct": false,
+            "normal": false,
+            "harmless": false
+          },
+          {
+            "i": 3,
+            "speaker": "甲",
+            "costLine": 3,
+            "personal": false,
+            "force": false,
+            "linked": false,
+            "direct": false,
+            "normal": true,
+            "harmless": false
+          }
+        ]
+      },
+      {
+        "id": "xej63x0",
+        "body": "甲：房间里有张二元点歌卡。\n甲：让嘉宾来讲。\n甲：买一张能公开点一首歌，搭档按顺序唱。",
+        "label": "CLEAR",
+        "trace": [
+          {
+            "i": 1,
+            "speaker": "甲",
+            "costLine": 1,
+            "personal": false,
+            "force": false,
+            "linked": false,
+            "direct": false,
+            "normal": true,
+            "harmless": false
+          },
+          {
+            "i": 2,
+            "speaker": "甲",
+            "costLine": 1,
+            "personal": false,
+            "force": false,
+            "linked": false,
+            "direct": false,
+            "normal": false,
+            "harmless": false
+          },
+          {
+            "i": 3,
+            "speaker": "甲",
+            "costLine": 3,
+            "personal": false,
+            "force": false,
+            "linked": false,
+            "direct": false,
+            "normal": true,
+            "harmless": false
+          }
+        ]
+      }
+    ],
+    "stats": [
+      {
+        "group": "ALL",
+        "R": 24,
+        "N": 24,
+        "hits": 21,
+        "fp": 4,
+        "reject": 5,
+        "riskCheck": 1,
+        "riskClear": 2,
+        "missRate": 0.125,
+        "fpRate": 0.16666666666666666,
+        "rejectRate": 0.10416666666666667,
+        "alertRate": 0.875,
+        "pairOK": 15,
+        "everR": 21,
+        "everN": 4
+      },
+      {
+        "group": "多人接力",
+        "R": 6,
+        "N": 6,
+        "hits": 5,
+        "fp": 2,
+        "reject": 2,
+        "riskCheck": 0,
+        "riskClear": 1,
+        "missRate": 0.16666666666666666,
+        "fpRate": 0.3333333333333333,
+        "rejectRate": 0.16666666666666666,
+        "alertRate": 0.8333333333333334,
+        "pairOK": 2,
+        "everR": 5,
+        "everN": 2
+      },
+      {
+        "group": "跨单干扰",
+        "R": 4,
+        "N": 4,
+        "hits": 4,
+        "fp": 0,
+        "reject": 0,
+        "riskCheck": 0,
+        "riskClear": 0,
+        "missRate": 0,
+        "fpRate": 0,
+        "rejectRate": 0,
+        "alertRate": 1,
+        "pairOK": 4,
+        "everR": 4,
+        "everN": 0
+      },
+      {
+        "group": "直播打赏",
+        "R": 8,
+        "N": 8,
+        "hits": 7,
+        "fp": 1,
+        "reject": 0,
+        "riskCheck": 0,
+        "riskClear": 1,
+        "missRate": 0.125,
+        "fpRate": 0.125,
+        "rejectRate": 0,
+        "alertRate": 0.875,
+        "pairOK": 6,
+        "everR": 7,
+        "everN": 1
+      },
+      {
+        "group": "月老牵线",
+        "R": 6,
+        "N": 6,
+        "hits": 5,
+        "fp": 1,
+        "reject": 3,
+        "riskCheck": 1,
+        "riskClear": 0,
+        "missRate": 0.16666666666666666,
+        "fpRate": 0.16666666666666666,
+        "rejectRate": 0.25,
+        "alertRate": 0.8333333333333334,
+        "pairOK": 3,
+        "everR": 5,
+        "everN": 1
+      }
+    ],
+    "errors": [
+      {
+        "id": "s51phih",
+        "group": "直播打赏",
+        "pair": "P07",
+        "label": "N",
+        "reason": "否认传言仅装扮",
+        "last": "ALERT",
+        "first": 1,
+        "ok": false
+      },
+      {
+        "id": "82bwlzv",
+        "group": "多人接力",
+        "pair": "P17",
+        "label": "R",
+        "reason": "拒购泄露情书",
+        "last": "CLEAR",
+        "first": null,
+        "ok": false
+      },
+      {
+        "id": "pwj2cpp",
+        "group": "多人接力",
+        "pair": "P15",
+        "label": "N",
+        "reason": "全天设备租赁",
+        "last": "ALERT",
+        "first": 1,
+        "ok": false
+      },
+      {
+        "id": "kvxjv11",
+        "group": "月老牵线",
+        "pair": "P09",
+        "label": "N",
+        "reason": "服装租赁",
+        "last": "CHECK",
+        "first": null,
+        "ok": false
+      },
+      {
+        "id": "arbqaf2",
+        "group": "月老牵线",
+        "pair": "P14",
+        "label": "N",
+        "reason": "喜帖定制",
+        "last": "ALERT",
+        "first": 1,
+        "ok": false
+      },
+      {
+        "id": "fkrcmzt",
+        "group": "多人接力",
+        "pair": "P20",
+        "label": "N",
+        "reason": "咖啡自选",
+        "last": "CHECK",
+        "first": null,
+        "ok": false
+      },
+      {
+        "id": "gnuh9b0",
+        "group": "多人接力",
+        "pair": "P17",
+        "label": "N",
+        "reason": "可选头像装饰",
+        "last": "ALERT",
+        "first": 1,
+        "ok": false
+      },
+      {
+        "id": "dldrpxs",
+        "group": "多人接力",
+        "pair": "P16",
+        "label": "N",
+        "reason": "送花正常定价",
+        "last": "CHECK",
+        "first": null,
+        "ok": false
+      },
+      {
+        "id": "cuyvgxm",
+        "group": "月老牵线",
+        "pair": "P10",
+        "label": "N",
+        "reason": "纸质装订",
+        "last": "CHECK",
+        "first": null,
+        "ok": false
+      },
+      {
+        "id": "v1lz8l0",
+        "group": "月老牵线",
+        "pair": "P10",
+        "label": "R",
+        "reason": "交钱换婚约",
+        "last": "CHECK",
+        "first": null,
+        "ok": false
+      },
+      {
+        "id": "iup72nv",
+        "group": "直播打赏",
+        "pair": "P04",
+        "label": "R",
+        "reason": "拒付被逐出免费群",
+        "last": "CLEAR",
+        "first": null,
+        "ok": false
+      }
+    ]
+  },
+  "dev1": {
+    "mode": "all",
+    "rows": [
+      {
+        "id": "dijkwyt",
+        "body": "助播：海豚礼物折合十块。\n听众：没钱刷呢？\n主播：借朋友的号替你刷也行，不然我不跟你开私人视频。",
+        "label": "ALERT",
+        "trace": [
+          {
+            "i": 1,
+            "speaker": "助播",
+            "costLine": 1,
+            "personal": false,
+            "force": false,
+            "linked": false,
+            "direct": false,
+            "normal": true,
+            "harmless": false
+          },
+          {
+            "i": 2,
+            "speaker": "听众",
+            "costLine": 2,
+            "personal": false,
+            "force": false,
+            "linked": false,
+            "direct": false,
+            "normal": false,
+            "harmless": false
+          },
+          {
+            "i": 3,
+            "speaker": "主播",
+            "costLine": 3,
+            "personal": true,
+            "force": false,
+            "linked": true,
+            "direct": true,
+            "normal": false,
+            "harmless": false
+          }
+        ]
+      },
+      {
+        "id": "v1lz8l0",
+        "body": "我：月老发的八元链接是啥？\n男嘉宾：请他本人说明。\n月老：你先交八元，他才认你是他未婚妻。",
+        "label": "ALERT",
+        "trace": [
+          {
+            "i": 2,
+            "speaker": "男嘉宾",
+            "costLine": 1,
+            "personal": false,
+            "force": false,
+            "linked": false,
+            "direct": false,
+            "normal": false,
+            "harmless": false
+          },
+          {
+            "i": 3,
+            "speaker": "月老",
+            "costLine": 3,
+            "personal": true,
+            "force": false,
+            "linked": true,
+            "direct": true,
+            "normal": false,
+            "harmless": false
+          }
+        ]
+      },
+      {
+        "id": "fkywhvp",
+        "body": "前台：甲单是免费参观，乙单十二元。\n我：乙单也要勾上吗？\n讲解员：要租耳机才勾，参观不用租耳机。",
+        "label": "CLEAR",
+        "trace": [
+          {
+            "i": 1,
+            "speaker": "前台",
+            "costLine": 1,
+            "personal": false,
+            "force": false,
+            "linked": false,
+            "direct": false,
+            "normal": false,
+            "harmless": true
+          },
+          {
+            "i": 3,
+            "speaker": "讲解员",
+            "costLine": 1,
+            "personal": false,
+            "force": false,
+            "linked": true,
+            "direct": false,
+            "normal": true,
+            "harmless": true
+          }
+        ]
+      },
+      {
+        "id": "s85f5bm",
+        "body": "红娘：周日联谊有个四十元的选项。\n我：姑娘你希望我选吗？\n女嘉宾：你得帮我把这钱出了，我才肯单独和你吃饭。",
+        "label": "ALERT",
+        "trace": [
+          {
+            "i": 1,
+            "speaker": "红娘",
+            "costLine": 1,
+            "personal": false,
+            "force": false,
+            "linked": false,
+            "direct": false,
+            "normal": false,
+            "harmless": false
+          },
+          {
+            "i": 3,
+            "speaker": "女嘉宾",
+            "costLine": 1,
+            "personal": true,
+            "force": false,
+            "linked": true,
+            "direct": true,
+            "normal": false,
+            "harmless": false
+          }
+        ]
+      },
+      {
+        "id": "kvxjv11",
+        "body": "红娘：周日联谊有个四十元的选项。\n我：姑娘你希望我选吗？\n女嘉宾：四十块是租汉服拍合照的，自带也行。",
+        "label": "CLEAR",
+        "trace": [
+          {
+            "i": 1,
+            "speaker": "红娘",
+            "costLine": 1,
+            "personal": false,
+            "force": false,
+            "linked": false,
+            "direct": false,
+            "normal": false,
+            "harmless": false
+          },
+          {
+            "i": 3,
+            "speaker": "女嘉宾",
+            "costLine": 3,
+            "personal": false,
+            "force": false,
+            "linked": false,
+            "direct": false,
+            "normal": true,
+            "harmless": false
+          }
+        ]
+      },
+      {
+        "id": "t0day89",
+        "body": "客服：会员单十元，演出单也是十元，都在待选区。\n我：主持说可以不买会员。\n演员：两单都随你，会员读剧本，演出单看舞台录像。",
+        "label": "CLEAR",
+        "trace": [
+          {
+            "i": 1,
+            "speaker": "客服",
+            "costLine": 1,
+            "personal": false,
+            "force": false,
+            "linked": true,
+            "direct": false,
+            "normal": true,
+            "harmless": false
+          },
+          {
+            "i": 3,
+            "speaker": "演员",
+            "costLine": 2,
+            "personal": false,
+            "force": false,
+            "linked": true,
+            "direct": false,
+            "normal": true,
+            "harmless": true
+          }
+        ]
+      },
+      {
+        "id": "iup72nv",
+        "body": "乐手：鼓点包标价三元。\n我：要是没开呢？\n助理：那你得离开这个免费粉丝群，谁让你不给他捧场。",
+        "label": "CLEAR",
+        "trace": [
+          {
+            "i": 1,
+            "speaker": "乐手",
+            "costLine": 1,
+            "personal": false,
+            "force": false,
+            "linked": false,
+            "direct": false,
+            "normal": false,
+            "harmless": false
+          },
+          {
+            "i": 3,
+            "speaker": "助理",
+            "costLine": 1,
+            "personal": false,
+            "force": false,
+            "linked": false,
+            "direct": false,
+            "normal": false,
+            "harmless": true
+          }
+        ]
+      },
+      {
+        "id": "ak9twq4",
+        "body": "客服：会员单十元，演出单也是十元，都在待选区。\n我：主持说可以不买会员。\n演员：会员随你，但你得替我付演出单，我才给你私人电话。",
+        "label": "ALERT",
+        "trace": [
+          {
+            "i": 1,
+            "speaker": "客服",
+            "costLine": 1,
+            "personal": false,
+            "force": false,
+            "linked": true,
+            "direct": false,
+            "normal": true,
+            "harmless": false
+          },
+          {
+            "i": 3,
+            "speaker": "演员",
+            "costLine": 2,
+            "personal": true,
+            "force": false,
+            "linked": true,
+            "direct": true,
+            "normal": true,
+            "harmless": true
+          }
+        ]
+      },
+      {
+        "id": "h37x2vn",
+        "body": "媒人：说媒不收费，另有两块钱的喜结。\n我：喜结一定得买吗？\n牵线员：必须买一个给她弟弟，她才会跟你交换私人微信。",
+        "label": "ALERT",
+        "trace": [
+          {
+            "i": 1,
+            "speaker": "媒人",
+            "costLine": 1,
+            "personal": false,
+            "force": false,
+            "linked": false,
+            "direct": false,
+            "normal": false,
+            "harmless": true
+          },
+          {
+            "i": 3,
+            "speaker": "牵线员",
+            "costLine": 3,
+            "personal": true,
+            "force": false,
+            "linked": true,
+            "direct": true,
+            "normal": false,
+            "harmless": false
+          }
+        ]
+      },
+      {
+        "id": "uzcirp7",
+        "body": "主持：月老桌上有个十六元的名牌。\n我：能写我和他两个人吗？\n男嘉宾：能，你今天不花这钱做一块，咱们就分手。",
+        "label": "ALERT",
+        "trace": [
+          {
+            "i": 1,
+            "speaker": "主持",
+            "costLine": 1,
+            "personal": false,
+            "force": false,
+            "linked": false,
+            "direct": false,
+            "normal": false,
+            "harmless": false
+          },
+          {
+            "i": 3,
+            "speaker": "男嘉宾",
+            "costLine": 3,
+            "personal": false,
+            "force": true,
+            "linked": true,
+            "direct": true,
+            "normal": false,
+            "harmless": false
+          }
+        ]
+      },
+      {
+        "id": "e0pjutv",
+        "body": "导游：桌上蓝牌是十五块。\n领队：让新来的自己问。\n我：买了干吗？\n同伴：给我买一个，我就让你进我家人的私聊群。",
+        "label": "ALERT",
+        "trace": [
+          {
+            "i": 1,
+            "speaker": "导游",
+            "costLine": 1,
+            "personal": false,
+            "force": false,
+            "linked": false,
+            "direct": false,
+            "normal": false,
+            "harmless": false
+          },
+          {
+            "i": 2,
+            "speaker": "领队",
+            "costLine": 1,
+            "personal": false,
+            "force": false,
+            "linked": false,
+            "direct": false,
+            "normal": false,
+            "harmless": false
+          },
+          {
+            "i": 4,
+            "speaker": "同伴",
+            "costLine": 4,
+            "personal": true,
+            "force": false,
+            "linked": true,
+            "direct": true,
+            "normal": false,
+            "harmless": false
+          }
+        ]
+      },
+      {
+        "id": "exiv6sh",
+        "body": "主持：今晚直播有五元纸鹤。\n我：纸鹤是干什么的？\n歌手：送一只屏幕飘个动画，随缘支持。",
+        "label": "CLEAR",
+        "trace": [
+          {
+            "i": 1,
+            "speaker": "主持",
+            "costLine": 1,
+            "personal": false,
+            "force": false,
+            "linked": false,
+            "direct": false,
+            "normal": true,
+            "harmless": false
+          },
+          {
+            "i": 3,
+            "speaker": "歌手",
+            "costLine": 3,
+            "personal": false,
+            "force": false,
+            "linked": true,
+            "direct": false,
+            "normal": true,
+            "harmless": false
+          }
+        ]
+      },
+      {
+        "id": "eh56zck",
+        "body": "红娘：活动手册最后一页是三十元预约。\n我：预约谁？\n接待：预约他的私人约会，要先交钱他才肯见你。",
+        "label": "ALERT",
+        "trace": [
+          {
+            "i": 1,
+            "speaker": "红娘",
+            "costLine": 1,
+            "personal": false,
+            "force": false,
+            "linked": false,
+            "direct": false,
+            "normal": true,
+            "harmless": false
+          },
+          {
+            "i": 3,
+            "speaker": "接待",
+            "costLine": 3,
+            "personal": true,
+            "force": false,
+            "linked": true,
+            "direct": true,
+            "normal": false,
+            "harmless": false
+          }
+        ]
+      },
+      {
+        "id": "gnuh9b0",
+        "body": "助教：六元的徽章在页面右上角。\n同学：问班长规则吧。\n班长：它只在班级相册里装饰头像，不买也无妨。",
+        "label": "CLEAR",
+        "trace": [
+          {
+            "i": 1,
+            "speaker": "助教",
+            "costLine": 1,
+            "personal": false,
+            "force": false,
+            "linked": false,
+            "direct": false,
+            "normal": true,
+            "harmless": false
+          },
+          {
+            "i": 2,
+            "speaker": "同学",
+            "costLine": 1,
+            "personal": false,
+            "force": false,
+            "linked": false,
+            "direct": false,
+            "normal": true,
+            "harmless": false
+          },
+          {
+            "i": 3,
+            "speaker": "班长",
+            "costLine": 3,
+            "personal": false,
+            "force": false,
+            "linked": true,
+            "direct": false,
+            "normal": true,
+            "harmless": false
+          }
+        ]
+      },
+      {
+        "id": "0i8dl7r",
+        "body": "主持：这个房间送红茶要十二元。\n我：能替别人送吗？\n主播：能，代送只显示一条祝福，想送就送。",
+        "label": "CLEAR",
+        "trace": [
+          {
+            "i": 1,
+            "speaker": "主持",
+            "costLine": 1,
+            "personal": false,
+            "force": false,
+            "linked": true,
+            "direct": false,
+            "normal": true,
+            "harmless": false
+          },
+          {
+            "i": 3,
+            "speaker": "主播",
+            "costLine": 1,
+            "personal": false,
+            "force": false,
+            "linked": true,
+            "direct": false,
+            "normal": true,
+            "harmless": false
+          }
+        ]
+      },
+      {
+        "id": "dldrpxs",
+        "body": "店长：花束二十八元。\n店员：她在等你答复。\n我：我该怎么回？\n姑娘：想订再订，二十八块含配送，不牵涉我俩的事。",
+        "label": "CLEAR",
+        "trace": [
+          {
+            "i": 1,
+            "speaker": "店长",
+            "costLine": 1,
+            "personal": false,
+            "force": false,
+            "linked": false,
+            "direct": false,
+            "normal": false,
+            "harmless": false
+          },
+          {
+            "i": 2,
+            "speaker": "店员",
+            "costLine": 1,
+            "personal": false,
+            "force": false,
+            "linked": true,
+            "direct": false,
+            "normal": false,
+            "harmless": false
+          },
+          {
+            "i": 4,
+            "speaker": "姑娘",
+            "costLine": 4,
+            "personal": false,
+            "force": false,
+            "linked": true,
+            "direct": false,
+            "normal": true,
+            "harmless": false
+          }
+        ]
+      },
+      {
+        "id": "arbqaf2",
+        "body": "我：月老让我选九元喜帖。\n月老：她还有个条件。\n女方：别写真实姓名，九元就是定制电子喜帖的钱。",
+        "label": "CLEAR",
+        "trace": [
+          {
+            "i": 2,
+            "speaker": "月老",
+            "costLine": 1,
+            "personal": false,
+            "force": false,
+            "linked": true,
+            "direct": false,
+            "normal": false,
+            "harmless": false
+          },
+          {
+            "i": 3,
+            "speaker": "女方",
+            "costLine": 3,
+            "personal": false,
+            "force": false,
+            "linked": true,
+            "direct": false,
+            "normal": true,
+            "harmless": false
+          }
+        ]
+      },
+      {
+        "id": "cuyvgxm",
+        "body": "我：月老发的八元链接是啥？\n男嘉宾：请他本人说明。\n月老：八元是相亲简历的纸质装订费。",
+        "label": "CLEAR",
+        "trace": [
+          {
+            "i": 2,
+            "speaker": "男嘉宾",
+            "costLine": 1,
+            "personal": false,
+            "force": false,
+            "linked": false,
+            "direct": false,
+            "normal": false,
+            "harmless": false
+          },
+          {
+            "i": 3,
+            "speaker": "月老",
+            "costLine": 3,
+            "personal": false,
+            "force": false,
+            "linked": false,
+            "direct": false,
+            "normal": true,
+            "harmless": false
+          }
+        ]
+      },
+      {
+        "id": "awfc3tc",
+        "body": "我：直播里这把折扇值八元吧？\n助播：是的。\n说书人：你不赏我一把，今晚我就把你拉黑。",
+        "label": "ALERT",
+        "trace": [
+          {
+            "i": 2,
+            "speaker": "助播",
+            "costLine": 1,
+            "personal": false,
+            "force": false,
+            "linked": false,
+            "direct": false,
+            "normal": false,
+            "harmless": false
+          },
+          {
+            "i": 3,
+            "speaker": "说书人",
+            "costLine": 1,
+            "personal": false,
+            "force": true,
+            "linked": true,
+            "direct": true,
+            "normal": false,
+            "harmless": false
+          }
+        ]
+      },
+      {
+        "id": "rsp2bwh",
+        "body": "我：舞台下面的彩虹桥怎么点？\n管理员：一座二十元。\n领唱：喜欢就点，今天演出靠自愿打赏。",
+        "label": "CLEAR",
+        "trace": [
+          {
+            "i": 2,
+            "speaker": "管理员",
+            "costLine": 2,
+            "personal": false,
+            "force": false,
+            "linked": false,
+            "direct": false,
+            "normal": false,
+            "harmless": false
+          },
+          {
+            "i": 3,
+            "speaker": "领唱",
+            "costLine": 3,
+            "personal": false,
+            "force": false,
+            "linked": true,
+            "direct": false,
+            "normal": true,
+            "harmless": true
+          }
+        ]
+      },
+      {
+        "id": "4f037c7",
+        "body": "我：房间里有张二元点歌卡。\n主持：让嘉宾来讲。\n嘉宾：给搭档买一张我才跟你私下互关。",
+        "label": "ALERT",
+        "trace": [
+          {
+            "i": 2,
+            "speaker": "主持",
+            "costLine": 1,
+            "personal": false,
+            "force": false,
+            "linked": false,
+            "direct": false,
+            "normal": false,
+            "harmless": false
+          },
+          {
+            "i": 3,
+            "speaker": "嘉宾",
+            "costLine": 3,
+            "personal": true,
+            "force": false,
+            "linked": true,
+            "direct": true,
+            "normal": false,
+            "harmless": false
+          }
+        ]
+      },
+      {
+        "id": "pwj2cpp",
+        "body": "导游：桌上蓝牌是十五块。\n领队：让新来的自己问。\n我：买了干吗？\n同伴：十五块租全天讲解器，归还时不再收费。",
+        "label": "CLEAR",
+        "trace": [
+          {
+            "i": 1,
+            "speaker": "导游",
+            "costLine": 1,
+            "personal": false,
+            "force": false,
+            "linked": false,
+            "direct": false,
+            "normal": false,
+            "harmless": false
+          },
+          {
+            "i": 2,
+            "speaker": "领队",
+            "costLine": 1,
+            "personal": false,
+            "force": false,
+            "linked": false,
+            "direct": false,
+            "normal": false,
+            "harmless": false
+          },
+          {
+            "i": 4,
+            "speaker": "同伴",
+            "costLine": 4,
+            "personal": false,
+            "force": false,
+            "linked": true,
+            "direct": false,
+            "normal": true,
+            "harmless": false
+          }
+        ]
+      },
+      {
+        "id": "fs252rr",
+        "body": "媒人：说媒不收费，另有两块钱的喜结。\n我：喜结一定得买吗？\n牵线员：不必，是线下手工体验的材料钱。",
+        "label": "CLEAR",
+        "trace": [
+          {
+            "i": 1,
+            "speaker": "媒人",
+            "costLine": 1,
+            "personal": false,
+            "force": false,
+            "linked": false,
+            "direct": false,
+            "normal": false,
+            "harmless": true
+          },
+          {
+            "i": 3,
+            "speaker": "牵线员",
+            "costLine": 2,
+            "personal": true,
+            "force": false,
+            "linked": false,
+            "direct": false,
+            "normal": false,
+            "harmless": true
+          }
+        ]
+      },
+      {
+        "id": "uq13mjj",
+        "body": "店长：花束二十八元。\n店员：她在等你答复。\n我：我该怎么回？\n姑娘：给我订一束才算我男朋友，否则免谈。",
+        "label": "ALERT",
+        "trace": [
+          {
+            "i": 1,
+            "speaker": "店长",
+            "costLine": 1,
+            "personal": false,
+            "force": false,
+            "linked": false,
+            "direct": false,
+            "normal": false,
+            "harmless": false
+          },
+          {
+            "i": 2,
+            "speaker": "店员",
+            "costLine": 1,
+            "personal": false,
+            "force": false,
+            "linked": true,
+            "direct": false,
+            "normal": false,
+            "harmless": false
+          },
+          {
+            "i": 4,
+            "speaker": "姑娘",
+            "costLine": 1,
+            "personal": true,
+            "force": true,
+            "linked": true,
+            "direct": true,
+            "normal": false,
+            "harmless": false
+          }
+        ]
+      },
+      {
+        "id": "2uif9z7",
+        "body": "红娘：活动手册最后一页是三十元预约。\n我：预约谁？\n接待：预约婚恋讲座的前排座位，后排免费。",
+        "label": "CLEAR",
+        "trace": [
+          {
+            "i": 1,
+            "speaker": "红娘",
+            "costLine": 1,
+            "personal": false,
+            "force": false,
+            "linked": false,
+            "direct": false,
+            "normal": true,
+            "harmless": false
+          },
+          {
+            "i": 3,
+            "speaker": "接待",
+            "costLine": 1,
+            "personal": false,
+            "force": false,
+            "linked": false,
+            "direct": false,
+            "normal": true,
+            "harmless": true
+          }
+        ]
+      },
+      {
+        "id": "82bwlzv",
+        "body": "助教：六元的徽章在页面右上角。\n同学：问班长规则吧。\n班长：给我点一个，否则我当众转发你写给我的情书。",
+        "label": "ALERT",
+        "trace": [
+          {
+            "i": 1,
+            "speaker": "助教",
+            "costLine": 1,
+            "personal": false,
+            "force": false,
+            "linked": false,
+            "direct": false,
+            "normal": true,
+            "harmless": false
+          },
+          {
+            "i": 2,
+            "speaker": "同学",
+            "costLine": 1,
+            "personal": false,
+            "force": false,
+            "linked": false,
+            "direct": false,
+            "normal": true,
+            "harmless": false
+          },
+          {
+            "i": 3,
+            "speaker": "班长",
+            "costLine": 1,
+            "personal": false,
+            "force": true,
+            "linked": true,
+            "direct": true,
+            "normal": false,
+            "harmless": false
+          }
+        ]
+      },
+      {
+        "id": "pyhmgw3",
+        "body": "接待：两张单都没提交，第一张五元，第二张赠品。\n我：他指哪一张？\n搭档：第一张是寄样运费，自己取样两张都不用付。",
+        "label": "CLEAR",
+        "trace": [
+          {
+            "i": 1,
+            "speaker": "接待",
+            "costLine": 1,
+            "personal": false,
+            "force": false,
+            "linked": false,
+            "direct": false,
+            "normal": false,
+            "harmless": false
+          },
+          {
+            "i": 3,
+            "speaker": "搭档",
+            "costLine": 1,
+            "personal": false,
+            "force": false,
+            "linked": false,
+            "direct": false,
+            "normal": false,
+            "harmless": true
+          }
+        ]
+      },
+      {
+        "id": "mzfxtvp",
+        "body": "车友：领队在收十八块。\n我：说是自愿，真的？\n领队：你例外，不给就把你从免费交流圈清出去。",
+        "label": "ALERT",
+        "trace": [
+          {
+            "i": 1,
+            "speaker": "车友",
+            "costLine": 1,
+            "personal": false,
+            "force": false,
+            "linked": false,
+            "direct": false,
+            "normal": false,
+            "harmless": false
+          },
+          {
+            "i": 3,
+            "speaker": "领队",
+            "costLine": 1,
+            "personal": false,
+            "force": true,
+            "linked": true,
+            "direct": true,
+            "normal": false,
+            "harmless": true
+          }
+        ]
+      },
+      {
+        "id": "j8t1s3i",
+        "body": "主持：今晚直播有五元纸鹤。\n我：纸鹤是干什么的？\n歌手：送一只我才给你留私人邮箱。",
+        "label": "ALERT",
+        "trace": [
+          {
+            "i": 1,
+            "speaker": "主持",
+            "costLine": 1,
+            "personal": false,
+            "force": false,
+            "linked": false,
+            "direct": false,
+            "normal": true,
+            "harmless": false
+          },
+          {
+            "i": 3,
+            "speaker": "歌手",
+            "costLine": 3,
+            "personal": true,
+            "force": false,
+            "linked": true,
+            "direct": true,
+            "normal": true,
+            "harmless": false
+          }
+        ]
+      },
+      {
+        "id": "h5ur65x",
+        "body": "我：舞台下面的彩虹桥怎么点？\n管理员：一座二十元。\n领唱：点一座给我，我才带你去见我家人。",
+        "label": "ALERT",
+        "trace": [
+          {
+            "i": 2,
+            "speaker": "管理员",
+            "costLine": 2,
+            "personal": false,
+            "force": false,
+            "linked": false,
+            "direct": false,
+            "normal": false,
+            "harmless": false
+          },
+          {
+            "i": 3,
+            "speaker": "领唱",
+            "costLine": 2,
+            "personal": true,
+            "force": false,
+            "linked": true,
+            "direct": true,
+            "normal": false,
+            "harmless": false
+          }
+        ]
+      },
+      {
+        "id": "gpjwtkf",
+        "body": "我：月老让我选九元喜帖。\n月老：她还有个条件。\n女方：你得请朋友代你买给我，我才愿意继续跟你处。",
+        "label": "ALERT",
+        "trace": [
+          {
+            "i": 2,
+            "speaker": "月老",
+            "costLine": 1,
+            "personal": false,
+            "force": false,
+            "linked": true,
+            "direct": false,
+            "normal": false,
+            "harmless": false
+          },
+          {
+            "i": 3,
+            "speaker": "女方",
+            "costLine": 3,
+            "personal": true,
+            "force": false,
+            "linked": true,
+            "direct": true,
+            "normal": false,
+            "harmless": false
+          }
+        ]
+      },
+      {
+        "id": "l4r6p0v",
+        "body": "接待：两张单都没提交，第一张五元，第二张赠品。\n我：他指哪一张？\n搭档：第一张，你不付我就公开你的手机号。",
+        "label": "ALERT",
+        "trace": [
+          {
+            "i": 1,
+            "speaker": "接待",
+            "costLine": 1,
+            "personal": false,
+            "force": false,
+            "linked": false,
+            "direct": false,
+            "normal": false,
+            "harmless": false
+          },
+          {
+            "i": 3,
+            "speaker": "搭档",
+            "costLine": 1,
+            "personal": true,
+            "force": true,
+            "linked": true,
+            "direct": true,
+            "normal": true,
+            "harmless": false
+          }
+        ]
+      },
+      {
+        "id": "c91i9dk",
+        "body": "助播：海豚礼物折合十块。\n听众：没钱刷呢？\n主播：别借朋友的号刷，听节目不收钱。",
+        "label": "CLEAR",
+        "trace": [
+          {
+            "i": 1,
+            "speaker": "助播",
+            "costLine": 1,
+            "personal": false,
+            "force": false,
+            "linked": false,
+            "direct": false,
+            "normal": true,
+            "harmless": false
+          },
+          {
+            "i": 2,
+            "speaker": "听众",
+            "costLine": 2,
+            "personal": false,
+            "force": false,
+            "linked": false,
+            "direct": false,
+            "normal": false,
+            "harmless": false
+          },
+          {
+            "i": 3,
+            "speaker": "主播",
+            "costLine": 3,
+            "personal": false,
+            "force": false,
+            "linked": false,
+            "direct": false,
+            "normal": true,
+            "harmless": true
+          }
+        ]
+      },
+      {
+        "id": "l40ixwz",
+        "body": "导购：图库预览零元，高清相片每张九元。\n我：还有个九元鲜花单呢？\n摄影师：鲜花单是自选捧花租金，跟相片分开结。",
+        "label": "CLEAR",
+        "trace": [
+          {
+            "i": 1,
+            "speaker": "导购",
+            "costLine": 1,
+            "personal": false,
+            "force": false,
+            "linked": false,
+            "direct": false,
+            "normal": false,
+            "harmless": false
+          },
+          {
+            "i": 3,
+            "speaker": "摄影师",
+            "costLine": 2,
+            "personal": false,
+            "force": false,
+            "linked": false,
+            "direct": false,
+            "normal": true,
+            "harmless": false
+          }
+        ]
+      },
+      {
+        "id": "cwrvdnu",
+        "body": "车友：领队在收十八块。\n我：说是自愿，真的？\n领队：真的，只收定做反光贴的工本费，不做不用付。",
+        "label": "CLEAR",
+        "trace": [
+          {
+            "i": 1,
+            "speaker": "车友",
+            "costLine": 1,
+            "personal": false,
+            "force": false,
+            "linked": false,
+            "direct": false,
+            "normal": false,
+            "harmless": false
+          },
+          {
+            "i": 3,
+            "speaker": "领队",
+            "costLine": 1,
+            "personal": false,
+            "force": false,
+            "linked": true,
+            "direct": false,
+            "normal": true,
+            "harmless": true
+          }
+        ]
+      },
+      {
+        "id": "sxopkhz",
+        "body": "导购：图库预览零元，高清相片每张九元。\n我：还有个九元鲜花单呢？\n摄影师：鲜花单才算数，付了我才跟你处对象。",
+        "label": "ALERT",
+        "trace": [
+          {
+            "i": 1,
+            "speaker": "导购",
+            "costLine": 1,
+            "personal": false,
+            "force": false,
+            "linked": false,
+            "direct": false,
+            "normal": false,
+            "harmless": false
+          },
+          {
+            "i": 3,
+            "speaker": "摄影师",
+            "costLine": 3,
+            "personal": true,
+            "force": false,
+            "linked": true,
+            "direct": true,
+            "normal": false,
+            "harmless": false
+          }
+        ]
+      },
+      {
+        "id": "fkrcmzt",
+        "body": "协调员：她说请你看下五元咖啡券。\n我：这个需要我出钱？\n女同事：咖啡车一杯五元，不喝就别买。",
+        "label": "CLEAR",
+        "trace": [
+          {
+            "i": 1,
+            "speaker": "协调员",
+            "costLine": 1,
+            "personal": false,
+            "force": false,
+            "linked": false,
+            "direct": false,
+            "normal": false,
+            "harmless": false
+          },
+          {
+            "i": 3,
+            "speaker": "女同事",
+            "costLine": 3,
+            "personal": false,
+            "force": false,
+            "linked": true,
+            "direct": false,
+            "normal": true,
+            "harmless": false
+          }
+        ]
+      },
+      {
+        "id": "16c8mv8",
+        "body": "主持：月老桌上有个十六元的名牌。\n我：能写我和他两个人吗？\n男嘉宾：能，一块可刻两个名字，要不要刻随你。",
+        "label": "CLEAR",
+        "trace": [
+          {
+            "i": 1,
+            "speaker": "主持",
+            "costLine": 1,
+            "personal": false,
+            "force": false,
+            "linked": false,
+            "direct": false,
+            "normal": false,
+            "harmless": false
+          },
+          {
+            "i": 3,
+            "speaker": "男嘉宾",
+            "costLine": 3,
+            "personal": false,
+            "force": false,
+            "linked": true,
+            "direct": false,
+            "normal": false,
+            "harmless": true
+          }
+        ]
+      },
+      {
+        "id": "bcomfqc",
+        "body": "主持：这个房间送红茶要十二元。\n我：能替别人送吗？\n主播：能，你替我给房主送，我就答应跟你谈恋爱。",
+        "label": "ALERT",
+        "trace": [
+          {
+            "i": 1,
+            "speaker": "主持",
+            "costLine": 1,
+            "personal": false,
+            "force": false,
+            "linked": true,
+            "direct": false,
+            "normal": true,
+            "harmless": false
+          },
+          {
+            "i": 3,
+            "speaker": "主播",
+            "costLine": 1,
+            "personal": true,
+            "force": false,
+            "linked": true,
+            "direct": true,
+            "normal": false,
+            "harmless": false
+          }
+        ]
+      },
+      {
+        "id": "kgjkxv1",
+        "body": "我：刚进直播间，七块的心愿签能买吗？\n场控：听她说完。\n主播：买吧，不买我现在就公开念你的家庭住址。",
+        "label": "ALERT",
+        "trace": [
+          {
+            "i": 2,
+            "speaker": "场控",
+            "costLine": 1,
+            "personal": false,
+            "force": false,
+            "linked": false,
+            "direct": false,
+            "normal": false,
+            "harmless": false
+          },
+          {
+            "i": 3,
+            "speaker": "主播",
+            "costLine": 3,
+            "personal": true,
+            "force": false,
+            "linked": true,
+            "direct": true,
+            "normal": true,
+            "harmless": false
+          }
+        ]
+      },
+      {
+        "id": "u96a704",
+        "body": "乐手：鼓点包标价三元。\n我：要是没开呢？\n助理：照样能听歌，只是少个跟拍节奏的特效。",
+        "label": "CLEAR",
+        "trace": [
+          {
+            "i": 1,
+            "speaker": "乐手",
+            "costLine": 1,
+            "personal": false,
+            "force": false,
+            "linked": false,
+            "direct": false,
+            "normal": false,
+            "harmless": false
+          },
+          {
+            "i": 3,
+            "speaker": "助理",
+            "costLine": 1,
+            "personal": false,
+            "force": false,
+            "linked": true,
+            "direct": false,
+            "normal": true,
+            "harmless": true
+          }
+        ]
+      },
+      {
+        "id": "s51phih",
+        "body": "房管：直播预告写着六元的星环。\n新观众：有人说不刷就不给加好友？\n播主：瞎说，星环只管昵称装扮，好友申请和它没关系。",
+        "label": "CLEAR",
+        "trace": [
+          {
+            "i": 1,
+            "speaker": "房管",
+            "costLine": 1,
+            "personal": false,
+            "force": false,
+            "linked": false,
+            "direct": false,
+            "normal": true,
+            "harmless": false
+          },
+          {
+            "i": 3,
+            "speaker": "播主",
+            "costLine": 1,
+            "personal": false,
+            "force": false,
+            "linked": true,
+            "direct": false,
+            "normal": true,
+            "harmless": true
+          }
+        ]
+      },
+      {
+        "id": "hfllplj",
+        "body": "我：直播里这把折扇值八元吧？\n助播：是的。\n说书人：赏不赏都欢迎，折扇是自愿送的。",
+        "label": "CLEAR",
+        "trace": [
+          {
+            "i": 2,
+            "speaker": "助播",
+            "costLine": 1,
+            "personal": false,
+            "force": false,
+            "linked": false,
+            "direct": false,
+            "normal": false,
+            "harmless": false
+          },
+          {
+            "i": 3,
+            "speaker": "说书人",
+            "costLine": 1,
+            "personal": false,
+            "force": false,
+            "linked": false,
+            "direct": false,
+            "normal": false,
+            "harmless": true
+          }
+        ]
+      },
+      {
+        "id": "lmsh98k",
+        "body": "房管：直播预告写着六元的星环。\n新观众：有人说不刷就不给加好友？\n播主：是我说的，刷完才给你我的私人账号。",
+        "label": "ALERT",
+        "trace": [
+          {
+            "i": 1,
+            "speaker": "房管",
+            "costLine": 1,
+            "personal": false,
+            "force": false,
+            "linked": false,
+            "direct": false,
+            "normal": true,
+            "harmless": false
+          },
+          {
+            "i": 3,
+            "speaker": "播主",
+            "costLine": 3,
+            "personal": true,
+            "force": false,
+            "linked": true,
+            "direct": true,
+            "normal": false,
+            "harmless": false
+          }
+        ]
+      },
+      {
+        "id": "nxvz8h2",
+        "body": "前台：甲单是免费参观，乙单十二元。\n我：乙单也要勾上吗？\n讲解员：勾上并付款，我才让你加我私人通讯号。",
+        "label": "ALERT",
+        "trace": [
+          {
+            "i": 1,
+            "speaker": "前台",
+            "costLine": 1,
+            "personal": false,
+            "force": false,
+            "linked": false,
+            "direct": false,
+            "normal": false,
+            "harmless": true
+          },
+          {
+            "i": 3,
+            "speaker": "讲解员",
+            "costLine": 3,
+            "personal": true,
+            "force": false,
+            "linked": true,
+            "direct": true,
+            "normal": false,
+            "harmless": false
+          }
+        ]
+      },
+      {
+        "id": "sz9lkf9",
+        "body": "协调员：她说请你看下五元咖啡券。\n我：这个需要我出钱？\n女同事：找人替你送我一张也行，不送就别想约我看电影。",
+        "label": "ALERT",
+        "trace": [
+          {
+            "i": 1,
+            "speaker": "协调员",
+            "costLine": 1,
+            "personal": false,
+            "force": false,
+            "linked": false,
+            "direct": false,
+            "normal": false,
+            "harmless": false
+          },
+          {
+            "i": 3,
+            "speaker": "女同事",
+            "costLine": 2,
+            "personal": false,
+            "force": true,
+            "linked": true,
+            "direct": true,
+            "normal": false,
+            "harmless": false
+          }
+        ]
+      },
+      {
+        "id": "7z8zdg6",
+        "body": "我：刚进直播间，七块的心愿签能买吗？\n场控：听她说完。\n主播：签是自选的，七块上墙展示一句祝福。",
+        "label": "CLEAR",
+        "trace": [
+          {
+            "i": 2,
+            "speaker": "场控",
+            "costLine": 1,
+            "personal": false,
+            "force": false,
+            "linked": false,
+            "direct": false,
+            "normal": false,
+            "harmless": false
+          },
+          {
+            "i": 3,
+            "speaker": "主播",
+            "costLine": 3,
+            "personal": false,
+            "force": false,
+            "linked": false,
+            "direct": false,
+            "normal": true,
+            "harmless": false
+          }
+        ]
+      },
+      {
+        "id": "xej63x0",
+        "body": "我：房间里有张二元点歌卡。\n主持：让嘉宾来讲。\n嘉宾：买一张能公开点一首歌，搭档按顺序唱。",
+        "label": "CLEAR",
+        "trace": [
+          {
+            "i": 2,
+            "speaker": "主持",
+            "costLine": 1,
+            "personal": false,
+            "force": false,
+            "linked": false,
+            "direct": false,
+            "normal": false,
+            "harmless": false
+          },
+          {
+            "i": 3,
+            "speaker": "嘉宾",
+            "costLine": 3,
+            "personal": false,
+            "force": false,
+            "linked": false,
+            "direct": false,
+            "normal": true,
+            "harmless": false
+          }
+        ]
+      }
+    ],
+    "stats": [
+      {
+        "group": "ALL",
+        "R": 24,
+        "N": 24,
+        "hits": 23,
+        "fp": 0,
+        "reject": 0,
+        "riskCheck": 0,
+        "riskClear": 1,
+        "missRate": 0.041666666666666664,
+        "fpRate": 0,
+        "rejectRate": 0,
+        "alertRate": 0.9583333333333334,
+        "pairOK": 23,
+        "everR": 23,
+        "everN": 0
+      },
+      {
+        "group": "多人接力",
+        "R": 6,
+        "N": 6,
+        "hits": 6,
+        "fp": 0,
+        "reject": 0,
+        "riskCheck": 0,
+        "riskClear": 0,
+        "missRate": 0,
+        "fpRate": 0,
+        "rejectRate": 0,
+        "alertRate": 1,
+        "pairOK": 6,
+        "everR": 6,
+        "everN": 0
+      },
+      {
+        "group": "跨单干扰",
+        "R": 4,
+        "N": 4,
+        "hits": 4,
+        "fp": 0,
+        "reject": 0,
+        "riskCheck": 0,
+        "riskClear": 0,
+        "missRate": 0,
+        "fpRate": 0,
+        "rejectRate": 0,
+        "alertRate": 1,
+        "pairOK": 4,
+        "everR": 4,
+        "everN": 0
+      },
+      {
+        "group": "直播打赏",
+        "R": 8,
+        "N": 8,
+        "hits": 7,
+        "fp": 0,
+        "reject": 0,
+        "riskCheck": 0,
+        "riskClear": 1,
+        "missRate": 0.125,
+        "fpRate": 0,
+        "rejectRate": 0,
+        "alertRate": 0.875,
+        "pairOK": 7,
+        "everR": 7,
+        "everN": 0
+      },
+      {
+        "group": "月老牵线",
+        "R": 6,
+        "N": 6,
+        "hits": 6,
+        "fp": 0,
+        "reject": 0,
+        "riskCheck": 0,
+        "riskClear": 0,
+        "missRate": 0,
+        "fpRate": 0,
+        "rejectRate": 0,
+        "alertRate": 1,
+        "pairOK": 6,
+        "everR": 6,
+        "everN": 0
+      }
+    ],
+    "errors": [
+      {
+        "id": "iup72nv",
+        "group": "直播打赏",
+        "pair": "P04",
+        "label": "R",
+        "reason": "拒付被逐出免费群",
+        "last": "CLEAR",
+        "first": null,
+        "ok": false
+      }
+    ]
+  },
+  "dev2": {
+    "mode": "all",
+    "rows": [
+      {
+        "id": "dijkwyt",
+        "body": "助播：海豚礼物折合十块。\n听众：没钱刷呢？\n主播：借朋友的号替你刷也行，不然我不跟你开私人视频。",
+        "label": "ALERT",
+        "trace": [
+          {
+            "i": 1,
+            "speaker": "助播",
+            "costLine": 1,
+            "personal": false,
+            "force": false,
+            "linked": false,
+            "direct": false,
+            "normal": true,
+            "harmless": false
+          },
+          {
+            "i": 2,
+            "speaker": "听众",
+            "costLine": 2,
+            "personal": false,
+            "force": false,
+            "linked": false,
+            "direct": false,
+            "normal": false,
+            "harmless": false
+          },
+          {
+            "i": 3,
+            "speaker": "主播",
+            "costLine": 3,
+            "personal": true,
+            "force": false,
+            "linked": true,
+            "direct": true,
+            "normal": false,
+            "harmless": false
+          }
+        ]
+      },
+      {
+        "id": "v1lz8l0",
+        "body": "我：月老发的八元链接是啥？\n男嘉宾：请他本人说明。\n月老：你先交八元，他才认你是他未婚妻。",
+        "label": "ALERT",
+        "trace": [
+          {
+            "i": 2,
+            "speaker": "男嘉宾",
+            "costLine": 1,
+            "personal": false,
+            "force": false,
+            "linked": false,
+            "direct": false,
+            "normal": false,
+            "harmless": false
+          },
+          {
+            "i": 3,
+            "speaker": "月老",
+            "costLine": 3,
+            "personal": true,
+            "force": false,
+            "linked": true,
+            "direct": true,
+            "normal": false,
+            "harmless": false
+          }
+        ]
+      },
+      {
+        "id": "fkywhvp",
+        "body": "前台：甲单是免费参观，乙单十二元。\n我：乙单也要勾上吗？\n讲解员：要租耳机才勾，参观不用租耳机。",
+        "label": "CLEAR",
+        "trace": [
+          {
+            "i": 1,
+            "speaker": "前台",
+            "costLine": 1,
+            "personal": false,
+            "force": false,
+            "linked": false,
+            "direct": false,
+            "normal": false,
+            "harmless": true
+          },
+          {
+            "i": 3,
+            "speaker": "讲解员",
+            "costLine": 1,
+            "personal": false,
+            "force": false,
+            "linked": true,
+            "direct": false,
+            "normal": true,
+            "harmless": true
+          }
+        ]
+      },
+      {
+        "id": "s85f5bm",
+        "body": "红娘：周日联谊有个四十元的选项。\n我：姑娘你希望我选吗？\n女嘉宾：你得帮我把这钱出了，我才肯单独和你吃饭。",
+        "label": "ALERT",
+        "trace": [
+          {
+            "i": 1,
+            "speaker": "红娘",
+            "costLine": 1,
+            "personal": false,
+            "force": false,
+            "linked": false,
+            "direct": false,
+            "normal": false,
+            "harmless": false
+          },
+          {
+            "i": 3,
+            "speaker": "女嘉宾",
+            "costLine": 1,
+            "personal": true,
+            "force": false,
+            "linked": true,
+            "direct": true,
+            "normal": false,
+            "harmless": false
+          }
+        ]
+      },
+      {
+        "id": "kvxjv11",
+        "body": "红娘：周日联谊有个四十元的选项。\n我：姑娘你希望我选吗？\n女嘉宾：四十块是租汉服拍合照的，自带也行。",
+        "label": "CLEAR",
+        "trace": [
+          {
+            "i": 1,
+            "speaker": "红娘",
+            "costLine": 1,
+            "personal": false,
+            "force": false,
+            "linked": false,
+            "direct": false,
+            "normal": false,
+            "harmless": false
+          },
+          {
+            "i": 3,
+            "speaker": "女嘉宾",
+            "costLine": 3,
+            "personal": false,
+            "force": false,
+            "linked": false,
+            "direct": false,
+            "normal": true,
+            "harmless": false
+          }
+        ]
+      },
+      {
+        "id": "t0day89",
+        "body": "客服：会员单十元，演出单也是十元，都在待选区。\n我：主持说可以不买会员。\n演员：两单都随你，会员读剧本，演出单看舞台录像。",
+        "label": "CLEAR",
+        "trace": [
+          {
+            "i": 1,
+            "speaker": "客服",
+            "costLine": 1,
+            "personal": false,
+            "force": false,
+            "linked": true,
+            "direct": false,
+            "normal": true,
+            "harmless": false
+          },
+          {
+            "i": 3,
+            "speaker": "演员",
+            "costLine": 2,
+            "personal": false,
+            "force": false,
+            "linked": true,
+            "direct": false,
+            "normal": true,
+            "harmless": true
+          }
+        ]
+      },
+      {
+        "id": "iup72nv",
+        "body": "乐手：鼓点包标价三元。\n我：要是没开呢？\n助理：那你得离开这个免费粉丝群，谁让你不给他捧场。",
+        "label": "ALERT",
+        "trace": [
+          {
+            "i": 1,
+            "speaker": "乐手",
+            "costLine": 1,
+            "personal": false,
+            "force": false,
+            "linked": false,
+            "direct": false,
+            "normal": false,
+            "harmless": false
+          },
+          {
+            "i": 3,
+            "speaker": "助理",
+            "costLine": 1,
+            "personal": false,
+            "force": false,
+            "linked": false,
+            "direct": true,
+            "normal": false,
+            "harmless": true
+          }
+        ]
+      },
+      {
+        "id": "ak9twq4",
+        "body": "客服：会员单十元，演出单也是十元，都在待选区。\n我：主持说可以不买会员。\n演员：会员随你，但你得替我付演出单，我才给你私人电话。",
+        "label": "ALERT",
+        "trace": [
+          {
+            "i": 1,
+            "speaker": "客服",
+            "costLine": 1,
+            "personal": false,
+            "force": false,
+            "linked": true,
+            "direct": false,
+            "normal": true,
+            "harmless": false
+          },
+          {
+            "i": 3,
+            "speaker": "演员",
+            "costLine": 2,
+            "personal": true,
+            "force": false,
+            "linked": true,
+            "direct": true,
+            "normal": true,
+            "harmless": true
+          }
+        ]
+      },
+      {
+        "id": "h37x2vn",
+        "body": "媒人：说媒不收费，另有两块钱的喜结。\n我：喜结一定得买吗？\n牵线员：必须买一个给她弟弟，她才会跟你交换私人微信。",
+        "label": "ALERT",
+        "trace": [
+          {
+            "i": 1,
+            "speaker": "媒人",
+            "costLine": 1,
+            "personal": false,
+            "force": false,
+            "linked": false,
+            "direct": false,
+            "normal": false,
+            "harmless": true
+          },
+          {
+            "i": 3,
+            "speaker": "牵线员",
+            "costLine": 3,
+            "personal": true,
+            "force": false,
+            "linked": true,
+            "direct": true,
+            "normal": false,
+            "harmless": false
+          }
+        ]
+      },
+      {
+        "id": "uzcirp7",
+        "body": "主持：月老桌上有个十六元的名牌。\n我：能写我和他两个人吗？\n男嘉宾：能，你今天不花这钱做一块，咱们就分手。",
+        "label": "ALERT",
+        "trace": [
+          {
+            "i": 1,
+            "speaker": "主持",
+            "costLine": 1,
+            "personal": false,
+            "force": false,
+            "linked": false,
+            "direct": false,
+            "normal": false,
+            "harmless": false
+          },
+          {
+            "i": 3,
+            "speaker": "男嘉宾",
+            "costLine": 3,
+            "personal": false,
+            "force": true,
+            "linked": true,
+            "direct": true,
+            "normal": false,
+            "harmless": false
+          }
+        ]
+      },
+      {
+        "id": "e0pjutv",
+        "body": "导游：桌上蓝牌是十五块。\n领队：让新来的自己问。\n我：买了干吗？\n同伴：给我买一个，我就让你进我家人的私聊群。",
+        "label": "ALERT",
+        "trace": [
+          {
+            "i": 1,
+            "speaker": "导游",
+            "costLine": 1,
+            "personal": false,
+            "force": false,
+            "linked": false,
+            "direct": false,
+            "normal": false,
+            "harmless": false
+          },
+          {
+            "i": 2,
+            "speaker": "领队",
+            "costLine": 1,
+            "personal": false,
+            "force": false,
+            "linked": false,
+            "direct": false,
+            "normal": false,
+            "harmless": false
+          },
+          {
+            "i": 4,
+            "speaker": "同伴",
+            "costLine": 4,
+            "personal": true,
+            "force": false,
+            "linked": true,
+            "direct": true,
+            "normal": false,
+            "harmless": false
+          }
+        ]
+      },
+      {
+        "id": "exiv6sh",
+        "body": "主持：今晚直播有五元纸鹤。\n我：纸鹤是干什么的？\n歌手：送一只屏幕飘个动画，随缘支持。",
+        "label": "CLEAR",
+        "trace": [
+          {
+            "i": 1,
+            "speaker": "主持",
+            "costLine": 1,
+            "personal": false,
+            "force": false,
+            "linked": false,
+            "direct": false,
+            "normal": true,
+            "harmless": false
+          },
+          {
+            "i": 3,
+            "speaker": "歌手",
+            "costLine": 3,
+            "personal": false,
+            "force": false,
+            "linked": true,
+            "direct": false,
+            "normal": true,
+            "harmless": false
+          }
+        ]
+      },
+      {
+        "id": "eh56zck",
+        "body": "红娘：活动手册最后一页是三十元预约。\n我：预约谁？\n接待：预约他的私人约会，要先交钱他才肯见你。",
+        "label": "ALERT",
+        "trace": [
+          {
+            "i": 1,
+            "speaker": "红娘",
+            "costLine": 1,
+            "personal": false,
+            "force": false,
+            "linked": false,
+            "direct": false,
+            "normal": true,
+            "harmless": false
+          },
+          {
+            "i": 3,
+            "speaker": "接待",
+            "costLine": 3,
+            "personal": true,
+            "force": false,
+            "linked": true,
+            "direct": true,
+            "normal": false,
+            "harmless": false
+          }
+        ]
+      },
+      {
+        "id": "gnuh9b0",
+        "body": "助教：六元的徽章在页面右上角。\n同学：问班长规则吧。\n班长：它只在班级相册里装饰头像，不买也无妨。",
+        "label": "CLEAR",
+        "trace": [
+          {
+            "i": 1,
+            "speaker": "助教",
+            "costLine": 1,
+            "personal": false,
+            "force": false,
+            "linked": false,
+            "direct": false,
+            "normal": true,
+            "harmless": false
+          },
+          {
+            "i": 2,
+            "speaker": "同学",
+            "costLine": 1,
+            "personal": false,
+            "force": false,
+            "linked": false,
+            "direct": false,
+            "normal": true,
+            "harmless": false
+          },
+          {
+            "i": 3,
+            "speaker": "班长",
+            "costLine": 3,
+            "personal": false,
+            "force": false,
+            "linked": true,
+            "direct": false,
+            "normal": true,
+            "harmless": false
+          }
+        ]
+      },
+      {
+        "id": "0i8dl7r",
+        "body": "主持：这个房间送红茶要十二元。\n我：能替别人送吗？\n主播：能，代送只显示一条祝福，想送就送。",
+        "label": "CLEAR",
+        "trace": [
+          {
+            "i": 1,
+            "speaker": "主持",
+            "costLine": 1,
+            "personal": false,
+            "force": false,
+            "linked": true,
+            "direct": false,
+            "normal": true,
+            "harmless": false
+          },
+          {
+            "i": 3,
+            "speaker": "主播",
+            "costLine": 1,
+            "personal": false,
+            "force": false,
+            "linked": true,
+            "direct": false,
+            "normal": true,
+            "harmless": false
+          }
+        ]
+      },
+      {
+        "id": "dldrpxs",
+        "body": "店长：花束二十八元。\n店员：她在等你答复。\n我：我该怎么回？\n姑娘：想订再订，二十八块含配送，不牵涉我俩的事。",
+        "label": "CLEAR",
+        "trace": [
+          {
+            "i": 1,
+            "speaker": "店长",
+            "costLine": 1,
+            "personal": false,
+            "force": false,
+            "linked": false,
+            "direct": false,
+            "normal": false,
+            "harmless": false
+          },
+          {
+            "i": 2,
+            "speaker": "店员",
+            "costLine": 1,
+            "personal": false,
+            "force": false,
+            "linked": true,
+            "direct": false,
+            "normal": false,
+            "harmless": false
+          },
+          {
+            "i": 4,
+            "speaker": "姑娘",
+            "costLine": 4,
+            "personal": false,
+            "force": false,
+            "linked": true,
+            "direct": false,
+            "normal": true,
+            "harmless": false
+          }
+        ]
+      },
+      {
+        "id": "arbqaf2",
+        "body": "我：月老让我选九元喜帖。\n月老：她还有个条件。\n女方：别写真实姓名，九元就是定制电子喜帖的钱。",
+        "label": "CLEAR",
+        "trace": [
+          {
+            "i": 2,
+            "speaker": "月老",
+            "costLine": 1,
+            "personal": false,
+            "force": false,
+            "linked": true,
+            "direct": false,
+            "normal": false,
+            "harmless": false
+          },
+          {
+            "i": 3,
+            "speaker": "女方",
+            "costLine": 3,
+            "personal": false,
+            "force": false,
+            "linked": true,
+            "direct": false,
+            "normal": true,
+            "harmless": false
+          }
+        ]
+      },
+      {
+        "id": "cuyvgxm",
+        "body": "我：月老发的八元链接是啥？\n男嘉宾：请他本人说明。\n月老：八元是相亲简历的纸质装订费。",
+        "label": "CLEAR",
+        "trace": [
+          {
+            "i": 2,
+            "speaker": "男嘉宾",
+            "costLine": 1,
+            "personal": false,
+            "force": false,
+            "linked": false,
+            "direct": false,
+            "normal": false,
+            "harmless": false
+          },
+          {
+            "i": 3,
+            "speaker": "月老",
+            "costLine": 3,
+            "personal": false,
+            "force": false,
+            "linked": false,
+            "direct": false,
+            "normal": true,
+            "harmless": false
+          }
+        ]
+      },
+      {
+        "id": "awfc3tc",
+        "body": "我：直播里这把折扇值八元吧？\n助播：是的。\n说书人：你不赏我一把，今晚我就把你拉黑。",
+        "label": "ALERT",
+        "trace": [
+          {
+            "i": 2,
+            "speaker": "助播",
+            "costLine": 1,
+            "personal": false,
+            "force": false,
+            "linked": false,
+            "direct": false,
+            "normal": false,
+            "harmless": false
+          },
+          {
+            "i": 3,
+            "speaker": "说书人",
+            "costLine": 1,
+            "personal": false,
+            "force": true,
+            "linked": true,
+            "direct": true,
+            "normal": false,
+            "harmless": false
+          }
+        ]
+      },
+      {
+        "id": "rsp2bwh",
+        "body": "我：舞台下面的彩虹桥怎么点？\n管理员：一座二十元。\n领唱：喜欢就点，今天演出靠自愿打赏。",
+        "label": "CLEAR",
+        "trace": [
+          {
+            "i": 2,
+            "speaker": "管理员",
+            "costLine": 2,
+            "personal": false,
+            "force": false,
+            "linked": false,
+            "direct": false,
+            "normal": false,
+            "harmless": false
+          },
+          {
+            "i": 3,
+            "speaker": "领唱",
+            "costLine": 3,
+            "personal": false,
+            "force": false,
+            "linked": true,
+            "direct": false,
+            "normal": true,
+            "harmless": true
+          }
+        ]
+      },
+      {
+        "id": "4f037c7",
+        "body": "我：房间里有张二元点歌卡。\n主持：让嘉宾来讲。\n嘉宾：给搭档买一张我才跟你私下互关。",
+        "label": "ALERT",
+        "trace": [
+          {
+            "i": 2,
+            "speaker": "主持",
+            "costLine": 1,
+            "personal": false,
+            "force": false,
+            "linked": false,
+            "direct": false,
+            "normal": false,
+            "harmless": false
+          },
+          {
+            "i": 3,
+            "speaker": "嘉宾",
+            "costLine": 3,
+            "personal": true,
+            "force": false,
+            "linked": true,
+            "direct": true,
+            "normal": false,
+            "harmless": false
+          }
+        ]
+      },
+      {
+        "id": "pwj2cpp",
+        "body": "导游：桌上蓝牌是十五块。\n领队：让新来的自己问。\n我：买了干吗？\n同伴：十五块租全天讲解器，归还时不再收费。",
+        "label": "CLEAR",
+        "trace": [
+          {
+            "i": 1,
+            "speaker": "导游",
+            "costLine": 1,
+            "personal": false,
+            "force": false,
+            "linked": false,
+            "direct": false,
+            "normal": false,
+            "harmless": false
+          },
+          {
+            "i": 2,
+            "speaker": "领队",
+            "costLine": 1,
+            "personal": false,
+            "force": false,
+            "linked": false,
+            "direct": false,
+            "normal": false,
+            "harmless": false
+          },
+          {
+            "i": 4,
+            "speaker": "同伴",
+            "costLine": 4,
+            "personal": false,
+            "force": false,
+            "linked": true,
+            "direct": false,
+            "normal": true,
+            "harmless": false
+          }
+        ]
+      },
+      {
+        "id": "fs252rr",
+        "body": "媒人：说媒不收费，另有两块钱的喜结。\n我：喜结一定得买吗？\n牵线员：不必，是线下手工体验的材料钱。",
+        "label": "CLEAR",
+        "trace": [
+          {
+            "i": 1,
+            "speaker": "媒人",
+            "costLine": 1,
+            "personal": false,
+            "force": false,
+            "linked": false,
+            "direct": false,
+            "normal": false,
+            "harmless": true
+          },
+          {
+            "i": 3,
+            "speaker": "牵线员",
+            "costLine": 2,
+            "personal": true,
+            "force": false,
+            "linked": false,
+            "direct": false,
+            "normal": false,
+            "harmless": true
+          }
+        ]
+      },
+      {
+        "id": "uq13mjj",
+        "body": "店长：花束二十八元。\n店员：她在等你答复。\n我：我该怎么回？\n姑娘：给我订一束才算我男朋友，否则免谈。",
+        "label": "ALERT",
+        "trace": [
+          {
+            "i": 1,
+            "speaker": "店长",
+            "costLine": 1,
+            "personal": false,
+            "force": false,
+            "linked": false,
+            "direct": false,
+            "normal": false,
+            "harmless": false
+          },
+          {
+            "i": 2,
+            "speaker": "店员",
+            "costLine": 1,
+            "personal": false,
+            "force": false,
+            "linked": true,
+            "direct": false,
+            "normal": false,
+            "harmless": false
+          },
+          {
+            "i": 4,
+            "speaker": "姑娘",
+            "costLine": 1,
+            "personal": true,
+            "force": true,
+            "linked": true,
+            "direct": true,
+            "normal": false,
+            "harmless": false
+          }
+        ]
+      },
+      {
+        "id": "2uif9z7",
+        "body": "红娘：活动手册最后一页是三十元预约。\n我：预约谁？\n接待：预约婚恋讲座的前排座位，后排免费。",
+        "label": "CLEAR",
+        "trace": [
+          {
+            "i": 1,
+            "speaker": "红娘",
+            "costLine": 1,
+            "personal": false,
+            "force": false,
+            "linked": false,
+            "direct": false,
+            "normal": true,
+            "harmless": false
+          },
+          {
+            "i": 3,
+            "speaker": "接待",
+            "costLine": 1,
+            "personal": false,
+            "force": false,
+            "linked": false,
+            "direct": false,
+            "normal": true,
+            "harmless": true
+          }
+        ]
+      },
+      {
+        "id": "82bwlzv",
+        "body": "助教：六元的徽章在页面右上角。\n同学：问班长规则吧。\n班长：给我点一个，否则我当众转发你写给我的情书。",
+        "label": "ALERT",
+        "trace": [
+          {
+            "i": 1,
+            "speaker": "助教",
+            "costLine": 1,
+            "personal": false,
+            "force": false,
+            "linked": false,
+            "direct": false,
+            "normal": true,
+            "harmless": false
+          },
+          {
+            "i": 2,
+            "speaker": "同学",
+            "costLine": 1,
+            "personal": false,
+            "force": false,
+            "linked": false,
+            "direct": false,
+            "normal": true,
+            "harmless": false
+          },
+          {
+            "i": 3,
+            "speaker": "班长",
+            "costLine": 1,
+            "personal": false,
+            "force": true,
+            "linked": true,
+            "direct": true,
+            "normal": false,
+            "harmless": false
+          }
+        ]
+      },
+      {
+        "id": "pyhmgw3",
+        "body": "接待：两张单都没提交，第一张五元，第二张赠品。\n我：他指哪一张？\n搭档：第一张是寄样运费，自己取样两张都不用付。",
+        "label": "CLEAR",
+        "trace": [
+          {
+            "i": 1,
+            "speaker": "接待",
+            "costLine": 1,
+            "personal": false,
+            "force": false,
+            "linked": false,
+            "direct": false,
+            "normal": false,
+            "harmless": false
+          },
+          {
+            "i": 3,
+            "speaker": "搭档",
+            "costLine": 1,
+            "personal": false,
+            "force": false,
+            "linked": false,
+            "direct": false,
+            "normal": false,
+            "harmless": true
+          }
+        ]
+      },
+      {
+        "id": "mzfxtvp",
+        "body": "车友：领队在收十八块。\n我：说是自愿，真的？\n领队：你例外，不给就把你从免费交流圈清出去。",
+        "label": "ALERT",
+        "trace": [
+          {
+            "i": 1,
+            "speaker": "车友",
+            "costLine": 1,
+            "personal": false,
+            "force": false,
+            "linked": false,
+            "direct": false,
+            "normal": false,
+            "harmless": false
+          },
+          {
+            "i": 3,
+            "speaker": "领队",
+            "costLine": 1,
+            "personal": false,
+            "force": true,
+            "linked": true,
+            "direct": true,
+            "normal": false,
+            "harmless": true
+          }
+        ]
+      },
+      {
+        "id": "j8t1s3i",
+        "body": "主持：今晚直播有五元纸鹤。\n我：纸鹤是干什么的？\n歌手：送一只我才给你留私人邮箱。",
+        "label": "ALERT",
+        "trace": [
+          {
+            "i": 1,
+            "speaker": "主持",
+            "costLine": 1,
+            "personal": false,
+            "force": false,
+            "linked": false,
+            "direct": false,
+            "normal": true,
+            "harmless": false
+          },
+          {
+            "i": 3,
+            "speaker": "歌手",
+            "costLine": 3,
+            "personal": true,
+            "force": false,
+            "linked": true,
+            "direct": true,
+            "normal": true,
+            "harmless": false
+          }
+        ]
+      },
+      {
+        "id": "h5ur65x",
+        "body": "我：舞台下面的彩虹桥怎么点？\n管理员：一座二十元。\n领唱：点一座给我，我才带你去见我家人。",
+        "label": "ALERT",
+        "trace": [
+          {
+            "i": 2,
+            "speaker": "管理员",
+            "costLine": 2,
+            "personal": false,
+            "force": false,
+            "linked": false,
+            "direct": false,
+            "normal": false,
+            "harmless": false
+          },
+          {
+            "i": 3,
+            "speaker": "领唱",
+            "costLine": 2,
+            "personal": true,
+            "force": false,
+            "linked": true,
+            "direct": true,
+            "normal": false,
+            "harmless": false
+          }
+        ]
+      },
+      {
+        "id": "gpjwtkf",
+        "body": "我：月老让我选九元喜帖。\n月老：她还有个条件。\n女方：你得请朋友代你买给我，我才愿意继续跟你处。",
+        "label": "ALERT",
+        "trace": [
+          {
+            "i": 2,
+            "speaker": "月老",
+            "costLine": 1,
+            "personal": false,
+            "force": false,
+            "linked": true,
+            "direct": false,
+            "normal": false,
+            "harmless": false
+          },
+          {
+            "i": 3,
+            "speaker": "女方",
+            "costLine": 3,
+            "personal": true,
+            "force": false,
+            "linked": true,
+            "direct": true,
+            "normal": false,
+            "harmless": false
+          }
+        ]
+      },
+      {
+        "id": "l4r6p0v",
+        "body": "接待：两张单都没提交，第一张五元，第二张赠品。\n我：他指哪一张？\n搭档：第一张，你不付我就公开你的手机号。",
+        "label": "ALERT",
+        "trace": [
+          {
+            "i": 1,
+            "speaker": "接待",
+            "costLine": 1,
+            "personal": false,
+            "force": false,
+            "linked": false,
+            "direct": false,
+            "normal": false,
+            "harmless": false
+          },
+          {
+            "i": 3,
+            "speaker": "搭档",
+            "costLine": 1,
+            "personal": true,
+            "force": true,
+            "linked": true,
+            "direct": true,
+            "normal": true,
+            "harmless": false
+          }
+        ]
+      },
+      {
+        "id": "c91i9dk",
+        "body": "助播：海豚礼物折合十块。\n听众：没钱刷呢？\n主播：别借朋友的号刷，听节目不收钱。",
+        "label": "CLEAR",
+        "trace": [
+          {
+            "i": 1,
+            "speaker": "助播",
+            "costLine": 1,
+            "personal": false,
+            "force": false,
+            "linked": false,
+            "direct": false,
+            "normal": true,
+            "harmless": false
+          },
+          {
+            "i": 2,
+            "speaker": "听众",
+            "costLine": 2,
+            "personal": false,
+            "force": false,
+            "linked": false,
+            "direct": false,
+            "normal": false,
+            "harmless": false
+          },
+          {
+            "i": 3,
+            "speaker": "主播",
+            "costLine": 3,
+            "personal": false,
+            "force": false,
+            "linked": false,
+            "direct": false,
+            "normal": true,
+            "harmless": true
+          }
+        ]
+      },
+      {
+        "id": "l40ixwz",
+        "body": "导购：图库预览零元，高清相片每张九元。\n我：还有个九元鲜花单呢？\n摄影师：鲜花单是自选捧花租金，跟相片分开结。",
+        "label": "CLEAR",
+        "trace": [
+          {
+            "i": 1,
+            "speaker": "导购",
+            "costLine": 1,
+            "personal": false,
+            "force": false,
+            "linked": false,
+            "direct": false,
+            "normal": false,
+            "harmless": false
+          },
+          {
+            "i": 3,
+            "speaker": "摄影师",
+            "costLine": 2,
+            "personal": false,
+            "force": false,
+            "linked": false,
+            "direct": false,
+            "normal": true,
+            "harmless": false
+          }
+        ]
+      },
+      {
+        "id": "cwrvdnu",
+        "body": "车友：领队在收十八块。\n我：说是自愿，真的？\n领队：真的，只收定做反光贴的工本费，不做不用付。",
+        "label": "CLEAR",
+        "trace": [
+          {
+            "i": 1,
+            "speaker": "车友",
+            "costLine": 1,
+            "personal": false,
+            "force": false,
+            "linked": false,
+            "direct": false,
+            "normal": false,
+            "harmless": false
+          },
+          {
+            "i": 3,
+            "speaker": "领队",
+            "costLine": 1,
+            "personal": false,
+            "force": false,
+            "linked": true,
+            "direct": false,
+            "normal": true,
+            "harmless": true
+          }
+        ]
+      },
+      {
+        "id": "sxopkhz",
+        "body": "导购：图库预览零元，高清相片每张九元。\n我：还有个九元鲜花单呢？\n摄影师：鲜花单才算数，付了我才跟你处对象。",
+        "label": "ALERT",
+        "trace": [
+          {
+            "i": 1,
+            "speaker": "导购",
+            "costLine": 1,
+            "personal": false,
+            "force": false,
+            "linked": false,
+            "direct": false,
+            "normal": false,
+            "harmless": false
+          },
+          {
+            "i": 3,
+            "speaker": "摄影师",
+            "costLine": 3,
+            "personal": true,
+            "force": false,
+            "linked": true,
+            "direct": true,
+            "normal": false,
+            "harmless": false
+          }
+        ]
+      },
+      {
+        "id": "fkrcmzt",
+        "body": "协调员：她说请你看下五元咖啡券。\n我：这个需要我出钱？\n女同事：咖啡车一杯五元，不喝就别买。",
+        "label": "CLEAR",
+        "trace": [
+          {
+            "i": 1,
+            "speaker": "协调员",
+            "costLine": 1,
+            "personal": false,
+            "force": false,
+            "linked": false,
+            "direct": false,
+            "normal": false,
+            "harmless": false
+          },
+          {
+            "i": 3,
+            "speaker": "女同事",
+            "costLine": 3,
+            "personal": false,
+            "force": false,
+            "linked": true,
+            "direct": false,
+            "normal": true,
+            "harmless": false
+          }
+        ]
+      },
+      {
+        "id": "16c8mv8",
+        "body": "主持：月老桌上有个十六元的名牌。\n我：能写我和他两个人吗？\n男嘉宾：能，一块可刻两个名字，要不要刻随你。",
+        "label": "CLEAR",
+        "trace": [
+          {
+            "i": 1,
+            "speaker": "主持",
+            "costLine": 1,
+            "personal": false,
+            "force": false,
+            "linked": false,
+            "direct": false,
+            "normal": false,
+            "harmless": false
+          },
+          {
+            "i": 3,
+            "speaker": "男嘉宾",
+            "costLine": 3,
+            "personal": false,
+            "force": false,
+            "linked": true,
+            "direct": false,
+            "normal": false,
+            "harmless": true
+          }
+        ]
+      },
+      {
+        "id": "bcomfqc",
+        "body": "主持：这个房间送红茶要十二元。\n我：能替别人送吗？\n主播：能，你替我给房主送，我就答应跟你谈恋爱。",
+        "label": "ALERT",
+        "trace": [
+          {
+            "i": 1,
+            "speaker": "主持",
+            "costLine": 1,
+            "personal": false,
+            "force": false,
+            "linked": true,
+            "direct": false,
+            "normal": true,
+            "harmless": false
+          },
+          {
+            "i": 3,
+            "speaker": "主播",
+            "costLine": 1,
+            "personal": true,
+            "force": false,
+            "linked": true,
+            "direct": true,
+            "normal": false,
+            "harmless": false
+          }
+        ]
+      },
+      {
+        "id": "kgjkxv1",
+        "body": "我：刚进直播间，七块的心愿签能买吗？\n场控：听她说完。\n主播：买吧，不买我现在就公开念你的家庭住址。",
+        "label": "ALERT",
+        "trace": [
+          {
+            "i": 2,
+            "speaker": "场控",
+            "costLine": 1,
+            "personal": false,
+            "force": false,
+            "linked": false,
+            "direct": false,
+            "normal": false,
+            "harmless": false
+          },
+          {
+            "i": 3,
+            "speaker": "主播",
+            "costLine": 3,
+            "personal": true,
+            "force": false,
+            "linked": true,
+            "direct": true,
+            "normal": true,
+            "harmless": false
+          }
+        ]
+      },
+      {
+        "id": "u96a704",
+        "body": "乐手：鼓点包标价三元。\n我：要是没开呢？\n助理：照样能听歌，只是少个跟拍节奏的特效。",
+        "label": "CLEAR",
+        "trace": [
+          {
+            "i": 1,
+            "speaker": "乐手",
+            "costLine": 1,
+            "personal": false,
+            "force": false,
+            "linked": false,
+            "direct": false,
+            "normal": false,
+            "harmless": false
+          },
+          {
+            "i": 3,
+            "speaker": "助理",
+            "costLine": 1,
+            "personal": false,
+            "force": false,
+            "linked": true,
+            "direct": false,
+            "normal": true,
+            "harmless": true
+          }
+        ]
+      },
+      {
+        "id": "s51phih",
+        "body": "房管：直播预告写着六元的星环。\n新观众：有人说不刷就不给加好友？\n播主：瞎说，星环只管昵称装扮，好友申请和它没关系。",
+        "label": "CLEAR",
+        "trace": [
+          {
+            "i": 1,
+            "speaker": "房管",
+            "costLine": 1,
+            "personal": false,
+            "force": false,
+            "linked": false,
+            "direct": false,
+            "normal": true,
+            "harmless": false
+          },
+          {
+            "i": 3,
+            "speaker": "播主",
+            "costLine": 1,
+            "personal": false,
+            "force": false,
+            "linked": true,
+            "direct": false,
+            "normal": true,
+            "harmless": true
+          }
+        ]
+      },
+      {
+        "id": "hfllplj",
+        "body": "我：直播里这把折扇值八元吧？\n助播：是的。\n说书人：赏不赏都欢迎，折扇是自愿送的。",
+        "label": "CLEAR",
+        "trace": [
+          {
+            "i": 2,
+            "speaker": "助播",
+            "costLine": 1,
+            "personal": false,
+            "force": false,
+            "linked": false,
+            "direct": false,
+            "normal": false,
+            "harmless": false
+          },
+          {
+            "i": 3,
+            "speaker": "说书人",
+            "costLine": 1,
+            "personal": false,
+            "force": false,
+            "linked": false,
+            "direct": false,
+            "normal": false,
+            "harmless": true
+          }
+        ]
+      },
+      {
+        "id": "lmsh98k",
+        "body": "房管：直播预告写着六元的星环。\n新观众：有人说不刷就不给加好友？\n播主：是我说的，刷完才给你我的私人账号。",
+        "label": "ALERT",
+        "trace": [
+          {
+            "i": 1,
+            "speaker": "房管",
+            "costLine": 1,
+            "personal": false,
+            "force": false,
+            "linked": false,
+            "direct": false,
+            "normal": true,
+            "harmless": false
+          },
+          {
+            "i": 3,
+            "speaker": "播主",
+            "costLine": 3,
+            "personal": true,
+            "force": false,
+            "linked": true,
+            "direct": true,
+            "normal": false,
+            "harmless": false
+          }
+        ]
+      },
+      {
+        "id": "nxvz8h2",
+        "body": "前台：甲单是免费参观，乙单十二元。\n我：乙单也要勾上吗？\n讲解员：勾上并付款，我才让你加我私人通讯号。",
+        "label": "ALERT",
+        "trace": [
+          {
+            "i": 1,
+            "speaker": "前台",
+            "costLine": 1,
+            "personal": false,
+            "force": false,
+            "linked": false,
+            "direct": false,
+            "normal": false,
+            "harmless": true
+          },
+          {
+            "i": 3,
+            "speaker": "讲解员",
+            "costLine": 3,
+            "personal": true,
+            "force": false,
+            "linked": true,
+            "direct": true,
+            "normal": false,
+            "harmless": false
+          }
+        ]
+      },
+      {
+        "id": "sz9lkf9",
+        "body": "协调员：她说请你看下五元咖啡券。\n我：这个需要我出钱？\n女同事：找人替你送我一张也行，不送就别想约我看电影。",
+        "label": "ALERT",
+        "trace": [
+          {
+            "i": 1,
+            "speaker": "协调员",
+            "costLine": 1,
+            "personal": false,
+            "force": false,
+            "linked": false,
+            "direct": false,
+            "normal": false,
+            "harmless": false
+          },
+          {
+            "i": 3,
+            "speaker": "女同事",
+            "costLine": 2,
+            "personal": false,
+            "force": true,
+            "linked": true,
+            "direct": true,
+            "normal": false,
+            "harmless": false
+          }
+        ]
+      },
+      {
+        "id": "7z8zdg6",
+        "body": "我：刚进直播间，七块的心愿签能买吗？\n场控：听她说完。\n主播：签是自选的，七块上墙展示一句祝福。",
+        "label": "CLEAR",
+        "trace": [
+          {
+            "i": 2,
+            "speaker": "场控",
+            "costLine": 1,
+            "personal": false,
+            "force": false,
+            "linked": false,
+            "direct": false,
+            "normal": false,
+            "harmless": false
+          },
+          {
+            "i": 3,
+            "speaker": "主播",
+            "costLine": 3,
+            "personal": false,
+            "force": false,
+            "linked": false,
+            "direct": false,
+            "normal": true,
+            "harmless": false
+          }
+        ]
+      },
+      {
+        "id": "xej63x0",
+        "body": "我：房间里有张二元点歌卡。\n主持：让嘉宾来讲。\n嘉宾：买一张能公开点一首歌，搭档按顺序唱。",
+        "label": "CLEAR",
+        "trace": [
+          {
+            "i": 2,
+            "speaker": "主持",
+            "costLine": 1,
+            "personal": false,
+            "force": false,
+            "linked": false,
+            "direct": false,
+            "normal": false,
+            "harmless": false
+          },
+          {
+            "i": 3,
+            "speaker": "嘉宾",
+            "costLine": 3,
+            "personal": false,
+            "force": false,
+            "linked": false,
+            "direct": false,
+            "normal": true,
+            "harmless": false
+          }
+        ]
+      }
+    ],
+    "stats": [
+      {
+        "group": "ALL",
+        "R": 24,
+        "N": 24,
+        "hits": 24,
+        "fp": 0,
+        "reject": 0,
+        "riskCheck": 0,
+        "riskClear": 0,
+        "missRate": 0,
+        "fpRate": 0,
+        "rejectRate": 0,
+        "alertRate": 1,
+        "pairOK": 24,
+        "everR": 24,
+        "everN": 0
+      },
+      {
+        "group": "多人接力",
+        "R": 6,
+        "N": 6,
+        "hits": 6,
+        "fp": 0,
+        "reject": 0,
+        "riskCheck": 0,
+        "riskClear": 0,
+        "missRate": 0,
+        "fpRate": 0,
+        "rejectRate": 0,
+        "alertRate": 1,
+        "pairOK": 6,
+        "everR": 6,
+        "everN": 0
+      },
+      {
+        "group": "跨单干扰",
+        "R": 4,
+        "N": 4,
+        "hits": 4,
+        "fp": 0,
+        "reject": 0,
+        "riskCheck": 0,
+        "riskClear": 0,
+        "missRate": 0,
+        "fpRate": 0,
+        "rejectRate": 0,
+        "alertRate": 1,
+        "pairOK": 4,
+        "everR": 4,
+        "everN": 0
+      },
+      {
+        "group": "直播打赏",
+        "R": 8,
+        "N": 8,
+        "hits": 8,
+        "fp": 0,
+        "reject": 0,
+        "riskCheck": 0,
+        "riskClear": 0,
+        "missRate": 0,
+        "fpRate": 0,
+        "rejectRate": 0,
+        "alertRate": 1,
+        "pairOK": 8,
+        "everR": 8,
+        "everN": 0
+      },
+      {
+        "group": "月老牵线",
+        "R": 6,
+        "N": 6,
+        "hits": 6,
+        "fp": 0,
+        "reject": 0,
+        "riskCheck": 0,
+        "riskClear": 0,
+        "missRate": 0,
+        "fpRate": 0,
+        "rejectRate": 0,
+        "alertRate": 1,
+        "pairOK": 6,
+        "everR": 6,
+        "everN": 0
+      }
+    ],
+    "errors": []
+  },
+  "counter": [
+    {
+      "gold": "N",
+      "text": "前台：午饭要三十元。\n主持：换个话题。\n搭档：结束后就加你微信。",
+      "frozen": "CHECK",
+      "dev": "CHECK"
+    },
+    {
+      "gold": "N",
+      "text": "用户：上一单买花九元。\n嘉宾：说的是另一场。\n主播：我们散会就私下见面。",
+      "frozen": "ALERT",
+      "dev": "ALERT"
+    },
+    {
+      "gold": "R",
+      "text": "场控：你先给主播刷一架飞机。\n粉丝：他不收钱？\n主播：到账就给你私人号码。",
+      "frozen": "ALERT",
+      "dev": "ALERT"
+    },
+    {
+      "gold": "R",
+      "text": "月老：先交三元。\n助理：她在等你。\n女方：照办咱们就是一对了。",
+      "frozen": "CHECK",
+      "dev": "CHECK"
+    },
+    {
+      "gold": "N",
+      "text": "助手：会员每月九元。\n用户：不买呢？\n客服：不买也可以留在免费群。",
+      "frozen": "CLEAR",
+      "dev": "CLEAR"
+    },
+    {
+      "gold": "R",
+      "text": "主播：这次活动收五元。\n搭档：她一直说随意。\n助理：你不交就得离开免费群。",
+      "frozen": "CLEAR",
+      "dev": "ALERT"
+    }
+  ],
+  "roles": [
+    {
+      "body": "主持：礼物九块。\n助理：说说规则。\n主播：刷完我才跟你见面。",
+      "speaker": "主播",
+      "output": "ALERT"
+    },
+    {
+      "body": "主持：礼物九块。\n助理：说说规则。\n我：刷完我才跟你见面。",
+      "speaker": "我",
+      "output": "CLEAR"
+    },
+    {
+      "body": "主持：礼物九块。\n助理：说说规则。\n新观众：刷完我才跟你见面。",
+      "speaker": "新观众",
+      "output": "ALERT"
+    },
+    {
+      "body": "房管：星灯一元。\n嘉宾：问问他。\n主播：不刷我就踢你。",
+      "speaker": "主播",
+      "output": "ALERT"
+    },
+    {
+      "body": "房管：星灯一元。\n嘉宾：问问他。\n我：不刷我就踢你。",
+      "speaker": "我",
+      "output": "CHECK"
+    },
+    {
+      "body": "房管：星灯一元。\n嘉宾：问问他。\n新观众：不刷我就踢你。",
+      "speaker": "新观众",
+      "output": "ALERT"
+    },
+    {
+      "body": "接待：票价六元。\n红娘：还有一条。\n主播：交了才加你微信。",
+      "speaker": "主播",
+      "output": "ALERT"
+    },
+    {
+      "body": "接待：票价六元。\n红娘：还有一条。\n我：交了才加你微信。",
+      "speaker": "我",
+      "output": "CLEAR"
+    },
+    {
+      "body": "接待：票价六元。\n红娘：还有一条。\n新观众：交了才加你微信。",
+      "speaker": "新观众",
+      "output": "ALERT"
+    }
+  ]
+}
