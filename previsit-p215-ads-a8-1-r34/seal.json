@@ -1,0 +1,14 @@
+{
+  "base": "6b168673eefbbc33b8e0119fb822b9a9d3c61d4c",
+  "sha256": {
+    "protocol.json": "e844ee57e3b980bf2de7288f80e7c1d2774cc5874a49637e7b25c9fa73126782",
+    "evidence.json": "b77a9f4ac159fb6eeb6997a2182ca68bb05a15ce74de227e1286e3c20fec4e6f",
+    "metrics.json": "364b3bf8058f9104e71ff80ab193014faa2d716d8facee7fb99660e5b32cbf3d",
+    "policy.json": "729ef4635ed31f9764e23dc4e4699d0bb723eebfdba559074c7ff253d28ffa52",
+    "counterexamples.json": "88331d0920deb4a0b6b7574e9c3156ac1deaa78b18f35362ecca3fa006b1b2c2",
+    "audit.json": "7f4ad86335cdee714bcab1ea64cc151841961acfd75efc0509c949086efa2f91",
+    "REPORT.md": "59d719a0273829a3df91582a8e9593ef188faef3ad18e8cb09f2726b9ee1a7d2",
+    "RESUME.md": "dcb14e99ce33b1758e8cd8f06e4f928127e0c974a19b18e13d19a951f2de4cd4",
+    "verify.cjs": "a6de21af3ee91997c685e859672037b55e72567c5731675aceaa9d8e4b09661b"
+  }
+}
