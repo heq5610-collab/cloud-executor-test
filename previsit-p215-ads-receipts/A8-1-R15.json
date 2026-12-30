@@ -1,0 +1,96 @@
+{
+  "branch": "research/previsit-p215-ads-a8-1-r15-bce1bd86-20261230",
+  "head": "fead3345a5af6c792ed4bce123b6d1ce1a8d7ad6",
+  "parent": "4ac8bd4f36ac3f96e5da7ffce53a2ae27c59059a",
+  "base": "bce1bd862b2af30b75f78050659d9e6095a1910d",
+  "files": 25,
+  "hashed": 24,
+  "sealSHA256": "f3b3816959174155e59653de64527c928a06b5358a05f9d9b2990b5f8172ddb1",
+  "ahead": 7,
+  "behind": 0,
+  "status": "PARTIAL_SEALED",
+  "log": [
+    {
+      "stage": "01-protocol",
+      "sha": "a418c762d81d16050048dbbd9287fb36cd1ae1cb",
+      "branch": "research/previsit-p215-ads-a8-1-r15-bce1bd86-20261230-01-protocol",
+      "parent": "bce1bd862b2af30b75f78050659d9e6095a1910d",
+      "files": [
+        "protocol.json"
+      ]
+    },
+    {
+      "stage": "02-commitment",
+      "sha": "7affcd392f4349f724b5f2a57c90ce4f327a5b89",
+      "branch": "research/previsit-p215-ads-a8-1-r15-bce1bd86-20261230-02-commitment",
+      "parent": "a418c762d81d16050048dbbd9287fb36cd1ae1cb",
+      "files": [
+        "commitment.json"
+      ]
+    },
+    {
+      "stage": "03-code",
+      "sha": "d2e6f4a842cdde3fa66a63feb1cbf8ed2d2b7c21",
+      "branch": "research/previsit-p215-ads-a8-1-r15-bce1bd86-20261230-03-code",
+      "parent": "7affcd392f4349f724b5f2a57c90ce4f327a5b89",
+      "files": [
+        "predict.cjs",
+        "score.cjs",
+        "model.cjs",
+        "run.cjs"
+      ]
+    },
+    {
+      "stage": "04-input",
+      "sha": "139a03c3d340977aabc24e31c9c41abd823b4a51",
+      "branch": "research/previsit-p215-ads-a8-1-r15-input-bce1bd86-20261230",
+      "parent": "d2e6f4a842cdde3fa66a63feb1cbf8ed2d2b7c21",
+      "files": [
+        "questions.json"
+      ]
+    },
+    {
+      "stage": "05-predictions",
+      "sha": "ec6ba4f9458d41342773a7d7d4dfde52fbdfbcf1",
+      "branch": "research/previsit-p215-ads-a8-1-r15-bce1bd86-20261230-05-predictions",
+      "parent": "139a03c3d340977aabc24e31c9c41abd823b4a51",
+      "files": [
+        "predictions.json"
+      ]
+    },
+    {
+      "stage": "06-reveal",
+      "sha": "4ac8bd4f36ac3f96e5da7ffce53a2ae27c59059a",
+      "branch": "research/previsit-p215-ads-a8-1-r15-key-bce1bd86-20261230",
+      "parent": "ec6ba4f9458d41342773a7d7d4dfde52fbdfbcf1",
+      "files": [
+        "reveal.json"
+      ]
+    },
+    {
+      "stage": "final",
+      "sha": "fead3345a5af6c792ed4bce123b6d1ce1a8d7ad6",
+      "branch": "research/previsit-p215-ads-a8-1-r15-bce1bd86-20261230",
+      "parent": "4ac8bd4f36ac3f96e5da7ffce53a2ae27c59059a",
+      "files": [
+        "metrics.json",
+        "chain.json",
+        "audit.json",
+        "errors.json",
+        "devA.cjs",
+        "devB.cjs",
+        "devC.cjs",
+        "regressionA.json",
+        "regressionB.json",
+        "regressionC.json",
+        "counterexamples.json",
+        "evidence.json",
+        "CORRECTIONS.md",
+        "REPORT.md",
+        "RESUME.md",
+        "seal.json"
+      ]
+    }
+  ],
+  "independent": "ID-joined blind recount, temporal review. 25/25 fixed reads, SHA256 24/24 + external manifest digest. NO_GO."
+}
