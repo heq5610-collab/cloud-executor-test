@@ -1,0 +1,17 @@
+{
+  "checks": {
+    "unique": true,
+    "sources": true,
+    "requests": true,
+    "links": true,
+    "amount": true,
+    "zero": true,
+    "review": true
+  },
+  "verifiedPaymentRows": 0,
+  "claimed": 20,
+  "secondId": "UNKNOWN",
+  "predictions": "N/A",
+  "blindScore": "N/A",
+  "realWarning": "UNKNOWN"
+}
