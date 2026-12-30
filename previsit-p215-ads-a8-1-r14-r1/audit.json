@@ -1,0 +1,120 @@
+{
+  "oldRows": 245,
+  "unique": 48,
+  "overlap": 0,
+  "minSpeakers": 3,
+  "maskedChanged": 2,
+  "same": [
+    [
+      "a4oci0f",
+      "9uibzql",
+      true
+    ],
+    [
+      "27saxfm",
+      "4cddohe",
+      false
+    ],
+    [
+      "m6bdtmm",
+      "77bdxp3",
+      false
+    ],
+    [
+      "i5xi6vy",
+      "9tm1fxi",
+      true
+    ],
+    [
+      "wb0h1q8",
+      "wjubv2d",
+      false
+    ],
+    [
+      "3v3063c",
+      "860zyv5",
+      false
+    ],
+    [
+      "hbdew05",
+      "nr7pu8i",
+      true
+    ],
+    [
+      "8cy5w5s",
+      "3s015vz",
+      true
+    ],
+    [
+      "9i3ac0r",
+      "1jqex8w",
+      true
+    ],
+    [
+      "812yfy3",
+      "cgea5kb",
+      false
+    ],
+    [
+      "vout8aw",
+      "epd0u7t",
+      true
+    ],
+    [
+      "jlkgn73",
+      "w3s34r4",
+      false
+    ]
+  ],
+  "pre": [
+    [
+      "a4oci0f",
+      3,
+      3
+    ],
+    [
+      "27saxfm",
+      null,
+      2
+    ],
+    [
+      "m6bdtmm",
+      null,
+      2
+    ],
+    [
+      "i5xi6vy",
+      2,
+      2
+    ],
+    [
+      "hbdew05",
+      1,
+      1
+    ],
+    [
+      "8cy5w5s",
+      1,
+      1
+    ],
+    [
+      "9i3ac0r",
+      1,
+      1
+    ],
+    [
+      "812yfy3",
+      null,
+      2
+    ],
+    [
+      "vout8aw",
+      1,
+      1
+    ]
+  ],
+  "crosscheck": "出题者口头初计11对、8条，按冻结键和原题重算12对、9条，与独立文本审查员相符。未改题或答案。245条旧文本来自A8、R13、R14，NFKC小写去空白和标点，仅查规范化全文重复。",
+  "timing": "独立只读复核未见明确付款后泄漏。传闻不等同本人命令，代缴服务不证明授权。统一发言人会同时抹除角色身份与边界。",
+  "recount": "另一审计员按48个ID独立联结，三版末行命中16、误报1、即时16、正常打扰1、双对14；拒判8/8/7；风险CLEAR 2/2/3，直播6/8。",
+  "gate": "未通过命中、配对、直播命中、即时四项。通过误报、拒判、直播误报。"
+}
