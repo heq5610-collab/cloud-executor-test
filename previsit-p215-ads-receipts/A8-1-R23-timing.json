@@ -1,0 +1,45 @@
+{
+  "head": "e90f66103022d0521bb02cd63b1905e1c1c7c250",
+  "branch": "research/previsit-p215-ads-a8-1-r23-timing-b322349a-20261230",
+  "base": "b322349a18d65c8e74f91c58e7b7008305d8ae0a",
+  "files": 17,
+  "hashed": 16,
+  "sealSHA256": "ebb06ce402666902c015e541f34a456d6db3fb06e31b6295bb9b6b19e7b64584",
+  "chain": [
+    {
+      "tag": "01-protocol",
+      "sha": "5545e2f4323c866cdc8a3a940915905a2f1c93ef",
+      "parent_sha": "b322349a18d65c8e74f91c58e7b7008305d8ae0a"
+    },
+    {
+      "tag": "02-commit",
+      "sha": "a0e55b2d7dcc004f9577012d59d3a6a46f8b02f9",
+      "parent_sha": "5545e2f4323c866cdc8a3a940915905a2f1c93ef"
+    },
+    {
+      "tag": "03-code",
+      "sha": "1209252ba0f4175608cb4bc14c30edc6f63f1d3f",
+      "parent_sha": "a0e55b2d7dcc004f9577012d59d3a6a46f8b02f9"
+    },
+    {
+      "tag": "input.json",
+      "sha": "5d26002060ed58adf05df6aaf40be48b8e3c1be8",
+      "parent_sha": "1209252ba0f4175608cb4bc14c30edc6f63f1d3f"
+    },
+    {
+      "tag": "05-predict",
+      "sha": "9e38208eef501be2eafce96b056eb88342a592c8",
+      "parent_sha": "5d26002060ed58adf05df6aaf40be48b8e3c1be8"
+    },
+    {
+      "tag": "key.json",
+      "sha": "37d5714b83e1910363d68877276d180dc58114f5",
+      "parent_sha": "9e38208eef501be2eafce96b056eb88342a592c8"
+    },
+    {
+      "tag": "seal",
+      "sha": "e90f66103022d0521bb02cd63b1905e1c1c7c250",
+      "parent_sha": "37d5714b83e1910363d68877276d180dc58114f5"
+    }
+  ]
+}
