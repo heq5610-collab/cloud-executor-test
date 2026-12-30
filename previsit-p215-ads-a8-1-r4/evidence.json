@@ -1,0 +1,79 @@
+{
+  "package": "com.shihao.sweet",
+  "sources": [
+    [
+      "小米历史索引",
+      "https://app.mi.com/details?id=com.shihao.sweet",
+      "1620019",
+      "2026-09-22",
+      "2.9.5",
+      "源飞网络科技（广州）有限公司"
+    ],
+    [
+      "小米详情",
+      "https://app.mi.com/details?id=com.shihao.sweet",
+      "1620019",
+      "2026-12-29",
+      "3.0.2",
+      "源飞网络科技（广州）有限公司"
+    ],
+    [
+      "应用宝详情",
+      "https://sj.qq.com/appdetail/com.shihao.sweet",
+      "苏ICP备2026018280号-3A",
+      "2026-12-04",
+      "3.0.2",
+      "宿迁泽迈科技有限公司"
+    ]
+  ],
+  "policy": [
+    "https://developer.honor.com/doc/guides/101270",
+    "https://dev.mi.com/xiaomihyperos/documentation/detail?pId=1076",
+    "https://dev.mi.com/xiaomihyperos/documentation/detail?pId=1983"
+  ],
+  "unverifiedThirdParty": [
+    [
+      "https://www.downxia.com/downinfo/488982.html",
+      "2.9.0",
+      "粤ICP备2025504101号5A"
+    ],
+    [
+      "https://www.962.net/azsoft/639559.html",
+      "2.9.1",
+      "粤ICP备2025504101号-5A"
+    ],
+    [
+      "https://www.hncj.com/sjrj/156586.html",
+      "2.9.8",
+      "湘ICP备2022021055号-4A"
+    ]
+  ],
+  "exclude": "第三方下载站仅搜索摘要。互有冲突，不认定历史备案、转让或经营主体。",
+  "companies": [
+    {
+      "name": "宿迁创盛网络科技有限公司",
+      "shareholders": "UNKNOWN",
+      "changes": "UNKNOWN",
+      "control": "UNKNOWN"
+    },
+    {
+      "name": "宿迁泽迈科技有限公司",
+      "shareholders": "UNKNOWN",
+      "changes": "UNKNOWN",
+      "control": "UNKNOWN"
+    },
+    {
+      "name": "源飞网络科技（广州）有限公司",
+      "shareholders": "UNKNOWN",
+      "changes": "UNKNOWN",
+      "control": "UNKNOWN"
+    }
+  ],
+  "blackcat": [
+    "https://tousu.sina.com.cn/complaint/view/17398877190?sld=f1f6043e96fe2354bd967c435869c3c5",
+    "https://tousu.sina.com.cn/complaint/view/17395002240?sld=0fb49f5c87946daeb0e95a5d5fd0a2a2",
+    "https://tousu.sina.com.cn/complaint/view/17403824034",
+    "https://tousu.sina.cn/complaint/view/17403824034/",
+    "https://tousu.sina.com.cn/company/view/?couid=7891254225"
+  ]
+}
