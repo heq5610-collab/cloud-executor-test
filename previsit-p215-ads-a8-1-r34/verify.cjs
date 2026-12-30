@@ -1,0 +1,5 @@
+const read=f=>require('fs').readFileSync(require('path').join(__dirname,f),'utf8'),assert=require('assert').strict;
+for(const [f,h] of Object.entries(JSON.parse(read('seal.json')).sha256))assert.equal(require('crypto').createHash('sha256').update(read(f)).digest('hex'),h);
+const calc=e=>({markets:e.markets.length,detail:e.markets.filter(x=>x.url).length,unverified:e.markets.filter(x=>!x.url).map(x=>x.market),visible:e.reviews.length,notRead:e.reviewCount-e.reviews.length,uniqueDates:new Set(e.reviews.map(x=>x[0])).size,manual:e.reviews.reduce((o,[,k])=>(o[k]=(o[k]||0)+1,o),{}),earliest:e.reviews.map(x=>x[0]).sort()[0],complaintLeads:e.sources.length,postReportDelivery:null,actualDownload:null});
+assert.deepEqual(calc(JSON.parse(read('evidence.json'))),JSON.parse(read('metrics.json')));
+console.log('OK');
