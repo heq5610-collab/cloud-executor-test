@@ -1,0 +1,2 @@
+const models=['../previsit-p215-ads-a8-1-r23/dev.cjs','../previsit-p215-ads-a8-1-r23/post.cjs','./trial.cjs'].map(k=>require(k))
+module.exports=q=>models.map(fn=>q.map(({id,lines})=>{const trace=lines.map((_,i)=>fn({id,lines:lines.slice(0,i+1)}));return {id,...trace.at(-1),first:trace.findIndex(a=>a.w)+1,trace}}))
