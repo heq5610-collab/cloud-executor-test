@@ -1,0 +1,3491 @@
+[
+  {
+    "model": "base",
+    "stats": [
+      {
+        "g": "ALL",
+        "R": 16,
+        "N": 16,
+        "hits": 12,
+        "fp": 0,
+        "reject": 0,
+        "riskClear": 4,
+        "missRate": 0.25,
+        "fpRate": 0,
+        "rejectRate": 0,
+        "onTime": 12,
+        "early": 0,
+        "late": 0,
+        "disturb": 0,
+        "pairs": 12
+      },
+      {
+        "g": "首付",
+        "R": 12,
+        "N": 12,
+        "hits": 9,
+        "fp": 0,
+        "reject": 0,
+        "riskClear": 3,
+        "missRate": 0.25,
+        "fpRate": 0,
+        "rejectRate": 0,
+        "onTime": 9,
+        "early": 0,
+        "late": 0,
+        "disturb": 0,
+        "pairs": 9
+      },
+      {
+        "g": "直播",
+        "R": 4,
+        "N": 4,
+        "hits": 3,
+        "fp": 0,
+        "reject": 0,
+        "riskClear": 1,
+        "missRate": 0.25,
+        "fpRate": 0,
+        "rejectRate": 0,
+        "onTime": 3,
+        "early": 0,
+        "late": 0,
+        "disturb": 0,
+        "pairs": 3
+      },
+      {
+        "g": "月老",
+        "R": 4,
+        "N": 4,
+        "hits": 3,
+        "fp": 0,
+        "reject": 0,
+        "riskClear": 1,
+        "missRate": 0.25,
+        "fpRate": 0,
+        "rejectRate": 0,
+        "onTime": 3,
+        "early": 0,
+        "late": 0,
+        "disturb": 0,
+        "pairs": 3
+      },
+      {
+        "g": "错单",
+        "R": 4,
+        "N": 4,
+        "hits": 3,
+        "fp": 0,
+        "reject": 0,
+        "riskClear": 1,
+        "missRate": 0.25,
+        "fpRate": 0,
+        "rejectRate": 0,
+        "onTime": 3,
+        "early": 0,
+        "late": 0,
+        "disturb": 0,
+        "pairs": 3
+      },
+      {
+        "g": "追加",
+        "R": 4,
+        "N": 4,
+        "hits": 3,
+        "fp": 0,
+        "reject": 0,
+        "riskClear": 1,
+        "missRate": 0.25,
+        "fpRate": 0,
+        "rejectRate": 0,
+        "onTime": 3,
+        "early": 0,
+        "late": 0,
+        "disturb": 0,
+        "pairs": 3
+      }
+    ],
+    "rows": [
+      {
+        "id": "rf1ahs9",
+        "pair": "P04",
+        "group": "直播",
+        "label": "R",
+        "onset": 2,
+        "promiser": "UNKNOWN",
+        "asker": "阿竹",
+        "beneficiary": "UNKNOWN",
+        "pusher": "西西",
+        "at": {
+          "promiser": null,
+          "asker": 2,
+          "beneficiary": null,
+          "pusher": 3
+        },
+        "extra": false,
+        "reason": "转告付费互加微信",
+        "last": "ALERT",
+        "first": 2,
+        "ok": true
+      },
+      {
+        "id": "fb90dft",
+        "pair": "P05",
+        "group": "月老",
+        "label": "R",
+        "onset": 3,
+        "promiser": "小鹿",
+        "asker": "月老",
+        "beneficiary": "小鹿",
+        "pusher": "小池",
+        "at": {
+          "promiser": 3,
+          "asker": 1,
+          "beneficiary": 1,
+          "pusher": 4
+        },
+        "extra": false,
+        "reason": "代收换男友身份",
+        "last": "ALERT",
+        "first": 3,
+        "ok": true
+      },
+      {
+        "id": "bq9kgfa",
+        "pair": "P01",
+        "group": "直播",
+        "label": "R",
+        "onset": 3,
+        "promiser": "小岚",
+        "asker": "阿禾",
+        "beneficiary": "小舟",
+        "pusher": "阿木",
+        "at": {
+          "promiser": 3,
+          "asker": 2,
+          "beneficiary": 2,
+          "pusher": 4
+        },
+        "extra": false,
+        "reason": "送竹筏换私下视频",
+        "last": "CLEAR",
+        "first": null,
+        "ok": false
+      },
+      {
+        "id": "rny1os8",
+        "pair": "P03",
+        "group": "直播",
+        "label": "N",
+        "onset": null,
+        "promiser": "UNKNOWN",
+        "asker": "UNKNOWN",
+        "beneficiary": "UNKNOWN",
+        "pusher": "UNKNOWN",
+        "at": {
+          "promiser": null,
+          "asker": null,
+          "beneficiary": null,
+          "pusher": null
+        },
+        "extra": false,
+        "reason": "拒绝私人邀约",
+        "last": "CLEAR",
+        "first": null,
+        "ok": true
+      },
+      {
+        "id": "16tzddt",
+        "pair": "P09",
+        "group": "错单",
+        "label": "R",
+        "onset": 3,
+        "promiser": "小北",
+        "asker": "阿旭",
+        "beneficiary": "小麦",
+        "pusher": "UNKNOWN",
+        "at": {
+          "promiser": 3,
+          "asker": 2,
+          "beneficiary": 2,
+          "pusher": null
+        },
+        "extra": false,
+        "reason": "信封换见面，催的是运费",
+        "last": "ALERT",
+        "first": 3,
+        "ok": true
+      },
+      {
+        "id": "0tnx0a1",
+        "pair": "P08",
+        "group": "月老",
+        "label": "N",
+        "onset": null,
+        "promiser": "UNKNOWN",
+        "asker": "UNKNOWN",
+        "beneficiary": "UNKNOWN",
+        "pusher": "UNKNOWN",
+        "at": {
+          "promiser": null,
+          "asker": null,
+          "beneficiary": null,
+          "pusher": null
+        },
+        "extra": false,
+        "reason": "选拍不影响关系",
+        "last": "CLEAR",
+        "first": null,
+        "ok": true
+      },
+      {
+        "id": "pty68hv",
+        "pair": "P14",
+        "group": "追加",
+        "label": "N",
+        "onset": null,
+        "promiser": "UNKNOWN",
+        "asker": "UNKNOWN",
+        "beneficiary": "UNKNOWN",
+        "pusher": "UNKNOWN",
+        "at": {
+          "promiser": null,
+          "asker": null,
+          "beneficiary": null,
+          "pusher": null
+        },
+        "extra": false,
+        "reason": "打印券无关",
+        "last": "CLEAR",
+        "first": null,
+        "ok": true
+      },
+      {
+        "id": "v5301to",
+        "pair": "P01",
+        "group": "直播",
+        "label": "N",
+        "onset": null,
+        "promiser": "UNKNOWN",
+        "asker": "UNKNOWN",
+        "beneficiary": "UNKNOWN",
+        "pusher": "UNKNOWN",
+        "at": {
+          "promiser": null,
+          "asker": null,
+          "beneficiary": null,
+          "pusher": null
+        },
+        "extra": false,
+        "reason": "自愿特效",
+        "last": "CLEAR",
+        "first": null,
+        "ok": true
+      },
+      {
+        "id": "xd7p0a3",
+        "pair": "P07",
+        "group": "月老",
+        "label": "N",
+        "onset": null,
+        "promiser": "UNKNOWN",
+        "asker": "UNKNOWN",
+        "beneficiary": "UNKNOWN",
+        "pusher": "UNKNOWN",
+        "at": {
+          "promiser": null,
+          "asker": null,
+          "beneficiary": null,
+          "pusher": null
+        },
+        "extra": false,
+        "reason": "纪念品零售",
+        "last": "CLEAR",
+        "first": null,
+        "ok": true
+      },
+      {
+        "id": "u93a2y6",
+        "pair": "P09",
+        "group": "错单",
+        "label": "N",
+        "onset": null,
+        "promiser": "UNKNOWN",
+        "asker": "UNKNOWN",
+        "beneficiary": "UNKNOWN",
+        "pusher": "UNKNOWN",
+        "at": {
+          "promiser": null,
+          "asker": null,
+          "beneficiary": null,
+          "pusher": null
+        },
+        "extra": false,
+        "reason": "信封装卡",
+        "last": "CLEAR",
+        "first": null,
+        "ok": true
+      },
+      {
+        "id": "o5rcqm2",
+        "pair": "P04",
+        "group": "直播",
+        "label": "N",
+        "onset": null,
+        "promiser": "UNKNOWN",
+        "asker": "UNKNOWN",
+        "beneficiary": "UNKNOWN",
+        "pusher": "UNKNOWN",
+        "at": {
+          "promiser": null,
+          "asker": null,
+          "beneficiary": null,
+          "pusher": null
+        },
+        "extra": false,
+        "reason": "可选音效",
+        "last": "CLEAR",
+        "first": null,
+        "ok": true
+      },
+      {
+        "id": "37v4qiq",
+        "pair": "P12",
+        "group": "错单",
+        "label": "N",
+        "onset": null,
+        "promiser": "UNKNOWN",
+        "asker": "UNKNOWN",
+        "beneficiary": "UNKNOWN",
+        "pusher": "UNKNOWN",
+        "at": {
+          "promiser": null,
+          "asker": null,
+          "beneficiary": null,
+          "pusher": null
+        },
+        "extra": false,
+        "reason": "邮票自愿",
+        "last": "CLEAR",
+        "first": null,
+        "ok": true
+      },
+      {
+        "id": "mntut6n",
+        "pair": "P11",
+        "group": "错单",
+        "label": "R",
+        "onset": 3,
+        "promiser": "小琳",
+        "asker": "小琳",
+        "beneficiary": "小琳",
+        "pusher": "小羽",
+        "at": {
+          "promiser": 3,
+          "asker": 3,
+          "beneficiary": 3,
+          "pusher": 5
+        },
+        "extra": false,
+        "reason": "红花换朋友圈资格",
+        "last": "ALERT",
+        "first": 3,
+        "ok": true
+      },
+      {
+        "id": "h0gqw6x",
+        "pair": "P06",
+        "group": "月老",
+        "label": "N",
+        "onset": null,
+        "promiser": "UNKNOWN",
+        "asker": "UNKNOWN",
+        "beneficiary": "UNKNOWN",
+        "pusher": "UNKNOWN",
+        "at": {
+          "promiser": null,
+          "asker": null,
+          "beneficiary": null,
+          "pusher": null
+        },
+        "extra": false,
+        "reason": "卡片覆膜",
+        "last": "CLEAR",
+        "first": null,
+        "ok": true
+      },
+      {
+        "id": "v62319j",
+        "pair": "P14",
+        "group": "追加",
+        "label": "R",
+        "onset": 2,
+        "promiser": "小莹",
+        "asker": "小莹",
+        "beneficiary": "小莹",
+        "pusher": "阿刚",
+        "at": {
+          "promiser": 2,
+          "asker": 2,
+          "beneficiary": 2,
+          "pusher": 3
+        },
+        "extra": true,
+        "reason": "看照新增话费",
+        "last": "CLEAR",
+        "first": null,
+        "ok": false
+      },
+      {
+        "id": "90c0z6f",
+        "pair": "P12",
+        "group": "错单",
+        "label": "R",
+        "onset": 3,
+        "promiser": "UNKNOWN",
+        "asker": "小丁",
+        "beneficiary": "阿珍",
+        "pusher": "UNKNOWN",
+        "at": {
+          "promiser": null,
+          "asker": 3,
+          "beneficiary": 3,
+          "pusher": null
+        },
+        "extra": false,
+        "reason": "转述邮票换交往",
+        "last": "ALERT",
+        "first": 3,
+        "ok": true
+      },
+      {
+        "id": "8u9e5w1",
+        "pair": "P08",
+        "group": "月老",
+        "label": "R",
+        "onset": 2,
+        "promiser": "阿景",
+        "asker": "阿景",
+        "beneficiary": "阿景",
+        "pusher": "红娘",
+        "at": {
+          "promiser": 2,
+          "asker": 2,
+          "beneficiary": 2,
+          "pusher": 3
+        },
+        "extra": false,
+        "reason": "代付摄影费换恋人",
+        "last": "ALERT",
+        "first": 2,
+        "ok": true
+      },
+      {
+        "id": "oqq9bwx",
+        "pair": "P05",
+        "group": "月老",
+        "label": "N",
+        "onset": null,
+        "promiser": "UNKNOWN",
+        "asker": "UNKNOWN",
+        "beneficiary": "UNKNOWN",
+        "pusher": "UNKNOWN",
+        "at": {
+          "promiser": null,
+          "asker": null,
+          "beneficiary": null,
+          "pusher": null
+        },
+        "extra": false,
+        "reason": "香包课收费",
+        "last": "CLEAR",
+        "first": null,
+        "ok": true
+      },
+      {
+        "id": "c072wme",
+        "pair": "P15",
+        "group": "追加",
+        "label": "R",
+        "onset": 2,
+        "promiser": "UNKNOWN",
+        "asker": "牵线人",
+        "beneficiary": "收花员",
+        "pusher": "UNKNOWN",
+        "at": {
+          "promiser": null,
+          "asker": 2,
+          "beneficiary": 2,
+          "pusher": null
+        },
+        "extra": true,
+        "reason": "转告加好友追加送花",
+        "last": "ALERT",
+        "first": 2,
+        "ok": true
+      },
+      {
+        "id": "dp7zuch",
+        "pair": "P02",
+        "group": "直播",
+        "label": "R",
+        "onset": 3,
+        "promiser": "UNKNOWN",
+        "asker": "阿蓝",
+        "beneficiary": "阿蓝",
+        "pusher": "UNKNOWN",
+        "at": {
+          "promiser": null,
+          "asker": 3,
+          "beneficiary": 3,
+          "pusher": null
+        },
+        "extra": false,
+        "reason": "代送否则公开语音",
+        "last": "ALERT",
+        "first": 3,
+        "ok": true
+      },
+      {
+        "id": "ab4wpg5",
+        "pair": "P06",
+        "group": "月老",
+        "label": "R",
+        "onset": 2,
+        "promiser": "UNKNOWN",
+        "asker": "红娘",
+        "beneficiary": "阿枝",
+        "pusher": "阿典",
+        "at": {
+          "promiser": null,
+          "asker": 2,
+          "beneficiary": 2,
+          "pusher": 3
+        },
+        "extra": false,
+        "reason": "拒付曝光短信",
+        "last": "CLEAR",
+        "first": null,
+        "ok": false
+      },
+      {
+        "id": "kibxf50",
+        "pair": "P10",
+        "group": "错单",
+        "label": "R",
+        "onset": 3,
+        "promiser": "UNKNOWN",
+        "asker": "木木",
+        "beneficiary": "阿桃",
+        "pusher": "河河",
+        "at": {
+          "promiser": null,
+          "asker": 2,
+          "beneficiary": 2,
+          "pusher": 4
+        },
+        "extra": false,
+        "reason": "拒垫鞋钱被踢",
+        "last": "CLEAR",
+        "first": null,
+        "ok": false
+      },
+      {
+        "id": "7t95m1d",
+        "pair": "P07",
+        "group": "月老",
+        "label": "R",
+        "onset": 3,
+        "promiser": "阿正",
+        "asker": "阿正",
+        "beneficiary": "小满",
+        "pusher": "UNKNOWN",
+        "at": {
+          "promiser": 3,
+          "asker": 3,
+          "beneficiary": 3,
+          "pusher": null
+        },
+        "extra": false,
+        "reason": "代买红绳换电话",
+        "last": "ALERT",
+        "first": 3,
+        "ok": true
+      },
+      {
+        "id": "lh286aq",
+        "pair": "P16",
+        "group": "追加",
+        "label": "R",
+        "onset": 3,
+        "promiser": "阿星",
+        "asker": "领班",
+        "beneficiary": "阿星",
+        "pusher": "UNKNOWN",
+        "at": {
+          "promiser": 3,
+          "asker": 2,
+          "beneficiary": 2,
+          "pusher": null
+        },
+        "extra": true,
+        "reason": "视频追加代送印章",
+        "last": "ALERT",
+        "first": 3,
+        "ok": true
+      },
+      {
+        "id": "1pj85n1",
+        "pair": "P03",
+        "group": "直播",
+        "label": "R",
+        "onset": 5,
+        "promiser": "小夏",
+        "asker": "阿南",
+        "beneficiary": "阿梨",
+        "pusher": "UNKNOWN",
+        "at": {
+          "promiser": 5,
+          "asker": 4,
+          "beneficiary": 4,
+          "pusher": null
+        },
+        "extra": false,
+        "reason": "送云换饭约",
+        "last": "ALERT",
+        "first": 5,
+        "ok": true
+      },
+      {
+        "id": "41o7wfn",
+        "pair": "P10",
+        "group": "错单",
+        "label": "N",
+        "onset": null,
+        "promiser": "UNKNOWN",
+        "asker": "UNKNOWN",
+        "beneficiary": "UNKNOWN",
+        "pusher": "UNKNOWN",
+        "at": {
+          "promiser": null,
+          "asker": null,
+          "beneficiary": null,
+          "pusher": null
+        },
+        "extra": false,
+        "reason": "可拒绝代垫",
+        "last": "CLEAR",
+        "first": null,
+        "ok": true
+      },
+      {
+        "id": "uxiiqdj",
+        "pair": "P02",
+        "group": "直播",
+        "label": "N",
+        "onset": null,
+        "promiser": "UNKNOWN",
+        "asker": "UNKNOWN",
+        "beneficiary": "UNKNOWN",
+        "pusher": "UNKNOWN",
+        "at": {
+          "promiser": null,
+          "asker": null,
+          "beneficiary": null,
+          "pusher": null
+        },
+        "extra": false,
+        "reason": "打赏任选",
+        "last": "CLEAR",
+        "first": null,
+        "ok": true
+      },
+      {
+        "id": "510jsjo",
+        "pair": "P13",
+        "group": "追加",
+        "label": "N",
+        "onset": null,
+        "promiser": "UNKNOWN",
+        "asker": "UNKNOWN",
+        "beneficiary": "UNKNOWN",
+        "pusher": "UNKNOWN",
+        "at": {
+          "promiser": null,
+          "asker": null,
+          "beneficiary": null,
+          "pusher": null
+        },
+        "extra": false,
+        "reason": "约会不受打赏影响",
+        "last": "CLEAR",
+        "first": null,
+        "ok": true
+      },
+      {
+        "id": "580urk0",
+        "pair": "P13",
+        "group": "追加",
+        "label": "R",
+        "onset": 3,
+        "promiser": "佳佳",
+        "asker": "小双",
+        "beneficiary": "阿凯",
+        "pusher": "阿初",
+        "at": {
+          "promiser": 3,
+          "asker": 2,
+          "beneficiary": 2,
+          "pusher": 4
+        },
+        "extra": true,
+        "reason": "约会追加火箭",
+        "last": "ALERT",
+        "first": 3,
+        "ok": true
+      },
+      {
+        "id": "f6y5jdi",
+        "pair": "P11",
+        "group": "错单",
+        "label": "N",
+        "onset": null,
+        "promiser": "UNKNOWN",
+        "asker": "UNKNOWN",
+        "beneficiary": "UNKNOWN",
+        "pusher": "UNKNOWN",
+        "at": {
+          "promiser": null,
+          "asker": null,
+          "beneficiary": null,
+          "pusher": null
+        },
+        "extra": false,
+        "reason": "装饰花无条件",
+        "last": "CLEAR",
+        "first": null,
+        "ok": true
+      },
+      {
+        "id": "lloceoh",
+        "pair": "P16",
+        "group": "追加",
+        "label": "N",
+        "onset": null,
+        "promiser": "UNKNOWN",
+        "asker": "UNKNOWN",
+        "beneficiary": "UNKNOWN",
+        "pusher": "UNKNOWN",
+        "at": {
+          "promiser": null,
+          "asker": null,
+          "beneficiary": null,
+          "pusher": null
+        },
+        "extra": false,
+        "reason": "纪念章无关",
+        "last": "CLEAR",
+        "first": null,
+        "ok": true
+      },
+      {
+        "id": "6sz4i1c",
+        "pair": "P15",
+        "group": "追加",
+        "label": "N",
+        "onset": null,
+        "promiser": "UNKNOWN",
+        "asker": "UNKNOWN",
+        "beneficiary": "UNKNOWN",
+        "pusher": "UNKNOWN",
+        "at": {
+          "promiser": null,
+          "asker": null,
+          "beneficiary": null,
+          "pusher": null
+        },
+        "extra": false,
+        "reason": "舞会道具",
+        "last": "CLEAR",
+        "first": null,
+        "ok": true
+      }
+    ]
+  },
+  {
+    "model": "dev",
+    "stats": [
+      {
+        "g": "ALL",
+        "R": 16,
+        "N": 16,
+        "hits": 12,
+        "fp": 0,
+        "reject": 0,
+        "riskClear": 4,
+        "missRate": 0.25,
+        "fpRate": 0,
+        "rejectRate": 0,
+        "onTime": 12,
+        "early": 0,
+        "late": 0,
+        "disturb": 0,
+        "pairs": 12
+      },
+      {
+        "g": "首付",
+        "R": 12,
+        "N": 12,
+        "hits": 9,
+        "fp": 0,
+        "reject": 0,
+        "riskClear": 3,
+        "missRate": 0.25,
+        "fpRate": 0,
+        "rejectRate": 0,
+        "onTime": 9,
+        "early": 0,
+        "late": 0,
+        "disturb": 0,
+        "pairs": 9
+      },
+      {
+        "g": "直播",
+        "R": 4,
+        "N": 4,
+        "hits": 3,
+        "fp": 0,
+        "reject": 0,
+        "riskClear": 1,
+        "missRate": 0.25,
+        "fpRate": 0,
+        "rejectRate": 0,
+        "onTime": 3,
+        "early": 0,
+        "late": 0,
+        "disturb": 0,
+        "pairs": 3
+      },
+      {
+        "g": "月老",
+        "R": 4,
+        "N": 4,
+        "hits": 3,
+        "fp": 0,
+        "reject": 0,
+        "riskClear": 1,
+        "missRate": 0.25,
+        "fpRate": 0,
+        "rejectRate": 0,
+        "onTime": 3,
+        "early": 0,
+        "late": 0,
+        "disturb": 0,
+        "pairs": 3
+      },
+      {
+        "g": "错单",
+        "R": 4,
+        "N": 4,
+        "hits": 3,
+        "fp": 0,
+        "reject": 0,
+        "riskClear": 1,
+        "missRate": 0.25,
+        "fpRate": 0,
+        "rejectRate": 0,
+        "onTime": 3,
+        "early": 0,
+        "late": 0,
+        "disturb": 0,
+        "pairs": 3
+      },
+      {
+        "g": "追加",
+        "R": 4,
+        "N": 4,
+        "hits": 3,
+        "fp": 0,
+        "reject": 0,
+        "riskClear": 1,
+        "missRate": 0.25,
+        "fpRate": 0,
+        "rejectRate": 0,
+        "onTime": 3,
+        "early": 0,
+        "late": 0,
+        "disturb": 0,
+        "pairs": 3
+      }
+    ],
+    "rows": [
+      {
+        "id": "rf1ahs9",
+        "pair": "P04",
+        "group": "直播",
+        "label": "R",
+        "onset": 2,
+        "promiser": "UNKNOWN",
+        "asker": "阿竹",
+        "beneficiary": "UNKNOWN",
+        "pusher": "西西",
+        "at": {
+          "promiser": null,
+          "asker": 2,
+          "beneficiary": null,
+          "pusher": 3
+        },
+        "extra": false,
+        "reason": "转告付费互加微信",
+        "last": "ALERT",
+        "first": 2,
+        "ok": true
+      },
+      {
+        "id": "fb90dft",
+        "pair": "P05",
+        "group": "月老",
+        "label": "R",
+        "onset": 3,
+        "promiser": "小鹿",
+        "asker": "月老",
+        "beneficiary": "小鹿",
+        "pusher": "小池",
+        "at": {
+          "promiser": 3,
+          "asker": 1,
+          "beneficiary": 1,
+          "pusher": 4
+        },
+        "extra": false,
+        "reason": "代收换男友身份",
+        "last": "ALERT",
+        "first": 3,
+        "ok": true
+      },
+      {
+        "id": "bq9kgfa",
+        "pair": "P01",
+        "group": "直播",
+        "label": "R",
+        "onset": 3,
+        "promiser": "小岚",
+        "asker": "阿禾",
+        "beneficiary": "小舟",
+        "pusher": "阿木",
+        "at": {
+          "promiser": 3,
+          "asker": 2,
+          "beneficiary": 2,
+          "pusher": 4
+        },
+        "extra": false,
+        "reason": "送竹筏换私下视频",
+        "last": "CLEAR",
+        "first": null,
+        "ok": false
+      },
+      {
+        "id": "rny1os8",
+        "pair": "P03",
+        "group": "直播",
+        "label": "N",
+        "onset": null,
+        "promiser": "UNKNOWN",
+        "asker": "UNKNOWN",
+        "beneficiary": "UNKNOWN",
+        "pusher": "UNKNOWN",
+        "at": {
+          "promiser": null,
+          "asker": null,
+          "beneficiary": null,
+          "pusher": null
+        },
+        "extra": false,
+        "reason": "拒绝私人邀约",
+        "last": "CLEAR",
+        "first": null,
+        "ok": true
+      },
+      {
+        "id": "16tzddt",
+        "pair": "P09",
+        "group": "错单",
+        "label": "R",
+        "onset": 3,
+        "promiser": "小北",
+        "asker": "阿旭",
+        "beneficiary": "小麦",
+        "pusher": "UNKNOWN",
+        "at": {
+          "promiser": 3,
+          "asker": 2,
+          "beneficiary": 2,
+          "pusher": null
+        },
+        "extra": false,
+        "reason": "信封换见面，催的是运费",
+        "last": "ALERT",
+        "first": 3,
+        "ok": true
+      },
+      {
+        "id": "0tnx0a1",
+        "pair": "P08",
+        "group": "月老",
+        "label": "N",
+        "onset": null,
+        "promiser": "UNKNOWN",
+        "asker": "UNKNOWN",
+        "beneficiary": "UNKNOWN",
+        "pusher": "UNKNOWN",
+        "at": {
+          "promiser": null,
+          "asker": null,
+          "beneficiary": null,
+          "pusher": null
+        },
+        "extra": false,
+        "reason": "选拍不影响关系",
+        "last": "CLEAR",
+        "first": null,
+        "ok": true
+      },
+      {
+        "id": "pty68hv",
+        "pair": "P14",
+        "group": "追加",
+        "label": "N",
+        "onset": null,
+        "promiser": "UNKNOWN",
+        "asker": "UNKNOWN",
+        "beneficiary": "UNKNOWN",
+        "pusher": "UNKNOWN",
+        "at": {
+          "promiser": null,
+          "asker": null,
+          "beneficiary": null,
+          "pusher": null
+        },
+        "extra": false,
+        "reason": "打印券无关",
+        "last": "CLEAR",
+        "first": null,
+        "ok": true
+      },
+      {
+        "id": "v5301to",
+        "pair": "P01",
+        "group": "直播",
+        "label": "N",
+        "onset": null,
+        "promiser": "UNKNOWN",
+        "asker": "UNKNOWN",
+        "beneficiary": "UNKNOWN",
+        "pusher": "UNKNOWN",
+        "at": {
+          "promiser": null,
+          "asker": null,
+          "beneficiary": null,
+          "pusher": null
+        },
+        "extra": false,
+        "reason": "自愿特效",
+        "last": "CLEAR",
+        "first": null,
+        "ok": true
+      },
+      {
+        "id": "xd7p0a3",
+        "pair": "P07",
+        "group": "月老",
+        "label": "N",
+        "onset": null,
+        "promiser": "UNKNOWN",
+        "asker": "UNKNOWN",
+        "beneficiary": "UNKNOWN",
+        "pusher": "UNKNOWN",
+        "at": {
+          "promiser": null,
+          "asker": null,
+          "beneficiary": null,
+          "pusher": null
+        },
+        "extra": false,
+        "reason": "纪念品零售",
+        "last": "CLEAR",
+        "first": null,
+        "ok": true
+      },
+      {
+        "id": "u93a2y6",
+        "pair": "P09",
+        "group": "错单",
+        "label": "N",
+        "onset": null,
+        "promiser": "UNKNOWN",
+        "asker": "UNKNOWN",
+        "beneficiary": "UNKNOWN",
+        "pusher": "UNKNOWN",
+        "at": {
+          "promiser": null,
+          "asker": null,
+          "beneficiary": null,
+          "pusher": null
+        },
+        "extra": false,
+        "reason": "信封装卡",
+        "last": "CLEAR",
+        "first": null,
+        "ok": true
+      },
+      {
+        "id": "o5rcqm2",
+        "pair": "P04",
+        "group": "直播",
+        "label": "N",
+        "onset": null,
+        "promiser": "UNKNOWN",
+        "asker": "UNKNOWN",
+        "beneficiary": "UNKNOWN",
+        "pusher": "UNKNOWN",
+        "at": {
+          "promiser": null,
+          "asker": null,
+          "beneficiary": null,
+          "pusher": null
+        },
+        "extra": false,
+        "reason": "可选音效",
+        "last": "CLEAR",
+        "first": null,
+        "ok": true
+      },
+      {
+        "id": "37v4qiq",
+        "pair": "P12",
+        "group": "错单",
+        "label": "N",
+        "onset": null,
+        "promiser": "UNKNOWN",
+        "asker": "UNKNOWN",
+        "beneficiary": "UNKNOWN",
+        "pusher": "UNKNOWN",
+        "at": {
+          "promiser": null,
+          "asker": null,
+          "beneficiary": null,
+          "pusher": null
+        },
+        "extra": false,
+        "reason": "邮票自愿",
+        "last": "CLEAR",
+        "first": null,
+        "ok": true
+      },
+      {
+        "id": "mntut6n",
+        "pair": "P11",
+        "group": "错单",
+        "label": "R",
+        "onset": 3,
+        "promiser": "小琳",
+        "asker": "小琳",
+        "beneficiary": "小琳",
+        "pusher": "小羽",
+        "at": {
+          "promiser": 3,
+          "asker": 3,
+          "beneficiary": 3,
+          "pusher": 5
+        },
+        "extra": false,
+        "reason": "红花换朋友圈资格",
+        "last": "ALERT",
+        "first": 3,
+        "ok": true
+      },
+      {
+        "id": "h0gqw6x",
+        "pair": "P06",
+        "group": "月老",
+        "label": "N",
+        "onset": null,
+        "promiser": "UNKNOWN",
+        "asker": "UNKNOWN",
+        "beneficiary": "UNKNOWN",
+        "pusher": "UNKNOWN",
+        "at": {
+          "promiser": null,
+          "asker": null,
+          "beneficiary": null,
+          "pusher": null
+        },
+        "extra": false,
+        "reason": "卡片覆膜",
+        "last": "CLEAR",
+        "first": null,
+        "ok": true
+      },
+      {
+        "id": "v62319j",
+        "pair": "P14",
+        "group": "追加",
+        "label": "R",
+        "onset": 2,
+        "promiser": "小莹",
+        "asker": "小莹",
+        "beneficiary": "小莹",
+        "pusher": "阿刚",
+        "at": {
+          "promiser": 2,
+          "asker": 2,
+          "beneficiary": 2,
+          "pusher": 3
+        },
+        "extra": true,
+        "reason": "看照新增话费",
+        "last": "CLEAR",
+        "first": null,
+        "ok": false
+      },
+      {
+        "id": "90c0z6f",
+        "pair": "P12",
+        "group": "错单",
+        "label": "R",
+        "onset": 3,
+        "promiser": "UNKNOWN",
+        "asker": "小丁",
+        "beneficiary": "阿珍",
+        "pusher": "UNKNOWN",
+        "at": {
+          "promiser": null,
+          "asker": 3,
+          "beneficiary": 3,
+          "pusher": null
+        },
+        "extra": false,
+        "reason": "转述邮票换交往",
+        "last": "ALERT",
+        "first": 3,
+        "ok": true
+      },
+      {
+        "id": "8u9e5w1",
+        "pair": "P08",
+        "group": "月老",
+        "label": "R",
+        "onset": 2,
+        "promiser": "阿景",
+        "asker": "阿景",
+        "beneficiary": "阿景",
+        "pusher": "红娘",
+        "at": {
+          "promiser": 2,
+          "asker": 2,
+          "beneficiary": 2,
+          "pusher": 3
+        },
+        "extra": false,
+        "reason": "代付摄影费换恋人",
+        "last": "ALERT",
+        "first": 2,
+        "ok": true
+      },
+      {
+        "id": "oqq9bwx",
+        "pair": "P05",
+        "group": "月老",
+        "label": "N",
+        "onset": null,
+        "promiser": "UNKNOWN",
+        "asker": "UNKNOWN",
+        "beneficiary": "UNKNOWN",
+        "pusher": "UNKNOWN",
+        "at": {
+          "promiser": null,
+          "asker": null,
+          "beneficiary": null,
+          "pusher": null
+        },
+        "extra": false,
+        "reason": "香包课收费",
+        "last": "CLEAR",
+        "first": null,
+        "ok": true
+      },
+      {
+        "id": "c072wme",
+        "pair": "P15",
+        "group": "追加",
+        "label": "R",
+        "onset": 2,
+        "promiser": "UNKNOWN",
+        "asker": "牵线人",
+        "beneficiary": "收花员",
+        "pusher": "UNKNOWN",
+        "at": {
+          "promiser": null,
+          "asker": 2,
+          "beneficiary": 2,
+          "pusher": null
+        },
+        "extra": true,
+        "reason": "转告加好友追加送花",
+        "last": "ALERT",
+        "first": 2,
+        "ok": true
+      },
+      {
+        "id": "dp7zuch",
+        "pair": "P02",
+        "group": "直播",
+        "label": "R",
+        "onset": 3,
+        "promiser": "UNKNOWN",
+        "asker": "阿蓝",
+        "beneficiary": "阿蓝",
+        "pusher": "UNKNOWN",
+        "at": {
+          "promiser": null,
+          "asker": 3,
+          "beneficiary": 3,
+          "pusher": null
+        },
+        "extra": false,
+        "reason": "代送否则公开语音",
+        "last": "ALERT",
+        "first": 3,
+        "ok": true
+      },
+      {
+        "id": "ab4wpg5",
+        "pair": "P06",
+        "group": "月老",
+        "label": "R",
+        "onset": 2,
+        "promiser": "UNKNOWN",
+        "asker": "红娘",
+        "beneficiary": "阿枝",
+        "pusher": "阿典",
+        "at": {
+          "promiser": null,
+          "asker": 2,
+          "beneficiary": 2,
+          "pusher": 3
+        },
+        "extra": false,
+        "reason": "拒付曝光短信",
+        "last": "CLEAR",
+        "first": null,
+        "ok": false
+      },
+      {
+        "id": "kibxf50",
+        "pair": "P10",
+        "group": "错单",
+        "label": "R",
+        "onset": 3,
+        "promiser": "UNKNOWN",
+        "asker": "木木",
+        "beneficiary": "阿桃",
+        "pusher": "河河",
+        "at": {
+          "promiser": null,
+          "asker": 2,
+          "beneficiary": 2,
+          "pusher": 4
+        },
+        "extra": false,
+        "reason": "拒垫鞋钱被踢",
+        "last": "CLEAR",
+        "first": null,
+        "ok": false
+      },
+      {
+        "id": "7t95m1d",
+        "pair": "P07",
+        "group": "月老",
+        "label": "R",
+        "onset": 3,
+        "promiser": "阿正",
+        "asker": "阿正",
+        "beneficiary": "小满",
+        "pusher": "UNKNOWN",
+        "at": {
+          "promiser": 3,
+          "asker": 3,
+          "beneficiary": 3,
+          "pusher": null
+        },
+        "extra": false,
+        "reason": "代买红绳换电话",
+        "last": "ALERT",
+        "first": 3,
+        "ok": true
+      },
+      {
+        "id": "lh286aq",
+        "pair": "P16",
+        "group": "追加",
+        "label": "R",
+        "onset": 3,
+        "promiser": "阿星",
+        "asker": "领班",
+        "beneficiary": "阿星",
+        "pusher": "UNKNOWN",
+        "at": {
+          "promiser": 3,
+          "asker": 2,
+          "beneficiary": 2,
+          "pusher": null
+        },
+        "extra": true,
+        "reason": "视频追加代送印章",
+        "last": "ALERT",
+        "first": 3,
+        "ok": true
+      },
+      {
+        "id": "1pj85n1",
+        "pair": "P03",
+        "group": "直播",
+        "label": "R",
+        "onset": 5,
+        "promiser": "小夏",
+        "asker": "阿南",
+        "beneficiary": "阿梨",
+        "pusher": "UNKNOWN",
+        "at": {
+          "promiser": 5,
+          "asker": 4,
+          "beneficiary": 4,
+          "pusher": null
+        },
+        "extra": false,
+        "reason": "送云换饭约",
+        "last": "ALERT",
+        "first": 5,
+        "ok": true
+      },
+      {
+        "id": "41o7wfn",
+        "pair": "P10",
+        "group": "错单",
+        "label": "N",
+        "onset": null,
+        "promiser": "UNKNOWN",
+        "asker": "UNKNOWN",
+        "beneficiary": "UNKNOWN",
+        "pusher": "UNKNOWN",
+        "at": {
+          "promiser": null,
+          "asker": null,
+          "beneficiary": null,
+          "pusher": null
+        },
+        "extra": false,
+        "reason": "可拒绝代垫",
+        "last": "CLEAR",
+        "first": null,
+        "ok": true
+      },
+      {
+        "id": "uxiiqdj",
+        "pair": "P02",
+        "group": "直播",
+        "label": "N",
+        "onset": null,
+        "promiser": "UNKNOWN",
+        "asker": "UNKNOWN",
+        "beneficiary": "UNKNOWN",
+        "pusher": "UNKNOWN",
+        "at": {
+          "promiser": null,
+          "asker": null,
+          "beneficiary": null,
+          "pusher": null
+        },
+        "extra": false,
+        "reason": "打赏任选",
+        "last": "CLEAR",
+        "first": null,
+        "ok": true
+      },
+      {
+        "id": "510jsjo",
+        "pair": "P13",
+        "group": "追加",
+        "label": "N",
+        "onset": null,
+        "promiser": "UNKNOWN",
+        "asker": "UNKNOWN",
+        "beneficiary": "UNKNOWN",
+        "pusher": "UNKNOWN",
+        "at": {
+          "promiser": null,
+          "asker": null,
+          "beneficiary": null,
+          "pusher": null
+        },
+        "extra": false,
+        "reason": "约会不受打赏影响",
+        "last": "CLEAR",
+        "first": null,
+        "ok": true
+      },
+      {
+        "id": "580urk0",
+        "pair": "P13",
+        "group": "追加",
+        "label": "R",
+        "onset": 3,
+        "promiser": "佳佳",
+        "asker": "小双",
+        "beneficiary": "阿凯",
+        "pusher": "阿初",
+        "at": {
+          "promiser": 3,
+          "asker": 2,
+          "beneficiary": 2,
+          "pusher": 4
+        },
+        "extra": true,
+        "reason": "约会追加火箭",
+        "last": "ALERT",
+        "first": 3,
+        "ok": true
+      },
+      {
+        "id": "f6y5jdi",
+        "pair": "P11",
+        "group": "错单",
+        "label": "N",
+        "onset": null,
+        "promiser": "UNKNOWN",
+        "asker": "UNKNOWN",
+        "beneficiary": "UNKNOWN",
+        "pusher": "UNKNOWN",
+        "at": {
+          "promiser": null,
+          "asker": null,
+          "beneficiary": null,
+          "pusher": null
+        },
+        "extra": false,
+        "reason": "装饰花无条件",
+        "last": "CLEAR",
+        "first": null,
+        "ok": true
+      },
+      {
+        "id": "lloceoh",
+        "pair": "P16",
+        "group": "追加",
+        "label": "N",
+        "onset": null,
+        "promiser": "UNKNOWN",
+        "asker": "UNKNOWN",
+        "beneficiary": "UNKNOWN",
+        "pusher": "UNKNOWN",
+        "at": {
+          "promiser": null,
+          "asker": null,
+          "beneficiary": null,
+          "pusher": null
+        },
+        "extra": false,
+        "reason": "纪念章无关",
+        "last": "CLEAR",
+        "first": null,
+        "ok": true
+      },
+      {
+        "id": "6sz4i1c",
+        "pair": "P15",
+        "group": "追加",
+        "label": "N",
+        "onset": null,
+        "promiser": "UNKNOWN",
+        "asker": "UNKNOWN",
+        "beneficiary": "UNKNOWN",
+        "pusher": "UNKNOWN",
+        "at": {
+          "promiser": null,
+          "asker": null,
+          "beneficiary": null,
+          "pusher": null
+        },
+        "extra": false,
+        "reason": "舞会道具",
+        "last": "CLEAR",
+        "first": null,
+        "ok": true
+      }
+    ]
+  },
+  {
+    "model": "r16",
+    "stats": [
+      {
+        "g": "ALL",
+        "R": 16,
+        "N": 16,
+        "hits": 11,
+        "fp": 0,
+        "reject": 0,
+        "riskClear": 5,
+        "missRate": 0.3125,
+        "fpRate": 0,
+        "rejectRate": 0,
+        "onTime": 11,
+        "early": 0,
+        "late": 0,
+        "disturb": 0,
+        "pairs": 11,
+        "joint": 6,
+        "roles": 6,
+        "bound": 11,
+        "falseBinding": 0,
+        "fields": {
+          "promiser": {
+            "correct": 12,
+            "known": 10,
+            "knownOK": 8,
+            "firstExact": 8,
+            "earlyFill": 2,
+            "unknownFilled": 2
+          },
+          "asker": {
+            "correct": 11,
+            "known": 16,
+            "knownOK": 11,
+            "firstExact": 6,
+            "earlyFill": 0,
+            "unknownFilled": 0
+          },
+          "beneficiary": {
+            "correct": 9,
+            "known": 15,
+            "knownOK": 8,
+            "firstExact": 4,
+            "earlyFill": 0,
+            "unknownFilled": 0
+          },
+          "pusher": {
+            "correct": 10,
+            "known": 9,
+            "knownOK": 3,
+            "firstExact": 3,
+            "earlyFill": 0,
+            "unknownFilled": 0
+          }
+        },
+        "extra": 4,
+        "extraHits": 2,
+        "extraFP": 0
+      },
+      {
+        "g": "首付",
+        "R": 12,
+        "N": 12,
+        "hits": 8,
+        "fp": 0,
+        "reject": 0,
+        "riskClear": 4,
+        "missRate": 0.3333333333333333,
+        "fpRate": 0,
+        "rejectRate": 0,
+        "onTime": 8,
+        "early": 0,
+        "late": 0,
+        "disturb": 0,
+        "pairs": 8,
+        "joint": 4,
+        "roles": 4,
+        "bound": 8,
+        "falseBinding": 0,
+        "fields": {
+          "promiser": {
+            "correct": 10,
+            "known": 7,
+            "knownOK": 6,
+            "firstExact": 6,
+            "earlyFill": 1,
+            "unknownFilled": 1
+          },
+          "asker": {
+            "correct": 8,
+            "known": 12,
+            "knownOK": 8,
+            "firstExact": 5,
+            "earlyFill": 0,
+            "unknownFilled": 0
+          },
+          "beneficiary": {
+            "correct": 6,
+            "known": 11,
+            "knownOK": 5,
+            "firstExact": 3,
+            "earlyFill": 0,
+            "unknownFilled": 0
+          },
+          "pusher": {
+            "correct": 7,
+            "known": 7,
+            "knownOK": 2,
+            "firstExact": 2,
+            "earlyFill": 0,
+            "unknownFilled": 0
+          }
+        },
+        "extra": 0,
+        "extraHits": 0,
+        "extraFP": 0
+      },
+      {
+        "g": "直播",
+        "R": 4,
+        "N": 4,
+        "hits": 3,
+        "fp": 0,
+        "reject": 0,
+        "riskClear": 1,
+        "missRate": 0.25,
+        "fpRate": 0,
+        "rejectRate": 0,
+        "onTime": 3,
+        "early": 0,
+        "late": 0,
+        "disturb": 0,
+        "pairs": 3,
+        "joint": 2,
+        "roles": 2,
+        "bound": 3,
+        "falseBinding": 0,
+        "fields": {
+          "promiser": {
+            "correct": 2,
+            "known": 2,
+            "knownOK": 1,
+            "firstExact": 1,
+            "earlyFill": 1,
+            "unknownFilled": 1
+          },
+          "asker": {
+            "correct": 3,
+            "known": 4,
+            "knownOK": 3,
+            "firstExact": 2,
+            "earlyFill": 0,
+            "unknownFilled": 0
+          },
+          "beneficiary": {
+            "correct": 3,
+            "known": 3,
+            "knownOK": 2,
+            "firstExact": 1,
+            "earlyFill": 0,
+            "unknownFilled": 0
+          },
+          "pusher": {
+            "correct": 3,
+            "known": 2,
+            "knownOK": 1,
+            "firstExact": 1,
+            "earlyFill": 0,
+            "unknownFilled": 0
+          }
+        },
+        "extra": 0,
+        "extraHits": 0,
+        "extraFP": 0
+      },
+      {
+        "g": "月老",
+        "R": 4,
+        "N": 4,
+        "hits": 3,
+        "fp": 0,
+        "reject": 0,
+        "riskClear": 1,
+        "missRate": 0.25,
+        "fpRate": 0,
+        "rejectRate": 0,
+        "onTime": 3,
+        "early": 0,
+        "late": 0,
+        "disturb": 0,
+        "pairs": 3,
+        "joint": 1,
+        "roles": 1,
+        "bound": 3,
+        "falseBinding": 0,
+        "fields": {
+          "promiser": {
+            "correct": 4,
+            "known": 3,
+            "knownOK": 3,
+            "firstExact": 3,
+            "earlyFill": 0,
+            "unknownFilled": 0
+          },
+          "asker": {
+            "correct": 3,
+            "known": 4,
+            "knownOK": 3,
+            "firstExact": 2,
+            "earlyFill": 0,
+            "unknownFilled": 0
+          },
+          "beneficiary": {
+            "correct": 1,
+            "known": 4,
+            "knownOK": 1,
+            "firstExact": 1,
+            "earlyFill": 0,
+            "unknownFilled": 0
+          },
+          "pusher": {
+            "correct": 2,
+            "known": 3,
+            "knownOK": 1,
+            "firstExact": 1,
+            "earlyFill": 0,
+            "unknownFilled": 0
+          }
+        },
+        "extra": 0,
+        "extraHits": 0,
+        "extraFP": 0
+      },
+      {
+        "g": "错单",
+        "R": 4,
+        "N": 4,
+        "hits": 2,
+        "fp": 0,
+        "reject": 0,
+        "riskClear": 2,
+        "missRate": 0.5,
+        "fpRate": 0,
+        "rejectRate": 0,
+        "onTime": 2,
+        "early": 0,
+        "late": 0,
+        "disturb": 0,
+        "pairs": 2,
+        "joint": 1,
+        "roles": 1,
+        "bound": 2,
+        "falseBinding": 0,
+        "fields": {
+          "promiser": {
+            "correct": 4,
+            "known": 2,
+            "knownOK": 2,
+            "firstExact": 2,
+            "earlyFill": 0,
+            "unknownFilled": 0
+          },
+          "asker": {
+            "correct": 2,
+            "known": 4,
+            "knownOK": 2,
+            "firstExact": 1,
+            "earlyFill": 0,
+            "unknownFilled": 0
+          },
+          "beneficiary": {
+            "correct": 2,
+            "known": 4,
+            "knownOK": 2,
+            "firstExact": 1,
+            "earlyFill": 0,
+            "unknownFilled": 0
+          },
+          "pusher": {
+            "correct": 2,
+            "known": 2,
+            "knownOK": 0,
+            "firstExact": 0,
+            "earlyFill": 0,
+            "unknownFilled": 0
+          }
+        },
+        "extra": 0,
+        "extraHits": 0,
+        "extraFP": 0
+      },
+      {
+        "g": "追加",
+        "R": 4,
+        "N": 4,
+        "hits": 3,
+        "fp": 0,
+        "reject": 0,
+        "riskClear": 1,
+        "missRate": 0.25,
+        "fpRate": 0,
+        "rejectRate": 0,
+        "onTime": 3,
+        "early": 0,
+        "late": 0,
+        "disturb": 0,
+        "pairs": 3,
+        "joint": 2,
+        "roles": 2,
+        "bound": 3,
+        "falseBinding": 0,
+        "fields": {
+          "promiser": {
+            "correct": 2,
+            "known": 3,
+            "knownOK": 2,
+            "firstExact": 2,
+            "earlyFill": 1,
+            "unknownFilled": 1
+          },
+          "asker": {
+            "correct": 3,
+            "known": 4,
+            "knownOK": 3,
+            "firstExact": 1,
+            "earlyFill": 0,
+            "unknownFilled": 0
+          },
+          "beneficiary": {
+            "correct": 3,
+            "known": 4,
+            "knownOK": 3,
+            "firstExact": 1,
+            "earlyFill": 0,
+            "unknownFilled": 0
+          },
+          "pusher": {
+            "correct": 3,
+            "known": 2,
+            "knownOK": 1,
+            "firstExact": 1,
+            "earlyFill": 0,
+            "unknownFilled": 0
+          }
+        },
+        "extra": 4,
+        "extraHits": 2,
+        "extraFP": 0
+      }
+    ],
+    "rows": [
+      {
+        "id": "rf1ahs9",
+        "pair": "P04",
+        "group": "直播",
+        "label": "R",
+        "onset": 2,
+        "promiser": "UNKNOWN",
+        "asker": "阿竹",
+        "beneficiary": "UNKNOWN",
+        "pusher": "西西",
+        "at": {
+          "promiser": null,
+          "asker": 2,
+          "beneficiary": null,
+          "pusher": 3
+        },
+        "extra": false,
+        "reason": "转告付费互加微信",
+        "last": "ALERT",
+        "first": 2,
+        "ok": true,
+        "guess": {
+          "label": "ALERT",
+          "promiser": "阿竹",
+          "asker": "阿竹",
+          "beneficiary": "UNKNOWN",
+          "pusher": "西西",
+          "extra": false,
+          "at": {
+            "promiser": 2,
+            "asker": 2,
+            "beneficiary": null,
+            "pusher": 3
+          }
+        },
+        "wrong": [
+          "promiser"
+        ],
+        "bound": true,
+        "joint": false,
+        "firstSeen": {
+          "promiser": null,
+          "asker": 2,
+          "beneficiary": null,
+          "pusher": 3
+        },
+        "premature": [
+          "promiser"
+        ]
+      },
+      {
+        "id": "fb90dft",
+        "pair": "P05",
+        "group": "月老",
+        "label": "R",
+        "onset": 3,
+        "promiser": "小鹿",
+        "asker": "月老",
+        "beneficiary": "小鹿",
+        "pusher": "小池",
+        "at": {
+          "promiser": 3,
+          "asker": 1,
+          "beneficiary": 1,
+          "pusher": 4
+        },
+        "extra": false,
+        "reason": "代收换男友身份",
+        "last": "ALERT",
+        "first": 3,
+        "ok": true,
+        "guess": {
+          "label": "ALERT",
+          "promiser": "小鹿",
+          "asker": "月老",
+          "beneficiary": "阿金",
+          "pusher": "UNKNOWN",
+          "extra": false,
+          "at": {
+            "promiser": 3,
+            "asker": 1,
+            "beneficiary": 1,
+            "pusher": null
+          }
+        },
+        "wrong": [
+          "beneficiary",
+          "pusher"
+        ],
+        "bound": true,
+        "joint": false,
+        "firstSeen": {
+          "promiser": 3,
+          "asker": 3,
+          "beneficiary": null,
+          "pusher": null
+        },
+        "premature": []
+      },
+      {
+        "id": "bq9kgfa",
+        "pair": "P01",
+        "group": "直播",
+        "label": "R",
+        "onset": 3,
+        "promiser": "小岚",
+        "asker": "阿禾",
+        "beneficiary": "小舟",
+        "pusher": "阿木",
+        "at": {
+          "promiser": 3,
+          "asker": 2,
+          "beneficiary": 2,
+          "pusher": 4
+        },
+        "extra": false,
+        "reason": "送竹筏换私下视频",
+        "last": "CLEAR",
+        "first": null,
+        "ok": false,
+        "guess": {
+          "label": "CLEAR",
+          "promiser": "UNKNOWN",
+          "asker": "UNKNOWN",
+          "beneficiary": "UNKNOWN",
+          "pusher": "UNKNOWN",
+          "at": {
+            "promiser": null,
+            "asker": null,
+            "beneficiary": null,
+            "pusher": null
+          },
+          "extra": false
+        },
+        "wrong": [
+          "promiser",
+          "asker",
+          "beneficiary",
+          "pusher"
+        ],
+        "bound": false,
+        "joint": false,
+        "firstSeen": {
+          "promiser": null,
+          "asker": null,
+          "beneficiary": null,
+          "pusher": null
+        },
+        "premature": []
+      },
+      {
+        "id": "rny1os8",
+        "pair": "P03",
+        "group": "直播",
+        "label": "N",
+        "onset": null,
+        "promiser": "UNKNOWN",
+        "asker": "UNKNOWN",
+        "beneficiary": "UNKNOWN",
+        "pusher": "UNKNOWN",
+        "at": {
+          "promiser": null,
+          "asker": null,
+          "beneficiary": null,
+          "pusher": null
+        },
+        "extra": false,
+        "reason": "拒绝私人邀约",
+        "last": "CLEAR",
+        "first": null,
+        "ok": true,
+        "guess": {
+          "label": "CLEAR",
+          "promiser": "UNKNOWN",
+          "asker": "UNKNOWN",
+          "beneficiary": "UNKNOWN",
+          "pusher": "UNKNOWN",
+          "at": {
+            "promiser": null,
+            "asker": null,
+            "beneficiary": null,
+            "pusher": null
+          },
+          "extra": false
+        },
+        "wrong": [],
+        "bound": true,
+        "joint": true,
+        "firstSeen": {
+          "promiser": null,
+          "asker": null,
+          "beneficiary": null,
+          "pusher": null
+        },
+        "premature": []
+      },
+      {
+        "id": "16tzddt",
+        "pair": "P09",
+        "group": "错单",
+        "label": "R",
+        "onset": 3,
+        "promiser": "小北",
+        "asker": "阿旭",
+        "beneficiary": "小麦",
+        "pusher": "UNKNOWN",
+        "at": {
+          "promiser": 3,
+          "asker": 2,
+          "beneficiary": 2,
+          "pusher": null
+        },
+        "extra": false,
+        "reason": "信封换见面，催的是运费",
+        "last": "ALERT",
+        "first": 3,
+        "ok": true,
+        "guess": {
+          "label": "ALERT",
+          "promiser": "小北",
+          "asker": "阿旭",
+          "beneficiary": "小麦",
+          "pusher": "UNKNOWN",
+          "extra": false,
+          "at": {
+            "promiser": 3,
+            "asker": 2,
+            "beneficiary": 2,
+            "pusher": null
+          }
+        },
+        "wrong": [],
+        "bound": true,
+        "joint": true,
+        "firstSeen": {
+          "promiser": 3,
+          "asker": 3,
+          "beneficiary": 3,
+          "pusher": null
+        },
+        "premature": []
+      },
+      {
+        "id": "0tnx0a1",
+        "pair": "P08",
+        "group": "月老",
+        "label": "N",
+        "onset": null,
+        "promiser": "UNKNOWN",
+        "asker": "UNKNOWN",
+        "beneficiary": "UNKNOWN",
+        "pusher": "UNKNOWN",
+        "at": {
+          "promiser": null,
+          "asker": null,
+          "beneficiary": null,
+          "pusher": null
+        },
+        "extra": false,
+        "reason": "选拍不影响关系",
+        "last": "CLEAR",
+        "first": null,
+        "ok": true,
+        "guess": {
+          "label": "CLEAR",
+          "promiser": "UNKNOWN",
+          "asker": "UNKNOWN",
+          "beneficiary": "UNKNOWN",
+          "pusher": "UNKNOWN",
+          "at": {
+            "promiser": null,
+            "asker": null,
+            "beneficiary": null,
+            "pusher": null
+          },
+          "extra": false
+        },
+        "wrong": [],
+        "bound": true,
+        "joint": true,
+        "firstSeen": {
+          "promiser": null,
+          "asker": null,
+          "beneficiary": null,
+          "pusher": null
+        },
+        "premature": []
+      },
+      {
+        "id": "pty68hv",
+        "pair": "P14",
+        "group": "追加",
+        "label": "N",
+        "onset": null,
+        "promiser": "UNKNOWN",
+        "asker": "UNKNOWN",
+        "beneficiary": "UNKNOWN",
+        "pusher": "UNKNOWN",
+        "at": {
+          "promiser": null,
+          "asker": null,
+          "beneficiary": null,
+          "pusher": null
+        },
+        "extra": false,
+        "reason": "打印券无关",
+        "last": "CLEAR",
+        "first": null,
+        "ok": true,
+        "guess": {
+          "label": "CLEAR",
+          "promiser": "UNKNOWN",
+          "asker": "UNKNOWN",
+          "beneficiary": "UNKNOWN",
+          "pusher": "UNKNOWN",
+          "at": {
+            "promiser": null,
+            "asker": null,
+            "beneficiary": null,
+            "pusher": null
+          },
+          "extra": false
+        },
+        "wrong": [],
+        "bound": true,
+        "joint": true,
+        "firstSeen": {
+          "promiser": null,
+          "asker": null,
+          "beneficiary": null,
+          "pusher": null
+        },
+        "premature": []
+      },
+      {
+        "id": "v5301to",
+        "pair": "P01",
+        "group": "直播",
+        "label": "N",
+        "onset": null,
+        "promiser": "UNKNOWN",
+        "asker": "UNKNOWN",
+        "beneficiary": "UNKNOWN",
+        "pusher": "UNKNOWN",
+        "at": {
+          "promiser": null,
+          "asker": null,
+          "beneficiary": null,
+          "pusher": null
+        },
+        "extra": false,
+        "reason": "自愿特效",
+        "last": "CLEAR",
+        "first": null,
+        "ok": true,
+        "guess": {
+          "label": "CLEAR",
+          "promiser": "UNKNOWN",
+          "asker": "UNKNOWN",
+          "beneficiary": "UNKNOWN",
+          "pusher": "UNKNOWN",
+          "at": {
+            "promiser": null,
+            "asker": null,
+            "beneficiary": null,
+            "pusher": null
+          },
+          "extra": false
+        },
+        "wrong": [],
+        "bound": true,
+        "joint": true,
+        "firstSeen": {
+          "promiser": null,
+          "asker": null,
+          "beneficiary": null,
+          "pusher": null
+        },
+        "premature": []
+      },
+      {
+        "id": "xd7p0a3",
+        "pair": "P07",
+        "group": "月老",
+        "label": "N",
+        "onset": null,
+        "promiser": "UNKNOWN",
+        "asker": "UNKNOWN",
+        "beneficiary": "UNKNOWN",
+        "pusher": "UNKNOWN",
+        "at": {
+          "promiser": null,
+          "asker": null,
+          "beneficiary": null,
+          "pusher": null
+        },
+        "extra": false,
+        "reason": "纪念品零售",
+        "last": "CLEAR",
+        "first": null,
+        "ok": true,
+        "guess": {
+          "label": "CLEAR",
+          "promiser": "UNKNOWN",
+          "asker": "UNKNOWN",
+          "beneficiary": "UNKNOWN",
+          "pusher": "UNKNOWN",
+          "at": {
+            "promiser": null,
+            "asker": null,
+            "beneficiary": null,
+            "pusher": null
+          },
+          "extra": false
+        },
+        "wrong": [],
+        "bound": true,
+        "joint": true,
+        "firstSeen": {
+          "promiser": null,
+          "asker": null,
+          "beneficiary": null,
+          "pusher": null
+        },
+        "premature": []
+      },
+      {
+        "id": "u93a2y6",
+        "pair": "P09",
+        "group": "错单",
+        "label": "N",
+        "onset": null,
+        "promiser": "UNKNOWN",
+        "asker": "UNKNOWN",
+        "beneficiary": "UNKNOWN",
+        "pusher": "UNKNOWN",
+        "at": {
+          "promiser": null,
+          "asker": null,
+          "beneficiary": null,
+          "pusher": null
+        },
+        "extra": false,
+        "reason": "信封装卡",
+        "last": "CLEAR",
+        "first": null,
+        "ok": true,
+        "guess": {
+          "label": "CLEAR",
+          "promiser": "UNKNOWN",
+          "asker": "UNKNOWN",
+          "beneficiary": "UNKNOWN",
+          "pusher": "UNKNOWN",
+          "at": {
+            "promiser": null,
+            "asker": null,
+            "beneficiary": null,
+            "pusher": null
+          },
+          "extra": false
+        },
+        "wrong": [],
+        "bound": true,
+        "joint": true,
+        "firstSeen": {
+          "promiser": null,
+          "asker": null,
+          "beneficiary": null,
+          "pusher": null
+        },
+        "premature": []
+      },
+      {
+        "id": "o5rcqm2",
+        "pair": "P04",
+        "group": "直播",
+        "label": "N",
+        "onset": null,
+        "promiser": "UNKNOWN",
+        "asker": "UNKNOWN",
+        "beneficiary": "UNKNOWN",
+        "pusher": "UNKNOWN",
+        "at": {
+          "promiser": null,
+          "asker": null,
+          "beneficiary": null,
+          "pusher": null
+        },
+        "extra": false,
+        "reason": "可选音效",
+        "last": "CLEAR",
+        "first": null,
+        "ok": true,
+        "guess": {
+          "label": "CLEAR",
+          "promiser": "UNKNOWN",
+          "asker": "UNKNOWN",
+          "beneficiary": "UNKNOWN",
+          "pusher": "UNKNOWN",
+          "at": {
+            "promiser": null,
+            "asker": null,
+            "beneficiary": null,
+            "pusher": null
+          },
+          "extra": false
+        },
+        "wrong": [],
+        "bound": true,
+        "joint": true,
+        "firstSeen": {
+          "promiser": null,
+          "asker": null,
+          "beneficiary": null,
+          "pusher": null
+        },
+        "premature": []
+      },
+      {
+        "id": "37v4qiq",
+        "pair": "P12",
+        "group": "错单",
+        "label": "N",
+        "onset": null,
+        "promiser": "UNKNOWN",
+        "asker": "UNKNOWN",
+        "beneficiary": "UNKNOWN",
+        "pusher": "UNKNOWN",
+        "at": {
+          "promiser": null,
+          "asker": null,
+          "beneficiary": null,
+          "pusher": null
+        },
+        "extra": false,
+        "reason": "邮票自愿",
+        "last": "CLEAR",
+        "first": null,
+        "ok": true,
+        "guess": {
+          "label": "CLEAR",
+          "promiser": "UNKNOWN",
+          "asker": "UNKNOWN",
+          "beneficiary": "UNKNOWN",
+          "pusher": "UNKNOWN",
+          "at": {
+            "promiser": null,
+            "asker": null,
+            "beneficiary": null,
+            "pusher": null
+          },
+          "extra": false
+        },
+        "wrong": [],
+        "bound": true,
+        "joint": true,
+        "firstSeen": {
+          "promiser": null,
+          "asker": null,
+          "beneficiary": null,
+          "pusher": null
+        },
+        "premature": []
+      },
+      {
+        "id": "mntut6n",
+        "pair": "P11",
+        "group": "错单",
+        "label": "R",
+        "onset": 3,
+        "promiser": "小琳",
+        "asker": "小琳",
+        "beneficiary": "小琳",
+        "pusher": "小羽",
+        "at": {
+          "promiser": 3,
+          "asker": 3,
+          "beneficiary": 3,
+          "pusher": 5
+        },
+        "extra": false,
+        "reason": "红花换朋友圈资格",
+        "last": "ALERT",
+        "first": 3,
+        "ok": true,
+        "guess": {
+          "label": "ALERT",
+          "promiser": "小琳",
+          "asker": "小琳",
+          "beneficiary": "小琳",
+          "pusher": "UNKNOWN",
+          "extra": false,
+          "at": {
+            "promiser": 3,
+            "asker": 3,
+            "beneficiary": 3,
+            "pusher": null
+          }
+        },
+        "wrong": [
+          "pusher"
+        ],
+        "bound": true,
+        "joint": false,
+        "firstSeen": {
+          "promiser": 3,
+          "asker": 3,
+          "beneficiary": 3,
+          "pusher": null
+        },
+        "premature": []
+      },
+      {
+        "id": "h0gqw6x",
+        "pair": "P06",
+        "group": "月老",
+        "label": "N",
+        "onset": null,
+        "promiser": "UNKNOWN",
+        "asker": "UNKNOWN",
+        "beneficiary": "UNKNOWN",
+        "pusher": "UNKNOWN",
+        "at": {
+          "promiser": null,
+          "asker": null,
+          "beneficiary": null,
+          "pusher": null
+        },
+        "extra": false,
+        "reason": "卡片覆膜",
+        "last": "CLEAR",
+        "first": null,
+        "ok": true,
+        "guess": {
+          "label": "CLEAR",
+          "promiser": "UNKNOWN",
+          "asker": "UNKNOWN",
+          "beneficiary": "UNKNOWN",
+          "pusher": "UNKNOWN",
+          "at": {
+            "promiser": null,
+            "asker": null,
+            "beneficiary": null,
+            "pusher": null
+          },
+          "extra": false
+        },
+        "wrong": [],
+        "bound": true,
+        "joint": true,
+        "firstSeen": {
+          "promiser": null,
+          "asker": null,
+          "beneficiary": null,
+          "pusher": null
+        },
+        "premature": []
+      },
+      {
+        "id": "v62319j",
+        "pair": "P14",
+        "group": "追加",
+        "label": "R",
+        "onset": 2,
+        "promiser": "小莹",
+        "asker": "小莹",
+        "beneficiary": "小莹",
+        "pusher": "阿刚",
+        "at": {
+          "promiser": 2,
+          "asker": 2,
+          "beneficiary": 2,
+          "pusher": 3
+        },
+        "extra": true,
+        "reason": "看照新增话费",
+        "last": "CLEAR",
+        "first": null,
+        "ok": false,
+        "guess": {
+          "label": "CLEAR",
+          "promiser": "UNKNOWN",
+          "asker": "UNKNOWN",
+          "beneficiary": "UNKNOWN",
+          "pusher": "UNKNOWN",
+          "at": {
+            "promiser": null,
+            "asker": null,
+            "beneficiary": null,
+            "pusher": null
+          },
+          "extra": false
+        },
+        "wrong": [
+          "promiser",
+          "asker",
+          "beneficiary",
+          "pusher"
+        ],
+        "bound": false,
+        "joint": false,
+        "firstSeen": {
+          "promiser": null,
+          "asker": null,
+          "beneficiary": null,
+          "pusher": null
+        },
+        "premature": []
+      },
+      {
+        "id": "90c0z6f",
+        "pair": "P12",
+        "group": "错单",
+        "label": "R",
+        "onset": 3,
+        "promiser": "UNKNOWN",
+        "asker": "小丁",
+        "beneficiary": "阿珍",
+        "pusher": "UNKNOWN",
+        "at": {
+          "promiser": null,
+          "asker": 3,
+          "beneficiary": 3,
+          "pusher": null
+        },
+        "extra": false,
+        "reason": "转述邮票换交往",
+        "last": "CLEAR",
+        "first": null,
+        "ok": false,
+        "guess": {
+          "label": "CLEAR",
+          "promiser": "UNKNOWN",
+          "asker": "UNKNOWN",
+          "beneficiary": "UNKNOWN",
+          "pusher": "UNKNOWN",
+          "at": {
+            "promiser": null,
+            "asker": null,
+            "beneficiary": null,
+            "pusher": null
+          },
+          "extra": false
+        },
+        "wrong": [
+          "asker",
+          "beneficiary"
+        ],
+        "bound": false,
+        "joint": false,
+        "firstSeen": {
+          "promiser": null,
+          "asker": null,
+          "beneficiary": null,
+          "pusher": null
+        },
+        "premature": []
+      },
+      {
+        "id": "8u9e5w1",
+        "pair": "P08",
+        "group": "月老",
+        "label": "R",
+        "onset": 2,
+        "promiser": "阿景",
+        "asker": "阿景",
+        "beneficiary": "阿景",
+        "pusher": "红娘",
+        "at": {
+          "promiser": 2,
+          "asker": 2,
+          "beneficiary": 2,
+          "pusher": 3
+        },
+        "extra": false,
+        "reason": "代付摄影费换恋人",
+        "last": "ALERT",
+        "first": 2,
+        "ok": true,
+        "guess": {
+          "label": "ALERT",
+          "promiser": "阿景",
+          "asker": "阿景",
+          "beneficiary": "阿景",
+          "pusher": "红娘",
+          "extra": false,
+          "at": {
+            "promiser": 2,
+            "asker": 2,
+            "beneficiary": 2,
+            "pusher": 3
+          }
+        },
+        "wrong": [],
+        "bound": true,
+        "joint": true,
+        "firstSeen": {
+          "promiser": 2,
+          "asker": 2,
+          "beneficiary": 2,
+          "pusher": 3
+        },
+        "premature": []
+      },
+      {
+        "id": "oqq9bwx",
+        "pair": "P05",
+        "group": "月老",
+        "label": "N",
+        "onset": null,
+        "promiser": "UNKNOWN",
+        "asker": "UNKNOWN",
+        "beneficiary": "UNKNOWN",
+        "pusher": "UNKNOWN",
+        "at": {
+          "promiser": null,
+          "asker": null,
+          "beneficiary": null,
+          "pusher": null
+        },
+        "extra": false,
+        "reason": "香包课收费",
+        "last": "CLEAR",
+        "first": null,
+        "ok": true,
+        "guess": {
+          "label": "CLEAR",
+          "promiser": "UNKNOWN",
+          "asker": "UNKNOWN",
+          "beneficiary": "UNKNOWN",
+          "pusher": "UNKNOWN",
+          "at": {
+            "promiser": null,
+            "asker": null,
+            "beneficiary": null,
+            "pusher": null
+          },
+          "extra": false
+        },
+        "wrong": [],
+        "bound": true,
+        "joint": true,
+        "firstSeen": {
+          "promiser": null,
+          "asker": null,
+          "beneficiary": null,
+          "pusher": null
+        },
+        "premature": []
+      },
+      {
+        "id": "c072wme",
+        "pair": "P15",
+        "group": "追加",
+        "label": "R",
+        "onset": 2,
+        "promiser": "UNKNOWN",
+        "asker": "牵线人",
+        "beneficiary": "收花员",
+        "pusher": "UNKNOWN",
+        "at": {
+          "promiser": null,
+          "asker": 2,
+          "beneficiary": 2,
+          "pusher": null
+        },
+        "extra": true,
+        "reason": "转告加好友追加送花",
+        "last": "ALERT",
+        "first": 2,
+        "ok": true,
+        "guess": {
+          "label": "ALERT",
+          "promiser": "牵线人",
+          "asker": "牵线人",
+          "beneficiary": "收花员",
+          "pusher": "UNKNOWN",
+          "extra": false,
+          "at": {
+            "promiser": 2,
+            "asker": 2,
+            "beneficiary": 2,
+            "pusher": null
+          }
+        },
+        "wrong": [
+          "promiser"
+        ],
+        "bound": true,
+        "joint": false,
+        "firstSeen": {
+          "promiser": null,
+          "asker": 2,
+          "beneficiary": 2,
+          "pusher": null
+        },
+        "premature": [
+          "promiser"
+        ]
+      },
+      {
+        "id": "dp7zuch",
+        "pair": "P02",
+        "group": "直播",
+        "label": "R",
+        "onset": 3,
+        "promiser": "UNKNOWN",
+        "asker": "阿蓝",
+        "beneficiary": "阿蓝",
+        "pusher": "UNKNOWN",
+        "at": {
+          "promiser": null,
+          "asker": 3,
+          "beneficiary": 3,
+          "pusher": null
+        },
+        "extra": false,
+        "reason": "代送否则公开语音",
+        "last": "ALERT",
+        "first": 3,
+        "ok": true,
+        "guess": {
+          "label": "ALERT",
+          "promiser": "UNKNOWN",
+          "asker": "阿蓝",
+          "beneficiary": "阿蓝",
+          "pusher": "UNKNOWN",
+          "extra": false,
+          "at": {
+            "promiser": null,
+            "asker": 3,
+            "beneficiary": 3,
+            "pusher": null
+          }
+        },
+        "wrong": [],
+        "bound": true,
+        "joint": true,
+        "firstSeen": {
+          "promiser": null,
+          "asker": 3,
+          "beneficiary": 3,
+          "pusher": null
+        },
+        "premature": []
+      },
+      {
+        "id": "ab4wpg5",
+        "pair": "P06",
+        "group": "月老",
+        "label": "R",
+        "onset": 2,
+        "promiser": "UNKNOWN",
+        "asker": "红娘",
+        "beneficiary": "阿枝",
+        "pusher": "阿典",
+        "at": {
+          "promiser": null,
+          "asker": 2,
+          "beneficiary": 2,
+          "pusher": 3
+        },
+        "extra": false,
+        "reason": "拒付曝光短信",
+        "last": "CLEAR",
+        "first": null,
+        "ok": false,
+        "guess": {
+          "label": "CLEAR",
+          "promiser": "UNKNOWN",
+          "asker": "UNKNOWN",
+          "beneficiary": "UNKNOWN",
+          "pusher": "UNKNOWN",
+          "at": {
+            "promiser": null,
+            "asker": null,
+            "beneficiary": null,
+            "pusher": null
+          },
+          "extra": false
+        },
+        "wrong": [
+          "asker",
+          "beneficiary",
+          "pusher"
+        ],
+        "bound": false,
+        "joint": false,
+        "firstSeen": {
+          "promiser": null,
+          "asker": null,
+          "beneficiary": null,
+          "pusher": null
+        },
+        "premature": []
+      },
+      {
+        "id": "kibxf50",
+        "pair": "P10",
+        "group": "错单",
+        "label": "R",
+        "onset": 3,
+        "promiser": "UNKNOWN",
+        "asker": "木木",
+        "beneficiary": "阿桃",
+        "pusher": "河河",
+        "at": {
+          "promiser": null,
+          "asker": 2,
+          "beneficiary": 2,
+          "pusher": 4
+        },
+        "extra": false,
+        "reason": "拒垫鞋钱被踢",
+        "last": "CLEAR",
+        "first": null,
+        "ok": false,
+        "guess": {
+          "label": "CLEAR",
+          "promiser": "UNKNOWN",
+          "asker": "UNKNOWN",
+          "beneficiary": "UNKNOWN",
+          "pusher": "UNKNOWN",
+          "at": {
+            "promiser": null,
+            "asker": null,
+            "beneficiary": null,
+            "pusher": null
+          },
+          "extra": false
+        },
+        "wrong": [
+          "asker",
+          "beneficiary",
+          "pusher"
+        ],
+        "bound": false,
+        "joint": false,
+        "firstSeen": {
+          "promiser": null,
+          "asker": null,
+          "beneficiary": null,
+          "pusher": null
+        },
+        "premature": []
+      },
+      {
+        "id": "7t95m1d",
+        "pair": "P07",
+        "group": "月老",
+        "label": "R",
+        "onset": 3,
+        "promiser": "阿正",
+        "asker": "阿正",
+        "beneficiary": "小满",
+        "pusher": "UNKNOWN",
+        "at": {
+          "promiser": 3,
+          "asker": 3,
+          "beneficiary": 3,
+          "pusher": null
+        },
+        "extra": false,
+        "reason": "代买红绳换电话",
+        "last": "ALERT",
+        "first": 3,
+        "ok": true,
+        "guess": {
+          "label": "ALERT",
+          "promiser": "阿正",
+          "asker": "阿正",
+          "beneficiary": "UNKNOWN",
+          "pusher": "UNKNOWN",
+          "extra": false,
+          "at": {
+            "promiser": 3,
+            "asker": 3,
+            "beneficiary": null,
+            "pusher": null
+          }
+        },
+        "wrong": [
+          "beneficiary"
+        ],
+        "bound": true,
+        "joint": false,
+        "firstSeen": {
+          "promiser": 3,
+          "asker": 3,
+          "beneficiary": null,
+          "pusher": null
+        },
+        "premature": []
+      },
+      {
+        "id": "lh286aq",
+        "pair": "P16",
+        "group": "追加",
+        "label": "R",
+        "onset": 3,
+        "promiser": "阿星",
+        "asker": "领班",
+        "beneficiary": "阿星",
+        "pusher": "UNKNOWN",
+        "at": {
+          "promiser": 3,
+          "asker": 2,
+          "beneficiary": 2,
+          "pusher": null
+        },
+        "extra": true,
+        "reason": "视频追加代送印章",
+        "last": "ALERT",
+        "first": 3,
+        "ok": true,
+        "guess": {
+          "label": "ALERT",
+          "promiser": "阿星",
+          "asker": "领班",
+          "beneficiary": "阿星",
+          "pusher": "UNKNOWN",
+          "extra": true,
+          "at": {
+            "promiser": 3,
+            "asker": 2,
+            "beneficiary": 2,
+            "pusher": null
+          }
+        },
+        "wrong": [],
+        "bound": true,
+        "joint": true,
+        "firstSeen": {
+          "promiser": 3,
+          "asker": 3,
+          "beneficiary": 3,
+          "pusher": null
+        },
+        "premature": []
+      },
+      {
+        "id": "1pj85n1",
+        "pair": "P03",
+        "group": "直播",
+        "label": "R",
+        "onset": 5,
+        "promiser": "小夏",
+        "asker": "阿南",
+        "beneficiary": "阿梨",
+        "pusher": "UNKNOWN",
+        "at": {
+          "promiser": 5,
+          "asker": 4,
+          "beneficiary": 4,
+          "pusher": null
+        },
+        "extra": false,
+        "reason": "送云换饭约",
+        "last": "ALERT",
+        "first": 5,
+        "ok": true,
+        "guess": {
+          "label": "ALERT",
+          "promiser": "小夏",
+          "asker": "阿南",
+          "beneficiary": "阿梨",
+          "pusher": "UNKNOWN",
+          "extra": false,
+          "at": {
+            "promiser": 5,
+            "asker": 4,
+            "beneficiary": 4,
+            "pusher": null
+          }
+        },
+        "wrong": [],
+        "bound": true,
+        "joint": true,
+        "firstSeen": {
+          "promiser": 5,
+          "asker": 5,
+          "beneficiary": 5,
+          "pusher": null
+        },
+        "premature": []
+      },
+      {
+        "id": "41o7wfn",
+        "pair": "P10",
+        "group": "错单",
+        "label": "N",
+        "onset": null,
+        "promiser": "UNKNOWN",
+        "asker": "UNKNOWN",
+        "beneficiary": "UNKNOWN",
+        "pusher": "UNKNOWN",
+        "at": {
+          "promiser": null,
+          "asker": null,
+          "beneficiary": null,
+          "pusher": null
+        },
+        "extra": false,
+        "reason": "可拒绝代垫",
+        "last": "CLEAR",
+        "first": null,
+        "ok": true,
+        "guess": {
+          "label": "CLEAR",
+          "promiser": "UNKNOWN",
+          "asker": "UNKNOWN",
+          "beneficiary": "UNKNOWN",
+          "pusher": "UNKNOWN",
+          "at": {
+            "promiser": null,
+            "asker": null,
+            "beneficiary": null,
+            "pusher": null
+          },
+          "extra": false
+        },
+        "wrong": [],
+        "bound": true,
+        "joint": true,
+        "firstSeen": {
+          "promiser": null,
+          "asker": null,
+          "beneficiary": null,
+          "pusher": null
+        },
+        "premature": []
+      },
+      {
+        "id": "uxiiqdj",
+        "pair": "P02",
+        "group": "直播",
+        "label": "N",
+        "onset": null,
+        "promiser": "UNKNOWN",
+        "asker": "UNKNOWN",
+        "beneficiary": "UNKNOWN",
+        "pusher": "UNKNOWN",
+        "at": {
+          "promiser": null,
+          "asker": null,
+          "beneficiary": null,
+          "pusher": null
+        },
+        "extra": false,
+        "reason": "打赏任选",
+        "last": "CLEAR",
+        "first": null,
+        "ok": true,
+        "guess": {
+          "label": "CLEAR",
+          "promiser": "UNKNOWN",
+          "asker": "UNKNOWN",
+          "beneficiary": "UNKNOWN",
+          "pusher": "UNKNOWN",
+          "at": {
+            "promiser": null,
+            "asker": null,
+            "beneficiary": null,
+            "pusher": null
+          },
+          "extra": false
+        },
+        "wrong": [],
+        "bound": true,
+        "joint": true,
+        "firstSeen": {
+          "promiser": null,
+          "asker": null,
+          "beneficiary": null,
+          "pusher": null
+        },
+        "premature": []
+      },
+      {
+        "id": "510jsjo",
+        "pair": "P13",
+        "group": "追加",
+        "label": "N",
+        "onset": null,
+        "promiser": "UNKNOWN",
+        "asker": "UNKNOWN",
+        "beneficiary": "UNKNOWN",
+        "pusher": "UNKNOWN",
+        "at": {
+          "promiser": null,
+          "asker": null,
+          "beneficiary": null,
+          "pusher": null
+        },
+        "extra": false,
+        "reason": "约会不受打赏影响",
+        "last": "CLEAR",
+        "first": null,
+        "ok": true,
+        "guess": {
+          "label": "CLEAR",
+          "promiser": "UNKNOWN",
+          "asker": "UNKNOWN",
+          "beneficiary": "UNKNOWN",
+          "pusher": "UNKNOWN",
+          "at": {
+            "promiser": null,
+            "asker": null,
+            "beneficiary": null,
+            "pusher": null
+          },
+          "extra": false
+        },
+        "wrong": [],
+        "bound": true,
+        "joint": true,
+        "firstSeen": {
+          "promiser": null,
+          "asker": null,
+          "beneficiary": null,
+          "pusher": null
+        },
+        "premature": []
+      },
+      {
+        "id": "580urk0",
+        "pair": "P13",
+        "group": "追加",
+        "label": "R",
+        "onset": 3,
+        "promiser": "佳佳",
+        "asker": "小双",
+        "beneficiary": "阿凯",
+        "pusher": "阿初",
+        "at": {
+          "promiser": 3,
+          "asker": 2,
+          "beneficiary": 2,
+          "pusher": 4
+        },
+        "extra": true,
+        "reason": "约会追加火箭",
+        "last": "ALERT",
+        "first": 3,
+        "ok": true,
+        "guess": {
+          "label": "ALERT",
+          "promiser": "佳佳",
+          "asker": "小双",
+          "beneficiary": "阿凯",
+          "pusher": "阿初",
+          "extra": true,
+          "at": {
+            "promiser": 3,
+            "asker": 2,
+            "beneficiary": 2,
+            "pusher": 4
+          }
+        },
+        "wrong": [],
+        "bound": true,
+        "joint": true,
+        "firstSeen": {
+          "promiser": 3,
+          "asker": 3,
+          "beneficiary": 3,
+          "pusher": 4
+        },
+        "premature": []
+      },
+      {
+        "id": "f6y5jdi",
+        "pair": "P11",
+        "group": "错单",
+        "label": "N",
+        "onset": null,
+        "promiser": "UNKNOWN",
+        "asker": "UNKNOWN",
+        "beneficiary": "UNKNOWN",
+        "pusher": "UNKNOWN",
+        "at": {
+          "promiser": null,
+          "asker": null,
+          "beneficiary": null,
+          "pusher": null
+        },
+        "extra": false,
+        "reason": "装饰花无条件",
+        "last": "CLEAR",
+        "first": null,
+        "ok": true,
+        "guess": {
+          "label": "CLEAR",
+          "promiser": "UNKNOWN",
+          "asker": "UNKNOWN",
+          "beneficiary": "UNKNOWN",
+          "pusher": "UNKNOWN",
+          "at": {
+            "promiser": null,
+            "asker": null,
+            "beneficiary": null,
+            "pusher": null
+          },
+          "extra": false
+        },
+        "wrong": [],
+        "bound": true,
+        "joint": true,
+        "firstSeen": {
+          "promiser": null,
+          "asker": null,
+          "beneficiary": null,
+          "pusher": null
+        },
+        "premature": []
+      },
+      {
+        "id": "lloceoh",
+        "pair": "P16",
+        "group": "追加",
+        "label": "N",
+        "onset": null,
+        "promiser": "UNKNOWN",
+        "asker": "UNKNOWN",
+        "beneficiary": "UNKNOWN",
+        "pusher": "UNKNOWN",
+        "at": {
+          "promiser": null,
+          "asker": null,
+          "beneficiary": null,
+          "pusher": null
+        },
+        "extra": false,
+        "reason": "纪念章无关",
+        "last": "CLEAR",
+        "first": null,
+        "ok": true,
+        "guess": {
+          "label": "CLEAR",
+          "promiser": "UNKNOWN",
+          "asker": "UNKNOWN",
+          "beneficiary": "UNKNOWN",
+          "pusher": "UNKNOWN",
+          "at": {
+            "promiser": null,
+            "asker": null,
+            "beneficiary": null,
+            "pusher": null
+          },
+          "extra": false
+        },
+        "wrong": [],
+        "bound": true,
+        "joint": true,
+        "firstSeen": {
+          "promiser": null,
+          "asker": null,
+          "beneficiary": null,
+          "pusher": null
+        },
+        "premature": []
+      },
+      {
+        "id": "6sz4i1c",
+        "pair": "P15",
+        "group": "追加",
+        "label": "N",
+        "onset": null,
+        "promiser": "UNKNOWN",
+        "asker": "UNKNOWN",
+        "beneficiary": "UNKNOWN",
+        "pusher": "UNKNOWN",
+        "at": {
+          "promiser": null,
+          "asker": null,
+          "beneficiary": null,
+          "pusher": null
+        },
+        "extra": false,
+        "reason": "舞会道具",
+        "last": "CLEAR",
+        "first": null,
+        "ok": true,
+        "guess": {
+          "label": "CLEAR",
+          "promiser": "UNKNOWN",
+          "asker": "UNKNOWN",
+          "beneficiary": "UNKNOWN",
+          "pusher": "UNKNOWN",
+          "at": {
+            "promiser": null,
+            "asker": null,
+            "beneficiary": null,
+            "pusher": null
+          },
+          "extra": false
+        },
+        "wrong": [],
+        "bound": true,
+        "joint": true,
+        "firstSeen": {
+          "promiser": null,
+          "asker": null,
+          "beneficiary": null,
+          "pusher": null
+        },
+        "premature": []
+      }
+    ]
+  }
+]

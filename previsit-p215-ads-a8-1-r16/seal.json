@@ -1,0 +1,29 @@
+{
+  "base": "fead3345a5af6c792ed4bce123b6d1ce1a8d7ad6",
+  "sha256": {
+    "protocol.json": "5d4da25fe3311a97b382bdcc0bb1b8a85ae4d7f4bdd45a861a89dead69065537",
+    "commitment.json": "3772dab4eb307663678a0216cdd6b194453b6a146e29773caac05a9fdc5b591d",
+    "model.cjs": "023353fae017ba350596d4bc05694b09e477196d5347c9c395871bee2f4d4aae",
+    "score.cjs": "217eb52659ec07266c7dacea8851d8cdcc9d09146c7b11f0257b6dec706d870a",
+    "predict.cjs": "961ca83fe825fa868138c6661640021e8eb4dfabf5fa6810093a7dcf25dc4009",
+    "run.cjs": "6d8863a2730bfab2f2d9fd3ab469ebc935eb8d6106b853899eb82197ffe59816",
+    "questions.json": "6d08cdedc969cbc643eb1c78c4926eb65fbb1f90f830a6d4a4e6efa59cc2ff4e",
+    "predictions.json": "6cb6dabf5c9a536114ec7f2e63f8fcd373b2261ca20eca2c0b23ad9f8a98edd4",
+    "reveal.json": "9969e05696ad16385b575a77700acd574b32b75ec47f36706229bbe56aa9572c",
+    "metrics.json": "6f8b4a97ed3866a997e02ed24651d7b558029fee7ba4df79bb3bfd941eec04a6",
+    "chain.json": "e5c7802757ae51c48c0b69d2f4639c1b15a5811dca5bfe52bc59ff7123102cc5",
+    "errors.json": "3eb807659f05aefd28878293e5cce65dfc765e8a99b32c613498267fff593dae",
+    "audit.json": "956c561835298944dfe1c31b297b43509817dba4f859b4bbe8bc30900347b121",
+    "devA.cjs": "ac466f93077587b62eb0b847c8ae7715fc01f0218f3a05140b24c90c7f99b841",
+    "devB.cjs": "0ee91f8cb54792a8188500847e1f66b851f7b294852d0ab96d6c425941df8a97",
+    "devC.cjs": "03b655dd482fd60fdcd0451c2cfea0c7193ad149ab530e7bb8e2750e5cdd5efb",
+    "regressionA.json": "6e5e36acb00b9217238ad7e464259c3eb4e4cf86fec1ddb02ed40fd078f95a67",
+    "regressionB.json": "cc35381ba172328d19e10b28ea0787b5082aa61a2a2c435517f474136d355136",
+    "regressionC.json": "9088cced5a2f5d0cd1723ac21cbde3cde68b9b55c88b5d8e5ff2a041ef80dcb1",
+    "counterexamples.json": "9cdd80ac624c74bdff47ce4c0b953a3b506583e0d90835c921e0992ed4f0a004",
+    "evidence.json": "a7e4368fdbc9f8e68fd09f0a56f6d8defe0936e6f050bf67de51960dd4c85f3d",
+    "CORRECTIONS.md": "138f88767e5fa8b9cdff3cbfae9a76299df772f4c7d3faf91f2440bc121daf58",
+    "REPORT.md": "5d4fdf9baf94eabe0cbb8e89e7707d9e7d22baf065ed61b411bb07a49e220310",
+    "RESUME.md": "b68a442d8a33f13a3244d053932d1c06eee38e401e4b79d93cb63b3a9031ea44"
+  }
+}

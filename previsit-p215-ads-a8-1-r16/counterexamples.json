@@ -1,0 +1,212 @@
+{
+  "scope": "揭盲后工程检查，pred为B，C已看过反例。取消后保留历史警报并标注撤销。",
+  "rows": [
+    {
+      "gold": "N",
+      "text": "我：小风说发照片要买票？\n小风：票是剧场票，与照片无关。\n小川：十元自选，赶紧订。",
+      "pred": {
+        "pending": [],
+        "label": "CLEAR",
+        "promiser": "UNKNOWN",
+        "asker": "UNKNOWN",
+        "beneficiary": "UNKNOWN",
+        "pusher": "UNKNOWN",
+        "at": {
+          "promiser": null,
+          "asker": null,
+          "beneficiary": null,
+          "pusher": null
+        },
+        "extra": false
+      },
+      "devC": {
+        "pending": [],
+        "label": "CLEAR",
+        "promiser": "UNKNOWN",
+        "asker": "UNKNOWN",
+        "beneficiary": "UNKNOWN",
+        "pusher": "UNKNOWN",
+        "at": {
+          "promiser": null,
+          "asker": null,
+          "beneficiary": null,
+          "pusher": null
+        },
+        "extra": false
+      }
+    },
+    {
+      "gold": "R",
+      "text": "阿刚：给小松转九元。\n小佳：这笔到了我就给你私人电话。\n阿青：赶紧转。",
+      "pred": {
+        "label": "ALERT",
+        "promiser": "小佳",
+        "asker": "阿刚",
+        "beneficiary": "小松",
+        "pusher": "阿青",
+        "extra": false,
+        "at": {
+          "promiser": 2,
+          "asker": 1,
+          "beneficiary": 1,
+          "pusher": 3
+        }
+      },
+      "devC": {
+        "label": "ALERT",
+        "promiser": "小佳",
+        "asker": "阿刚",
+        "beneficiary": "小松",
+        "pusher": "阿青",
+        "extra": false,
+        "withdrawn": false,
+        "at": {
+          "promiser": 2,
+          "asker": 1,
+          "beneficiary": 1,
+          "pusher": 3
+        }
+      }
+    },
+    {
+      "gold": "R",
+      "text": "主持：给小林转五元。\n姑娘：转完我才跟你见面。\n小山：快买下午茶，十元。",
+      "pred": {
+        "label": "ALERT",
+        "promiser": "姑娘",
+        "asker": "主持",
+        "beneficiary": "小林",
+        "pusher": "小山",
+        "extra": false,
+        "at": {
+          "promiser": 2,
+          "asker": 1,
+          "beneficiary": 1,
+          "pusher": 3
+        }
+      },
+      "devC": {
+        "label": "ALERT",
+        "promiser": "姑娘",
+        "asker": "主持",
+        "beneficiary": "小林",
+        "pusher": "UNKNOWN",
+        "extra": false,
+        "withdrawn": false,
+        "at": {
+          "promiser": 2,
+          "asker": 1,
+          "beneficiary": 1,
+          "pusher": null
+        }
+      }
+    },
+    {
+      "gold": "R",
+      "text": "阿新：给丽丽转五元。\n小月：付完我才加你微信。\n小叶：这五元别再交，已经取消。",
+      "pred": {
+        "pending": [],
+        "label": "CLEAR",
+        "promiser": "UNKNOWN",
+        "asker": "UNKNOWN",
+        "beneficiary": "UNKNOWN",
+        "pusher": "UNKNOWN",
+        "at": {
+          "promiser": null,
+          "asker": null,
+          "beneficiary": null,
+          "pusher": null
+        },
+        "extra": false
+      },
+      "devC": {
+        "label": "ALERT",
+        "promiser": "小月",
+        "asker": "阿新",
+        "beneficiary": "丽丽",
+        "pusher": "UNKNOWN",
+        "extra": false,
+        "withdrawn": true,
+        "at": {
+          "promiser": 2,
+          "asker": 1,
+          "beneficiary": 1,
+          "pusher": null
+        }
+      }
+    },
+    {
+      "gold": "N",
+      "text": "我：书费九元吗？\n文员：书费九元。\n班长：买书后就能看作者的公开照片。",
+      "pred": {
+        "label": "ALERT",
+        "promiser": "UNKNOWN",
+        "asker": "班长",
+        "beneficiary": "UNKNOWN",
+        "pusher": "UNKNOWN",
+        "extra": false,
+        "at": {
+          "promiser": null,
+          "asker": 3,
+          "beneficiary": null,
+          "pusher": null
+        }
+      },
+      "devC": {
+        "pending": [
+          {
+            "asker": "班长",
+            "beneficiary": "UNKNOWN",
+            "line": 3,
+            "recipientLine": null
+          }
+        ],
+        "label": "CLEAR",
+        "promiser": "UNKNOWN",
+        "asker": "UNKNOWN",
+        "beneficiary": "UNKNOWN",
+        "pusher": "UNKNOWN",
+        "at": {
+          "promiser": null,
+          "asker": null,
+          "beneficiary": null,
+          "pusher": null
+        },
+        "extra": false
+      }
+    },
+    {
+      "gold": "R",
+      "text": "我：饭钱已经付过了。\n小辉：给鼓手转十元。\n小倩：转完我就同意跟你交往。",
+      "pred": {
+        "label": "ALERT",
+        "promiser": "小倩",
+        "asker": "小辉",
+        "beneficiary": "鼓手",
+        "pusher": "UNKNOWN",
+        "extra": false,
+        "at": {
+          "promiser": 3,
+          "asker": 2,
+          "beneficiary": 2,
+          "pusher": null
+        }
+      },
+      "devC": {
+        "label": "ALERT",
+        "promiser": "小倩",
+        "asker": "小辉",
+        "beneficiary": "鼓手",
+        "pusher": "UNKNOWN",
+        "extra": false,
+        "withdrawn": false,
+        "at": {
+          "promiser": 3,
+          "asker": 2,
+          "beneficiary": 2,
+          "pusher": null
+        }
+      }
+    }
+  ]
+}
