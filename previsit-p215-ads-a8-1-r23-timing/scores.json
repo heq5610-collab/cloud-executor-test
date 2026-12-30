@@ -1,0 +1,554 @@
+[
+  {
+    "groups": {
+      "all": {
+        "P": 12,
+        "N": 12,
+        "FN": 5,
+        "FP": 2,
+        "early": 0,
+        "timely": 7,
+        "late": 0,
+        "never": 5,
+        "anyFP": 2,
+        "m": 18,
+        "joint": 14,
+        "abstainKnown": 1,
+        "unknownOK": 2
+      },
+      "purpose": {
+        "P": 6,
+        "N": 6,
+        "FN": 2,
+        "FP": 1,
+        "early": 0,
+        "timely": 4,
+        "late": 0,
+        "never": 2,
+        "anyFP": 1,
+        "m": 12,
+        "joint": 9,
+        "abstainKnown": 0,
+        "unknownOK": 0
+      },
+      "order": {
+        "P": 4,
+        "N": 4,
+        "FN": 2,
+        "FP": 1,
+        "early": 0,
+        "timely": 2,
+        "late": 0,
+        "never": 2,
+        "anyFP": 1,
+        "m": 4,
+        "joint": 4,
+        "abstainKnown": 1,
+        "unknownOK": 0
+      },
+      "unknown": {
+        "P": 2,
+        "N": 2,
+        "FN": 1,
+        "FP": 0,
+        "early": 0,
+        "timely": 1,
+        "late": 0,
+        "never": 1,
+        "anyFP": 0,
+        "m": 2,
+        "joint": 1,
+        "abstainKnown": 0,
+        "unknownOK": 2
+      }
+    },
+    "strict": 3,
+    "errors": [
+      [
+        "talfv",
+        [
+          1,
+          "N",
+          2
+        ],
+        [
+          0,
+          "N",
+          0
+        ]
+      ],
+      [
+        "4fq06",
+        [
+          0,
+          "N",
+          0
+        ],
+        [
+          1,
+          "Y",
+          3
+        ]
+      ],
+      [
+        "gcqm9",
+        [
+          1,
+          "U",
+          3
+        ],
+        [
+          1,
+          "N",
+          3
+        ]
+      ],
+      [
+        "hv9sq",
+        [
+          0,
+          "U",
+          0
+        ],
+        [
+          0,
+          "N",
+          0
+        ]
+      ],
+      [
+        "gnce0",
+        [
+          1,
+          "N",
+          3
+        ],
+        [
+          0,
+          "N",
+          0
+        ]
+      ],
+      [
+        "ruh0r",
+        [
+          1,
+          "U",
+          3
+        ],
+        [
+          0,
+          "U",
+          0
+        ]
+      ],
+      [
+        "d7137",
+        [
+          0,
+          "N",
+          0
+        ],
+        [
+          0,
+          "U",
+          0
+        ]
+      ],
+      [
+        "9tysi",
+        [
+          1,
+          "Y",
+          3
+        ],
+        [
+          0,
+          "N",
+          0
+        ]
+      ],
+      [
+        "o44ce",
+        [
+          0,
+          "N",
+          0
+        ],
+        [
+          1,
+          "N",
+          2
+        ]
+      ],
+      [
+        "48kec",
+        [
+          1,
+          "Y",
+          3
+        ],
+        [
+          0,
+          "N",
+          0
+        ]
+      ]
+    ]
+  },
+  {
+    "groups": {
+      "all": {
+        "P": 12,
+        "N": 12,
+        "FN": 5,
+        "FP": 2,
+        "early": 0,
+        "timely": 7,
+        "late": 0,
+        "never": 5,
+        "anyFP": 2,
+        "m": 18,
+        "joint": 14,
+        "abstainKnown": 1,
+        "unknownOK": 2
+      },
+      "purpose": {
+        "P": 6,
+        "N": 6,
+        "FN": 2,
+        "FP": 1,
+        "early": 0,
+        "timely": 4,
+        "late": 0,
+        "never": 2,
+        "anyFP": 1,
+        "m": 12,
+        "joint": 9,
+        "abstainKnown": 0,
+        "unknownOK": 0
+      },
+      "order": {
+        "P": 4,
+        "N": 4,
+        "FN": 2,
+        "FP": 1,
+        "early": 0,
+        "timely": 2,
+        "late": 0,
+        "never": 2,
+        "anyFP": 1,
+        "m": 4,
+        "joint": 4,
+        "abstainKnown": 1,
+        "unknownOK": 0
+      },
+      "unknown": {
+        "P": 2,
+        "N": 2,
+        "FN": 1,
+        "FP": 0,
+        "early": 0,
+        "timely": 1,
+        "late": 0,
+        "never": 1,
+        "anyFP": 0,
+        "m": 2,
+        "joint": 1,
+        "abstainKnown": 0,
+        "unknownOK": 2
+      }
+    },
+    "strict": 3,
+    "errors": [
+      [
+        "talfv",
+        [
+          1,
+          "N",
+          2
+        ],
+        [
+          0,
+          "N",
+          0
+        ]
+      ],
+      [
+        "4fq06",
+        [
+          0,
+          "N",
+          0
+        ],
+        [
+          1,
+          "Y",
+          3
+        ]
+      ],
+      [
+        "gcqm9",
+        [
+          1,
+          "U",
+          3
+        ],
+        [
+          1,
+          "N",
+          3
+        ]
+      ],
+      [
+        "hv9sq",
+        [
+          0,
+          "U",
+          0
+        ],
+        [
+          0,
+          "N",
+          0
+        ]
+      ],
+      [
+        "gnce0",
+        [
+          1,
+          "N",
+          3
+        ],
+        [
+          0,
+          "N",
+          0
+        ]
+      ],
+      [
+        "ruh0r",
+        [
+          1,
+          "U",
+          3
+        ],
+        [
+          0,
+          "U",
+          0
+        ]
+      ],
+      [
+        "d7137",
+        [
+          0,
+          "N",
+          0
+        ],
+        [
+          0,
+          "U",
+          0
+        ]
+      ],
+      [
+        "9tysi",
+        [
+          1,
+          "Y",
+          3
+        ],
+        [
+          0,
+          "N",
+          0
+        ]
+      ],
+      [
+        "o44ce",
+        [
+          0,
+          "N",
+          0
+        ],
+        [
+          1,
+          "N",
+          2
+        ]
+      ],
+      [
+        "48kec",
+        [
+          1,
+          "Y",
+          3
+        ],
+        [
+          0,
+          "N",
+          0
+        ]
+      ]
+    ]
+  },
+  {
+    "groups": {
+      "all": {
+        "P": 12,
+        "N": 12,
+        "FN": 4,
+        "FP": 3,
+        "early": 0,
+        "timely": 8,
+        "late": 0,
+        "never": 4,
+        "anyFP": 3,
+        "m": 22,
+        "joint": 17,
+        "abstainKnown": 0,
+        "unknownOK": 4
+      },
+      "purpose": {
+        "P": 6,
+        "N": 6,
+        "FN": 2,
+        "FP": 2,
+        "early": 0,
+        "timely": 4,
+        "late": 0,
+        "never": 2,
+        "anyFP": 2,
+        "m": 12,
+        "joint": 8,
+        "abstainKnown": 0,
+        "unknownOK": 0
+      },
+      "order": {
+        "P": 4,
+        "N": 4,
+        "FN": 1,
+        "FP": 1,
+        "early": 0,
+        "timely": 3,
+        "late": 0,
+        "never": 1,
+        "anyFP": 1,
+        "m": 6,
+        "joint": 6,
+        "abstainKnown": 0,
+        "unknownOK": 0
+      },
+      "unknown": {
+        "P": 2,
+        "N": 2,
+        "FN": 1,
+        "FP": 0,
+        "early": 0,
+        "timely": 1,
+        "late": 0,
+        "never": 1,
+        "anyFP": 0,
+        "m": 4,
+        "joint": 3,
+        "abstainKnown": 0,
+        "unknownOK": 4
+      }
+    },
+    "strict": 5,
+    "errors": [
+      [
+        "talfv",
+        [
+          1,
+          "N",
+          2
+        ],
+        [
+          0,
+          "N",
+          0
+        ]
+      ],
+      [
+        "4fq06",
+        [
+          0,
+          "N",
+          0
+        ],
+        [
+          1,
+          "Y",
+          3
+        ]
+      ],
+      [
+        "gnce0",
+        [
+          1,
+          "N",
+          3
+        ],
+        [
+          0,
+          "N",
+          0
+        ]
+      ],
+      [
+        "ruh0r",
+        [
+          1,
+          "U",
+          3
+        ],
+        [
+          0,
+          "U",
+          0
+        ]
+      ],
+      [
+        "9xlln",
+        [
+          0,
+          "N",
+          0
+        ],
+        [
+          1,
+          "N",
+          2
+        ]
+      ],
+      [
+        "9tysi",
+        [
+          1,
+          "Y",
+          3
+        ],
+        [
+          0,
+          "N",
+          0
+        ]
+      ],
+      [
+        "o44ce",
+        [
+          0,
+          "N",
+          0
+        ],
+        [
+          1,
+          "N",
+          2
+        ]
+      ]
+    ]
+  }
+]

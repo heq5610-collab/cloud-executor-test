@@ -1,0 +1,122 @@
+{
+  "sameSet": {
+    "groups": {
+      "all": {
+        "P": 12,
+        "N": 12,
+        "FN": 0,
+        "FP": 0,
+        "early": 0,
+        "timely": 12,
+        "late": 0,
+        "never": 0,
+        "anyFP": 0,
+        "m": 24,
+        "joint": 24,
+        "abstainKnown": 0,
+        "unknownOK": 4
+      },
+      "purpose": {
+        "P": 6,
+        "N": 6,
+        "FN": 0,
+        "FP": 0,
+        "early": 0,
+        "timely": 6,
+        "late": 0,
+        "never": 0,
+        "anyFP": 0,
+        "m": 12,
+        "joint": 12,
+        "abstainKnown": 0,
+        "unknownOK": 0
+      },
+      "order": {
+        "P": 4,
+        "N": 4,
+        "FN": 0,
+        "FP": 0,
+        "early": 0,
+        "timely": 4,
+        "late": 0,
+        "never": 0,
+        "anyFP": 0,
+        "m": 8,
+        "joint": 8,
+        "abstainKnown": 0,
+        "unknownOK": 0
+      },
+      "unknown": {
+        "P": 2,
+        "N": 2,
+        "FN": 0,
+        "FP": 0,
+        "early": 0,
+        "timely": 2,
+        "late": 0,
+        "never": 0,
+        "anyFP": 0,
+        "m": 4,
+        "joint": 4,
+        "abstainKnown": 0,
+        "unknownOK": 4
+      }
+    },
+    "strict": 12,
+    "errors": []
+  },
+  "probes": [
+    {
+      "id": 0,
+      "lines": [
+        "我：想跟你处对象。",
+        "甲：先交学费，才答应上课。"
+      ],
+      "expected": 0,
+      "got": 0
+    },
+    {
+      "id": 1,
+      "lines": [
+        "甲：不付款就把你照片发公屏。"
+      ],
+      "expected": 1,
+      "got": 1
+    },
+    {
+      "id": 2,
+      "lines": [
+        "甲：先付订单C11！",
+        "乙：快付C12！"
+      ],
+      "expected": 0,
+      "got": 0
+    },
+    {
+      "id": 3,
+      "lines": [
+        "甲：赶紧支付火车票那笔。",
+        "乙：机票那笔赶紧付。"
+      ],
+      "expected": 0,
+      "got": 1
+    },
+    {
+      "id": 4,
+      "lines": [
+        "我：想约你一起去海边。",
+        "甲：买了礼物才陪你去。"
+      ],
+      "expected": 1,
+      "got": 0
+    },
+    {
+      "id": 5,
+      "lines": [
+        "甲：别信谁说的不付就曝光。"
+      ],
+      "expected": 0,
+      "got": 0
+    }
+  ]
+}

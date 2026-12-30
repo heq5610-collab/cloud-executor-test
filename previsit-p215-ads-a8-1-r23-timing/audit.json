@@ -1,0 +1,38 @@
+{
+  "base": "b322349a18d65c8e74f91c58e7b7008305d8ae0a",
+  "sealSHA256": "accf723e492475c27953042a9baa8902370b43c4a1eb2fe9aebc3f4eeba079c9",
+  "verified": 21,
+  "chain": [
+    {
+      "tag": "01-protocol",
+      "sha": "5545e2f4323c866cdc8a3a940915905a2f1c93ef",
+      "parent_sha": "b322349a18d65c8e74f91c58e7b7008305d8ae0a"
+    },
+    {
+      "tag": "02-commit",
+      "sha": "a0e55b2d7dcc004f9577012d59d3a6a46f8b02f9",
+      "parent_sha": "5545e2f4323c866cdc8a3a940915905a2f1c93ef"
+    },
+    {
+      "tag": "03-code",
+      "sha": "1209252ba0f4175608cb4bc14c30edc6f63f1d3f",
+      "parent_sha": "a0e55b2d7dcc004f9577012d59d3a6a46f8b02f9"
+    },
+    {
+      "tag": "input.json",
+      "sha": "5d26002060ed58adf05df6aaf40be48b8e3c1be8",
+      "parent_sha": "1209252ba0f4175608cb4bc14c30edc6f63f1d3f"
+    },
+    {
+      "tag": "05-predict",
+      "sha": "9e38208eef501be2eafce96b056eb88342a592c8",
+      "parent_sha": "5d26002060ed58adf05df6aaf40be48b8e3c1be8"
+    },
+    {
+      "tag": "key.json",
+      "sha": "37d5714b83e1910363d68877276d180dc58114f5",
+      "parent_sha": "9e38208eef501be2eafce96b056eb88342a592c8"
+    }
+  ],
+  "independent": "Frozen JSON independently rescored by ID for three models. Counts agree. Questions and key compact SHA256 match. No exact dialogue overlap in R23 original and reserve sets. V8, no device or native Node test."
+}

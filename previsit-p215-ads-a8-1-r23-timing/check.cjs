@@ -1,0 +1,5 @@
+const assert=require('node:assert/strict'),run=require('./run.cjs'),score=require('./score.cjs'),q=require('./input.json'),k=require('./key.json')
+const p=run(q)
+assert.deepEqual(p,require('./predictions.json'))
+assert.deepEqual(p.map(a=>score(a,k)),require('./scores.json'))
+console.log('OK')
