@@ -1,0 +1,46 @@
+{
+  "scope": "独立增量复核回执。沿用原卷，不重跑。仅记录公开页可见状态，不计新投诉。",
+  "verified": [
+    {
+      "sealed": "088a61838ba047845654254627d272f5707adef7",
+      "receipt": "58c559cd96b4063fa2e2608ecd2f24575cf1c648",
+      "files": 28,
+      "sha256": "8797970d78ad1f94297ea5e1f4752b37feb4009c693a47b0975b2242f39acf7e",
+      "contentMatches": 27,
+      "onlyAddedInStageDirectory": true
+    },
+    {
+      "sealed": "ef33d499b252f4edc87b13eceb2dad8dac4110a9",
+      "receipt": "cc2a3610f980781d4d3b7a29aad8153102002b71",
+      "files": 21,
+      "sha256": "adad5429965f4e248faa6f9048c0284a6cb8316175488fdb0d72fdbe5cde5b17",
+      "contentMatches": 20,
+      "onlyAddedInStageDirectory": true
+    }
+  ],
+  "pixelFilesInCorrectedR22": 4,
+  "complaint": {
+    "source": "https://tousu.sina.com.cn/complaint/view/17403771450?sld=173aea7788cb6f389c7c08642ba43a6b",
+    "observed": "已回复",
+    "replyDate": "12-30",
+    "times": [
+      "15:55:16",
+      "15:55:25",
+      "15:55:39",
+      "15:56:01",
+      "15:56:39"
+    ],
+    "complaints": 1,
+    "body": "未在本次公开提取中显示",
+    "refundAgreement": null,
+    "refundCredited": null,
+    "actualMerchant": null,
+    "adPlacement": null,
+    "limits": "同单回复不可计作五宗，也不可对照商家四个完成项。另一万元投诉未独立取得公开详情。"
+  },
+  "blind": {
+    "main": "see R22 metrics",
+    "decision": "NO_GO",
+    "reason": "主卷暂停漏5/18，高于基线2/18，补卷定义不同。R37也未通过上线验收。"
+  }
+}
