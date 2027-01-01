@@ -1,0 +1,33 @@
+{
+  "project": "TG-CLOUD-01-B",
+  "input_commit": "46e66cc22171e1b0a6dd997dd91d5b8ab183a2db",
+  "result_commit": "4340ca7fc8d7253a9ad5e6669c23708fe938c625",
+  "decision": "PASS_WITH_SCOPE",
+  "scope": "Four synthetic data files with human approval. Local execution provenance and recovery are locally reported only.",
+  "input_file_hashes_verified": 4,
+  "result_file_hashes_verified": 4,
+  "canonical_result_hashes_verified": 4,
+  "exact_result_matches": 4,
+  "sum37": -4169779,
+  "batch257": [
+    4137637,
+    6271467,
+    -5570484,
+    1195616,
+    -65991
+  ],
+  "batch_total": 5968245,
+  "table": {
+    "matched_rows": 35,
+    "duplicate_ids": [
+      "Q3",
+      "Q13"
+    ],
+    "review_rows": 4,
+    "nonzero_differences": 21,
+    "nonzero_with_OK": 19,
+    "net_difference_cents": 7444,
+    "note": "OK is not proof of payment balance."
+  },
+  "integrity_match": true
+}
